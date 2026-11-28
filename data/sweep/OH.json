@@ -1312,14 +1312,17 @@
   "animals": "Dogs",
   "offers": "Holiday sleepover (multi-day foster); volunteer field trips and overnights",
   "url": "https://www.franklincountyohio.gov/County-Government/Events-directory/ANCL/Holiday-Sleepover-Pickups",
-  "notes": "Seasonal sleepover events (Thanksgiving, December holidays, spring, Clear the Shelters). 18+, first come first served at 4340 Tamarack Blvd; shelter supplies food, leash, collar, toys. Adoption fee waived for sleepover adopters (only $18 county license). Registered volunteers can also take dogs on field trips and overnights. A 2026 Thanksgiving sleepover page exists (not readable: robots.txt); December 2026 holiday sleepover dates not yet posted at check time (2025 holiday pickups were Dec 20-22).",
+  "notes": "Seasonal sleepover events (Thanksgiving, December holidays, spring, Clear the Shelters): free, 18+, first come first served at 4340 Tamarack Blvd; adoption fee waived for sleepover adopters (only the $18 county license). December 2026 holiday sleepover dates not yet posted at check time (2025 pickups were Dec 20-22). Free drop-in community dog walking Sundays 9 am-12 pm at the shelter when scheduled (none posted after Oct 25, 2026).",
   "checked": "November 2026",
   "email_program": "adoptions@franklincountyohio.gov",
   "email_main": "adoptions@franklincountyohio.gov",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(614) 525-3647",
   "osm": "way/366167154",
-  "events": []
+  "events": [],
+  "events_url": "https://www.franklincountyohio.gov/County-Government/Events-directory/ANCL/Holiday-Sleepover-Pickups",
+  "programs_url": "https://www.franklincountyohio.gov/County-Government/Events-directory/ANCL/Holiday-Sleepover-Pickups",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -3315,7 +3318,10 @@
   "email_program": "",
   "email_main": "contact@tuschumanesociety.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://tuschumanesociety.com/events/",
+  "programs_url": "https://tuschumanesociety.com/help/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -3332,7 +3338,9 @@
   "email_program": "",
   "email_main": "cahs1@frontier.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://circleareahumanesociety.com/how-you-can-help",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -3343,13 +3351,17 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.highlandhumanesociety.org/",
-  "notes": "",
+  "notes": "Temporarily at 3559 State Route 136, Hillsboro (check in at the office) during remodeling. Open Mon-Fri 12-5, Sat 11-3.",
   "checked": "November 2026",
   "phone": "(937) 393-2110",
   "email_program": "",
   "email_main": "information@highlandhumanesociety.org",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://www.highlandhumanesociety.org/Upcoming-Events/",
+  "programs_url": "https://www.highlandhumanesociety.org/volunteer/",
+  "contact_url": "https://www.highlandhumanesociety.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -3366,7 +3378,9 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://jeffersoncountyhumanesociety.net/volunteer-program/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -3383,7 +3397,10 @@
   "email_program": "",
   "email_main": "cchs@crawfordhumane.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.crawfordhumane.com/?page_id=376",
+  "contact_url": "https://www.crawfordhumane.com/?page_id=297",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -3393,14 +3410,16 @@
   "status": "No program yet",
   "animals": "Cats",
   "offers": "",
-  "url": "https://www.thetenthlife.org/",
+  "url": "https://www.thetenthlife.org/Adoptions.html",
   "notes": "No-kill cat adoption facility in the Dayton area; adoptions by appointment.",
   "checked": "November 2026",
   "phone": "(937) 376-5550",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.thetenthlife.org/Contact.html",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -3417,7 +3436,30 @@
   "email_program": "",
   "email_main": "info@colonycats.org",
   "source_list": "shelter website",
-  "events": []
+  "events": [
+   {
+    "date": "2026-12-12",
+    "title": "Adoption event at Petco Easton (11am-2pm)",
+    "url": "https://colonycats.org/events.html",
+    "place": "Petco Easton, Columbus"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Adoption event at Petco Graceland (12-3pm)",
+    "url": "https://colonycats.org/events.html",
+    "place": "Petco Graceland, Columbus"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Adoption event at Petco Lennox Center (1-3pm)",
+    "url": "https://colonycats.org/events.html",
+    "place": "Petco Lennox Center, Columbus"
+   }
+  ],
+  "events_url": "https://colonycats.org/events.html",
+  "programs_url": "https://colonycats.org/volunteer.html",
+  "contact_url": "https://colonycats.org/contact.html",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -3428,13 +3470,16 @@
   "animals": "Cats",
   "offers": "Cat lounge visits",
   "url": "https://www.whiskersofohio.org/catnip-cottage",
-  "notes": "Cat cafe and lounge where the public pays a small admission to spend time with adoptable rescue cats; open Fridays to Sundays.",
+  "notes": "Cat lounge at 1893 Columbus Rd, Granville: $15 per person, socks required; open Fri-Sun 11 am-5 pm (last entry 4 pm). Walk-ins as space allows, reservations preferred; kids under 14 with an adult. All cats are adoptable.",
   "checked": "November 2026",
   "phone": "(740) 920-8044",
   "email_program": "",
   "email_main": "catnipcottagestaff@gmail.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://www.whiskersofohio.org/event-list",
+  "programs_url": "https://www.whiskersofohio.org/hours-admission",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -3451,7 +3496,11 @@
   "email_program": "",
   "email_main": "pawsurbanaohio@gmail.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://www.pawsurbana.org/events",
+  "programs_url": "https://www.pawsurbana.org/volunteer-with-paws",
+  "contact_url": "https://www.pawsurbana.org/contact-paws",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -3468,6 +3517,8 @@
   "email_program": "",
   "email_main": "admin@achs-pets.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.achs-pets.com/volunteer.html",
+  "checked_on": "2026-11-28"
  }
 ]
