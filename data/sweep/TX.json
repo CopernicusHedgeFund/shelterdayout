@@ -1388,14 +1388,18 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.sanangelo.gov/?navid=114",
+  "url": "https://www.sanangelo.gov/175/Animal-Services",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "",
+  "phone": "(325) 657-4224",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/763220924"
+  "osm": "way/763220924",
+  "contact_url": "https://www.sanangelo.gov/175/Animal-Services",
+  "events_url": "https://www.sanangelo.gov/calendar.aspx",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -3102,9 +3106,13 @@
   "notes": "2150 Universal City Blvd, Universal City, TX 78148; adoption fee $80 incl. spay/neuter, vaccines, microchip.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "AnimalShelter@uctx.gov",
   "source_list": "shelter website",
-  "phone": ""
+  "phone": "(210) 659-0333",
+  "contact_url": "https://www.universalcitytexas.gov/644/Animal-Care-and-Control",
+  "events_url": "https://www.universalcitytexas.gov/1043/Events",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -3120,7 +3128,11 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(210) 653-9140"
+  "phone": "(210) 653-9140",
+  "programs_url": "https://www.liveoaktx.net/departments/animal-care-and-control/volunteer",
+  "contact_url": "https://www.liveoaktx.net/departments/animal-care-and-control",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -3167,16 +3179,20 @@
   "city": "Seguin",
   "org": "Seguin Animal Services",
   "program": "Dog's Day Out",
-  "status": "Needs check",
+  "status": "Open to public",
   "animals": "Dogs",
-  "offers": "Day trip",
-  "url": "https://seguintexas.gov/158/Animal-Services",
-  "notes": "City shelter at 555 Fred Byrd Dr, Seguin, TX 78155 (address/email per Adopt-a-Pet listing; city page not fetched).",
+  "offers": "Day trip; 1-3 day foster-to-adopt",
+  "url": "https://www.seguintexas.gov/1404/Dogs-Day-out",
+  "notes": "Community members visit the shelter, choose a dog, sign the Dog Day Out foster agreement and take it out (park, dog-friendly store or cafe, walk, or a day at home), returning it at the agreed time; leash, harness and Adopt Me vest provided. Shelter at 555 Fred Byrd Dr, open Mon-Fri 9-5, Sat 9:30-noon.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "animalservices@seguintexas.gov",
   "source_list": "shelter website",
-  "phone": "(830) 401-2335"
+  "phone": "(830) 401-2335",
+  "programs_url": "https://www.seguintexas.gov/167/Programs",
+  "contact_url": "https://www.seguintexas.gov/158/Animal-Services",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -3414,23 +3430,31 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(903) 935-4530"
+  "phone": "(903) 935-4530",
+  "contact_url": "https://www.marshalltexas.net/m/directory",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
   "city": "Marshall",
   "org": "The Pet Place (Humane Society of Harrison County)",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Paws & Relax Reading Program",
+  "status": "Open to public",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://hshc-paws.org/",
-  "notes": "1901 Jefferson Ave, Marshall; 903-938-7297; Mon-Fri 10am-4:30pm.",
+  "offers": "Reading to shelter animals (kids K-6)",
+  "url": "https://hshc-paws.org/volunteer/",
+  "notes": "Children in grades K-6 read aloud to adoptable dogs and cats year-round; schedule a visit in advance and bring a book from home if you like. Shelter open Mon-Fri 10am-4:30pm.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(903) 938-7297"
+  "phone": "(903) 938-7297",
+  "programs_url": "https://hshc-paws.org/volunteer/",
+  "events_url": "https://hshc-paws.org/category/news-and-events/",
+  "contact_url": "https://hshc-paws.org/contact-us/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -3479,7 +3503,9 @@
   "email_main": "AnimalControl@CityOfVidor.Gov",
   "source_list": "shelter website",
   "phone": "(409) 769-8718",
-  "events": []
+  "events": [],
+  "contact_url": "https://cityofvidor.gov/depts/animal-control",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -3506,7 +3532,7 @@
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://www.spcapolk.org/volunteer",
-  "notes": "802 S. Houston Ave, Livingston; 936-755-3020. Shelter Mon-Fri 12-5pm, Sat 10am-5pm; also runs a spay/neuter clinic.",
+  "notes": "Volunteers apply online and can then take a dog out for a day; the shelter also holds guided Dog Day Out walks at Lake Livingston State Park, and solo or group visits to the cattery are welcome. 802 S. Houston Ave, Livingston.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "contact@spcapolk.org",
@@ -3519,7 +3545,10 @@
     "place": "Angel's Fireworks"
    }
   ],
-  "phone": "(936) 755-3020"
+  "phone": "(936) 755-3020",
+  "events_url": "https://www.spcapolk.org/upcomingevents",
+  "programs_url": "https://www.spcapolk.org/volunteer",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -3567,7 +3596,12 @@
   "email_program": "",
   "email_main": "havenacs@gmail.com",
   "source_list": "shelter website",
-  "phone": "(806) 763-0092"
+  "phone": "(806) 763-0092",
+  "events_url": "https://www.havenacs.org/annual-events",
+  "programs_url": "https://www.havenacs.org/virtual-adoptions-and-fostering",
+  "contact_url": "https://www.havenacs.org/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -3592,13 +3626,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.odessapd.com/1313/Animal-Shelter",
+  "url": "https://www.odessa-tx.gov/1306/Adoptable-Animals",
   "notes": "City shelter at 910 W. 42nd Street (run under Odessa PD); adoption inquiries 432-368-3527. Shelter page could not be fetched (robots error), so day-out status is unverified; city calendar lists occasional adoption events.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(432) 368-3561"
+  "phone": "(432) 368-3527",
+  "contact_url": "https://www.odessa-tx.gov/1306/Adoptable-Animals",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -3914,7 +3951,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "government page; Petfinder TX1012",
-  "phone": "(940) 627-7577"
+  "phone": "(940) 627-7577",
+  "contact_url": "https://www.co.wise.tx.us/Directory.aspx?did=55",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -4042,7 +4082,12 @@
   "email_program": "",
   "email_main": "aco@municipalanimalservices.net",
   "source_list": "shelter website",
-  "phone": "(817) 561-5495"
+  "phone": "(817) 561-5495",
+  "events_url": "https://municipalanimalservices.net/mas-upcoming-events/",
+  "programs_url": "https://municipalanimalservices.net/volunteering-at-mas/",
+  "contact_url": "https://municipalanimalservices.net/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
