@@ -33,7 +33,9 @@
   "email_main": "scituateanimalcontrol@scituatepd.org",
   "phone": "(401) 647-7200",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/3687416283"
+  "osm": "node/3687416283",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "RI",
@@ -128,14 +130,17 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://cranstonpoliceri.gov/AnimalShelter",
+  "url": "https://cranstonpoliceri.gov/animalshelter/",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "",
+  "phone": "(401) 464-8700",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/428606784"
+  "osm": "way/428606784",
+  "contact_url": "https://cranstonpoliceri.gov/contact-us/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "RI",
@@ -146,13 +151,17 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://standupforanimals.org/",
-  "notes": "",
+  "notes": "Nonprofit that runs the Westerly Animal Shelter with the town, plus a wellness clinic and TNRM program.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@standupforanimals.org",
   "phone": "(401) 348-9595",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/548140380"
+  "osm": "way/548140380",
+  "events_url": "https://standupforanimals.org/events/",
+  "contact_url": "https://standupforanimals.org/contact/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "RI",
@@ -487,7 +496,7 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.southkingstownri.gov/1331/Animal-Shelter",
-  "notes": "",
+  "notes": "Regional shelter at 132 Asa Pond Road, Wakefield, serving South Kingstown and Narragansett; open 7 days for adoptions.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
@@ -510,7 +519,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(401) 294-3316 ext. 8251"
+  "phone": "(401) 294-3316 ext. 8251",
+  "contact_url": "https://www.northkingstownri.gov/m/directory",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "RI",
@@ -526,7 +538,10 @@
   "email_program": "",
   "email_main": "AnimalShelter@westerlypolice.org",
   "source_list": "shelter website",
-  "phone": "(401) 584-7941"
+  "phone": "(401) 584-7941",
+  "programs_url": "https://westerlyri.gov/358/Volunteer",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "RI",
@@ -542,7 +557,9 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(401) 364-1211"
+  "phone": "(401) 364-1211",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "RI",
@@ -552,12 +569,14 @@
   "status": "No program yet",
   "animals": "Cats",
   "offers": "",
-  "url": "https://www.hopkintonri.gov/animal-control",
+  "url": "https://www.hopkintonri.gov/animal-control/pages/animal-adoptions",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "RI",
@@ -573,7 +592,10 @@
   "email_program": "",
   "email_main": "aco@richmondri.gov",
   "source_list": "shelter website",
-  "phone": "(401) 539-4236"
+  "phone": "(401) 539-4236",
+  "contact_url": "https://www.richmondri.gov/m/directory",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "RI",
@@ -588,7 +610,9 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "RI",
@@ -602,40 +626,12 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "programs@thepetrefuge.org",
   "source_list": "shelter website",
-  "phone": "(401) 294-1115"
- },
- {
-  "state": "RI",
-  "city": "Tiverton",
-  "org": "Tiverton Animal Control Division (Tiverton Animal Shelter)",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.tiverton.ri.gov/310/Animal-Control-Division",
-  "phone": "",
-  "notes": "",
-  "checked": "November 2026",
-  "email_program": "",
-  "email_main": "",
-  "source_list": "shelter website"
- },
- {
-  "state": "RI",
-  "city": "Narragansett",
-  "org": "Narragansett Animal Control",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://narragansettri.gov/index.aspx?nid=273",
-  "phone": "",
-  "notes": "",
-  "checked": "November 2026",
-  "email_program": "",
-  "email_main": "",
-  "source_list": "shelter website"
+  "phone": "(401) 294-1115",
+  "programs_url": "https://thepetrefuge.org/volunteer/",
+  "contact_url": "https://thepetrefuge.org/contact-us/",
+  "events": [],
+  "checked_on": "2026-11-28"
  }
 ]
