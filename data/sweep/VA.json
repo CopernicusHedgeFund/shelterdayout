@@ -2516,7 +2516,10 @@
   "email_program": "",
   "email_main": "shorespca@verizon.net",
   "source_list": "shelter website",
-  "phone": "(757) 787-7385"
+  "phone": "(757) 787-7385",
+  "programs_url": "https://shorespca.com/volEmpl.html",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "VA",
@@ -2532,7 +2535,9 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(757) 653-3015"
+  "phone": "(757) 653-2100",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "VA",
@@ -2556,7 +2561,10 @@
     "url": "https://rockbridgespca.net/event/christmas-open-house-pet-photos/",
     "place": "Rockbridge SPCA, 10 Animal Place, Lexington"
    }
-  ]
+  ],
+  "events_url": "https://rockbridgespca.net/events/",
+  "programs_url": "https://rockbridgespca.net/volunteer/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "VA",
@@ -2586,9 +2594,14 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "lakecountryspca@yahoo.com",
   "source_list": "shelter website",
-  "phone": "(434) 374-8076"
+  "phone": "(434) 374-8076",
+  "events_url": "https://www.lakecountryspca.org/news-events",
+  "programs_url": "https://www.lakecountryspca.org/programs-and-services",
+  "contact_url": "https://www.lakecountryspca.org/contact",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "VA",
@@ -2614,12 +2627,17 @@
   "animals": "Cats",
   "offers": "",
   "url": "https://www.thecatcornerinc.com/",
-  "phone": "",
+  "phone": "(757) 722-0590",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events_url": "https://www.thecatcornerinc.com/upcoming-events.html",
+  "programs_url": "https://www.thecatcornerinc.com/get-involved.html",
+  "contact_url": "https://www.thecatcornerinc.com/contact-us.html",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "VA",
@@ -2635,7 +2653,12 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events_url": "https://www.homewardtrails.org/events/",
+  "programs_url": "https://www.homewardtrails.org/help-out/tails-out-2/",
+  "contact_url": "https://www.homewardtrails.org/about/contact-us/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "VA",
@@ -2652,7 +2675,18 @@
   "email_program": "",
   "email_main": "contact@kingstreetcats.org",
   "source_list": "shelter website",
-  "events": []
+  "events": [
+   {
+    "date": "2026-11-28",
+    "end": "2027-03-28",
+    "title": "Kitty Meet and Greet (every Sat & Sun, 1:30-4:30 PM)",
+    "url": "https://www.kingstreetcats.org/info/events",
+    "place": "King Street Cats, 25 Dove St, Alexandria"
+   }
+  ],
+  "events_url": "https://www.kingstreetcats.org/info/events",
+  "contact_url": "https://www.kingstreetcats.org/info/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "VA",
@@ -2669,7 +2703,11 @@
   "email_program": "",
   "email_main": "pets@hsfc.org",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://hsfc.org/news-events/",
+  "programs_url": "https://hsfc.org/support/volunteer/",
+  "contact_url": "https://hsfc.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "VA",
@@ -2686,7 +2724,11 @@
   "email_program": "",
   "email_main": "spca@arspca.org",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://arspca.org/about-us/events/",
+  "programs_url": "https://arspca.org/volunteer/",
+  "contact_url": "https://arspca.org/contact-us-2/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "VA",
@@ -2703,7 +2745,9 @@
   "email_program": "",
   "email_main": "contact@animalaidsociety.org",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.animalaidsociety.org/volunteer/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "VA",
