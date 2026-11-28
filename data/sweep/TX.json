@@ -1660,43 +1660,40 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "+13252366139",
+  "phone": "(325) 236-6139",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1285105841"
- },
- {
-  "state": "TX",
-  "city": "Bertram",
-  "org": "Living Grace Canine Ranch",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.livinggracecanineranch.org",
-  "notes": "",
-  "checked": "November 2026",
-  "email_program": "",
-  "email_main": "info@livinggracecanineranch.org",
-  "phone": "",
-  "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1286463761"
+  "osm": "way/1285105841",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
   "city": "Leander",
   "org": "Texas Humane Heroes",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://humaneheroes.org/",
-  "notes": "Leander Adoption Center, 10930 E. Crystal Falls Pkwy. Adoption hours Tue-Fri 12-5, Sat 11-6, Sun 11-5. Checked Nov 2026: no day-out program on site ('Tails and Trails' is an annual fundraising hike, not an outing program).",
+  "program": "Home for the Holidays",
+  "status": "Open to public",
+  "animals": "Dogs",
+  "offers": "Holiday foster (Dec 23-26)",
+  "url": "https://humaneheroes.org/more-ways-to-help/homefortheholidays/",
+  "notes": "Holiday foster: pick up a shelter dog Dec 23 (11am-4pm) and bring it back Dec 26 (noon-4pm) if not adopting; 21+, within 30 miles of the Leander Adoption Center, Holiday Foster Care Application required, meet & greets Dec 20-22 if you have other dogs.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@txhh.org",
   "phone": "+1-512-260-3602",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1304161146"
+  "osm": "way/1304161146",
+  "events_url": "http://humaneheroes.org/events-calendar/",
+  "programs_url": "https://humaneheroes.org/more-ways-to-help/homefortheholidays/",
+  "events": [
+   {
+    "date": "2026-12-23",
+    "end": "2026-12-26",
+    "title": "Home for the Holidays foster weekend (apply ahead)",
+    "url": "https://humaneheroes.org/more-ways-to-help/homefortheholidays/",
+    "place": "Texas Humane Heroes Leander Adoption Center"
+   }
+  ],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -1707,13 +1704,17 @@
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://laportetx.gov/371/Animal-Adoption-Center-and-Shelter",
-  "notes": "Listed on the shelter's own website; contact the shelter to confirm details.",
+  "notes": "Check a dog out of the shelter for the day for a pup cup, a walk around town or a shopping trip to a pet-friendly store; also short/long-term foster and a 72-hour foster-to-adopt. Foster application on the shelter page.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
-  "phone": "(281) 339-2086",
+  "email_main": "animalcontrol@laportetx.gov",
+  "phone": "(281) 471-3810",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1314500191"
+  "osm": "way/1314500191",
+  "programs_url": "https://www.laportetx.gov/371/Animal-Adoption-Center-and-Shelter",
+  "contact_url": "https://www.laportetx.gov/371/Animal-Adoption-Center-and-Shelter",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -1774,14 +1775,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.wilsoncountynokillanimalshelter.com/",
-  "notes": "",
+  "url": "",
+  "notes": "Former website (wilsoncountynokillanimalshelter.com) expired in 2026 and now redirects to a domain sale page; no new official site found.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "spotwilson2015@gmail.com",
   "phone": "+1-830-333-3888",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1422414752"
+  "osm": "way/1422414752",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -1825,14 +1828,18 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.pflugervilletx.gov/159/Animal-Welfare-Services",
+  "url": "https://www.pflugervilletx.gov/animal-shelter",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "pets@pflugervilletx.gov",
   "phone": "+1-512-990-7387",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1526457492"
+  "osm": "way/1526457492",
+  "events_url": "https://www.pflugervilletx.gov/170/Events-Adoption-Specials",
+  "programs_url": "https://www.pflugervilletx.gov/volunteering",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2093,17 +2100,22 @@
   "state": "TX",
   "city": "Pasadena",
   "org": "Pasadena Animal Shelter",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://pasadenatx.gov/509/Deciding-to-Adopt",
-  "notes": "5150 Burke Rd, Pasadena. Offers adoption and foster applications; no day-out program listed.",
+  "program": "Doggie Date Program",
+  "status": "Open to public",
+  "animals": "Dogs",
+  "offers": "Afternoon outing, overnight, weekend (Fri-Mon)",
+  "url": "https://www.pasadenatx.gov/645/Doggie-Date-Program",
+  "notes": "Free, no-commitment outings with shelter dogs: apply at the shelter or online, then email to schedule; pick up 11am-2pm Monday to Friday with valid ID and a signed waiver, and return by curfew. 18+, leash at all times, no dog parks.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "foster-rescue@pasadenatx.gov",
   "email_main": "adoptions@pasadenatx.gov",
   "source_list": "shelter website",
-  "phone": "(713) 848-5340"
+  "phone": "(713) 848-5340",
+  "programs_url": "https://www.pasadenatx.gov/645/Doggie-Date-Program",
+  "events_url": "https://www.pasadenatx.gov/154/Events",
+  "contact_url": "https://www.pasadenatx.gov/151/Animal-Control-Adoptions",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2184,11 +2196,17 @@
   "animals": "Dogs",
   "offers": "Day trip, sleepover",
   "url": "https://www.mylubbock.us/216/Get-Involved",
-  "notes": "City's Get Involved page lists Doggy Day Outs as a volunteer opportunity at the LAS Adoption Center; weekly city metrics report dozens of day outs plus some sleepovers each week. No public how-to details posted; contact LAS to sign up.",
+  "notes": "Doggy Day Outs are listed among volunteer opportunities; volunteers apply and attend a monthly orientation (Thursday 5:30pm); walk-in volunteering Mon-Sat 10am-7pm, under-14s with a parent.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "phone": "(806) 775-2057",
+  "programs_url": "https://www.mylubbock.us/216/Get-Involved",
+  "events_url": "https://www.mylubbock.us/732/Events",
+  "contact_url": "https://www.mylubbock.us/185/Animal-Services",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2255,9 +2273,13 @@
   "notes": "Shelter at 2801 Sullivan St. Phone 940-552-5373.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "whs76384@gmail.com",
   "source_list": "shelter website",
-  "phone": "(940) 552-5373"
+  "phone": "(940) 552-5373",
+  "events_url": "https://www.wilbargerhumanesocietyvernontx.org/events-calendar",
+  "contact_url": "https://www.wilbargerhumanesocietyvernontx.org/email",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2267,14 +2289,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://snydertx.gov/351/Animal-Control",
+  "url": "https://www.snydertx.gov/260/Adopt-A-Pet",
   "notes": "City shelter at 3706 Brick Plant Rd. Phone 325-573-3969. Adoption details: https://snydertx.gov/260/Adopt-A-Pet",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "animalcontrol@snydertx.gov",
   "source_list": "shelter website",
   "phone": "(325) 573-3969",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.snydertx.gov/105/Animal-Services",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2305,7 +2329,11 @@
   "email_program": "",
   "email_main": "sowellam@nactx.us",
   "source_list": "shelter website",
-  "phone": "(936) 560-5011"
+  "phone": "(936) 560-5011",
+  "programs_url": "https://www.nactx.us/852/Fostering",
+  "contact_url": "https://www.nactx.us/644/Animal-Services-and-Adoption-Center",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2332,14 +2360,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://smithcounty.prod.govaccess.org/government/departments/animal-shelter",
+  "url": "https://www.smith-county.com/216/Animal-Control",
   "notes": "322 E. Ferguson St, Tyler. Visits Mon-Fri 1-5pm; mornings by appointment. Holds occasional Saturday adoption events (no dates posted).",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "shelter@smith-county.com",
   "source_list": "shelter website",
   "phone": "(903) 266-4303",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.smith-county.com/216/Animal-Control",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
