@@ -2456,7 +2456,10 @@
   "email_main": "aco@mpcity.org",
   "source_list": "shelter website",
   "phone": "(903) 575-4174",
-  "events": []
+  "events": [],
+  "contact_url": "https://mpcity.net/contact",
+  "events_url": "https://mpcity.net/animal-services",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2562,9 +2565,19 @@
     "title": "Adoption day at Willowbrook Mall (12-3pm)",
     "url": "https://specialpals.org/event/adoption-day-at-willowbrook-mall-29/",
     "place": "Willowbrook Mall Center Court, Houston"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Adoption day at Willowbrook Mall, 12-3pm",
+    "url": "https://specialpals.org/event/adoption-day-at-willowbrook-mall-29/",
+    "place": "Willowbrook Mall Center Court (next to H&M), 2000 Willowbrook Mall, Houston"
    }
   ],
-  "phone": "(281) 579-7387"
+  "phone": "(281) 579-7387",
+  "events_url": "https://specialpals.org/events/",
+  "programs_url": "https://specialpals.org/foster-an-animal/",
+  "contact_url": "https://specialpals.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2607,12 +2620,17 @@
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://www.mcaspets.org/about-3",
-  "notes": "Take a medium-to-large shelter dog out for a few hours (coffee run, park stroll, hangout). Book online via the Get Started (Waitwhile) link on the program page.",
+  "notes": "Take a medium or large shelter dog out for some fresh air (coffee run, park stroll or a cozy hangout); book a slot online through the shelter's Foster for the Day booking page linked from the Dog Day Out page.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "shelter.counter@mctx.org",
   "source_list": "shelter website",
-  "phone": "(936) 442-7738"
+  "phone": "(936) 442-7738",
+  "events_url": "https://www.mcaspets.org/events",
+  "programs_url": "https://www.mcaspets.org/about-3",
+  "contact_url": "https://www.mcaspets.org/contact",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2751,7 +2769,10 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(832) 595-3490",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.rosenbergtx.gov/839/Volunteer",
+  "contact_url": "https://www.rosenbergtx.gov/157/Rosenberg-Animal-Control-Shelter",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2830,13 +2851,17 @@
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://www.cowtx.org/2009/Doggy-Days-Out-Program",
-  "notes": "Approved community members (18+, photo ID) apply online, then staff schedule a daytime outing with one shelter dog: pickup 9-11am, return same day by 6pm Mon-Fri or 5pm Sat. Leash in public, pet-friendly places only, no dog parks. Shelter at 5203 Watauga Rd; 817-656-9614.",
+  "notes": "Approved applicants 18+ with photo ID take one staff-selected shelter dog out for a few hours (walk, car ride, pet-friendly store or home); pick up 9-11am, return the same day by 6pm Mon-Fri or 5pm Sat. Leash, bags, water, treats and adopt-me bandana provided; apply with the form on the program page.",
   "checked": "November 2026",
   "email_program": "AServices@WataugaTX.org",
   "email_main": "AServices@WataugaTX.org",
   "source_list": "shelter website",
   "phone": "(817) 656-9614",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.cowtx.org/2009/Doggy-Days-Out-Program",
+  "events_url": "https://www.cowtx.org/1692/Adoption-Promotions",
+  "contact_url": "https://www.cowtx.org/814/Animal-Services",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2868,7 +2893,9 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.nrhtx.com/475/Volunteer-at-the-Shelter",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2930,9 +2957,13 @@
   "notes": "City of Taylor shelter run by Animal Control (phone 512-352-5483). Has a foster program (application required); no day-out program. Available animals posted on Facebook.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "sandy.perio@taylortx.gov",
+  "email_main": "animalshelter@taylortx.gov",
   "source_list": "shelter website",
-  "phone": "(512) 352-5483"
+  "phone": "(512) 352-5483",
+  "contact_url": "https://www.taylortx.gov/606/Animal-Services",
+  "programs_url": "https://www.taylortx.gov/603/Adopt-a-Pet",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2964,11 +2995,16 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.cityoflockhart.gov/1233/Animal-Shelter",
-  "notes": "City of Lockhart Animal Services, 547 Old McMahan Trail. Foster program available; no day-out program.",
+  "notes": "Shelter page says it is currently closed to the public (reclaims by appointment, transports and rescue transfers continue); call before visiting.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "lockhartanimalservices@lockhart-tx.org",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "phone": "(512) 398-4401 ext. 2",
+  "programs_url": "https://www.cityoflockhart.gov/1234/Adoptable-Animals",
+  "contact_url": "https://www.cityoflockhart.gov/1233/Animal-Shelter",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -2999,7 +3035,10 @@
   "email_program": "",
   "email_main": "rsalinas@marblefallstx.gov",
   "source_list": "shelter website",
-  "phone": "(830) 693-3611"
+  "phone": "(830) 693-3611",
+  "contact_url": "https://marblefallstx.gov/295/Animal-Services",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -3010,12 +3049,15 @@
   "animals": "Dogs",
   "offers": "Short stay at home",
   "url": "https://sanantoniopetsalive.org/adopt/",
-  "notes": "Only the adoption page could be checked: adopters must be 18+, spend 30 minutes with the animal, apply and meet a counselor. Staycation was not mentioned there, and the rest of the site (foster/programs) could not be fetched, so the program is not confirmed.",
+  "notes": "Staycation was not described on SAPA's foster or adopt pages in Nov 2026 (foster page covers general fostering of up to three months); confirm with SAPA before relying on it.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(210) 332-5441"
+  "phone": "(210) 332-5441",
+  "programs_url": "https://sanantoniopetsalive.org/foster/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
