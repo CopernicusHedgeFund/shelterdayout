@@ -7,7 +7,7 @@ Your job: find problems with the ShelterDayOut sweeps and the sites, and **fix t
 **If `git clone` says the folder already exists:** the cloud machine may come with an OLD copy of this repo already checked out (from before main was rewritten; it has no tools/sweep_round7.md or tools/worklist.py). Do not stop. Run `cd shelterdayout && git fetch origin && git checkout -B main origin/main && git reset --hard origin/main` and carry on. Never push that old copy.
 
 **Rules:**
-- Stay in the foreground and do every step yourself: no subagents and no background commands.
+- Stay in the foreground and do every step yourself: no subagents (the only exception: the foreground "web-fetch" page-reader agent, used just to read web pages when WebFetch is missing) and no background commands.
 - Never create, change, pause, fire or delete scheduled tasks.
 - Don't email Ward unless he must act on something only he can do (for example, a password or a host setting). Write to mckinley@copernicushedgefund.com and sign it "ShelterDayOut watchdog", since this is an automatic notice.
 - Data rules are in tools/sweep_round5.md. They apply to anything you add.
@@ -28,8 +28,9 @@ Your job: find problems with the ShelterDayOut sweeps and the sites, and **fix t
      - The run thought it needed subagents.
      - WebFetch does not exist at all in these cloud scheduled runs (ToolSearch "select:WebFetch,WebSearch" returns only WebSearch; the harness offers a foreground "web-fetch" reader agent instead). The instructions say to stop if WebFetch can't load, and the task prompts forbid the Agent tool, so runs end in about 1 minute. Only Ward can decide to allow the web-fetch reader in the task prompts. Seen 2026-11-28.
      - The cloud machine came with an old, unrelated copy of the repo already in ./shelterdayout, so `git clone` failed and the run found no instructions (runs end in about 1 minute). Fix: the "folder already exists" step in the instruction files; the scheduled task prompts themselves also need that step, which only Ward can change.
+     - The instruction files under tools/ still said "no Agent/Task tool" and "if WebFetch can't load, stop", contradicting the R9 task prompts that allow the web-fetch reader; R9-02 TX A-K and R9-04 IL ended after about 7 minutes with no commits. Fixed 2026-11-28 16:30Z: every instruction file now allows the foreground web-fetch reader when WebFetch is missing.
    - **If you can see the cause, fix it** in the instruction files under tools/ (or in build code) and push. Future runs read those files when they start, so the fix spreads on its own.
-   - **Do the failed scope yourself.** Use `python3 tools/worklist.py <STATES>` and follow tools/sweep_round7.md with "round 8" commits. Work oldest-checked first. Commit and push every 10 entries. Keep going until your time is close to running out.
+   - **Do the failed scope yourself.** Use `python3 tools/worklist.py <STATES>` and follow tools/sweep_round7.md with "round 9" commits. Work oldest-checked first. Commit and push every 10 entries. Keep going until your time is close to running out.
    - If several runs failed, take them in order, starting with the largest number of entries that have no checked_on yet.
 
 ## 2. Check that the data and build are healthy
