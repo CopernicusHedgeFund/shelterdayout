@@ -26,6 +26,7 @@ Your job: find problems with the ShelterDayOut sweeps and the sites, and **fix t
      - The wording made the run think tools needed approval.
      - Push conflicts in dist/.
      - The run thought it needed subagents.
+     - WebFetch does not exist at all in these cloud scheduled runs (ToolSearch "select:WebFetch,WebSearch" returns only WebSearch; the harness offers a foreground "web-fetch" reader agent instead). The instructions say to stop if WebFetch can't load, and the task prompts forbid the Agent tool, so runs end in about 1 minute. Only Ward can decide to allow the web-fetch reader in the task prompts. Seen 2026-11-28.
      - The cloud machine came with an old, unrelated copy of the repo already in ./shelterdayout, so `git clone` failed and the run found no instructions (runs end in about 1 minute). Fix: the "folder already exists" step in the instruction files; the scheduled task prompts themselves also need that step, which only Ward can change.
    - **If you can see the cause, fix it** in the instruction files under tools/ (or in build code) and push. Future runs read those files when they start, so the fix spreads on its own.
    - **Do the failed scope yourself.** Use `python3 tools/worklist.py <STATES>` and follow tools/sweep_round7.md with "round 8" commits. Work oldest-checked first. Commit and push every 10 entries. Keep going until your time is close to running out.

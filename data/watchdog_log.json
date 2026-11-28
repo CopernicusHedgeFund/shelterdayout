@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "at": "2026-11-28T13:45Z",
+  "runs_checked": 1,
+  "failed": [
+   "ShelterDayOut R8-01 TX A-K (ran 82 seconds, no commits)"
+  ],
+  "causes_fixed": [
+   "instructions: recover when a stale old repo copy is pre-cloned (git clone fails)",
+   "build.py: deterministic vet city order (stops dist churn and push conflicts)",
+   "removed 9 past events dated 2026-11-27"
+  ],
+  "causes_open": [
+   "WebFetch missing in cloud runs; task prompts forbid the web-fetch reader agent; Ward emailed"
+  ],
+  "also_seen": [
+   "ShelterDayOut R8-02 TX L-Z ran 43 seconds at 13:10Z (inside 25 min, next watchdog will count it)"
+  ],
+  "entries_done_by_watchdog": 0,
+  "site_ok": null,
+  "site_note": "could not fetch live sites (no WebFetch; shell blocked). Build healthy: 742 programs + 3364 other shelters, ShelterAdoption 4106 shelters, 611 events, 9625 pages, 0 broken links"
+ }
+]
