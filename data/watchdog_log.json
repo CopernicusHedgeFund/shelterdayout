@@ -79,5 +79,14 @@
   "entries_done_by_watchdog": 2,
   "site_ok": null,
   "site_note": "Reader refused https://shelteradoption.com/ and /events/ with PROVENANCE_REQUIRED (searches only returned /find-a-vet/virginia/, which loaded and matched the build: 381 clinics). So the old-homepage issue (3,291 shelters) could not be re-checked; no email sent. shelterdayout.com: no search results. Build healthy: 784 programs + 3318 other shelters, ShelterAdoption 4102 shelters, 664 events, 9653 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events. Runs in window: R9-06 OH, R9-07 NY, R9-08 GA, R9-10 VA succeeded with commits; R9-09 FL (fired 19:00Z) committed parts 1-7 up to 19:37Z, still shows pending, not failed by the rules. R9-11 NC fired 20:20Z, committing. Watchdog did 2 TX A-K entries (APET SPCA: phone format, contact page; Carrollton Animal Services: no events or programs on its page); Georgetown, Alvin, Brownsville pages failed at the site, left unchecked. TX A-K now 171 of 195 without checked_on; IL 98 of 177."
+ },
+ {
+  "at": "2026-11-28T21:32Z",
+  "runs_checked": 6,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": null,
+  "site_note": "Runs in window: R9-07 NY, R9-08 GA, R9-09 FL, R9-10 VA, R9-11 NC (parts 1-14, to 21:14Z) and R9-12 PA (fired ~21:00Z, parts 1-4 by 21:23Z, still running) all have round 9 commits; none failed. Live check: search again returned only /find-a-vet/virginia/, which loaded and matched the build (381 clinics); reader refused / and /events/ (PROVENANCE_REQUIRED), so the old-homepage issue (3,291 shelters) still could not be re-checked; no email sent. Build healthy: 788 programs + 3313 other shelters, ShelterAdoption 4101 shelters, 673 events, 9654 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events."
  }
 ]
