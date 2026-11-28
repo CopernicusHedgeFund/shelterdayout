@@ -58,3 +58,6 @@ Append one line to data/watchdog_log.json:
 `{"at": "<UTC time>", "runs_checked": n, "failed": [...], "causes_fixed": [...], "entries_done_by_watchdog": n, "site_ok": true/false}`
 
 Commit and push. End with exact counts.
+
+## Note (2026-11-28 23:25Z): live homepage is fine
+The "old homepage (3,291 shelters / 269 events)" seen at 19:45Z came from a stale cached or search copy, not the live site. A direct fetch of https://shelteradoption.com/ at 23:25Z showed the current build: 4,101 shelters and 685 events. Don't email Ward about it. Count the site as stale only if a direct fetch of the live page shows old numbers.
