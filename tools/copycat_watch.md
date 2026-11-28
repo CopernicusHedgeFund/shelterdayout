@@ -1,5 +1,7 @@
 **First step, before anything else: load the web tools.** WebFetch and WebSearch are often deferred in cloud runs, so they may not show in your tool list at the start. Call ToolSearch with query "select:WebFetch,WebSearch" to load them, then use WebFetch to read each shelter's own pages. This is the approved way to read sites. Do not use curl or the shell for websites (the network allowlist blocks them), and do not stop because the shell is blocked. Only if ToolSearch truly cannot load WebFetch: say so in one line and stop.
 
+**If `git clone` says the folder already exists:** the cloud machine may come with an OLD copy of this repo already checked out (from before main was rewritten; it has no tools/sweep_round7.md or tools/worklist.py). Do not stop. Run `cd shelterdayout && git fetch origin && git checkout -B main origin/main && git reset --hard origin/main` and carry on. Never push that old copy.
+
 # Daily copycat watch (ShelterDayOut + ShelterAdoption)
 
 Runs once a day as a cloud scheduled task. Goal: find sites that copied our pages or data.

@@ -1308,7 +1308,7 @@ def build_vets(dist=None, page_fn=None, write_fn=None, brand=None, crumbs_fn=Non
             f'<td>{esc(r["c"])}</td><td>{esc(r["p"])}{"<br>" if r["p"] and r["w"] else ""}{f"<a href=\"{esc(r["w"])}\" rel=\"noopener nofollow\" target=\"_blank\">Website</a> &middot; " if r["w"] else ""}<a href="{esc(r["m"])}" rel="noopener nofollow" target="_blank">Map &amp; hours</a></td></tr>'
             for r in lst)
         ne = sum(r["e"] for r in lst)
-        cities = sorted({r["c"] for r in lst}, key=lambda c: -sum(1 for r in lst if r["c"] == c))[:5]
+        cities = sorted({r["c"] for r in lst}, key=lambda c: (-sum(1 for r in lst if r["c"] == c), c))[:5]
         body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/find-a-vet/">Find a vet</a> / {name}</div>
 <h1>Vets in {name}</h1>
 <p class="lede">{len(lst):,} veterinary clinics in {name}, including {ne} listed as 24/7 emergency. <a href="/find-a-vet/?state={stc}">Search by city or ZIP</a>.</p>

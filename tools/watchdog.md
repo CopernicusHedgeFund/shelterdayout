@@ -4,6 +4,8 @@ Your job: find problems with the ShelterDayOut sweeps and the sites, and **fix t
 
 **First:** call ToolSearch with query "select:WebFetch,WebSearch" to load the web tools. Then call ToolSearch with query "list_triggers" to load the tool that lists scheduled tasks (read-only use).
 
+**If `git clone` says the folder already exists:** the cloud machine may come with an OLD copy of this repo already checked out (from before main was rewritten; it has no tools/sweep_round7.md or tools/worklist.py). Do not stop. Run `cd shelterdayout && git fetch origin && git checkout -B main origin/main && git reset --hard origin/main` and carry on. Never push that old copy.
+
 **Rules:**
 - Stay in the foreground and do every step yourself: no subagents and no background commands.
 - Never create, change, pause, fire or delete scheduled tasks.
@@ -24,6 +26,7 @@ Your job: find problems with the ShelterDayOut sweeps and the sites, and **fix t
      - The wording made the run think tools needed approval.
      - Push conflicts in dist/.
      - The run thought it needed subagents.
+     - The cloud machine came with an old, unrelated copy of the repo already in ./shelterdayout, so `git clone` failed and the run found no instructions (runs end in about 1 minute). Fix: the "folder already exists" step in the instruction files; the scheduled task prompts themselves also need that step, which only Ward can change.
    - **If you can see the cause, fix it** in the instruction files under tools/ (or in build code) and push. Future runs read those files when they start, so the fix spreads on its own.
    - **Do the failed scope yourself.** Use `python3 tools/worklist.py <STATES>` and follow tools/sweep_round7.md with "round 8" commits. Work oldest-checked first. Commit and push every 10 entries. Keep going until your time is close to running out.
    - If several runs failed, take them in order, starting with the largest number of entries that have no checked_on yet.
