@@ -810,7 +810,11 @@
   "email_program": "",
   "email_main": "shelter@forsythpets.org",
   "source_list": "shelter website",
-  "phone": "(770) 887-6480"
+  "phone": "(770) 887-6480",
+  "events_url": "https://www.forsythpets.org/events/",
+  "programs_url": "https://www.forsythpets.org/volunteer/foster-an-animal/",
+  "contact_url": "https://www.forsythpets.org/volunteer/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -892,7 +896,60 @@
   "email_program": "",
   "email_main": "nchs@nchsrescue.org",
   "source_list": "shelter website",
-  "phone": "(770) 683-3156"
+  "phone": "(770) 683-3156",
+  "events_url": "https://nchsrescue.org/events/",
+  "programs_url": "https://nchsrescue.org/foster/",
+  "events": [
+   {
+    "date": "2026-12-05",
+    "title": "Cat Adoption Day (Newnan-Coweta Humane Society)",
+    "url": "https://nchsrescue.org/events/",
+    "place": "PetSmart, 1072 Bullsboro Dr, Newnan"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Dog Adoption Day (Newnan-Coweta Humane Society)",
+    "url": "https://nchsrescue.org/events/",
+    "place": "PetSmart, 1072 Bullsboro Dr, Newnan"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Cat Adoption Day (Newnan-Coweta Humane Society)",
+    "url": "https://nchsrescue.org/events/",
+    "place": "PetSmart, 1072 Bullsboro Dr, Newnan"
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Dog Adoption Day (Newnan-Coweta Humane Society)",
+    "url": "https://nchsrescue.org/events/",
+    "place": "PetSmart, 1072 Bullsboro Dr, Newnan"
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Cat Adoption Day (Newnan-Coweta Humane Society)",
+    "url": "https://nchsrescue.org/events/",
+    "place": "PetSmart, 1072 Bullsboro Dr, Newnan"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "Cat Adoption Day (Newnan-Coweta Humane Society)",
+    "url": "https://nchsrescue.org/events/",
+    "place": "PetSmart, 1072 Bullsboro Dr, Newnan"
+   },
+   {
+    "date": "2027-01-09",
+    "title": "Dog Adoption Day (Newnan-Coweta Humane Society)",
+    "url": "https://nchsrescue.org/events/",
+    "place": "PetSmart, 1072 Bullsboro Dr, Newnan"
+   },
+   {
+    "date": "2027-01-16",
+    "title": "Dog Adoption Day (Newnan-Coweta Humane Society)",
+    "url": "https://nchsrescue.org/events/",
+    "place": "PetSmart, 1072 Bullsboro Dr, Newnan"
+   }
+  ],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -919,12 +976,12 @@
   "program": "ExPAWditions and Slumber PAWties",
   "status": "Open to public",
   "animals": "Dogs",
-  "offers": "Day trips, sleepovers (2+ nights)",
+  "offers": "Day trips, sleepovers (2+ nights), Home for the Holidays foster",
   "url": "https://humanesocietyofnortheastgeorgia.org/expawditions/",
   "notes": "Pick up a dog any day after 9:30am and return it by 4pm for a hike, park walk or dog-friendly outing; adults 18+ (ages 8-17 with a guardian) need a driver's license copy and signed agreement on file, and sign up by emailing Foster@HSNEGA.org. Slumber PAWties sleepovers (minimum 2 nights, fully vaccinated adult animals) are booked through the sign-up form on the Slumber PAWties page; new fosters need a state-required home inspection.",
   "checked": "November 2026",
   "email_program": "Foster@HSNEGA.org",
-  "email_main": "",
+  "email_main": "customercare@hsnega.org",
   "source_list": "shelter website",
   "phone": "(770) 532-6617",
   "events": [
@@ -934,7 +991,11 @@
     "url": "https://humanesocietyofnortheastgeorgia.org/event/adoption-event-the-branch-social/",
     "place": "The Branch Social, 5603 Main Street, Suite D, Flowery Branch, GA"
    }
-  ]
+  ],
+  "events_url": "https://humanesocietyofnortheastgeorgia.org/events/",
+  "programs_url": "https://humanesocietyofnortheastgeorgia.org/expawditions/",
+  "contact_url": "https://humanesocietyofnortheastgeorgia.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -950,7 +1011,10 @@
   "email_program": "",
   "email_main": "wcanimalshelter@walkerga.us",
   "source_list": "shelter website",
-  "phone": "(706) 375-2100"
+  "phone": "(706) 375-2100",
+  "programs_url": "https://walkercountyga.gov/residents/animal-shelter/doggy-day-out/",
+  "events_url": "https://walkercountyga.gov/category/animal-shelter/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -967,7 +1031,10 @@
   "email_main": "smithgallhumanesociety@windstream.net",
   "phone": "(706) 865-4135",
   "source_list": "shelter website",
-  "osm": "node/2780575405"
+  "osm": "node/2780575405",
+  "events_url": "https://charlessmithgallhumanesociety.org/events/",
+  "programs_url": "https://charlessmithgallhumanesociety.org/volunteer/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -984,7 +1051,10 @@
   "email_main": "info@tschs.org",
   "phone": "(706) 282-3275",
   "source_list": "shelter website",
-  "osm": "node/3474128210"
+  "osm": "node/3474128210",
+  "events_url": "https://tschs.org/events/",
+  "contact_url": "https://tschs.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1018,7 +1088,8 @@
   "email_main": "",
   "phone": "(706) 278-2018",
   "source_list": "shelter website",
-  "osm": "node/9146512736"
+  "osm": "node/9146512736",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1035,7 +1106,8 @@
   "email_main": "",
   "phone": "(706) 635-2166",
   "source_list": "shelter website",
-  "osm": "way/426849022"
+  "osm": "way/426849022",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1052,7 +1124,11 @@
   "email_main": "adopt@athenshumanesociety.org",
   "phone": "(706) 769-9155",
   "source_list": "shelter website",
-  "osm": "way/594695055"
+  "osm": "way/594695055",
+  "events_url": "https://athenshumanesociety.org/events/",
+  "programs_url": "https://athenshumanesociety.org/get-involved/volunteer/",
+  "contact_url": "https://athenshumanesociety.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1062,14 +1138,17 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.pickenscountyga.gov/397/Animal-Shelter",
+  "url": "https://www.pickenscountyga.gov/animalshelter",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "phone": "(706) 253-8983",
   "source_list": "shelter website",
-  "osm": "way/1013191746"
+  "osm": "way/1013191746",
+  "programs_url": "https://www.pickenscountyga.gov/399/Volunteer",
+  "events_url": "https://www.pickenscountyga.gov/Calendar.aspx",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1086,7 +1165,10 @@
   "email_main": "elbertonanimalshelter@elberton.net",
   "phone": "(706) 988-6227",
   "source_list": "shelter website",
-  "osm": "way/1303590576"
+  "osm": "way/1303590576",
+  "contact_url": "https://www.cityofelberton.net/contact-us.php",
+  "events_url": "https://www.cityofelberton.net/explore-events.php",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1103,7 +1185,9 @@
   "email_main": "hcanimalcontrol@heardcountyga.com",
   "phone": "(706) 675-3570",
   "source_list": "shelter website",
-  "osm": "way/420416982"
+  "osm": "way/420416982",
+  "contact_url": "https://www.heardcountyga.com/contactus.html",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1119,7 +1203,10 @@
   "email_program": "animalservicesfoster@accgov.com",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(706) 613-3540"
+  "phone": "(706) 613-3540",
+  "programs_url": "https://www.accgov.com/11115/Short-Term-Fostering-Opportunities",
+  "contact_url": "https://www.accgov.com/directory.aspx?did=68",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1129,12 +1216,14 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.trentonga.gov/Animal-Control",
-  "notes": "",
+  "url": "https://www.trentonga.gov/animal-control",
+  "notes": "The city page says the Trenton-Dade Animal Center is being developed and is not currently open to the public; adoptable animals and events are posted on its Facebook page.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "programs_url": "https://new.shelterluv.com/form/volunteer/TDAC/75103-volunteer",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1150,7 +1239,9 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(706) 935-2454"
+  "phone": "(706) 935-2454",
+  "events_url": "https://www.catoosacountyga.gov/departments/advanced-components/list-detail-pages/news-list/-arch-1/-npage-2",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1166,7 +1257,9 @@
   "email_program": "",
   "email_main": "rescuesiteapps@gmail.com",
   "source_list": "shelter website",
-  "phone": "(762) 201-4938"
+  "phone": "(762) 201-4938",
+  "programs_url": "https://hsnwga.org/volunteer/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1182,7 +1275,8 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(706) 695-8003"
+  "phone": "(706) 695-8003",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -1198,7 +1292,9 @@
   "email_program": "",
   "email_main": "animalcontrol@fannincountyga.org",
   "source_list": "shelter website",
-  "phone": "(706) 632-3845"
+  "phone": "(706) 632-3845",
+  "contact_url": "https://fannincountyga.com/animal-control/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
