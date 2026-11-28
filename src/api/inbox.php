@@ -1,4 +1,5 @@
 <?php
+@ini_set('display_errors', '0');
 // Inbox relay for the GitHub workflow inbox.yml (proves itself with a GitHub identity token; no stored secret).
 // op=pull -> {"n": open items, "queue": <open items encrypted to the inbox task's key>, "pubkey": <this server's public key>}
 // op=send -> r = replies encrypted to this server's key; sends them from hello@ and returns counts only.

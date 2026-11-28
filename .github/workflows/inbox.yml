@@ -45,7 +45,7 @@ jobs:
           done
           T=$(tok); echo "::add-mask::$T"
           code=$(curl -sS -m 90 -A "ShelterDayOut-inbox-relay" --data-urlencode "t=$T" --data-urlencode "op=pull" https://shelterdayout.com/api/inbox.php -o /tmp/pull.json -w "%{http_code}")
-          echo "pull: HTTP $code"
+          echo "pull: HTTP $code"; head -c 400 /tmp/pull.json | tr -d '\n' | sed 's/"queue":"[^"]*"/"queue":"..."/'; echo
           if [ "$code" = "200" ]; then
             python3 - <<'PY'
           import json

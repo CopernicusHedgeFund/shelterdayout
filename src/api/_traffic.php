@@ -43,7 +43,7 @@ function sdo_impact_summary(): array {
     $days = [];
     $f = @fopen("$priv/submissions.csv", 'r');
     if ($f) {
-        while (($r = fgetcsv($f)) !== false) {
+        while (($r = fgetcsv($f, null, ",", "\"", "\\")) !== false) {
             if (count($r) < 2) continue;
             try { $d = (new DateTime(str_replace(' UTC', '', $r[0]), new DateTimeZone('UTC')))->setTimezone($tz)->format('Y-m-d'); } catch (Throwable $e) { continue; }
             $kind = $r[1]; $ok = !in_array('FAILED', $r, true);

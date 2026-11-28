@@ -1,4 +1,5 @@
 <?php
+@ini_set('display_errors', '0');
 // Read-only traffic summary for both sites, for Claude's cloud tasks (works with Ward's laptop off).
 // Only the shelterdayout repo's traffic.yml workflow can read it: it proves itself with a GitHub identity token. Aggregates only.
 require __DIR__ . '/_lib.php';
