@@ -268,7 +268,11 @@
   "email_main": "animaladoption@gardner-ma.gov",
   "phone": "(978) 630-4950",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/213311296"
+  "osm": "way/213311296",
+  "programs_url": "https://www.gardner-ma.gov/822/Volunteer",
+  "contact_url": "https://www.gardner-ma.gov/824/Contact-Us",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -307,7 +311,12 @@
   "email_main": "info@scituateanimalshelter.org",
   "phone": "(781) 544-4533",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/213971819"
+  "osm": "way/213971819",
+  "events_url": "https://www.scituateanimalshelter.org/events",
+  "programs_url": "https://www.scituateanimalshelter.org/volunteer",
+  "contact_url": "https://www.scituateanimalshelter.org/contact-us",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -324,7 +333,12 @@
   "email_main": "pbs@catsontheweb.org",
   "phone": "(978) 582-6116",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/214369501"
+  "osm": "way/214369501",
+  "events_url": "https://catsontheweb.org/events/",
+  "programs_url": "https://catsontheweb.org/application-volunteer/",
+  "contact_url": "https://catsontheweb.org/contact-us/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -341,7 +355,9 @@
   "email_main": "aco@plymouth-ma.gov",
   "phone": "(508) 888-1186",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/215719603"
+  "osm": "way/215719603",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -359,7 +375,11 @@
   "phone": "(413) 781-1484",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/216108802",
-  "events": []
+  "events": [],
+  "events_url": "https://www.tjoconnoradoptioncenter.com/events",
+  "programs_url": "https://www.tjoconnoradoptioncenter.com/get-involved/volunteer-roles",
+  "contact_url": "https://www.tjoconnoradoptioncenter.com/who-we-are/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -384,8 +404,19 @@
     "title": "50% off adoption fees",
     "url": "https://www.dakinhumane.org/",
     "place": "Dakin Springfield Adoption Center, 171 Union St, Springfield"
+   },
+   {
+    "date": "2026-11-28",
+    "end": "2026-11-30",
+    "title": "50% Off Adoption Fees",
+    "url": "https://www.dakinhumane.org/adopt-a-pet",
+    "place": "Dakin Humane Society, 171 Union St., Springfield"
    }
-  ]
+  ],
+  "events_url": "https://www.dakinhumane.org/events",
+  "programs_url": "https://www.dakinhumane.org/foster-a-dakin-animal",
+  "contact_url": "https://www.dakinhumane.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -402,7 +433,12 @@
   "email_main": "staff@sterlingshelter.org",
   "phone": "(978) 422-8585",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/216175186"
+  "osm": "way/216175186",
+  "events_url": "https://sterlingshelter.org/animal/events/",
+  "programs_url": "https://sterlingshelter.org/how-you-can-help/",
+  "contact_url": "https://sterlingshelter.org/animal-shelter/contact-us/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -419,7 +455,12 @@
   "email_main": "",
   "phone": "(978) 939-8464",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1317496089"
+  "osm": "way/1317496089",
+  "events_url": "https://www.ahimsahaven.org/upcoming-events.html",
+  "programs_url": "https://www.ahimsahaven.org/volunteering.html",
+  "contact_url": "https://www.ahimsahaven.org/contactsvisiting.html",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -436,7 +477,11 @@
   "email_main": "info@quincyanimalshelter.org",
   "phone": "(617) 376-1349",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1527674617"
+  "osm": "way/1527674617",
+  "events_url": "https://www.quincyanimalshelter.org/news-events/",
+  "programs_url": "https://www.quincyanimalshelter.org/get-involved/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -532,7 +577,11 @@
   "email_program": "events@lowellhumanesociety.org",
   "email_main": "info@lowellhumanesociety.org",
   "source_list": "shelter website",
-  "phone": "(978) 452-7781"
+  "phone": "(978) 452-7781",
+  "events_url": "https://www.lowellhumanesociety.org/news-and-events/",
+  "programs_url": "https://www.lowellhumanesociety.org/get-involved/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -548,7 +597,10 @@
   "email_program": "",
   "email_main": "info@buddydoghs.org",
   "source_list": "shelter website",
-  "phone": "(978) 443-6990"
+  "phone": "(978) 443-6990",
+  "programs_url": "https://www.buddydoghs.org/volunteer",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -564,7 +616,12 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(508) 435-6938"
+  "phone": "(508) 435-6938",
+  "events_url": "https://baypathhumane.org/events/",
+  "programs_url": "https://baypathhumane.org/get-involved/volunteer/",
+  "contact_url": "https://baypathhumane.org/about-us/contact-us/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -595,7 +652,11 @@
     "place": "Happy Tails Shoppe, 186 Main St., Gloucester, MA"
    }
   ],
-  "phone": "(978) 283-6055"
+  "phone": "(978) 283-6055",
+  "events_url": "https://www.capeannanimalaid.org/events",
+  "programs_url": "https://www.capeannanimalaid.org/volunteer",
+  "contact_url": "https://www.capeannanimalaid.org/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
@@ -611,7 +672,10 @@
   "email_program": "",
   "email_main": "animalshelter@boston.gov",
   "source_list": "shelter website",
-  "phone": "(617) 635-1800"
+  "phone": "(617) 635-1800",
+  "programs_url": "https://www.boston.gov/departments/animal-care-and-control/volunteer-city-boston-animal-care-and-control-facility",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MA",
