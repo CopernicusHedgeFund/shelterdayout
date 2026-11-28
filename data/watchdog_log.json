@@ -34,5 +34,19 @@
   "entries_done_by_watchdog": 5,
   "site_ok": null,
   "site_note": "live pages not verifiable: reader refused shelterdayout.com and shelteradoption.com (PROVENANCE_REQUIRED, not in search results). Build healthy: 750 programs + 3355 other shelters, ShelterAdoption 4105 shelters, 0 broken links, 0 duplicates, 0 past events. R9-01 CA ok; R9-03 TX L-Z (fired 16:20Z) is committing. IL (177 entries) and the rest of TX A-K still to do."
+ },
+ {
+  "at": "2026-11-28T17:50Z",
+  "runs_checked": 4,
+  "failed": [
+   "R9-02 TX A-K (14:41-14:48Z, no commits; already logged 16:37Z)",
+   "R9-04 IL (16:00-16:07Z, no commits; already logged 16:37Z)"
+  ],
+  "causes_fixed": [
+   "sweep instructions now say to WebSearch with allowed_domains set to the shelter's own domain so the reader can open its pages"
+  ],
+  "entries_done_by_watchdog": 8,
+  "site_ok": null,
+  "site_note": "live pages not verifiable: shelterdayout.com and shelteradoption.com never appear in search results, so the reader can't open them. Build healthy: 755 programs + 3348 other shelters, ShelterAdoption 4103 shelters, 635 events, 9629 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 duplicate entries, 0 past events. R9-03 TX L-Z ok (16:20-17:01Z); R9-05 MI (fired 17:00Z) committing. IL: 8 of 177 checked (Noah's Ark and Humane Society of Central Illinois pages failed, left unchecked); TX A-K remainder still to do."
  }
 ]
