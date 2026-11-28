@@ -3025,11 +3025,11 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "http://www.heartofthecatskills.org",
+  "url": "https://www.heartofthecatskills.org/",
   "notes": "Shelter at 46610 State Hwy 10, Delhi. No day-out program found (own site could not be read this run).",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@heartofthecatskills.org",
   "source_list": "shelter website",
   "source": "https://adoptapet.com/shelter/75720-heart-of-the-catskills-humane-society-delhi-new-york; https://apps.agriculture.ny.gov/MunicipalShelterReports/MunicipalShelter/Reports/6569",
   "events": [
@@ -3040,7 +3040,11 @@
     "url": "https://www.heartofthecatskills.org/events",
     "place": "Heart of the Catskills Humane Society, Delhi, and PetSmart Adoption Center, 501 Frank Sottile Blvd, Kingston"
    }
-  ]
+  ],
+  "phone": "(607) 746-3080",
+  "events_url": "https://www.heartofthecatskills.org/events",
+  "contact_url": "https://www.heartofthecatskills.org/locations",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -3073,7 +3077,11 @@
   "email_main": "info@tenlivesclub.com",
   "source_list": "shelter website",
   "phone": "(716) 646-5577",
-  "events": []
+  "events": [],
+  "events_url": "https://www.tenlivesclub.com/events",
+  "programs_url": "https://www.tenlivesclub.com/volunteer",
+  "contact_url": "https://www.tenlivesclub.com/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -3090,7 +3098,11 @@
   "email_main": "hello@tabbytown.org",
   "source_list": "shelter website",
   "phone": "(716) 822-4910",
-  "events": []
+  "events": [],
+  "events_url": "https://www.tabbytown.org/events.html",
+  "programs_url": "https://www.tabbytown.org/volunteering.html",
+  "contact_url": "https://www.tabbytown.org/about.html",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -3107,7 +3119,9 @@
   "email_main": "jbecker@clarence.ny.us",
   "source_list": "shelter website",
   "events": [],
-  "phone": "(716) 407-8912"
+  "phone": "(716) 407-8912",
+  "contact_url": "https://www4.erie.gov/clarence/animal-control",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -3125,7 +3139,9 @@
   "source_list": "shelter website",
   "source": "https://www.petfinder.com/member/us/ny/lancaster/town-of-lancaster-dog-control-department-ny1616",
   "phone": "(716) 220-5620",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.lancasterny.gov/departments/dog-control.html",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -3142,7 +3158,9 @@
   "email_main": "dogcontrol@cpdny.org",
   "source_list": "shelter website",
   "events": [],
-  "phone": "(716) 686-3525"
+  "phone": "(716) 686-3525",
+  "contact_url": "https://tocny.org/departments/animal-control/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -3160,7 +3178,9 @@
   "source_list": "shelter website",
   "source": "https://www.adoptapet.com/shelter/221007",
   "events": [],
-  "phone": "(716) 827-6412"
+  "phone": "(716) 827-6412",
+  "contact_url": "https://lackawannany.gov/government/animal-control/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -3200,18 +3220,22 @@
   "state": "NY",
   "city": "Niagara Falls",
   "org": "Niagara SPCA (Niagara County SPCA)",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.niagaraspca.org/",
-  "notes": "Open-admission shelter at 2100 Lockport Rd, Niagara Falls (716-731-4368); also the contracted pound for Lockport, Niagara Falls, Wheatfield, Pendleton and other towns. A 2024 WKBW story described a 'Doggie Field Trip' program, but the SPCA's own site does not mention it now, so ask the front desk.",
+  "program": "Purr Pals",
+  "status": "Volunteers only",
+  "animals": "Cats",
+  "offers": "Cat socializing",
+  "url": "https://www.niagaraspca.org/about-1-2",
+  "notes": "Trained Niagara SPCA volunteers (about two hours a week) spend time with the cats in the cat room as Purr Pals; dog walking and kennel enrichment roles are also open to volunteers.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "frontdesk@niagaraspca.org",
   "source_list": "shelter website",
   "phone": "(716) 731-4368",
-  "events": []
+  "events": [],
+  "events_url": "https://www.niagaraspca.org/",
+  "programs_url": "https://www.niagaraspca.org/about-1-2",
+  "contact_url": "https://www.niagaraspca.org/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -3229,7 +3253,9 @@
   "source_list": "shelter website",
   "source": "https://www.petfinder.com/member/us/ny/north-tonawanda/precious-paws-rescue-ny965/",
   "phone": "(716) 512-5521",
-  "events": []
+  "events": [],
+  "contact_url": "https://pprwny.org/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -3263,7 +3289,10 @@
   "email_main": "adoptions@caninerescue.org",
   "source_list": "shelter website",
   "events": [],
-  "phone": "(716) 326-7297"
+  "phone": "(716) 326-7297",
+  "events_url": "https://www.caninerescue.org/upcoming-events/",
+  "programs_url": "https://www.caninerescue.org/get-involved/slumber-party/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
