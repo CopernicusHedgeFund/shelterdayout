@@ -600,13 +600,18 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "http://www.pricelesspetrescue.org",
+  "url": "https://pricelesspetrescue.org/costa-mesa/",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@pricelesspetrescue.org",
   "source_list": "shelter website",
-  "phone": "(909) 203-3695"
+  "phone": "(909) 203-3695",
+  "events": [],
+  "events_url": "https://pricelesspetrescue.org/event-directory/",
+  "contact_url": "https://pricelesspetrescue.org/contact-us/",
+  "programs_url": "https://pricelesspetrescue.org/get-involved/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -848,13 +853,16 @@
   "program": "Doggy Day Out",
   "status": "Volunteers only",
   "animals": "Dogs",
-  "offers": "Day trip, sleepover",
+  "offers": "Field trips, sleepovers",
   "url": "https://elkgrovecity.org/animal-services/volunteering-and-foster-care",
-  "notes": "Field trips and sleepovers for shelter dogs run through the city's foster program. Apply as a foster, then attend online or in-person training.",
+  "notes": "Doggy Day Out (field trips and sleepovers for shelter dogs) is part of the Elk Grove Animal Services foster program; apply to join the foster network first.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "programs_url": "https://elkgrovecity.org/animal-services/volunteering-and-foster-care",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -1032,7 +1040,9 @@
   "email_main": "coldnosesrescuesb@gmail.com",
   "source_list": "shelter website",
   "phone": "(805) 964-2446",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.coldnosesrescue.org/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -1402,12 +1412,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://ci.lathrop.ca.us/node/74",
+  "url": "https://www.ci.lathrop.ca.us/node/74",
   "notes": "City animal center run with Lathrop Police (209-647-6400). Adoptable animals are listed on Adopt-a-Pet. The city page gives no hours or address, and no day-out program is listed.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "phone": "(209) 647-6480",
+  "contact_url": "https://www.ci.lathrop.ca.us/node/74",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -1678,7 +1692,11 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(760) 935-4734"
+  "phone": "(760) 935-4734",
+  "events": [],
+  "contact_url": "https://monocounty.ca.gov/animal/page/contact-us",
+  "programs_url": "https://www.monocounty.ca.gov/animal/page/volunteer-opportunities",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -1694,7 +1712,12 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(209) 456-8270"
+  "phone": "(209) 456-8270",
+  "events": [],
+  "contact_url": "https://www.manteca.gov/formcenter/Contact-Us-5/Contact-Animal-Services-115",
+  "programs_url": "https://www.manteca.gov/347/Animal-Services",
+  "events_url": "https://www.manteca.gov/343/EVENTS",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -1726,7 +1749,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "programs_url": "https://www.countyofmerced.com/173/Volunteer-Information",
+  "contact_url": "https://www.countyofmerced.com/148/Animal-Services",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -1760,7 +1787,11 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(310) 738-0842"
+  "phone": "(310) 738-0842",
+  "events": [],
+  "programs_url": "https://pawsforlifek9.org/foster-a-pet/",
+  "contact_url": "https://pawsforlifek9.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -1784,18 +1815,22 @@
     "url": "https://www.missionviejo.gov/departments/animal-services"
    }
   ],
-  "phone": ""
+  "phone": "(949) 470-3045",
+  "events_url": "https://www.missionviejo.gov/departments/animal-services",
+  "programs_url": "https://www.missionviejo.gov/departments/animal-services/volunteer-opportunities/foster-program-description-and-duties",
+  "contact_url": "https://www.missionviejo.gov/departments/animal-services/about/contact-animal-services",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
   "city": "Modesto",
   "org": "Stanislaus Animal Services Agency",
   "program": "Doggy Day Out",
-  "status": "Needs check",
+  "status": "Open to public",
   "animals": "Dogs",
-  "offers": "Day trip",
-  "url": "https://www.stanislausanimalservices.com/",
-  "notes": "The shelter's homepage links a Doggy Day Out program, but the program PDF has no readable text, so rules and eligibility still need checking. Shelter at 3647 Cornucopia Way, phone (209) 558-PETS.",
+  "offers": "Day trips",
+  "url": "https://www.stanislausanimalservices.com/pdf/doggieday.pdf",
+  "notes": "The shelter's site lists a Doggy Day Out Program: a member of the public takes a shelter dog out for the day and returns it by 4:00 p.m.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
@@ -1808,7 +1843,10 @@
     "url": "https://www.stanislausanimalservices.com/pdf/november-promotion-2026.pdf"
    }
   ],
-  "phone": "(209) 558-7369"
+  "phone": "(209) 558-7369",
+  "programs_url": "https://www.stanislausanimalservices.com/emergency.shtm",
+  "contact_url": "https://www.stanislausanimalservices.com/pdf/contactus.pdf",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4857,7 +4895,11 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(760) 932-7407"
+  "phone": "(760) 932-7407",
+  "events": [],
+  "contact_url": "https://monocounty.ca.gov/animal/page/contact-us",
+  "programs_url": "https://www.monocounty.ca.gov/animal/page/volunteer-opportunities",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -5380,18 +5422,29 @@
   "state": "CA",
   "city": "Chino Hills",
   "org": "Priceless Pet Rescue - The Orphanage (Chino Hills)",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://pricelesspetrescue.org/locations/",
-  "notes": "2587 Chino Hills Pkwy, Unit C. Open Tue-Fri 12-6pm, Sat-Sun 12-5pm. Same organization as the Costa Mesa location already listed. The site does not say which animals are kept at each location.",
+  "program": "Sunday Hikes",
+  "status": "Open to public",
+  "animals": "Dogs",
+  "offers": "Hiking with an adoptable dog",
+  "url": "https://pricelesspetrescue.org/chino-hills/",
+  "notes": "Every Sunday at 8:00 a.m., meet out front of the Chino Hills adoption center to take an adoptable dog on a local hike; no sign-up needed, dogs subject to availability.",
   "checked": "November 2026",
   "phone": "(909) 203-3695",
-  "email_program": "",
+  "email_program": "info@pricelesspetrescue.org",
   "email_main": "info@pricelesspetrescue.org",
   "source_list": "shelter website",
-  "events": []
+  "events": [
+   {
+    "date": "2026-12-19",
+    "title": "Holiday Canines & Candy Canes with Santa",
+    "url": "https://pricelesspetrescue.org/event-directory/",
+    "place": "Priceless Pet Rescue, Chino Hills"
+   }
+  ],
+  "events_url": "https://pricelesspetrescue.org/event-directory/",
+  "contact_url": "https://pricelesspetrescue.org/contact-us/",
+  "programs_url": "https://pricelesspetrescue.org/chino-hills/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -5401,14 +5454,25 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://pricelesspetrescue.org/locations/",
+  "url": "https://pricelesspetrescue.org/city-of-industry/",
   "notes": "15710 Rausch Rd. Open Tue-Fri 12-6pm, Sat-Sun 12-5pm. Same organization as the Costa Mesa location already listed. The site does not say which animals are kept at each location.",
   "checked": "November 2026",
   "phone": "(909) 203-3695",
   "email_program": "",
   "email_main": "info@pricelesspetrescue.org",
   "source_list": "shelter website",
-  "events": []
+  "events": [
+   {
+    "date": "2026-12-12",
+    "title": "Holiday Canines & Candy Canes with Santa",
+    "url": "https://pricelesspetrescue.org/event-directory/",
+    "place": "Priceless Pet Rescue, City of Industry"
+   }
+  ],
+  "events_url": "https://pricelesspetrescue.org/event-directory/",
+  "contact_url": "https://pricelesspetrescue.org/contact-us/",
+  "programs_url": "https://pricelesspetrescue.org/get-involved/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
