@@ -1123,7 +1123,19 @@
   "email_program": "",
   "email_main": "",
   "source_list": "PA Dept. of Agriculture shelter list",
-  "phone": "(717) 697-3377"
+  "phone": "(717) 697-3377",
+  "events_url": "https://helenkrause.org/events/list/",
+  "programs_url": "https://helenkrause.org/support/volunteer/",
+  "contact_url": "https://helenkrause.org/contact/",
+  "events": [
+   {
+    "date": "2026-12-13",
+    "title": "28th Annual HOKAFI Holiday Open House",
+    "url": "https://helenkrause.org/event/hokafi-holiday-open-house/",
+    "place": "813 S. Baltimore Street, Dillsburg"
+   }
+  ],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -1139,7 +1151,11 @@
   "email_program": "",
   "email_main": "2ndChance4LifeRescue@gmail.com",
   "source_list": "PA Dept. of Agriculture shelter list",
-  "phone": "(717) 208-4446"
+  "phone": "(717) 208-4446",
+  "events_url": "https://2ndchance4liferescue.org/events/",
+  "programs_url": "https://2ndchance4liferescue.org/volunteer/",
+  "contact_url": "https://2ndchance4liferescue.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -1155,7 +1171,11 @@
   "email_program": "",
   "email_main": "frontdesk@humanesocietyhbg.org",
   "source_list": "shelter website",
-  "phone": "(717) 564-3320"
+  "phone": "(717) 564-3320",
+  "events_url": "https://humanesocietyhbg.org/outreach/events-calendar/",
+  "programs_url": "https://humanesocietyhbg.org/get-involved/shelter-skip-day/",
+  "contact_url": "https://humanesocietyhbg.org/about-us/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -1164,14 +1184,18 @@
   "program": "Shelter Dog Field Trips",
   "status": "Needs check",
   "animals": "Dogs",
-  "offers": "",
+  "offers": "Day trip",
   "url": "https://lebanonhumane.org/shelter-dog-field-trips/",
-  "notes": "The shelter's website has a Shelter Dog Field Trips page for taking a shelter dog on an outing; see the page for current rules and sign-up.",
+  "notes": "Shelter Dog Field Trips page explains why outings help shelter dogs and asks people to email info@lebanonhumane.org to get involved; no rules, ages or times are posted yet (an April 2026 newsletter called it coming soon). Homepage also promotes holiday Santa Sleepovers for shelter dogs. Shelter open 11am-4pm daily except Monday; (717) 628-1369.",
   "checked": "November 2026",
-  "email_program": "",
-  "email_main": "",
+  "email_program": "info@lebanonhumane.org",
+  "email_main": "info@lebanonhumane.org",
   "source_list": "PA Dept. of Agriculture shelter list",
-  "phone": "(717) 628-1369"
+  "phone": "(717) 628-1369",
+  "events_url": "https://lebanonhumane.org/events/",
+  "programs_url": "https://lebanonhumane.org/shelter-dog-field-trips/",
+  "contact_url": "https://lebanonhumane.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -1187,7 +1211,10 @@
   "email_program": "",
   "email_main": "4pawssakepa@gmail.com",
   "source_list": "PA Dept. of Agriculture shelter list",
-  "phone": "(570) 238-0364"
+  "phone": "(570) 238-0364",
+  "events_url": "https://www.4pawssakepa.com/info/calendar",
+  "programs_url": "https://www.4pawssakepa.com/info/adoption",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -1204,7 +1231,9 @@
   "email_main": "haventohome@gmail.com",
   "source_list": "PA Dept. of Agriculture shelter list",
   "phone": "(570) 884-5067",
-  "events": []
+  "events_url": "https://www.haventohome.org/info/calendar",
+  "programs_url": "https://www.haventohome.org/info/adoption",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -1226,17 +1255,47 @@
   "state": "PA",
   "city": "Danville",
   "org": "Pennsylvania SPCA Central PA Center",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.pspca.org/danville",
-  "notes": "Danville Center at 1467 Bloom Rd, Danville; shelter and adoptions open daily 12-6 pm with no appointment needed (per pspca.org).",
+  "program": "Couch Potato Program",
+  "status": "Open to public",
+  "animals": "Dogs",
+  "offers": "Short-term foster (a few days)",
+  "url": "https://pspca.org/foster/",
+  "notes": "PSPCA's Couch Potato Program is a short-term foster: apply online (free; supplies and vet care provided), then take a shelter dog home for just a few days. Danville Center, 1467 Bloom Rd, open daily 12-6 pm; foster questions foster@pspca.org.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "foster@pspca.org",
   "email_main": "danville@pspca.org",
   "source_list": "PA Dept. of Agriculture shelter list",
-  "phone": "(570) 275-0340"
+  "phone": "(570) 275-0340",
+  "events_url": "https://pspca.org/events/",
+  "programs_url": "https://pspca.org/foster/",
+  "contact_url": "https://pspca.org/contact/",
+  "events": [
+   {
+    "date": "2026-12-19",
+    "title": "Adoption event at PetSmart Selinsgrove (monthly, third Saturday, 2-4 pm)",
+    "url": "https://pspca.org/events/pspca-adoption-event-at-petsmart-selinsgrove/",
+    "place": "PetSmart, Selinsgrove"
+   },
+   {
+    "date": "2027-01-16",
+    "title": "Adoption event at PetSmart Selinsgrove (monthly, third Saturday, 2-4 pm)",
+    "url": "https://pspca.org/events/pspca-adoption-event-at-petsmart-selinsgrove/",
+    "place": "PetSmart, Selinsgrove"
+   },
+   {
+    "date": "2027-02-20",
+    "title": "Adoption event at PetSmart Selinsgrove (monthly, third Saturday, 2-4 pm)",
+    "url": "https://pspca.org/events/pspca-adoption-event-at-petsmart-selinsgrove/",
+    "place": "PetSmart, Selinsgrove"
+   },
+   {
+    "date": "2027-03-20",
+    "title": "Adoption event at PetSmart Selinsgrove (monthly, third Saturday, 2-4 pm)",
+    "url": "https://pspca.org/events/pspca-adoption-event-at-petsmart-selinsgrove/",
+    "place": "PetSmart, Selinsgrove"
+   }
+  ],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -1252,7 +1311,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "PA Dept. of Agriculture shelter list",
-  "phone": "(866) 601-7722"
+  "phone": "(570) 784-3669",
+  "events_url": "https://nokillarc.org/events",
+  "contact_url": "https://nokillarc.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -1288,7 +1350,11 @@
     "url": "https://bvspca.org/news-events-resources/get-ready-for-the-mega-adoption-event",
     "place": "All BVSPCA locations and partner shelters"
    }
-  ]
+  ],
+  "events_url": "https://bvspca.org/news-events-resources/get-ready-for-the-mega-adoption-event",
+  "programs_url": "https://bvspca.org/shelter-skip-day",
+  "contact_url": "https://bvspca.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -1329,23 +1395,31 @@
     "url": "https://acctphilly.org/event/andorra-petco-same-day-adoption-event-4/",
     "place": "Andorra Petco, 8500 Henry Ave, Philadelphia"
    }
-  ]
+  ],
+  "events_url": "https://acctphilly.org/events/list/",
+  "programs_url": "https://acctphilly.org/philly-pupventures/",
+  "contact_url": "https://acctphilly.org/about/hours-and-directions/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
   "city": "Birdsboro",
   "org": "Animal Rescue League of Berks County",
-  "program": "Dog's Day Out",
+  "program": "Dog's Day Out & Reset Retreats",
   "status": "Open to public",
   "animals": "Dogs",
-  "offers": "Day trip",
+  "offers": "Day trips, 2-7 day short-stay fosters",
   "url": "https://berksarl.org/dogs-day-out/",
-  "notes": "Visit during adoption hours (Mon & Wed-Fri 10-6, Sat-Sun 9-5; closed Tue); staff match you with a dog. Valid ID and contact info required to sign a waiver. Call (610) 373-8830 ahead to confirm a dog is available.",
+  "notes": "Dog's Day Out: visit during adoption hours (Mon & Wed-Fri 10-6, Sat-Sun 9-5; closed Tue), bring valid ID and contact info to sign a waiver, and staff match you with a dog for a pup cup, trail walk or couch time; call (610) 373-8830 ahead to confirm a match. Reset Retreats: drop-in short-stay foster, no sign-up needed; pick up a dog Thursdays 3-5 pm at 58 Kennel Rd and keep it 2-7 days, supplies provided.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "info@berksarl.org",
   "email_main": "info@berksarl.org",
   "source_list": "shelter website",
-  "phone": "(610) 373-8830"
+  "phone": "(610) 373-8830",
+  "events_url": "https://berksarl.org/events/",
+  "programs_url": "https://berksarl.org/reset-retreats/",
+  "contact_url": "https://berksarl.org/contact_us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
