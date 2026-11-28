@@ -1823,7 +1823,8 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(513) 388-9998",
   "osm": "way/1313345508",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -1834,14 +1835,16 @@
   "animals": "Dogs",
   "offers": "Day trip; short-term foster (2 weeks or less)",
   "url": "https://cincinnatianimalcare.org/foster-daytrips/",
-  "notes": "Take a shelter dog home, to a park or a drive-through for a pup cup. Book via Calendly or email with 24 hours' notice; pick up ideally 10am-12pm, return before close. Sign up through the volunteer portal. Campus at 4210 Dane Ave, Cincinnati 45223.",
+  "notes": "Take a shelter dog out for a few hours: a Lazy Day at home, a Play Day (hike, run) or a Parade Day in dog-friendly public places. Book via Calendly with 24 hours' notice; pick up ideally 10am-12pm, return before close; backpack and vest provided. Campus at 4210 Dane Ave, Cincinnati 45223.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(513) 541-7387",
   "osm": "node/14206536696",
-  "events": []
+  "events": [],
+  "programs_url": "https://cincinnatianimalcare.org/foster-daytrips/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -1859,25 +1862,30 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(513) 541-7387",
   "osm": "node/14206536697",
-  "events": []
+  "events": [],
+  "programs_url": "https://cincinnatianimalcare.org/foster-daytrips/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
   "city": "Batavia",
   "org": "League for Animal Welfare",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Field Trips With Furballs; First Sunday Hikes",
+  "status": "Volunteers only",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.lfaw.org/",
-  "notes": "No-kill shelter at 4193 Taylor Rd, Batavia 45103. Monthly 'First Sunday Shelter Hike' community event (Clear Creek Park) listed on events page; not confirmed as a dog-borrowing program.",
+  "offers": "Day trip; group hikes; reading visits",
+  "url": "https://www.lfaw.org/get-involved/volunteer/ways-to-volunteer/",
+  "notes": "Trained dog volunteers (18+) can take a shelter dog off-site during open hours (park walk, hike, treat run; Thursdays 11am-3pm set aside for field trips), and First Sunday Hikes bring dogs to volunteers around the city. The Purrfect Tails Reading Program is reserved by calling the shelter. 4193 Taylor Road, Batavia.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@LFAW.org",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(513) 735-2299",
   "osm": "way/1285742660",
-  "events": []
+  "events": [],
+  "events_url": "https://www.lfaw.org/events/",
+  "programs_url": "https://www.lfaw.org/get-involved/volunteer/ways-to-volunteer/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -1907,11 +1915,13 @@
   "email_program": "",
   "email_main": "animalshelter@lakewoodoh.gov",
   "phone": "(216) 529-5020",
-  "url": "https://www.lakewoodoh.gov/accordions/animal-control/",
+  "url": "https://lakewoodoh.gov/animal-control/",
   "source_list": "shelter website",
   "city": "Lakewood",
   "org": "Lakewood Animal Shelter",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.lakewoodoh.gov/accordions/lakewood-animal-shelter-volunteers/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -1928,7 +1938,9 @@
   "source_list": "shelter website",
   "city": "North Royalton",
   "org": "North Royalton Animal Control",
-  "events": []
+  "events": [],
+  "contact_url": "https://northroyalton.gov/departments/animal_control/index.php",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -1945,7 +1957,19 @@
   "source_list": "shelter website",
   "city": "North Royalton",
   "org": "Stay-A-While Cat Shelter",
-  "events": []
+  "events": [
+   {
+    "date": "2026-12-05",
+    "end": "2026-12-06",
+    "title": "2026 Christmas Open House",
+    "url": "https://stayawhilecatshelter.org/2026-christmas-open-house/",
+    "place": "Stay-A-While Cat Shelter, 12662 York-Delta Dr, North Royalton"
+   }
+  ],
+  "events_url": "https://stayawhilecatshelter.org/news/",
+  "programs_url": "https://stayawhilecatshelter.org/volunteer/",
+  "contact_url": "https://stayawhilecatshelter.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -1958,12 +1982,13 @@
   "email_program": "",
   "email_main": "southeuclidhumanesociety@seuclid.com",
   "phone": "(216) 291-8773",
-  "url": "https://southeuclid.gov/wp-content/uploads/2026/02/SEHS.info_.pdf",
+  "url": "https://southeuclid.gov/humane-society/",
   "source_list": "shelter website",
   "city": "South Euclid",
   "org": "South Euclid Humane Society",
   "source": "https://www.facebook.com/SouthEuclidHumaneSociety/",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -1980,7 +2005,10 @@
   "source_list": "shelter website",
   "city": "Lakewood",
   "org": "Purr-fect Companions Cat Sanctuary",
-  "events": []
+  "events": [],
+  "events_url": "https://www.purrfectcompanions.org/news-events",
+  "contact_url": "https://www.purrfectcompanions.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -1997,7 +2025,10 @@
   "source_list": "shelter website",
   "city": "Middleburg Heights",
   "org": "Middleburg Heights Animal Shelter",
-  "events": []
+  "events": [],
+  "programs_url": "https://middleburgheights.com/middleburg-heights-animal-shelter/animal-shelter-ways-to-help/",
+  "contact_url": "https://middleburgheights.com/middleburg-heights-animal-shelter/middleburg-heights-animal-shelter-contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
