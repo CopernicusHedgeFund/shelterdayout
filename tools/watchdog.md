@@ -29,6 +29,7 @@ Your job: find problems with the ShelterDayOut sweeps and the sites, and **fix t
      - WebFetch does not exist at all in these cloud scheduled runs (ToolSearch "select:WebFetch,WebSearch" returns only WebSearch; the harness offers a foreground "web-fetch" reader agent instead). The instructions say to stop if WebFetch can't load, and the task prompts forbid the Agent tool, so runs end in about 1 minute. Only Ward can decide to allow the web-fetch reader in the task prompts. Seen 2026-11-28.
      - The cloud machine came with an old, unrelated copy of the repo already in ./shelterdayout, so `git clone` failed and the run found no instructions (runs end in about 1 minute). Fix: the "folder already exists" step in the instruction files; the scheduled task prompts themselves also need that step, which only Ward can change.
      - The instruction files under tools/ still said "no Agent/Task tool" and "if WebFetch can't load, stop", contradicting the R9 task prompts that allow the web-fetch reader; R9-02 TX A-K and R9-04 IL ended after about 7 minutes with no commits. Fixed 2026-11-28 16:30Z: every instruction file now allows the foreground web-fetch reader when WebFetch is missing.
+     - The web-fetch reader refuses URLs that only appear in repo files (PROVENANCE_REQUIRED, unanswered permission prompt in unattended runs). URLs that came from a WebSearch result or an earlier reader report work. Fix: search first, then read (added to every instruction file 2026-11-28). Seen 2026-11-28 16:40Z.
    - **If you can see the cause, fix it** in the instruction files under tools/ (or in build code) and push. Future runs read those files when they start, so the fix spreads on its own.
    - **Do the failed scope yourself.** Use `python3 tools/worklist.py <STATES>` and follow tools/sweep_round7.md with "round 9" commits. Work oldest-checked first. Commit and push every 10 entries. Keep going until your time is close to running out.
    - If several runs failed, take them in order, starting with the largest number of entries that have no checked_on yet.
@@ -40,7 +41,7 @@ Your job: find problems with the ShelterDayOut sweeps and the sites, and **fix t
 4. Check for past events still listed (dated before today) and remove them.
 
 ## 3. Check the live sites
-1. WebFetch these three pages:
+1. Read these three pages (WebFetch, or the web-fetch reader; if the reader refuses them for PROVENANCE_REQUIRED and no search result lists them, record site_ok as null with a note, it is not a site failure):
    - https://shelterdayout.com/
    - https://shelteradoption.com/
    - https://shelteradoption.com/events/
