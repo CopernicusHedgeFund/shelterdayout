@@ -88,5 +88,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": null,
   "site_note": "Runs in window: R9-07 NY, R9-08 GA, R9-09 FL, R9-10 VA, R9-11 NC (parts 1-14, to 21:14Z) and R9-12 PA (fired ~21:00Z, parts 1-4 by 21:23Z, still running) all have round 9 commits; none failed. Live check: search again returned only /find-a-vet/virginia/, which loaded and matched the build (381 clinics); reader refused / and /events/ (PROVENANCE_REQUIRED), so the old-homepage issue (3,291 shelters) still could not be re-checked; no email sent. Build healthy: 788 programs + 3313 other shelters, ShelterAdoption 4101 shelters, 673 events, 9654 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events."
+ },
+ {
+  "at": "2026-11-28T22:40Z",
+  "runs_checked": 4,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": null,
+  "site_note": "Runs in window: R9-10 VA, R9-11 NC, R9-12 PA (21:00-21:46Z, parts 1-11) and R9-13 IN KY (21:40-22:17Z, parts 1-6) all have round 9 commits and ran 37+ min; none failed. R9-14 CT RI fired 22:20Z (too recent to judge). Live check: search again returned only /find-a-vet/virginia/, which loaded and matched the build (381 clinics); reader refused / and /events/ (PROVENANCE_REQUIRED), so the old-homepage issue (3,291 shelters) still could not be re-checked; no email sent. Build healthy: 793 programs + 3308 other shelters, ShelterAdoption 4101 shelters, 685 events, 9659 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events."
  }
 ]
