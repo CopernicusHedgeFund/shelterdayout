@@ -30,5 +30,46 @@ function sdo_traffic_summary(): array {
         arsort($pages); arsort($refs);
         $out['sites'][$host] = ['daily' => $daily, 'top_pages_7d' => array_slice($pages, 0, 25, true), 'top_referrers_7d' => array_slice($refs, 0, 25, true)];
     }
+    $out['impact'] = sdo_impact_summary();
     return $out;
+}
+
+// Impact tally (aggregates only, no names or contact details): outing requests sent to shelters,
+// requests queued for shelters without a program, monthly batch emails delivered, and click-throughs
+// from our pages to shelters' own sites, phones and emails.
+function sdo_impact_summary(): array {
+    $tz = new DateTimeZone('America/Denver');
+    $priv = sdo_private();
+    $days = [];
+    $f = @fopen("$priv/submissions.csv", 'r');
+    if ($f) {
+        while (($r = fgetcsv($f)) !== false) {
+            if (count($r) < 2) continue;
+            try { $d = (new DateTime(str_replace(' UTC', '', $r[0]), new DateTimeZone('UTC')))->setTimezone($tz)->format('Y-m-d'); } catch (Throwable $e) { continue; }
+            $kind = $r[1]; $ok = !in_array('FAILED', $r, true);
+            $k = ['request' => 'requests_sent', 'request-queued' => 'requests_queued', 'shelter' => 'shelter_forms', 'suggest' => 'suggestions'][$kind] ?? null;
+            if ($k && $ok) $days[$d][$k] = ($days[$d][$k] ?? 0) + 1;
+        }
+        fclose($f);
+    }
+    foreach (@file("$priv/sent_requests.jsonl", FILE_IGNORE_NEW_LINES) ?: [] as $line) {
+        $x = json_decode($line, true); if (!$x || empty($x['sent'])) continue;
+        $days[$x['sent']]['queued_requests_delivered'] = ($days[$x['sent']]['queued_requests_delivered'] ?? 0) + 1;
+    }
+    $shelters = [];
+    foreach (['dayout' => '#^/listings/([a-z0-9-]+)/#', 'adopt' => '#^/shelters/([a-z0-9-]+)/#'] as $site => $re) {
+        foreach (glob("$priv/clicks/$site/*.log") ?: [] as $file) {
+            $d = basename($file, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
+            foreach (file($file, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
+                $x = explode("\t", $line); if (count($x) < 4) continue;
+                $days[$d]["clicks_$site"] = ($days[$d]["clicks_$site"] ?? 0) + 1;
+                $days[$d]['clicks_' . $x[3]] = ($days[$d]['clicks_' . $x[3]] ?? 0) + 1;
+                if (preg_match($re, $x[2], $m)) $shelters[$m[1]] = ($shelters[$m[1]] ?? 0) + 1;
+            }
+        }
+    }
+    ksort($days); arsort($shelters);
+    $tot = []; $daily = [];
+    foreach ($days as $d => $x) { foreach ($x as $k => $v) $tot[$k] = ($tot[$k] ?? 0) + $v; $daily[] = ['date' => $d] + $x; }
+    return ['since_launch' => $tot, 'daily' => $daily, 'top_shelters_by_clicks' => array_slice($shelters, 0, 25, true), 'shelters_clicked' => count($shelters)];
 }

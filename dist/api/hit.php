@@ -20,6 +20,21 @@ $day = (new DateTime('now', $tz))->format('Y-m-d');          // files by Denver 
 $vid = substr(hash('sha256', $day . '|' . sdo_secret() . '|' . ($_SERVER['REMOTE_ADDR'] ?? '') . '|' . $ua), 0, 12);
 $os = preg_match('/Windows/', $ua) ? 'Windows' : (preg_match('/iPhone|iPad/', $ua) ? 'iOS' : (preg_match('/Android/', $ua) ? 'Android' : (preg_match('/Macintosh/', $ua) ? 'Mac' : (preg_match('/Linux|X11/', $ua) ? 'Linux' : 'other'))));
 $br = preg_match('/Edg\//', $ua) ? 'Edge' : (preg_match('/Firefox\//', $ua) ? 'Firefox' : (preg_match('/Chrome\//', $ua) ? 'Chrome' : (preg_match('/Safari\//', $ua) ? 'Safari' : 'other')));
+// Click-through to a shelter's own site, phone or email (o = the link clicked). Counted separately.
+if (!empty($in['o'])) {
+    $o = substr(preg_replace('/[\s\t]+/', '', (string)$in['o']), 0, 300);
+    $ol = strtolower($o);
+    $type = str_starts_with($ol, 'mailto:') ? 'email' : (str_starts_with($ol, 'tel:') ? 'phone'
+        : (preg_match('/event|calendar|special/', $ol) ? 'events'
+        : (preg_match('/program|volunteer|foster|day-?out|field-?trip|outing|sleepover|adventure|borrow|lounge|cafe/', $ol) ? 'program'
+        : (preg_match('/adopt|animals|available|pets|dogs|cats/', $ol) ? 'adopt' : 'website'))));
+    if ($type === 'email' || $type === 'phone') $o = $type;   // never store a phone number or address
+    $dir = sdo_private() . "/clicks/$site";
+    if (!is_dir($dir)) @mkdir($dir, 0700, true);
+    $t = (new DateTime('now', $tz))->format('H:i:s');
+    file_put_contents("$dir/$day.log", "$t\t$vid\t$path\t$type\t$o\n", FILE_APPEND | LOCK_EX);
+    http_response_code(204); exit;
+}
 $sub = empty($in['e']) ? 'hits' : 'hits_people';
 $dir = sdo_private() . "/$sub/$site";
 if (!is_dir($dir)) @mkdir($dir, 0700, true);
