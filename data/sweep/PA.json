@@ -2300,19 +2300,23 @@
  },
  {
   "state": "PA",
-  "city": "South Williamsport",
+  "city": "Williamsport",
   "org": "Lycoming Animal Protection Society (LAPS)",
   "program": "No day-out program yet",
   "status": "No program yet",
-  "animals": "Dogs and cats",
+  "animals": "Cats",
   "offers": "",
   "url": "https://www.lapsshelter.org/",
-  "phone": "(800) 732-0999",
-  "notes": "",
+  "phone": "(570) 327-8707",
+  "notes": "Cat-only no-kill shelter, now at 630 Wildwood Blvd, Williamsport (moved from South Williamsport).",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
-  "source_list": "shelter website"
+  "email_main": "lapsshelter@gmail.com",
+  "source_list": "shelter website",
+  "events_url": "https://www.lapsshelter.org/help/fundraisers",
+  "programs_url": "https://www.lapsshelter.org/help/",
+  "contact_url": "https://www.lapsshelter.org/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -2327,8 +2331,12 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
-  "source_list": "shelter website"
+  "email_main": "AdoptPreciousPaws@gmail.com",
+  "source_list": "shelter website",
+  "events_url": "https://www.pparfranklin.com/wordpress/category/events/",
+  "programs_url": "https://www.pparfranklin.com/volunteer/",
+  "contact_url": "https://www.pparfranklin.com/wordpress/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -2340,11 +2348,15 @@
   "offers": "",
   "url": "https://kittyco.org/",
   "phone": "",
-  "notes": "Cat rescue with an on-site cat lounge where visitors can spend time with adoptable cats; check the website for hours and booking.",
+  "notes": "Site has About the Lounge and party-booking pages for a cat lounge, but its FAQ (dated 2024) says the group is foster-based with no facility open to the public; check the website for current lounge hours and booking.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "programs_url": "https://kittyco.org/about-the-lounge",
+  "events_url": "https://kittyco.org/events",
+  "contact_url": "https://kittyco.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -2364,20 +2376,23 @@
  },
  {
   "state": "PA",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "notes": "",
+  "program": "Doggy Day Trip",
+  "status": "Open to public",
+  "animals": "Dogs",
+  "offers": "Day trips, overnight sleepovers",
+  "notes": "Sign up online (Shelterluv Doggy Day Out form) to take a sanctuary dog out for the day: pick-up 10 am, drop-off 4 pm, seven days a week; overnight sleepovers can also be picked up 10 am-4 pm. 353 Sanctuary Hill Ln, East Smithfield; (570) 596-2200.",
   "checked": "November 2026",
   "phone": "(570) 596-2200",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": [],
   "city": "East Smithfield",
   "org": "Animal Care Sanctuary",
-  "url": "https://animalcaresanctuary.org/contact/"
+  "url": "https://animalcaresanctuary.org/foster-program/",
+  "programs_url": "https://animalcaresanctuary.org/foster-program/",
+  "events_url": "https://animalcaresanctuary.org/events/",
+  "contact_url": "https://animalcaresanctuary.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -2391,10 +2406,13 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": [],
   "city": "Wellsboro",
   "org": "Animal Care Sanctuary - Wellsboro",
-  "url": "https://www.animalcaresanctuary.org/acs-blog/"
+  "url": "https://www.animalcaresanctuary.org/acs-blog/",
+  "events_url": "https://animalcaresanctuary.org/events/",
+  "programs_url": "https://animalcaresanctuary.org/foster-program/",
+  "contact_url": "https://animalcaresanctuary.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -2436,7 +2454,10 @@
   ],
   "city": "Reinholds",
   "org": "Delaware Valley Golden Retriever Rescue",
-  "url": "https://dvgrr.org/adopt/"
+  "url": "https://dvgrr.org/adopt/",
+  "events_url": "https://dvgrr.org/adopt/monthlyopenhouse/",
+  "contact_url": "https://dvgrr.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -2450,10 +2471,12 @@
   "email_program": "",
   "email_main": "stcatsanddogsscranton@gmail.com",
   "source_list": "shelter website",
-  "events": [],
   "city": "Scranton",
   "org": "St. Cats and Dogs of Nay Aug Zoo",
-  "url": "https://stcatsdogs.org/adoption/"
+  "url": "https://stcatsdogs.org/adoption/",
+  "events_url": "https://stcatsdogs.org/blog/",
+  "contact_url": "https://stcatsdogs.org/adoption/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -2461,16 +2484,17 @@
   "status": "Open to public",
   "animals": "Cats",
   "offers": "Cat café visits",
-  "notes": "Visitors who can't adopt can book time to spend with adoptable cats at Le Cat Café, GSR's cat adoption space on W. Girard Ave.",
+  "notes": "Visitors who can't adopt can book time with adoptable cats at Le Cat Café, 2713 W. Girard Ave (Brewerytown); open Sun 10-6, Mon-Tue & Thu 11-6, Fri 11-7, Sat 10-7, closed Wed; booking and prices on lecatcafe.org.",
   "checked": "November 2026",
   "phone": "",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": [],
   "city": "Philadelphia",
   "org": "Green Street Rescue (Le Cat Café)",
-  "url": "https://www.greenstreetrescue.org/"
+  "url": "https://www.greenstreetrescue.org/",
+  "contact_url": "https://www.greenstreetrescue.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -2484,10 +2508,12 @@
   "email_program": "",
   "email_main": "kittycottagepa@gmail.com",
   "source_list": "shelter website",
-  "events": [],
   "city": "Norristown",
   "org": "Kitty Cottage Adoption Center",
-  "url": "https://www.kittycottage.org/"
+  "url": "https://www.kittycottage.org/",
+  "events_url": "https://www.kittycottage.org/event-list",
+  "contact_url": "https://www.kittycottage.org/copy-of-contact-hours",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -2517,24 +2543,29 @@
   ],
   "city": "McKean",
   "org": "Because You Care, Inc.",
-  "url": "https://www.becauseyoucare.org/cat-cafe"
+  "url": "https://www.becauseyoucare.org/cat-cafe",
+  "events_url": "https://www.becauseyoucare.org/events",
+  "programs_url": "https://www.becauseyoucare.org/cat-cafe",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Adopt a Dog for a Day",
+  "status": "Needs check",
   "animals": "Dogs",
-  "offers": "",
-  "notes": "",
+  "offers": "Day trip",
+  "notes": "Volunteer page lists Adopt a Dog for a Day: take one of the kennel's dogs out for a day of pup cups, long walks and fun, any day; no booking details posted. Volunteers sign a waiver and do a one-time training (18+, or 14-17 with a parent). 1681 5th Ave, McKeesport; adoptions by appointment.",
   "checked": "November 2026",
   "phone": "(412) 660-2350",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": [],
   "city": "McKeesport",
   "org": "Sable Kennel",
-  "url": "https://sablekennel.weebly.com/"
+  "url": "https://sablekennel.weebly.com/volunteer.html",
+  "programs_url": "https://sablekennel.weebly.com/volunteer.html",
+  "contact_url": "https://sablekennel.weebly.com/contact.html",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -2542,16 +2573,18 @@
   "status": "Open to public",
   "animals": "Cats",
   "offers": "Cat café visits",
-  "notes": "Visitors pay a small entry fee during open hours to relax with adoptable cats in a cage-free room on Market Street; adoption is a separate application.",
+  "notes": "Pay a $6 entry fee during open hours (Wed-Fri & Sun 12-5, Sat 10-5) to relax with adoptable cats in a cage-free room at 230 Market St; visitors 5+ with a signed waiver; adoption is a separate application.",
   "checked": "November 2026",
   "phone": "",
   "email_program": "",
   "email_main": "info@cherishedcats.org",
   "source_list": "shelter website",
-  "events": [],
   "city": "Lewisburg",
   "org": "The Scratching Post (Cherished Cats Rescue Alliance)",
-  "url": "https://www.lewisburgscratchingpost.org/visit-us"
+  "url": "https://www.lewisburgscratchingpost.org/visit-us",
+  "events_url": "https://www.lewisburgscratchingpost.org/events",
+  "contact_url": "https://www.lewisburgscratchingpost.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
@@ -2559,16 +2592,18 @@
   "status": "Open to public",
   "animals": "Cats",
   "offers": "Cat café visits",
-  "notes": "Visitors book a time online to spend time with free-roaming adoptable cats at the cafe on West State Street.",
+  "notes": "Book a 30-minute ($12) or 1-hour ($17) visit with free-roaming adoptable cats at 305 W. State St; open Wed-Sat 11-4, Sun 12-4; walk-ins if space; kids 5+ with an adult.",
   "checked": "November 2026",
   "phone": "(484) 238-0241",
   "email_program": "",
   "email_main": "treetopskittycafe@gmail.com",
   "source_list": "shelter website",
-  "events": [],
   "city": "Kennett Square",
   "org": "Treetops Kitty Cafe & Animal Rescue",
-  "url": "https://treetopskittycafe.com/"
+  "url": "https://treetopskittycafe.com/",
+  "events_url": "https://treetopskittycafe.com/events/",
+  "programs_url": "https://treetopskittycafe.com/visit/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "PA",
