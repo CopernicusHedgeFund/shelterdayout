@@ -281,14 +281,16 @@
   "status": "No program yet",
   "animals": "Dogs",
   "offers": "",
-  "url": "https://www.co.trumbull.oh.us/DogWarden/dw_adoptions.html",
+  "url": "https://www.co.trumbull.oh.us/DogWarden/",
   "notes": "7501 Anderson Ave, Warren. Adoption fee $118 (includes license, microchip and ID tag); foster-to-adopt option.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(330) 675-2787",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.co.trumbull.oh.us/DogWarden/dw_contact.html",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -305,7 +307,10 @@
   "email_main": "ssabol@mahoningcountyoh.gov",
   "source_list": "shelter website",
   "phone": "(330) 740-2205",
-  "events": []
+  "events": [],
+  "events_url": "https://www.mahoningcountyoh.gov/calendar.aspx?CID=31,36",
+  "contact_url": "https://www.mahoningcountyoh.gov/FormCenter/Contact-Forms-5/Contact-Us-45",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -322,7 +327,8 @@
   "email_main": "HPecorelli@ccclerk.org",
   "source_list": "shelter website",
   "phone": "(330) 424-6663",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -339,7 +345,11 @@
   "email_main": "columbianacountyhumanesociety@gmail.com",
   "source_list": "shelter website",
   "phone": "(234) 575-7177",
-  "events": []
+  "events": [],
+  "events_url": "https://www.columbianacountyhumanesociety.com/events/",
+  "programs_url": "https://www.columbianacountyhumanesociety.com/volunteer/",
+  "contact_url": "https://www.columbianacountyhumanesociety.com/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -356,7 +366,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(330) 451-2343",
-  "events": []
+  "events": [],
+  "contact_url": "https://starkcountyohio.gov/government/offices/sheriff/dog_warden/contact_us.php",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -373,7 +385,11 @@
   "email_main": "dogs@wayneohio.org",
   "source_list": "shelter website",
   "phone": "(330) 345-1018",
-  "events": []
+  "events": [],
+  "events_url": "https://www.waynedogshelter.org/events",
+  "programs_url": "https://www.waynedogshelter.org/dogs-day-out-programdd3c2f40",
+  "contact_url": "https://www.waynedogshelter.org/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -391,7 +407,10 @@
   "phone": "(440) 279-2180",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/313519849",
-  "events": []
+  "events": [],
+  "events_url": "https://bocc.geauga.oh.gov/events/",
+  "contact_url": "https://bocc.geauga.oh.gov/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -409,7 +428,9 @@
   "phone": "(330) 725-9121",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/531996034",
-  "events": []
+  "events": [],
+  "events_url": "https://www.medinaco.org/upcoming-events",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -427,7 +448,10 @@
   "phone": "(330) 643-2845",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/702097004",
-  "events": []
+  "events": [],
+  "contact_url": "https://co.summitoh.net/departments/Division-of-Animal-Control.html",
+  "programs_url": "https://co.summitoh.net/animalcontrolvolunteer",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -444,7 +468,9 @@
   "email_main": "dmcintyre@portageco.com",
   "source_list": "shelter website",
   "phone": "",
-  "events": []
+  "events": [],
+  "events_url": "https://www.portagecounty-oh.gov/node/282/news",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -461,7 +487,11 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(440) 322-4321",
-  "events": []
+  "events": [],
+  "events_url": "https://friendshipapl.org/events/",
+  "programs_url": "https://friendshipapl.org/foster-program/",
+  "contact_url": "https://friendshipapl.org/about/hours/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -478,24 +508,31 @@
   "email_main": "adoptions@summithumane.org",
   "source_list": "shelter website",
   "phone": "(330) 487-0333",
-  "events": []
+  "events": [],
+  "events_url": "https://summithumane.org/events/",
+  "contact_url": "https://summithumane.org/about/contact-information/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
   "city": "Louisville",
   "org": "Stark County Humane Society",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.starkhumane.org/",
-  "notes": "5100 Peach St, Louisville. Shelter hours Mon, Tue, Thu, Fri 11-5, Sat 11-4; closed Wed & Sun. Also adopts at PetSmart Belden Village and Massillon.",
+  "program": "Readers to the Rescue",
+  "status": "Open to public",
+  "animals": "Cats and dogs",
+  "offers": "Reading visit",
+  "url": "https://www.starkhumane.org/home/support/humane-society-volunteer",
+  "notes": "5100 Peach St, Louisville. Anyone, kids included, can come sit outside the cages and read to the animals (no set times; call ahead); after volunteer orientation, readers can take animals out to a quiet area or outside.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@starkhumane.org",
   "source_list": "shelter website",
   "phone": "(330) 453-5529",
-  "events": []
+  "events": [],
+  "events_url": "https://www.starkhumane.org/pet-adoption-events",
+  "programs_url": "https://www.starkhumane.org/home/support/humane-society-volunteer",
+  "contact_url": "https://www.starkhumane.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -505,14 +542,17 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.lakehumane.org/",
+  "url": "https://lakehumane.org/",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(440) 951-6122",
-  "events": []
+  "events": [],
+  "events_url": "https://lakehumane.org/events/",
+  "contact_url": "https://lakehumane.org/who-we-are/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -546,7 +586,10 @@
   "email_main": "holmescountydogwarden@gmail.com",
   "source_list": "shelter website",
   "phone": "(330) 674-6301",
-  "events": []
+  "events": [],
+  "events_url": "https://holmescountydogwarden.com/2022-events-and-fundraisers/",
+  "programs_url": "https://holmescountydogwarden.com/foster/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -563,7 +606,8 @@
   "email_main": "Mlong@carrollcountyohio.us",
   "source_list": "shelter website",
   "phone": "(330) 627-4244",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -580,7 +624,8 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(740) 942-4080",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -598,7 +643,8 @@
   "phone": "(740) 264-6888",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/1388887106",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -615,7 +661,8 @@
   "email_main": "Belmontcoshelter@att.net",
   "source_list": "shelter website",
   "phone": "(740) 695-4708",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -632,7 +679,9 @@
   "email_main": "dogshelter@ashlandcounty.org",
   "source_list": "shelter website",
   "phone": "(419) 289-1455",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.ashlandcountyoh.us/county-services/ashland-county-dog-shelter-working-pages-not-online/fostering",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
@@ -642,14 +691,15 @@
   "status": "No program yet",
   "animals": "Dogs",
   "offers": "",
-  "url": "https://richlandcountyoh.gov/departments/DogWarden",
+  "url": "https://www.richlandcountyoh.gov/departments/dogwarden",
   "notes": "810 N Home Rd, Mansfield. Office Mon-Fri 8:30am-4:30pm (kennels open 11am, closed Mondays), Sat 10am-2pm. Adoption fee $199 ($50 for dogs at the shelter over a year), which covers spay/neuter, vaccines, microchip and license.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "dogs@richlandcountyoh.gov",
   "source_list": "shelter website",
   "phone": "(419) 774-5892",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "OH",
