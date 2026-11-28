@@ -3211,7 +3211,12 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(619) 792-1297"
+  "phone": "(619) 792-1297",
+  "events": [],
+  "programs_url": "https://www.catcafesd.com/visit",
+  "contact_url": "https://www.catcafesd.com/visit",
+  "events_url": "https://www.catcafesd.com/events",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3227,7 +3232,12 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(858) 886-7083"
+  "phone": "(858) 886-7083",
+  "events": [],
+  "programs_url": "https://thecatlounge.org/visit-us",
+  "contact_url": "https://thecatlounge.org/contact-us",
+  "events_url": "https://thecatlounge.org/events",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3241,25 +3251,34 @@
   "notes": "program and details need a follow-up check.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "goldenyearsdogsanctuary@yahoo.com",
   "source_list": "shelter website",
-  "phone": "(818) 636-1522"
+  "phone": "(818) 636-1522",
+  "events": [],
+  "events_url": "https://goldenyearsdogsanctuary.com/fundraising-events",
+  "programs_url": "https://goldenyearsdogsanctuary.com/adopt-a-dog-1",
+  "contact_url": "https://goldenyearsdogsanctuary.com/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
   "city": "San Francisco",
   "org": "KitTea Cat Lounge",
   "program": "Cat lounge visits",
-  "status": "Needs check",
+  "status": "Open to public",
   "animals": "Cats",
   "offers": "Cat lounge visits",
-  "url": "https://kitteasf.org/",
-  "notes": "",
+  "url": "https://kitteasf.org/book-now/",
+  "notes": "Book a timed cat lounge session online (55 minutes $30 or 30 minutes $18 per person; same-day walk-ins if space) at 1266 Valencia St.; ages 9+, socks required. The cafe counter has closed since the move, but the lounge with resident and adoptable cats is still bookable.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "support@kitteasf.org",
   "source_list": "shelter website",
-  "phone": "(415) 325-5510"
+  "phone": "(415) 325-5510",
+  "events": [],
+  "programs_url": "https://kitteasf.org/book-now/",
+  "contact_url": "https://kitteasf.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3275,7 +3294,25 @@
   "email_program": "",
   "email_main": "info@muttville.org",
   "source_list": "shelter website",
-  "phone": "(415) 272-4172"
+  "phone": "(415) 272-4172",
+  "events": [
+   {
+    "date": "2026-12-01",
+    "end": "2026-12-31",
+    "title": "Free adoptions all December (donor-sponsored)",
+    "url": "https://muttville.org/event/20261212-miss-bunnys-home-for-the-holidays-party",
+    "place": "Muttville HQ, 750 Florida St., San Francisco"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Miss Bunny's Home for the Holidays Party (11am-4pm)",
+    "url": "https://muttville.org/event/20261212-miss-bunnys-home-for-the-holidays-party",
+    "place": "Muttville HQ, 750 Florida St., San Francisco"
+   }
+  ],
+  "contact_url": "https://muttville.org/contact_us",
+  "programs_url": "https://muttville.org/foster",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3290,7 +3327,10 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "programs_url": "https://www.sfanimalcare.org/volunteer/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3304,7 +3344,7 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@sfspca.org",
   "source_list": "shelter website",
   "events": [
    {
@@ -3313,9 +3353,19 @@
     "title": "SF SPCA Holiday Windows at Macy's Union Square (adoptable puppies & kittens, Wed-Sun noon-5pm)",
     "url": "https://www.sfspca.org/event/san-francisco-spca-holiday-windows-at-macys-union-square/",
     "place": "Macy's Union Square, Stockton St & O'Farrell St, San Francisco"
+   },
+   {
+    "date": "2026-11-28",
+    "title": "Name Your Price holiday adoptions for animals over 5 months (through the holiday season)",
+    "url": "https://www.sfspca.org/press-releases/the-san-francisco-spca-celebrates-40-years-of-holiday-magic-with-iconic-windows-at-macys-union-square-and-name-your-price-adoptions/",
+    "place": "SF SPCA Adoption Center, 250 Florida St., San Francisco"
    }
   ],
-  "phone": "(415) 554-3000"
+  "phone": "(415) 554-3000",
+  "events_url": "https://www.sfspca.org/events/",
+  "programs_url": "https://www.sfspca.org/join-our-community/volunteer/",
+  "contact_url": "https://www.sfspca.org/about/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3346,7 +3396,12 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(626) 286-1159"
+  "phone": "(626) 286-1159",
+  "events": [],
+  "events_url": "https://www.sgvhumane.org/calendar-of-events/",
+  "programs_url": "https://www.sgvhumane.org/volunteer/",
+  "contact_url": "https://www.sgvhumane.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3391,22 +3446,31 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "phone": "(408) 794-7297",
+  "programs_url": "https://www.sanjoseca.gov/your-government/departments-offices/animal-care-services/ways-to-give/foster-program",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
   "city": "San Jose",
   "org": "The Dancing Cat",
   "program": "Cat lounge visits",
-  "status": "Needs check",
+  "status": "Paused",
   "animals": "Cats",
   "offers": "Cat lounge visits",
   "url": "https://www.thedancingcat.org/",
-  "notes": "",
+  "notes": "The cat lounge has been closed for repairs since a car crashed into the entrance on September 2, 2025; adoptions continue by application and a few special events are held. Watch the reservations page for reopening.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@thedancingcat.org",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "contact_url": "https://www.thedancingcat.org/contact",
+  "events_url": "https://www.thedancingcat.org/reservations",
+  "programs_url": "https://www.thedancingcat.org/reservations",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3421,7 +3485,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "cat-program@calpoly.edu",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "contact_url": "https://www.calpolycatprogram.org/contact",
+  "events_url": "https://www.calpolycatprogram.org/events",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3436,7 +3504,12 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "phone": "(805) 781-4400",
+  "programs_url": "https://www.slocounty.ca.gov/departments/health-agency/animal-services/volunteer",
+  "contact_url": "https://www.slocounty.ca.gov/departments/slo-health/animal-services/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3452,7 +3525,12 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(805) 543-9316"
+  "phone": "(805) 543-9316",
+  "events": [],
+  "events_url": "https://woodshumanesociety.org/events/",
+  "programs_url": "https://woodshumanesociety.org/get-involved/",
+  "contact_url": "https://woodshumanesociety.org/get-involved/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
