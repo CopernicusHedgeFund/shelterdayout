@@ -146,7 +146,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "wcras@wilco.org",
-  "source_list": ""
+  "source_list": "",
+  "phone": "(512) 943-3322",
+  "programs_url": "https://pets.wilco.org/Shelter-News/How-to-Help/Fostering",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -214,7 +218,24 @@
   "email_program": "foster@pvastx.org",
   "email_main": "info@pvastx.org",
   "source_list": "",
-  "phone": "(956) 686-1141"
+  "phone": "(956) 686-1141",
+  "events_url": "https://www.pvastx.org/events",
+  "programs_url": "https://www.pvastx.org/short-term-foster",
+  "events": [
+   {
+    "date": "2026-11-28",
+    "title": "Adopt Joy at PetSmart, 11:30am-5pm (recurring Saturdays)",
+    "url": "https://www.pvastx.org/events",
+    "place": "PetSmart, Edinburg"
+   },
+   {
+    "date": "2026-11-29",
+    "title": "Sunday adoptions at PetSmart and Petco, 12:30-5:30pm (recurring Sundays)",
+    "url": "https://www.pvastx.org/events",
+    "place": "PetSmart (10th St & Trenton) and Petco (Trenton), McAllen/Edinburg"
+   }
+  ],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -228,10 +249,13 @@
   "notes": "Members of the public take shelter dogs on outings (hikes, beach or lake trips, pet-friendly restaurants, or a sleepover at home) after only a brief orientation, with no minimum number of outings.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "animalservices@vctx.org",
   "source_list": "",
   "phone": "(361) 578-3564",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.victoriacountytx.gov/page/animal.control.Doggy%20day%20out",
+  "contact_url": "https://www.victoriacountytx.gov/178/Animal-Services",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -278,7 +302,11 @@
   "email_main": "",
   "source": "https://www.kgns.tv/2026/06/18/lacs-offers-sleepover-program-shelter-pets/",
   "source_list": "",
-  "phone": "(956) 625-1860"
+  "phone": "(956) 625-1860",
+  "contact_url": "https://www.cityoflaredo.com/departments/animal-care-services",
+  "programs_url": "https://www.cityoflaredo.com/departments/animal-care-services/how-to-help",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -294,7 +322,12 @@
   "email_program": "",
   "email_main": "meow@purrfectocatlounge.com",
   "source_list": "",
-  "phone": "(512) 296-2469"
+  "phone": "(512) 296-2469",
+  "programs_url": "https://purrfectocatlounge.com/catx-perience",
+  "contact_url": "https://purrfectocatlounge.com/contact-us",
+  "events_url": "https://purrfectocatlounge.com/info",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -366,7 +399,9 @@
   "phone": "(281) 291-5644",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/3930767088",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.seabrooktx.gov/212/Animal-Control",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -427,18 +462,31 @@
   "state": "TX",
   "city": "Carrollton",
   "org": "Operation Kindness",
-  "program": "Kindness on the Go",
+  "program": "Kindness on the Go & Friends for the Weekend",
   "status": "Open to public",
   "animals": "Dogs",
-  "offers": "Day trip",
+  "offers": "Day trip, weekend",
   "url": "https://www.operationkindness.org/foster/",
-  "notes": "Day-fostering for adult shelter dogs, from an hour up to a full day; no appointment needed and supplies (leash, harness) are provided. Foster First also allows a pet home for up to 3 days as an adoption trial.",
+  "notes": "Kindness on the Go: day-foster an adult shelter dog for an hour up to a full day, no appointment needed after signing up through the foster application; leash, harness and itinerary provided at pickup in Carrollton. Friends for the Weekend: 1-3 day stay with an adult dog, 18+, no experience needed, supplies provided. Foster First also allows a pet home for up to 3 days as an adoption trial.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "foster@operationkindness.org",
   "email_main": "",
-  "phone": "+1 972 418 7297",
+  "phone": "(972) 418-7297",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/10157155115"
+  "osm": "node/10157155115",
+  "programs_url": "https://www.operationkindness.org/foster/",
+  "events_url": "https://www.operationkindness.org/community-events/",
+  "contact_url": "https://www.operationkindness.org/contact/",
+  "events": [
+   {
+    "date": "2026-11-27",
+    "end": "2026-12-30",
+    "title": "Holiday pop-up adoption center at Galleria Dallas (Wed-Sat 10am-6pm, Sun noon-6pm)",
+    "url": "https://www.operationkindness.org/ways-to-help-shelter-pets-this-holiday-season/",
+    "place": "Galleria Dallas, Level 1 near Banana Republic, Dallas"
+   }
+  ],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -466,13 +514,24 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://savinghoperescue.org/",
-  "notes": "",
+  "notes": "Animals live in foster homes; the Aledo ranch opens to the public one day a month for adoption days (conditionally approved application required for entry).",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "phone": "",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/11897763451"
+  "osm": "node/11897763451",
+  "events_url": "https://www.savinghoperescue.org/event-list",
+  "contact_url": "https://www.savinghoperescue.org/contact-us",
+  "events": [
+   {
+    "date": "2026-12-12",
+    "title": "Aledo Adoption Day, 12-3pm",
+    "url": "https://www.savinghoperescue.org/event-list",
+    "place": "SHR Rescue Ranch, 14184 Aledo Iona Rd, Aledo"
+   }
+  ],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -705,7 +764,10 @@
   "email_main": "",
   "phone": "+1-972-291-5335",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/202500022"
+  "osm": "way/202500022",
+  "programs_url": "https://www.cedarhilltx.com/1293/Adoption",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -736,13 +798,18 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://pawsshelter.org/",
-  "notes": "Kyle campus now operated in partnership with Hays County Pets Alive! (Austin Pets Alive!) per Oct 30 2026 update; second campus at 2965 FM 165, Dripping Springs. No day-out program found; no upcoming adoption events on events page.",
+  "notes": "Now operating as PAWS Shelter of Central Texas in partnership with Hays County Pets Alive! (merged with Austin Pets Alive!, Oct 2026); Kyle campus at 500 E FM 150 re-opened Oct 26, 2026, second campus in Dripping Springs.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@pawsshelter.org",
-  "phone": "+1-512-268-1611",
+  "phone": "(512) 268-9012",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/322667711"
+  "osm": "way/322667711",
+  "events_url": "https://pawsshelter.org/events/",
+  "programs_url": "https://pawsshelter.org/foster/",
+  "contact_url": "https://pawsshelter.org/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -782,18 +849,31 @@
   "state": "TX",
   "city": "Grand Prairie",
   "org": "Prairie Paws Adoption Center",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Santa Paws Holiday Sleepover",
+  "status": "Open to public",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.gptx.org/city-government/city-departments/animal-services",
-  "notes": "",
+  "offers": "Holiday sleepover (Dec 23 - Jan 8)",
+  "url": "https://www.gptx.org/News-Articles/Santa-Paws-Sleepover",
+  "notes": "Annual holiday sleepover: host a shelter pet at home December 23, 2026 - January 8, 2027; register online by December 16, 2026 (link on the city's Santa Paws Sleepover page).",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "GPASFoster@gptx.org",
   "email_main": "gpasinfo@gptx.org",
   "phone": "(972) 237-8575",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/439895151"
+  "osm": "way/439895151",
+  "programs_url": "https://www.gptx.org/News-Articles/Santa-Paws-Sleepover",
+  "events_url": "https://www.gptx.org/Departments/Animal-Services/Events",
+  "contact_url": "https://www.gptx.org/Departments/Animal-Services/Hours-Contact-Information",
+  "events": [
+   {
+    "date": "2026-12-23",
+    "end": "2027-01-08",
+    "title": "Santa Paws Holiday Sleepover (host a shelter pet; register by Dec 16)",
+    "url": "https://www.gptx.org/News-Articles/Santa-Paws-Sleepover",
+    "place": "Prairie Paws Adoption Center, 2222 W. Warrior Trail, Grand Prairie"
+   }
+  ],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -852,7 +932,20 @@
   "email_main": "spca@spca.org",
   "phone": "(214) 742-7722",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/466702239"
+  "osm": "way/466702239",
+  "events_url": "https://spca.org/support-us/events/event-calendar/",
+  "programs_url": "https://spca.org/borrow-a-buddy/",
+  "contact_url": "https://spca.org/about-2/find-us/contact-us/",
+  "events": [
+   {
+    "date": "2026-11-27",
+    "end": "2026-12-23",
+    "title": "Home for the Holidays adoption pavilion, noon-6pm daily",
+    "url": "https://spca.org/event/home-for-the-holidays-2026/",
+    "place": "NorthPark Center, Dallas"
+   }
+  ],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -862,14 +955,18 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.littleelmtx.us/index.aspx?NID",
+  "url": "https://www.littleelm.org/81/Animal-Services",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "thoofnagle@littleelm.org",
-  "phone": "+1-972-377-1898",
+  "email_main": "AnimalControl@littleelm.org",
+  "phone": "(972) 377-1898",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/479750589"
+  "osm": "way/479750589",
+  "contact_url": "https://www.littleelm.org/81/Animal-Services",
+  "events_url": "https://www.littleelm.org/calendar.aspx?CID=38",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -978,16 +1075,18 @@
   "program": "Weekend & Holiday Fostering",
   "status": "Open to public",
   "animals": "Dogs and cats",
-  "offers": "Weekend fostering, holiday fostering",
-  "url": "https://www.roysecity.com/160/Animal-Services",
-  "notes": "The shelter's Fosters page offers weekend fostering and holiday fostering, with staff setting the dates for the animal you pick and fosters asked to share photos and updates.",
+  "offers": "Weekend, holiday",
+  "url": "https://www.roysecity.com/162/Fosters",
+  "notes": "Apply online to foster a dog, puppy, cat or kitten for a weekend or over a holiday; the shelter gives the dates and you share photos and updates. A 7-day foster-to-adopt trial is also offered for adult animals.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "animalcontrol@roysecity.com",
   "phone": "(972) 524-4709",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/616129985",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.roysecity.com/162/Fosters",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -1041,7 +1140,10 @@
   "phone": "(972) 216-6283",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/661277992",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.cityofmesquite.com/1172/Volunteering",
+  "contact_url": "https://www.cityofmesquite.com/1239/Animals-in-the-Shelter",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -1093,7 +1195,8 @@
   "phone": "(214) 862-4525",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/701483248",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -1179,7 +1282,9 @@
   "phone": "(972) 675-9662",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/713078397",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.cityofsachse.com/880/Foster-Program",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -1316,7 +1421,7 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://murphytx.org/174/Animal-Control",
+  "url": "https://www.murphytx.org/65/Animal-Control",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
@@ -1324,7 +1429,9 @@
   "phone": "(972) 468-4226",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/876018068",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.murphytx.org/65/Animal-Control",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
@@ -1466,18 +1573,22 @@
   "state": "TX",
   "city": "Lake Jackson",
   "org": "SPCA of Brazoria County",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://spca-brazoria.com/",
-  "notes": "",
+  "program": "The Cattery",
+  "status": "Open to public",
+  "animals": "Cats",
+  "offers": "Cat visits",
+  "url": "https://spca-brazoria.com/thecattery/",
+  "notes": "The Mad Cattery (444 Plantation Drive, Lake Jackson) houses adoptable cats and kittens in a cat habitat; visitors can stop by to spend time with them, and appointments to meet a specific cat are made through the contact page.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "Cattery@spcabc.org",
   "email_main": "info@spcabc.org",
   "phone": "(979) 285-2340",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1215459320"
+  "osm": "way/1215459320",
+  "programs_url": "https://spca-brazoria.com/thecattery/",
+  "contact_url": "https://spca-brazoria.com/contact/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "TX",
