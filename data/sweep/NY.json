@@ -2336,7 +2336,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://www.lunacatcafe.com/event-list",
+  "programs_url": "https://www.lunacatcafe.com/pricing",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -2353,7 +2356,11 @@
   "email_main": "pawsitivitea.cny@gmail.com",
   "source_list": "shelter website",
   "phone": "(315) 807-8936",
-  "events": []
+  "events": [],
+  "events_url": "https://www.pawsitiviteacny.com/events-more",
+  "programs_url": "https://www.pawsitiviteacny.com/faq",
+  "contact_url": "https://www.pawsitiviteacny.com/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -2370,41 +2377,59 @@
   "email_main": "info@oswegohumane.org",
   "source_list": "shelter website",
   "phone": "(315) 207-1070",
-  "events": []
+  "events": [
+   {
+    "date": "2026-11-28",
+    "title": "Home for the Holidays: meet adoptable animals, photos with Santa (10am-4pm)",
+    "url": "https://oswegohumane.org/event/h4h/",
+    "place": "Oswego Elks Lodge, 132 West 5th St, Oswego"
+   }
+  ],
+  "events_url": "https://oswegohumane.org/elementor-page-49899/",
+  "programs_url": "https://oswegohumane.org/foster/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
   "city": "Utica",
   "org": "Anita's Stevens-Swan Humane Society",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Paws & Pages Reading Program",
+  "status": "Open to public",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.anitas-sshs.org/",
-  "notes": "No-kill shelter at 5664 Horatio St; open Tue-Fri 11-5 and Sat 11-4; appointments recommended but walk-ins welcome (315-738-4357). Its foster program is regular fostering only.",
+  "offers": "Reading to shelter animals (kids 6-15)",
+  "url": "https://www.anitas-sshs.org/services/paws-and-pages-reading-program/",
+  "notes": "Kids 6-15 register online ($10 yearly membership), attend a 30-minute training with a parent, then book half-hour Saturday reading sessions with shelter animals at 5664 Horatio St, Utica; a parent must stay for every session.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@anitas-sshs.org",
   "source_list": "shelter website",
   "phone": "(315) 738-4357",
-  "events": []
+  "events": [],
+  "events_url": "https://www.anitas-sshs.org/calendar/",
+  "programs_url": "https://www.anitas-sshs.org/services/paws-and-pages-reading-program/",
+  "contact_url": "https://www.anitas-sshs.org/about/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
   "city": "Rome",
   "org": "Humane Society of Rome",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Reading to Rescues",
+  "status": "Open to public",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://humanesocietyrome.com/",
-  "notes": "Shelter at 6247 Lamphear Rd; open Tue-Sat 11am-4:30pm (315-336-7070). Offers Reading to Rescues visits Tue-Sat 11-4, but no day-out program.",
+  "offers": "Reading to shelter pets",
+  "url": "https://humanesocietyrome.com/enrichment-programs/",
+  "notes": "Readers of any level, kids included, can stop in Tuesday-Saturday 11am-4pm to read aloud to shelter pets at 6247 Lamphear Road, Rome.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(315) 336-7070",
-  "events": []
+  "events": [],
+  "events_url": "https://humanesocietyrome.com/events",
+  "programs_url": "https://humanesocietyrome.com/enrichment-programs/",
+  "contact_url": "https://humanesocietyrome.com/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -2422,7 +2447,9 @@
   "source_list": "shelter website",
   "source": "https://www.petfinder.com/dog/adeline-a5fc7e29-b5ea-4788-8000-b2df60189fa9/ny/rome/city-of-rome-ny-animal-control-ny1149",
   "phone": "(315) 337-6260",
-  "events": []
+  "events": [],
+  "contact_url": "https://romeny.gov/animal-control/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -2458,7 +2485,11 @@
   "source_list": "shelter website",
   "source": "https://apps.agriculture.ny.gov/MunicipalShelterReports/MunicipalShelter/Reports/6574",
   "phone": "(315) 866-3255",
-  "events": []
+  "events": [],
+  "events_url": "https://www.herkimerhumanesociety.org/events/",
+  "programs_url": "https://www.herkimerhumanesociety.org/volunteer/",
+  "contact_url": "https://www.herkimerhumanesociety.org/about/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -2476,7 +2507,11 @@
   "source_list": "shelter website",
   "source": "https://adoptapet.com/adoption_rescue/68300",
   "phone": "(607) 547-8111",
-  "events": []
+  "events": [],
+  "events_url": "https://www.sqspca.org/news-events/",
+  "programs_url": "https://www.sqspca.org/support/",
+  "contact_url": "https://www.sqspca.org/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -2494,7 +2529,11 @@
   "source_list": "shelter website",
   "source": "https://adoptapet.com/animal-shelters/new-york/oneida",
   "phone": "(315) 697-2796",
-  "events": []
+  "events": [],
+  "events_url": "https://www.wanderersrest.org/events",
+  "programs_url": "https://www.wanderersrest.org/volunteer-with-us",
+  "contact_url": "https://www.wanderersrest.org/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -2512,7 +2551,10 @@
   "source_list": "shelter website",
   "source": "https://adoptapet.com/animal-shelters/new-york/oneida",
   "phone": "(607) 753-9386",
-  "events": []
+  "events": [],
+  "programs_url": "https://cortlandspca.org/volunteer-1",
+  "contact_url": "https://cortlandspca.org/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -2530,7 +2572,10 @@
   "source_list": "shelter website",
   "source": "https://adoptapet.com/animal-shelters/new-york/oneida",
   "phone": "(607) 441-3227",
-  "events": []
+  "events": [],
+  "events_url": "https://superheroeshs.org/news-and-events/",
+  "contact_url": "https://superheroeshs.org/about-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -2555,7 +2600,10 @@
     "url": "https://www.mc-spca.com/get-involved",
     "place": "ViaPort Rotterdam, 93 W Campbell Rd, Schenectady, NY"
    }
-  ]
+  ],
+  "events_url": "https://www.mc-spca.com/",
+  "programs_url": "https://www.mc-spca.com/get-involved",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -2573,7 +2621,11 @@
   "source_list": "shelter website",
   "source": "https://www.adoptapet.com/animal-shelters/new-york/oneida?page=2",
   "phone": "(518) 673-5670",
-  "events": []
+  "events": [],
+  "events_url": "https://www.ayresanimalshelter.org/news-and-events",
+  "programs_url": "https://www.ayresanimalshelter.org/volunteer",
+  "contact_url": "https://www.ayresanimalshelter.org/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
