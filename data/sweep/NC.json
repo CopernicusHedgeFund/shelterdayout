@@ -408,37 +408,43 @@
   "email_main": "animalshelter@sampsoncountync.gov",
   "phone": "(910) 592-8493",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/10719266162"
+  "osm": "node/10719266162",
+  "programs_url": "https://www.sampsoncountync.gov/Government/Departments-A-Z/Animal-Shelter/Donate-Volunteer",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NC",
   "city": "Asheville",
   "org": "Brother Wolf Animal Rescue",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.bwar.org/",
-  "notes": "No sheltering facility during rebuild; animals are in foster homes and the Asheville clinic serves fosters only.",
+  "program": "Outward Hounds Hiking Club",
+  "status": "Volunteers only",
+  "animals": "Dogs",
+  "offers": "Group trail hikes",
+  "url": "https://www.bwar.org/outward-hounds/",
+  "notes": "Approved volunteers (16+, under 18 with a parent) who finished the Shelter Dogs 101 class hike dogs 3-5 miles on local trails several times a week; the volunteer page says new volunteers are not being onboarded for now. Interim adoption center open to visitors Tue-Fri 1-5pm.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "foster@bwar.org",
   "email_main": "info@bwar.org",
   "phone": "(828) 505-3440",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/11181502441"
+  "osm": "node/11181502441",
+  "programs_url": "https://www.bwar.org/outward-hounds/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NC",
   "city": "Columbus",
   "org": "Foothills Humane Society",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Weekend and holiday foster",
+  "status": "Open to public",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.foothillshumanesociety.org/",
-  "notes": "",
+  "offers": "Weekend foster, short holiday respite",
+  "url": "https://www.foothillshumanesociety.org/foster",
+  "notes": "Foster families living within an hour of Polk County can take a dog or cat home for a weekend or a short holiday respite (or longer); apply with the online dog or cat foster application, expenses covered.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "volunteer@foothillshumanesociety.org",
   "email_main": "",
   "phone": "(828) 863-4444",
   "source_list": "OpenStreetMap contributors (ODbL)",
@@ -449,8 +455,17 @@
     "title": "Furever Brunch Club (brunch with adoptable dogs)",
     "url": "https://www.foothillshumanesociety.org/event-list",
     "place": "Stubborn Mule Restaurant & Brewery, 501 N Howard Ave, Landrum, SC"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Furever Brunch Club: meet adoptable pups (11am-2pm)",
+    "url": "https://www.foothillshumanesociety.org/event-details/furever-brunch-club-2026-12-13-11-00",
+    "place": "Stubborn Mule Restaurant & Brewery, 501 N Howard Ave, Landrum, SC"
    }
-  ]
+  ],
+  "events_url": "https://www.foothillshumanesociety.org/event-list",
+  "programs_url": "https://www.foothillshumanesociety.org/foster",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NC",
@@ -467,7 +482,12 @@
   "email_main": "",
   "phone": "(704) 228-1934",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/13515484801"
+  "osm": "node/13515484801",
+  "events_url": "https://piedmontanimalrescue.com/upcoming-events/",
+  "programs_url": "https://piedmontanimalrescue.com/volunteer/",
+  "contact_url": "https://piedmontanimalrescue.com/contact/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NC",
@@ -501,7 +521,11 @@
   "email_main": "spca@spcawake.org",
   "phone": "(919) 772-2326",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/233193639"
+  "osm": "way/233193639",
+  "events_url": "https://spcawake.org/events/",
+  "programs_url": "https://spcawake.org/get-involved/foster-care-network/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NC",
@@ -518,7 +542,10 @@
   "email_main": "ucadopt@unioncountync.gov",
   "phone": "(704) 283-2308",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/596250821"
+  "osm": "way/596250821",
+  "programs_url": "https://www.unioncountysheriffsoffice.com/services/animal-services/animal-shelter-volunteer-information-and-application",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NC",
@@ -535,7 +562,10 @@
   "email_main": "info@yanceyhumanesociety.com",
   "phone": "(828) 682-9510",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/617892815"
+  "osm": "way/617892815",
+  "programs_url": "https://yanceyhumanesociety.org/volunteer/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NC",
@@ -571,8 +601,36 @@
     "title": "Fun-Sized Saturdays: small-dog adoption appointments",
     "url": "https://savinggracenc.org/calendar/",
     "place": "Saving Grace, 13400 Old Creedmoor Rd, Wake Forest, NC"
+   },
+   {
+    "date": "2026-12-11",
+    "title": "Fun-Sized Fridays: small-dog adoption appointments",
+    "url": "https://savinggracenc.org/calendar/",
+    "place": "Saving Grace, 13400 Old Creedmoor Rd, Wake Forest, NC"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Fun-Sized Saturdays: small-dog adoption appointments",
+    "url": "https://savinggracenc.org/calendar/",
+    "place": "Saving Grace, 13400 Old Creedmoor Rd, Wake Forest, NC"
+   },
+   {
+    "date": "2026-12-18",
+    "title": "Fun-Sized Fridays: small-dog adoption appointments",
+    "url": "https://savinggracenc.org/calendar/",
+    "place": "Saving Grace, 13400 Old Creedmoor Rd, Wake Forest, NC"
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Fun-Sized Saturdays: small-dog adoption appointments",
+    "url": "https://savinggracenc.org/calendar/",
+    "place": "Saving Grace, 13400 Old Creedmoor Rd, Wake Forest, NC"
    }
-  ]
+  ],
+  "events_url": "https://savinggracenc.org/calendar/",
+  "programs_url": "https://savinggracenc.org/sleepover/",
+  "contact_url": "https://savinggracenc.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NC",
@@ -589,7 +647,12 @@
   "email_main": "information@wataugahumane.org",
   "phone": "(828) 264-7865",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/743552301"
+  "osm": "way/743552301",
+  "events_url": "https://wataugahumane.org/events",
+  "programs_url": "https://wataugahumane.org/blog/posts/100",
+  "contact_url": "https://wataugahumane.org/contact",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NC",
@@ -606,7 +669,9 @@
   "email_main": "",
   "phone": "(336) 372-8053",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/747443892"
+  "osm": "way/747443892",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NC",
