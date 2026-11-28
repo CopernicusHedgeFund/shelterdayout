@@ -146,12 +146,15 @@
   "animals": "Cats",
   "offers": "Cat visits",
   "url": "https://www.pawsandclawscatrescue.org/visitus",
-  "notes": "Book a 45-minute visit online ($15 donation per person) on Tuesdays, Thursdays or Saturdays to play with adoptable cats at the Evanston adoption center, no adoption interest needed.",
+  "notes": "Book a 45-minute visit online ($15 donation per person) on Tuesdays, Thursdays or Saturdays to play with adoptable cats at the Evanston adoption center, no adoption interest needed. Also ticketed Cat Yoga sessions with kittens at the adoption center (Dec 5, 12 and 19).",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@pawsandclawscatrescue.org",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://www.pawsandclawscatrescue.org/upcoming-events",
+  "programs_url": "https://www.pawsandclawscatrescue.org/visitus",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "IL",
@@ -263,8 +266,12 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
-  "source_list": "shelter website"
+  "email_main": "catnapvet@yahoo.com",
+  "source_list": "shelter website",
+  "events_url": "https://www.catnapfromtheheart.org/post/upcoming-cat-adoption-events-in-chicago",
+  "contact_url": "https://www.catnapfromtheheart.org/contact-4",
+  "phone": "(708) 352-3914",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "IL",
@@ -279,7 +286,10 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "CloversCatClub@gmail.com",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "phone": "(309) 319-2838",
+  "programs_url": "https://cloverscatclub.org/foster/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "IL",
@@ -295,23 +305,27 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(309) 888-5060"
+  "phone": "(309) 888-5060",
+  "programs_url": "https://www.mcleancountyil.gov/969/Volunteer-at-Animal-Services",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "IL",
   "city": "Peoria",
   "org": "Peoria County Animal Protection Services",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Dog Day Out Program",
+  "status": "Volunteers only",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.peoriacounty.gov/152/Adopt-a-New-Pet",
-  "notes": "",
+  "offers": "Day trip",
+  "url": "https://www.peoriacounty.gov/996/Fostering",
+  "notes": "Volunteers take long-term shelter dogs out for a day of enrichment and to meet potential adopters; volunteers complete an orientation and training first.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(309) 672-2440"
+  "phone": "(309) 672-2440",
+  "programs_url": "https://www.peoriacounty.gov/996/Fostering",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "IL",
@@ -741,8 +755,42 @@
     "title": "Happy Meowlidays",
     "url": "https://stsff.com/event/happy-meowlidays/",
     "place": "St. Sophia's Forgotten Felines, 525 W. Roosevelt Rd, Wheaton, IL"
+   },
+   {
+    "date": "2027-01-03",
+    "title": "Elmhurst Petco Adoptions",
+    "url": "https://stsff.com/events/list/",
+    "place": "Elmhurst Petco, 199 IL-83, Elmhurst, IL"
+   },
+   {
+    "date": "2027-01-08",
+    "title": "Great American Cat Show (adoption event)",
+    "url": "https://stsff.com/events/list/",
+    "place": "Tinley Park Convention Center, 18451 Convention Center Dr, Tinley Park, IL",
+    "end": "2027-01-10"
+   },
+   {
+    "date": "2027-02-07",
+    "title": "Elmhurst Petco Adoptions",
+    "url": "https://stsff.com/events/list/",
+    "place": "Elmhurst Petco, 199 IL-83, Elmhurst, IL"
+   },
+   {
+    "date": "2027-02-27",
+    "title": "Lincoln State Cat Show Adoption Event",
+    "url": "https://stsff.com/events/list/",
+    "place": "Kane County Fairgrounds, 525 S Randall Rd, St. Charles, IL",
+    "end": "2027-02-28"
+   },
+   {
+    "date": "2027-03-07",
+    "title": "Elmhurst Petco Adoptions",
+    "url": "https://stsff.com/events/list/",
+    "place": "Elmhurst Petco, 199 IL-83, Elmhurst, IL"
    }
-  ]
+  ],
+  "events_url": "https://stsff.com/events/list/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "IL",
