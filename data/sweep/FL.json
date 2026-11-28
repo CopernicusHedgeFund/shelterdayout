@@ -14,7 +14,8 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(305) 468-5900",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -25,13 +26,17 @@
   "animals": "Dogs",
   "offers": "Day trip (overnight possible with pre-approval, max 24 hours)",
   "url": "https://discover.pbc.gov/publicsafety/animalcare/Pages/Doggiedaycation.aspx",
-  "notes": "Open to approved Palm Beach County residents age 18+ (no out-of-county residents). Outings are scheduled by email at least 24 hours in advance. Available Mon-Fri 12-5 PM, Sat 12-4 PM, Sun 12-3 PM.",
+  "notes": "Approved Palm Beach County residents 18+ (photo ID with PBC address) apply via the Doggie Daycation form and complete a foster application; schedule outings 24+ hours ahead by emailing acc-doggiedayout@pbc.gov. Pick-up Mon-Fri 12-5pm, Sat 12-4pm, Sun 12-3pm; pre-approved overnights up to 24 hours. ACC supplies leash, collar, bags, treats and a guide.",
   "checked": "November 2026",
   "email_program": "acc-doggiedayout@pbc.gov",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(561) 233-1200",
-  "events": []
+  "events": [],
+  "programs_url": "https://discover.pbc.gov/publicsafety/animalcare/Pages/Doggiedaycation.aspx",
+  "events_url": "https://discover.pbc.gov/publicsafety/animalcare/Lists/Newsroom/news_archive.aspx",
+  "contact_url": "https://survey.pbcgov.com/s3/Contact-ACC",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -56,7 +61,11 @@
     "url": "https://www.friendsofstrays.org/latest-news,friends-of-strays-hosts-adopt-local-adoption-special",
     "place": "Friends of Strays, 2911 47th Ave N (dogs) / Cat Box Adoption Center, 3015 46th Ave N, St. Petersburg"
    }
-  ]
+  ],
+  "events_url": "https://www.friendsofstrays.org/events",
+  "programs_url": "https://www.friendsofstrays.org/doggydayout",
+  "contact_url": "https://www.friendsofstrays.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -70,7 +79,7 @@
   "notes": "Free (suggested $20 minimum donation); no sign-up needed, come during adoption hours (weekdays 12-7pm, weekends 10am-5pm). Must be 18+ to take a dog out; minors may join with a parent or guardian. Dogs return one hour before closing; paused during free/name-your-price adoption events.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "adoptions@jaxhumane.org",
+  "email_main": "info@jaxhumane.org",
   "source_list": "shelter website",
   "phone": "(904) 725-8766",
   "events": [
@@ -101,7 +110,11 @@
     "place": "Jacksonville Humane Society, 8464 Beach Blvd, Jacksonville",
     "end": "2026-12-17"
    }
-  ]
+  ],
+  "events_url": "https://jaxhumane.org/upcoming-events/",
+  "programs_url": "https://jaxhumane.org/get-involved/dog-day-out/",
+  "contact_url": "https://jaxhumane.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -118,7 +131,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(954) 359-1313",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.broward.org/animal/ProgramServices/browardbuddies",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -135,18 +150,22 @@
   "email_main": "info@pbhsnaples.org",
   "source_list": "shelter website",
   "phone": "(239) 643-1555",
-  "events": []
+  "events": [],
+  "programs_url": "https://pbhsnaples.org/recess/",
+  "events_url": "https://pbhsnaples.org/events/",
+  "contact_url": "https://pbhsnaples.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
   "city": "Lakeland",
   "org": "SPCA Florida",
-  "program": "Doggie Dates & Doggie Overnights",
+  "program": "Doggie Dates & Doggie Overnights / Feline Field Trips",
   "status": "Open to public",
-  "animals": "Dogs",
-  "offers": "Day trip, 1-2 night sleepover",
+  "animals": "Dogs and cats",
+  "offers": "Day trip, 1-2 night sleepover; cat field trips and overnights",
   "url": "https://www.spcaflorida.org/doggiedate",
-  "notes": "$10 per date; $10 per day for overnights (1-2 nights). No appointment: visit the Adoption Center (5850 Brannen Rd S) after 11am. Dates return by 4pm; overnights return by 4pm weekends / 4:30pm weekdays. No dog parks, no contact with other animals, no long-distance travel. Questions: 863-577-4615.",
+  "notes": "$10 per date; $10 per day for overnights (1-2 nights). No appointment: visit the Adoption Center (5850 Brannen Rd S) after 11am. Dates return by 4pm; overnights return by 4pm weekends / 4:30pm weekdays. No dog parks, no contact with other animals. Feline Field Trips take an adoptable cat out in a backpack ($10), and Feline Overnights ($10 per day) let you host a cat at home. Questions: 863-577-4615.",
   "checked": "November 2026",
   "email_program": "rentadog@spcaflorida.org",
   "email_main": "adopt@spcaflorida.org",
@@ -166,7 +185,11 @@
     "url": "https://www.spcaflorida.org/events",
     "place": "Petco, 4139 US Hwy 98 N, Lakeland"
    }
-  ]
+  ],
+  "programs_url": "https://www.spcaflorida.org/doggiedate",
+  "events_url": "https://www.spcaflorida.org/events",
+  "contact_url": "https://www.spcaflorida.org/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -190,7 +213,11 @@
     "place": "SPCA of Brevard Adoption Center, 6035 Sisson Rd, Titusville"
    }
   ],
-  "phone": "(321) 567-3615"
+  "phone": "(321) 567-3615",
+  "events_url": "https://www.spcabrevard.com/events",
+  "programs_url": "https://www.spcabrevard.com/borrowed-buddies",
+  "contact_url": "https://www.spcabrevard.com/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -207,7 +234,11 @@
   "email_main": "info@justinbartlett.org",
   "source_list": "shelter website",
   "phone": "(561) 795-9999",
-  "events": []
+  "events": [],
+  "events_url": "https://justinbartlettanimalrescue.org/events/",
+  "programs_url": "https://justinbartlettanimalrescue.org/resources/take-a-dog-for-a-date-day/",
+  "contact_url": "https://justinbartlettanimalrescue.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -231,7 +262,11 @@
     "place": "5000 Fruitville Rd., Sarasota"
    }
   ],
-  "phone": "(941) 747-8808"
+  "phone": "(941) 747-8808",
+  "events_url": "https://humanemanatee.org/news/events-calendar/",
+  "programs_url": "https://humanemanatee.org/shelter/sleepover-program/",
+  "contact_url": "https://humanemanatee.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -247,7 +282,10 @@
   "email_program": "",
   "email_main": "catscaffeinetampa@gmail.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://catscaffeine.com/book-a-visit",
+  "contact_url": "https://catscaffeine.com/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -296,7 +334,11 @@
     "url": "https://humane.org/events/s-venice-pet-supermarket-adoption-event-4/",
     "place": "Pet Supermarket, South Venice"
    }
-  ]
+  ],
+  "events_url": "https://humane.org/events-calendar/",
+  "programs_url": "https://humane.org/foster-care-program/",
+  "contact_url": "https://humane.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -314,7 +356,9 @@
   "phone": "(352) 671-8700",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/6302473412",
-  "events": []
+  "events": [],
+  "programs_url": "https://animalservices.marionfl.org/animal-center/fido-project",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
