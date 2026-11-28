@@ -2119,7 +2119,10 @@
   "email_program": "",
   "email_main": "aadams@sandersvillega.org",
   "source_list": "shelter website",
-  "phone": "(478) 552-2756"
+  "phone": "(478) 552-2756",
+  "events_url": "https://www.sandersvillega.org/calendar.cfm",
+  "contact_url": "https://www.sandersvillega.org/animalcontrol.cfm",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -2135,7 +2138,9 @@
   "email_program": "",
   "email_main": "MetterAnimalShelter@yahoo.com",
   "source_list": "shelter website",
-  "phone": "(912) 685-7877"
+  "phone": "(912) 685-7877",
+  "contact_url": "https://www.pawsheartsandhands.org/contact-shelter",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -2150,7 +2155,10 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "animalshelter@meriwethercountyga.gov",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "phone": "(706) 672-2966",
+  "contact_url": "https://meriwethercountyga.gov/Directory.aspx?did=8",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -2166,7 +2174,10 @@
   "email_program": "animalarkrescue@ymail.com",
   "email_main": "animalarkrescue@ymail.com",
   "source_list": "shelter website",
-  "phone": "(706) 289-8495"
+  "phone": "(706) 289-8495",
+  "programs_url": "https://animalarkrescue.com/dog-outings/",
+  "events_url": "https://animalarkrescue.com/events-2/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -2175,9 +2186,9 @@
   "program": "Dog's Day Out",
   "status": "Open to public",
   "animals": "Dogs",
-  "offers": "Day trip",
+  "offers": "Day trip; holiday foster (Operation Silent Night)",
   "url": "https://pawshumane.org/get-involved/volunteer/",
-  "notes": "Adults 18+ with valid ID complete an online application, sign a waiver and pick a dog for an outing (hikes, park strolls) during business hours; dogs must be back at least 1 hour before closing. Listed on the volunteer page; no fee listed.",
+  "notes": "Adults 18+ with valid ID complete an online application, sign a waiver and pick a dog for an outing (hikes, park strolls) during business hours; dogs must be back at least 1 hour before closing. Listed on the volunteer page; no fee listed. Operation Silent Night holiday foster runs Dec 21, 2026 to Jan 4, 2027.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "adoptions@pawshumane.org",
@@ -2187,21 +2198,27 @@
     "date": "2026-11-28",
     "title": "Petco Adoption Event",
     "url": "https://pawshumane.org/event/petco-adoption-event-8/",
-    "place": "Petco"
+    "place": "Petco, 5550 Whittlesey Blvd Ste 100, Columbus"
    },
    {
     "date": "2026-11-29",
     "title": "PetSmart Adoption Event",
     "url": "https://pawshumane.org/event/petsmart-adoption-event-7/",
-    "place": "PetSmart"
+    "place": "PetSmart, 1591 Bradley Park Dr, Columbus"
    },
    {
     "date": "2026-12-01",
     "title": "BISSELL Empty the Shelters Holiday Hope Adoption Event",
     "url": "https://pawshumane.org/event/bissell-pet-foundations-empty-the-shelters-holiday-hope-adoption-event/",
-    "place": "Paws Humane"
+    "place": "Paws Humane, 4900 Milgen Rd, Columbus",
+    "end": "2026-12-11"
    }
-  ]
+  ],
+  "phone": "(706) 565-0035",
+  "events_url": "https://pawshumane.org/pawsevents/",
+  "programs_url": "https://pawshumane.org/get-involved/volunteer/",
+  "contact_url": "https://pawshumane.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -2218,7 +2235,9 @@
   "email_main": "",
   "phone": "(229) 888-7387",
   "source_list": "shelter website",
-  "osm": "node/5769423511"
+  "osm": "node/5769423511",
+  "programs_url": "https://albanyhumane.org/doggy-dates",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -2232,10 +2251,14 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@thomasvillehumane.org",
   "phone": "(229) 228-0613",
   "source_list": "shelter website",
-  "osm": "way/637961658"
+  "osm": "way/637961658",
+  "events_url": "https://www.thomasvillehumane.org/events-1",
+  "programs_url": "https://www.thomasvillehumane.org/volunteer",
+  "contact_url": "https://www.thomasvillehumane.org/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -2268,7 +2291,11 @@
   "email_program": "",
   "email_main": "info@humanesocietyofvaldosta.org",
   "source_list": "shelter website",
-  "phone": "(229) 247-3266"
+  "phone": "(229) 247-3266",
+  "events_url": "https://www.humanesocietyofvaldosta.org/upcoming-events/",
+  "programs_url": "https://www.humanesocietyofvaldosta.org/foster/",
+  "contact_url": "https://www.humanesocietyofvaldosta.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -2318,7 +2345,10 @@
   "email_program": "",
   "email_main": "admin@sumterhumanesociety.org",
   "source_list": "shelter website",
-  "phone": "(229) 924-0268"
+  "phone": "(229) 924-0268",
+  "contact_url": "https://sumterhumanesociety.org/#contact",
+  "events_url": "https://sumterhumanesociety.org/#events",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
@@ -2334,7 +2364,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(229) 386-7850"
+  "phone": "(229) 382-7387",
+  "contact_url": "https://www.tiftcounty.org/contact_us.php",
+  "programs_url": "https://www.tiftcounty.org/departments/animal_control/about_us.php",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "GA",
