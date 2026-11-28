@@ -376,7 +376,9 @@
   "phone": "(850) 926-0902",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/7806702943",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.mywakulla.com/departments/public_safety/animal_services/animal_adoption_center.php",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -394,7 +396,10 @@
   "phone": "(407) 665-5201",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/8942085962",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.seminolecountyfl.gov/departments-services/prepare-seminole/animal-services/hound-around-town",
+  "events_url": "https://www.seminolecountyfl.gov/departments-services/prepare-seminole/animal-services/paws-and-claus",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -408,7 +413,7 @@
   "notes": "Take an adoptable dog out for an hour, a night or up to a week (coffee run, park walk, movie-night sleepover). Apply with the Doggy Date application form by email or in person at 752 Lovejoy Rd NW. Adoption hours daily 10am-4:30pm. Age/ID rules not stated.",
   "checked": "November 2026",
   "email_program": "dogadoptions@paws-shelter.org",
-  "email_main": "dogadoptions@paws-shelter.org",
+  "email_main": "customerservice@paws-shelter.org",
   "phone": "(850) 243-1525",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/9270430675",
@@ -419,7 +424,11 @@
     "url": "https://www.paws-shelter.org/pawsandclaus",
     "place": "Wood Foot Beer Co. and Pizza Kitchen, Fort Walton Beach"
    }
-  ]
+  ],
+  "events_url": "https://www.paws-shelter.org/events",
+  "programs_url": "https://www.paws-shelter.org/copy-of-doggy-date",
+  "contact_url": "https://www.paws-shelter.org/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -433,7 +442,7 @@
   "notes": "One-day foster outing with a long-term shelter dog; same-day return. Adults 18+ who can transport the dog. Sign-up: complete the Bark Around Town questionnaire, contact the Foster Care team, then schedule via Volgistics account. Questions: 305-255-4032. Adoption center: 16101 W Dixie Hwy, North Miami Beach; adoptions Tue-Sun 12-6:30pm.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@humanesocietymiami.org",
   "phone": "(305) 696-0800",
   "source_list": "shelter website",
   "osm": "node/10738321328",
@@ -444,7 +453,11 @@
     "url": "https://www.humanesocietymiami.org/rescuewonderland",
     "place": "Humane Society of Greater Miami, 16101 W Dixie Hwy, North Miami Beach"
    }
-  ]
+  ],
+  "events_url": "https://apps.humanesocietymiami.org/upcoming-events?EV=295",
+  "programs_url": "https://www.humanesocietymiami.org/bark-around-town/",
+  "contact_url": "https://www.humanesocietymiami.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -462,7 +475,10 @@
   "phone": "(863) 324-5227",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/13654760301",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.humanesocietyofpolkcounty.org/donate/volunteering/",
+  "contact_url": "https://www.humanesocietyofpolkcounty.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -480,7 +496,10 @@
   "phone": "(904) 321-2267",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/14334426714",
-  "events": []
+  "events": [],
+  "programs_url": "https://catsangels.org/volunteer/",
+  "contact_url": "https://catsangels.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -498,7 +517,11 @@
   "phone": "(727) 328-7738",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/295556643",
-  "events": []
+  "events": [],
+  "events_url": "https://petpalanimalshelter.com/events/list/",
+  "programs_url": "https://petpalanimalshelter.com/volunteer/",
+  "contact_url": "https://petpalanimalshelter.com/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -523,7 +546,11 @@
     "title": "Home for the Holidays - $25 adoptions for all pets",
     "url": "https://hstc1.org/Home-for-the-Holidays"
    }
-  ]
+  ],
+  "programs_url": "https://hstc1.org/Foster",
+  "events_url": "https://hstc1.org/events",
+  "contact_url": "https://hstc1.org/Contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -549,25 +576,33 @@
     "url": "https://hsvb.org/event/bissell-pet-foundations-empty-the-shelter-holiday-hope-adoption-event/",
     "place": "Humane Society of Vero Beach & Indian River County, 6230 77th Street, Vero Beach"
    }
-  ]
+  ],
+  "events_url": "https://hsvb.org/events/",
+  "programs_url": "https://hsvb.org/adopt/doggy-day-out/",
+  "contact_url": "https://hsvb.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
   "city": "Sebastian",
   "org": "H.A.L.O. No-Kill Rescue",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://halorescuefl.org/",
-  "notes": "No-kill shelter at 710 Jackson St., Sebastian. No day-out program found on site.",
+  "program": "Daycations & Slumber Parties (Advanced Animal Encounters)",
+  "status": "Volunteers only",
+  "animals": "Dogs",
+  "offers": "Day trip, sleepover",
+  "url": "https://halorescuefl.org/get-involved/volunteer-main-shelter/",
+  "notes": "Volunteers who have completed orientation (last Sunday of each month, 1pm, Sebastian) and 50 volunteer hours, plus an approved foster application, can take a dog on a pre-approved daycation (hike, beach, pool, couch cuddles) or host an overnight slumber party. Volunteer age 17+, or 15-16 with a parent.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "jerat@halorescuefl.org",
   "email_main": "halonokillrescue@gmail.com",
   "phone": "(772) 589-7297",
   "source_list": "shelter website",
   "osm": "way/470810249",
-  "events": []
+  "events": [],
+  "events_url": "https://halorescuefl.org/get-involved/events/",
+  "programs_url": "https://halorescuefl.org/get-involved/volunteer-main-shelter/",
+  "contact_url": "https://halorescuefl.org/about-us/our-locations/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
@@ -585,7 +620,11 @@
   "phone": "(904) 630-2489",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/493862652",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.jacksonville.gov/departments/office-of-administrative-services/animal-care-and-protective-services/our-stories/dogs-around-duval",
+  "events_url": "https://www.jacksonville.gov/departments/office-of-administrative-services/animal-care-and-protective-services/events",
+  "contact_url": "https://www.jacksonville.gov/departments/office-of-administrative-services/animal-care-and-protective-services/shelter-info/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "FL",
