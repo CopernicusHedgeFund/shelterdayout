@@ -3595,7 +3595,7 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@sbhumane.org",
   "source_list": "shelter website",
   "events": [
    {
@@ -3605,7 +3605,11 @@
     "url": "https://sbhumane.org/"
    }
   ],
-  "phone": "(805) 964-4777"
+  "phone": "(805) 964-4777",
+  "events_url": "https://sbhumane.org/events/",
+  "programs_url": "https://sbhumane.org/volunteer/",
+  "contact_url": "https://sbhumane.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3615,43 +3619,56 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.svaca.com/",
+  "url": "https://www.svaca.com/adoptions",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "programs_url": "https://www.svaca.com/how-to-help",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
   "city": "Santa Cruz",
   "org": "Santa Cruz County Animal Shelter - Santa Cruz",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.scanimalshelter.org/",
-  "notes": "Public entrance 1001 Rodriguez St.",
+  "program": "Dog volunteer outings & sleepovers",
+  "status": "Volunteers only",
+  "animals": "Dogs",
+  "offers": "Day trips, sleepovers",
+  "url": "https://www.scanimalshelter.org/becoming-a-volunteer/",
+  "notes": "Trained dog volunteers (in-person orientation at 1001 Rodriguez St. and a 6-month commitment) can take shelter dogs on community outings and relaxing sleepovers, besides walks, play and cuddle-room time.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "programs_url": "https://www.scanimalshelter.org/becoming-a-volunteer/",
+  "contact_url": "https://www.scanimalshelter.org/contact-us/",
+  "phone": "(831) 454-7200",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
   "city": "Santa Cruz",
   "org": "Santa Cruz SPCA",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Slumber Party (overnight foster)",
+  "status": "Volunteers only",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://spcasc.org/",
-  "notes": "2685 Chanticleer Ave; open Tue-Sun 11am-6pm.",
+  "offers": "Sleepover",
+  "url": "https://spcasc.org/who-we-are/faqs/",
+  "notes": "Approved fosters (foster application, handbook and volunteer orientation) can come to the shelter between 5 and 6pm any day to pick an overnight guest, returned by 11am the next day.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@spcasc.org",
   "source_list": "shelter website",
-  "phone": "(831) 465-5000"
+  "phone": "(831) 465-5000",
+  "events": [],
+  "events_url": "https://spcasc.org/events/month/",
+  "programs_url": "https://spcasc.org/who-we-are/faqs/",
+  "contact_url": "https://spcasc.org/who-we-are/locations-and-contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3680,7 +3697,7 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@sbhumane.org",
   "source_list": "shelter website",
   "events": [
    {
@@ -3690,7 +3707,11 @@
     "url": "https://sbhumane.org/"
    }
   ],
-  "phone": "(805) 964-4777"
+  "phone": "(805) 964-4777",
+  "events_url": "https://sbhumane.org/events/",
+  "programs_url": "https://sbhumane.org/volunteer/",
+  "contact_url": "https://sbhumane.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3712,17 +3733,35 @@
   "state": "CA",
   "city": "Santa Paula",
   "org": "Canine Adoption and Rescue League (C.A.R.L.)",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Volunteer offsite outings",
+  "status": "Volunteers only",
   "animals": "Dogs",
-  "offers": "",
-  "url": "https://carldogs.org/",
-  "notes": "Dogs housed at CARL's Pet Care Center / Burnice Kraemer Sanctuary in Santa Paula; public visiting not confirmed.",
+  "offers": "Day trips",
+  "url": "https://carldogs.org/how-to-help/volunteer/",
+  "notes": "Volunteers 18+ may take CARL dogs offsite, with approval, to show them to the public and see how they do outside the kennel.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@carldogs.org",
   "source_list": "shelter website",
-  "phone": "(805) 644-7387"
+  "phone": "(805) 644-7387",
+  "events": [
+   {
+    "date": "2026-12-05",
+    "title": "Mobile adoption at Ventura Winter Wine Walk (4-7pm)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "560 E. Main St., Ventura"
+   },
+   {
+    "date": "2026-12-06",
+    "title": "Mobile adoption at Strey Cellars' Puppies & Pinot (noon-4pm)",
+    "url": "https://carldogs.org/events-2/strey-cellars-puppies-pinot/",
+    "place": "951 Rice Ave., Oxnard"
+   }
+  ],
+  "events_url": "https://carldogs.org/adopt/mobile-adoptions/",
+  "programs_url": "https://carldogs.org/how-to-help/volunteer/",
+  "contact_url": "https://carldogs.org/contact/contact-carl/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -3732,13 +3771,17 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://santapaulaarc.org/",
+  "url": "https://santapaulaarc.org/adoption/",
   "notes": "Open Tue-Sun 10am-5pm.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@santapaulaarc.org",
   "source_list": "shelter website",
-  "phone": "(805) 525-8609"
+  "phone": "(805) 525-8609",
+  "events": [],
+  "programs_url": "https://santapaulaarc.org/volunteer/",
+  "contact_url": "https://santapaulaarc.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4313,7 +4356,12 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "programs_url": "https://www.scanimalshelter.org/becoming-a-volunteer/",
+  "contact_url": "https://www.scanimalshelter.org/contact-us/",
+  "phone": "(831) 454-7200",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
