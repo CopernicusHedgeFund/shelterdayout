@@ -2339,7 +2339,11 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(530) 533-7636"
+  "phone": "(530) 533-7636",
+  "events": [],
+  "contact_url": "https://northwestspca.org/index.php/contact-us",
+  "programs_url": "https://northwestspca.org/index.php/adopt-a-pet",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2370,7 +2374,12 @@
   "email_program": "",
   "email_main": "info@animalfriendsrescue.org",
   "source_list": "shelter website",
-  "phone": "(831) 333-0722"
+  "phone": "(831) 333-0722",
+  "events": [],
+  "events_url": "https://animalfriendsrescue.org/pages/paws-around-town",
+  "programs_url": "https://animalfriendsrescue.org/pages/foster-a-pet",
+  "contact_url": "https://animalfriendsrescue.org/pages/about-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2405,7 +2414,7 @@
   "notes": "Take an adoptable, behavior-team-approved dog out for a hike, park visit or a few hours at home; harness, leash and Adopt Me gear provided and a short report is requested. Pick one or two dogs from the website and book a pickup appointment in advance with the Foster Department.",
   "checked": "November 2026",
   "email_program": "foster@psanimalshelter.org",
-  "email_main": "",
+  "email_main": "info@psanimalshelter.org",
   "source_list": "shelter website",
   "events": [
    {
@@ -2421,7 +2430,11 @@
     "place": "PetSmart Palm Springs, 5601 Ramon Rd E"
    }
   ],
-  "phone": "(760) 416-5718"
+  "phone": "(760) 416-5718",
+  "events_url": "https://psanimalshelter.org/events/",
+  "programs_url": "https://psanimalshelter.org/support/foster/",
+  "contact_url": "https://psanimalshelter.org/about/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2449,16 +2462,21 @@
   "city": "Palo Alto",
   "org": "Palo Alto Animal Shelter (Pets In Need)",
   "program": "Doggy Day Out",
-  "status": "Volunteers only",
+  "status": "Open to public",
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://www.petsinneed.org/doggy-day-out/",
-  "notes": "For Pets In Need volunteers (sign up online). Outings run 9:30am-12:30pm; an adult 18+ must be responsible for the dog, kids 5+ may come along. Staff assign the dog and email details the day before.",
+  "notes": "Drop-in outing anyone can book online (no training needed): take a shelter dog on a 3-hour field trip, 9:30am-12:30pm, to a park, trail or home; an adult must be responsible for the dog (kids 5+ can come, under 16 can't hold the leash), no dog parks or off-leash areas. Staff assign the dog and email which shelter to go to between 5 and 6pm the day before.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "info@petsinneed.org",
   "email_main": "info@petsinneed.org",
   "source_list": "shelter website",
-  "phone": "(650) 496-5971"
+  "phone": "(650) 496-5971",
+  "events": [],
+  "events_url": "https://www.petsinneed.org/events/",
+  "programs_url": "https://www.petsinneed.org/doggy-day-out/",
+  "contact_url": "https://www.petsinneed.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2474,7 +2492,11 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(530) 547-7387"
+  "phone": "(530) 547-7387",
+  "events": [],
+  "events_url": "https://acawl.org/events/",
+  "contact_url": "https://acawl.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2489,7 +2511,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "contact_url": "https://www.townofparadise.com/animal",
+  "programs_url": "https://www.townofparadise.com/animal/page/paradise-animal-shelter-helpers-pash-volunteer-form",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2499,13 +2525,17 @@
   "status": "No program yet",
   "animals": "Cats and dogs",
   "offers": "",
-  "url": "https://www.cathouseonthekings.com/contact.php",
+  "url": "https://www.cathouseonthekings.com/",
   "notes": "Visits by appointment, 1-4 pm daily.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@cathouseonthekings.com",
   "source_list": "shelter website",
-  "phone": "(559) 638-8696"
+  "phone": "(559) 638-8696",
+  "events": [],
+  "events_url": "https://www.cathouseonthekings.com/news.php",
+  "contact_url": "https://www.cathouseonthekings.com/contact.php",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2638,7 +2668,11 @@
     "url": "https://cchumane.org/event/cat-adoption-event-121226/",
     "place": "3341 Vincent Rd, Pleasant Hill"
    }
-  ]
+  ],
+  "events_url": "https://cchumane.org/events/",
+  "programs_url": "https://cchumane.org/programs/cat-program/",
+  "contact_url": "https://cchumane.org/about-us/contact-us1/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2685,7 +2719,11 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(510) 900-2275"
+  "phone": "(510) 900-2275",
+  "events": [],
+  "programs_url": "https://www.milofoundation.org/volunteer-program/",
+  "contact_url": "https://www.milofoundation.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2709,7 +2747,11 @@
     "url": "https://ivhsspca.org/event/bark-after-dark-2-2/2026-12-16/",
     "place": "Inland Valley Humane Society & SPCA, Pomona"
    }
-  ]
+  ],
+  "events_url": "https://ivhsspca.org/calendar-of-events/",
+  "programs_url": "https://ivhsspca.org/daycation/",
+  "contact_url": "https://ivhsspca.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2740,7 +2782,10 @@
   "email_program": "",
   "email_main": "pcac@countyofplumas.com",
   "source_list": "shelter website",
-  "phone": "(530) 283-3673"
+  "phone": "(530) 283-3673",
+  "events": [],
+  "contact_url": "https://www.plumascounty.us/524/Animal-Services",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2754,9 +2799,13 @@
   "notes": "re-check.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "RCPets@CityofRC.us",
   "source_list": "shelter website",
-  "phone": "(909) 466-7387"
+  "phone": "(909) 466-7387",
+  "events": [],
+  "programs_url": "https://www.cityofrc.us/everything-we-do/volunteers",
+  "contact_url": "https://www.cityofrc.us/animal-center",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2771,7 +2820,13 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "phone": "(858) 756-4117",
+  "events_url": "https://animalcenter.org/event-calendar/",
+  "programs_url": "https://animalcenter.org/get-involved/volunteer/foster/",
+  "contact_url": "https://animalcenter.org/about/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -2825,16 +2880,21 @@
   "city": "Redwood City",
   "org": "Redwood City Animal Shelter (Pets In Need)",
   "program": "Doggy Day Out",
-  "status": "Volunteers only",
+  "status": "Open to public",
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://www.petsinneed.org/doggy-day-out/",
-  "notes": "For Pets In Need volunteers (sign up online). Outings run 9:30am-12:30pm; an adult 18+ must be responsible for the dog, kids 5+ may come along. Staff assign the dog and email details the day before.",
+  "notes": "Drop-in outing anyone can book online (no training needed): take a shelter dog on a 3-hour field trip, 9:30am-12:30pm, to a park, trail or home; an adult must be responsible for the dog (kids 5+ can come, under 16 can't hold the leash), no dog parks or off-leash areas. Staff assign the dog and email which shelter to go to between 5 and 6pm the day before.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "info@petsinneed.org",
   "email_main": "info@petsinneed.org",
   "source_list": "shelter website",
-  "phone": ""
+  "phone": "(650) 367-1405",
+  "events": [],
+  "events_url": "https://www.petsinneed.org/events/",
+  "programs_url": "https://www.petsinneed.org/doggy-day-out/",
+  "contact_url": "https://www.petsinneed.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
