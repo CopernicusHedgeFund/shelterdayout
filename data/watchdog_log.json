@@ -68,5 +68,16 @@
   "entries_done_by_watchdog": 4,
   "site_ok": false,
   "site_note": "shelteradoption.com/events/ is current (651 upcoming dates = the build pulled at 18:37Z). But the live homepage serves an old page: 3,291 shelters / 269 events, title suffix '| ShelterAdoption', about 523 KB, against the built 4,102 shelters / 660 events, 42 KB. No version in git history matches, so something on the host is serving '/' (a leftover file or a cached copy), not the build. First sighting, so no email yet; email Ward if the next run still sees it. shelterdayout.com not checked (no search results). Build healthy: 782 programs + 3320 other shelters, ShelterAdoption 4102 shelters, 660 events, 9652 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events. Runs: R9-04 IL (already logged as failed), R9-05 MI, R9-06 OH, R9-07 NY, R9-08 GA ok; R9-09 FL (fired 19:00Z) committing. Watchdog did 4 TX A-K entries (El Paso Animal Services, Aggieland Humane Society, Friends of Rescue Animals, Humane Society of North Texas); City of Irving pages failed at the site, left unchecked. TX A-K now 173 of 195 without checked_on; IL 98 of 177."
+ },
+ {
+  "at": "2026-11-28T20:50Z",
+  "runs_checked": 5,
+  "failed": [],
+  "causes_fixed": [
+   "watchdog.md: live-site reader route marked unreliable (record null when refused); noted TX city-gov sites fail at the site through the reader"
+  ],
+  "entries_done_by_watchdog": 2,
+  "site_ok": null,
+  "site_note": "Reader refused https://shelteradoption.com/ and /events/ with PROVENANCE_REQUIRED (searches only returned /find-a-vet/virginia/, which loaded and matched the build: 381 clinics). So the old-homepage issue (3,291 shelters) could not be re-checked; no email sent. shelterdayout.com: no search results. Build healthy: 784 programs + 3318 other shelters, ShelterAdoption 4102 shelters, 664 events, 9653 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events. Runs in window: R9-06 OH, R9-07 NY, R9-08 GA, R9-10 VA succeeded with commits; R9-09 FL (fired 19:00Z) committed parts 1-7 up to 19:37Z, still shows pending, not failed by the rules. R9-11 NC fired 20:20Z, committing. Watchdog did 2 TX A-K entries (APET SPCA: phone format, contact page; Carrollton Animal Services: no events or programs on its page); Georgetown, Alvin, Brownsville pages failed at the site, left unchecked. TX A-K now 171 of 195 without checked_on; IL 98 of 177."
  }
 ]
