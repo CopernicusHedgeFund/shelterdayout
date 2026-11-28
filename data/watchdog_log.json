@@ -97,5 +97,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": null,
   "site_note": "Runs in window: R9-10 VA, R9-11 NC, R9-12 PA (21:00-21:46Z, parts 1-11) and R9-13 IN KY (21:40-22:17Z, parts 1-6) all have round 9 commits and ran 37+ min; none failed. R9-14 CT RI fired 22:20Z (too recent to judge). Live check: search again returned only /find-a-vet/virginia/, which loaded and matched the build (381 clinics); reader refused / and /events/ (PROVENANCE_REQUIRED), so the old-homepage issue (3,291 shelters) still could not be re-checked; no email sent. Build healthy: 793 programs + 3308 other shelters, ShelterAdoption 4101 shelters, 685 events, 9659 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events."
+ },
+ {
+  "at": "2026-11-28T23:45Z",
+  "runs_checked": 4,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": null,
+  "site_note": "Runs in window: R9-12 PA (21:00-21:46Z), R9-13 IN KY (21:40-22:17Z), R9-14 CT RI (22:20-22:55Z) all succeeded with round 9 commits; R9-15 MA NH VT ME fired 23:00Z, still running with round 9 commits (parts 1-8). None failed. Build healthy: 794 programs + 3300 other shelters, ShelterAdoption 4094 shelters, 703 events, 9645 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events. Live (reader, direct fetch): shelteradoption.com/ = 4,101 shelters / 685 events (matches the 22:09Z build; commits after 22:37Z pull not live yet, normal); shelterdayout.com/ = 4,101 shelters / 793 programs (matches); shelteradoption.com/events/ = 651 Upcoming Dates, same number seen at 19:35Z, while every build since 20:56Z says 672-703. Two fetches gave 651. Either the host is serving an old /events/ page or the fetch tool keeps an old copy (like the 19:45Z homepage false alarm). dist in git is current, so a rebuild commit would change nothing. First run to flag it; no email."
  }
 ]

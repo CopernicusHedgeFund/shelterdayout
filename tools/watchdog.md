@@ -61,3 +61,6 @@ Commit and push. End with exact counts.
 
 ## Note (2026-11-28 23:25Z): live homepage is fine
 The "old homepage (3,291 shelters / 269 events)" seen at 19:45Z came from a stale cached or search copy, not the live site. A direct fetch of https://shelteradoption.com/ at 23:25Z showed the current build: 4,101 shelters and 685 events. Don't email Ward about it. Count the site as stale only if a direct fetch of the live page shows old numbers.
+
+## Note (2026-11-28 23:45Z): live /events/ may be stuck at 651
+Two direct reader fetches of https://shelteradoption.com/events/ at 23:40Z showed "651 Upcoming Dates", the same as at 19:35Z, while the live homepage showed 685 events (the 22:09Z build) and every build since 20:56Z has had 672-703 on /events/. Next run: fetch /events/ again (after the :37 pull). If it still says 651 while the homepage has moved on, the host is serving an old /events/ page (likely a cached or leftover copy there) — email Ward once, since that needs host access. If /events/ now matches a recent build, it was a fetch-tool cached copy; note it and move on.
