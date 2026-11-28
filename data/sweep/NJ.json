@@ -12,7 +12,11 @@
   "checked": "November 2026",
   "email_program": "fieldtrips@sthuberts.org",
   "email_main": "",
-  "phone": "(973) 377-2295"
+  "phone": "(973) 377-2295",
+  "events_url": "https://www.sthuberts.org/events",
+  "programs_url": "https://www.sthuberts.org/field-trips",
+  "contact_url": "https://www.sthuberts.org/contactus",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NJ",
@@ -27,25 +31,10 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@homewardboundnj.org",
-  "phone": "(856) 401-1300"
- },
- {
-  "state": "NJ",
-  "city": "Pompton Lakes",
-  "org": "P.A.T.C.H. (Pet Adoption Thru Caring Hands)",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Cats",
-  "offers": "",
-  "url": "https://www.patchcatsnj.com/",
-  "notes": "",
-  "checked": "November 2026",
-  "email_program": "",
-  "email_main": "patchcatinfo@yahoo.com",
-  "phone": "(973) 835-7202",
-  "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/4940878505",
-  "url_social": "https://www.petfinder.com/member/us/nj/pompton-lakes/pet-adoption-thru-caring-hands-nj42/"
+  "phone": "(856) 401-1300",
+  "programs_url": "https://www.homewardboundnj.org/foster-a-pet",
+  "contact_url": "https://www.homewardboundnj.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NJ",
@@ -59,10 +48,12 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "animalcontrol@phillipsburgnj.org",
   "phone": "(908) 454-5500",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/7403587300"
+  "osm": "node/7403587300",
+  "contact_url": "https://phillipsburgnj.org/our-town/departments/police/aco-animal-control/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NJ",
@@ -79,7 +70,18 @@
   "email_main": "",
   "phone": "(609) 989-3254",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/7606277493"
+  "osm": "node/7606277493",
+  "checked_on": "2026-11-28",
+  "events_url": "https://www.trentonnj.org/189/Trenton-Humane-Law-Enforcement-Animal-Se",
+  "events": [
+   {
+    "date": "2026-11-29",
+    "end": "2027-03-28",
+    "title": "Weekly Sunday adoption events at PetSmart (noon-3pm, cats and dogs)",
+    "url": "https://www.trentonnj.org/189/Trenton-Humane-Law-Enforcement-Animal-Se",
+    "place": "PetSmart"
+   }
+  ]
  },
  {
   "state": "NJ",
@@ -96,7 +98,9 @@
   "email_main": "animalshelter@twp.woodbridge.nj.us",
   "phone": "(732) 855-0600 ext. 5007",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/8419209917"
+  "osm": "node/8419209917",
+  "contact_url": "https://www.twp.woodbridge.nj.us/Facilities/Facility/Details/Woodbridge-Animal-Shelter-amp-Pet-Adopti-17",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NJ",
@@ -113,7 +117,11 @@
   "email_main": "info@fatherjohns.org",
   "phone": "(973) 300-5909",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/12616589655"
+  "osm": "node/12616589655",
+  "events_url": "https://www.fatherjohns.org/events/",
+  "programs_url": "https://www.fatherjohns.org/services/additional-programs.php",
+  "contact_url": "https://www.fatherjohns.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NJ",
@@ -130,7 +138,11 @@
   "email_main": "meow@catfemontclair.com",
   "phone": "",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/14191500166"
+  "osm": "node/14191500166",
+  "events_url": "https://www.catfemontclair.com/visit-us/services-5",
+  "programs_url": "https://www.catfemontclair.com/visit-us/catlounge",
+  "contact_url": "https://www.catfemontclair.com/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NJ",
@@ -165,7 +177,8 @@
   "phone": "(973) 365-5669",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/474675557",
-  "url_social": "https://www.petfinder.com/shelters/nj36.html"
+  "url_social": "https://www.petfinder.com/shelters/nj36.html",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NJ",
@@ -182,7 +195,11 @@
   "email_main": "",
   "phone": "(609) 398-9500",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/538359005"
+  "osm": "way/538359005",
+  "events_url": "https://hsocnj.com/events-2",
+  "programs_url": "https://hsocnj.com/volunteer",
+  "contact_url": "https://hsocnj.com/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NJ",
@@ -199,7 +216,9 @@
   "email_main": "",
   "phone": "(973) 694-0767",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/584070132"
+  "osm": "way/584070132",
+  "programs_url": "https://waynetownship.com/health-home-page/animal-shelter-main/animal-shelter-volunteer/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NJ",
@@ -250,7 +269,10 @@
   "email_main": "",
   "phone": "(201) 348-3213",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/653339414"
+  "osm": "way/653339414",
+  "programs_url": "https://sasnj.org/index.php/volunteer",
+  "contact_url": "https://sasnj.org/index.php/contact-us-sasnj",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NJ",
@@ -860,7 +882,11 @@
   "email_program": "fieldtrips@sthuberts.org",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(973) 377-2295"
+  "phone": "(973) 377-2295",
+  "events_url": "https://www.sthuberts.org/events",
+  "programs_url": "https://www.sthuberts.org/field-trips",
+  "contact_url": "https://www.sthuberts.org/contactus",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NJ",
