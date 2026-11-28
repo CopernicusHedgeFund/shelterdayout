@@ -2545,8 +2545,8 @@
   "status": "Open to public",
   "animals": "Dogs",
   "offers": "Day trip, sleepover",
-  "url": "https://pasadenahumane.org/get-involved/foster-a-pet/",
-  "notes": "Register online through Pasadena Humane's foster page; first-timers welcome and supplies plus staff phone support are provided. Dogs are picked up at the Raymond Ave. animal center during set windows (e.g. holiday sleepovers like Thanksgiving 2026 had online sign-up deadlines). Pasadena Humane also handles animal services for Glendale and other nearby cities.",
+  "url": "https://pasadenahumane.org/get-involved/foster-a-pet/#dog-fieldtrips-sleepovers",
+  "notes": "Foster Field Trips (afternoon outings by appointment) and Foster Sleepovers (one to a few nights), supplies provided; adults 18+ sign up online and complete foster training. Holiday Foster Sleepover 2026: register December 10-18 (or until full), pick up December 22 or 23 (10am-4pm), return after the holiday; adopting your sleepover buddy is 50% off.",
   "checked": "November 2026",
   "email_program": "foster@pasadenahumane.org",
   "email_main": "hello@pasadenahumane.org",
@@ -2590,7 +2590,11 @@
     "place": "The Post Climbing Gym, Pasadena"
    }
   ],
-  "phone": "(626) 792-7151"
+  "phone": "(626) 792-7151",
+  "events_url": "https://pasadenahumane.org/events/on-campus-events/",
+  "programs_url": "https://pasadenahumane.org/get-involved/foster-a-pet/",
+  "contact_url": "https://pasadenahumane.org/about/get-in-touch/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4650,7 +4654,11 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(707) 464-4191"
+  "phone": "(707) 464-4191",
+  "events": [],
+  "contact_url": "https://www.co.del-norte.ca.us/departments/Sheriff/AnimalServices",
+  "programs_url": "https://www.co.del-norte.ca.us/departments/Sheriff/EmergencyFoster",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4666,7 +4674,12 @@
   "email_program": "",
   "email_main": "hsoanimalshelter@co.humboldt.ca.us",
   "source_list": "shelter website",
-  "phone": "(707) 840-9132"
+  "phone": "(707) 840-9132",
+  "events": [],
+  "events_url": "https://humboldtgov.org/2658/Animal-Shelter",
+  "programs_url": "https://humboldtgov.org/2657/Volunteer",
+  "contact_url": "https://humboldtgov.org/2658/Animal-Shelter",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4738,7 +4751,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(530) 841-4028"
+  "phone": "(530) 841-4028",
+  "events": [],
+  "contact_url": "https://www.siskiyoucounty.gov/animalcontrol/custom-contact-page/animal-control-contact-information",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4749,12 +4765,30 @@
   "animals": "Dogs",
   "offers": "Walks, hikes, field trips",
   "url": "https://rrdog.org/foster-a-dog/",
-  "notes": "Listed on the shelter's own website; contact the shelter to confirm details.",
+  "notes": "Day fostering: approved Rescue Ranch fosters regularly visit a specific dog and take it out for walks, hikes, field trips or car rides; contact Rescue Ranch to start the foster process.",
   "checked": "November 2026",
-  "email_program": "",
-  "email_main": "",
+  "email_program": "info@rrdog.org",
+  "email_main": "info@rrdog.org",
   "source_list": "shelter website",
-  "phone": "(530) 842-0829"
+  "phone": "(530) 842-0829",
+  "events": [
+   {
+    "date": "2026-11-28",
+    "title": "Puppypalooza: Foster Puppy Meet-and-Greet (1-3pm)",
+    "url": "https://rrdog.org/event/puppypalooza-foster-puppy-meet-and-greet-15/2026-11-28/",
+    "place": "Rescue Ranch Adoption Center, 2216 E Oberlin Rd., Yreka"
+   },
+   {
+    "date": "2026-12-05",
+    "title": "Puppypalooza: Foster Puppy Meet-and-Greet (1-3pm)",
+    "url": "https://rrdog.org/event/puppypalooza-foster-puppy-meet-and-greet-15/2026-12-05/",
+    "place": "Rescue Ranch Adoption Center, 2216 E Oberlin Rd., Yreka"
+   }
+  ],
+  "events_url": "https://rrdog.org/events/",
+  "programs_url": "https://rrdog.org/foster-a-dog/",
+  "contact_url": "https://rrdog.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4771,7 +4805,11 @@
   "email_main": "admin@siskiyouhumane.org",
   "source_list": "shelter website",
   "phone": "(530) 926-4052",
-  "events": []
+  "events": [],
+  "events_url": "https://siskiyouhumane.org/events/",
+  "programs_url": "https://siskiyouhumane.org/support/volunteer/",
+  "contact_url": "https://siskiyouhumane.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4805,7 +4843,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "phone": "(707) 263-0278",
+  "contact_url": "https://www.lakecountyca.gov/directory.aspx?did=22",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
