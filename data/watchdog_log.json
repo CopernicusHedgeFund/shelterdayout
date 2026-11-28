@@ -19,5 +19,20 @@
   "entries_done_by_watchdog": 0,
   "site_ok": null,
   "site_note": "could not fetch live sites (no WebFetch; shell blocked). Build healthy: 742 programs + 3364 other shelters, ShelterAdoption 4106 shelters, 611 events, 9625 pages, 0 broken links"
+ },
+ {
+  "at": "2026-11-28T16:37Z",
+  "runs_checked": 3,
+  "failed": [
+   "R9-02 TX A-K (14:41-14:48Z, no commits)",
+   "R9-04 IL (16:00-16:07Z, no commits)"
+  ],
+  "causes_fixed": [
+   "instruction files said no Agent tool and stop if WebFetch missing, contradicting R9 prompts: now allow the web-fetch reader",
+   "web-fetch reader refuses URLs seen only in repo files (PROVENANCE_REQUIRED): instructions now say WebSearch first, then read URLs from results"
+  ],
+  "entries_done_by_watchdog": 5,
+  "site_ok": null,
+  "site_note": "live pages not verifiable: reader refused shelterdayout.com and shelteradoption.com (PROVENANCE_REQUIRED, not in search results). Build healthy: 750 programs + 3355 other shelters, ShelterAdoption 4105 shelters, 0 broken links, 0 duplicates, 0 past events. R9-01 CA ok; R9-03 TX L-Z (fired 16:20Z) is committing. IL (177 entries) and the rest of TX A-K still to do."
  }
 ]
