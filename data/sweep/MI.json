@@ -848,7 +848,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "phone": "(989) 723-4262",
+  "programs_url": "https://www.shspets.org/volunteer",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MI",
@@ -1078,9 +1082,22 @@
   "notes": "Formerly Muskegon Humane Society. Listed on MDARD registered-shelter list; own website not yet verified.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "BigLakeHumane@gmail.com",
   "source": "https://www.michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [
+   {
+    "date": "2027-02-14",
+    "title": "Puppy Bowl Watch Pawty with adoptable pets",
+    "url": "https://biglakehumane.org/events/",
+    "place": "The Dirty Dog Bar & Grille"
+   }
+  ],
+  "phone": "(231) 773-8689",
+  "events_url": "https://biglakehumane.org/events/",
+  "programs_url": "https://biglakehumane.org/volunteer/",
+  "contact_url": "https://biglakehumane.org/connect-with-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MI",
@@ -1126,9 +1143,15 @@
   "notes": "Listed on MDARD registered-shelter list; own website not yet verified.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@poundbuddies.org",
   "source": "https://www.michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "phone": "(231) 724-0384",
+  "events_url": "https://www.poundbuddies.org/events",
+  "programs_url": "https://www.poundbuddies.org/volunteer",
+  "contact_url": "https://www.poundbuddies.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MI",
@@ -1445,14 +1468,18 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "http://www.spcaswmich.org",
+  "url": "https://www.spcaswmich.org/",
   "notes": "Pet Rescue & Adoption Center, 6955 West KL Ave., Kalamazoo.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@spcaswmich.org",
   "source": "https://www.petfinder.com/member/us/mi/kalamazoo/spca-of-southwest-michigan-mi261/",
   "source_list": "shelter website",
-  "phone": "(269) 344-1474"
+  "phone": "(269) 344-1474",
+  "events": [],
+  "events_url": "https://www.spcaswmich.org/events/",
+  "programs_url": "https://www.spcaswmich.org/volunteer/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MI",
@@ -1639,9 +1666,13 @@
   "notes": "2500 Watkins Rd., Battle Creek.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "reception@hsscm.org",
   "source": "https://adoptapet.com/shelter/87334-humane-society-of-south-central-michigan-battle-creek",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "events_url": "https://hsscm.org/?page_id=50",
+  "programs_url": "https://hsscm.org/?page_id=60",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MI",
@@ -1679,18 +1710,16 @@
   "events": [
    {
     "date": "2026-12-01",
-    "title": "Empty The Shelters: Holiday Hope",
-    "url": "https://www.greaterhillsdalehumanesociety.org/events",
-    "place": "Greater Hillsdale Humane Society, 3881 S. Tripp Rd., Osseo"
-   },
-   {
-    "date": "2026-12-01",
     "end": "2026-12-11",
     "title": "Empty The Shelters: Holiday Hope (BISSELL) reduced fees: dogs 6 months+ $60, cats and kittens $35",
     "url": "https://www.greaterhillsdalehumanesociety.org/event-details/empty-the-shelters-holiday-hope",
     "place": "Greater Hillsdale Humane Society, 3881 Tripp Rd, Osseo"
    }
-  ]
+  ],
+  "events_url": "https://www.greaterhillsdalehumanesociety.org/events",
+  "programs_url": "https://www.greaterhillsdalehumanesociety.org/happy-hour",
+  "contact_url": "https://www.greaterhillsdalehumanesociety.org/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MI",
@@ -1715,10 +1744,22 @@
     "place": "Jackson County Animal Shelter, 3370 Spring Arbor Rd., Jackson"
    },
    {
+    "date": "2026-12-03",
+    "title": "Yappy Hour: 50% off adoption fees, 3-5pm",
+    "url": "https://www.jacksoncountyanimalshelter.org/",
+    "place": "Jackson County Animal Shelter, 3370 Spring Arbor Rd, Jackson"
+   },
+   {
     "date": "2027-01-07",
     "title": "Yappy Hour: 50% off adoption fees (3-5 PM)",
     "url": "https://www.jacksoncountyanimalshelter.org/",
     "place": "Jackson County Animal Shelter, 3370 Spring Arbor Rd., Jackson"
+   },
+   {
+    "date": "2027-01-07",
+    "title": "Yappy Hour: 50% off adoption fees, 3-5pm",
+    "url": "https://www.jacksoncountyanimalshelter.org/",
+    "place": "Jackson County Animal Shelter, 3370 Spring Arbor Rd, Jackson"
    },
    {
     "date": "2027-02-04",
@@ -1727,12 +1768,28 @@
     "place": "Jackson County Animal Shelter, 3370 Spring Arbor Rd., Jackson"
    },
    {
+    "date": "2027-02-04",
+    "title": "Yappy Hour: 50% off adoption fees, 3-5pm",
+    "url": "https://www.jacksoncountyanimalshelter.org/",
+    "place": "Jackson County Animal Shelter, 3370 Spring Arbor Rd, Jackson"
+   },
+   {
     "date": "2027-03-04",
     "title": "Yappy Hour: 50% off adoption fees (3-5 PM)",
     "url": "https://www.jacksoncountyanimalshelter.org/",
     "place": "Jackson County Animal Shelter, 3370 Spring Arbor Rd., Jackson"
+   },
+   {
+    "date": "2027-03-04",
+    "title": "Yappy Hour: 50% off adoption fees, 3-5pm",
+    "url": "https://www.jacksoncountyanimalshelter.org/",
+    "place": "Jackson County Animal Shelter, 3370 Spring Arbor Rd, Jackson"
    }
-  ]
+  ],
+  "events_url": "https://www.jacksoncountyanimalshelter.org/events.html",
+  "programs_url": "https://www.jacksoncountyanimalshelter.org/volunteer.html",
+  "contact_url": "https://www.jacksoncountyanimalshelter.org/contact.html",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MI",
@@ -1742,14 +1799,19 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.chspets.org/",
+  "url": "https://www.chspets.com/",
   "notes": "1515 Carmen Dr., Jackson.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "adopt@chspets.org",
   "source": "https://adoptapet.com/shelter/77529",
   "source_list": "shelter website",
-  "phone": "(517) 787-7387"
+  "phone": "(517) 787-7387",
+  "events": [],
+  "events_url": "https://www.chspets.com/events/",
+  "programs_url": "https://www.chspets.com/volunteeropportunities/",
+  "contact_url": "https://www.chspets.com/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MI",
@@ -2026,9 +2088,14 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@humanesocietybc.org",
   "source_list": "shelter website",
-  "phone": "(989) 893-0451"
+  "phone": "(989) 893-0451",
+  "events": [],
+  "events_url": "https://humanesocietybaycounty.org/events-humane-society-of-bay-county-michigan",
+  "programs_url": "https://humanesocietybaycounty.org/volunteer-humane-society-of-bay-county-michigan",
+  "contact_url": "https://humanesocietybaycounty.org/contact-us-humane-society-of-bay-county-michigan",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MI",
@@ -2038,13 +2105,18 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "http://www.hsomc.org/",
+  "url": "https://www.hsomc.org/",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "Info@hsomc.org",
   "source_list": "shelter website",
-  "phone": "(989) 835-1877"
+  "phone": "(989) 835-1877",
+  "events": [],
+  "events_url": "https://www.hsomc.org/events",
+  "programs_url": "https://www.hsomc.org/get-involved",
+  "contact_url": "https://www.hsomc.org/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MI",
@@ -2459,18 +2531,15 @@
   "events": [
    {
     "date": "2026-12-12",
-    "title": "Holiday Open House",
-    "url": "https://ltbhs.org/upcomingevents/holiday-open-house-1",
-    "place": "LTBHS, 1300 W. Conway Rd, Harbor Springs"
-   },
-   {
-    "date": "2026-12-12",
     "title": "Holiday Open House: free adoptions (fees waived), Santa photos, 12-5pm",
     "url": "https://ltbhs.org/upcomingevents/holiday-open-house-1",
     "place": "Little Traverse Bay Humane Society, 1300 West Conway Rd, Harbor Springs"
    }
   ],
-  "phone": "(231) 347-2396"
+  "phone": "(231) 347-2396",
+  "events_url": "https://ltbhs.org/events",
+  "programs_url": "https://ltbhs.org/snoutnabout",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "MI",
