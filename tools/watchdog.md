@@ -47,6 +47,9 @@ Your job: find problems with the ShelterDayOut sweeps and the sites, and **fix t
    - https://shelteradoption.com/
    - https://shelteradoption.com/events/
 2. Confirm each one loads, the counts match the latest build, and /events/ lists upcoming events (not one month only).
+   - How to reach them: WebSearch "shelteradoption.com adoption events" with allowed_domains ["shelteradoption.com"]; it returns a shelteradoption.com page, and after that the reader can open https://shelteradoption.com/ and /events/ (worked 2026-11-28 19:35Z). shelterdayout.com still returns no search results.
+   - Compare the live counts with dist_adopt/index.html and dist_adopt/events/index.html (the `<title>` and the stats row).
+   - **Known issue seen 2026-11-28 19:35Z:** /events/ was current (651 dates = the build pulled at 18:37Z), but the live homepage "/" showed an old page: title "... (3,291 Shelters) | ShelterAdoption", stats 3,291 shelters / 269 events, about 523 KB. The built dist_adopt/index.html is about 42 KB, says 4,102 shelters, and has no "| ShelterAdoption" in its title; no version in git history matches. So "/" is served by something on the host (likely a leftover file such as index.php or an old index.html outside the pulled folder, or a cached copy of "/"), not by the build. A rebuild commit can't fix that. If the next watchdog run still sees 3,291 on the live homepage, email Ward once (this needs host access).
 3. The host pulls from GitHub every hour at :37. If the live site is more than 2 hours behind the latest commit, push a fresh rebuild commit. If it's still behind on the next watchdog run, that's something Ward must act on: email him once with what is wrong.
 
 ## 4. Log
