@@ -58,7 +58,16 @@ jobs:
               open('queue.enc', 'w').write(d['queue'])
           json.dump({'open': d['n'], 'h': d['h']}, open('status.json', 'w'))
           print('open items:', d['n'])
+          if d.get('traffic'):
+              import os; os.makedirs('/tmp/tr/data', exist_ok=True)
+              json.dump(d['traffic'], open('/tmp/tr/data/traffic_live.json', 'w'))
+              print('traffic snapshot:', d['traffic']['generated'])
           PY
+          fi
+          if [ -f /tmp/tr/data/traffic_live.json ]; then
+            ( cd /tmp/tr && git init -q -b traffic-data && git config user.name shelterdayout-bot && git config user.email hello@shelterdayout.com \
+              && git add data/traffic_live.json && git commit -qm "Traffic snapshot $(date -u +%FT%H:%MZ)" \
+              && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" traffic-data ) || echo "traffic push failed"
           fi
           # keep sent/ for 30 days
           find sent -name '*.enc' -mtime +30 -delete 2>/dev/null || true
