@@ -44,24 +44,32 @@
     "place": "Buddy's Dog Den, 429 Graham Ave, Brooklyn"
    }
   ],
-  "phone": "(212) 788-4000"
+  "phone": "(212) 788-4000",
+  "events_url": "https://www.nycacc.org/adoption/events/",
+  "programs_url": "https://www.nycacc.org/boroughbreak/",
+  "contact_url": "https://www.nycacc.org/locations-and-hours/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
   "city": "Liverpool",
   "org": "HumaneCNY (Humane Association of Central New York)",
   "program": "Doggy Day Out (Dog Field Trip)",
-  "status": "Volunteers only",
+  "status": "Open to public",
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://www.humanecny.org/volunteer/",
-  "notes": "Registered volunteers (18+) take an adoptable dog on a 3-hour field trip to a dog-friendly place. You need a volunteer application and the Doggy Day Out waiver, but no orientation. To book, email info@humanecny.org with the subject \"Dog Field Trip\" and your preferred date and time.",
+  "notes": "Adults 18+ fill out the volunteer application and Doggy Day Out waiver (no orientation needed), then email info@humanecny.org with subject \"Dog Field Trip\" and a preferred date to take an adoptable dog on a 3-hour outing to a dog-friendly place.",
   "checked": "November 2026",
   "email_program": "info@humanecny.org",
   "email_main": "info@humanecny.org",
   "source": "https://dailyorange.com/2026/10/who-let-the-dogs-out-humanecny/",
   "phone": "(315) 457-8762",
-  "events": []
+  "events": [],
+  "events_url": "https://www.humanecny.org/events-news/",
+  "programs_url": "https://www.humanecny.org/volunteer/",
+  "contact_url": "https://www.humanecny.org/contact-us/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -85,7 +93,11 @@
     "url": "https://www.lollypop.org/event/november-is-adopt-a-senior-pet-month-2/",
     "place": "Lollypop Farm, 99 Victor Road, Fairport"
    }
-  ]
+  ],
+  "events_url": "https://www.lollypop.org/calendar/month/",
+  "programs_url": "https://www.lollypop.org/adopt/adoption-programs/doggy-day-out/",
+  "contact_url": "https://www.lollypop.org/about-us/hours-location/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -114,7 +126,12 @@
     "url": "https://bestfriends.org/new-york-city/adopt",
     "place": "Best Friends Pet Adoption Center NYC (SoHo)"
    }
-  ]
+  ],
+  "phone": "(929) 777-3016",
+  "events_url": "https://bestfriends.org/new-york-city",
+  "programs_url": "https://bestfriends.org/new-york-city/volunteer",
+  "contact_url": "https://bestfriends.org/new-york-city",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -131,7 +148,11 @@
   "email_main": "meow@catcafebk.com",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(347) 946-2286",
-  "events": []
+  "events": [],
+  "events_url": "https://catcafebk.com/",
+  "programs_url": "https://catcafebk.com/adoption-info/",
+  "contact_url": "https://catcafebk.com/faqs/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -148,24 +169,30 @@
   "email_main": "warwickhumane@yahoo.com",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(845) 986-2473",
-  "events": []
+  "events": [],
+  "events_url": "https://wvhumane.org/event/",
+  "programs_url": "https://wvhumane.org/how-to/volunteer/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
   "city": "New York",
   "org": "Animal Haven",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://animalhaven.org",
-  "notes": "",
+  "program": "Camp Underdog",
+  "status": "Volunteers only",
+  "animals": "Dogs",
+  "offers": "Day trip",
+  "url": "https://animalhaven.org/about/what-we-do/camp-underdog",
+  "notes": "Long-term shelter dogs go on donor-funded day trips outside the city with Animal Haven staff and volunteers; not open to public sign-up.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@animalhaven.org",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(212) 274-8511",
-  "events": []
+  "events": [],
+  "events_url": "https://animalhaven.org/news",
+  "programs_url": "https://animalhaven.org/about/what-we-do/camp-underdog",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -181,7 +208,9 @@
   "email_program": "",
   "email_main": "info@mightymutts.org",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "events": []
+  "events": [],
+  "contact_url": "https://mighty-mutts.squarespace.com/findus",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -238,17 +267,22 @@
   "state": "NY",
   "city": "Brooklyn",
   "org": "Sean Casey Animal Rescue",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.nyanimalrescue.org/",
-  "notes": "153 East 3rd Street, Brooklyn (Windsor Terrace/Kensington); open 7 days 11am-7pm. Adoption email adopt@nyanimalrescue.org.",
+  "program": "Drop-in Dog Walking",
+  "status": "Open to public",
+  "animals": "Dogs",
+  "offers": "Dog walks",
+  "url": "https://www.nyanimalrescue.org/volunteer",
+  "notes": "Drop in any day 11am-5:30pm, fill out the application at the shelter, and take a dog for a 15-45 minute walk (dogs back by 6pm); 16+ unless with an adult, under-21s need a parent signature.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@nyanimalrescue.org",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "events": []
+  "events": [],
+  "phone": "(718) 436-5163",
+  "events_url": "https://www.nyanimalrescue.org/currentevents",
+  "programs_url": "https://www.nyanimalrescue.org/volunteer",
+  "contact_url": "https://www.nyanimalrescue.org/contact",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -265,7 +299,11 @@
   "email_main": "lazycatloungeandcafe@gmail.com",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(585) 425-4202",
-  "events": []
+  "events": [],
+  "events_url": "https://lazycatloungeandcafe.com/",
+  "programs_url": "https://lazycatloungeandcafe.com/visit",
+  "contact_url": "https://lazycatloungeandcafe.com/faq",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -289,12 +327,16 @@
     "place": "Office of Senator John Liu, 40-25 College Point Blvd, Flushing"
    }
   ],
-  "phone": "(212) 788-4000"
+  "phone": "(212) 788-4000",
+  "events_url": "https://www.nycacc.org/adoption/events/",
+  "programs_url": "https://www.nycacc.org/boroughbreak/",
+  "contact_url": "https://www.nycacc.org/locations-and-hours/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
-  "city": "Broadalbin",
-  "org": "Fulton County Humane Society",
+  "city": "Gloversville",
+  "org": "Fulton County Regional SPCA",
   "program": "Shelter dog field trips",
   "status": "Volunteers only",
   "animals": "Dogs",
@@ -305,7 +347,11 @@
   "email_program": "",
   "email_main": "",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "events": []
+  "events": [],
+  "phone": "(518) 725-5956",
+  "events_url": "https://fcrspca.org/",
+  "contact_url": "https://fcrspca.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -335,7 +381,11 @@
     "place": "SPCA Westchester Rescue Center, 590 North State Road, Briarcliff Manor"
    }
   ],
-  "phone": "(914) 941-2896"
+  "phone": "(914) 941-2896",
+  "events_url": "https://spcawestchester.org/adopt/mobile-adoption-events",
+  "programs_url": "https://spcawestchester.org/dog-day-out",
+  "contact_url": "https://spcawestchester.org/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -782,7 +832,11 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(212) 788-4000",
-  "events": []
+  "events": [],
+  "events_url": "https://www.nycacc.org/adoption/events/",
+  "programs_url": "https://www.nycacc.org/boroughbreak/",
+  "contact_url": "https://www.nycacc.org/locations-and-hours/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
@@ -2950,7 +3004,10 @@
     "url": "https://www.nycacc.org/adoption/events/",
     "place": "Council Member Shirley Aldebol office, 1925 Williamsbridge Rd, Bronx, NY 10461"
    }
-  ]
+  ],
+  "events_url": "https://www.nycacc.org/adoption/events/",
+  "contact_url": "https://www.nycacc.org/locations-and-hours/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NY",
