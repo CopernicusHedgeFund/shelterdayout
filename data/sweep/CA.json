@@ -3993,23 +3993,33 @@
   "email_program": "",
   "email_main": "info@dhsspca.org",
   "source_list": "shelter website",
-  "phone": "(209) 466-0339"
+  "phone": "(209) 466-0339",
+  "events": [],
+  "events_url": "https://www.dhsspca.org/local-events",
+  "programs_url": "https://www.dhsspca.org/volunteer",
+  "contact_url": "https://www.dhsspca.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
   "city": "Stockton",
   "org": "Stockton Animal Shelter (City of Stockton Animal Services)",
   "program": "Doggie Day Out",
-  "status": "Volunteers only",
+  "status": "Open to public",
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://stocktonca.gov/services/animal_services/volunteer.php",
-  "notes": "Shelter at 1575 S. Lincoln St., open Tue-Sun 12-5pm. Also houses dogs and cats from unincorporated San Joaquin County under a county contract. No day-out program listed.",
+  "notes": "Sign up, attend a brief orientation, then choose a shelter dog to take out for the day for a walk, a car ride or quality time (ages 16+ with written parent or guardian approval).",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "SASVolunteers@stocktonca.gov",
   "email_main": "AnimalServices@stocktonca.gov",
   "source_list": "shelter website",
-  "phone": "(209) 937-7445"
+  "phone": "(209) 937-7445",
+  "events": [],
+  "events_url": "https://www.stocktonca.gov/services/animal_services/index.php",
+  "programs_url": "https://www.stocktonca.gov/services/animal_services/volunteer.php",
+  "contact_url": "https://www.stocktonca.gov/services/animal_services/index.php",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4038,9 +4048,21 @@
   "notes": "re-check.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@animalsamaritans.org",
   "source_list": "shelter website",
-  "phone": "(760) 343-3477"
+  "phone": "(760) 343-3477",
+  "events": [
+   {
+    "date": "2026-11-28",
+    "title": "PetCo Adoption Event (11am-1pm)",
+    "url": "https://animalsamaritans.org/events/petco-adoption-event",
+    "place": "PetCo, 72453 Hwy 111, Palm Desert"
+   }
+  ],
+  "events_url": "https://animalsamaritans.org/events",
+  "programs_url": "https://animalsamaritans.org/foster",
+  "contact_url": "https://animalsamaritans.org/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4103,12 +4125,15 @@
   "animals": "Dogs",
   "offers": "Day trip, overnight by arrangement",
   "url": "https://ci.turlock.ca.us/animalservices",
-  "notes": "A Turlock Journal article (c. 2024) says the shelter lets the public take dogs out for free with no reservation, just paperwork, and overnights by special arrangement. The city site does not mention it, so it needs checking. Shelter at 801 S. Walnut Rd., open Mon-Sat 9:30am-5:30pm.",
+  "notes": "The city's Animal Services pages (checked November 2026) no longer describe a Doggy Day Out program; call the shelter to ask if it still runs.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "animalservices@turlock.ca.us",
   "source_list": "shelter website",
-  "phone": "(209) 656-3140"
+  "phone": "(209) 656-3140",
+  "events": [],
+  "contact_url": "https://ci.turlock.ca.us/animalservices/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4122,8 +4147,13 @@
   "notes": "Must be 18+ with a driver's license, a signed waiver and an enclosed, air-conditioned vehicle; dogs must be back by noon. New slots open Thursday-Sunday at 8, 9 and 10am via the online calendar. Outings must stay in Orange County; no dog parks or contact with other dogs.",
   "checked": "November 2026",
   "email_program": "OCACDogDayOut@occr.ocgov.com",
-  "email_main": "",
-  "source_list": "shelter website"
+  "email_main": "occrocpetinfo@occr.oc.gov",
+  "source_list": "shelter website",
+  "events": [],
+  "events_url": "https://animalcare.oc.gov/events",
+  "programs_url": "https://animalcare.oc.gov/dogsdayout",
+  "contact_url": "https://animalcare.oc.gov/about-oc-animal-care/contact-us",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4139,7 +4169,11 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": ""
+  "phone": "(760) 367-0157",
+  "events": [],
+  "events_url": "https://www.ci.twentynine-palms.ca.us/calendar",
+  "contact_url": "https://www.ci.twentynine-palms.ca.us/animal-control",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
@@ -4167,12 +4201,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.uplandca.gov/animal-shelter-services",
+  "url": "https://www.uplandca.gov/animal_shelter_services/index.php",
   "notes": "re-check.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "phone": "(909) 931-4185",
+  "contact_url": "https://www.uplandca.gov/animal_shelter_services/index.php",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "CA",
