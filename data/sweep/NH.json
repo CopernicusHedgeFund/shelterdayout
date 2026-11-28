@@ -384,7 +384,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "adoptions@liveandletlivefarm.org",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "programs_url": "https://www.liveandletlivefarm.org/volunteer",
+  "contact_url": "https://www.liveandletlivefarm.org/contact",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NH",
@@ -394,13 +398,16 @@
   "status": "No program yet",
   "animals": "Dogs",
   "offers": "",
-  "url": "http://www.marysdogs.org/",
+  "url": "https://www.marysdogs.org/",
   "notes": "Rescue with a licensed NH facility where transported dogs are housed; visits by appointment.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@marysdogs.org",
   "source_list": "shelter website",
-  "phone": "(603) 608-3374"
+  "phone": "(603) 608-3374",
+  "events_url": "https://www.marysdogs.org/events/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NH",
@@ -415,7 +422,12 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "allpawsin@furrr.org",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events_url": "https://furrr.org/cat-events/",
+  "programs_url": "https://furrr.org/volunteer/",
+  "contact_url": "https://furrr.org/contact-us/",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NH",
@@ -443,9 +455,25 @@
     "title": "Pet Adoption Day (held 3rd Saturday monthly)",
     "url": "https://arnne.org/pet-adoption-days/",
     "place": "Pelham, NH"
+   },
+   {
+    "date": "2027-02-20",
+    "title": "Pet Adoption Day (held 3rd Saturday monthly)",
+    "url": "https://arnne.org/pet-adoption-days/",
+    "place": "Pelham, NH"
+   },
+   {
+    "date": "2027-03-20",
+    "title": "Pet Adoption Day (held 3rd Saturday monthly)",
+    "url": "https://arnne.org/pet-adoption-days/",
+    "place": "Pelham, NH"
    }
   ],
-  "phone": "(603) 233-4801"
+  "phone": "(603) 233-4801",
+  "events_url": "https://arnne.org/pet-adoption-days/",
+  "programs_url": "https://arnne.org/arnne-needs-volunteers/",
+  "contact_url": "https://arnne.org/contact/",
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NH",
@@ -461,7 +489,11 @@
   "email_program": "",
   "email_main": "maureen@pettailsrescue.org",
   "source_list": "shelter website",
-  "phone": "(603) 942-8905"
+  "phone": "(603) 942-8905",
+  "programs_url": "https://pettailsrescue.org/volunteer-today",
+  "contact_url": "https://pettailsrescue.org/contact-us-1",
+  "events": [],
+  "checked_on": "2026-11-28"
  },
  {
   "state": "NH",
@@ -477,6 +509,11 @@
   "email_program": "",
   "email_main": "info@kittyrescuenh.org",
   "source_list": "shelter website",
-  "phone": "(603) 532-9444"
+  "phone": "(603) 532-9444",
+  "events_url": "https://kittyrescuenh.org/news/",
+  "programs_url": "https://kittyrescuenh.org/volunteer/",
+  "contact_url": "https://kittyrescuenh.org/contact-us/",
+  "events": [],
+  "checked_on": "2026-11-28"
  }
 ]
