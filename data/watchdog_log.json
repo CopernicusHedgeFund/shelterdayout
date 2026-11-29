@@ -172,5 +172,14 @@
   "entries_done_by_watchdog": 9,
   "site_ok": null,
   "site_note": "Window 02:26Z-05:01Z: R9-21 WA OR AK HI succeeded (53 min); R9-22 AZ NV ID MT WY succeeded (64 min, commits for all 5 states); R9-23 WV succeeded (14 min, 33 of 49 WV checked, 16 left with no checked_on, mostly entries with no url). No new failures. Carry-over R9-19 OK AR (usage limit, earlier): watchdog did 9 OK entries (Cherokee County HS, Seminole, Poteau Valley, 4 Paws Pawhuska, Watonga Community Cats, Mustang, Tuttle, Woodward, Yukon): 0 events, 0 programs, 2 phones and 1 email filled. Skipped: StreetCats Tulsa (https->http redirect loop), Pauls Valley (JS-only), Tulsa Animal Services (volunteer page 404, no shelter page found). Left: 31 OK and 48 AR with no checked_on. Build healthy: ShelterAdoption 4080 shelters, 681 events, 9647 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events after cleanup. Live: reader refused / and /events/ (PROVENANCE_REQUIRED); only the Saginaw shelter page loaded (title matches build). /events/ 651 recheck still not possible. No email."
+ },
+ {
+  "at": "2026-11-29T06:40Z",
+  "runs_checked": 2,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": null,
+  "note": "Runs in window: R9-22 AZ NV ID MT WY (03:41-04:44Z, SUCCEEDED, parts 1-8 committed) and R9-23 WV (04:20-04:34Z, SUCCEEDED, parts 1-3 committed); no newer R9 runs exist. Not failed, but scopes left with no checked_on: WV 16 of 49, AZ 6 of 59, NV 4 of 31, ID 4 of 34, MT 3 of 27, WY 4 of 29. Build healthy, no changes on rebuild: ShelterAdoption 4080 shelters, 681 events, 9647 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events. Live: search returned only Saginaw shelter and /find-a-vet/virginia/; reader refused /, /events/ and shelterdayout.com/ (PROVENANCE_REQUIRED). /events/ 651 recheck still not possible. No email."
  }
 ]
