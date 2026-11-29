@@ -22,10 +22,15 @@ Follow the data rules in tools/sweep_round5.md (facts only from shelters' own si
    - contact_url (or home page): confirm phone and email_main; fix if changed.
    - If a saved page is gone (404) or moved, find the new page on the shelter's site and save the new address.
    - If the shelter has closed for good (its own site or the government says so), remove the entry.
-3. Set "checked_on" to today (YYYY-MM-DD) for every listing you checked, and save any missing events_url / programs_url /
+3. **Quick new-shelter check (after all listings are done).** For each state in your scope, run 2 to 3 WebSearches such as
+   "new animal shelter opens <state>", "new humane society <state> <current year>", "animal shelter grand opening <state>".
+   For any shelter that is not already in data/sweep/<STATE>.json (match by name and city), confirm it on its own site or a
+   government page and add it using the new-entry format and rules in tools/sweep_round5.md, Pass B. The full county-by-county
+   search happens in the quarterly sweep; this is just a fast catch for openings in between.
+4. Set "checked_on" to today (YYYY-MM-DD) for every listing you checked, and save any missing events_url / programs_url /
    contact_url you found along the way, so next month is even faster.
-4. Rebuild (`python3 build.py`), `python3 tools/site_check.py`, commit, `git pull --rebase` (on dist/ or dist_adopt/ conflicts
+5. Rebuild (`python3 build.py`), `python3 tools/site_check.py`, commit, `git pull --rebase` (on dist/ or dist_adopt/ conflicts
    take either side, rebuild, recommit), push.
 
-End with exact counts: listings checked, events added, past events removed, programs added or changed, phones/emails fixed,
+End with exact counts: listings checked, new shelters added, events added, past events removed, programs added or changed, phones/emails fixed,
 pages re-found, entries removed, and any listings left unchecked (they will be first in line next month).

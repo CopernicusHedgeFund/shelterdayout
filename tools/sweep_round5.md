@@ -11,9 +11,9 @@
 
 **Stay in the foreground until the job is finished.** Do every step yourself in this one session. Never start background work: no Agent/Task tool, no subagents (the only exception: the foreground "web-fetch" page-reader agent, used just to read web pages when WebFetch is missing), no `run_in_background` commands, no Monitor, no sleeping until later. Do not end your reply (and so the session) until your whole scope is checked, saved and pushed. If you end early, everything still running is killed and nothing is saved. If the scope is too big, save and push every ~25 entries and keep going.
 
-Also used by the QUARTERLY full sweeps (March, June, September, December). If your trigger message says "quarterly", follow
+Also used by the QUARTERLY full sweeps (the 6th of February, May, August and November). If your trigger message says "quarterly", follow
 everything below the same way, but write "quarterly" instead of "round 5" in commit messages, set "checked" to the current
-month and year, and add events through the end of the second month after the current one.
+month and year, and add events through the end of the second month after the current one (this replaces the fixed "through March 31, 2027" date in Pass A). Pass B (new shelters) is required in quarterly runs: do it for every state in your scope.
 
 ShelterDayOut.com and ShelterAdoption.com are free shelter directories run by Charity Good for Philip "Ward" McKinley III.
 This is the last big national pass and the foundation for both sites, so be thorough. Your trigger message names your
