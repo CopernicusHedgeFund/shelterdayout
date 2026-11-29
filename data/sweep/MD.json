@@ -17,12 +17,6 @@
   "phone": "(410) 396-4695",
   "events": [
    {
-    "date": "2026-11-28",
-    "title": "Holiday Market Adoption Event",
-    "url": "https://barcs.org/adoption-events",
-    "place": "THE AVENUE at White Marsh, 8125 Honeygo Blvd, Baltimore, MD 21236"
-   },
-   {
     "date": "2026-12-05",
     "title": "Whisker Wonderland Adoption Event",
     "url": "https://barcs.org/adoption-events",
@@ -40,7 +34,10 @@
     "url": "https://barcs.org/adoption-events",
     "place": "Petco Towson, 6325 York Rd, Baltimore, MD 21212"
    }
-  ]
+  ],
+  "events_url": "https://www.barcs.org/adoption-events",
+  "programs_url": "https://www.barcs.org/dogs-day-out-program",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MD",
@@ -56,7 +53,10 @@
   "email_program": "foster@mdspca.org",
   "email_main": "info@mdspca.org",
   "source_list": "Maryland Department of Agriculture licensed animal control facilities (opendata.maryland.gov)",
-  "phone": "(410) 235-8826"
+  "phone": "(410) 235-8826",
+  "events_url": "https://mdspca.org/events/",
+  "programs_url": "https://mdspca.org/foster/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MD",
@@ -80,7 +80,11 @@
     "place": "Anne Arundel County Animal Services, 411 Maxwell Frye Rd, Millersville, MD 21108"
    }
   ],
-  "phone": "(410) 222-8900"
+  "phone": "(410) 222-8900",
+  "events_url": "https://www.aacounty.org/animal-services/about-us/event-calendar",
+  "programs_url": "https://www.aacounty.org/animal-services/paws-around-town",
+  "contact_url": "https://www.aacounty.org/animal-services/about-us/contact-animal-services",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MD",
@@ -94,9 +98,13 @@
   "notes": "1815 Bay Ridge Ave, Annapolis. General foster program only (foster@aacspca.org); no day-out program on site.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "volunteer@aacspca.org",
+  "email_main": "info@aacspca.org",
   "source_list": "Maryland Department of Agriculture licensed animal control facilities (opendata.maryland.gov)",
-  "phone": "(410) 268-4388"
+  "phone": "(410) 268-4388",
+  "events_url": "https://aacspca.org/adoption-specials/",
+  "programs_url": "https://aacspca.org/volunteers/",
+  "contact_url": "https://aacspca.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MD",
@@ -120,7 +128,11 @@
     "place": "Petco Owings Mills, 10383 Reisterstown Rd"
    }
   ],
-  "phone": "(410) 833-8848"
+  "phone": "(410) 833-8848",
+  "events_url": "https://bmorehumane.org/events/category/adoption-events/list/",
+  "programs_url": "https://bmorehumane.org/volunteer/foster/",
+  "contact_url": "https://bmorehumane.org/about/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MD",
@@ -136,7 +148,19 @@
   "email_program": "",
   "email_main": "info@talbothumane.org",
   "source_list": "shelter website",
-  "phone": "(410) 822-0107"
+  "phone": "(410) 822-0107",
+  "events_url": "https://www.talbothumane.org/events/list/",
+  "programs_url": "https://www.talbothumane.org/dog-day-out/",
+  "contact_url": "https://www.talbothumane.org/contact-us/",
+  "events": [
+   {
+    "date": "2026-12-05",
+    "title": "Adopt Joy adoption event (10am-1pm)",
+    "url": "https://www.talbothumane.org/events/list/",
+    "place": "PetSmart, Easton, MD"
+   }
+  ],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MD",
@@ -152,14 +176,18 @@
   "email_program": "",
   "email_main": "info@carolinehumane.org",
   "source_list": "Maryland Department of Agriculture licensed animal control facilities (opendata.maryland.gov)",
-  "phone": "(410) 820-1600"
+  "phone": "(410) 820-1600",
+  "events_url": "https://www.carolinehumane.org/upcoming-events",
+  "programs_url": "https://www.carolinehumane.org/foster",
+  "contact_url": "https://www.carolinehumane.org/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MD",
   "city": "Westminster",
   "org": "Humane Society of Carroll County",
   "program": "Doggy Day Out",
-  "status": "Volunteers only",
+  "status": "Paused",
   "animals": "Dogs",
   "offers": "Day trip, Sleepover",
   "url": "https://humanesocietycarrollcounty.org/doggy-day-out/",
@@ -170,12 +198,6 @@
   "source_list": "Maryland Department of Agriculture licensed animal control facilities (opendata.maryland.gov)",
   "phone": "(410) 848-4810",
   "events": [
-   {
-    "date": "2026-11-28",
-    "title": "PetSmart Adoption Event",
-    "url": "https://humanesocietycarrollcounty.org/petsmart-adoption/",
-    "place": "PetSmart Westminster, 625 Baltimore Blvd, Westminster, MD 21157"
-   },
    {
     "date": "2026-12-01",
     "end": "2026-12-31",
@@ -207,7 +229,11 @@
     "url": "https://humanesocietycarrollcounty.org/petsmart-adoption/",
     "place": "PetSmart Westminster, 625 Baltimore Blvd, Westminster, MD 21157"
    }
-  ]
+  ],
+  "events_url": "https://humanesocietycarrollcounty.org/event-calendar/",
+  "programs_url": "https://humanesocietycarrollcounty.org/doggy-day-out/",
+  "contact_url": "https://humanesocietycarrollcounty.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MD",
@@ -232,7 +258,11 @@
     "url": "https://www.harfordshelter.org/news-events/2026/11/chewy-sponsoring-waived-pet-adoptions",
     "place": "Humane Society of Harford County, 2208 Connolly Rd, Fallston, MD 21047"
    }
-  ]
+  ],
+  "events_url": "https://www.harfordshelter.org/events",
+  "programs_url": "https://www.harfordshelter.org/news-events/2025/04/weekend_getaway",
+  "contact_url": "https://www.harfordshelter.org/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MD",
