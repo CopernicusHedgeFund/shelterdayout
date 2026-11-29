@@ -31,6 +31,7 @@ function sdo_traffic_summary(): array {
         $out['sites'][$host] = ['daily' => $daily, 'top_pages_7d' => array_slice($pages, 0, 25, true), 'top_referrers_7d' => array_slice($refs, 0, 25, true)];
     }
     $out['impact'] = sdo_impact_summary();
+    foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com'] as $k => $h) $out['sites'][$h]['people_sources'] = sdo_sources($k);
     return $out;
 }
 
@@ -72,4 +73,40 @@ function sdo_impact_summary(): array {
     $tot = []; $daily = [];
     foreach ($days as $d => $x) { foreach ($x as $k => $v) $tot[$k] = ($tot[$k] ?? 0) + $v; $daily[] = ['date' => $d] + $x; }
     return ['since_launch' => $tot, 'daily' => $daily, 'top_shelters_by_clicks' => array_slice($shelters, 0, 25, true), 'shelters_clicked' => count($shelters)];
+}
+
+// Where real visitors (bots removed) came from, per day: each visitor counted once a day, under the
+// source of their first visit that day. "direct" = no referring site (typed, bookmark, app, email).
+function sdo_source_name(string $ref): string {
+    if ($ref === '') return 'direct';
+    $map = [
+        'google' => '/(^|\.)google\./', 'bing' => '/(^|\.)bing\.com$/', 'duckduckgo' => '/duckduckgo\.com$/',
+        'yahoo' => '/(^|\.)yahoo\./', 'other search' => '/(ecosia|brave|startpage|yandex|baidu|kagi|aol|ask)\./',
+        'chatgpt / AI' => '/(chatgpt|openai|perplexity|gemini|copilot|claude|you)\.(com|ai)$/',
+        'facebook' => '/(^|\.)(facebook\.com|fb\.com|fb\.me)$/', 'instagram' => '/(^|\.)instagram\.com$/',
+        'x / twitter' => '/(^|\.)(t\.co|twitter\.com|x\.com)$/', 'reddit' => '/(^|\.)reddit\.com$/',
+        'pinterest' => '/(^|\.)pinterest\./', 'tiktok' => '/(^|\.)tiktok\.com$/', 'nextdoor' => '/(^|\.)nextdoor\.com$/',
+        'linkedin' => '/(^|\.)(linkedin\.com|lnkd\.in)$/', 'youtube' => '/(^|\.)youtube\.com$/',
+        'email' => '/(mail\.google|outlook\.|mail\.yahoo|webmail)/',
+        'sister site' => '/^(shelterdayout|shelteradoption)\.com$/',
+    ];
+    foreach ($map as $name => $re) if (preg_match($re, $ref)) return $name;
+    return 'other sites';
+}
+function sdo_sources(string $key): array {
+    $days = []; $others = [];
+    foreach (glob(sdo_private() . "/hits_people/$key/*.log") ?: [] as $f) {
+        $d = basename($f, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
+        $seen = [];
+        foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
+            $x = explode("\t", $line); if (count($x) < 5 || isset($seen[$x[1]])) continue;
+            $seen[$x[1]] = 1; $src = sdo_source_name($x[3]);
+            $days[$d][$src] = ($days[$d][$src] ?? 0) + 1;
+            if ($src === 'other sites') $others[$x[3]] = ($others[$x[3]] ?? 0) + 1;
+        }
+    }
+    ksort($days); arsort($others); $tot = [];
+    foreach ($days as $x) foreach ($x as $k => $v) $tot[$k] = ($tot[$k] ?? 0) + $v;
+    arsort($tot);
+    return ['since_launch' => $tot, 'daily' => $days, 'other_sites' => array_slice($others, 0, 20, true)];
 }
