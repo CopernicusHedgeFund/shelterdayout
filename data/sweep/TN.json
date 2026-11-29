@@ -15,7 +15,11 @@
   "phone": "+14237449548",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/4046010560",
-  "events": []
+  "events": [],
+  "events_url": "https://mrhumane.org/clubs/mcminn-humane-society/pages/events",
+  "programs_url": "https://mrhumane.org/clubs/mcminn-humane-society/pages/volunteer",
+  "contact_url": "https://mrhumane.org/clubs/mcminn-humane-society/pages/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -32,7 +36,8 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(901) 385-6484",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -47,7 +52,9 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "animal.shelter@sullivancountytn.gov",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -64,7 +71,11 @@
   "email_program": "",
   "email_main": "haa.shelter@gmail.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://www.hardemanadoptableanimals.org/current-fundraisers/",
+  "programs_url": "https://www.hardemanadoptableanimals.org/get-involved/foster/",
+  "contact_url": "https://www.hardemanadoptableanimals.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -82,7 +93,9 @@
   "phone": "",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/12978674029",
-  "events": []
+  "events": [],
+  "contact_url": "https://tiptonco.com/citizen_request_center/index.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -100,7 +113,9 @@
   "phone": "(731) 772-2908",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/10749810705",
-  "events": []
+  "events": [],
+  "contact_url": "https://haywoodtn.gov/animal-shelter/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -135,7 +150,9 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/461279942",
   "url_social": "https://www.facebook.com/BentonCountyShelter/",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.bentoncountytn.gov/dept_services.html",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -152,24 +169,39 @@
   "email_program": "",
   "email_main": "info@smithcountytnhumane.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://smithcountytnhumane.com/events",
+  "contact_url": "https://smithcountytnhumane.com/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
   "city": "Chattanooga",
   "org": "Humane Educational Society",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Home for the Pawlidays",
+  "status": "Open to public",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.heschatt.org/adopt",
-  "notes": "",
+  "offers": "Holiday foster",
+  "url": "https://www.heschatt.org/pawlidays",
+  "notes": "Holiday foster event: the public applies to take a shelter animal home for the holidays (Dec 1 to Jan 2); HES matches the pet and provides food, medicine and supplies.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(423) 624-5302",
-  "events": []
+  "events": [
+   {
+    "date": "2026-12-01",
+    "end": "2027-01-02",
+    "title": "Home for the Pawlidays holiday foster and adoption event",
+    "url": "https://www.heschatt.org/event-details/home-for-the-pawlidays",
+    "place": "Humane Educational Society, 4155 Randolph Circle, Chattanooga"
+   }
+  ],
+  "events_url": "https://www.heschatt.org/pawlidays",
+  "programs_url": "https://www.heschatt.org/foster",
+  "contact_url": "https://www.heschatt.org/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -186,23 +218,31 @@
   "email_main": "hello@mckameyanimalcenter.org",
   "source_list": "shelter website",
   "phone": "(423) 305-6500",
-  "events": []
+  "events": [],
+  "events_url": "https://mckameyanimalcenter.org/special-events/",
+  "programs_url": "https://mckameyanimalcenter.org/pawty/",
+  "contact_url": "https://mckameyanimalcenter.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
   "city": "Chattanooga",
   "org": "Pet Placement Center (Tennessee Humane Animal League)",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Walkin' Wags / Check out a PPC dog",
+  "status": "Open to public",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.petplacementcenter.com/",
-  "notes": "",
+  "offers": "Day hikes, day check-outs, overnight and weekend check-outs",
+  "url": "https://www.petplacementcenter.com/walkin-wags",
+  "notes": "Adults 18+ book a few-hour hike with a shelter dog (Wed-Sun 10-4, harness and leash provided, own transport) by emailing or filing the volunteer application; overnight or weekend check-outs need a foster application.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "volunteer@thalppc.com",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(423) 877-0738"
+  "phone": "(423) 877-0738",
+  "events": [],
+  "events_url": "https://www.petplacementcenter.com/copy-of-get-help-with-a-pet-1",
+  "programs_url": "https://www.petplacementcenter.com/walkin-wags",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -219,7 +259,9 @@
   "email_main": "animalcontrol@mcgtn.net",
   "source_list": "shelter website",
   "phone": "(931) 648-5750",
-  "events": []
+  "events": [],
+  "programs_url": "https://montgomerytn.gov/animal-control/programs-and-services",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
