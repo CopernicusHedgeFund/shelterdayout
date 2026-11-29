@@ -1,0 +1,58 @@
+{
+ "_note": "Evergreen posts for the daily social feeds (api/feed.php). The picture is a plain free stock photo (no text on it); everything is in the caption. kind (dog/cat/any) picks the photo. Keep captions short, casual and human, with a couple of pet emojis.",
+ "outing_tips": [
+  {"kind": "dog", "text": "First time taking a shelter dog out for the day? 🐕 Pack water + a bowl, a few soft treats, poop bags and a towel for the car. The shelter usually has the leash covered. That's it, you're ready 🐾"},
+  {"kind": "dog", "text": "Hot take: the best walk is a slow one 👃🐶 A shelter pup who's been in a kennel all week will be happier sniffing every single bush for 20 minutes than speed-walking a mile. Let them lead!"},
+  {"kind": "dog", "text": "Want a shelter dog to love you forever in under 60 seconds? Pup cup. 🍦🐕 (Plain, small, and maybe skip the sprinkles.)"},
+  {"kind": "dog", "text": "Took a shelter dog out today? 📸 Send your best pics to the shelter! A goofy grin on a hiking trail does way more for adoption than a kennel photo ever will 🐾"},
+  {"kind": "dog", "text": "Pro tip for a first day out: quiet trail > busy brewery patio 🌲🐶 Lots of shelter dogs need a minute to decompress. Chill first, adventures next time."},
+  {"kind": "dog", "text": "Renting? Travel a lot? Not ready to adopt? 🙋 You can still borrow a shelter dog for the afternoon. They get a break from the kennel, you get a buddy. Find a program near you 👉 shelterdayout.com 🐾"},
+  {"kind": "dog", "text": "After a shelter day out, tell the staff what you learned 📝 Good in the car? Loves kids? Totally ignores squirrels? 🐿️ Those little notes help match dogs with the right family."},
+  {"kind": "any", "text": "Did you know a lot of shelters do sleepovers now? 🛋️🐶 One night on a real couch = a huge break for a shelter pet. Search sleepover programs near you on shelterdayout.com 💤"}
+ ],
+ "adoption_tips": [
+  {"kind": "dog", "text": "Just adopted? Remember 3-3-3 🐶❤️ About 3 days to decompress, 3 weeks to learn the routine, 3 months to really feel at home. Be patient, it's so worth it."},
+  {"kind": "any", "text": "At an adoption event, ask the volunteers who THEY would take home 👀 They know every personality, and it's often the quiet one in the back corner 🐾"},
+  {"kind": "cat", "text": "Thinking about a kitten? Consider two 🐱🐱 They keep each other busy, learn manners from each other, and are way less likely to attack your toes at 3am. A lot of shelters discount pairs too!"},
+  {"kind": "any", "text": "Puppies and kittens go fast. The grown-ups wait. 🥺 Adult pets are often already house-trained, calmer, and you know exactly who you're getting. Give them a look ❤️"},
+  {"kind": "any", "text": "Keep an eye out for fee-waived adoption days 🎉 Same shots, same spay/neuter, way lower price. Upcoming events near you 👉 shelteradoption.com 🐾"},
+  {"kind": "cat", "text": "Bringing a new cat home? Start small 🐈 One quiet room with food, water, litter and a good hiding spot. They'll come out and take over the house when they're ready (and they will 😹)."},
+  {"kind": "any", "text": "Black dogs and cats tend to wait the longest for a home 🖤 Mostly because they don't photograph well in a kennel. Not because they're any less sweet. Give them a second look!"}
+ ],
+ "health_tips": [
+  {"kind": "dog", "text": "Quick reminder 🚫🍫 Keep chocolate, grapes/raisins, onions, garlic, macadamia nuts and anything with xylitol away from your dog. Not sure about something? Call your vet 🐶"},
+  {"kind": "cat", "text": "Cat parents, skip the lilies 🌷🚫🐱 Even a little pollen or vase water can seriously hurt a cat's kidneys. Pick a different bouquet!"},
+  {"kind": "dog", "text": "Pavement test 🖐️ Put the back of your hand on it for 7 seconds. Too hot for you = too hot for paws 🐾 Walk early, walk late, or stick to the grass."},
+  {"kind": "any", "text": "When's the last time you checked your pet's microchip info? 📱 A chip only helps if the phone number is current. Takes 5 minutes, could bring them home 🏡🐾"},
+  {"kind": "cat", "text": "Cats are sneaky about feeling sick 🐱 Eating less, hiding more, litter box changes or skipping grooming? Worth a call to the vet."},
+  {"kind": "dog", "text": "Most dogs have some dental disease by age 3 🦷🐶 A quick brush a few times a week (dog toothpaste only!) saves a lot of pain and vet bills later."},
+  {"kind": "any", "text": "Walks are good for both ends of the leash 🚶🐕 Even 15 extra minutes a day helps your pet stay at a healthy weight. And you too 😉"}
+ ],
+ "fun_facts": [
+  {"kind": "dog", "text": "Fun fact: no two dog nose prints are the same 👃🐶 Every single boop is one of a kind."},
+  {"kind": "cat", "text": "Your cat isn't lazy. They're conserving energy like a tiny wild hunter 🐆😴 Professional nappers, honestly."},
+  {"kind": "dog", "text": "Dogs can pick up on changes in our scent when we're stressed 🐶❤️ So that nose nudge on a bad day? Not a coincidence."},
+  {"kind": "cat", "text": "If a cat slow-blinks at you, that's basically a hug 😽 Try slow-blinking back. A lot of cats will return it!"},
+  {"kind": "dog", "text": "Researchers found dogs tend to wag more to the right when they're happy to see someone 🐕➡️ Watch next time!"},
+  {"kind": "any", "text": "Just a few minutes with a dog or cat can lower stress hormones 🐾 Volunteering at a shelter is basically therapy with fur."},
+  {"kind": "cat", "text": "Grown cats rarely meow at each other 🐱 The meowing? That's mostly a language they came up with just for us humans 💬"}
+ ],
+ "quotes": [
+  {"kind": "dog", "text": "\"Saving one dog will not change the world, but surely the world will change for that one dog.\" 🐶❤️ Find a shelter dog to take out near you on shelterdayout.com"},
+  {"kind": "any", "text": "\"Who rescued who?\" 🐾 Ask anyone who adopted from a shelter and they'll tell you. Adoption events near you 👉 shelteradoption.com"},
+  {"kind": "cat", "text": "\"Time spent with cats is never wasted.\" 😺 (Lots of shelters have cat lounges you can just go hang out in. Highly recommend.)"},
+  {"kind": "any", "text": "\"Until one has loved an animal, a part of one's soul remains unawakened.\" ❤️🐾 There's a shelter pet waiting to wake yours up."},
+  {"kind": "dog", "text": "\"Dogs leave paw prints on our hearts.\" 🐾❤️ One afternoon out can make a shelter dog's whole week."},
+  {"kind": "any", "text": "\"Adopt, foster, volunteer, donate, share.\" 🙌 Every one of those helps a shelter animal. Sharing this counts too!"}
+ ],
+ "funny": [
+  {"kind": "dog", "text": "Me on Monday: I'm going to be productive today. Also me: 🛋️🐶"},
+  {"kind": "dog", "text": "That face when someone says the word \"walk\" in another room 👀🐕"},
+  {"kind": "cat", "text": "Cats: knock one thing off the table and suddenly it's \"a whole pattern\" 😼"},
+  {"kind": "dog", "text": "Rate this good boy from 10 to 10 👇🐶"},
+  {"kind": "cat", "text": "Paid $40 for the cat bed. Cat chose the box it came in. Every time 📦😹"},
+  {"kind": "dog", "text": "Tag someone who would 100% take this pup home 🐶❤️"},
+  {"kind": "any", "text": "Caption this 👇😂🐾"},
+  {"kind": "dog", "text": "Dogs don't care how your day went. They're just thrilled you came back 🐕💛"}
+ ]
+}

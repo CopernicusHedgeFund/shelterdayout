@@ -277,34 +277,78 @@ def fit_desc(desc, n=158):
     return cut + "…"
 
 
-# ---------- daily social posts (read by api/feed.php, which dlvr.it turns into Facebook/Instagram/LinkedIn posts) ----------
+# ---------- daily social posts (read by api/feed.php, which dlvr.it turns into Facebook/Instagram posts) ----------
+# assets/social.json holds: a weekly schedule of post types, the spotlights (programs or events) with hand-varied
+# captions, the evergreen content (tips, facts, quotes from data/social_content.json) and the photo list. feed.php
+# picks one post per day; its picture is a plain free Pexels photo (no text on it), copied to assets/social/.
+def _short(t, n=170):
+    t = " ".join((t or "").split())
+    if len(t) <= n:
+        return t
+    cut = t[:n].rsplit(". ", 1)[0]
+    return (cut if len(cut) > 60 else t[:n].rsplit(" ", 1)[0]) + "."
+
+
 def write_social(dist, rows, site, listing_prefix, kind):
-    """kind 'dayout': featured day-out programs; 'adopt': upcoming adoption events, then shelters with events."""
+    import hashlib
     from datetime import date as _d
     today = _d.today().isoformat()
-    posts = []
+    root = Path(__file__).resolve().parent
+    content = json.loads((root / "data" / "social_content.json").read_text())
+    photos = sorted(p.name for p in (root / "src" / "social").glob("*.jpg"))
+    (dist / "assets" / "social").mkdir(parents=True, exist_ok=True)
+    for name in photos:
+        shutil.copy(root / "src" / "social" / name, dist / "assets" / "social" / name)
+    h = lambda s: int(hashlib.md5(s.encode()).hexdigest(), 16)
+    tag = lambda c: "#" + "".join(ch for ch in c.title() if ch.isalnum())
+    spots = []
     if kind == "dayout":
+        T = [
+            "Ever wanted to borrow a shelter pet for the day? 🐾 {org} in {city}, {st} lets you do exactly that with \"{program}\". 🐾",
+            "Weekend plans: sorted ☀️🐕 {org} ({city}, {st}) has a program called \"{program}\". You get a buddy, they get a break from the kennel 💛",
+            "Big shoutout to {org} in {city}, {st} 🙌 Their \"{program}\" program ({offers}) gets shelter pets out and seen. 🐾",
+            "Not ready to adopt? No problem 😊 {org} in {city}, {st} runs \"{program}\". Zero commitment, maximum tail wags 🐶",
+            "{city} friends 👋 Did you know {org} lets you take a shelter pet out through \"{program}\"? Who's in? 🐕‍🦺",
+        ]
         for r in rows:
-            if r.get("status") not in ("Open to public",) or not r.get("program"):
+            if r.get("status") != "Open to public" or not r.get("program"):
                 continue
-            off = (r.get("offers") or "").strip()
-            txt = (f"🐾 Shelter day-out program in {r['city']}, {r['state']}: {r['org']} runs \"{r['program']}\""
-                   + (f" ({off.lower()})" if off else "") + ". Spend time with a shelter animal, give them a break from the kennel, and help them get adopted. "
-                   "Details and how to sign up:")
-            posts.append({"id": "p-" + r["slug"], "title": f"{r['program']} at {r['org']} ({r['city']}, {r['state']})",
-                          "text": txt, "link": f"{site}{listing_prefix}{r['slug']}/", "img": f"{site}/og.php?p={listing_prefix}{r['slug']}/",
-                          "tags": "#adoptdontshop #shelterdogs #rescuedog #dogdayout"})
+            animals = (r.get("animals") or "").lower()
+            k = "cat" if ("cat" in animals and "dog" not in animals) or "cat" in (r.get("program") or "").lower() else "dog"
+            t = T[h(r["slug"]) % len(T)].format(org=r["org"], city=r["city"], st=r["state"], program=r["program"],
+                                               offers=(r.get("offers") or "day trips").lower(), notes=_short(r.get("notes")))
+            spots.append({"id": "p-" + r["slug"], "label": "DAY OUT SPOTLIGHT", "headline": f"{r['org']}", "sub": f"{r['city']}, {r['state']} \u00b7 {r['program']}",
+                          "text": t + " How to sign up 👉 shelterdayout.com", "kind": k,
+                          "link": f"{site}{listing_prefix}{r['slug']}/", "tags": f"{tag(r['city'])} #ShelterDogs #AdoptDontShop"})
+        schedule = ["spot", "funny", "outing_tips", "spot", "health_tips", "fun_facts", "spot", "quotes", "funny", "spot", "outing_tips", "spot", "adoption_tips", "funny"]
     else:
-        evs = []
+        T = [
+            "Mark your calendar 📅 {title} at {org} in {city}, {st} on {nice}! Go meet some adoptable pets and maybe go home with a new best friend 🐶🐱",
+            "{nice} in {city}, {st}: {title} at {org} 🐾 If you've been thinking about adopting, consider this your sign ❤️",
+            "Adoption event alert for {city}, {st}! 🚨🐶 {org} is hosting {title} on {nice}. Tag someone who's been wanting a pet 👇",
+            "{city} peeps 👋 {org} has {title} coming up {nice}. Lots of sweet faces looking for a couch to call home 🛋️🐾",
+        ]
         for r in rows:
             for e in r.get("events", []):
-                if (e.get("date") or "") >= today:
-                    evs.append((e["date"], r, e))
-        evs.sort(key=lambda x: x[0])
-        for d, r, e in evs[:400]:
-            nice = _d.fromisoformat(d).strftime("%B %-d")
-            posts.append({"id": f"e-{r['slug']}-{d}", "date": d, "title": f"{e.get('title') or 'Adoption event'}: {r['org']}, {nice}",
-                          "text": f"🐶🐱 Adoption event in {r['city']}, {r['state']} on {nice}: {e.get('title') or 'adoption event'} at {r['org']}. Meet adoptable pets and maybe find your new best friend. Details:",
-                          "link": f"{site}{listing_prefix}{r['slug']}/", "img": f"{site}/og.php?p={listing_prefix}{r['slug']}/",
-                          "tags": "#adoptdontshop #adoptapet #shelterpets #rescuepets"})
-    (dist / "assets" / "social.json").write_text(json.dumps(posts, separators=(",", ":"), ensure_ascii=False))
+                d = e.get("date") or ""
+                if d < today:
+                    continue
+                nice = _d.fromisoformat(d).strftime("%A, %B %-d")
+                title = (e.get("title") or "an adoption event").strip()
+                t = T[h(r["slug"] + d) % len(T)].format(title=title, org=r["org"], city=r["city"], st=r["state"], nice=nice)
+                spots.append({"id": f"e-{r['slug']}-{d}", "date": d, "label": "ADOPTION EVENT", "headline": title[:70],
+                              "sub": f"{r['org']} \u00b7 {r['city']}, {r['state']} \u00b7 {_d.fromisoformat(d).strftime('%b %-d')}",
+                              "text": t + " Details 👉 shelteradoption.com", "kind": "any",
+                              "link": f"{site}{listing_prefix}{r['slug']}/", "tags": f"{tag(r['city'])} #AdoptDontShop #ShelterPets"})
+        spots.sort(key=lambda x: x["date"])
+        spots = spots[:600]
+        schedule = ["spot", "funny", "adoption_tips", "spot", "health_tips", "quotes", "spot", "fun_facts", "funny", "spot", "adoption_tips", "spot", "health_tips", "funny"]
+    labels = {"outing_tips": "DAY OUT TIP", "adoption_tips": "ADOPTION TIP", "health_tips": "HEALTHY PET TIP", "fun_facts": "DID YOU KNOW?", "quotes": ""}
+    evergreen = {}
+    for cat, items in content.items():
+        if cat.startswith("_"):
+            continue
+        evergreen[cat] = [dict(it, id=f"{cat}-{n}", label=labels.get(cat, ""), link=f"{site}/",
+                               tags={"funny": "#DogsOfInstagram #CatsOfInstagram #FunnyPets", "quotes": "#AdoptDontShop #ShelterLove"}.get(cat, "#AdoptDontShop #RescuePets #PetTips")) for n, it in enumerate(items)]
+    out = {"schedule": schedule, "spots": spots, "evergreen": evergreen, "photos": photos, "brand": site.replace("https://", "")}
+    (dist / "assets" / "social.json").write_text(json.dumps(out, separators=(",", ":"), ensure_ascii=False))

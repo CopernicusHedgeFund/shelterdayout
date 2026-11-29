@@ -1,40 +1,58 @@
 <?php
 @ini_set('display_errors', '0');
-// Daily social feed (RSS) for dlvr.it, which posts each new item to Facebook, Instagram and LinkedIn.
-// One new post per day, picked from assets/social.json (written by the build): a featured day-out program on
-// ShelterDayOut, an upcoming adoption event on ShelterAdoption. Nothing to maintain: the feed changes on its own.
+// Daily social feed (RSS) for dlvr.it, which posts each new item to Facebook and Instagram.
+// Exactly ONE item: today's post. The build writes assets/social.json (a rotating schedule of post types, the
+// spotlights and the evergreen captions, and the list of free Pexels photos). The picture is a plain photo with
+// no text on it; everything is in the caption. Nothing to maintain: the item changes on its own each morning.
 require __DIR__ . '/_lib.php';
 $site = sdo_site();
 $base = $site === 'adopt' ? 'https://shelteradoption.com' : 'https://shelterdayout.com';
-$brand = $site === 'adopt' ? 'ShelterAdoption' : 'ShelterDayOut';
-$posts = json_decode((string)@file_get_contents(dirname(__DIR__) . '/assets/social.json'), true) ?: [];
+$brand = $site === 'adopt' ? 'Shelter Adoption' : 'Shelter Day Out';
+$s = json_decode((string)@file_get_contents(dirname(__DIR__) . '/assets/social.json'), true) ?: [];
 $tz = new DateTimeZone('America/Denver');
-$items = [];
-for ($back = 0; $back < 7 && $posts; $back++) {
-    $d = new DateTime("today -$back days", $tz); $d->setTime(10, 0);
-    $n = intdiv($d->getTimestamp(), 86400);
-    if ($site === 'adopt') {
-        // an event 3 to 14 days after the post date, so people have time to plan
+$d = new DateTime('today', $tz); $d->setTime(9, 0);
+$n = intdiv($d->getTimestamp() + $tz->getOffset($d), 86400);
+$item = null;
+$sched = $s['schedule'] ?? [];
+if ($sched) {
+    $L = count($sched); $pos = $n % $L; $type = $sched[$pos]; $round = intdiv($n, $L);
+    $off = $site === 'adopt' ? 3 : 0; // so the two accounts don't post the same caption on the same day
+    $spots = $s['spots'] ?? [];
+    if ($type === 'spot' && $site === 'adopt') {
         $lo = (clone $d)->modify('+3 days')->format('Y-m-d'); $hi = (clone $d)->modify('+14 days')->format('Y-m-d');
-        $pool = array_values(array_filter($posts, fn($p) => ($p['date'] ?? '') >= $lo && ($p['date'] ?? '') <= $hi));
-        if (!$pool) continue;
-        $p = $pool[($n * 7919) % count($pool)];
-    } else {
-        $p = $posts[($n * 7919) % count($posts)];
+        $spots = array_values(array_filter($spots, fn($p) => ($p['date'] ?? '') >= $lo && ($p['date'] ?? '') <= $hi));
     }
-    $sep = strpos($p['link'], '?') === false ? '?' : '&';
-    $link = $p['link'] . $sep . 'utm_source=social&utm_medium=dlvrit';
-    $items[] = ['title' => $p['title'], 'desc' => $p['text'] . ' ' . $p['link'] . "\n\n" . ($p['tags'] ?? ''), 'link' => $link,
-                'img' => $p['img'], 'guid' => $p['id'] . '@' . $d->format('Y-m-d'), 'date' => $d->format(DATE_RSS)];
+    if ($type === 'spot' && $spots) {
+        $item = $spots[($n * 7919) % count($spots)];
+    } else {
+        if ($type === 'spot') $type = 'funny';
+        $pool = $s['evergreen'][$type] ?? [];
+        if (!$pool) { foreach ($s['evergreen'] ?? [] as $v) { if ($v) { $pool = $v; break; } } }
+        // walk through each category in order, so a caption doesn't repeat until all of them have run
+        if ($pool) $item = $pool[($round * 2 + $pos + $off) % count($pool)];
+    }
+}
+$items = [];
+if ($item) {
+    $photos = $s['photos'] ?? [];
+    $kind = $item['kind'] ?? 'any';
+    $pick = array_values(array_filter($photos, fn($f) => $kind === 'any' || strncmp($f, $kind . '-', strlen($kind) + 1) === 0));
+    if (!$pick) $pick = $photos;
+    $img = $pick ? $base . '/assets/social/' . $pick[($n * 31 + 7 + ($site === 'adopt' ? 5 : 0)) % count($pick)] : $base . '/og.png';
+    $text = trim(preg_replace('/\s+/', ' ', $item['text'] ?? ''));
+    $link = $item['link'] ?? ($base . '/');
+    $sep = strpos($link, '?') === false ? '?' : '&';
+    $items[] = ['title' => $text, 'desc' => $text . "\n\n" . ($item['tags'] ?? ''), 'link' => $link . $sep . 'utm_source=social&utm_medium=dlvrit',
+                'img' => $img, 'guid' => ($item['id'] ?? 'post') . '@' . $d->format('Y-m-d'), 'date' => $d->format(DATE_RSS)];
 }
 header('Content-Type: application/rss+xml; charset=utf-8'); header('Cache-Control: public, max-age=1800'); header('X-Robots-Tag: noindex');
-$x = fn($s) => htmlspecialchars((string)$s, ENT_XML1 | ENT_QUOTES, 'UTF-8');
+$x = fn($v) => htmlspecialchars((string)$v, ENT_XML1 | ENT_QUOTES, 'UTF-8');
 echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n"
    . '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>'
-   . '<title>' . $x($brand) . '</title><link>' . $base . '/</link><description>' . $x($brand . ': one shelter story a day') . '</description><language>en-us</language>';
+   . '<title>' . $x($brand) . '</title><link>' . $base . '/</link><description>' . $x($brand . ': one post a day') . '</description><language>en-us</language>';
 foreach ($items as $i) {
     echo '<item><title>' . $x($i['title']) . '</title><link>' . $x($i['link']) . '</link><guid isPermaLink="false">' . $x($i['guid']) . '</guid>'
        . '<pubDate>' . $i['date'] . '</pubDate><description>' . $x($i['desc']) . '</description>'
-       . '<enclosure url="' . $x($i['img']) . '" type="image/png" length="0"/><media:content url="' . $x($i['img']) . '" medium="image" type="image/png"/></item>';
+       . '<enclosure url="' . $x($i['img']) . '" type="image/jpeg" length="0"/><media:content url="' . $x($i['img']) . '" medium="image" type="image/jpeg"/></item>';
 }
 echo '</channel></rss>';
