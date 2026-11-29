@@ -8,4 +8,4 @@ header('Content-Type: application/json; charset=utf-8'); header('X-Robots-Tag: n
 $tok = (string)($_POST['t'] ?? '');
 if ($tok === '' || strlen($tok) > 6000 || !gh_oidc_check($tok, 'shelterdayout-traffic', ['traffic.yml'])) { http_response_code(404); exit; }
 require __DIR__ . '/_traffic.php';
-echo json_encode(sdo_traffic_summary(), JSON_UNESCAPED_SLASHES);
+echo json_encode(sdo_traffic_summary(), JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE | JSON_PARTIAL_OUTPUT_ON_ERROR);
