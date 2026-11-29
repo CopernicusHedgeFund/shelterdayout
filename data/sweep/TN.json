@@ -1085,7 +1085,8 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(865) 458-5593",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1095,13 +1096,25 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://monroecountyfriendsofanimals.org/",
+  "url": "https://mcfriendsofanimals.org/",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "info@monroecountyfriendsofanimals.org",
+  "email_main": "info@mcfriendsofanimals.org",
   "source_list": "shelter website",
-  "phone": "(423) 436-2900"
+  "phone": "(423) 436-2900",
+  "events": [
+   {
+    "date": "2026-12-11",
+    "title": "Paws & Claus Adoption Event (5-8 pm)",
+    "url": "https://mcfriendsofanimals.org/",
+    "place": "Eastbourne Animal Center, 130 Kefauver Lane, Madisonville"
+   }
+  ],
+  "events_url": "https://mcfriendsofanimals.org/",
+  "programs_url": "https://mcfriendsofanimals.org/volunteer",
+  "contact_url": "https://mcfriendsofanimals.org/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1118,7 +1131,9 @@
   "email_main": "animalcontrol@cityofmanchestertn.gov",
   "source_list": "shelter website",
   "phone": "(931) 728-4652",
-  "events": []
+  "events": [],
+  "events_url": "https://www.cityofmanchestertn.gov/calendar",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1151,7 +1166,12 @@
   "email_program": "",
   "email_main": "uchs.org@gmail.com",
   "source_list": "shelter website",
-  "phone": "(865) 992-7969"
+  "phone": "(865) 992-7969",
+  "events": [],
+  "events_url": "https://www.unioncountyhumanesociety.org/news-events/",
+  "programs_url": "https://www.unioncountyhumanesociety.org/support-us/volunteer/",
+  "contact_url": "https://www.unioncountyhumanesociety.org/about/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1185,7 +1205,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(931) 473-2553",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.mcminnvilletn.gov/departments/staff_directory/index.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1198,10 +1220,15 @@
   "url": "https://memphishumane.org/volunteer/become-a-foster-parent/",
   "notes": "Listed on the shelter's own website; contact the shelter to confirm details.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "foster@memphishumane.org",
   "email_main": "FrontDesk@memphishumane.org",
   "source_list": "shelter website",
-  "phone": "(901) 937-3900"
+  "phone": "(901) 937-3900",
+  "events": [],
+  "events_url": "https://memphishumane.org/events-media/",
+  "programs_url": "https://memphishumane.org/foster-field-trips/",
+  "contact_url": "https://memphishumane.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1211,14 +1238,37 @@
   "status": "Open to public",
   "animals": "Dogs",
   "offers": "Day trip",
-  "url": "https://www.memphistn.gov/?p=10000283",
+  "url": "https://memphisanimalservices.com/how-to-help/i-want-to-foster/",
   "notes": "Saturdays 12-3 p.m. (no government holidays); meet at noon at MAS. Must be 18+ with your own vehicle; sign up in advance (registration opens Wednesday for the following Saturday), no walk-ins.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "mas@memphistn.gov",
   "source": "https://choose901.com/event/mas-field-trips/",
   "phone": "(901) 636-6500",
-  "events": []
+  "events": [
+   {
+    "date": "2026-12-05",
+    "title": "Pet Adoption Event at PetSmart Wolfchase",
+    "url": "https://memphisanimalservices.com/events/",
+    "place": "PetSmart Wolfchase, 2805 Wolfcreek Pkwy, Memphis"
+   },
+   {
+    "date": "2026-12-05",
+    "title": "Petco Adoption Event (1-4 pm)",
+    "url": "https://memphisanimalservices.com/events/",
+    "place": "Petco, 3468 Poplar Ave, Memphis"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Adoption Event at PetSmart Wolfchase",
+    "url": "https://memphisanimalservices.com/events/",
+    "place": "PetSmart Wolfchase, 2805 Wolfcreek Pkwy, Memphis"
+   }
+  ],
+  "events_url": "https://memphisanimalservices.com/events/list/",
+  "programs_url": "https://memphisanimalservices.com/how-to-help/i-want-to-foster/",
+  "contact_url": "https://memphisanimalservices.com/hours-location/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1234,7 +1284,12 @@
   "email_program": "",
   "email_main": "mhhsanimals@gmail.com",
   "source_list": "shelter website",
-  "phone": "(423) 581-1494"
+  "phone": "(423) 581-1494",
+  "events": [],
+  "events_url": "https://mh-humanesociety.com/category/events/",
+  "programs_url": "https://mh-humanesociety.com/volunteer/",
+  "contact_url": "https://mh-humanesociety.com/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1251,7 +1306,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(615) 773-5533",
-  "events": []
+  "events": [],
+  "contact_url": "https://mtjuliet-tn.gov/m/directory",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1268,7 +1325,10 @@
   "email_main": "paws@rutherfordcountytn.gov",
   "source_list": "shelter website",
   "phone": "(615) 898-7740",
-  "events": []
+  "events": [],
+  "events_url": "https://rutherfordcountytn.gov/paws-events",
+  "programs_url": "https://rutherfordcountytn.gov/volunteer",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1296,13 +1356,16 @@
   "animals": "Dogs",
   "offers": "Sleepover",
   "url": "https://www.nashville.gov/departments/health/animal-care-and-control/foster-program",
-  "notes": "Bow Wow Breakout (holiday short-term fosters, dogs home for a few nights with supplies provided) appears only in 2019 news releases; the current MACC foster page does not mention it.",
+  "notes": "The current MACC foster and main pages (checked Nov 2026) no longer describe Bow Wow Breakout or any day-out or holiday foster program; the last holiday foster drive found was in 2022.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source": "https://newschannel5.com/talk-of-the-town/doggy-day-out",
   "phone": "(615) 340-5616",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.nashville.gov/departments/health/animal-care-and-control/foster-program",
+  "contact_url": "https://www.nashville.gov/departments/health/animal-care-and-control",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1312,14 +1375,18 @@
   "status": "Open to public",
   "animals": "Dogs",
   "offers": "Day trip, sleepover",
-  "url": "https://nashvillehumane.org/doggie-dates/",
+  "url": "https://nashvillehumane.org/volunteer-foster/doggie-dates/",
   "notes": "Adults 18+ living in Davidson County book on Calendly and get a staff-assigned dog for a Doggie Date (Tue-Fri, 11:15am pickup, 3-3:30pm return) or a Rovernight (Tue-Sun, 4:15pm pickup, 9-9:30am return).",
   "checked": "November 2026",
   "email_program": "adoption@nashvillehumane.org",
   "email_main": "",
   "source": "https://www.newschannel5.com/news/state/tennessee/davidson-county/nashville-shelter-dogs-get-valentines-day-dates-through-special-volunteer-program",
   "phone": "(615) 352-1010",
-  "events": []
+  "events": [],
+  "programs_url": "https://nashvillehumane.org/volunteer-foster/doggie-dates/",
+  "events_url": "https://nashvillehumane.org/events/",
+  "contact_url": "https://nashvillehumane.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1336,7 +1403,11 @@
   "email_main": "claiborneshelter2018@gmail.com",
   "phone": "(423) 626-2686",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/339558775"
+  "osm": "way/339558775",
+  "events": [],
+  "events_url": "https://www.claiborneshelter.com/events",
+  "contact_url": "https://www.claiborneshelter.com/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
