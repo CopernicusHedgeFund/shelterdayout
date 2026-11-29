@@ -981,11 +981,13 @@
   "offers": "",
   "url": "https://www.springfieldmo.gov/5654/Animal-Shelter",
   "phone": "(417) 833-3592",
-  "notes": "",
+  "notes": "City holding shelter (Health Dept.); it does not adopt animals out itself: adoptable animals go to partner rescues (Humane Society of Southwest Missouri, CARE, Valley Hills Animal Rescue).",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "contact_url": "https://www.springfieldmo.gov/6167/Report-an-Animal-Issue",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -1001,7 +1003,9 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "moberlymoanimalshelter@gmail.com",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "contact_url": "https://www.moberlymo.org/289/Animal-Control-Division",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -1026,23 +1030,31 @@
     "url": "https://www.nemohumane.com/events",
     "place": "Northeast Missouri Humane Society, 7135 Veterans Road, Hannibal, MO"
    }
-  ]
+  ],
+  "events_url": "https://www.nemohumane.com/events",
+  "programs_url": "https://www.nemohumane.com/services-9-1",
+  "contact_url": "https://www.nemohumane.com/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
   "city": "Warrensburg",
   "org": "Old Drum & Friends Animal Shelter",
   "program": "Dog's Day Out",
-  "status": "Needs check",
+  "status": "Open to public",
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://www.odasjoco.org/foster",
   "phone": "(660) 747-2127",
-  "notes": "Take a dog out of the shelter for a day or part of a day to ease kennel stress and show it to potential adopters; apply through the shelter's foster application.",
+  "notes": "Take a shelter dog out for all or part of a day to ease kennel stress and show it to potential adopters, without fostering long-term; apply through the shelter's online foster application. Short-term fostering of dogs and cats is also offered.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "olddrum@odasjoco.org",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events_url": "https://www.odasjoco.org/get-involved",
+  "programs_url": "https://www.odasjoco.org/foster",
+  "contact_url": "https://www.odasjoco.org/contact-3",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -1078,22 +1090,6 @@
  },
  {
   "state": "MO",
-  "city": "Poplar Bluff",
-  "org": "Animal Welfare Alliance of Southeast Missouri",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.awasemo.org/",
-  "phone": "(573) 840-0664",
-  "notes": "",
-  "checked": "November 2026",
-  "email_program": "",
-  "email_main": "",
-  "source_list": "shelter website"
- },
- {
-  "state": "MO",
   "city": "Farmington",
   "org": "Farmington Pet Adoption Center",
   "program": "No day-out program yet",
@@ -1106,23 +1102,29 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "board@farmingtonpet.org",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "contact_url": "https://farmingtonpet.org/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
   "city": "Neosho",
   "org": "Faithful Friends Animal Advocates",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Foster-for-a-day",
+  "status": "Volunteers only",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.ffaaneosho.org/",
+  "offers": "Day trips",
+  "url": "https://www.ffaaneosho.org/volunteer.html",
   "phone": "(417) 592-2512",
-  "notes": "",
+  "notes": "The volunteer sign-up lists Foster-for-a-day under In-Home Critter Care alongside regular fostering, dog walks and help with kennel-stressed long-stay animals; apply through the volunteer form.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events_url": "https://www.ffaaneosho.org/events.html",
+  "programs_url": "https://www.ffaaneosho.org/volunteer.html",
+  "contact_url": "https://www.ffaaneosho.org/contact-us.html",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -1137,8 +1139,11 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
-  "source_list": "shelter website"
+  "email_main": "animalcontrol@bluespringsmo.gov",
+  "source_list": "shelter website",
+  "programs_url": "https://www.bluespringsmo.gov/government/police/programs_outreach.php",
+  "contact_url": "https://www.bluespringsmo.gov/government/police/animal_control.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -1154,7 +1159,10 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events_url": "https://cityofesmo.com/index.php/calendar/",
+  "contact_url": "https://cityofesmo.com/publicservices/index.php/animal-shelter/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -1169,8 +1177,11 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
-  "source_list": "shelter website"
+  "email_main": "friendsofparkvilleanimals@gmail.com",
+  "source_list": "shelter website",
+  "events_url": "https://www.parkvilleshelter.com/event-list",
+  "programs_url": "https://www.parkvilleshelter.com/volunteer-info",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
