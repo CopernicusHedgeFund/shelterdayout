@@ -28,7 +28,7 @@ replies come back to the hello@ inbox.
      with the shelter names), which gets dogs out of the kennel and helps them get adopted. Add an upcoming adoption
      event if there is one.
    - Who we are, in one sentence near the top: "ShelterDayOut.com and ShelterAdoption.com are free, nonprofit directories
-     run by Charity Good (charitygood.org), a not-for-profit charity. There are no ads, no fees and nothing for sale; the
+     run by Charity Good (charitygood.org), a not-for-profit charity. They are free for everyone, shelters and visitors alike; the
      goal is simply to get more shelter animals out of the kennel and adopted." This must be in every pitch.
    - Why now (holidays, summer, a new program, an upcoming event) only if true.
    - Links (always both): the area's ShelterDayOut city page (the "page" from step 1), which lists every local day-out
