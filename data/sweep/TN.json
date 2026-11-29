@@ -1413,17 +1413,19 @@
   "state": "TN",
   "city": "Newport",
   "org": "Smoky Mountain Humane Society",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
+  "program": "Cat Rooms",
+  "status": "Open to public",
+  "animals": "Cats",
+  "offers": "Cat lounge visits",
   "url": "https://www.smhumane.org/",
-  "notes": "",
+  "notes": "Visitors are invited into the shelter cat rooms to sit a spell with the adoptable cats during open hours (Tue-Sat 10-12 and 1-4).",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "contact@smhumane.org",
   "source_list": "shelter website",
-  "phone": "(423) 532-8475"
+  "phone": "(423) 532-8475",
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1440,7 +1442,10 @@
   "email_main": "animalshelter@oakridgetn.gov",
   "phone": "+1-865-425-3423",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/11161760946"
+  "osm": "node/11161760946",
+  "events": [],
+  "programs_url": "https://oakridgetn.gov/494/VolunteerFoster",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1457,7 +1462,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(731) 642-5024",
-  "events": []
+  "events": [],
+  "programs_url": "https://paristn.gov/volunteer-program/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1474,7 +1481,10 @@
   "email_main": "animalcontrol@cheathamcountytn.gov",
   "source_list": "shelter website",
   "phone": "(615) 792-3647",
-  "events": []
+  "events": [],
+  "events_url": "https://www.cheathamcountytn.gov/calendar.html",
+  "contact_url": "https://www.cheathamcountytn.gov/contact_us.html",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1491,7 +1501,9 @@
   "email_main": "Shelter@gilescountytn.gov",
   "source_list": "shelter website",
   "phone": "(931) 607-0116",
-  "events": []
+  "events": [],
+  "contact_url": "https://gilescountytn.gov/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1509,25 +1521,31 @@
   "phone": "(865) 354-7387",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/11396288609",
-  "events": []
+  "events": [],
+  "contact_url": "https://roanecountytn.gov/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
   "city": "Rogersville",
   "org": "Hawkins County Humane Society",
   "program": "Dog Day Out",
-  "status": "Needs check",
+  "status": "Open to public",
   "animals": "Dogs",
-  "offers": "Day trips, overnight stays",
+  "offers": "Day trips, overnights",
   "url": "https://www.hchs-shelter.org/dog-day-out",
-  "notes": "Come to the shelter during business hours, sign a waiver, pick a dog to spend the day with and return it before closing, or call ahead to arrange an overnight stay.",
+  "notes": "Visitors sign a day waiver during business hours, pick a dog and spend the day out with it, returning it before closing or calling ahead to arrange an overnight stay.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "hchs37857@gmail.com",
+  "email_main": "info@hawkinscountyhumanesociety.org",
   "source_list": "shelter website",
   "url_social": "https://www.facebook.com/hawkinshumane",
   "phone": "(423) 272-6538",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.hchs-shelter.org/dog-day-out",
+  "events_url": "https://www.hchs-shelter.org/events",
+  "contact_url": "https://www.hchs-shelter.org/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1545,7 +1563,9 @@
   "phone": "(731) 925-3303",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/588195269",
-  "events": []
+  "events": [],
+  "contact_url": "https://cityofsavannah.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1562,7 +1582,10 @@
   "email_main": "saccadoptions@gmail.com",
   "source_list": "shelter website",
   "phone": "(865) 280-2280",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.seviercountyanimalshelter.org/volunteer-sevier-county-animal-shelter-tn",
+  "contact_url": "https://www.seviercountyanimalshelter.org/contact-sevier-county-animal-shelter-tn",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1579,7 +1602,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(931) 685-1130",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.bedfordcountytn.gov/community/contact_us/index.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
