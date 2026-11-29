@@ -262,5 +262,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "note": "Runs in window (25 min-3 h): R10-01 TX A-K and R10-02 TX L-Z (already judged ok at 14:3xZ), R10-03 IL (about 14:30-14:53Z, parts 1-8 committed, 100 entries checked; 8 of 177 IL entries still without checked_on). R10-04 MI is still running (parts 1-2 at 15:15Z and 15:24Z; 74 of 189 MI entries without checked_on). 0 failed. Build healthy, no changes on rebuild: ShelterAdoption 4075 shelters, 684 events, 9640 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 duplicate entries (org+city per state, 4075 rows), 0 ended events (by end date, US Eastern today 2026-11-29). Live: build passes, so deploy counts as current; no page fetches. Outreach: traffic_live.json (14:37Z) outreach block present, all 0, by_day empty; today is Sunday and sending is weekdays only, so nothing to judge before Monday. No email."
+ },
+ {
+  "at": "2026-11-29T16:3xZ",
+  "runs_checked": 4,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "note": "Runs in window (25 min-3 h): R10-02 TX L-Z (13:50Z, already judged ok: scope was 4 entries), R10-03 IL (14:30-14:53Z, ok; 8 of 177 IL without checked_on), R10-04 MI (15:10-15:48Z, parts 1-9 committed, ok; 23 of 185 MI without checked_on), R10-05 FL (15:50-16:25Z, parts 1-6 committed, ok; 9 of 146 FL without checked_on). 0 failed. Build healthy, no changes on rebuild: ShelterAdoption 4071 shelters, 687 events, 9636 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries (org+city per state, 4071 rows), 0 past events (US Eastern today 2026-11-29). Live: build passes, so deploy counts as current; no page fetches. Outreach: traffic_live.json (15:37Z) outreach block all 0, by_day empty; Sunday, sending is weekdays only, nothing to judge before Monday. Next: R10-06 NY fires 16:30Z. No email."
  }
 ]
