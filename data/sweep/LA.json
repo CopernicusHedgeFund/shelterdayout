@@ -266,18 +266,29 @@
   "state": "LA",
   "city": "Covington",
   "org": "Northshore Humane Society",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.northshorehumanesociety.org/",
-  "notes": "Nonprofit shelter and adoption center in Covington.",
+  "program": "Canine Cabbies",
+  "status": "Volunteers only",
+  "animals": "Dogs",
+  "offers": "Day outings; Thanksgiving holiday foster (Barksgiving)",
+  "url": "https://www.northshorehumane.org/canine-cabbies",
+  "notes": "Trained volunteers take adoptable dogs in adopt-me harnesses to pet-friendly businesses around town; the public can also foster a pet over Thanksgiving through Barksgiving.",
   "checked": "November 2026",
-  "email_program": "",
-  "email_main": "",
+  "email_program": "volunteer@nshumane.org",
+  "email_main": "rescue@nshumane.org",
   "source_list": "shelter website",
-  "events": [],
-  "phone": ""
+  "events": [
+   {
+    "date": "2026-12-12",
+    "title": "Home for the Holidays fee-waived adoption event",
+    "url": "https://www.northshorehumane.org/node/1113",
+    "place": "PetSuites Northshore, 975 Hwy 190 East Service Road, Covington"
+   }
+  ],
+  "phone": "(985) 892-7387",
+  "events_url": "https://www.northshorehumane.org/calendar",
+  "programs_url": "https://www.northshorehumane.org/volunteer",
+  "contact_url": "https://www.northshorehumane.org/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "LA",
@@ -365,15 +376,17 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "",
-  "notes": "1212 First St. Website and contact details still to be confirmed on the shelter's own site.",
+  "url": "https://concordiapaws.com/",
+  "notes": "No-kill nonprofit shelter at 1212 First Street, Ferriday; visitors welcome 10 to 2.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "url_social": "https://www.facebook.com/concordiapawsrescue",
   "phone": "",
-  "events": []
+  "events": [],
+  "contact_url": "https://concordiapaws.com/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "LA",
@@ -448,7 +461,8 @@
   "email_main": "animalshelter@tpcg.org",
   "source_list": "shelter website",
   "phone": "(985) 873-6709",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "LA",
@@ -485,7 +499,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(985) 543-0215",
-  "events": []
+  "events": [],
+  "contact_url": "https://tangipahoa.org/i-would-like-to/find-a-department-location/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "LA",
@@ -770,14 +786,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.mindenla.org/?p=495",
+  "url": "https://mindenla.org/services/public-safety/",
   "notes": "Minden Animal Services, 186 Dianne St. Mon-Fri 7:30am-4pm. Phone 318-525-3999.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(318) 525-3999",
-  "events": []
+  "events": [],
+  "contact_url": "https://mindenla.org/services/public-safety/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "LA",
@@ -980,7 +998,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "",
-  "events": []
+  "events": [],
+  "contact_url": "https://pcparish.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "LA",
