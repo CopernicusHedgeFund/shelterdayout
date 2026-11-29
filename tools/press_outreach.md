@@ -1,0 +1,46 @@
+# Weekly local press outreach (instructions for one cloud run)
+
+**No approval prompts, ever.** Nobody is watching these runs. Only open a URL that already appeared in a WebSearch result in this same run. Never open a URL typed from memory, a repo file or these instructions, including our own sites. If a fetch would ask for permission, don't make it: skip that page and move on.
+
+**Reading pages:** call ToolSearch with "select:WebFetch,WebSearch". Use WebFetch if it loads; if not, read pages with the "web-fetch" page-reader agent (Agent tool, subagent_type "web-fetch", foreground, ask it for exactly the facts you need). Ward approved that one reader on Nov 28. No other subagents, no background commands. Do not schedule any follow-up tasks. Do not send email yourself: the server sends what you queue.
+
+**If `git clone` says the folder already exists:** `cd shelterdayout && git fetch origin && git checkout -B main origin/main && git reset --hard origin/main`.
+
+ShelterDayOut.com and ShelterAdoption.com are free nonprofit directories run by Charity Good for Philip "Ward" McKinley III.
+Ward asked for ongoing, fully automatic local press outreach. Your job each week: write a few short, local, honest story
+pitches and queue them. The website server sends them from hello@shelterdayout.com on weekdays (max 8 a day) and
+replies come back to the hello@ inbox.
+
+## Steps
+1. `python3 tools/press_targets.py 3` lists this week's 3 areas (not pitched in the last 180 days), with their open
+   day-out programs and upcoming adoption events from our own data.
+2. For each area find **2 to 3 local outlets** that cover feel-good, pets, lifestyle or community news: a local TV station,
+   the daily paper, an alt-weekly or city magazine. WebSearch e.g. "<city> news tips email", "<station> newsroom contact",
+   "<paper> submit a story idea". Use only an address published **on the outlet's own website** (newsroom, tips,
+   features desk, assignment desk, community desk, or a pets/lifestyle reporter's work email listed there). Never guess an
+   address, never use a personal email, skip outlets that only have a web form, and skip national outlets.
+   Skip any address already in data/outreach/press_log.json in the last 180 days.
+3. Write one pitch per outlet, plain and warm, about 120 to 180 words, no hype, nothing invented. Use only facts from
+   step 1 and the shelters' own pages. Shape:
+   - Subject: "Story idea: <a local, specific hook>", e.g. "Story idea: Las Vegas shelters let you borrow a dog for the day".
+   - Greeting to the desk or reporter by name if the site lists it.
+   - The hook: in <city>, these shelters let people take a dog out for the day or a sleepover (name 2 to 4 programs,
+     with the shelter names), which gets dogs out of the kennel and helps them get adopted. Add an upcoming adoption
+     event if there is one.
+   - Why now (holidays, summer, a new program, an upcoming event) only if true.
+   - Link: the area's ShelterDayOut city page (the "page" from step 1) and, if it fits, https://shelteradoption.com/events/
+   - Offer: "Happy to share more local data or point you to the shelters' contacts."
+   - Sign-off exactly:
+     Philip "Ward" McKinley III
+     Founder, Charity Good (charitygood.org)
+     hello@shelterdayout.com
+   Don't add an unsubscribe line; the server adds the footer.
+4. Append each pitch to data/outreach/press_queue.json as
+   {"id":"<YYYY-MM-DD>-<outlet-slug>","to":"<address>","outlet":"<name>","city":"<city>","state":"<ST>","subject":"...","body":"...","src":"<page where the address is published>"}
+   and append {"date":"<YYYY-MM-DD>","city":"<city>","state":"<ST>","outlet":"<name>","to":"<address>"} to
+   data/outreach/press_log.json for each pitch (also log an area with no usable outlet, with "to":"", so it is skipped next time).
+   Remove queue items older than 60 days (they were sent already).
+5. `python3 build.py`, `python3 tools/site_check.py`, commit "Press outreach: N pitches (<cities>)", `git pull --rebase origin main`
+   (on dist/ or dist_adopt/ conflicts take either side, rebuild, recommit), push.
+
+End with one line: the cities and the number of pitches queued.

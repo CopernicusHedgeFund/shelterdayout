@@ -16,6 +16,7 @@ import collections
 import hashlib
 import json
 import re
+import base64
 import shutil
 from datetime import date, datetime
 from pathlib import Path
@@ -1416,6 +1417,8 @@ def build_assets(rows, optins):
         lookup[r["slug"]] = {"org": r["org"], "city": r["city"], "state": r["state"], "email_main": em, "email_program": r.get("email_program", ""), "noprog": r["status"] == NOPROG, "url": r.get("url", ""), "source": r.get("source", "")}
     (DIST / "forms" / "listings.json").write_text(json.dumps(lookup))
     (DIST / "forms" / "optins.json").write_text(json.dumps(optins))
+    write_outreach(rows)
+    seo.write_social(DIST, rows, SITE, "/listings/", "dayout")
     write_places(DIST)
     (DIST / "assets" / "others.json").write_text(json.dumps([[r["slug"], r["org"], r["city"], r["state"], coords(r["city"], r["state"])] for r in rows if r["status"] == NOPROG], separators=(",", ":")))
     (DIST / ".htaccess").write_text(
@@ -1424,6 +1427,33 @@ def build_assets(rows, optins):
         "RewriteCond %{HTTP_HOST} ^www\\.(.+)$ [NC]\nRewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]\n</IfModule>\n"
         "# The account's main .htaccess blocks every .csv (private lead files); allow only the public report download.\n"
         "<Files \"programs-by-state.csv\">\n<IfModule mod_authz_core.c>\nRequire all granted\n</IfModule>\n</Files>\n")
+
+
+def _php_data(obj):
+    """A PHP file that returns obj but prints nothing if opened in a browser."""
+    b = base64.b64encode(json.dumps(obj, separators=(",", ":")).encode()).decode()
+    return "<?php if (!defined('SDO_OUTREACH')) { http_response_code(404); exit; }\nreturn json_decode(base64_decode('" + b + "'), true);\n"
+
+
+def write_outreach(rows):
+    """Lists for the automatic outreach in forms/_outreach.php (shelter badge emails + press pitches)."""
+    today = date.today().isoformat()
+    def prio(r):
+        st = r.get("status", "")
+        return 0 if st in ("Open to public", "Volunteers only") else (1 if st != NOPROG else 2)
+    out = []
+    for r in sorted(rows, key=lambda r: (prio(r), r["state"], r["org"])):
+        to = (r.get("email_program") or r.get("email_main") or "").strip()
+        if not to or "@" not in to:
+            continue
+        has_prog = r.get("status") in ("Open to public", "Volunteers only")
+        out.append({"slug": r["slug"], "org": r["org"], "city": r["city"], "state": r["state"], "to": to,
+                    "program": (r.get("program") or "") if has_prog else "", "open": has_prog,
+                    "events": len([e for e in r.get("events", []) if (e.get("end") or e.get("date") or "") >= today])})
+    (DIST / "forms" / "_outreach_list.php").write_text(_php_data(out))
+    pq = ROOT / "data" / "outreach" / "press_queue.json"
+    press = json.loads(pq.read_text()) if pq.exists() else []
+    (DIST / "forms" / "_press_queue.php").write_text(_php_data([p for p in press if p.get("id") and p.get("to") and p.get("body")]))
 
 
 def main():

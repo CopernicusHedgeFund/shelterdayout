@@ -151,6 +151,10 @@ def card(num, label, color):
     return f"<td style='padding:6px'><div style='background:{color};color:#fff;border-radius:14px;padding:14px 10px;text-align:center'><div style='font-size:26px;font-weight:800'>{num}</div><div style='font-size:12px'>{label}</div></div></td>"
 
 period_label = f"{(period_start + dt.timedelta(days=1)).strftime('%B %-d')} to {today.strftime('%B %-d, %Y')}"
+_o = d.get("outreach") or {}
+_ob = [v for k, v in (_o.get("by_day") or {}).items() if k >= period_start.isoformat()]
+outreach_html = "" if not _o else (f'<h2 style="color:#e15779;margin:22px 0 6px">📣 Outreach</h2><p style="font-size:15px">Last 15 days: <b>{sum(v.get("shelters", 0) for v in _ob)}</b> shelters invited to add our badge and <b>{sum(v.get("press", 0) for v in _ob)}</b> local press pitches sent. '
+    f'Since the start: <b>{_o.get("shelters_emailed", 0)}</b> shelters invited and <b>{_o.get("press_pitches_sent", 0)}</b> press pitches.</p>')
 html = f"""<!DOCTYPE html><html><body style="margin:0;background:#fff7ee;font-family:Helvetica,Arial,sans-serif;color:#222">
 <div style="max-width:640px;margin:0 auto;background:#ffffff">
 <div style="background:linear-gradient(135deg,#f28e2b,#e15779);background-color:#f28e2b;color:#fff;padding:28px 24px;text-align:center">
@@ -170,6 +174,7 @@ html = f"""<!DOCTYPE html><html><body style="margin:0;background:#fff7ee;font-fa
 <img src="{c7}" width="600" style="width:100%;max-width:600px;display:block;margin:6px 0">
 <p style="font-size:15px;margin-bottom:4px"><b>Shelters people were sent to most:</b></p><ol style="font-size:14px;margin-top:4px">{top_html}</ol>
 
+{outreach_html}
 <h2 style="color:#1f9e89;margin:26px 0 6px">📈 Traffic, both sites</h2>
 <p style="font-size:15px">Last 15 days: <b>{P['pu']}</b> real people viewed <b>{P['pv']}</b> pages (including bots: <b>{P['visitors']}</b> visitors, <b>{P['views']}</b> page views).<br>
 Since launch: <b>{T['pu']}</b> real people, <b>{T['pv']}</b> real page views (including bots: <b>{T['visitors']}</b> visitors, <b>{T['views']}</b> page views).</p>

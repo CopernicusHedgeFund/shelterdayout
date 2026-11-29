@@ -31,6 +31,8 @@ function sdo_traffic_summary(): array {
         $out['sites'][$host] = ['daily' => $daily, 'top_pages_7d' => array_slice($pages, 0, 25, true), 'top_referrers_7d' => array_slice($refs, 0, 25, true)];
     }
     $out['impact'] = sdo_impact_summary();
+    $of = dirname(__DIR__) . '/forms/_outreach.php';
+    if (is_file($of)) { try { require_once $of; $out['outreach'] = outreach_summary(); } catch (Throwable $e) {} }
     foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com'] as $k => $h) $out['sites'][$h]['people_sources'] = sdo_sources($k);
     return $out;
 }

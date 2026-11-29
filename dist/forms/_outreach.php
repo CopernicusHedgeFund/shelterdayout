@@ -1,0 +1,137 @@
+<?php
+// Automatic outreach (runs with Ward's laptop off).
+// outreach_tick() is called once an hour by api/inbox.php (op=pull, kicked by the hourly relay). On weekdays
+// during US working hours it sends a few emails per tick, never more than the daily caps:
+//   1) shelters: "you're listed free, please add our badge, reply with any fixes" (each address once, ever)
+//   2) press: local pitches written by the weekly press task (data/outreach/press_queue.json)
+// Lists come from the build (forms/_outreach_list.php, forms/_press_queue.php). What was sent is kept in
+// sdo_private/outreach_state.json. Opt-outs (optouts.txt, also fed by bounces and "stop" replies) are never emailed.
+require_once dirname(__DIR__) . '/api/_lib.php';
+require_once __DIR__ . '/_email.php';
+
+const OUTREACH_PER_TICK = 5;
+const OUTREACH_SHELTERS_PER_DAY = 40;
+const OUTREACH_PRESS_PER_DAY = 8;
+const OUTREACH_SIGNOFF = "Philip \"Ward\" McKinley III\nFounder, Charity Good";
+
+function outreach_state(): array { $j = json_decode((string)@file_get_contents(sdo_private() . '/outreach_state.json'), true); return is_array($j) ? $j : []; }
+function outreach_save(array $s): void { @file_put_contents(sdo_private() . '/outreach_state.json', json_encode($s, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE), LOCK_EX); }
+function outreach_log(string $s): void { @file_put_contents(sdo_private() . '/outreach.log', gmdate('c') . " $s\n", FILE_APPEND | LOCK_EX); }
+function outreach_optouts(): array { return array_flip(array_map('strtolower', array_filter(array_map('trim', @file(sdo_private() . '/optouts.txt') ?: [])))); }
+function outreach_load(string $file): array { $f = __DIR__ . '/' . $file; if (!is_file($f)) return []; define_once(); $x = include $f; return is_array($x) ? $x : []; }
+function define_once(): void { if (!defined('SDO_OUTREACH')) define('SDO_OUTREACH', 1); }
+
+function outreach_unsub_url(string $email): string {
+    $e = rtrim(strtr(base64_encode(strtolower($email)), '+/', '-_'), '=');
+    return 'https://shelterdayout.com/api/optout.php?e=' . $e . '&k=' . substr(hash_hmac('sha256', strtolower($email), sdo_secret()), 0, 20);
+}
+
+function outreach_mail(string $to, string $subject, string $text, string $html): bool {
+    $from = 'hello@shelterdayout.com';
+    $b = 'sdo_' . bin2hex(random_bytes(8));
+    $unsub = outreach_unsub_url($to);
+    $headers = ["From: Ward McKinley, ShelterDayOut <$from>", 'Reply-To: ' . $from, 'MIME-Version: 1.0',
+        'List-Unsubscribe: <' . $unsub . '>, <mailto:' . $from . '?subject=stop>', 'List-Unsubscribe-Post: List-Unsubscribe=One-Click',
+        'Content-Type: multipart/alternative; boundary="' . $b . '"'];
+    $body = "--$b\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($text))
+          . "--$b\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($html))
+          . "--$b--\r\n";
+    $subject = '=?UTF-8?B?' . base64_encode(str_replace(["\r", "\n"], ' ', $subject)) . '?=';
+    return @mail($to, $subject, $body, implode("\r\n", $headers), '-f' . $from);
+}
+
+function outreach_footer_text(string $to): string {
+    return "\n\n--\nShelterDayOut.com and ShelterAdoption.com are free programs of Charity Good (charitygood.org), 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903.\n"
+         . "We won't email this address again unless you write to us. To be sure, reply \"stop\" or use: " . outreach_unsub_url($to);
+}
+function outreach_footer_html(string $to): string {
+    return '<p style="margin:26px 0 0;padding-top:14px;border-top:1px solid #eadfce;color:#8a8fa3;font-size:12px;line-height:1.5">'
+        . 'ShelterDayOut.com and ShelterAdoption.com are free programs of <a href="https://charitygood.org" style="color:#8a8fa3">Charity Good</a>, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903. '
+        . 'We won\'t email this address again unless you write to us. To be sure, reply "stop" or <a href="' . sdo_h(outreach_unsub_url($to)) . '" style="color:#8a8fa3">unsubscribe here</a>.</p>';
+}
+
+// One shelter email. $s: slug, org, city, state, to, program (name or ""), open (bool: day-out program open to public/volunteers), events (count)
+function outreach_shelter_email(array $s): array {
+    $org = $s['org']; $slug = $s['slug']; $to = $s['to'];
+    $dayout = "https://shelterdayout.com/listings/$slug/";
+    $adopt = "https://shelteradoption.com/shelters/$slug/";
+    $b1 = "https://shelterdayout.com/for-shelters/badge/?listing=$slug";
+    $b2 = "https://shelteradoption.com/badge/?listing=$slug";
+    $prog = $s['program'] && $s['open'];
+    $subject = $prog ? "Your {$s['program']} is featured on ShelterDayOut (free badge for your site)"
+                     : "$org is listed free on ShelterAdoption and ShelterDayOut (free badge for your site)";
+    $intro = $prog
+        ? "Hi $org team,\n\nWe feature your {$s['program']} on ShelterDayOut.com, a free nonprofit directory that helps people find shelter day-out, field trip and sleepover programs near them. Your shelter is also listed on our sister site, ShelterAdoption.com, which helps people find adoptable pets and adoption events."
+        : "Hi $org team,\n\nYour shelter is listed on ShelterAdoption.com and ShelterDayOut.com, two free nonprofit directories that help people find adoptable pets, adoption events and shelter day-out programs near them.";
+    $ask = "Our one big ask: would you add our free badge to your website? It takes about a minute (copy, paste, done), links straight to your own listing, and helps more people in {$s['city']} find your animals. Your personal badge code is here:\n"
+         . "  ShelterDayOut badge: $b1\n  ShelterAdoption badge: $b2\n(Use either one, or both.)";
+    $fix = "Your listings:\n  $dayout\n  $adopt\n\nIf anything is out of date (phone, email, hours, program details or events), just reply to this email and we'll fix it. "
+         . ($prog ? "Want outing requests from people near you emailed straight to you? Reply \"claim\" and we'll set it up." : "If you ever start a day-out or sleepover program, reply and we'll feature it for free.");
+    $close = "There's no cost, no sign-up and nothing to sell. Thank you for everything you do for the animals.\n\n" . OUTREACH_SIGNOFF;
+    $text = "$intro\n\n$ask\n\n$fix\n\n$close" . outreach_footer_text($to);
+
+    $p = fn($t) => '<p style="margin:0 0 14px;color:#2b2d42;font-size:15px;line-height:1.55">' . nl2br(sdo_linkify($t)) . '</p>';
+    $btn = fn($label, $url, $bg) => '<a href="' . sdo_h($url) . '" style="display:inline-block;margin:6px 8px 6px 0;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:' . $bg . ';color:#ffffff">' . sdo_h($label) . '</a>';
+    $html = '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:0;background:#fffaf2;font-family:Helvetica,Arial,sans-serif">'
+        . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fffaf2"><tr><td align="center" style="padding:24px 12px">'
+        . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:2px solid #eadfce;border-radius:18px"><tr><td style="padding:26px">'
+        . $p($intro)
+        // the badge is the headline ask
+        . '<div style="margin:20px 0;padding:20px;background:#fff8ec;border:2px dashed #ffd166;border-radius:14px;text-align:center">'
+        . '<div style="font-size:20px;font-weight:800;color:#2b2d42;margin-bottom:6px">Our one big ask: add our free badge</div>'
+        . '<div style="font-size:15px;color:#5c6178;line-height:1.5;margin-bottom:14px">About a minute to add. It links straight to your own listing and helps more people in ' . sdo_h($s['city']) . ' find your animals.</div>'
+        . '<a href="' . sdo_h($b1) . '"><img src="https://shelterdayout.com/assets/email/badge.png" width="240" height="64" alt="Find us on ShelterDayOut" style="border:0;margin:4px"></a>'
+        . '<a href="' . sdo_h($b2) . '"><img src="https://shelterdayout.com/assets/email/badge_adopt.png" width="240" height="64" alt="Adopt from us on ShelterAdoption" style="border:0;margin:4px"></a><br>'
+        . $btn('Get your ShelterDayOut badge', $b1, '#ff7a59') . $btn('Get your ShelterAdoption badge', $b2, '#2a9d8f')
+        . '<div style="font-size:13px;color:#8a8fa3;margin-top:8px">Use either one, or both. Copy, paste, done.</div></div>'
+        . $p($fix) . $p($close) . outreach_footer_html($to)
+        . '</td></tr></table></td></tr></table></body></html>';
+    return [$subject, $text, $html];
+}
+
+function outreach_in_window(): bool {
+    $now = new DateTime('now', new DateTimeZone('America/Denver'));
+    $dow = (int)$now->format('N'); $h = (int)$now->format('G');
+    return $dow <= 5 && $h >= 7 && $h <= 15;   // weekdays, 7am-3pm Mountain (9am-5pm Eastern)
+}
+
+function outreach_tick(): array {
+    if (!outreach_in_window()) return ['window' => false];
+    $lock = @fopen(sdo_private() . '/outreach.lock', 'c'); if (!$lock || !flock($lock, LOCK_EX | LOCK_NB)) return ['busy' => true];
+    $st = outreach_state(); $day = gmdate('Y-m-d');
+    $st += ['emails' => [], 'shelters' => [], 'press' => [], 'days' => []];
+    $st['days'][$day] = ($st['days'][$day] ?? []) + ['s' => 0, 'p' => 0];
+    $out = $st['days'][$day]; $opt = outreach_optouts(); $sent = 0; $fail = 0;
+    // shelters
+    foreach (outreach_load('_outreach_list.php') as $s) {
+        if ($sent >= OUTREACH_PER_TICK || $st['days'][$day]['s'] >= OUTREACH_SHELTERS_PER_DAY) break;
+        $to = strtolower(trim($s['to'] ?? ''));
+        if ($to === '' || !filter_var($to, FILTER_VALIDATE_EMAIL) || isset($opt[$to]) || isset($st['emails'][$to]) || isset($st['shelters'][$s['slug']])) continue;
+        [$subj, $text, $html] = outreach_shelter_email($s + ['to' => $to]);
+        if (outreach_mail($to, $subj, $text, $html)) {
+            $st['emails'][$to] = $day; $st['shelters'][$s['slug']] = $day; $st['days'][$day]['s']++; $sent++;
+            outreach_log("shelter {$s['slug']} -> $to");
+        } else { $fail++; outreach_log("FAILED shelter {$s['slug']}"); if ($fail >= 3) break; }
+    }
+    // press (pitches written by the weekly press task; each id once)
+    foreach (outreach_load('_press_queue.php') as $p) {
+        if ($sent >= OUTREACH_PER_TICK + 2 || $st['days'][$day]['p'] >= OUTREACH_PRESS_PER_DAY) break;
+        $id = (string)($p['id'] ?? ''); $to = strtolower(trim($p['to'] ?? ''));
+        if ($id === '' || isset($st['press'][$id]) || !filter_var($to, FILTER_VALIDATE_EMAIL) || isset($opt[$to])) continue;
+        $text = rtrim((string)$p['body']) . outreach_footer_text($to);
+        $html = '<div style="font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.55;color:#2b2d42;max-width:640px">' . nl2br(sdo_linkify(rtrim((string)$p['body']))) . outreach_footer_html($to) . '</div>';
+        if (outreach_mail($to, (string)$p['subject'], $text, $html)) {
+            $st['press'][$id] = $day; $st['days'][$day]['p']++; $sent++; outreach_log("press $id -> $to");
+        } else { outreach_log("FAILED press $id"); }
+    }
+    foreach ($st['days'] as $k => $v) if ($k < gmdate('Y-m-d', time() - 400 * 86400)) unset($st['days'][$k]);
+    outreach_save($st); flock($lock, LOCK_UN);
+    return ['sent' => $sent];
+}
+
+// Aggregates only (no addresses), for the traffic/impact report.
+function outreach_summary(): array {
+    $st = outreach_state();
+    return ['shelters_emailed' => count($st['shelters'] ?? []), 'press_pitches_sent' => count($st['press'] ?? []),
+            'by_day' => array_map(fn($v) => ['shelters' => $v['s'] ?? 0, 'press' => $v['p'] ?? 0], $st['days'] ?? [])];
+}

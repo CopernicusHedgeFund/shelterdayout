@@ -258,3 +258,36 @@ def fit_desc(desc, n=158):
         return desc
     cut = desc[:n].rsplit(" ", 1)[0].rstrip(",;:-")
     return cut + "…"
+
+
+# ---------- daily social posts (read by api/feed.php, which dlvr.it turns into Facebook/Instagram/LinkedIn posts) ----------
+def write_social(dist, rows, site, listing_prefix, kind):
+    """kind 'dayout': featured day-out programs; 'adopt': upcoming adoption events, then shelters with events."""
+    from datetime import date as _d
+    today = _d.today().isoformat()
+    posts = []
+    if kind == "dayout":
+        for r in rows:
+            if r.get("status") not in ("Open to public",) or not r.get("program"):
+                continue
+            off = (r.get("offers") or "").strip()
+            txt = (f"🐾 Shelter day-out program in {r['city']}, {r['state']}: {r['org']} runs \"{r['program']}\""
+                   + (f" ({off.lower()})" if off else "") + ". Spend time with a shelter animal, give them a break from the kennel, and help them get adopted. "
+                   "Details and how to sign up:")
+            posts.append({"id": "p-" + r["slug"], "title": f"{r['program']} at {r['org']} ({r['city']}, {r['state']})",
+                          "text": txt, "link": f"{site}{listing_prefix}{r['slug']}/", "img": f"{site}/og.php?p={listing_prefix}{r['slug']}/",
+                          "tags": "#adoptdontshop #shelterdogs #rescuedog #dogdayout"})
+    else:
+        evs = []
+        for r in rows:
+            for e in r.get("events", []):
+                if (e.get("date") or "") >= today:
+                    evs.append((e["date"], r, e))
+        evs.sort(key=lambda x: x[0])
+        for d, r, e in evs[:400]:
+            nice = _d.fromisoformat(d).strftime("%B %-d")
+            posts.append({"id": f"e-{r['slug']}-{d}", "date": d, "title": f"{e.get('title') or 'Adoption event'}: {r['org']}, {nice}",
+                          "text": f"🐶🐱 Adoption event in {r['city']}, {r['state']} on {nice}: {e.get('title') or 'adoption event'} at {r['org']}. Meet adoptable pets and maybe find your new best friend. Details:",
+                          "link": f"{site}{listing_prefix}{r['slug']}/", "img": f"{site}/og.php?p={listing_prefix}{r['slug']}/",
+                          "tags": "#adoptdontshop #adoptapet #shelterpets #rescuepets"})
+    (dist / "assets" / "social.json").write_text(json.dumps(posts, separators=(",", ":"), ensure_ascii=False))

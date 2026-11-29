@@ -669,6 +669,7 @@ def main(rows=None):
     seo.build_badge_page(me, "/badge/", '<a href="/">Home</a> / Website badge', "/shelters/", "Adopt from us on", "ShelterAdoption", "#2a9d8f",
         "A free ShelterAdoption badge for your website", "Listed on ShelterAdoption? Add this badge to your shelter's website so people can find your adoption events, hours and adoptable pets in one place.")
     seo.write_og(DIST, OG, BRAND, "shelteradoption.com", "#2a9d8f")
+    seo.write_social(DIST, rows, "https://shelteradoption.com", "/shelters/", "adopt")
     build_sitemap()
     n = sum(1 for _ in DIST.rglob("*.html"))
     print(f"ShelterAdoption: {len(rows)} shelters, {len(evs)} events, {n} pages into {DIST}")
