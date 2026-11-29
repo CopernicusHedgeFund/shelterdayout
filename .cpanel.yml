@@ -3,6 +3,7 @@ deployment:
   tasks:
     - export DEPLOYPATH=/home/pwycuxm0hcts/public_html/shelterdayout.com/
     - /bin/cp -R dist/. $DEPLOYPATH
+    - (php $DEPLOYPATH/api/stats_snapshot.php || /usr/local/bin/php $DEPLOYPATH/api/stats_snapshot.php || /opt/cpanel/ea-php82/root/usr/bin/php $DEPLOYPATH/api/stats_snapshot.php) >/dev/null 2>&1 || true
     - export ADOPTPATH=/home/pwycuxm0hcts/public_html/shelteradoption.com/
     - /bin/mkdir -p $ADOPTPATH
     - /bin/cp -R dist_adopt/. $ADOPTPATH
