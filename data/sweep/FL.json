@@ -1313,14 +1313,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://c.lakecountyfl.gov/offices/animal_services/",
+  "url": "https://www.lakecountyfl.gov/558/Animal-Shelter",
   "notes": "Shelter has moved to 12280 County Road 448, Tavares (across from Lake Idamere Park). Offers bookable 'Caturday' events (undated).",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(352) 343-9688",
-  "events": []
+  "events": [],
+  "events_url": "https://www.lakecountyfl.gov/558/Animal-Shelter",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -1809,7 +1811,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(386) 855-1323",
-  "events": []
+  "events": [],
+  "contact_url": "https://hamiltonsheriff.com/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -1826,7 +1830,8 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(352) 498-1224",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -1843,7 +1848,9 @@
   "email_main": "AnimalControl@gilchrist.fl.us",
   "source_list": "shelter website",
   "phone": "(352) 463-4084",
-  "events": []
+  "events": [],
+  "programs_url": "https://gilchrist.fl.us/animal-services-2/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -1879,7 +1886,10 @@
     "url": "https://www.nassaucountyfl.com/Calendar.aspx?EID=3275",
     "place": "PetSmart, 13141 City Station Dr #1, Jacksonville"
    }
-  ]
+  ],
+  "events_url": "https://www.nassaucountyfl.com/Calendar.aspx",
+  "programs_url": "https://www.nassaucountyfl.com/1490/Dog-Day-Out",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -1903,7 +1913,10 @@
     "place": "Centre Street, Fernandina Beach"
    }
   ],
-  "phone": "(904) 321-1647"
+  "phone": "(904) 321-1647",
+  "events_url": "https://nassauhumane.org/events/",
+  "programs_url": "https://nassauhumane.org/dogs-day-out/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -1920,7 +1933,9 @@
   "email_main": "info@safeanimalshelter.com",
   "source_list": "shelter website",
   "phone": "(904) 375-9122",
-  "events": []
+  "events": [],
+  "events_url": "https://www.safeanimalshelter.com/events",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -1937,7 +1952,9 @@
   "email_main": "info@thekittenrescue.org",
   "source_list": "shelter website",
   "phone": "(904) 547-2940",
-  "events": []
+  "events": [],
+  "programs_url": "https://friskycatcafe.com/reservations/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -1954,7 +1971,9 @@
   "email_main": "colleen.yarbrough@citruscounty.gov",
   "source_list": "shelter website",
   "phone": "(352) 746-8400",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.citruscounty.gov/departments/community_services/animal_services/fostering_program.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -1971,7 +1990,9 @@
   "email_main": "humanelake@gmail.com",
   "source_list": "shelter website",
   "phone": "(352) 589-7400",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.humanelake.com/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -2000,7 +2021,11 @@
     "url": "https://theanimalleague.org/events/dog-day-at-petco/?occurrence=2027-01-02",
     "place": "Petco Clermont, 2565 E SR 50, Clermont"
    }
-  ]
+  ],
+  "events_url": "https://theanimalleague.org/events-calendar/",
+  "programs_url": "https://theanimalleague.org/volunteer-opportunities/foster/",
+  "contact_url": "https://theanimalleague.org/mission-history/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -2017,7 +2042,9 @@
   "email_main": "info@petrescuebyjudy.com",
   "source_list": "shelter website",
   "phone": "(407) 302-4497",
-  "events": []
+  "events": [],
+  "events_url": "https://www.petrescuebyjudy.com/info/events?EventID=143486",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -2034,18 +2061,29 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(407) 760-2052",
-  "events": []
+  "events": [
+   {
+    "date": "2026-12-05",
+    "end": "2026-12-19",
+    "title": "Saturday Adoptions at Winter Garden PetSmart and Altamonte Pet Supplies Plus (11am-3pm, Dec 5, 12, 19)",
+    "url": "https://www.candyscats.org/info/events",
+    "place": "PetSmart Winter Garden; Pet Supplies Plus Altamonte Springs"
+   }
+  ],
+  "events_url": "https://www.candyscats.org/info/events",
+  "contact_url": "https://www.candyscats.org/about/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
   "city": "Cocoa",
   "org": "Brevard Humane Society",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://brevardhumanesociety.org/",
-  "notes": "Shelter campus at 1020 Cox Rd, Cocoa; intake and adoptions 11am-4:30pm daily. Second adoption center in Merritt Island (listed separately).",
+  "program": "Lily's Kitty Café",
+  "status": "Open to public",
+  "animals": "Cats",
+  "offers": "Cat lounge (cat café)",
+  "url": "https://brevardhumanesociety.org/cat-cafe/",
+  "notes": "Cat café run by Brevard Humane Society inside Molly Mutt Thrift Shop, 750 W New Haven Ave, Melbourne; $20 per person (members 50% off), reservations required. Shelter campus 1020 Cox Rd, Cocoa; adoptions 11am-4:30pm daily.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
@@ -2064,7 +2102,9 @@
     "place": "Subaru of Melbourne, 4340 W New Haven Ave, Melbourne"
    }
   ],
-  "phone": "(321) 636-3343"
+  "phone": "(321) 636-3343",
+  "programs_url": "https://brevardhumanesociety.org/cat-cafe/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -2081,7 +2121,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(321) 636-3343 ext. 214",
-  "events": []
+  "events": [],
+  "programs_url": "https://brevardhumanesociety.org/cat-cafe/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
