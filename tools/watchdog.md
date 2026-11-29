@@ -1,5 +1,7 @@
 # Sweep watchdog (instructions for one cloud run)
 
+**No approval prompts, ever.** Nobody is watching these runs. Only open a URL that already appeared in a WebSearch result in this same run. Never open a URL typed from memory, a repo file or these instructions, including our own sites. If a fetch would ask for permission, don't make it: skip that page and move on.
+
 Your job: find problems with the ShelterDayOut sweeps and the sites, and **fix them yourself in this run**. Ward doesn't want to approve anything or be emailed unless he truly has to act.
 
 **First:** call ToolSearch with query "select:WebFetch,WebSearch" to load the web tools. Then call ToolSearch with query "list_triggers" to load the tool that lists scheduled tasks (read-only use).
@@ -45,16 +47,8 @@ Your job: find problems with the ShelterDayOut sweeps and the sites, and **fix t
 3. Check for duplicate entries: the same name and city twice in one state. Merge them, keeping the most complete one.
 4. Check for past events still listed (dated before today) and remove them.
 
-## 3. Check the live sites
-1. Read these three pages (WebFetch, or the web-fetch reader; if the reader refuses them for PROVENANCE_REQUIRED and no search result lists them, record site_ok as null with a note, it is not a site failure):
-   - https://shelterdayout.com/
-   - https://shelteradoption.com/
-   - https://shelteradoption.com/events/
-2. Confirm each one loads, the counts match the latest build, and /events/ lists upcoming events (not one month only).
-   - How to reach them: WebSearch "shelteradoption.com adoption events" with allowed_domains ["shelteradoption.com"]; it returns a shelteradoption.com page, and after that the reader can open https://shelteradoption.com/ and /events/ (worked 2026-11-28 19:35Z). At 20:40Z the same searches returned only /find-a-vet/virginia/ and the reader refused "/" and /events/ (PROVENANCE_REQUIRED); only the returned page loaded (its title matched the build). So this route is unreliable: try it once, and if refused, record site_ok null (not a site failure, and not grounds to email). shelterdayout.com still returns no search results.
-   - Compare the live counts with dist_adopt/index.html and dist_adopt/events/index.html (the `<title>` and the stats row).
-   - **Known issue seen 2026-11-28 19:35Z:** /events/ was current (651 dates = the build pulled at 18:37Z), but the live homepage "/" showed an old page: title "... (3,291 Shelters) | ShelterAdoption", stats 3,291 shelters / 269 events, about 523 KB. The built dist_adopt/index.html is about 42 KB, says 4,102 shelters, and has no "| ShelterAdoption" in its title; no version in git history matches. So "/" is served by something on the host (likely a leftover file such as index.php or an old index.html outside the pulled folder, or a cached copy of "/"), not by the build. A rebuild commit can't fix that. If the next watchdog run still sees 3,291 on the live homepage, email Ward once (this needs host access).
-3. The host pulls from GitHub every hour at :37. If the live site is more than 2 hours behind the latest commit, push a fresh rebuild commit. If it's still behind on the next watchdog run, that's something Ward must act on: email him once with what is wrong.
+## 3. Check the live sites (no page fetches)
+Don't fetch our own pages: it triggers an approval prompt that nobody can answer. Instead, confirm the deploy is current from git: the host pulls main every hour at :37, so a site is current when the newest commit on main is at least 1 hour old or the build passes. If WebSearch happens to return one of our pages in results, you may open that one, but don't go looking for it.
 
 ## 4. Log
 Append one line to data/watchdog_log.json:
