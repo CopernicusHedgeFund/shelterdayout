@@ -23,7 +23,7 @@ concurrency:
 jobs:
   relay:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - name: Check out inbox-data
         run: |
@@ -35,7 +35,7 @@ jobs:
       - name: Send replies, then pull the queue
         run: |
           cd work
-          tok() { curl -sS -f -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=shelterdayout-inbox" | python3 -c "import json,sys;print(json.load(sys.stdin)['value'])"; }
+          tok() { curl -sS -f --retry 3 -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=shelterdayout-inbox" | python3 -c "import json,sys;print(json.load(sys.stdin)['value'])"; }
           for f in replies/*.enc; do
             [ -e "$f" ] || continue
             T=$(tok); echo "::add-mask::$T"
@@ -43,9 +43,19 @@ jobs:
             echo "$(basename $f): HTTP $code $(cat /tmp/res.json)"
             if [ "$code" = "200" ]; then git mv -f "$f" sent/ 2>/dev/null || mv "$f" sent/; fi
           done
-          T=$(tok); echo "::add-mask::$T"
-          code=$(curl -sS -m 90 -A "ShelterDayOut-inbox-relay" --data-urlencode "t=$T" --data-urlencode "op=pull" https://shelterdayout.com/api/inbox.php -o /tmp/pull.json -w "%{http_code}")
-          echo "pull: HTTP $code"; head -c 400 /tmp/pull.json | tr -d '\n' | sed 's/"queue":"[^"]*"/"queue":"..."/'; echo
+          # The site updates itself hourly at :37; during that minute the server can answer with an empty page.
+          # Retry a few times, and if it still isn't valid JSON just skip this run (the next one picks it up)
+          # instead of failing the job, so no "Run failed" emails for a momentary blip.
+          ok=0
+          for try in 1 2 3 4; do
+            T=$(tok || true); echo "::add-mask::$T"
+            code=$(curl -sS -m 90 -A "ShelterDayOut-inbox-relay" --data-urlencode "t=$T" --data-urlencode "op=pull" https://shelterdayout.com/api/inbox.php -o /tmp/pull.json -w "%{http_code}" || echo 000)
+            echo "pull try $try: HTTP $code"
+            if [ "$code" = "200" ] && python3 -c "import json;json.load(open('/tmp/pull.json'))" 2>/dev/null; then ok=1; break; fi
+            sleep 45
+          done
+          [ "$ok" = "1" ] || { echo "::warning::server busy (site update?), skipping this run"; exit 0; }
+          head -c 400 /tmp/pull.json | tr -d '\n' | sed 's/"queue":"[^"]*"/"queue":"..."/'; echo
           if [ "$code" = "200" ]; then
             python3 - <<'PY'
           import json
