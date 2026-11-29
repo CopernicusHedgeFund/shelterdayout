@@ -749,13 +749,14 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.cityofmustang.org/o/police/page/animal-welfare",
+  "url": "https://www.cityofmustang.org/o/police/page/animal-welfare/",
   "notes": "City animal welfare center run by the Mustang Police Department (650 E. State Hwy 152 for PD). Non-emergency phone 405-376-2488. Shelter details not shown on the page.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(405) 376-7733"
+  "phone": "(405) 376-7733",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "OK",
@@ -928,7 +929,10 @@
   "email_program": "",
   "email_main": "pawhuskaanimalrescue@yahoo.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://4paws.dog/pages/how-to-help",
+  "contact_url": "https://4paws.dog/pages/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "OK",
@@ -973,14 +977,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "http://www.poteaupets.org",
+  "url": "https://poteaupets.org/",
   "notes": "326 Industrial Blvd, Poteau. Phone 918-649-0986. Open weekdays and Saturday.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "poteaupets95@gmail.com",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/1234788081",
-  "phone": "(918) 649-0986"
+  "phone": "(918) 649-0986",
+  "contact_url": "https://poteaupets.org/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "OK",
@@ -1080,7 +1086,10 @@
   "email_program": "",
   "email_main": "seminolehumanesociety@petlover.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://seminolehumanesociety.com/category/current-events/",
+  "contact_url": "https://seminolehumanesociety.com/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "OK",
@@ -1214,12 +1223,15 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "http://humanecherokeecounty.org",
+  "url": "https://www.humanecherokeecounty.org/",
   "notes": "State-licensed shelter in Tahlequah. Visits by appointment; phone 918-457-7997. Facebook: https://www.facebook.com/HumaneSocietyOfCherokeeCounty.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "humanecherokeecounty@gmail.com",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "programs_url": "https://www.humanecherokeecounty.org/volunteer",
+  "contact_url": "https://www.humanecherokeecounty.org/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "OK",
@@ -1422,7 +1434,9 @@
   "email_program": "",
   "email_main": "animalshelter@tuttleok.gov",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.tuttleok.gov/153/Animal-Shelter",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "OK",
@@ -1479,13 +1493,15 @@
   "status": "No program yet",
   "animals": "Cats",
   "offers": "",
-  "url": "https://www.watongacommunitycats.org",
+  "url": "https://watongacommunitycats.org/",
   "notes": "State-licensed animal shelter (Oklahoma Dept. of Agriculture list, 2026) for stray cats. Visits by appointment, phone 580-310-3068.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "staff@watongacommunitycats.org",
   "source_list": "shelter website",
-  "phone": "(580) 310-3068"
+  "phone": "(580) 310-3068",
+  "contact_url": "https://watongacommunitycats.org/contact.html",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "OK",
@@ -1495,14 +1511,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://cityofwoodward-ok.gov/160",
+  "url": "https://www.cityofwoodward-ok.gov/160/Animal-Control",
   "notes": "2420 Western Ave. Adoptions 7 days a week, 12-2 pm; $40 adoption fee.",
   "checked": "November 2026",
   "phone": "(580) 254-8549",
   "email_program": "",
   "email_main": "animalcontrol@cityofwoodward-ok.gov",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.cityofwoodward-ok.gov/160/Animal-Control",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "OK",
@@ -1512,13 +1530,15 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://cityofyukonok.gov/288/Adoptable-Animals",
+  "url": "https://www.cityofyukonok.gov/286/Animal-Control-Facility",
   "notes": "City facility. Phone 405-350-4738. Adoptable animals are posted on Facebook.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": ""
+  "phone": "(405) 350-4738",
+  "contact_url": "https://www.cityofyukonok.gov/286/Animal-Control-Facility",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "OK",
@@ -1534,6 +1554,6 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": ""
+  "phone": "(405) 367-7156"
  }
 ]
