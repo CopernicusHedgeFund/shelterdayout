@@ -235,5 +235,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": null,
   "note": "No ShelterDayOut sweep run fired between 09:26Z and 12:26Z (latest R9 run still R9-23 WV at 04:20Z; enabled tasks are watchdogs and monthly checks M11-M25 next due 2026-12-01). Build healthy, no changes on rebuild: ShelterAdoption 4080 shelters, 681 events, 9647 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries (org+city per state), 0 ended events. Live: search returned only the Saginaw shelter page and /find-a-vet/virginia/; Saginaw loaded (title matches build); reader refused / and /events/ (PROVENANCE_REQUIRED). /events/ 651 recheck still not possible. No email."
+ },
+ {
+  "at": "2026-11-29T13:32Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": null,
+  "note": "No ShelterDayOut sweep run last fired between 25 min and 3 h ago (last R9 run R9-23 WV at 04:20Z; R10-01 TX A-K started about 13:10Z and is still running, with parts 1-2 committed at 13:19Z and 13:22Z, so it is too recent to judge). Build healthy, no changes on rebuild: ShelterAdoption 4079 shelters, 683 events, 9646 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries (org+city per state), 0 ended events (55 multi-day events started before today but are still running). Live: search returned only the Saginaw shelter page and /find-a-vet/virginia/; Saginaw loaded (title matches build); reader refused / and /events/ (PROVENANCE_REQUIRED). /events/ 651 recheck still not possible. No email."
  }
 ]
