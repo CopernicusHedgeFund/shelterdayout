@@ -620,7 +620,9 @@
     "phone": "(360) 740-1290",
     "source_list": "government website",
     "osm": "way/1390551009",
-    "events": []
+    "events": [],
+    "contact_url": "https://lewiscountywa.gov/departments/public-health/contact-public-health/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -656,7 +658,10 @@
     "phone": "(206) 389-1085",
     "source_list": "shelter website",
     "osm": "way/1549703169",
-    "events": []
+    "events": [],
+    "programs_url": "https://vipp.org/volunteer-with-vipp/",
+    "contact_url": "https://vipp.org/contact/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -673,7 +678,11 @@
     "email_main": "adoption@seattlehumane.org",
     "source_list": "shelter website",
     "phone": "(425) 641-0080",
-    "events": []
+    "events": [],
+    "events_url": "https://www.seattlehumane.org/ways-to-give/events/",
+    "programs_url": "https://www.seattlehumane.org/get-involved/volunteer/",
+    "contact_url": "https://www.seattlehumane.org/about/contact/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -690,7 +699,11 @@
     "email_main": "",
     "source_list": "government website",
     "phone": "(206) 386-7387",
-    "events": []
+    "events": [],
+    "events_url": "https://www.seattle.gov/animal-shelter/get-involved/events",
+    "programs_url": "https://www.seattle.gov/animal-shelter/get-involved/volunteer",
+    "contact_url": "https://www.seattle.gov/animal-shelter/about-us/hours-location-and-contacts",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -707,7 +720,43 @@
     "email_main": "",
     "source_list": "shelter website",
     "phone": "(360) 693-4746",
-    "events": []
+    "events": [
+      {
+        "date": "2026-11-29",
+        "end": "2026-11-30",
+        "title": "Fall in Love: adult cat adoption fees waived",
+        "url": "https://southwesthumane.org/adopt",
+        "place": "Humane Society for Southwest Washington, Vancouver"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Craig Stein Yappy Hour: adoption fees waived (first Thursday)",
+        "url": "https://southwesthumane.org/engage/events/craig-stein-yappy-hour",
+        "place": "Craig Stein, 1100 NE 192nd Ave, Vancouver"
+      },
+      {
+        "date": "2027-01-07",
+        "title": "Craig Stein Yappy Hour: adoption fees waived (first Thursday)",
+        "url": "https://southwesthumane.org/engage/events/craig-stein-yappy-hour",
+        "place": "Craig Stein, 1100 NE 192nd Ave, Vancouver"
+      },
+      {
+        "date": "2027-02-04",
+        "title": "Craig Stein Yappy Hour: adoption fees waived (first Thursday)",
+        "url": "https://southwesthumane.org/engage/events/craig-stein-yappy-hour",
+        "place": "Craig Stein, 1100 NE 192nd Ave, Vancouver"
+      },
+      {
+        "date": "2027-03-04",
+        "title": "Craig Stein Yappy Hour: adoption fees waived (first Thursday)",
+        "url": "https://southwesthumane.org/engage/events/craig-stein-yappy-hour",
+        "place": "Craig Stein, 1100 NE 192nd Ave, Vancouver"
+      }
+    ],
+    "events_url": "https://southwesthumane.org/engage/events",
+    "programs_url": "https://southwesthumane.org/engage/volunteer",
+    "contact_url": "https://southwesthumane.org/about-us/send-us-a-message",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -724,7 +773,10 @@
     "email_main": "",
     "source_list": "shelter website",
     "phone": "(509) 457-6854",
-    "events": []
+    "events": [],
+    "events_url": "https://yakimahumane.org/events/",
+    "programs_url": "https://yakimahumane.org/get-involved/volunteer/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -741,7 +793,9 @@
     "email_main": "info@ellensburghumane.org",
     "source_list": "shelter website",
     "phone": "(509) 925-7387",
-    "events": []
+    "events": [],
+    "programs_url": "https://www.ellensburghumane.org/programs",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -758,7 +812,11 @@
     "email_main": "shelter@jointanimalservices.org",
     "source_list": "government website",
     "phone": "(360) 352-2510",
-    "events": []
+    "events": [],
+    "events_url": "https://jointanimalservices.org/category/events/",
+    "programs_url": "https://jointanimalservices.org/volunteer/",
+    "contact_url": "https://jointanimalservices.org/contact-us/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -772,10 +830,13 @@
     "notes": "Cat-only shelter at 4 Spring Coulee Road, Okanogan, run with Animal Foster Care (AFC); cats available for adoption Saturdays 10am-2pm. No cat lounge/visit program described.",
     "checked": "November 2026",
     "email_program": "",
-    "email_main": "",
+    "email_main": "info@ok-humane.org",
     "source_list": "shelter website",
     "phone": "(509) 422-3364",
-    "events": []
+    "events": [],
+    "programs_url": "https://ok-humane.org/volunteer",
+    "contact_url": "https://ok-humane.org/contact",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -792,7 +853,11 @@
     "email_main": "adoption@homewardpet.org",
     "source_list": "shelter website",
     "phone": "(425) 488-4444",
-    "events": []
+    "events": [],
+    "events_url": "https://www.homewardpet.org/events/",
+    "programs_url": "https://www.homewardpet.org/volunteer/volunteer-positions/",
+    "contact_url": "https://www.homewardpet.org/contact/contact-us/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -811,18 +876,15 @@
     "phone": "(206) 812-2737",
     "events": [
       {
-        "date": "2026-11-28",
-        "title": "Meet CARES adoptable dogs at the Mimosa Walk",
-        "url": "https://www.buriencares.org/",
-        "place": "In front of PVA, Burien"
-      },
-      {
         "date": "2026-12-05",
         "title": "Meet CARES adoptable dogs at PetSmart",
         "url": "https://www.buriencares.org/",
         "place": "PetSmart (11 a.m.-3 p.m.)"
       }
-    ]
+    ],
+    "programs_url": "https://www.buriencares.org/get-involved",
+    "contact_url": "https://www.buriencares.org/contact-us",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -838,7 +900,12 @@
     "email_program": "",
     "email_main": "cats@purrfectpals.org",
     "source_list": "shelter website",
-    "phone": "(360) 652-9611"
+    "phone": "(360) 652-9611",
+    "events_url": "https://purrfectpals.org/events/",
+    "programs_url": "https://purrfectpals.org/volunteer/",
+    "contact_url": "https://purrfectpals.org/contact/",
+    "events": [],
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -854,7 +921,11 @@
     "email_program": "",
     "email_main": "info@thenoahcenter.org",
     "source_list": "shelter website",
-    "phone": "(360) 629-7055"
+    "phone": "(360) 629-7055",
+    "events_url": "https://www.thenoahcenter.org/events/",
+    "programs_url": "https://www.thenoahcenter.org/getinvolved/",
+    "events": [],
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -870,7 +941,12 @@
     "email_program": "",
     "email_main": "info@pasadosafehaven.org",
     "source_list": "shelter website",
-    "phone": "(360) 793-9393"
+    "phone": "(360) 793-9393",
+    "events_url": "https://www.pasadosafehaven.org/events/",
+    "programs_url": "https://www.pasadosafehaven.org/get-involved/volunteer/",
+    "contact_url": "https://www.pasadosafehaven.org/contact/",
+    "events": [],
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -886,7 +962,10 @@
     "email_program": "",
     "email_main": "pets@sumnerwa.gov",
     "source_list": "shelter website",
-    "phone": "(253) 299-7387"
+    "phone": "(253) 299-7387",
+    "programs_url": "https://metroanimalservices.org/i-want-to-help/volunteering/",
+    "events": [],
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -902,7 +981,12 @@
     "email_program": "",
     "email_main": "",
     "source_list": "shelter website",
-    "phone": "(360) 733-2080"
+    "phone": "(360) 733-2080",
+    "events_url": "https://whatcomhumane.org/whs-events/",
+    "programs_url": "https://whatcomhumane.org/volunteer/",
+    "contact_url": "https://whatcomhumane.org/contact/",
+    "events": [],
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -918,7 +1002,12 @@
     "email_program": "",
     "email_main": "",
     "source_list": "shelter website",
-    "phone": "(360) 577-0151"
+    "phone": "(360) 577-0151",
+    "events_url": "https://southwesthumane.org/engage/events",
+    "programs_url": "https://southwesthumane.org/engage/volunteer",
+    "contact_url": "https://southwesthumane.org/about-us/send-us-a-message",
+    "events": [],
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
