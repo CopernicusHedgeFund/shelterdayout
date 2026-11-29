@@ -295,7 +295,8 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(423) 559-3333",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -309,9 +310,12 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "hello@spcabctn.org",
   "source_list": "shelter website",
-  "phone": "(423) 790-1915"
+  "phone": "(423) 790-1915",
+  "events": [],
+  "programs_url": "https://www.spcabctn.org/take-action",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -328,7 +332,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(865) 264-6315",
-  "events": []
+  "events": [],
+  "contact_url": "https://andersoncountytn.gov/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -345,23 +351,30 @@
   "email_main": "casinfo@colliervilletn.gov",
   "phone": "(901) 457-2670",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1230416734"
+  "osm": "way/1230416734",
+  "events": [],
+  "programs_url": "https://www.colliervilletn.gov/government/animal-services/volunteer",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
   "city": "Columbia",
   "org": "Maury County Animal Services",
   "program": "Doggy Day Out",
-  "status": "Needs check",
+  "status": "Volunteers only",
   "animals": "Dogs",
   "offers": "Day trip",
-  "url": "https://www.maurycountyanimalservices.com/165/Volunteer",
-  "notes": "Listed on the shelter's own website; contact the shelter to confirm details.",
+  "url": "https://www.maurycountyanimalservices.com/183/Doggy-Day-Out",
+  "notes": "Trained volunteers spend a few hours out with shelter dogs so they can release energy and meet people; register through the shelter volunteer application.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(931) 375-1406"
+  "phone": "(931) 375-1406",
+  "events": [],
+  "programs_url": "https://www.maurycountyanimalservices.com/183/Doggy-Day-Out",
+  "events_url": "https://www.maurycountyanimalservices.com/calendar.aspx?CID=25,14,23,24,26",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -378,7 +391,9 @@
   "email_main": "jtracy@cookeville-tn.gov",
   "phone": "(931) 526-3647",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/557495625"
+  "osm": "way/557495625",
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -394,7 +409,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(931) 484-8525"
+  "phone": "(931) 484-8525",
+  "events": [],
+  "contact_url": "https://cumberlandcountytn.gov/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -410,7 +428,11 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(865) 475-8930"
+  "phone": "(865) 475-8930",
+  "events": [],
+  "programs_url": "https://humanesocietyjctn.org/volunteer/",
+  "contact_url": "https://humanesocietyjctn.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -421,12 +443,17 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.humanesocietyofdickson.com/",
-  "phone": "",
+  "phone": "(615) 446-7387",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "events_url": "https://www.humanesocietyofdickson.com/events/",
+  "programs_url": "https://www.humanesocietyofdickson.com/foster/",
+  "contact_url": "https://www.humanesocietyofdickson.com/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
