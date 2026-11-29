@@ -50,7 +50,7 @@ jobs:
           for try in 1 2 3 4; do
             T=$(tok || true); echo "::add-mask::$T"
             code=$(curl -sS -m 90 -A "ShelterDayOut-inbox-relay" --data-urlencode "t=$T" --data-urlencode "op=pull" https://shelterdayout.com/api/inbox.php -o /tmp/pull.json -w "%{http_code}" || echo 000)
-            echo "pull try $try: HTTP $code"
+            echo "pull try $try: HTTP $code $(head -c 300 /tmp/pull.json | grep -o '"fatal".*' | head -c 300)"
             if [ "$code" = "200" ] && python3 -c "import json;json.load(open('/tmp/pull.json'))" 2>/dev/null; then ok=1; break; fi
             sleep 45
           done

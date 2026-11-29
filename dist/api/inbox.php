@@ -6,6 +6,15 @@
 require __DIR__ . '/_lib.php';
 require __DIR__ . '/_gh_oidc.php';
 header('Content-Type: application/json; charset=utf-8'); header('X-Robots-Tag: noindex'); header('Cache-Control: no-store');
+$GLOBALS['sdo_t0'] = microtime(true);
+// if PHP dies (timeout, memory, fatal) say why instead of returning an empty page; message only, no mail content
+register_shutdown_function(function () {
+    $e = error_get_last();
+    if ($e && in_array($e['type'], [E_ERROR, E_PARSE, E_CORE_ERROR, E_COMPILE_ERROR, E_USER_ERROR], true) && empty($GLOBALS['sdo_sent'])) {
+        echo json_encode(['fatal' => mb_substr(preg_replace('#/home/[^ ]*/#', '~/', $e['message']), 0, 300), 'file' => basename($e['file']), 'line' => $e['line'],
+                          'secs' => round(microtime(true) - $GLOBALS['sdo_t0'], 1), 'mem_mb' => round(memory_get_peak_usage() / 1048576, 1)]);
+    }
+});
 $tok = (string)($_POST['t'] ?? '');
 if ($tok === '' || strlen($tok) > 6000 || !gh_oidc_check($tok, 'shelterdayout-inbox', ['inbox.yml'])) { http_response_code(404); exit; }
 require dirname(__DIR__) . '/forms/_inbox.php';
@@ -31,6 +40,7 @@ if ($op === 'pull') {
     foreach (array_slice(@file(sdo_private() . '/inbox_error.log', FILE_IGNORE_NEW_LINES) ?: [], -100) as $ln) if (substr($ln, 0, 25) >= $since) $mail['pipe_errors']++;
     $mail['pipe_last_run'] = ($t = @filemtime(sdo_private() . '/inbox_queue.json')) ? gmdate('c', $t) : null;
     echo json_encode(['n' => count($open), 'h' => substr(hash('sha256', json_encode(array_column($open, 'id'))), 0, 16), 'queue' => inbox_encrypt_for_task(json_encode($open, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)), 'pubkey' => inbox_server_pub(), 'mail24h' => $mail, 'traffic' => (function () { try { require_once __DIR__ . '/_traffic.php'; return sdo_traffic_summary(); } catch (Throwable $e) { return null; } })()], JSON_UNESCAPED_SLASHES);
+    $GLOBALS['sdo_sent'] = 1;
     // the answer is complete; now do the hourly outreach sending (badge emails, press pitches) after the
     // response has gone out, so slow mail sends can never time out or blank the relay's reply
     if (function_exists('fastcgi_finish_request')) { @fastcgi_finish_request(); } else { @ob_end_flush(); @flush(); }
