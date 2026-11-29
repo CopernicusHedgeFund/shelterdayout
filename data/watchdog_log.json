@@ -160,5 +160,17 @@
   "entries_done_by_watchdog": 10,
   "site_ok": null,
   "site_note": "Window 01:27Z-04:02Z: R9-19 OK AR failed earlier (usage limit, cause already logged, nothing to fix in files); R9-20 WI MN succeeded (57 min); R9-21 WA OR AK HI succeeded (53 min); R9-22 AZ NV ID MT WY fired 03:41Z, still running with commits through ID/MT/WY, not judged. R9-23 WV fired 04:20Z (too recent). Watchdog did 10 AR entries (AR parts 3-4): +1 program (CCAPS Magnolia 'A Dogs Day Out' park walk / pup cup outings), 0 events (none dated in window on any of the 10 sites), 1 phone and 3 emails filled; Almost Home (Van Buren) site is JavaScript-only, left unchecked. Left: 40 OK and 48 AR entries with no checked_on. Build healthy: ShelterAdoption 4080 shelters, 734 events, 9647 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events (US Eastern date). Live: reader refused / and /events/ (PROVENANCE_REQUIRED); only the Saginaw shelter page loaded (title matches build). /events/ 651 recheck still not possible. No email."
+ },
+ {
+  "at": "2026-11-29T05:55Z",
+  "runs_checked": 3,
+  "failed": [],
+  "causes_fixed": [
+   "53 past events (dated 2026-11-28) removed from data",
+   "known cause added: https->http redirect sites unreadable by the reader"
+  ],
+  "entries_done_by_watchdog": 9,
+  "site_ok": null,
+  "site_note": "Window 02:26Z-05:01Z: R9-21 WA OR AK HI succeeded (53 min); R9-22 AZ NV ID MT WY succeeded (64 min, commits for all 5 states); R9-23 WV succeeded (14 min, 33 of 49 WV checked, 16 left with no checked_on, mostly entries with no url). No new failures. Carry-over R9-19 OK AR (usage limit, earlier): watchdog did 9 OK entries (Cherokee County HS, Seminole, Poteau Valley, 4 Paws Pawhuska, Watonga Community Cats, Mustang, Tuttle, Woodward, Yukon): 0 events, 0 programs, 2 phones and 1 email filled. Skipped: StreetCats Tulsa (https->http redirect loop), Pauls Valley (JS-only), Tulsa Animal Services (volunteer page 404, no shelter page found). Left: 31 OK and 48 AR with no checked_on. Build healthy: ShelterAdoption 4080 shelters, 681 events, 9647 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events after cleanup. Live: reader refused / and /events/ (PROVENANCE_REQUIRED); only the Saginaw shelter page loaded (title matches build). /events/ 651 recheck still not possible. No email."
  }
 ]
