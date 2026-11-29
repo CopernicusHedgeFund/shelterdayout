@@ -3015,12 +3015,13 @@
   "offers": "",
   "url": "https://www.columbiacountyfla.com/AnimalEnforcement.aspx",
   "phone": "(386) 758-3352",
-  "notes": "",
+  "notes": "County Animal Enforcement at 1051 NW County Road 25A, Lake City; Mon-Fri 8am-5pm. Page lists current stray intake; adoption process not described on the site.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "twormuth@columbiacountyfla.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -3032,12 +3033,14 @@
   "offers": "",
   "url": "https://www.charlottecountyfl.gov/departments/public-safety/animal-control/",
   "phone": "(941) 833-5690",
-  "notes": "",
+  "notes": "County animal control at 26571 Airport Road, Punta Gorda; Mon-Fri 8am-5pm. Site lists no adoptions; the county contracts with Animal Welfare League of Charlotte County for shelter adoptions.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "animal.control@charlottecountyfl.gov",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.charlottecountyfl.gov/departments/public-safety/animal-control/programs.stml",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -3047,9 +3050,9 @@
   "status": "Open to public",
   "animals": "Cats",
   "offers": "Cat lounge visits",
-  "url": "https://ffhumane.org/locations/",
+  "url": "https://ffhumane.org/cafe/",
   "phone": "(561) 747-5311",
-  "notes": "At the Jupiter campus cafe (100 Capital St) visitors can have coffee and pastries while watching adoptable cats in a lounge; the adoption center is open daily 10am-6pm.",
+  "notes": "Cafe inside the Jupiter adoption center boutique (100 Capital St), open Wed-Sun 10am-1pm: guests can play with adoptable cats in the cat rooms; children must be supervised. Adoption center open daily 10am-6pm.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@ffhumane.org",
@@ -3073,7 +3076,10 @@
     "url": "https://ffhumane.org/events/pictures-with-santa-paws-2/",
     "place": "Furry Friends, 100 Capital St, Jupiter"
    }
-  ]
+  ],
+  "programs_url": "https://ffhumane.org/cafe/",
+  "events_url": "https://ffhumane.org/events/list/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -3090,7 +3096,9 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.humanesocietyofhighlandscounty.org/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -3124,7 +3132,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://www.rainingcatsanddogsshelter.com/events-and-fundraising",
+  "programs_url": "https://www.rainingcatsanddogsshelter.com/volunteer",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -3135,13 +3146,17 @@
   "animals": "Cats",
   "offers": "Cat lounge visits",
   "url": "https://www.leoncountyhumane.org/tally-cat-cafe/",
-  "notes": "Nonprofit at 413 Timberlane Road, Tallahassee, that houses adoptable cats and kittens on site (dogs are foster-based; adoptions by appointment) and places 12-18 adoptable cats in the Tally Cat Cafe Cat Lounge.",
+  "notes": "Nonprofit at 413 Timberlane Road, Tallahassee (adoptions by appointment). Places 12-18 adoptable cats in the Tally Cat Cafe Cat Lounge: $15/hour per person walk-in, $14 online reservation; under 13 with an adult, under 5 not admitted.",
   "checked": "November 2026",
   "phone": "(850) 224-9193",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://www.leoncountyhumane.org/events/",
+  "programs_url": "https://www.leoncountyhumane.org/tally-cat-cafe/",
+  "contact_url": "https://www.leoncountyhumane.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -3156,9 +3171,12 @@
   "checked": "November 2026",
   "phone": "(772) 463-7386",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@cffelines.org",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.cffelines.org/fostering",
+  "contact_url": "https://www.cffelines.org/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -3175,7 +3193,10 @@
   "email_program": "",
   "email_main": "adopt@leesburghumanesociety.org",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://leesburghumanesociety.org/volunteer/",
+  "contact_url": "https://leesburghumanesociety.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "FL",
@@ -3192,6 +3213,8 @@
   "email_program": "",
   "email_main": "info@humaneanimalcoalition.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "contact_url": "https://humaneanimalcoalition.com/contact-us/",
+  "checked_on": "2026-11-29"
  }
 ]
