@@ -13,7 +13,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(870) 245-2579"
+  "phone": "(870) 245-2579",
+  "events_url": "https://www.humanesocietyofclarkcounty.com/copy-of-donate",
+  "programs_url": "https://www.humanesocietyofclarkcounty.com/general-7",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
@@ -44,9 +47,13 @@
   "notes": "Shelter at 5 Environmental Drive. Phone 870-793-0090. Official website/details still to be confirmed on the shelter's own site.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "friends@findingfureverfriends.org",
   "source_list": "shelter website",
-  "phone": "(870) 262-9568"
+  "phone": "(870) 262-9568",
+  "events_url": "https://www.findingfureverfriends.org/events",
+  "programs_url": "https://www.findingfureverfriends.org/volunteer",
+  "contact_url": "https://www.findingfureverfriends.org/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
@@ -57,11 +64,15 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "http://www.hssaline.org",
-  "notes": "Shelter at 7600 Bauxite Highway with on-site spay/neuter clinic. Phone 501-557-5518. Own site could not be fetched at check time.",
+  "notes": "Shelter at 7600 Highway 183, Bauxite, with on-site spay/neuter clinic. Its site says no onsite adoptions; adoption fees $75 to $300.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "phone": "(501) 557-5518",
+  "events_url": "https://www.hssaline.org/events",
+  "contact_url": "https://www.hssaline.org/about",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
@@ -146,24 +157,33 @@
    {
     "date": "2026-12-11",
     "title": "Paint and Sip (paint an adoptable pet's portrait)",
-    "url": "https://bestfriends.org/northwest-arkansas/events-northwest-arkansas"
+    "url": "https://bestfriends.org/northwest-arkansas/see-upcoming-events-northwest-arkansas",
+    "place": "Best Friends Pet Resource Center, 1312 Melissa Dr, Bentonville"
    },
    {
     "date": "2026-12-12",
     "title": "Pawliday Party - meet adoptable pets; adoption fees waived through Dec 31",
-    "url": "https://bestfriends.org/northwest-arkansas/events-northwest-arkansas"
+    "url": "https://bestfriends.org/northwest-arkansas/see-upcoming-events-northwest-arkansas",
+    "place": "Best Friends Pet Resource Center, 1312 Melissa Dr, Bentonville"
    },
    {
     "date": "2026-12-20",
     "title": "Holiday Cozy Hour with adoptable pets",
-    "url": "https://bestfriends.org/northwest-arkansas/events-northwest-arkansas"
+    "url": "https://bestfriends.org/northwest-arkansas/see-upcoming-events-northwest-arkansas",
+    "place": "Best Friends Pet Resource Center, 1312 Melissa Dr, Bentonville"
    },
    {
     "date": "2026-12-23",
     "title": "Paws and PJs - take an adoptable pet home for a holiday sleepover",
-    "url": "https://bestfriends.org/northwest-arkansas/events-northwest-arkansas"
+    "url": "https://bestfriends.org/northwest-arkansas/see-upcoming-events-northwest-arkansas",
+    "place": "Best Friends Pet Resource Center, 1312 Melissa Dr, Bentonville"
    }
-  ]
+  ],
+  "phone": "(479) 974-1363",
+  "events_url": "https://bestfriends.org/northwest-arkansas/see-upcoming-events-northwest-arkansas",
+  "programs_url": "https://bestfriends.org/foster/adventure-buddies-program",
+  "contact_url": "https://bestfriends.org/northwest-arkansas/pet-resource-center",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
@@ -219,18 +239,31 @@
   "state": "AR",
   "city": "Cabot",
   "org": "Cabot Animal Support Services",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://cabotanimalsupportservices.com/",
-  "notes": "City shelter at 2951 S. First St. Own site could not be fetched at check time. Official website/details still to be confirmed on the shelter's own site.",
+  "program": "Hounds on the Town; Sleep Over",
+  "status": "Open to public",
+  "animals": "Dogs",
+  "offers": "Day trip, overnight or weekend sleepover",
+  "url": "https://cabotanimalsupportservices.com/program/foster/",
+  "notes": "City shelter at 2951 S. First St. Hounds on the Town: take a shelter dog out for the day (trail, store, pup cup), booked online; Sleep Over: take a dog out for an overnight or weekend. Both are part of the foster program, open to anyone 18+ who fills out the Foster Hero Form.",
   "checked": "November 2026",
-  "email_program": "",
-  "email_main": "",
+  "email_program": "foster@cabotar.gov",
+  "email_main": "cass@cabotar.gov",
   "phone": "(501) 843-2021",
   "source_list": "shelter website",
-  "osm": "way/509385273"
+  "osm": "way/509385273",
+  "events": [
+   {
+    "date": "2026-12-01",
+    "end": "2026-12-11",
+    "title": "BISSELL Pet Foundation Empty the Shelter: dog adoption fees $75 (Mon-Fri 12-5pm)",
+    "url": "https://cabotanimalsupportservices.com/event/empty-the-shelter-holiday-event-2026/",
+    "place": "Cabot Animal Support Services, 2951 S. 1st Street, Cabot"
+   }
+  ],
+  "events_url": "https://cabotanimalsupportservices.com/events/",
+  "programs_url": "https://cabotanimalsupportservices.com/program/foster/",
+  "contact_url": "https://cabotanimalsupportservices.com/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
@@ -324,7 +357,10 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@needypawsanimalshelter.org",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "programs_url": "https://www.needypawsanimalshelter.org/volunteer",
+  "contact_url": "https://www.needypawsanimalshelter.org/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
@@ -356,7 +392,9 @@
   "email_main": "awu@conwayarkansas.gov",
   "phone": "(501) 450-6160",
   "source_list": "shelter website",
-  "osm": "way/1296209706"
+  "osm": "way/1296209706",
+  "contact_url": "https://conwayarkansas.gov/conway-animal-services/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
@@ -389,7 +427,10 @@
   "email_program": "",
   "email_main": "ucaps1@yahoo.com",
   "source_list": "shelter website",
-  "phone": "(870) 866-3223"
+  "phone": "(870) 866-3223",
+  "programs_url": "https://www.ucapsshelter.org/get-involved",
+  "contact_url": "https://www.ucapsshelter.org/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
@@ -405,7 +446,10 @@
   "email_program": "",
   "email_main": "adoptioncenter@goodshepherd-hs.org",
   "source_list": "shelter website",
-  "phone": "(479) 253-9188"
+  "phone": "(479) 253-9188",
+  "events_url": "https://www.goodshepherd-hs.org/events/",
+  "programs_url": "https://www.goodshepherd-hs.org/foster-programs",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
@@ -422,7 +466,10 @@
   "email_main": "animal_services@fayetteville-ar.gov",
   "phone": "(479) 444-3456",
   "source_list": "shelter website",
-  "osm": "way/479200817"
+  "osm": "way/479200817",
+  "programs_url": "https://www.fayetteville-ar.gov/602/Get-Involved",
+  "contact_url": "https://www.fayetteville-ar.gov/525/Animal-Services",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
@@ -482,7 +529,10 @@
     "url": "https://fsmah.org/event/adopt-a-pet-free-vet-check/"
    }
   ],
-  "phone": "(479) 551-2221"
+  "phone": "(479) 551-2221",
+  "events_url": "https://fsmah.org/events/",
+  "programs_url": "https://fsmah.org/volunteer/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
@@ -674,7 +724,11 @@
   "email_program": "",
   "email_main": "Office@neahs.org",
   "source_list": "shelter website",
-  "phone": "(870) 932-5185"
+  "phone": "(870) 932-5185",
+  "events_url": "https://www.neahs.org/events",
+  "programs_url": "https://www.neahs.org/volunteer",
+  "contact_url": "https://www.neahs.org/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AR",
