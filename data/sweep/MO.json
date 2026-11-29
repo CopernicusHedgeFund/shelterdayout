@@ -240,23 +240,29 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(417) 332-0172"
+  "phone": "(417) 332-0172",
+  "contact_url": "https://www.taneycounty.org/index.php?section=departments&department=3",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
   "city": "Independence",
   "org": "Independence Regional Animal Shelter",
-  "program": "No day-out program yet",
-  "status": "No program yet",
+  "program": "Foster (short stays, weekend breaks)",
+  "status": "Open to public",
   "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://independencemo.gov/government/city-departments/animal-services/adoptable-animals",
-  "notes": "",
+  "offers": "Weekend foster, short-term foster",
+  "url": "https://www.independencemo.gov/government/city-departments/animal-services/fostering-saves-lives",
+  "notes": "Apply online to foster for short or long stays; the shelter says a stressed animal can benefit from a weekend of relaxation in a home. Primary foster must be 18+.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "petadoptions@indepmo.org",
   "source_list": "shelter website",
-  "phone": "(816) 325-7207"
+  "phone": "(816) 325-7207",
+  "programs_url": "https://www.independencemo.gov/government/city-departments/animal-services/fostering-saves-lives",
+  "contact_url": "https://www.independencemo.gov/residents/contact-us",
+  "events_url": "https://www.independencemo.gov/events",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -273,7 +279,10 @@
   "email_main": "",
   "phone": "(573) 634-6429",
   "source_list": "shelter website",
-  "osm": "way/1087612302"
+  "osm": "way/1087612302",
+  "programs_url": "https://www.jeffersoncitymo.gov/government/animal_control/how_you_can_help.php",
+  "contact_url": "https://www.jeffersoncitymo.gov/government/animal_control/shelter_information.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -290,7 +299,11 @@
   "email_main": "info@joplinhumane.org",
   "phone": "(417) 623-3642",
   "source_list": "shelter website",
-  "osm": "way/1014270170"
+  "osm": "way/1014270170",
+  "events_url": "https://www.joplinhumane.org/upcoming-events.html",
+  "programs_url": "https://www.joplinhumane.org/foster-program.html",
+  "contact_url": "https://www.joplinhumane.org/contact-us.html",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -307,7 +320,11 @@
   "email_main": "contact@kcpetproject.org",
   "phone": "(816) 683-1383",
   "source_list": "shelter website",
-  "osm": "node/5223975556"
+  "osm": "node/5223975556",
+  "events_url": "https://kcpetproject.org/news/",
+  "programs_url": "https://kcpetproject.org/programs/dog-day-out",
+  "contact_url": "https://kcpetproject.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -323,7 +340,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(816) 761-8151"
+  "phone": "(816) 761-8151",
+  "events_url": "https://waysidewaifs.org/events/",
+  "programs_url": "https://waysidewaifs.org/get-involved/field-trip-program/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -338,7 +358,10 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "phone": "(573) 888-4622",
+  "contact_url": "https://cityofkennettmo.com/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -353,7 +376,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "phone": "(660) 665-8038",
+  "programs_url": "https://www.adairhumanesociety.org/volunteer/",
+  "contact_url": "https://www.adairhumanesociety.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -369,7 +396,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(816) 969-1640"
+  "phone": "(816) 969-1640",
+  "programs_url": "https://cityofls.net/animal-control/volunteer-opportunities",
+  "contact_url": "https://cityofls.net/animal-control/contact-animal-control",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -386,7 +416,9 @@
   "email_main": "aco@libertymo.gov",
   "phone": "(816) 439-4791",
   "source_list": "shelter website",
-  "osm": "way/1514018880"
+  "osm": "way/1514018880",
+  "contact_url": "https://www.libertymissouri.gov/108/Animal-Control-Shelter",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -400,10 +432,23 @@
   "notes": "After the one-time volunteer intro class, sign out a dog Saturdays 12-4pm for an outing, or on select Saturdays take one home overnight (pick up Sat 1-5pm, return Sun 4-6pm) with food, bed and leash provided.",
   "checked": "November 2026",
   "email_program": "nnhs.kylie@gmail.com",
-  "email_main": "",
+  "email_main": "newnodawayhumanesociety@gmail.com",
   "phone": "(660) 562-3333",
   "source_list": "shelter website",
-  "osm": "way/1057035946"
+  "osm": "way/1057035946",
+  "events_url": "https://www.newnodawayhumanesociety.org/events",
+  "programs_url": "https://www.newnodawayhumanesociety.org/volunteer",
+  "contact_url": "https://www.newnodawayhumanesociety.org/contact",
+  "events": [
+   {
+    "date": "2026-11-29",
+    "end": "2026-12-31",
+    "title": "Home 4 the Holidays adoption program (each November and December)",
+    "url": "https://www.newnodawayhumanesociety.org/special-adoption-programs",
+    "place": "New Nodaway Humane Society, 829 South Depot Street, Maryville, MO"
+   }
+  ],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
@@ -418,7 +463,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events_url": "https://www.audrainhumanesociety.org/ahs-events",
+  "programs_url": "https://www.audrainhumanesociety.org/audrain-pet-pals",
+  "contact_url": "https://www.audrainhumanesociety.org/contact-the-ahs",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MO",
