@@ -2835,7 +2835,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(936) 522-3550"
+  "phone": "(936) 522-3550",
+  "events": [],
+  "contact_url": "https://www.cityofconroe.org/services/animal_shelter.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -2881,17 +2884,21 @@
   "state": "TX",
   "city": "Galveston",
   "org": "Galveston Island Humane Society",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.galvestonhumane.org/",
-  "notes": "",
+  "program": "Borrow a Bestie",
+  "status": "Volunteers only",
+  "animals": "Dogs",
+  "offers": "Day trip, overnight",
+  "url": "https://www.galvestonhumane.org/foster/",
+  "notes": "Trained, approved volunteers take a shelter pet out for a pup cup, an hour on the Strand or beach, or an overnight stay. Apply through the volunteer application.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "foster@galvestonhumane.org",
   "email_main": "info@galvestonhumane.org",
   "source_list": "shelter website",
-  "phone": "(409) 740-1919"
+  "phone": "(409) 740-1919",
+  "events": [],
+  "programs_url": "https://www.galvestonhumane.org/foster/",
+  "events_url": "https://www.galvestonhumane.org/events/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -2901,12 +2908,17 @@
   "status": "Needs check",
   "animals": "Dogs",
   "offers": "Day trip",
-  "url": "https://www.bayouanimalservices.org/",
-  "notes": "City of Dickinson's Animal Services & Adoption Center page redirects to this site; site itself could not be fetched to check programs.",
+  "url": "https://www.bayouanimalservices.org/doggie-day-out",
+  "notes": "The shelter site has a Doggie Day Out (\"Adventure Time!\") page with an online sign-up form, but no eligibility or schedule details in its text; call or email to confirm. Shelter: 3100 Deats Rd, Dickinson, open Tue-Sat 10am-5pm.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
-  "source_list": "shelter website"
+  "email_main": "BAS-info@dickinsontexas.gov",
+  "source_list": "shelter website",
+  "events": [],
+  "phone": "(281) 337-3117",
+  "programs_url": "https://www.bayouanimalservices.org/doggie-day-out",
+  "contact_url": "https://www.bayouanimalservices.org/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -2922,7 +2934,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(979) 848-5696"
+  "phone": "(979) 848-5696",
+  "events": [],
+  "contact_url": "https://www.angleton.tx.us/Directory.aspx?did=6",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -2997,7 +3012,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(817) 685-1594"
+  "phone": "(817) 685-1594",
+  "events": [],
+  "contact_url": "https://www.eulesstx.gov/departments/animal-services/adoptions",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -3007,13 +3025,17 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://grapevinetexas.gov/Directory.aspx?did=32",
+  "url": "https://www.grapevinepd.org/157/Animal-Services",
   "notes": "500 Shady Brook Dr; offsite adoption center at PetSmart Southlake.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "animalfoster@grapevinetexas.gov",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(817) 410-3370"
+  "phone": "(817) 410-3370",
+  "events": [],
+  "programs_url": "https://www.grapevinepd.org/236/Volunteer",
+  "contact_url": "https://www.grapevinepd.org/157/Animal-Services",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -3023,13 +3045,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.hursttx.gov/residents/animal-services-and-adoption-center/welcome",
+  "url": "https://www.hursttx.gov/residents/animal-services-and-adoption-center",
   "notes": "900 TCC Road; adoptions Mon-Fri 1-5pm, Sat 12-4pm.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(817) 788-7216"
+  "phone": "(817) 788-7216",
+  "events": [],
+  "programs_url": "https://www.hursttx.gov/about-us/departments/community-services/volunteers-in-action/areas-of-service",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -3066,7 +3091,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(817) 222-7124"
+  "phone": "(817) 222-7124",
+  "events": [],
+  "contact_url": "https://www.haltomcitytx.com/254/Animal-Services",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -3100,23 +3128,30 @@
   "email_program": "",
   "email_main": "animal.services@bedfordtx.gov",
   "source_list": "shelter website",
-  "phone": "(817) 952-2191"
+  "phone": "(817) 952-2191",
+  "events": [],
+  "programs_url": "https://bedfordtx.gov/874/Volunteer",
+  "contact_url": "https://bedfordtx.gov/516/Animal-Services",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
   "city": "Austin",
   "org": "Austin Pets Alive!",
   "program": "Home Notes Sleepovers",
-  "status": "Needs check",
+  "status": "Open to public",
   "animals": "Dogs",
   "offers": "Overnight (2 nights to 1 week)",
-  "url": "https://www.austinpetsalive.org/foster/dogs/pleas/short-term",
-  "notes": "Short-term foster 'sleepovers' for dogs new to APA!: minimum 2 nights, maximum one week, so staff learn how the dog does in a home; can convert to long-term foster. Requires signing up as an APA! foster. Main adoption center 1156 W. Cesar Chavez, open daily noon-6pm; phone 512-961-6519.",
+  "url": "https://www.austinpetsalive.org/foster/dogs/pleas/home-notes-sleepovers",
+  "notes": "Take an eligible shelter dog home for a sleepover of 2 nights to one week so staff learn how it does in a home; click \"foster me\" on the dog page and mention a home notes sleepover. Can convert to long-term foster. Main adoption center 1156 W. Cesar Chavez, Austin.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(512) 961-6519"
+  "phone": "(512) 961-6519",
+  "events": [],
+  "programs_url": "https://www.austinpetsalive.org/foster/dogs/pleas/short-term",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -3130,9 +3165,12 @@
   "notes": "909 S. Bagdad Road, Leander. Public hours Fri-Sun 11am-6pm (appointment-only during construction; call 512-260-7722 or appointments@centraltexasspca.org). No day-out program found.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "info@CentralTexasSPCA.org",
+  "email_main": "info@centraltexasspca.org",
   "source_list": "shelter website",
-  "phone": "(512) 260-7722"
+  "phone": "(512) 260-7722",
+  "events": [],
+  "events_url": "https://www.centraltexasspca.org/events-1",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
