@@ -490,7 +490,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(620) 245-2583"
+  "phone": "(620) 245-2583",
+  "programs_url": "https://www.mcpcity.com/153/Volunteer-Rules-Regulations",
+  "contact_url": "https://www.mcpcity.com/148/Animal-Shelter",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "KS",
@@ -507,7 +510,10 @@
   "email_main": "cathousemac@gmail.com",
   "source_list": "shelter website",
   "osm": "node/4638588454",
-  "phone": "(620) 241-3682"
+  "phone": "(620) 241-3682",
+  "programs_url": "https://www.cathousemac.com/volunteer",
+  "contact_url": "https://www.cathousemac.com/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "KS",
@@ -523,7 +529,9 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(620) 886-3908"
+  "phone": "(620) 886-3908",
+  "contact_url": "https://medicinelodge.kansas.gov/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "KS",
@@ -536,11 +544,15 @@
   "url": "https://www.gpspca.org/foster/",
   "notes": "Approved fosters (18+) can take a pet on a short furlough such as a coffee run, park walk or sleepover, and volunteers/fosters in Slumber Pets take a puppy or kitten home from 6 PM to the next morning; the old Adventure Tails page described only a past May-June pilot.",
   "checked": "November 2026",
-  "email_program": "",
-  "email_main": "adoptions@greatplainsspca.org",
+  "email_program": "foster@gpspca.org",
+  "email_main": "info@gpspca.org",
   "source_list": "shelter website",
   "osm": "way/612784210",
-  "phone": "(913) 831-7722"
+  "phone": "(913) 831-7722",
+  "events_url": "https://www.gpspca.org/events/",
+  "programs_url": "https://www.gpspca.org/foster/",
+  "contact_url": "https://www.gpspca.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "KS",
@@ -574,7 +586,10 @@
   "email_main": "adoption@caringhandshs.org",
   "source_list": "shelter website",
   "osm": "node/7178373985",
-  "phone": "(316) 283-0839"
+  "phone": "(316) 283-0839",
+  "programs_url": "https://caringhandshs.org/volunteer/adventure-tails/",
+  "contact_url": "https://caringhandshs.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "KS",
@@ -591,7 +606,10 @@
   "email_main": "",
   "source_list": "shelter website",
   "osm": "way/693686396",
-  "phone": "(913) 971-6362"
+  "phone": "(913) 971-6362",
+  "contact_url": "https://www.olatheks.gov/government/animal-care-control",
+  "programs_url": "https://www.olatheks.gov/residents/volunteer",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "KS",
@@ -608,7 +626,11 @@
   "email_main": "",
   "phone": "(800) 247-9527",
   "source_list": "shelter website",
-  "osm": "way/1473217643"
+  "osm": "way/1473217643",
+  "events_url": "https://www.alwaysandfurever.org/events-and-fundraisers/",
+  "programs_url": "https://alwaysandfurever.org/volunteering",
+  "contact_url": "https://www.alwaysandfurever.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "KS",
@@ -644,7 +666,10 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(620) 232-1840"
+  "phone": "(620) 232-1840",
+  "events_url": "https://www.thesekhumanesociety.com/programs-events",
+  "programs_url": "https://www.thesekhumanesociety.com/volunteer",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "KS",
@@ -675,24 +700,31 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(785) 309-5765"
+  "phone": "(785) 826-6535",
+  "programs_url": "https://www.salina-ks.gov/volunteer",
+  "contact_url": "https://www.salina-ks.gov/staff-directory/Salina-Animal-Services",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "KS",
   "city": "Topeka",
   "org": "Helping Hands Humane Society",
   "program": "Slumber Party Foster Program",
-  "status": "Needs check",
-  "animals": "Dogs and cats",
-  "offers": "Sleepover",
-  "url": "https://www.hhhstopeka.org/",
-  "notes": "Listed on the shelter's own website; contact the shelter to confirm details.",
+  "status": "Open to public",
+  "animals": "Dogs",
+  "offers": "Short-term foster (2 weeks minimum)",
+  "url": "https://www.hhhstopeka.org/slumber-party-foster-program/",
+  "notes": "Shawnee County residents submit an adoption profile online or at the shelter, meet the adoption team, then foster an adoptable dog at home for at least two weeks; HHHS supplies food, supplies and vet care.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "foster@hhhstopeka.org",
   "email_main": "helpinghands@hhhstopeka.org",
   "phone": "(785) 233-7325",
   "source_list": "shelter website",
-  "osm": "way/120677459"
+  "osm": "way/120677459",
+  "events_url": "https://www.hhhstopeka.org/events/",
+  "programs_url": "https://www.hhhstopeka.org/slumber-party-foster-program/",
+  "contact_url": "https://www.hhhstopeka.org/about-us/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "KS",
@@ -706,9 +738,11 @@
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "AnimalControl@UlyssesKS.gov",
   "source_list": "shelter website",
-  "phone": "(620) 356-4600"
+  "phone": "(620) 356-3500",
+  "contact_url": "https://www.cityofulysses.com/animal-control/faq/how-do-i-contact-animal-control",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "KS",
