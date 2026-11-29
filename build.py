@@ -4,6 +4,13 @@
 Reads data/listings.json (+ data/optins.json) and writes the full site to dist/.
 Re-run any time the data changes; the monthly update task does exactly that.
 """
+import os
+import time
+# US sites: "today" is US Eastern, whatever the build machine's clock zone is.
+# (Cloud runs differ: some are UTC, some America/New_York, so builds flip-flopped
+# between hiding and showing the current day's events.)
+os.environ["TZ"] = "America/New_York"
+time.tzset()
 import html
 import collections
 import hashlib
