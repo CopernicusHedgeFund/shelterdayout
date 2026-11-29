@@ -249,13 +249,14 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://cityofrochester.gov/PetAdoption",
-  "notes": "",
+  "notes": "City shelter; adoption hours 12-4 p.m. daily. Volunteers walk dogs and fostering is offered, but no named day-out program found on the city site (Nov 29, 2026).",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "animalservices@cityofrochester.gov",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(585) 428-7274",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "NY",
@@ -784,13 +785,17 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://hopeanimalrescue.org/",
-  "notes": "Adoption center at Wilton Mall, 3065 Route 50, Saratoga Springs; currently open by appointment (Tue/Fri/Sat 11-4).",
+  "notes": "Saratoga Springs rescue (3065 Route 50); visits by appointment only, 7 days a week. No day-out or cat lounge program found; volunteer roles include cat socializer and fostering.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(518) 450-7013",
-  "events": []
+  "events": [],
+  "programs_url": "https://hopeanimalrescue.org/volunteer/",
+  "events_url": "https://hopeanimalrescue.org/events/",
+  "contact_url": "https://hopeanimalrescue.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "NY",
@@ -1278,13 +1283,16 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.brookhavenny.gov/152/Animal-Shelter",
-  "notes": "300 Horseblock Road, Brookhaven. Town site says the shelter is closed to the public until further notice; phone lines staffed daily.",
+  "notes": "Town shelter at 300 Horseblock Road; open Mon-Fri 10-4:30, Sat-Sun 10-3. No day-out or cat lounge program found on the town site.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(631) 451-6950",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.brookhavenny.gov/186/Volunteer",
+  "events_url": "https://www.brookhavenny.gov/m/newsflash?cat=5",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "NY",
@@ -1824,13 +1832,17 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.humanesocietybg.com/",
-  "notes": "Shelter at 2741 Rt 94, Washingtonville; open Thu-Sat 9-5, Sun 9-2.",
+  "notes": "Shelter at 2741 Rt 94, Washingtonville; open Thu-Sat 9-5, Sun 9-2. Volunteers over 21 can walk dogs by appointment; no day-out or cat lounge program found.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "bghumanesociety@gmail.com",
   "source_list": "shelter website",
   "events": [],
-  "phone": "(845) 496-6199"
+  "phone": "(845) 496-6199",
+  "events_url": "http://www.humanesocietybg.com/upcoming-events.html",
+  "programs_url": "https://www.humanesocietybg.com/how-you-can-help.html",
+  "contact_url": "https://www.humanesocietybg.com/index.html",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "NY",
@@ -1894,13 +1906,17 @@
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://careofdc.org/",
-  "notes": "Volunteers reportedly pick up a shelter dog in the morning and return it by 4pm; sign-up was announced via social media/local press (March 2025). Still not described on the shelter's own site (home, contact, applications checked November 2026), so confirm with the shelter.",
+  "notes": "Shelter at 60 Smith Crossing Road, Wappingers Falls (no public hours posted). No day-out or cat lounge program found.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "careofdc@gmail.com",
   "source_list": "shelter website",
   "phone": "(845) 240-4862",
-  "events": []
+  "events": [],
+  "events_url": "https://careofdc.org/events/",
+  "programs_url": "https://careofdc.org/ways-to-help/",
+  "contact_url": "https://careofdc.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "NY",
@@ -2721,13 +2737,15 @@
   "animals": "Dogs",
   "offers": "",
   "url": "https://broomecountyny.gov/shelter",
-  "notes": "County dog shelter at 110 Cutler Pond Rd (Town of Dickinson), Binghamton; open Tue-Sat 10am-4:30pm, no appointment needed, phone 607-778-2493. No day-out program found.",
+  "notes": "County dog shelter in the Town of Dickinson; open Tue-Sat 10-4:30, call or visit to meet dogs. No day-out program found on the county site.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "source": "https://apps.agriculture.ny.gov/MunicipalShelterReports/MunicipalShelter/Reports/6551",
-  "events": []
+  "events": [],
+  "phone": "(607) 778-2493",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "NY",
@@ -2815,14 +2833,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.cityofelmirany.gov/182/Animal-Control",
+  "url": "https://www.cityofelmirany.gov/182/Animal-Control-and-Shelter",
   "notes": "City shelter at 842 Linden Place Ext, Elmira; open Tue-Sat 10am-4pm, Sun-Mon 10am-noon; low adoption fees (spayed/neutered cats free). No day-out program.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "adetota@cityofelmira.net",
   "source_list": "shelter website",
   "phone": "(607) 737-5767",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.cityofelmirany.gov/182/Animal-Control-and-Shelter",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "NY",
@@ -3020,12 +3040,15 @@
   "animals": "Dogs",
   "offers": "",
   "url": "https://apps.agriculture.ny.gov/MunicipalShelterReports/MunicipalShelter/ViewReport/106502",
-  "notes": "Municipal dog shelter at 582 Mineral Springs Rd, West Seneca (716-823-2988); adopts out dogs after the redemption period. Before 07/2024 it also served the Town of Tonawanda.",
+  "notes": "Town dog control; unclaimed stray dogs are adopted out through area clinics. No public program found on the town site.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "phone": "(716) 823-2988",
+  "contact_url": "https://www.westseneca.net/departments-and-services/public-works/highway-department/dog-control-officer",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "NY",
@@ -3230,14 +3253,18 @@
   "status": "Open to public",
   "animals": "Dogs",
   "offers": "Day trip",
-  "url": "https://chqhumane.org/getinvolved/expawditions/",
+  "url": "https://chqhumane.org/expawditions/",
   "notes": "Expawditions: take an adoptable dog out of the shelter for the day; start one by emailing asublett@chqhumane.org. Shelter is at 2825 Strunk Rd, Jamestown (716-665-2209).",
   "checked": "November 2026",
   "email_program": "asublett@chqhumane.org",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(716) 665-2209",
-  "events": []
+  "events": [],
+  "programs_url": "https://chqhumane.org/expawditions/",
+  "events_url": "https://chqhumane.org/events/",
+  "contact_url": "https://chqhumane.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "NY",
@@ -3504,14 +3531,18 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://apps.agriculture.ny.gov/PetRescueLicenseListing/PetRescue/Reports/179921",
-  "notes": "",
+  "url": "https://esthervilleshelter.wixsite.com/adopt",
+  "notes": "Shelter at 100 Russell Road, Greenfield Center; adoptions 10am-2pm, open 7 days. Volunteers 18+ walk dogs and socialize cats on site; no day-out or public cat lounge program.",
   "checked": "November 2026",
-  "phone": "",
+  "phone": "(518) 893-7451",
   "email_program": "",
-  "email_main": "",
+  "email_main": "esthervilleanimalshelter54@gmail.com",
   "source_list": "NYS Agriculture and Markets shelter/rescue license list",
-  "events": []
+  "events": [],
+  "contact_url": "https://esthervilleshelter.wixsite.com/adopt/contact",
+  "events_url": "https://esthervilleshelter.wixsite.com/adopt/events-and-fundraisers",
+  "programs_url": "https://esthervilleshelter.wixsite.com/adopt/volunteer",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "NY",
