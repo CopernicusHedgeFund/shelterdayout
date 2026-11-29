@@ -260,7 +260,9 @@
   "program": "No day-out program yet",
   "status": "No program yet",
   "offers": "",
-  "phone": "(304) 728-3289"
+  "phone": "(304) 728-3289",
+  "contact_url": "https://www.jeffersoncountywv.org/county-government/departments/animal-control/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
@@ -292,7 +294,10 @@
   "status": "Needs check",
   "offers": "Day outing",
   "source": "https://www.wboy.com/304-today/how-to-rent-a-pet-from-the-lewis-upshur-animal-control-facility/",
-  "phone": "(304) 472-3865"
+  "phone": "(304) 472-3865",
+  "programs_url": "https://www.upshurcounty.org/departments/animal_control_humane_office/volunteers/index.php",
+  "contact_url": "https://www.upshurcounty.org/departments/animal_control_humane_office/animal_control_facility.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
@@ -307,7 +312,11 @@
   "source_list": "WV Dept. of Agriculture list",
   "program": "No day-out program yet",
   "status": "No program yet",
-  "offers": ""
+  "offers": "",
+  "events_url": "https://www.tchswv.com/category/event/",
+  "programs_url": "https://www.tchswv.com/volunteers/",
+  "contact_url": "https://www.tchswv.com/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
@@ -318,12 +327,16 @@
   "notes": "195 Weese St. Ext. Open Wed-Fri 12-5pm, Sat-Sun 12-3pm.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "busops.rchs@gmail.com",
   "source_list": "WV Dept. of Agriculture list",
   "program": "No day-out program yet",
   "status": "No program yet",
   "offers": "",
-  "phone": "(304) 636-7844"
+  "phone": "(304) 636-7844",
+  "events_url": "https://www.rchswv.org/info/events",
+  "programs_url": "https://www.rchswv.org/info/display?PageID=15094",
+  "contact_url": "https://www.rchswv.org/info/display?PageID=15099",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
@@ -360,16 +373,19 @@
   "city": "Beckley",
   "org": "Humane Society of Raleigh County",
   "animals": "Dogs and cats",
-  "url": "https://hsrcwv.org/",
-  "notes": "325 Grey Flats Rd. Open Tue-Sat 11am-4:30pm. Volunteer/foster questions: hsrc.volunteer@gmail.com.",
+  "url": "https://hsrcwv.org/get-involved/",
+  "notes": "Anyone 18+ can sign a volunteer waiver at the shelter during regular hours, then walk a dog on the shelter's trail or hang out in the cat room; minors may walk with an adult but not hold the leash. Short-term fostering (a few days to two weeks) also offered.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "hsrc.volunteer@gmail.com",
   "email_main": "",
   "source_list": "WV Dept. of Agriculture list",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "offers": "",
-  "phone": "(304) 253-8921"
+  "program": "Walk-in dog walking and cat room visits",
+  "status": "Open to public",
+  "offers": "On-site dog walks (walking trail, play yards), cat room hangouts",
+  "phone": "(304) 253-8921",
+  "programs_url": "https://hsrcwv.org/get-involved/",
+  "contact_url": "https://hsrcwv.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
@@ -385,7 +401,10 @@
   "program": "No day-out program yet",
   "status": "No program yet",
   "offers": "",
-  "phone": "(304) 372-6064"
+  "phone": "(304) 372-6064",
+  "events_url": "https://jacksoncountyanimalshelterwv.weebly.com/events.html",
+  "contact_url": "https://jacksoncountyanimalshelterwv.weebly.com/contact-us.html",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
@@ -439,18 +458,20 @@
   "state": "WV",
   "city": "Moundsville",
   "org": "Marshall County Animal Shelter",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.mcwvanimalshelter.com/",
-  "notes": "County shelter in Moundsville; intake by appointment. Stray dogs go through the Sheriff's office.",
+  "program": "Temporary Shelter Breaks",
+  "status": "Needs check",
+  "animals": "Dogs",
+  "offers": "Short shelter breaks (foster)",
+  "url": "https://www.mcwvanimalshelter.com/foster",
+  "notes": "The shelter's foster page lists \"Temporary Shelter Breaks\" as a foster type but gives no details; apply through the dog foster application or call to ask how it works. Volunteers 18+ also walk dogs and socialize cats on site.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "mcaswv@gmail.com",
   "phone": "(304) 845-9770",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/367808158"
+  "osm": "node/367808158",
+  "programs_url": "https://www.mcwvanimalshelter.com/foster",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
@@ -467,7 +488,10 @@
   "email_main": "afwvdirector@gmail.com",
   "phone": "(304) 290-4738",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/9222896739"
+  "osm": "node/9222896739",
+  "programs_url": "https://www.animalfriendswv.org/how-you-can-help/",
+  "contact_url": "https://www.animalfriendswv.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
@@ -484,7 +508,9 @@
   "email_main": "",
   "phone": "(304) 765-2200",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/436324131"
+  "osm": "way/436324131",
+  "contact_url": "https://www.braxtoncountywv.gov/contact-the-animal-shelter",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
@@ -501,7 +527,8 @@
   "email_main": "",
   "phone": "(304) 872-7877",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/591676784"
+  "osm": "way/591676784",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
@@ -518,7 +545,9 @@
   "email_main": "",
   "phone": "(304) 291-7267",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/998959964"
+  "osm": "way/998959964",
+  "contact_url": "https://www.monongaliacounty.gov/departments/canine_adoption_center/hours.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
@@ -535,7 +564,10 @@
   "email_main": "animalshelter@putnamwv.org",
   "phone": "(304) 586-0249",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1336361628"
+  "osm": "way/1336361628",
+  "programs_url": "https://animalshelter.putnamcountywv.gov/volunteer/",
+  "contact_url": "https://animalshelter.putnamcountywv.gov/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WV",
