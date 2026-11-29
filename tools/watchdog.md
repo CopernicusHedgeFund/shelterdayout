@@ -61,3 +61,10 @@ The "old homepage (3,291 shelters / 269 events)" seen at 19:45Z came from a stal
 
 ## Note (2026-11-28 23:45Z): live /events/ may be stuck at 651
 Two direct reader fetches of https://shelteradoption.com/events/ at 23:40Z showed "651 Upcoming Dates", the same as at 19:35Z, while the live homepage showed 685 events (the 22:09Z build) and every build since 20:56Z has had 672-703 on /events/. Next run: fetch /events/ again (after the :37 pull). If it still says 651 while the homepage has moved on, the host is serving an old /events/ page (likely a cached or leftover copy there) — email Ward once, since that needs host access. If /events/ now matches a recent build, it was a fetch-tool cached copy; note it and move on.
+
+## Outreach check (added Nov 29, 2026)
+Automatic outreach runs on the server: each hourly relay pull calls forms/_outreach.php, which on weekdays 7am-3pm Mountain
+emails up to 40 shelters a day (badge invite, each address once) and up to 8 local press pitches a day (queued weekly in
+data/outreach/press_queue.json by the "weekly local press pitches" task). Check `git show origin/traffic-data:data/traffic_live.json`:
+its "outreach" block (shelters_emailed, press_pitches_sent, by_day) should grow on weekdays. If it hasn't grown for 2 weekdays,
+find the cause in src/forms/_outreach.php or src/api/inbox.php, fix it and push. Never send outreach email yourself.
