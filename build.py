@@ -20,7 +20,7 @@ import base64
 import shutil
 from datetime import date, datetime
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import urlparse, quote
 import sys
 import seo
 
@@ -1447,7 +1447,8 @@ def write_outreach(rows):
         if not to or "@" not in to:
             continue
         has_prog = r.get("status") in ("Open to public", "Volunteers only")
-        out.append({"slug": r["slug"], "org": r["org"], "city": r["city"], "state": r["state"], "to": to,
+        host = re.sub(r"^www\.", "", (urlparse(r.get("url") or "").hostname or "").lower())
+        out.append({"slug": r["slug"], "org": r["org"], "city": r["city"], "state": r["state"], "to": to, "host": host,
                     "program": (r.get("program") or "") if has_prog else "", "open": has_prog,
                     "events": len([e for e in r.get("events", []) if (e.get("end") or e.get("date") or "") >= today])})
     (DIST / "forms" / "_outreach_list.php").write_text(_php_data(out))

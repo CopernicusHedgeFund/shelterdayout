@@ -154,7 +154,8 @@ period_label = f"{(period_start + dt.timedelta(days=1)).strftime('%B %-d')} to {
 _o = d.get("outreach") or {}
 _ob = [v for k, v in (_o.get("by_day") or {}).items() if k >= period_start.isoformat()]
 outreach_html = "" if not _o else (f'<h2 style="color:#e15779;margin:22px 0 6px">📣 Outreach</h2><p style="font-size:15px">Last 15 days: <b>{sum(v.get("shelters", 0) for v in _ob)}</b> shelters invited to add our badge and <b>{sum(v.get("press", 0) for v in _ob)}</b> local press pitches sent. '
-    f'Since the start: <b>{_o.get("shelters_emailed", 0)}</b> shelters invited and <b>{_o.get("press_pitches_sent", 0)}</b> press pitches.</p>')
+    f'Since the start: <b>{_o.get("shelters_emailed", 0)}</b> shelters invited and <b>{_o.get("press_pitches_sent", 0)}</b> press pitches. '
+    f'Shelter websites now sending visitors to us (badge or link): <b>{_o.get("shelter_sites_linking_to_us", 0)}</b>.</p>')
 html = f"""<!DOCTYPE html><html><body style="margin:0;background:#fff7ee;font-family:Helvetica,Arial,sans-serif;color:#222">
 <div style="max-width:640px;margin:0 auto;background:#ffffff">
 <div style="background:linear-gradient(135deg,#f28e2b,#e15779);background-color:#f28e2b;color:#fff;padding:28px 24px;text-align:center">
