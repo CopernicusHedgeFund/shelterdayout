@@ -300,6 +300,13 @@ def write_social(dist, rows, site, listing_prefix, kind):
     for name in photos:
         shutil.copy(root / "src" / "social" / name, dist / "assets" / "social" / name)
     h = lambda s: int(hashlib.md5(s.encode()).hexdigest(), 16)
+    hp = root / "data" / "social_handles.json"
+    handles = json.loads(hp.read_text()) if hp.exists() else {}
+    def tag_org(r):
+        # tag the shelter on Instagram when its own website links to its account (tools/social_handles.py)
+        k = f"{(r.get('org') or '').strip().lower()}|{(r.get('city') or '').strip().lower()}|{(r.get('state') or '').strip().upper()}"
+        ig = (handles.get(k) or {}).get("ig")
+        return f" 📍 @{ig}" if ig else ""
     tag = lambda c: "#" + "".join(ch for ch in c.title() if ch.isalnum())
     spots = []
     if kind == "dayout":
@@ -318,7 +325,7 @@ def write_social(dist, rows, site, listing_prefix, kind):
             t = T[h(r["slug"]) % len(T)].format(org=r["org"], city=r["city"], st=r["state"], program=r["program"],
                                                offers=(r.get("offers") or "day trips").lower(), notes=_short(r.get("notes")))
             spots.append({"id": "p-" + r["slug"], "label": "DAY OUT SPOTLIGHT", "headline": f"{r['org']}", "sub": f"{r['city']}, {r['state']} \u00b7 {r['program']}",
-                          "text": t + " How to sign up 👉 shelterdayout.com", "kind": k,
+                          "text": t + tag_org(r) + " How to sign up 👉 shelterdayout.com", "kind": k,
                           "link": f"{site}{listing_prefix}{r['slug']}/", "tags": f"{tag(r['city'])} #ShelterDogs #AdoptDontShop"})
         schedule = ["spot", "funny", "outing_tips", "spot", "health_tips", "fun_facts", "spot", "quotes", "funny", "spot", "outing_tips", "spot", "adoption_tips", "funny"]
     else:
@@ -338,7 +345,7 @@ def write_social(dist, rows, site, listing_prefix, kind):
                 t = T[h(r["slug"] + d) % len(T)].format(title=title, org=r["org"], city=r["city"], st=r["state"], nice=nice)
                 spots.append({"id": f"e-{r['slug']}-{d}", "date": d, "label": "ADOPTION EVENT", "headline": title[:70],
                               "sub": f"{r['org']} \u00b7 {r['city']}, {r['state']} \u00b7 {_d.fromisoformat(d).strftime('%b %-d')}",
-                              "text": t + " Details 👉 shelteradoption.com", "kind": "any",
+                              "text": t + tag_org(r) + " Details 👉 shelteradoption.com", "kind": "any",
                               "link": f"{site}{listing_prefix}{r['slug']}/", "tags": f"{tag(r['city'])} #AdoptDontShop #ShelterPets"})
         spots.sort(key=lambda x: x["date"])
         spots = spots[:600]
@@ -348,7 +355,7 @@ def write_social(dist, rows, site, listing_prefix, kind):
     for cat, items in content.items():
         if cat.startswith("_"):
             continue
-        evergreen[cat] = [dict(it, id=f"{cat}-{n}", label=labels.get(cat, ""), link=f"{site}/",
+        evergreen[cat] = [dict(it, text=it["text"] + ((" " + it["mention"]) if it.get("mention") else ""), id=f"{cat}-{n}", label=labels.get(cat, ""), link=f"{site}/",
                                tags={"funny": "#DogsOfInstagram #CatsOfInstagram #FunnyPets", "quotes": "#AdoptDontShop #ShelterLove"}.get(cat, "#AdoptDontShop #RescuePets #PetTips")) for n, it in enumerate(items)]
     out = {"schedule": schedule, "spots": spots, "evergreen": evergreen, "photos": photos, "brand": site.replace("https://", "")}
     (dist / "assets" / "social.json").write_text(json.dumps(out, separators=(",", ":"), ensure_ascii=False))

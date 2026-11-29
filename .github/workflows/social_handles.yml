@@ -1,0 +1,39 @@
+name: Shelter social handles
+
+# Reads each shelter's OWN website for its Instagram / Facebook links (robots.txt respected) so the daily
+# social posts can tag the shelter they spotlight. Weekly; only new or stale (90+ days) shelters are re-checked.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 9 * * 2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  handles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Find handles
+        run: python3 -I tools/social_handles.py
+      - name: Build and publish
+        run: |
+          git config user.name shelterdayout-bot && git config user.email hello@shelterdayout.com
+          for i in 1 2 3 4; do
+            python3 build.py | tail -2
+            git add data/social_handles.json dist dist_adopt
+            git diff --cached --quiet && break
+            git commit -qm "Social: shelter Instagram/Facebook handles from shelters' own websites"
+            git pull -q --rebase -X theirs origin main || { git rebase --abort; exit 1; }
+            git push -q origin HEAD:main && break
+            sleep 15
+          done
