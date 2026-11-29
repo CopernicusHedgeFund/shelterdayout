@@ -149,5 +149,16 @@
   "entries_done_by_watchdog": 18,
   "site_ok": null,
   "site_note": "Runs in window (00:26Z-03:01Z): R9-18 MO KS succeeded (40 min), R9-19 OK AR failed earlier (usage limit; cause already logged, nothing to fix in files), R9-20 WI MN succeeded (57 min; 5 WI/MN entries left without checked_on). R9-21 WA OR AK HI fired 03:01Z, still running (WA/OR parts 1-6 committed), not judged. Watchdog did 18 AR entries (AR parts 1-2): +1 program (Cabot Hounds on the Town day trips / Sleep Over overnights, open to public 18+), +1 event (Cabot BISSELL Empty the Shelter Dec 1-11, $75 dogs), 3 phones and 5 emails filled; Pulaski County events page failed at the site. Left: 40 OK and 58 AR entries with no checked_on. Build healthy: ShelterAdoption 4087 shelters, 734 events, 9655 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events (US Eastern date). Live: reader refused / and /events/ again (PROVENANCE_REQUIRED); only the Saginaw shelter page loaded (title matches build). /events/ 651 recheck still not possible. No email."
+ },
+ {
+  "at": "2026-11-29T04:37Z",
+  "runs_checked": 4,
+  "failed": [
+   "R9-19 OK AR (usage limit, 01:46Z; carried over)"
+  ],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 10,
+  "site_ok": null,
+  "site_note": "Window 01:27Z-04:02Z: R9-19 OK AR failed earlier (usage limit, cause already logged, nothing to fix in files); R9-20 WI MN succeeded (57 min); R9-21 WA OR AK HI succeeded (53 min); R9-22 AZ NV ID MT WY fired 03:41Z, still running with commits through ID/MT/WY, not judged. R9-23 WV fired 04:20Z (too recent). Watchdog did 10 AR entries (AR parts 3-4): +1 program (CCAPS Magnolia 'A Dogs Day Out' park walk / pup cup outings), 0 events (none dated in window on any of the 10 sites), 1 phone and 3 emails filled; Almost Home (Van Buren) site is JavaScript-only, left unchecked. Left: 40 OK and 48 AR entries with no checked_on. Build healthy: ShelterAdoption 4080 shelters, 734 events, 9647 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events (US Eastern date). Live: reader refused / and /events/ (PROVENANCE_REQUIRED); only the Saginaw shelter page loaded (title matches build). /events/ 651 recheck still not possible. No email."
  }
 ]
