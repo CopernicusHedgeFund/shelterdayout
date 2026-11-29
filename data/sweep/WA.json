@@ -14,7 +14,11 @@
     "email_main": "customerservice@kitsap-humane.org",
     "source_list": "existing list",
     "phone": "(360) 692-6977",
-    "events": []
+    "events": [],
+    "events_url": "https://www.kitsap-humane.org/events/",
+    "programs_url": "https://www.kitsap-humane.org/get-involved/barks-and-rec/",
+    "contact_url": "https://www.kitsap-humane.org/about-us/contact-us/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -31,7 +35,9 @@
     "email_main": "eas@everettwa.gov",
     "source_list": "existing list",
     "phone": "(425) 257-6000",
-    "events": []
+    "events": [],
+    "programs_url": "https://www.everettwa.gov/3212/Wandering-Rover",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -52,10 +58,13 @@
       {
         "date": "2026-12-05",
         "title": "PetSmart Adoption Event",
-        "url": "https://edit-bmhs.squarespace.com/all-events/petsmart-adoption-event-enxre-rbbft-52yj2-xel3z-h2cga-jxz34-ss3z6-bzfms-478kt",
+        "url": "https://www.bluemountainhumane.org/all-events/petsmart-adoption-event-enxre-rbbft-52yj2-xel3z-h2cga-jxz34-ss3z6-bzfms-478kt",
         "place": "PetSmart, 1630 W. Poplar St., Walla Walla"
       }
-    ]
+    ],
+    "events_url": "https://www.bluemountainhumane.org/all-events",
+    "contact_url": "https://www.bluemountainhumane.org/contact",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -73,7 +82,10 @@
     "phone": "(206) 395-9372",
     "source_list": "shelter website",
     "osm": "node/2673588752",
-    "events": []
+    "events": [],
+    "programs_url": "https://resilientheartsanimalsanctuary.org/volunteer-with-us/",
+    "events_url": "https://resilientheartsanimalsanctuary.org/fundraising-events/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -99,7 +111,8 @@
         "url": "https://kingcounty.gov/en/dept/executive-services/animals-pets-pests/regional-animal-services",
         "place": "King County Pet Adoption Center, 21615 64th Ave S, Kent"
       }
-    ]
+    ],
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -117,7 +130,10 @@
     "phone": "(360) 304-1457",
     "source_list": "shelter website",
     "osm": "node/9223038339",
-    "events": []
+    "events": [],
+    "programs_url": "https://kittykathaven.org/cat-programs/",
+    "contact_url": "https://kittykathaven.org/contact/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -135,7 +151,9 @@
     "phone": "(509) 893-9829",
     "source_list": "shelter website",
     "osm": "node/9601706397",
-    "events": []
+    "events": [],
+    "programs_url": "https://www.partnersforpets.org/volunteer-at-the-ac",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -153,7 +171,11 @@
     "phone": "(360) 678-8900",
     "source_list": "shelter website",
     "osm": "node/10133924238",
-    "events": []
+    "events": [],
+    "events_url": "https://waifanimals.org/events/",
+    "programs_url": "https://waifanimals.org/programs/",
+    "contact_url": "https://waifanimals.org/contact/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -171,7 +193,10 @@
     "phone": "(206) 659-6220",
     "source_list": "shelter website",
     "osm": "node/11204753569",
-    "events": []
+    "events": [],
+    "events_url": "https://seattleareafelinerescue.org/events/",
+    "programs_url": "https://seattleareafelinerescue.org/volunteer/volunteer-roles/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -189,7 +214,11 @@
     "phone": "(206) 842-2451",
     "source_list": "shelter website",
     "osm": "node/12569785359",
-    "events": []
+    "events": [],
+    "events_url": "https://westsoundpaws.org/news-events/",
+    "programs_url": "https://westsoundpaws.org/volunteer/",
+    "contact_url": "https://westsoundpaws.org/contact/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -207,7 +236,10 @@
     "phone": "(360) 866-9300",
     "source_list": "OpenStreetMap contributors (ODbL)",
     "osm": "way/200957870",
-    "events": []
+    "events": [],
+    "events_url": "https://feline-friends.net/newsEvents.htm",
+    "programs_url": "https://feline-friends.net/volunteer.htm",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -315,7 +347,11 @@
     "phone": "(360) 678-8900",
     "source_list": "shelter website",
     "osm": "way/587930199",
-    "events": []
+    "events": [],
+    "events_url": "https://waifanimals.org/events/",
+    "programs_url": "https://waifanimals.org/programs/",
+    "contact_url": "https://waifanimals.org/contact/",
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
@@ -868,7 +904,12 @@
     "checked": "November 2026",
     "email_program": "",
     "email_main": "fcac@waifanimals.org",
-    "source_list": "shelter website"
+    "source_list": "shelter website",
+    "events_url": "https://waifanimals.org/events/",
+    "programs_url": "https://waifanimals.org/programs/",
+    "contact_url": "https://waifanimals.org/contact/",
+    "events": [],
+    "checked_on": "2026-11-29"
   },
   {
     "state": "WA",
