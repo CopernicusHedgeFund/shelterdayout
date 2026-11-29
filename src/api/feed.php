@@ -10,7 +10,8 @@ $base = $site === 'adopt' ? 'https://shelteradoption.com' : 'https://shelterdayo
 $brand = $site === 'adopt' ? 'Shelter Adoption' : 'Shelter Day Out';
 $s = json_decode((string)@file_get_contents(dirname(__DIR__) . '/assets/social.json'), true) ?: [];
 $tz = new DateTimeZone('America/Denver');
-$d = new DateTime('today', $tz); $d->setTime(9, 0);
+// a new post appears at 9:00 am Mountain; before that the feed still shows yesterday's (already posted) one
+$d = new DateTime('now -9 hours', $tz); $d->setTime(9, 0);
 $n = intdiv($d->getTimestamp() + $tz->getOffset($d), 86400);
 $item = null;
 $sched = $s['schedule'] ?? [];
