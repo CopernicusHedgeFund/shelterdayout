@@ -864,12 +864,14 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "",
-  "notes": "Listed on MDARD licensed animal shelter list (1251 E Hibbard Rd, Owosso; 989-743-2222). Own page not verified.",
+  "url": "https://sheriff.shiawassee.net/animal-control/",
+  "notes": "Run by the Shiawassee County Sheriff; holds impounded animals for the statutory period. Animal control office 201 E McArthur, Corunna.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "phone": "(989) 743-2406",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -991,11 +993,14 @@
   "animals": "Cats",
   "offers": "",
   "url": "https://www.focusonferals.org/",
-  "notes": "Cat adoption center at 7962 Clyde Park Ave SW; adoptions by appointment.",
+  "notes": "Volunteer-run cat shelter with an adoption center in Byron Center; adoptions and intake by appointment only.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "programs_url": "https://www.focusonferals.org/volunteer/",
+  "contact_url": "https://www.focusonferals.org/about/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -1027,12 +1032,15 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.headinhomerescue.org/",
-  "notes": "Volunteer-run rescue at 185 Panther Dr; contact by email/phone before visiting.",
+  "notes": "Volunteer-run rescue; adoptions at its facility at 185 Panther Dr, Holland, by appointment after an approved application.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(616) 368-2995"
+  "phone": "(616) 368-2995",
+  "programs_url": "http://www.headinhomerescue.org/fostering.html",
+  "contact_url": "http://www.headinhomerescue.org/contactus.html",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -1059,28 +1067,16 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://bestpalsarc.wixsite.com/bestpals",
-  "notes": "Facility at 13888 Blair St. Listed on MDARD registered-shelter list; own website not yet verified.",
+  "notes": "Volunteer-run no-kill shelter at 13888 Blair St, Holland; visits by appointment or during open house hours.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@bestpalsrescue.org",
   "source": "https://www.michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list",
-  "source_list": "shelter website"
- },
- {
-  "state": "MI",
-  "city": "Holland",
-  "org": "City of Holland Police Department Shelter",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "",
-  "notes": "Listed on MDARD registered-shelter list; own website not yet verified.",
-  "checked": "November 2026",
-  "email_program": "",
-  "email_main": "",
-  "source": "https://www.michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "phone": "(616) 212-3368",
+  "programs_url": "https://bestpalsarc.wixsite.com/bestpals/volunteer",
+  "contact_url": "https://bestpalsarc.wixsite.com/bestpals/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -1550,12 +1546,16 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://kalamazooanimalrescue.org",
-  "notes": "Facility at 4669 Executive Dr., Portage; also runs a low-cost wellness clinic.",
+  "notes": "4669 Executive Dr, Portage. Walk-in hours Mon 1-7, Wed 10-4, Fri 1-7.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "kar@kalamazooanimalrescue.org",
   "source_list": "shelter website",
-  "phone": "(269) 226-8570"
+  "phone": "(269) 226-8570",
+  "events_url": "https://www.kalamazooanimalrescue.org/events/",
+  "programs_url": "https://www.kalamazooanimalrescue.org/get-involved/",
+  "contact_url": "https://www.kalamazooanimalrescue.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -1565,14 +1565,17 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "http://www.animalrescueproject.org",
-  "notes": "1616 Construction Dr., Kalamazoo (MDARD-licensed). Listed pets currently shown as in foster; facility housing not confirmed.",
+  "url": "https://www.animalrescueproject.org/",
+  "notes": "Charles and Lynn Zhang Animal Rescue Center, 1616 Construction Dr, Kalamazoo; open to the public for adoptions and visits Mon-Sat.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@animalrescueproject.org",
   "source": "https://www.adoptapet.com/shelter/83473-animal-rescue-project-kalamazoo",
   "source_list": "shelter website",
-  "phone": "(269) 492-1010"
+  "phone": "(269) 492-1010",
+  "contact_url": "https://www.animalrescueproject.org/Home/Contact",
+  "programs_url": "https://www.animalrescueproject.org/Volunteer/Application",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -1621,7 +1624,7 @@
   "notes": "Foster a shelter pet for a mini-vacation, usually 2-3 days over a weekend; apply through the foster application on Al-Van's foster page.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "executivedirector@al-van.org",
   "source": "https://www.southhaven.org/directory/al-van-humane-society",
   "source_list": "shelter website",
   "events": [
@@ -1636,8 +1639,19 @@
     "title": "Santa Paws Workshop: Holiday Open House",
     "url": "https://www.al-van.org/events-1/santa-paws-workshop-holiday-open-house",
     "place": "Al-Van Adoption & Community Center, 07591 Blue Star Hwy, South Haven"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "Meet & Greet with adoptable pets at Chow Hound",
+    "url": "https://www.al-van.org/events-1/meet-greet-chow-hound-2026-12-26-11-00",
+    "place": "Chow Hound Pet Supplies, Holland"
    }
-  ]
+  ],
+  "phone": "(269) 637-5062",
+  "events_url": "https://www.al-van.org/events",
+  "programs_url": "https://www.al-van.org/foster",
+  "contact_url": "https://www.al-van.org/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -1647,14 +1661,18 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "http://www.humanesocietyswm.org",
-  "notes": "",
+  "url": "https://humanesocietyswm.org/",
+  "notes": "5400 Niles Rd, St. Joseph. Open Tue-Fri 11-5, Sat 10-2; dogs viewed by appointment, cats walk-in.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source": "https://www.petfinder.com/member/us/mi/st-joseph/humane-society-of-southwestern-michigan-mi354/",
   "source_list": "shelter website",
-  "phone": "(269) 927-3303"
+  "phone": "(269) 927-3303",
+  "events_url": "https://humanesocietyswm.org/pages/events",
+  "programs_url": "https://humanesocietyswm.org/pages/volunteering",
+  "contact_url": "https://humanesocietyswm.org/pages/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -1745,7 +1763,11 @@
   "email_main": "companioncats@yahoo.com",
   "source": "https://www.adoptapet.com/shelter/95664",
   "source_list": "shelter website",
-  "phone": "(269) 569-4152"
+  "phone": "(269) 569-4152",
+  "events_url": "https://www.companioncats.com/my-calendar/",
+  "programs_url": "http://www.companioncats.com/volunteer/",
+  "contact_url": "https://www.companioncats.com/contacts/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
