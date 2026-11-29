@@ -289,5 +289,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "note": "Runs in window (25 min-3 h): R10-05 FL (15:50-16:25Z, ok; 9 of 146 FL without checked_on), R10-06 NY (16:30-16:44Z, ok; 22 of 172), R10-07 AR OK (17:10-17:40Z, 30 min, AR parts 1-3 and OK parts 1-4 committed, ok; 18 of 76 AR and 7 of 81 OK without checked_on), R10-08 AL MS LA (17:50-18:07Z, 16 min, parts 1-2 committed, ok; 12 of 83 AL, 7 of 36 MS, 3 of 66 LA without checked_on). 0 failed. Build healthy, no changes on rebuild: ShelterAdoption 4071 shelters, 688 events, 9638 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries (org+city per state, 4071 rows), 0 past events (US Eastern today 2026-11-29). Live: build passes, so deploy counts as current. /events/ 651 recheck: domain-limited WebSearch returned only a shelter page and a vet page, not /events/, so still not possible. Outreach: all 0, Sunday, nothing to judge before Monday. Next: R10-09 KY WV fires 18:30Z, R10-10 NM SD ME 19:10Z. No email."
+ },
+ {
+  "at": "2026-11-29T19:32Z",
+  "runs_checked": 4,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "note": "Runs in window (25 min-3 h): R10-06 NY (16:30Z, parts 1-2 committed, ok), R10-07 AR OK (17:10Z, AR parts 1-3 + OK parts 1-4, ok), R10-08 AL MS LA (17:50Z, parts 1-2, ok), R10-09 KY WV (18:30Z, committed 18:41Z: 4 entries via county/city pages, 3 phones updated, ok). R10-10 NM SD ME fired 19:10Z, committed 19:23Z (10 entries checked, +2 programs, +2 events, 8 phones) - under 25 min old, next run judges it. 0 failed. Build healthy, no changes on rebuild: ShelterAdoption 4071 shelters, 690 events, 9639 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries in listings.json (1273 rows, org+city+state), 0 past events (US Eastern today 2026-11-29). Live: build passes, so deploy counts as current (newest main commit 19:23Z, next host pull :37). Outreach: shelters_emailed 0, press_pitches_sent 0, Sunday, nothing to judge before Monday. No email."
  }
 ]
