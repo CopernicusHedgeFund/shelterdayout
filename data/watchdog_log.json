@@ -280,5 +280,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "note": "Runs in window (25 min-3 h): R10-03 IL (14:30-14:53Z, ok; 8 of 177 IL without checked_on), R10-04 MI (15:10-15:48Z, ok; 23 of 185), R10-05 FL (15:50-16:25Z, ok; 9 of 146), R10-06 NY (16:30-16:44Z, 14 min, parts 1-2 committed, 11 entries checked, ok; 22 of 172 NY without checked_on, mostly entries with no own site or only state municipal-report links). R10-07 AR OK fired 17:10Z, still running (parts 1-3 committed 17:16-17:24Z; 18 of 76 AR and 31 of 81 OK without checked_on), too recent to judge. 0 failed. Build healthy, no changes on rebuild: ShelterAdoption 4071 shelters, 687 events, 9637 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries (org+city per state, 4071 rows), 0 past events (US Eastern today 2026-11-29). Live: build passes, so deploy counts as current. /events/ 651 recheck: domain-limited WebSearch returned only a shelter page, not /events/, so still not possible. Outreach: traffic_live.json outreach block all 0, by_day empty; Sunday, weekdays only, nothing to judge before Monday. Next: R10-08 AL MS LA fires 17:50Z. No email."
+ },
+ {
+  "at": "2026-11-29T18:35Z",
+  "runs_checked": 4,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "note": "Runs in window (25 min-3 h): R10-05 FL (15:50-16:25Z, ok; 9 of 146 FL without checked_on), R10-06 NY (16:30-16:44Z, ok; 22 of 172), R10-07 AR OK (17:10-17:40Z, 30 min, AR parts 1-3 and OK parts 1-4 committed, ok; 18 of 76 AR and 7 of 81 OK without checked_on), R10-08 AL MS LA (17:50-18:07Z, 16 min, parts 1-2 committed, ok; 12 of 83 AL, 7 of 36 MS, 3 of 66 LA without checked_on). 0 failed. Build healthy, no changes on rebuild: ShelterAdoption 4071 shelters, 688 events, 9638 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries (org+city per state, 4071 rows), 0 past events (US Eastern today 2026-11-29). Live: build passes, so deploy counts as current. /events/ 651 recheck: domain-limited WebSearch returned only a shelter page and a vet page, not /events/, so still not possible. Outreach: all 0, Sunday, nothing to judge before Monday. Next: R10-09 KY WV fires 18:30Z, R10-10 NM SD ME 19:10Z. No email."
  }
 ]
