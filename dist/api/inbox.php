@@ -29,13 +29,14 @@ if ($op === 'pull') {
         $ts = substr($ln, 0, 25); if ($ts < $since) continue;
         $mail['last_any'] = $ts;
         if (strpos($ln, ' queued ') !== false) { $mail['queued']++; $mail['last_queued'] = $ts; }
-        elseif (strpos($ln, ' received ') !== false) $mail['received']++;
+        elseif (strpos($ln, ' received -> ') !== false) { $mail['received']++; $k = trim(substr($ln, strpos($ln, '-> ') + 3)); $mail['outcomes'][$k] = ($mail['outcomes'][$k] ?? 0) + 1; $mail['recent'][] = substr($ts, 11, 5) . ' ' . $k; }
         elseif (strpos($ln, ' replied ') !== false) $mail['replied']++;
         elseif (strpos($ln, 'auto-reply filed') !== false) $mail['auto']++;
         elseif (strpos($ln, 'ignored own mail') !== false) $mail['own']++;
         elseif (strpos($ln, 'opt') !== false) $mail['optout']++;
         else $mail['other']++;
     }
+    $mail['recent'] = array_slice($mail['recent'] ?? [], -12);
     $mail['pipe_errors'] = 0;
     foreach (array_slice(@file(sdo_private() . '/inbox_error.log', FILE_IGNORE_NEW_LINES) ?: [], -100) as $ln) if (substr($ln, 0, 25) >= $since) $mail['pipe_errors']++;
     $mail['pipe_last_run'] = ($t = @filemtime(sdo_private() . '/inbox_queue.json')) ? gmdate('c', $t) : null;

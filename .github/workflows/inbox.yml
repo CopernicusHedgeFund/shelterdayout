@@ -3,10 +3,10 @@ name: Inbox relay
 # Moves hello@shelterdayout.com items between the server and the scheduled inbox task, ENCRYPTED both ways.
 # Branch inbox-data holds: queue.enc (open items, encrypted to the inbox task's key), server_pub.pem,
 # replies/*.enc (written by the inbox task, encrypted to the server's key; sent then moved to sent/).
-# Logs show counts only. Runs every 30 minutes, and right away when the inbox task pushes replies.
+# Logs show counts only. Runs twice an hour, and right away when the inbox task pushes replies.
 on:
   schedule:
-    - cron: "11,41 * * * *"
+    - cron: "17,57 * * * *"   # stays clear of the site's own update, which starts at :37 and can take several minutes
   push:
     branches: [inbox-data]
     paths: ["replies/**"]
