@@ -280,13 +280,15 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "http://www.cityoftaylor.com/220/Animal-Shelter",
+  "url": "https://www.cityoftaylor.com/220/Animal-Shelter",
   "notes": "25555 Northline Rd, Taylor.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(734) 287-6550"
+  "phone": "(734) 374-1354",
+  "contact_url": "https://www.cityoftaylor.com/formcenter/Animal-Shelter-25/Animal-Shelter-Contact-the-Animal-Shelte-136",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -297,12 +299,16 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://sheltertohome.com/",
-  "notes": "Pet adoption center at 266 Oak St, Wyandotte; mostly cats. Own site could not be fetched.",
+  "notes": "Mostly a cat rescue; Pet Adoption Center at 266 Oak St, Wyandotte, open Saturdays 12-2 pm. Dogs live in foster homes.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@sheltertohome.com",
   "source_list": "shelter website",
-  "phone": "(734) 556-3135"
+  "phone": "(734) 556-3135",
+  "events_url": "https://sheltertohome.com/events/",
+  "programs_url": "https://sheltertohome.com/volunteer/",
+  "contact_url": "https://sheltertohome.com/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -369,12 +375,14 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.grosseile.com/government/police_department/animal_shelter/index.php",
-  "notes": "No own website found.",
+  "notes": "25799 Third St, Grosse Ile. Adoptions weekdays 9 am-1 pm.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source": "https://www.petfinder.com/cat/gale-033a0967-931c-42cc-a115-6cf094cc4af4/mi/grosse-ile/grosse-ile-animal-shelter-mi361",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "phone": "(734) 469-7145",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -404,13 +412,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "",
-  "notes": "Found on Adopt-a-Pet; own page not verified.",
+  "url": "https://www.hazelpark.org/i_want_to/pet_adoptions.php",
+  "notes": "24211 Couzens (DPW yard), Hazel Park. Call ahead to visit.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source": "https://www.adoptapet.com/animal-shelters/michigan/wayne?page=3",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "phone": "(248) 546-4096",
+  "contact_url": "https://www.hazelpark.org/i_want_to/animal_control.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -561,7 +572,7 @@
   "animals": "Cats",
   "offers": "Visit",
   "url": "https://friendsofcompanionanimals.org/",
-  "notes": "Feline Rescue & Adoption Center, 2532 N Dixie Hwy. Visitors can play with cats in the playroom during open hours (Wed-Sat noon-5pm, no appointment).",
+  "notes": "Cat shelter at 2532 N. Dixie Hwy, Monroe; open to the public Wed-Sat noon-5 pm.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
@@ -578,9 +589,19 @@
     "title": "9th Annual Home for the Holidays adoption event with Santa photos, 12-5pm",
     "url": "https://friendsofcompanionanimals.org/",
     "place": "FOCA Shelter, 2532 N. Dixie Hwy, Monroe"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Home for the Holidays adoption event (Santa photos for adoptees)",
+    "url": "https://friendsofcompanionanimals.org/events/",
+    "place": "FOCA Shelter, 2532 N. Dixie Hwy, Monroe"
    }
   ],
-  "phone": "(734) 224-0700"
+  "phone": "(734) 224-0700",
+  "events_url": "https://friendsofcompanionanimals.org/events/",
+  "programs_url": "https://friendsofcompanionanimals.org/volunteer-app/",
+  "contact_url": "https://friendsofcompanionanimals.org/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -643,12 +664,13 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "http://bluewaterareahs.org/",
-  "notes": "6266 Lapeer Rd, Clyde. Open Tue-Fri 9:30am-4:30pm, Sat 9:30am-3pm; closed Sun-Mon. Own site appears not updated since 2022.",
+  "notes": "6266 Lapeer Rd, Clyde. No appointment needed to visit.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(810) 987-4357"
+  "phone": "(810) 987-4357",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -700,7 +722,8 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(517) 423-7494"
+  "phone": "(517) 423-7494",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -711,11 +734,15 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.hardlickerranch.com/",
-  "notes": "Could not read own site; not on MDARD licensed shelter list. Verify it is an adoption shelter, not sanctuary only.",
+  "notes": "Dog rescue and sanctuary at 20603 Deerfield Rd, Deerfield; lists adoptable dogs and kittens online. No public hours posted; contact via web form.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "hardlickerranch@outlook.com",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events_url": "https://www.hardlickerranch.com/events",
+  "programs_url": "https://www.hardlickerranch.com/volunteer",
+  "contact_url": "https://www.hardlickerranch.com/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -746,7 +773,7 @@
   "animals": "Dogs and cats",
   "offers": "Weekend foster",
   "url": "https://www.parpets.org/foster.html",
-  "notes": "Foster page lists Short Term and Weekend Getaway foster programs without details; submit a foster application. Rescue at 2266 N Lapeer Rd open Sat 10am-1pm, other days by appointment.",
+  "notes": "Foster page lists Short Term and Weekend Getaway foster programs without details; submit a foster application. Also a free public Downtown Lapeer Dog Walk with rescue dogs, Sundays 9-10am spring through fall (waiver required). Rescue at 2266 N Lapeer Rd open Sat 10am-1pm, other days by appointment.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
@@ -755,17 +782,15 @@
   "events": [
    {
     "date": "2026-12-05",
-    "title": "Open House (holiday treats, photos with St. Nick; adoption applications taken)",
-    "url": "https://www.parpets.org/fundraisers.html",
-    "place": "Paradise Animal Rescue, 2266 N Lapeer Rd, Lapeer, MI"
-   },
-   {
-    "date": "2026-12-05",
-    "title": "Christmas Open House with adoptions and Santa pet photos, 10am-2pm",
+    "title": "Christmas Open House with adoption applications and holiday pet photos, 10am-2pm",
     "url": "https://www.parpets.org/fundraisers.html",
     "place": "Paradise Animal Rescue, 2266 N Lapeer Rd, Lapeer"
    }
-  ]
+  ],
+  "events_url": "https://www.parpets.org/fundraisers.html",
+  "programs_url": "https://www.parpets.org/foster.html",
+  "contact_url": "https://www.parpets.org/contact.html",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -811,7 +836,10 @@
   "email_program": "",
   "email_main": "info@geneseehumane.org",
   "source_list": "shelter website",
-  "phone": "(810) 744-0511"
+  "phone": "(810) 744-0511",
+  "events_url": "https://geneseehumane.org/community/events/",
+  "programs_url": "https://geneseehumane.org/volunteer/volunteer-jobs/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
