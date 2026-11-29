@@ -63,7 +63,7 @@ function sdo_impact_summary(): array {
             $d = basename($file, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
             foreach (file($file, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
                 $x = explode("\t", $line); if (count($x) < 4) continue;
-                $days[$d]["clicks_$site"] = ($days[$d]["clicks_$site"] ?? 0) + 1;
+                $days[$d]["clicks_from_$site"] = ($days[$d]["clicks_from_$site"] ?? 0) + 1;
                 $days[$d]['clicks_' . $x[3]] = ($days[$d]['clicks_' . $x[3]] ?? 0) + 1;
                 if (preg_match($re, $x[2], $m)) $shelters[$m[1]] = ($shelters[$m[1]] ?? 0) + 1;
             }
