@@ -807,17 +807,20 @@
   "city": "Johnson City",
   "org": "Appalachian Highlands Humane Society",
   "program": "Doggy Day Out",
-  "status": "Needs check",
+  "status": "Open to public",
   "animals": "Dogs",
   "offers": "Day trip",
-  "url": "https://www.ahhumanesociety.org/",
-  "notes": "Listed on the shelter's own website; contact the shelter to confirm details.",
+  "url": "https://www.ahhumanesociety.org/doggy-day-out/",
+  "notes": "Community members apply online, get matched with a shelter dog and take it out for a park visit, hike or walk, keeping it leashed and supervised and sharing photos.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "humanesociety@ahhumanesociety.org",
   "source_list": "shelter website",
   "phone": "(423) 926-8533",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.ahhumanesociety.org/doggy-day-out/",
+  "events_url": "https://www.ahhumanesociety.org/events-2/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -832,7 +835,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@wcjcanimalshelter.org",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [],
+  "events_url": "https://wcjcanimalshelter.org/events/",
+  "programs_url": "https://wcjcanimalshelter.org/support-us/volunteer/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -855,16 +862,16 @@
   "state": "TN",
   "city": "Knoxville",
   "org": "Humane Society of the Tennessee Valley",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://humanesocietytennessee.org/",
-  "notes": "",
+  "program": "Hiking Hounds",
+  "status": "Volunteers only",
+  "animals": "Dogs",
+  "offers": "Day trip",
+  "url": "https://www.humanesocietytennessee.org/volunteer/",
+  "notes": "Trained volunteers (18+, orientation video and volunteer fee) take an approved shelter dog to a park for a walk.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@humanesocietytennessee.org",
-  "phone": "+1-865-573-9675",
+  "phone": "(865) 573-9675",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/475904599",
   "events": [
@@ -880,7 +887,11 @@
     "url": "https://www.humanesocietytennessee.org/events/natural-pet-supply-event/",
     "place": "Natural Pet Supply"
    }
-  ]
+  ],
+  "events_url": "https://humanesocietytennessee.org/events/",
+  "programs_url": "https://www.humanesocietytennessee.org/volunteer/",
+  "contact_url": "https://humanesocietytennessee.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -951,7 +962,11 @@
     "place": "Petco Farragut, 169 Brooklawn St, Farragut"
    }
   ],
-  "phone": "(865) 433-9922"
+  "phone": "(865) 433-9922",
+  "events_url": "https://www.young-williams.org/events/list/",
+  "programs_url": "https://www.young-williams.org/community-involvement/",
+  "contact_url": "https://www.young-williams.org/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -966,7 +981,18 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "events": [
+   {
+    "date": "2026-12-01",
+    "end": "2026-12-11",
+    "title": "Empty the Shelters: all adoptions reduced to $50",
+    "url": "https://lawrencecountytn.gov/government/departments/animal-control-services/",
+    "place": "Lawrenceburg Animal Shelter, 815 Gaither Ave., Lawrenceburg"
+   }
+  ],
+  "phone": "(931) 244-6122",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -983,7 +1009,9 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(615) 444-9775",
-  "events": []
+  "events": [],
+  "events_url": "https://wilsoncountytn.gov/408/Events-Outreach",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1000,7 +1028,9 @@
   "email_main": "shelter.manager@lewisburgtn.gov",
   "source_list": "shelter website",
   "phone": "(931) 359-5948",
-  "events": []
+  "events": [],
+  "events_url": "https://lewisburgtn.gov/events/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1016,7 +1046,9 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.marshallcountytn.gov/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1027,12 +1059,16 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.fhhas.org/",
-  "phone": "",
+  "phone": "(731) 249-9443",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
-  "source_list": "shelter website"
+  "email_main": "fhh.animalshelter1@gmail.com",
+  "source_list": "shelter website",
+  "events": [],
+  "programs_url": "https://www.fhhas.org/volunteer",
+  "contact_url": "https://www.fhhas.org/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
