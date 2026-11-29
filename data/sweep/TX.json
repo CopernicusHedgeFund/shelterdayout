@@ -399,14 +399,18 @@
   "status": "Volunteers only",
   "animals": "Dogs",
   "offers": "Day trip",
-  "url": "https://www.hsnt.org/_files/ugd/b79d05_a48c3e0127f64dca94a03a0f36026044.pdf",
-  "notes": "HSNT's Doggy Day Out handbook covers Keller Regional (330 Rufe Snow Dr): volunteers take a dog out for a few hours or a day; 18+, signed volunteer agreement. Center serves Keller, Colleyville, Southlake and Westlake.",
+  "url": "https://www.hsnt.org/doggy-day-out",
+  "notes": "Registered HSNT volunteers take a shelter dog out for a few hours or a full day (hike, pup cup, park); HSNT supplies leash, seat belt and water bowl. Sign up with the Doggy Day Out volunteer form after reading the handbook.",
   "checked": "November 2026",
   "email_program": "keller@hsnt.org",
   "email_main": "keller@hsnt.org",
-  "phone": "(817) 332-4768",
+  "phone": "(817) 743-4711",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/2244906298"
+  "osm": "node/2244906298",
+  "events": [],
+  "programs_url": "https://www.hsnt.org/doggy-day-out",
+  "contact_url": "https://www.hsnt.org/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -661,9 +665,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "+1 956-544-7351",
+  "phone": "(956) 546-4357",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/12863542234"
+  "osm": "node/12863542234",
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -734,7 +740,7 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "+1-409-838-3304",
+  "phone": "(409) 838-3304",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/13910651101",
   "events": [
@@ -744,7 +750,10 @@
     "title": "Home for the Holidays Adoption Event",
     "url": "https://www.beaumonttexas.gov/167/Animal-Care"
    }
-  ]
+  ],
+  "events_url": "https://www.beaumonttexas.gov/167/Animal-Care",
+  "programs_url": "https://www.beaumonttexas.gov/420/Animal-Lovers-5-Ways-to-Get-Involved-wit",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -755,13 +764,18 @@
   "animals": "Cats",
   "offers": "Cat lounge visits (book online)",
   "url": "https://www.cathavenlounge.com/",
-  "notes": "Cat lounge at 23015 Colonial Pkwy Ste B205, Katy, with adoptable cats from Cuddle Buddies Rescue and Jen's Neonatal Kitten Nursery; 1-hour visits ($20 ages 13+, $10 ages 3-13) per Community Impact (Jun 2024). Own site not fetched - verify.",
+  "notes": "Cat lounge at 23015 Colonial Pkwy Ste B205, Katy, with adoptable cats from local rescues (adoptions through the rescue). Visits are about an hour; booking online recommended, walk-ins wait if at capacity. Open Tue-Sun.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "lounge.cathaven@gmail.com",
   "phone": "(346) 550-6661",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "node/14024653827"
+  "osm": "node/14024653827",
+  "events": [],
+  "events_url": "https://www.cathavenlounge.com/events",
+  "programs_url": "https://www.cathavenlounge.com/faqs",
+  "contact_url": "https://www.cathavenlounge.com/contact",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -850,14 +864,19 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://dognkittycity.org/",
+  "url": "https://hsdallascounty.org/",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@hsdallascounty.org",
   "phone": "(214) 350-7387",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/421606075"
+  "osm": "way/421606075",
+  "events": [],
+  "programs_url": "https://hsdallascounty.org/get-involved/",
+  "contact_url": "https://hsdallascounty.org/contact/",
+  "events_url": "https://hsdallascounty.org/blog/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -867,14 +886,19 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.farmersbranchtx.gov/520/Animal-Adoption-Center",
+  "url": "https://www.farmersbranchtx.gov/animal-adoption-center",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "animalservices@farmersbranchtx.gov",
-  "phone": "+1 972-919-8770",
+  "phone": "(972) 919-8770",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/429032055"
+  "osm": "way/429032055",
+  "events": [],
+  "events_url": "https://farmersbranchtx.gov/1024/Animal-Related-Events",
+  "programs_url": "https://www.farmersbranchtx.gov/541/Fostering-Program",
+  "contact_url": "https://www.farmersbranchtx.gov/animal-adoption-center",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -919,34 +943,34 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "foster@arlingtontx.gov",
-  "phone": "",
+  "phone": "(817) 459-6777",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/448235472",
   "events": [
+   {
+    "date": "2026-11-29",
+    "end": "2026-12-23",
+    "title": "$25 holiday adoption gift vouchers on sale",
+    "url": "https://www.arlingtontx.gov/News-Articles/2026/November/Home-for-the-Howlidays-Includes-Pet-Adoption-Vouchers-Santa-More",
+    "place": "Arlington Animal Services, 1000 SE Green Oaks Pkwy, Arlington"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Home for the Howlidays: Santa photos and adoption vouchers (11am-2pm)",
+    "url": "https://www.arlingtontx.gov/News-Articles/2026/November/Home-for-the-Howlidays-Includes-Pet-Adoption-Vouchers-Santa-More",
+    "place": "Arlington Animal Services, 1000 SE Green Oaks Pkwy, Arlington"
+   },
    {
     "date": "2026-12-19",
     "title": "Mobile Adoption Event at Petco (10am-2pm)",
     "url": "https://www.arlingtontx.gov/Community-Calendar/Animal-Services-Events/Mobile-Adoption-Events/Mobile-Adoption-Event-Petco",
     "place": "Petco, 4001 W Green Oaks Blvd Ste 159, Arlington"
    }
-  ]
- },
- {
-  "state": "TX",
-  "city": "DeSoto",
-  "org": "Gabby's Sanctuary Ark",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.gabbysark.org/",
-  "notes": "",
-  "checked": "November 2026",
-  "email_program": "",
-  "email_main": "",
-  "phone": "(972) 765-2575",
-  "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/452754302"
+  ],
+  "events_url": "https://www.arlingtontx.gov/City-Services/Animals-Pets/Animal-Services/Animal-Services-Calendar",
+  "programs_url": "https://www.arlingtontx.gov/City-Services/Animals-Pets/Animal-Services/Volunteer-with-Animal-Services",
+  "contact_url": "https://www.arlingtontx.gov/Government/Contact-Us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1074,7 +1098,10 @@
   "email_main": "",
   "phone": "(214) 509-4200",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/545518793"
+  "osm": "way/545518793",
+  "events": [],
+  "programs_url": "https://www.allenpolice.org/services/animal_services/volunteer.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1243,14 +1270,19 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "http://www.freemanfritts.com",
+  "url": "https://www.freemanfritts.com/",
   "notes": "Run by the Animal Welfare Society of Kerr County; no-kill shelter on 5 acres at 515 Spur 100, Kerrville, TX 78028. Own site not fetched; no day-out program found.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "",
+  "phone": "(830) 955-9041",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/704422253"
+  "osm": "way/704422253",
+  "events": [],
+  "events_url": "https://www.freemanfritts.com/news/",
+  "programs_url": "https://www.freemanfritts.com/get-involved/",
+  "contact_url": "https://www.freemanfritts.com/contact/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1265,9 +1297,12 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "+1-817-774-9450",
+  "phone": "(817) 774-9450",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/711174953"
+  "osm": "way/711174953",
+  "events": [],
+  "contact_url": "https://www.cityofjoshuatx.us/m/directory",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
