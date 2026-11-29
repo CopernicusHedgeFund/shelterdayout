@@ -253,5 +253,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "note": "Runs in window: R10-01 TX A-K (13:10-14:11Z, 61 min, parts 1-16 committed; 30 A-K entries still without checked_on, ran out of time, not a failure) and R10-02 TX L-Z (13:50-13:52Z, 2 min 12 s, 1 commit). R10-02 is under 5 min but not a failure: only 4 L-Z entries had no checked_on (Mineola, Robstown, Terrell, Sulphur Springs); it checked Mineola and Robstown, and Terrell (CivicPlus /207/ page) and Sulphur Springs (robots.txt) are known unreadable, left unset. Build healthy, no changes on rebuild: ShelterAdoption 4076 shelters, 683 events, 9642 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries (org+city per state, 4076 rows), 0 ended events. Live: build passes, so deploy counts as current (newest main commit 14:17Z, host pulls at :37); no page fetches. Outreach: traffic_live.json (14:00Z) has no outreach block yet; outreach code landed 13:58Z (after that relay pull, before the next :37 host pull) and sends weekdays only, so nothing to judge before Monday. No email."
+ },
+ {
+  "at": "2026-11-29T15:33Z",
+  "runs_checked": 3,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "note": "Runs in window (25 min-3 h): R10-01 TX A-K and R10-02 TX L-Z (already judged ok at 14:3xZ), R10-03 IL (about 14:30-14:53Z, parts 1-8 committed, 100 entries checked; 8 of 177 IL entries still without checked_on). R10-04 MI is still running (parts 1-2 at 15:15Z and 15:24Z; 74 of 189 MI entries without checked_on). 0 failed. Build healthy, no changes on rebuild: ShelterAdoption 4075 shelters, 684 events, 9640 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 duplicate entries (org+city per state, 4075 rows), 0 ended events (by end date, US Eastern today 2026-11-29). Live: build passes, so deploy counts as current; no page fetches. Outreach: traffic_live.json (14:37Z) outreach block present, all 0, by_day empty; today is Sunday and sending is weekdays only, so nothing to judge before Monday. No email."
  }
 ]
