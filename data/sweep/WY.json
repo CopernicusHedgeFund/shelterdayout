@@ -217,7 +217,9 @@
   "email_main": "",
   "phone": "",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1273151342"
+  "osm": "way/1273151342",
+  "checked_on": "2026-11-29",
+  "events": []
  },
  {
   "state": "WY",
@@ -507,7 +509,9 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "checked_on": "2026-11-29",
+  "events": []
  },
  {
   "state": "WY",
@@ -517,14 +521,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.townofpinedale.us/animals-code",
+  "url": "https://www.townofpinedale.us/adoptions",
   "notes": "",
   "checked": "November 2026",
   "phone": "(307) 367-4136",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@townofpinedale.us",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "contact_url": "https://www.townofpinedale.us/animals-code",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "WY",
@@ -541,6 +547,7 @@
   "email_program": "",
   "email_main": "newhope@rtconnect.net",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  }
 ]
