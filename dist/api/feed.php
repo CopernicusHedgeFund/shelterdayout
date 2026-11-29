@@ -43,7 +43,7 @@ if ($item) {
     $link = $item['link'] ?? ($base . '/');
     $sep = strpos($link, '?') === false ? '?' : '&';
     $items[] = ['title' => $text, 'desc' => $text . "\n\n" . ($item['tags'] ?? ''), 'link' => $link . $sep . 'utm_source=social&utm_medium=dlvrit',
-                'img' => $img, 'guid' => ($item['id'] ?? 'post') . '@' . $d->format('Y-m-d'), 'date' => $d->format(DATE_RSS)];
+                'img' => $img, 'guid' => ($item['id'] ?? 'post') . '@' . $d->format('Y-m-d') . '/2', 'date' => $d->format(DATE_RSS)];
 }
 header('Content-Type: application/rss+xml; charset=utf-8'); header('Cache-Control: public, max-age=1800'); header('X-Robots-Tag: noindex');
 $x = fn($v) => htmlspecialchars((string)$v, ENT_XML1 | ENT_QUOTES, 'UTF-8');
