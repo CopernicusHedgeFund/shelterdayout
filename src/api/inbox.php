@@ -12,10 +12,30 @@ require dirname(__DIR__) . '/forms/_inbox.php';
 $op = (string)($_POST['op'] ?? '');
 try {
 if ($op === 'pull') {
-    // hourly automatic outreach (badge emails to shelters, local press pitches); never blocks the relay
-    $outreach = null; try { require_once dirname(__DIR__) . '/forms/_outreach.php'; $outreach = outreach_tick(); } catch (Throwable $e) { $outreach = ['error' => $e->getMessage()]; }
     $open = array_values(array_filter(inbox_load(), fn($x) => ($x['status'] ?? '') === 'open'));
-    echo json_encode(['n' => count($open), 'h' => substr(hash('sha256', json_encode(array_column($open, 'id'))), 0, 16), 'queue' => inbox_encrypt_for_task(json_encode($open, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)), 'pubkey' => inbox_server_pub(), 'outreach_tick' => $outreach, 'traffic' => (function () { try { require_once __DIR__ . '/_traffic.php'; return sdo_traffic_summary(); } catch (Throwable $e) { return null; } })()], JSON_UNESCAPED_SLASHES);
+    // what the mail pipe did in the last 24 hours, as counts only (the workflow log is public: no names, no text)
+    $mail = ['received' => 0, 'replied' => 0, 'queued' => 0, 'auto' => 0, 'own' => 0, 'optout' => 0, 'other' => 0, 'last_queued' => null, 'last_any' => null];
+    $since = gmdate('c', time() - 86400);
+    foreach (array_slice(@file(sdo_private() . '/inbox.log', FILE_IGNORE_NEW_LINES) ?: [], -400) as $ln) {
+        $ts = substr($ln, 0, 25); if ($ts < $since) continue;
+        $mail['last_any'] = $ts;
+        if (strpos($ln, ' queued ') !== false) { $mail['queued']++; $mail['last_queued'] = $ts; }
+        elseif (strpos($ln, ' received ') !== false) $mail['received']++;
+        elseif (strpos($ln, ' replied ') !== false) $mail['replied']++;
+        elseif (strpos($ln, 'auto-reply filed') !== false) $mail['auto']++;
+        elseif (strpos($ln, 'ignored own mail') !== false) $mail['own']++;
+        elseif (strpos($ln, 'opt') !== false) $mail['optout']++;
+        else $mail['other']++;
+    }
+    $mail['pipe_errors'] = 0;
+    foreach (array_slice(@file(sdo_private() . '/inbox_error.log', FILE_IGNORE_NEW_LINES) ?: [], -100) as $ln) if (substr($ln, 0, 25) >= $since) $mail['pipe_errors']++;
+    $mail['pipe_last_run'] = ($t = @filemtime(sdo_private() . '/inbox_queue.json')) ? gmdate('c', $t) : null;
+    echo json_encode(['n' => count($open), 'h' => substr(hash('sha256', json_encode(array_column($open, 'id'))), 0, 16), 'queue' => inbox_encrypt_for_task(json_encode($open, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)), 'pubkey' => inbox_server_pub(), 'mail24h' => $mail, 'traffic' => (function () { try { require_once __DIR__ . '/_traffic.php'; return sdo_traffic_summary(); } catch (Throwable $e) { return null; } })()], JSON_UNESCAPED_SLASHES);
+    // the answer is complete; now do the hourly outreach sending (badge emails, press pitches) after the
+    // response has gone out, so slow mail sends can never time out or blank the relay's reply
+    if (function_exists('fastcgi_finish_request')) { @fastcgi_finish_request(); } else { @ob_end_flush(); @flush(); }
+    @ignore_user_abort(true); @set_time_limit(120);
+    try { require_once dirname(__DIR__) . '/forms/_outreach.php'; outreach_tick(); } catch (Throwable $e) { inbox_log('outreach error: ' . $e->getMessage()); }
 } elseif ($op === 'send') {
     $p = inbox_decrypt_from_task((string)($_POST['r'] ?? ''));
     $items = $p === null ? null : json_decode($p, true);

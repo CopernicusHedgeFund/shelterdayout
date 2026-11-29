@@ -68,6 +68,7 @@ jobs:
               open('queue.enc', 'w').write(d['queue'])
           json.dump({'open': d['n'], 'h': d['h']}, open('status.json', 'w'))
           print('open items:', d['n'])
+          print('mail in last 24h:', d.get('mail24h'))
           if d.get('traffic'):
               import os; os.makedirs('/tmp/tr/data', exist_ok=True)
               json.dump(d['traffic'], open('/tmp/tr/data/traffic_live.json', 'w'))
