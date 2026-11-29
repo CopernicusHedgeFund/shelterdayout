@@ -50,7 +50,7 @@ if ($item) {
         if ($t !== '' && $t[0] === '#' && !in_array(strtolower($t), array_map('strtolower', $tags))) $tags[] = $t;
     }
     $tagLine = implode(' ', array_slice($tags, 0, 9));
-    $items[] = ['title' => $text . "\n\n" . $tagLine, 'desc' => $text . "\n\n" . $tagLine, 'link' => $link . $sep . 'utm_source=social&utm_medium=dlvrit',
+    $items[] = ['title' => $text . "\n\n" . $tagLine, 'desc' => $text . "\n\n" . $tagLine, 'link' => $link . $sep . 'utm_source=social&utm_medium=dlvrit&utm_content=' . $d->format('Ymd') . 'b',
                 'img' => $img, 'guid' => ($item['id'] ?? 'post') . '@' . $d->format('Y-m-d') . '/2', 'date' => $d->format(DATE_RSS)];
 }
 header('Content-Type: application/rss+xml; charset=utf-8'); header('Cache-Control: public, max-age=1800'); header('X-Robots-Tag: noindex');
