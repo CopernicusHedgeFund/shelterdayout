@@ -1179,14 +1179,17 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.ci.greenville.tx.us/392/Animal-Control",
+  "url": "https://www.greenvilletx.gov/408/Pet-Adoption",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "animalcontrol@ci.greenville.tx.us",
-  "phone": "+1-903-457-2990",
+  "phone": "(903) 457-2990",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/649281814"
+  "osm": "way/649281814",
+  "events": [],
+  "contact_url": "https://www.greenvilletx.gov/1461/Animal-Control",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1330,13 +1333,17 @@
   "animals": "Dogs and cats",
   "offers": "Day out, weekend and holiday stays",
   "url": "https://www.burlesontx.com/2684/Borrowed-Buddies-Program",
-  "notes": "Listed on the shelter's own website; contact the shelter to confirm details.",
+  "notes": "Take an adoptable shelter pet for a day out or a weekend stay (Saturday 3:30pm to Tuesday 11am), plus holiday stays. Apply with the Borrowed Buddies application on the city site; rules are in the program SOP.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "+1-817-426-9283",
+  "phone": "(817) 426-9283",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/712921515"
+  "osm": "way/712921515",
+  "events": [],
+  "programs_url": "https://www.burlesontx.com/2684/Borrowed-Buddies-Program",
+  "contact_url": "https://www.burlesontx.com/directory.aspx",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1533,18 +1540,23 @@
   "state": "TX",
   "city": "Corpus Christi",
   "org": "Gulf Coast Humane Society",
-  "program": "Field Trips & Sleepovers",
+  "program": "Tails Around Town",
   "status": "Open to public",
   "animals": "Dogs and cats",
   "offers": "Field trip, sleepover, weekend/week-long foster",
-  "url": "https://www.gchscc.org/foster",
-  "notes": "Short-term foster options: Field Trip takes an animal out for up to 6 hours (parks, pet-friendly stores/restaurants, beach); Sleepover is a 24-hour overnight stay at home; weekend and week-long stays also offered. Sign up as a foster via the foster page. Shelter: 3118 Cabaniss Pkwy, Corpus Christi.",
+  "url": "https://gchscc.org/get-involved/volunteer/tails-around-town/",
+  "notes": "Community members take a dog out for a few hours or overnight: fill out the foster application, visit during open hours, get matched to a dog, then return it with photos and notes. Shelter: 3118 Cabaniss Pkwy, Corpus Christi.",
   "checked": "November 2026",
   "email_program": "volunteer@gchscc.org",
   "email_main": "",
-  "phone": "+1-361-225-0845",
+  "phone": "(361) 225-0845",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/961475080"
+  "osm": "way/961475080",
+  "events": [],
+  "programs_url": "https://gchscc.org/get-involved/volunteer/tails-around-town/",
+  "events_url": "https://gchscc.org/events/",
+  "contact_url": "https://gchscc.org/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1615,7 +1627,10 @@
   "email_main": "animal.control@ac.kerrcountytx.gov",
   "phone": "(830) 257-3100",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1097873556"
+  "osm": "way/1097873556",
+  "events": [],
+  "contact_url": "https://kerrcountytx.gov/kerr-county-all-departments/kerr-county-animal-services",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1638,18 +1653,23 @@
   "state": "TX",
   "city": "Garland",
   "org": "Garland Animal Shelter",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://garlandtx.gov/184/Animal-Services",
-  "notes": "",
+  "program": "Borrow A Buddy",
+  "status": "Volunteers only",
+  "animals": "Dogs",
+  "offers": "Day trip",
+  "url": "http://www.garlandtx.gov/3873/Volunteer-Program",
+  "notes": "Trained volunteers take one shelter dog out for a day trip (walk or pet-friendly spot). Sign up through Friends of Rescue Animals after application, orientation and animal-handling training.",
   "checked": "November 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "animalservices@garlandtx.gov",
   "phone": "(972) 205-3570",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1137755956"
+  "osm": "way/1137755956",
+  "events": [],
+  "programs_url": "http://www.garlandtx.gov/3873/Volunteer-Program",
+  "events_url": "https://www.garlandtx.gov/3884/Special-Events",
+  "contact_url": "https://www.garlandtx.gov/m/directory",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1702,9 +1722,13 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "barkrescuekennels@gmail.com",
-  "phone": "+1-254-675-1954",
+  "phone": "(254) 978-0315",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1263130105"
+  "osm": "way/1263130105",
+  "events": [],
+  "programs_url": "https://www.barkrescue.org/volunteer1.html",
+  "contact_url": "https://www.barkrescue.org/contact.html",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1788,9 +1812,13 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "bcas@co.bastrop.tx.us",
-  "phone": "+1-512-549-5160",
+  "phone": "(512) 549-5160",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1340655815"
+  "osm": "way/1340655815",
+  "events": [],
+  "programs_url": "https://www.bastropcounty.gov/page/as.volunteer",
+  "contact_url": "https://www.bastropcounty.gov/page/as.animal_services",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1805,9 +1833,13 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "",
+  "phone": "(713) 668-0487",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1385818833"
+  "osm": "way/1385818833",
+  "events": [],
+  "programs_url": "https://www.bellairetx.gov/1906/Foster-A-Dog",
+  "contact_url": "https://www.bellairetx.gov/954/Animal-Control",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1822,9 +1854,12 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "",
+  "phone": "(817) 573-4277",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1409354624"
+  "osm": "way/1409354624",
+  "events": [],
+  "programs_url": "https://animal.hoodcounty.texas.gov/volunteer/volunteer.php",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
@@ -1858,9 +1893,14 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "volunteer@countypets.com",
-  "phone": "+1-281-999-3191",
+  "phone": "(281) 999-3191",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1523803552"
+  "osm": "way/1523803552",
+  "events": [],
+  "events_url": "https://www.countypets.com/Event-Calendar",
+  "programs_url": "https://www.countypets.com/Volunteer-or-Foster",
+  "contact_url": "https://www.countypets.com/Contact-Us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TX",
