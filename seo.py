@@ -46,9 +46,10 @@ def build_badge_page(m, path, crumbs, listing_prefix, line1, line2, accent, h1, 
     site = m.SITE
     js = """<script>(function(){var q=new URLSearchParams(location.search).get('listing')||'';q=/^[a-z0-9-]{2,120}$/.test(q)?q:'';
 var u='SITE'+(q?'PREFIX'+q+'/':'/');var code='<a href="'+u+'"><img src="SITE/assets/badge.svg" alt="ALT" width="240" height="64"></a>';
-var t=document.getElementById('bcode');t.value=code;document.getElementById('blink').href=u;
+var t=document.getElementById('bcode');t.value=code;document.getElementById('blink').href=u;var ul=document.getElementById('ulink');if(ul)ul.textContent=u;
 document.getElementById('bcopy').addEventListener('click',function(){t.select();try{navigator.clipboard.writeText(t.value)}catch(e){document.execCommand('copy')}this.textContent='Copied';});
 if(!q)document.getElementById('bnote').style.display='';})();</script>""".replace("SITE", site).replace("PREFIX", listing_prefix).replace("ALT", f"{line1} {line2}")
+    png = "https://shelterdayout.com/assets/email/" + ("badge_adopt.png" if "Adoption" in line2 else "badge.png")
     body = f"""<div class="crumbs">{crumbs}</div>
 <h1>{m.esc(h1)}</h1>
 <p class="lede">{intro}</p>
@@ -58,9 +59,25 @@ if(!q)document.getElementById('bnote').style.display='';})();</script>""".replac
 <p id="bnote" class="animal" style="display:none">Tip: open this page from your listing (the badge link at the bottom) and the code will link to your own listing instead of our home page.</p>
 <textarea id="bcode" rows="4" style="width:100%;font-family:monospace;font-size:14px" readonly></textarea>
 <p><button id="bcopy" class="btn" type="button">Copy code</button></p>
+<h2>How to add it to your website (about 2 minutes)</h2>
+<ol>
+<li><b>Click "Copy code"</b> above.</li>
+<li><b>Open your website editor</b> and go to the page where you want the badge (your adoption page, volunteer page or footer are great spots).</li>
+<li><b>Add an HTML or embed block and paste the code:</b>
+<ul>
+<li><b>WordPress:</b> add a "Custom HTML" block (or a "Custom HTML" widget for the footer), paste, then Update.</li>
+<li><b>Wix:</b> Add &rarr; Embed Code &rarr; Embed HTML, paste, then Publish.</li>
+<li><b>Squarespace:</b> add a "Code" block, paste, then Save.</li>
+<li><b>GoDaddy Website Builder:</b> Add Section &rarr; HTML, paste, then Publish.</li>
+<li><b>Weebly / Square Online:</b> drag in an "Embed Code" element, paste, then Publish.</li>
+<li><b>Shelterluv, Petstablished or a city/county site:</b> send this page to whoever manages your website; it's a two-minute job for them.</li>
+</ul></li>
+<li><b>Prefer an image?</b> <a href="BADGEPNG" download>Download the badge image</a>, add it like any picture, and link it to your listing: <span id="ulink" style="word-break:break-all"></span></li>
+</ol>
+<p>Stuck? Just reply to our email or write to <a href="mailto:CONTACT">CONTACT</a> and tell us which website platform you use. We'll walk you through it.</p>
 <h2>Questions</h2>
 <p>The badge is free and optional, and there's nothing to sign up for. Need a different size, or want to update your listing? Email <a href="mailto:{m.CONTACT}">{m.CONTACT}</a>.</p>
-{js}"""
+{js}""".replace("BADGEPNG", png).replace("CONTACT", m.CONTACT)
     m.write(path, m.page(f"Free Website Badge for Shelters | {m.BRAND}", f"A free {m.BRAND} badge for your shelter's website that links to your listing. Copy and paste the code.", body, path))
 
 

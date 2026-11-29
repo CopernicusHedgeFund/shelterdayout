@@ -63,8 +63,8 @@ function outreach_shelter_email(array $s): array {
     $intro = $prog
         ? "Hi $org team,\n\nWe feature your {$s['program']} on ShelterDayOut.com, a free nonprofit directory that helps people find shelter day-out, field trip and sleepover programs near them. Your shelter is also listed on our sister site, ShelterAdoption.com, which helps people find adoptable pets and adoption events."
         : "Hi $org team,\n\nYour shelter is listed on ShelterAdoption.com and ShelterDayOut.com, two free nonprofit directories that help people find adoptable pets, adoption events and shelter day-out programs near them.";
-    $ask = "Our one big ask: would you add our free badge to your website? It takes about a minute (copy, paste, done), links straight to your own listing, and helps more people in {$s['city']} find your animals. Your personal badge code is here:\n"
-         . "  ShelterDayOut badge: $b1\n  ShelterAdoption badge: $b2\n(Use either one, or both.)";
+    $ask = "Our one big ask: would you add our free badge to your shelter's website? It links straight to your own listing and helps more people in {$s['city']} find your animals. Open your badge page, click \"Copy code\", and paste it into your website (WordPress, Wix, Squarespace and most site builders have an HTML or embed block; there are step-by-step instructions on the page). It takes about 2 minutes, or forward the link to whoever runs your website. Your personal badge pages:\n"
+         . "  ShelterDayOut badge: $b1\n  ShelterAdoption badge: $b2\n(Use either one, or both. Stuck? Reply and tell us your website platform and we'll walk you through it.)";
     $fix = "Your listings:\n  $dayout\n  $adopt\n\nIf anything is out of date (phone, email, hours, program details or events), just reply to this email and we'll fix it. "
          . ($prog ? "Want outing requests from people near you emailed straight to you? Reply \"claim\" and we'll set it up." : "If you ever start a day-out or sleepover program, reply and we'll feature it for free.");
     $close = "There's no cost, no sign-up and nothing to sell. Thank you for everything you do for the animals.\n\n" . OUTREACH_SIGNOFF;
@@ -78,12 +78,13 @@ function outreach_shelter_email(array $s): array {
         . $p($intro)
         // the badge is the headline ask
         . '<div style="margin:20px 0;padding:20px;background:#fff8ec;border:2px dashed #ffd166;border-radius:14px;text-align:center">'
-        . '<div style="font-size:20px;font-weight:800;color:#2b2d42;margin-bottom:6px">Our one big ask: add our free badge</div>'
-        . '<div style="font-size:15px;color:#5c6178;line-height:1.5;margin-bottom:14px">About a minute to add. It links straight to your own listing and helps more people in ' . sdo_h($s['city']) . ' find your animals.</div>'
+        . '<div style="font-size:20px;font-weight:800;color:#2b2d42;margin-bottom:6px">Our one big ask: add our free badge to your website</div>'
+        . '<div style="font-size:15px;color:#5c6178;line-height:1.5;margin-bottom:14px">It links straight to your own listing and helps more people in ' . sdo_h($s['city']) . ' find your animals.</div>'
         . '<a href="' . sdo_h($b1) . '"><img src="https://shelterdayout.com/assets/email/badge.png" width="240" height="64" alt="Find us on ShelterDayOut" style="border:0;margin:4px"></a>'
         . '<a href="' . sdo_h($b2) . '"><img src="https://shelterdayout.com/assets/email/badge_adopt.png" width="240" height="64" alt="Adopt from us on ShelterAdoption" style="border:0;margin:4px"></a><br>'
         . $btn('Get your ShelterDayOut badge', $b1, '#ff7a59') . $btn('Get your ShelterAdoption badge', $b2, '#2a9d8f')
-        . '<div style="font-size:13px;color:#8a8fa3;margin-top:8px">Use either one, or both. Copy, paste, done.</div></div>'
+        . '<div style="text-align:left;font-size:14px;color:#2b2d42;line-height:1.55;margin:14px auto 0;max-width:460px"><b>How to add it (about 2 minutes):</b><br>1. Click a button above to open your badge page.<br>2. Click <b>"Copy code"</b>.<br>3. Paste it into your website: WordPress, Wix, Squarespace and most site builders have an <b>HTML or embed block</b>. Step-by-step instructions are on the page.<br>Don\'t manage your website? Forward this email to whoever does.</div>'
+        . '<div style="font-size:13px;color:#8a8fa3;margin-top:10px">Use either one, or both. Stuck? Reply with your website platform and we\'ll help.</div></div>'
         . $p($fix) . $p($close) . outreach_footer_html($to)
         . '</td></tr></table></td></tr></table></body></html>';
     return [$subject, $text, $html];

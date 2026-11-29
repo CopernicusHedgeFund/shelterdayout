@@ -34,11 +34,27 @@
 <p id="bnote" class="animal" style="display:none">Tip: open this page from your listing (the badge link at the bottom) and the code will link to your own listing instead of our home page.</p>
 <textarea id="bcode" rows="4" style="width:100%;font-family:monospace;font-size:14px" readonly></textarea>
 <p><button id="bcopy" class="btn" type="button">Copy code</button></p>
+<h2>How to add it to your website (about 2 minutes)</h2>
+<ol>
+<li><b>Click "Copy code"</b> above.</li>
+<li><b>Open your website editor</b> and go to the page where you want the badge (your adoption page, volunteer page or footer are great spots).</li>
+<li><b>Add an HTML or embed block and paste the code:</b>
+<ul>
+<li><b>WordPress:</b> add a "Custom HTML" block (or a "Custom HTML" widget for the footer), paste, then Update.</li>
+<li><b>Wix:</b> Add &rarr; Embed Code &rarr; Embed HTML, paste, then Publish.</li>
+<li><b>Squarespace:</b> add a "Code" block, paste, then Save.</li>
+<li><b>GoDaddy Website Builder:</b> Add Section &rarr; HTML, paste, then Publish.</li>
+<li><b>Weebly / Square Online:</b> drag in an "Embed Code" element, paste, then Publish.</li>
+<li><b>Shelterluv, Petstablished or a city/county site:</b> send this page to whoever manages your website; it's a two-minute job for them.</li>
+</ul></li>
+<li><b>Prefer an image?</b> <a href="https://shelterdayout.com/assets/email/badge.png" download>Download the badge image</a>, add it like any picture, and link it to your listing: <span id="ulink" style="word-break:break-all"></span></li>
+</ol>
+<p>Stuck? Just reply to our email or write to <a href="mailto:hello@shelterdayout.com">hello@shelterdayout.com</a> and tell us which website platform you use. We'll walk you through it.</p>
 <h2>Questions</h2>
 <p>The badge is free and optional, and there's nothing to sign up for. Need a different size, or want to update your listing? Email <a href="mailto:hello@shelterdayout.com">hello@shelterdayout.com</a>.</p>
 <script>(function(){var q=new URLSearchParams(location.search).get('listing')||'';q=/^[a-z0-9-]{2,120}$/.test(q)?q:'';
 var u='https://shelterdayout.com'+(q?'/listings/'+q+'/':'/');var code='<a href="'+u+'"><img src="https://shelterdayout.com/assets/badge.svg" alt="Find us on ShelterDayOut" width="240" height="64"></a>';
-var t=document.getElementById('bcode');t.value=code;document.getElementById('blink').href=u;
+var t=document.getElementById('bcode');t.value=code;document.getElementById('blink').href=u;var ul=document.getElementById('ulink');if(ul)ul.textContent=u;
 document.getElementById('bcopy').addEventListener('click',function(){t.select();try{navigator.clipboard.writeText(t.value)}catch(e){document.execCommand('copy')}this.textContent='Copied';});
 if(!q)document.getElementById('bnote').style.display='';})();</script>
 <div class="paw-divider" style="color:#e2c9a4"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><ellipse cx="12" cy="16" rx="5.5" ry="4.5"/><circle cx="5.5" cy="10" r="2.4"/><circle cx="9.5" cy="6" r="2.4"/><circle cx="14.5" cy="6" r="2.4"/><circle cx="18.5" cy="10" r="2.4"/></g></svg><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><ellipse cx="12" cy="16" rx="5.5" ry="4.5"/><circle cx="5.5" cy="10" r="2.4"/><circle cx="9.5" cy="6" r="2.4"/><circle cx="14.5" cy="6" r="2.4"/><circle cx="18.5" cy="10" r="2.4"/></g></svg><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><ellipse cx="12" cy="16" rx="5.5" ry="4.5"/><circle cx="5.5" cy="10" r="2.4"/><circle cx="9.5" cy="6" r="2.4"/><circle cx="14.5" cy="6" r="2.4"/><circle cx="18.5" cy="10" r="2.4"/></g></svg><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><ellipse cx="12" cy="16" rx="5.5" ry="4.5"/><circle cx="5.5" cy="10" r="2.4"/><circle cx="9.5" cy="6" r="2.4"/><circle cx="14.5" cy="6" r="2.4"/><circle cx="18.5" cy="10" r="2.4"/></g></svg><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><ellipse cx="12" cy="16" rx="5.5" ry="4.5"/><circle cx="5.5" cy="10" r="2.4"/><circle cx="9.5" cy="6" r="2.4"/><circle cx="14.5" cy="6" r="2.4"/><circle cx="18.5" cy="10" r="2.4"/></g></svg></div>
