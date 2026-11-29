@@ -1621,7 +1621,8 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(615) 597-3647",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1654,7 +1655,8 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(931) 761-3647",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1671,7 +1673,8 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(615) 384-9289",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1688,7 +1691,9 @@
   "email_main": "Easysdogshelter@gmail.com",
   "source_list": "shelter website",
   "phone": "(423) 760-7922",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.easys-dog-shelter.com/volunteer",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1705,24 +1710,30 @@
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://gibsontn.org/calendar",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
   "city": "Tullahoma",
   "org": "Tullahoma Animal Shelter",
   "program": "Single Day Fosters and Weekend Sleepovers",
-  "status": "Needs check",
+  "status": "Open to public",
   "animals": "Dogs and cats",
   "offers": "Day foster, weekend sleepover",
   "url": "https://www.tullahomaanimalshelter.org/ways-to-help",
-  "notes": "After applying and being approved as a foster, people can take a shelter animal out for a single day during shelter business hours or home for a weekend sleepover.",
+  "notes": "The public applies through the foster application for single-day fosters during business hours or weekend sleepovers; staff approve each foster before pickup.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(931) 454-9580",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.tullahomaanimalshelter.org/ways-to-help",
+  "events_url": "https://www.tullahomaanimalshelter.org/events",
+  "contact_url": "https://www.tullahomaanimalshelter.org/contact-us",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1737,10 +1748,11 @@
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "",
+  "phone": "(731) 885-1341",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/1314391793",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1757,7 +1769,10 @@
   "email_program": "",
   "email_main": "animals@hchswaverly.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://hchswaverly.com/events/",
+  "contact_url": "https://hchswaverly.com/contact-us/",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "TN",
@@ -1780,7 +1795,16 @@
     "title": "Paws & Pages Pajama Party (time with adoptable cats and kittens)",
     "url": "https://www.animalharbor.org/",
     "place": "Animal Harbor, 56 Nor-Nan Road, Winchester, TN"
+   },
+   {
+    "date": "2026-12-04",
+    "title": "Pack Walk with shelter dogs at Abbos Alley (10 am, RSVP)",
+    "url": "https://www.animalharbor.org/",
+    "place": "Abbos Alley, Sewanee"
    }
-  ]
+  ],
+  "programs_url": "https://www.animalharbor.org/volunteer",
+  "events_url": "https://www.animalharbor.org/",
+  "checked_on": "2026-11-29"
  }
 ]
