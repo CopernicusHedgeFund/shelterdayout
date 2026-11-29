@@ -3481,13 +3481,14 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://cityofriverrouge.com/animal-control/",
-  "notes": "City animal shelter at 100 West Pleasant, River Rouge, which handles adoptions; shelter house hours Mon-Sat 10am-1pm, Sun 9am-noon.",
+  "notes": "100 W Pleasant, River Rouge. Shelter house Mon-Sat 10am-1pm, Sun 9am-noon; call ahead.",
   "checked": "November 2026",
   "phone": "(313) 671-6979",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -3518,13 +3519,16 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://animalwelfaresociety.net/",
-  "notes": "Non-profit licensed shelter at 27796 John R Rd, Madison Heights; schedule a visit to meet a pet and apply. Adopts to Michigan residents only.",
+  "notes": "Non-profit licensed shelter at 27796 John R Rd, Madison Heights; open Mon-Fri 11-5 (Wed to 6:30), Sat 12-3. Adopts to Michigan residents only.",
   "checked": "November 2026",
   "phone": "(248) 548-1150",
   "email_program": "",
   "email_main": "animalwelfaresociety@yahoo.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.animalwelfaresociety.net/about-5",
+  "contact_url": "https://www.animalwelfaresociety.net/contact-1",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -3535,13 +3539,16 @@
   "animals": "Cats",
   "offers": "",
   "url": "https://www.tailsgi.org/",
-  "notes": "Cat shelter at 8117 Macomb St, Grosse Ile; visit to meet cats and apply (Mon-Thu and Sat 1-3pm, Thu 6-8pm). Adoption fee $75.",
+  "notes": "Cat rescue at 8117 Macomb St, Grosse Ile; adoption hours Mon-Thu and Sat 1-3 pm, Thu 6-8 pm.",
   "checked": "November 2026",
   "phone": "(734) 672-6366",
   "email_program": "",
   "email_main": "tails.grosseile@yahoo.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.tailsgi.org/volunteer",
+  "contact_url": "https://www.tailsgi.org/blank-2",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -3552,13 +3559,16 @@
   "animals": "Dogs",
   "offers": "",
   "url": "https://rebeldogsdetroit.com/adopt",
-  "notes": "No-kill dog shelter in Detroit; adoption by application, interview and a meet with the dog.",
+  "notes": "No-kill dog rescue with a shelter at 9188 Burnette St, Detroit (volunteer days usually Sundays); adoption by application, interview and a meet with the dog.",
   "checked": "November 2026",
   "phone": "(313) 338-4398",
   "email_program": "",
   "email_main": "info@rebeldogsdetroit.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://rebeldogsdetroit.com/events",
+  "programs_url": "https://rebeldogsdetroit.com/volunteer",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -3569,13 +3579,16 @@
   "animals": "Cats",
   "offers": "Cat lounge visits",
   "url": "https://www.blackcatbeanery.com/the-cats",
-  "notes": "Coffee shop and cat lounge at 1192 S. Lapeer Rd, Lake Orion (Orion Marketplace); resident cats from rescue partners are adoptable through staff by application.",
+  "notes": "Coffee shop and cat lounge at 1192 S. Lapeer Rd, Lake Orion (Orion Marketplace). Book a paid Cat Room slot online (includes a drink and snack); walk-ins if space. Cats belong to Black Cat Society (nonprofit) and are adoptable by application.",
   "checked": "November 2026",
   "phone": "(248) 453-6369",
   "email_program": "",
   "email_main": "info@blackcatbeanery.com",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.blackcatbeanery.com/book-online",
+  "contact_url": "https://www.blackcatbeanery.com/faq",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -3586,13 +3599,16 @@
   "animals": "Cats",
   "offers": "",
   "url": "https://www.nbarmichigan.org/about.html",
-  "notes": "Adoption center at 2502 Rochester Rd, Royal Oak, with free-roam cat rooms; open Wed-Thu 4-6pm and Sat-Sun 12-2pm.",
+  "notes": "Cat rescue at 2502 Rochester Rd, Royal Oak; walk-in adoption hours Wed-Thu 4-6 pm, Sat-Sun noon-2 pm.",
   "checked": "November 2026",
   "phone": "(248) 543-4070",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "events_url": "https://www.nbarmichigan.org/events.html",
+  "programs_url": "https://www.nbarmichigan.org/volunteer.html",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -3603,9 +3619,9 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.friendsofmichigan.org/",
-  "notes": "Barn shelter at 51299 Arkona Rd, Belleville; Saturday adoption meet & greet 11am-3pm, weekdays by appointment.",
+  "notes": "Shelter at 51299 Arkona Rd, Belleville; open visitation Saturdays 11am-3pm, weekdays by appointment.",
   "checked": "November 2026",
-  "phone": "(734) 328-9517",
+  "phone": "(734) 461-9458",
   "email_program": "",
   "email_main": "info@friendsofmichigan.org",
   "source_list": "shelter website",
@@ -3615,8 +3631,18 @@
     "title": "Petco adoption event, 11:15am-2pm",
     "url": "https://www.friendsofmichigan.org/events2/petco-adoption-event-4",
     "place": "Petco Arborland, Ann Arbor"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Petco Adoption Event, 11:15am-2pm",
+    "url": "https://www.friendsofmichigan.org/events2/petco-adoption-event-4",
+    "place": "Petco Arborland, Ann Arbor"
    }
-  ]
+  ],
+  "events_url": "https://www.friendsofmichigan.org/events2",
+  "programs_url": "https://www.friendsofmichigan.org/howtohelp",
+  "contact_url": "https://www.friendsofmichigan.org/aboutus",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "MI",
@@ -3627,12 +3653,15 @@
   "animals": "Dogs",
   "offers": "",
   "url": "https://makeadifferencerescue.com/about/",
-  "notes": "State-licensed no-kill dog shelter in Detroit (since 2019); adoption by in-person application, interview and home visit.",
+  "notes": "No-kill dog rescue; shelter address is not public. Meet dogs at the weekly Saturday adoption event (12:30-3:30 pm) at Premier Pet Supply, Beverly Hills.",
   "checked": "November 2026",
   "phone": "",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": []
+  "events": [],
+  "programs_url": "https://makeadifferencerescue.com/how-to-help/",
+  "contact_url": "https://makeadifferencerescue.com/contact-us/",
+  "checked_on": "2026-11-29"
  }
 ]
