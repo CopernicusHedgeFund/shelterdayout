@@ -230,18 +230,23 @@
   "state": "AZ",
   "city": "Tempe",
   "org": "Lost Our Home Pet Rescue",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "",
-  "notes": "",
+  "program": "Borrow A Buddy",
+  "status": "Needs check",
+  "animals": "Dogs",
+  "offers": "Day trip",
+  "url": "https://www.lostourhome.org/",
+  "notes": "The foster section has a Borrow A Buddy page, but its details could not be confirmed; ask the Tempe adoption center (2323 S Hardy Dr, Tue-Sun) how it works.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "phone": "",
+  "phone": "(602) 445-7387",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/224009457"
+  "osm": "way/224009457",
+  "events_url": "https://www.lostourhome.org/news-events/events",
+  "programs_url": "https://www.lostourhome.org/foster/borrow-a-buddy",
+  "contact_url": "https://www.lostourhome.org/contact",
+  "checked_on": "2026-11-29",
+  "events": []
  },
  {
   "state": "AZ",
@@ -258,7 +263,9 @@
   "email_main": "",
   "phone": "(520) 456-1337",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/259742834"
+  "osm": "way/259742834",
+  "checked_on": "2026-11-29",
+  "events": []
  },
  {
   "state": "AZ",
@@ -275,7 +282,12 @@
   "email_main": "info@azfriends.org",
   "phone": "(480) 497-8296",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/767991950"
+  "osm": "way/767991950",
+  "events_url": "https://azfriends.org/calendar-of-events/",
+  "programs_url": "https://azfriends.org/volunteer/",
+  "contact_url": "https://azfriends.org/contact-us/",
+  "checked_on": "2026-11-29",
+  "events": []
  },
  {
   "state": "AZ",
@@ -309,7 +321,10 @@
   "email_main": "animal.shelter@sierravistaaz.gov",
   "phone": "(520) 458-4151",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/896244103"
+  "osm": "way/896244103",
+  "programs_url": "https://www.sierravistaaz.gov/our-city/departments/animal-care-and-control/how-to-help",
+  "checked_on": "2026-11-29",
+  "events": []
  },
  {
   "state": "AZ",
@@ -326,7 +341,9 @@
   "email_main": "",
   "phone": "(928) 428-7842",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/904500081"
+  "osm": "way/904500081",
+  "checked_on": "2026-11-29",
+  "events": []
  },
  {
   "state": "AZ",
@@ -343,7 +360,11 @@
   "email_main": "information@4pawsrescue.org",
   "phone": "(623) 773-2246",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1214221612"
+  "osm": "way/1214221612",
+  "events_url": "https://4pawsrescue.org/events/",
+  "programs_url": "https://4pawsrescue.org/volunteer/",
+  "checked_on": "2026-11-29",
+  "events": []
  },
  {
   "state": "AZ",
@@ -360,7 +381,12 @@
   "email_main": "",
   "phone": "(928) 684-8801",
   "source_list": "OpenStreetMap contributors (ODbL)",
-  "osm": "way/1267824543"
+  "osm": "way/1267824543",
+  "events_url": "https://wickenburghumane.com/events",
+  "programs_url": "https://wickenburghumane.com/volunteer",
+  "contact_url": "https://wickenburghumane.com/contact-us",
+  "checked_on": "2026-11-29",
+  "events": []
  },
  {
   "state": "AZ",
@@ -412,7 +438,10 @@
   "phone": "(928) 753-2727",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/1460131444",
-  "events": []
+  "events": [],
+  "programs_url": "https://www.mohave.gov/departments/animal-shelter/become-a-fostervolunteer/foster-handbook/",
+  "contact_url": "https://forms.mohave.gov/Departments/Contact-Animal-Shelter",
+  "checked_on": "2026-11-29"
  },
  {
   "state": "AZ",
@@ -428,7 +457,11 @@
   "email_program": "volunteer@highcountryhumane.org",
   "email_main": "support@highcountryhumane.org",
   "source_list": "shelter website",
-  "phone": "(928) 526-0742"
+  "phone": "(928) 526-0742",
+  "events_url": "https://highcountryhumane.org/news-events/",
+  "programs_url": "https://highcountryhumane.org/high-country-hikers/",
+  "checked_on": "2026-11-29",
+  "events": []
  },
  {
   "state": "AZ",
