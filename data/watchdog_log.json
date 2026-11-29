@@ -124,5 +124,19 @@
   "entries_done_by_watchdog": 0,
   "site_ok": null,
   "site_note": "Runs in window (22:26Z-01:26Z): R9-15 MA NH VT ME, R9-16 NJ DE DC MD, R9-17 TN MS all succeeded with round 9 commits; R9-18 MO fired ~01:00Z and is still running (MO parts 1-8 committed), under 25 min at check so not judged. R9-14 CT RI fired 22:20Z, just outside the window. None failed. Build healthy: 810 programs + 3279 other shelters, ShelterAdoption 4089 shelters, 720 events, 9644 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events. No rebuild commit needed (latest sweep commit 01:23Z already includes a build). Live: WebSearch (allowed_domains shelteradoption.com) returned only the Saginaw shelter page and /find-a-vet/virginia/; reader loaded the Saginaw page (title matches build) but refused / and /events/ (PROVENANCE_REQUIRED). The /events/ 651 recheck still could not be done; next run should retry. No email (unconfirmed)."
+ },
+ {
+  "at": "2026-11-29T03:05Z",
+  "runs_checked": 4,
+  "failed": [
+   "R9-19 OK AR"
+  ],
+  "causes_fixed": [
+   "R9-19: account usage limit reached (USAGE_LIMIT_REACHED after ~6 min; nothing to fix in files, noted in watchdog.md)",
+   "build.py now pins today to America/New_York; UTC containers had hidden the current US day's 58 events (662 vs 720)"
+  ],
+  "entries_done_by_watchdog": 16,
+  "site_ok": null,
+  "site_note": "Runs in window (23:27Z-02:02Z): R9-16 NJ DE DC MD, R9-17 TN MS, R9-18 MO KS succeeded; R9-19 OK AR failed (usage limit, only OK parts 1-2 / 25 entries). R9-20 WI MN fired 02:20Z, still running (WI parts 1-4 committed), not judged. Watchdog did 16 OK entries (OK parts 3-4): +1 program (Second Chance Norman Doggie Day Out, announced, not yet running), +4 events (Lawton Two Hearts Adoptions), 1 phone filled, 1 phone fixed. Left: 40 OK and 76 AR entries with no checked_on (Moore page redirect-loops; Tulsa Animal Services volunteer page 404). Build healthy: 819 programs + 3269 other shelters, ShelterAdoption 4088 shelters, 724 events, 9650 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, 0 bad JSON, 0 duplicate entries, 0 past events (US Eastern date). Live: same as before, reader refused / and /events/ (PROVENANCE_REQUIRED); only the Saginaw page loaded. /events/ 651 recheck still not possible. No email."
  }
 ]
