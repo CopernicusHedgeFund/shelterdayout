@@ -42,7 +42,15 @@ if ($item) {
     $text = trim(preg_replace('/\s+/', ' ', $item['text'] ?? ''));
     $link = $item['link'] ?? ($base . '/');
     $sep = strpos($link, '?') === false ? '?' : '&';
-    $items[] = ['title' => $text, 'desc' => $text . "\n\n" . ($item['tags'] ?? ''), 'link' => $link . $sep . 'utm_source=social&utm_medium=dlvrit',
+    // hashtags on every post: the brand tag first, then the post's own tags, then a few general rescue tags
+    $brandTags = $site === 'adopt' ? ['#shelteradoption', '#adoptdontshop', '#adoptashelterpet', '#rescuepets', '#shelterpets']
+                                   : ['#shelterdayout', '#dogdayout', '#shelterdogs', '#rescuedogs', '#adoptdontshop'];
+    $tags = [];
+    foreach (array_merge([$brandTags[0]], preg_split('/\s+/', trim($item['tags'] ?? '')), array_slice($brandTags, 1), ['#charitygood']) as $t) {
+        if ($t !== '' && $t[0] === '#' && !in_array(strtolower($t), array_map('strtolower', $tags))) $tags[] = $t;
+    }
+    $tagLine = implode(' ', array_slice($tags, 0, 9));
+    $items[] = ['title' => $text . "\n\n" . $tagLine, 'desc' => $text . "\n\n" . $tagLine, 'link' => $link . $sep . 'utm_source=social&utm_medium=dlvrit',
                 'img' => $img, 'guid' => ($item['id'] ?? 'post') . '@' . $d->format('Y-m-d') . '/2', 'date' => $d->format(DATE_RSS)];
 }
 header('Content-Type: application/rss+xml; charset=utf-8'); header('Cache-Control: public, max-age=1800'); header('X-Robots-Tag: noindex');
