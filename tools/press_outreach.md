@@ -28,7 +28,10 @@ replies come back to the hello@ inbox.
      with the shelter names), which gets dogs out of the kennel and helps them get adopted. Add an upcoming adoption
      event if there is one.
    - Why now (holidays, summer, a new program, an upcoming event) only if true.
-   - Link: the area's ShelterDayOut city page (the "page" from step 1) and, if it fits, https://shelteradoption.com/events/
+   - Links (always both): the area's ShelterDayOut city page (the "page" from step 1), which lists every local day-out
+     program, and https://shelteradoption.com/events/ for upcoming adoption events.
+   - A gentle link ask, in one sentence: "If you do a story, readers can find every local program and how to sign up at
+     <city page>, so a link there would help people act on it." (Never make the link a condition or offer anything for it.)
    - Offer: "Happy to share more local data or point you to the shelters' contacts."
    - Sign-off exactly:
      Philip "Ward" McKinley III
