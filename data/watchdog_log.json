@@ -352,5 +352,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "note": "No sweep runs in window (25 min-3 h before 01:26Z): newest ShelterDayOut sweep R10-10 NM SD ME fired 19:10Z (outside window, already judged ok); only other run in window was the inbox relay kick at 00:36Z (succeeded, not a sweep). 0 failed. Build healthy, no changes on rebuild: ShelterDayOut 849 programs + 3222 other shelters, ShelterAdoption 4071 shelters, 690 events, 9639 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, all data JSON loads. Only data-side commit since last check was listing wording (20:19 EST), no data changes; US Eastern today still 2026-11-29. Live: build passes, so deploy counts as current; no own-page fetches. Outreach: all 0, by_day empty; Sunday, nothing to judge before Monday. No email."
+ },
+ {
+  "at": "2026-11-30T02:28Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "note": "No sweep runs in window (25 min-3 h before 02:26Z): newest ShelterDayOut sweep R10-10 NM SD ME fired 19:10Z (outside window, already judged ok). Other ShelterDayOut runs: inbox relay kick 01:36Z (succeeded, not a sweep); weekly local press pitches fired 02:23Z (under 25 min, still running, not judged). 0 failed. Build healthy, no changes on rebuild: ShelterDayOut 849 programs + 3222 other shelters, ShelterAdoption 4071 shelters, 690 events, 9639 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, all data JSON loads, 0 duplicate listings (1273 rows), 0 past events; US Eastern today 2026-11-29. Live: build passes, so deploy counts as current; no own-page fetches. Outreach: all 0, by_day empty; Sunday, nothing to judge before Monday. No email."
  }
 ]
