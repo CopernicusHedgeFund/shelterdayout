@@ -554,6 +554,8 @@ def build_home(rows, all_rows=None):
 <div><b>{len({r["state"] for r in all_rows if r["state"] != "DC"})}</b><span>states{" + DC" if any(r["state"] == "DC" for r in all_rows) else ""} covered</span></div>
 <div><b>Monthly</b><span>updated {date.today().strftime("%B %Y")}</span></div>
 </div>
+<p id="impact" hidden style="text-align:center;margin:-12px 0 26px;font-weight:700;color:var(--muted)">🐾 <b id="impact-n" style="font-family:Fredoka,sans-serif;font-size:1.35rem;color:var(--accent)"></b> people sent on to shelters so far, and counting</p>
+<script>fetch('/api/impact.php').then(function(r){{return r.json()}}).then(function(d){{if(d&&d.n>0){{document.getElementById('impact-n').textContent=d.n.toLocaleString('en-US');document.getElementById('impact').hidden=false}}}}).catch(function(){{}});</script>
 <section id="find">
 {filters(True, STATES.keys())}
 {table(rows, lazy_src="/assets/home-programs.json")}

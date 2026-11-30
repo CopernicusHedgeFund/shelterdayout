@@ -259,6 +259,8 @@ def build_home(rows):
 <div><b>{n_states}</b><span>states{" + DC" if "DC" in by else ""} covered</span></div>
 <div><b>Monthly</b><span>updated {date.today().strftime("%B %Y")}</span></div>
 </div>
+<p id="impact" hidden style="text-align:center;margin:-12px 0 26px;font-weight:700;color:var(--muted)">🐾 <b id="impact-n" style="font-family:Fredoka,sans-serif;font-size:1.35rem;color:var(--accent)"></b> people sent on to shelters so far, and counting</p>
+<script>fetch('/api/impact.php').then(function(r){{return r.json()}}).then(function(d){{if(d&&d.n>0){{document.getElementById('impact-n').textContent=d.n.toLocaleString('en-US');document.getElementById('impact').hidden=false}}}}).catch(function(){{}});</script>
 <section id="find">
 <h2>Find a shelter</h2>
 {search_form(STATES.keys())}
