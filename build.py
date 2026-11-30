@@ -1307,6 +1307,7 @@ def build_vets(dist=None, page_fn=None, write_fn=None, brand=None, crumbs_fn=Non
 <p class="count" id="vcount"></p>
 <table class="list"><thead><tr><th>Clinic</th><th>Location</th><th>Contact</th></tr></thead><tbody id="vout"></tbody></table>
 <div class="note">Clinic details come from OpenStreetMap, state veterinary licensing records and clinics' own websites, and can be out of date. Call ahead, especially for emergencies. Know a vet we're missing or see a mistake? <a href="{suggest}">Tell us</a>.</div>
+<div class="note">Can't get to a clinic right now? <a href="https://vetster.com/" rel="noopener nofollow" target="_blank">Talk to a vet online at Vetster</a>. Vetster is an independent service and isn't part of {brand}. In an emergency, go to the nearest emergency clinic.</div>
 <h2>Browse vets by state</h2><p class="citylinks">{state_links}</p>
 {VET_JS}"""
     write_fn("/find-a-vet/", page_fn(f"Find a Vet Near You: {total:,} Veterinary Clinics, Emergency & Low-Cost | {brand}",
@@ -1324,7 +1325,8 @@ def build_vets(dist=None, page_fn=None, write_fn=None, brand=None, crumbs_fn=Non
 <h1>Vets in {name}</h1>
 <p class="lede">{len(lst):,} veterinary clinics in {name}, including {ne} listed as 24/7 emergency. <a href="/find-a-vet/?state={stc}">Search by city or ZIP</a>.</p>
 <table class="list"><thead><tr><th>Clinic</th><th>City</th><th>Contact</th></tr></thead><tbody>{rows_html}</tbody></table>
-<div class="note">From OpenStreetMap; details can change. Call ahead.</div>"""
+<div class="note">From OpenStreetMap; details can change. Call ahead.</div>
+<div class="note">Can't get to a clinic right now? <a href="https://vetster.com/" rel="noopener nofollow" target="_blank">Talk to a vet online at Vetster</a>. Vetster is an independent service and isn't part of {brand}. In an emergency, go to the nearest emergency clinic.</div>"""
         write_fn(f"/find-a-vet/{slugify(name)}/", page_fn(f"Vets in {name}: {len(lst):,} Veterinary Clinics & Emergency Vets | {brand}",
             f"Find a vet in {name}: {len(lst):,} clinics in {', '.join(cities)} and more, including 24/7 emergency and low-cost clinics.",
             body, f"/find-a-vet/{slugify(name)}/", crumbs_fn([("Home", "/"), ("Find a vet", "/find-a-vet/"), (name, f"/find-a-vet/{slugify(name)}/")])))

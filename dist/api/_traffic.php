@@ -59,6 +59,14 @@ function sdo_impact_summary(): array {
         $x = json_decode($line, true); if (!$x || empty($x['sent'])) continue;
         $days[$x['sent']]['queued_requests_delivered'] = ($days[$x['sent']]['queued_requests_delivered'] ?? 0) + 1;
     }
+    // Online-vet link clicks (Find a Vet pages), logged apart from shelter click-throughs.
+    foreach (['dayout', 'adopt'] as $site) {
+        foreach (glob("$priv/clicks_onlinevet/$site/*.log") ?: [] as $file) {
+            $d = basename($file, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
+            $n = count(file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: []);
+            if ($n) { $days[$d]['onlinevet_clicks'] = ($days[$d]['onlinevet_clicks'] ?? 0) + $n; $days[$d]["onlinevet_from_$site"] = ($days[$d]["onlinevet_from_$site"] ?? 0) + $n; }
+        }
+    }
     $shelters = [];
     foreach (['dayout' => '#^/listings/([a-z0-9-]+)/#', 'adopt' => '#^/shelters/([a-z0-9-]+)/#'] as $site => $re) {
         foreach (glob("$priv/clicks/$site/*.log") ?: [] as $file) {

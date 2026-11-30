@@ -24,6 +24,13 @@ $br = preg_match('/Edg\//', $ua) ? 'Edge' : (preg_match('/Firefox\//', $ua) ? 'F
 if (!empty($in['o'])) {
     $o = substr(preg_replace('/[\s\t]+/', '', (string)$in['o']), 0, 300);
     $ol = strtolower($o);
+    // Clicks on the online-vet link (Find a Vet pages) are kept apart from shelter click-throughs, so they never count as shelter impact.
+    if (preg_match('#^https?://(www\.)?vetster\.com#', $ol)) {
+        $dir = sdo_private() . "/clicks_onlinevet/$site";
+        if (!is_dir($dir)) @mkdir($dir, 0700, true);
+        file_put_contents("$dir/$day.log", (new DateTime('now', $tz))->format('H:i:s') . "\t$vid\t$path\tonlinevet\tvetster.com\n", FILE_APPEND | LOCK_EX);
+        http_response_code(204); exit;
+    }
     $type = str_starts_with($ol, 'mailto:') ? 'email' : (str_starts_with($ol, 'tel:') ? 'phone'
         : (preg_match('/event|calendar|special/', $ol) ? 'events'
         : (preg_match('/program|volunteer|foster|day-?out|field-?trip|outing|sleepover|adventure|borrow|lounge|cafe/', $ol) ? 'program'
