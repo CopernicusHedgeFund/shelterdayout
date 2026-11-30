@@ -36,7 +36,7 @@ STATUS_LABEL = {
     "Volunteers only": "Volunteers only",
     "Paused": "Paused",
     "Needs check": "Unconfirmed",
-    "No program yet": "No program yet",
+    "No program yet": "Ask for a day out",
 }
 NOPROG = "No program yet"
 STATUS_ORDER = {"Open to public": 0, "Needs check": 1, "Volunteers only": 2, "Paused": 3, "No program yet": 9}
@@ -45,7 +45,7 @@ STATUS_HELP = {
     "Volunteers only": "Open to the shelter's trained volunteers. Many shelters make it easy to become one.",
     "Paused": "The shelter says this program is on hold right now.",
     "Needs check": "We couldn't fully confirm the current details. Contact the shelter before you go.",
-    "No program yet": "This shelter doesn't run a day-out program that we know of. You can still send a request: once a month we tell each shelter how many people want to take their dogs out, and pass along your details.",
+    "No program yet": "Want to take one of this shelter's dogs out for the day? Send a request. Once a month we tell each shelter how many people asked and pass along your details. We haven't confirmed a day-out program here, so call the shelter before you plan a visit.",
 }
 TYPE_LABEL = {"day": "Day trip", "sleep": "Sleepover", "hike": "Hike or walk", "visit": "Visit"}
 
@@ -678,7 +678,7 @@ def nearest_programs_html(r, progs, k=3):
         f'{"under 1 mile" if d < 1 else f"about {d:,.0f} miles"}'
         f'{" &middot; " + esc(p["offers"]) if p.get("offers") else ""}</li>'
         for d, p in near)
-    intro = ("This shelter doesn't list a day-out program yet, but these shelters nearby do:"
+    intro = ("Shelters near here with a day-out program you can sign up for now:"
              if r["status"] == NOPROG else "More shelters nearby that let you take a dog out:")
     return f'<h2>{head}</h2><p class="animal">{intro}</p><ul class="evlist">{items}</ul>'
 
@@ -706,10 +706,10 @@ def build_listings(rows):
         })
         body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/states/{r['state_slug']}/">{r['state_name']}</a> / {esc(name)}</div>
 <h1>{esc(name)}</h1>
-<p class="lede">{esc(r['program'])} &middot; {esc(r['city'])}, {r['state_name']}</p>
+<p class="lede">{"Request a dog day out" if r["status"] == NOPROG else esc(r['program'])} &middot; {esc(r['city'])}, {r['state_name']}</p>
 <p>{badge(r['status'])} <span class="animal">{esc(status_help)}</span></p>
 <dl class="facts">
-<dt>Program</dt><dd>{esc(r['program'])}</dd>
+<dt>Program</dt><dd>{"Day out by request (not confirmed by the shelter)" if r["status"] == NOPROG else esc(r['program'])}</dd>
 {f"<dt>What you can do</dt><dd>{offers}</dd>" if offers else ""}
 <dt>Animals</dt><dd>{esc(r['animals'])}</dd>
 <dt>Location</dt><dd>{esc(r['city'])}, {r['state_name']}</dd>
@@ -727,7 +727,7 @@ def build_listings(rows):
         write(f"/listings/{r['slug']}/", page(
             (f"{name} ({r['city']}, {r['state']}): Request a Dog Day Out | {BRAND}" if r["status"] == NOPROG
              else f"{name} ({r['city']}, {r['state']}): Dog Day Out Program | {BRAND}"),
-            (f"{name} in {r['city']}, {r['state_name']} doesn't list a dog day out program yet. Ask them for one: we pass requests to the shelter every month."
+            (f"Want to take a dog out from {name} in {r['city']}, {r['state_name']}? Send a request and we pass it to the shelter. Phone, location and the nearest day-out programs."
              if r["status"] == NOPROG else
              f"Take a shelter dog out with {name} in {r['city']}, {r['state_name']}: {r['offers']}. Free. Rules, hours and how to sign up."),
             body, f"/listings/{r['slug']}/", f'<script type="application/ld+json">{ld}</script>' + "".join(f'<script type="application/ld+json">{json.dumps(event_ld(r, e))}</script>' for e in upcoming(r)) + crumbs_ld([("Home", "/"), (r["state_name"], f"/states/{r['state_slug']}/"), (name, f"/listings/{r['slug']}/")])))
