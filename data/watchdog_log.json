@@ -370,5 +370,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "note": "No sweep runs in window (25 min-3 h before 03:26Z). ShelterDayOut runs in window, not sweeps: weekly local press pitches 02:23-02:26Z (succeeded, committed 9 pitches), inbox relay kick 02:36Z (succeeded). 0 failed. Build healthy, no changes on rebuild: ShelterDayOut 849 programs + 3222 other shelters, ShelterAdoption 4071 shelters, 690 events, 9639 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, all data JSON loads, 0 duplicate listings (1273 rows), 0 past events (US Eastern today 2026-11-29). Live: build passes and newest main commit ~1 h old, so deploy counts as current; no own-page fetches. Outreach: all 0, by_day empty; still Sunday in Mountain time, nothing to judge before Monday. No email."
+ },
+ {
+  "at": "2026-11-30T04:28Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "note": "No sweep runs in window (25 min-3 h before 04:26Z). Non-sweep ShelterDayOut runs in window: weekly local press pitches 02:23-02:26Z (succeeded, committed 9 pitches), inbox relay kick 03:36-03:38Z (succeeded). 0 failed. Build healthy, no changes on rebuild: ShelterDayOut 849 programs + 3222 other shelters, ShelterAdoption 4071 shelters, 690 events, 9639 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, all data JSON loads, 0 duplicate listings (1273 rows), 0 past events (US Eastern today 2026-11-29). Live: build passes and newest main commit ~1 h old, deploy counts as current; no own-page fetches. Outreach: all 0, by_day empty; still Sunday evening Mountain time, nothing to judge before Monday. No email."
  }
 ]
