@@ -92,7 +92,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 <body>
 <header class="site"><div class="wrap">
 <a class="logo" href="/">{logo_html()}</a>
-<nav class="main"><a href="/#find">Find a shelter</a><a href="/events/">Adoption events</a><a href="/guides/">Guides</a><a href="/find-a-vet/">Find a vet</a><a href="{SDO}/" rel="noopener">Dog day outs</a></nav>
+<nav class="main"><a href="/#find">Find a shelter</a><a href="/events/">Adoption events</a><a href="/guides/">Guides</a><a href="/find-a-vet/">Find a vet</a><a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Pet insurance</a><a href="{SDO}/" rel="noopener">Dog day outs</a></nav>
 </div></header>
 <main><div class="wrap">
 {body}
