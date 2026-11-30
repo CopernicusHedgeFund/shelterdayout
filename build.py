@@ -1301,7 +1301,7 @@ def build_vets(dist=None, page_fn=None, write_fn=None, brand=None, crumbs_fn=Non
     body = f"""<h1>Find a vet near you</h1>
 <p class="lede">Search {total:,} veterinary clinics across the US. Filter for 24/7 emergency vets or low-cost and nonprofit clinics. Updated every 3 months.</p>
 <div class="note">Can't get to a clinic right now? <a href="https://vetster.com/" rel="noopener nofollow" target="_blank">Talk to a vet online at Vetster</a>. Vetster is an independent service and isn't part of {brand}. In an emergency, go to the nearest emergency clinic.</div>
-<div class="note">Thinking about pet insurance? <a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Know your rights before you buy: a free plain-English guide</a>. Pet Insurance Database is a separate website published by AltMountain LLC, whose owner is a founder of the charity behind {brand}. It does not sell insurance.</div>
+<div class="note">Thinking about pet insurance? <a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Know your rights before you buy: a free plain-English guide</a>.</div>
 <form class="search" id="vform"><div class="row">
 <div style="flex:1"><label for="vq">City, ZIP or clinic name</label><input id="vq" type="text" placeholder="e.g. Denver, 80202, Banfield" enterkeyhint="search"></div>
 <div><label for="vst">State</label><select id="vst"><option value="">Choose a state</option>{opts}</select></div>
@@ -1326,7 +1326,7 @@ def build_vets(dist=None, page_fn=None, write_fn=None, brand=None, crumbs_fn=Non
 <h1>Vets in {name}</h1>
 <p class="lede">{len(lst):,} veterinary clinics in {name}, including {ne} listed as 24/7 emergency. <a href="/find-a-vet/?state={stc}">Search by city or ZIP</a>.</p>
 <div class="note">Can't get to a clinic right now? <a href="https://vetster.com/" rel="noopener nofollow" target="_blank">Talk to a vet online at Vetster</a>. Vetster is an independent service and isn't part of {brand}. In an emergency, go to the nearest emergency clinic.</div>
-<div class="note">Thinking about pet insurance? <a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Know your rights before you buy: a free plain-English guide</a>. Pet Insurance Database is a separate website published by AltMountain LLC, whose owner is a founder of the charity behind {brand}. It does not sell insurance.</div>
+<div class="note">Thinking about pet insurance? <a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Know your rights before you buy: a free plain-English guide</a>.</div>
 <table class="list"><thead><tr><th>Clinic</th><th>City</th><th>Contact</th></tr></thead><tbody>{rows_html}</tbody></table>
 <div class="note">From OpenStreetMap; details can change. Call ahead.</div>"""
         write_fn(f"/find-a-vet/{slugify(name)}/", page_fn(f"Vets in {name}: {len(lst):,} Veterinary Clinics & Emergency Vets | {brand}",
