@@ -1,0 +1,5379 @@
+{
+ "bad": {
+  "http://CresentHillAnimalHospital.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/indiana/index.html",
+    "dist_adopt/find-a-vet/indiana/index.html",
+    "vets/IN.json"
+   ]
+  },
+  "http://abvmc.com/abvmc/": {
+   "code": null,
+   "err": "ConnectionResetError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "http://animalclinicoffriendlycenter.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/north-carolina/index.html",
+    "dist_adopt/find-a-vet/north-carolina/index.html",
+    "vets/NC.json"
+   ]
+  },
+  "http://atlantahumane.org/clinic/": {
+   "code": 504,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "http://brooklyn.purepawsvet.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "http://catoctinveterinaryclinic.com/": {
+   "code": 500,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/maryland/index.html",
+    "dist_adopt/find-a-vet/maryland/index.html",
+    "vets/MD.json"
+   ]
+  },
+  "http://chenalvalleyanimalhospital.vetstreet.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/arkansas/index.html",
+    "dist_adopt/find-a-vet/arkansas/index.html",
+    "vets/AR.json"
+   ]
+  },
+  "http://countryridgevet.com": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/michigan/index.html",
+    "dist_adopt/find-a-vet/michigan/index.html",
+    "vets/MI.json"
+   ]
+  },
+  "http://countrysideanimalclinicmo.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/missouri/index.html",
+    "dist_adopt/find-a-vet/missouri/index.html",
+    "vets/MO.json"
+   ]
+  },
+  "http://cropwellsah.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/alabama/index.html",
+    "dist_adopt/find-a-vet/alabama/index.html",
+    "vets/AL.json"
+   ]
+  },
+  "http://dogandcatveterinarian.com/": {
+   "code": 500,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/kentucky/index.html",
+    "dist_adopt/find-a-vet/kentucky/index.html",
+    "vets/KY.json"
+   ]
+  },
+  "http://fishcreekvet.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'fishcreekve",
+   "where": [
+    "dist/find-a-vet/wyoming/index.html",
+    "dist_adopt/find-a-vet/wyoming/index.html",
+    "vets/WY.json"
+   ]
+  },
+  "http://fmtn.org/771/Walk-a-Shelter-Dog": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/farmington-regional-animal-shelter-farmington/index.html",
+    "dist_adopt/shelters/farmington-regional-animal-shelter-farmington/index.html"
+   ]
+  },
+  "http://fountaingreenvet.com/": {
+   "code": null,
+   "err": "URLError: [Errno -5] No address associated with hostname",
+   "where": [
+    "dist/find-a-vet/maryland/index.html",
+    "dist_adopt/find-a-vet/maryland/index.html",
+    "vets/MD.json"
+   ]
+  },
+  "http://greentreeanimalhospital.aahavet.org": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "http://hamptonanimal.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/missouri/index.html",
+    "dist_adopt/find-a-vet/missouri/index.html",
+    "vets/MO.json"
+   ]
+  },
+  "http://indianspringsanimalclinic.com/": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/find-a-vet/alabama/index.html",
+    "dist_adopt/find-a-vet/alabama/index.html",
+    "vets/AL.json"
+   ]
+  },
+  "http://lakeworthveterinary.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "http://landenveterinary.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/ohio/index.html",
+    "dist_adopt/find-a-vet/ohio/index.html",
+    "vets/OH.json"
+   ]
+  },
+  "http://malvernveterinaryhospital.vetstreet.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "http://mobilewebsiteserver.com/site/acowv#2745": {
+   "code": null,
+   "err": "URLError: [Errno -5] No address associated with hostname",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "http://mountainviewanimalhospitalfortcollins.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "http://northparkah.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/nebraska/index.html",
+    "dist_adopt/find-a-vet/nebraska/index.html",
+    "vets/NE.json"
+   ]
+  },
+  "http://northwindvethospital.vetstreet.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/maryland/index.html",
+    "dist_adopt/find-a-vet/maryland/index.html",
+    "vets/MD.json"
+   ]
+  },
+  "http://okemosanimal.com": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/michigan/index.html",
+    "dist_adopt/find-a-vet/michigan/index.html",
+    "vets/MI.json"
+   ]
+  },
+  "http://onelovevet/location_yorkville": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "http://poshpetsrescue.org/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/posh-pets-rescue-city-of-long-beach-animal-shelter-long-beach/index.html",
+    "dist_adopt/shelters/posh-pets-rescue-city-of-long-beach-animal-shelter-long-beach/index.html"
+   ]
+  },
+  "http://raintreevet.aahavet.org": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "http://remrockfarms.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/michigan/index.html",
+    "dist_adopt/find-a-vet/michigan/index.html",
+    "vets/MI.json"
+   ]
+  },
+  "http://stonyhillvet.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/massachusetts/index.html",
+    "dist_adopt/find-a-vet/massachusetts/index.html",
+    "vets/MA.json"
+   ]
+  },
+  "http://theanimalcarecenter.net/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "http://vsrp.net/": {
+   "code": null,
+   "err": "ConnectionResetError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/find-a-vet/north-carolina/index.html",
+    "dist_adopt/find-a-vet/north-carolina/index.html",
+    "vets/NC.json"
+   ]
+  },
+  "http://westhillsanimalclinic.com/": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "http://www.aardmore.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/maryland/index.html",
+    "dist_adopt/find-a-vet/maryland/index.html",
+    "vets/MD.json"
+   ]
+  },
+  "http://www.acvet.com/": {
+   "code": null,
+   "err": "ConnectionResetError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/find-a-vet/north-carolina/index.html",
+    "dist_adopt/find-a-vet/north-carolina/index.html",
+    "vets/NC.json"
+   ]
+  },
+  "http://www.ahah.biz/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/illinois/index.html",
+    "dist_adopt/find-a-vet/illinois/index.html",
+    "vets/IL.json"
+   ]
+  },
+  "http://www.animalcentral.net/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "http://www.animaldermatologync.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/north-carolina/index.html",
+    "dist_adopt/find-a-vet/north-carolina/index.html",
+    "vets/NC.json"
+   ]
+  },
+  "http://www.animalhealthcare.vetsuite.com/Templates/DVM.aspx": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/minnesota/index.html",
+    "dist_adopt/find-a-vet/minnesota/index.html",
+    "vets/MN.json"
+   ]
+  },
+  "http://www.arlingtonheightsveterinaryhospital.vetsuite.com": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/indiana/index.html",
+    "dist_adopt/find-a-vet/indiana/index.html",
+    "vets/IN.json"
+   ]
+  },
+  "http://www.benewahhumanesociety.org/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/benewah-humane-society-hope-s-haven-animal-shelter-st-maries/index.html",
+    "dist_adopt/shelters/benewah-humane-society-hope-s-haven-animal-shelter-st-maries/index.html"
+   ]
+  },
+  "http://www.brightsideanimals.org/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "http://www.broadwayanimal.com/": {
+   "code": null,
+   "err": "ConnectionResetError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "http://www.carovetclinic.vetstreet.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.carovet",
+   "where": [
+    "dist/find-a-vet/michigan/index.html",
+    "dist_adopt/find-a-vet/michigan/index.html",
+    "vets/MI.json"
+   ]
+  },
+  "http://www.catdoctor98.com": {
+   "code": 444,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/wisconsin/index.html",
+    "dist_adopt/find-a-vet/wisconsin/index.html",
+    "vets/WI.json"
+   ]
+  },
+  "http://www.cayugapethospital.vetsuite.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "http://www.clairmontanimalhospital.net/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "http://www.colonialnewtownsquare.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "http://www.companionpetclinics.com/": {
+   "code": null,
+   "err": "URLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "http://www.cranberrycatclinic.net": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "http://www.denhamspringsanimalhospitalinc.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/louisiana/index.html",
+    "dist_adopt/find-a-vet/louisiana/index.html",
+    "vets/LA.json"
+   ]
+  },
+  "http://www.downtownveterinaryclinic.com": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/new-jersey/index.html",
+    "dist_adopt/find-a-vet/new-jersey/index.html",
+    "vets/NJ.json"
+   ]
+  },
+  "http://www.foothillslargeanimal.com/": {
+   "code": null,
+   "err": "URLError: [Errno -5] No address associated with hostname",
+   "where": [
+    "dist/find-a-vet/north-carolina/index.html",
+    "dist_adopt/find-a-vet/north-carolina/index.html",
+    "vets/NC.json"
+   ]
+  },
+  "http://www.foothillsvetclinichome.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "http://www.graceparkanimalhospital.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/north-carolina/index.html",
+    "dist_adopt/find-a-vet/north-carolina/index.html",
+    "vets/NC.json"
+   ]
+  },
+  "http://www.greenbelthumanesociety.org/about-us.html": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/greenbelt-humane-society-iowa-falls/index.html",
+    "dist_adopt/shelters/greenbelt-humane-society-iowa-falls/index.html"
+   ]
+  },
+  "http://www.handelwithcarevet.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'handlewithc",
+   "where": [
+    "dist/find-a-vet/new-hampshire/index.html",
+    "dist_adopt/find-a-vet/new-hampshire/index.html",
+    "vets/NH.json"
+   ]
+  },
+  "http://www.honeapathanimalhospital.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/south-carolina/index.html",
+    "dist_adopt/find-a-vet/south-carolina/index.html",
+    "vets/SC.json"
+   ]
+  },
+  "http://www.humanecamden.org": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/humane-society-of-camden-county-kingsland/index.html",
+    "dist_adopt/shelters/humane-society-of-camden-county-kingsland/index.html"
+   ]
+  },
+  "http://www.kanabvet.com": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/utah/index.html",
+    "dist_adopt/find-a-vet/utah/index.html",
+    "vets/UT.json"
+   ]
+  },
+  "http://www.kodiakveterinarycenter.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/new-hampshire/index.html",
+    "dist_adopt/find-a-vet/new-hampshire/index.html",
+    "vets/NH.json"
+   ]
+  },
+  "http://www.madisonroadvet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/wisconsin/index.html",
+    "dist_adopt/find-a-vet/wisconsin/index.html",
+    "vets/WI.json"
+   ]
+  },
+  "http://www.melissamooredvm.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/connecticut/index.html",
+    "dist_adopt/find-a-vet/connecticut/index.html",
+    "vets/CT.json"
+   ]
+  },
+  "http://www.merrittanimalclinic.net/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/arkansas/index.html",
+    "dist_adopt/find-a-vet/arkansas/index.html",
+    "vets/AR.json"
+   ]
+  },
+  "http://www.nappaneeveterinaryhospital.vetsuite.com/Templates/boxedwhite.aspx": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/indiana/index.html",
+    "dist_adopt/find-a-vet/indiana/index.html",
+    "vets/IN.json"
+   ]
+  },
+  "http://www.oceanapet.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "http://www.oceanshoresvet.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "http://www.overlookvet.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "http://www.panhandlevetclinic.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/oklahoma/index.html",
+    "dist_adopt/find-a-vet/oklahoma/index.html",
+    "vets/OK.json"
+   ]
+  },
+  "http://www.parkwayanimalclinic.org/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/tennessee/index.html",
+    "dist_adopt/find-a-vet/tennessee/index.html",
+    "vets/TN.json"
+   ]
+  },
+  "http://www.patapscovalleyvet.com/": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/find-a-vet/maryland/index.html",
+    "dist_adopt/find-a-vet/maryland/index.html",
+    "vets/MD.json"
+   ]
+  },
+  "http://www.roseanimalhospital.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "http://www.southlandconnects.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/kentucky/index.html",
+    "dist_adopt/find-a-vet/kentucky/index.html",
+    "vets/KY.json"
+   ]
+  },
+  "http://www.tri-countyvethospital.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "http://www.yorkvilleanimalhospital.com": {
+   "code": null,
+   "err": "ConnectionResetError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/find-a-vet/illinois/index.html",
+    "dist_adopt/find-a-vet/illinois/index.html",
+    "vets/IL.json"
+   ]
+  },
+  "http://www.ypcc.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/oklahoma/index.html",
+    "dist_adopt/find-a-vet/oklahoma/index.html",
+    "vets/OK.json"
+   ]
+  },
+  "https://AllCreaturesVC.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://abrivet.com/": {
+   "code": null,
+   "err": "URLError: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/new-jersey/index.html",
+    "dist_adopt/find-a-vet/new-jersey/index.html",
+    "vets/NJ.json"
+   ]
+  },
+  "https://accomack.prod-as.govaccess.org/government/constitutional-officers/sheriff/divisions/animal-control-facility": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/eastern-shore-regional-animal-control-facility-melfa/index.html",
+    "dist_adopt/shelters/eastern-shore-regional-animal-control-facility-melfa/index.html"
+   ]
+  },
+  "https://acctphilly.org/event/andorra-petco-same-day-adoption-event-4/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/acct-philly-philadelphia/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/acct-philly-philadelphia/index.html"
+   ]
+  },
+  "https://acctphilly.org/event/clear-the-crates/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/acct-philly-philadelphia/index.html",
+    "dist_adopt/events/2026-11/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/acct-philly-philadelphia/index.html"
+   ]
+  },
+  "https://acctphilly.org/event/empty-the-shelters-holiday-hope/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/acct-philly-philadelphia/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/acct-philly-philadelphia/index.html"
+   ]
+  },
+  "https://acctphilly.org/event/king-of-prussia-petsmart-same-day-adoption-event-6/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/acct-philly-philadelphia/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/acct-philly-philadelphia/index.html"
+   ]
+  },
+  "https://acctphilly.org/philly-pupventures/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/acct-philly-philadelphia/index.html",
+    "dist_adopt/shelters/acct-philly-philadelphia/index.html"
+   ]
+  },
+  "https://ahmilledgeville.net/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://ahscares.org/ahs-popcorn-park-shelter/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/associated-humane-societies-forked-river-popcorn-park-forked-river/index.html",
+    "dist_adopt/shelters/associated-humane-societies-forked-river-popcorn-park-forked-river/index.html"
+   ]
+  },
+  "https://ahscares.org/newark-wellness/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/new-jersey/index.html",
+    "dist_adopt/find-a-vet/new-jersey/index.html",
+    "vets/NJ.json"
+   ]
+  },
+  "https://ahscares.org/tinton-falls-shelter/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/associated-humane-societies-tinton-falls-tinton-falls/index.html",
+    "dist_adopt/shelters/associated-humane-societies-tinton-falls-tinton-falls/index.html"
+   ]
+  },
+  "https://alexandriaanimals.org/youth/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/listings/vola-lawson-animal-shelter-alexandria/index.html",
+    "dist_adopt/shelters/vola-lawson-animal-shelter-alexandria/index.html"
+   ]
+  },
+  "https://algercounty.gov/the-county-animal-shelter/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/alger-county-animal-shelter-munising/index.html",
+    "dist_adopt/shelters/alger-county-animal-shelter-munising/index.html"
+   ]
+  },
+  "https://allcreaturesvettn.com/manchester": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/tennessee/index.html",
+    "dist_adopt/find-a-vet/tennessee/index.html",
+    "vets/TN.json"
+   ]
+  },
+  "https://altaviewvets.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://amaanimalrescue.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/ama-animal-rescue-brooklyn/index.html",
+    "dist_adopt/shelters/ama-animal-rescue-brooklyn/index.html"
+   ]
+  },
+  "https://amadorequine.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://amandafoundation.org/adoptions": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/the-amanda-foundation-adoption-center-beverly-hills/index.html",
+    "dist_adopt/shelters/the-amanda-foundation-adoption-center-beverly-hills/index.html"
+   ]
+  },
+  "https://americanvethospital.com": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://anahuac.us/departments/animal-care-and-control/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/city-of-anahuac-animal-shelter-anahuac/index.html",
+    "dist_adopt/shelters/city-of-anahuac-animal-shelter-anahuac/index.html"
+   ]
+  },
+  "https://animalarkmn.org/bookbuddy/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/animal-ark-hastings/index.html",
+    "dist_adopt/shelters/animal-ark-hastings/index.html"
+   ]
+  },
+  "https://animalclinicvet.com/": {
+   "code": 523,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/kansas/index.html",
+    "dist_adopt/find-a-vet/kansas/index.html",
+    "vets/KS.json"
+   ]
+  },
+  "https://animalhospitalofflint.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/michigan/index.html",
+    "dist_adopt/find-a-vet/michigan/index.html",
+    "vets/MI.json"
+   ]
+  },
+  "https://animalwelfarefriends.org/event/holiday-on-1st-puppy-meet-greet/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/animal-welfare-friends-monticello/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/animal-welfare-friends-monticello/index.html"
+   ]
+  },
+  "https://animalwelfarefriends.org/foster/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/animal-welfare-friends-monticello/index.html",
+    "dist_adopt/shelters/animal-welfare-friends-monticello/index.html"
+   ]
+  },
+  "https://animalwellnessclinicoftroy.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/michigan/index.html",
+    "dist_adopt/find-a-vet/michigan/index.html",
+    "vets/MI.json"
+   ]
+  },
+  "https://apamo.org/event/big-dog-energy-tuesdays/all/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/animal-protective-association-of-missouri-apa-adoption-center-st-louis/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/animal-protective-association-of-missouri-apa-adoption-center-st-louis/index.html"
+   ]
+  },
+  "https://apamo.org/event/doggie-dates/2026-07-31/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/animal-protective-association-of-missouri-apa-adoption-center-st-louis/index.html",
+    "dist_adopt/shelters/animal-protective-association-of-missouri-apa-adoption-center-st-louis/index.html"
+   ]
+  },
+  "https://apamo.org/event/empty-the-shelters-13/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/animal-protective-association-of-missouri-apa-adoption-center-st-louis/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/animal-protective-association-of-missouri-apa-adoption-center-st-louis/index.html"
+   ]
+  },
+  "https://apamo.org/wellness/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/missouri/index.html",
+    "dist_adopt/find-a-vet/missouri/index.html",
+    "vets/MO.json"
+   ]
+  },
+  "https://aperc.com/": {
+   "code": null,
+   "err": "URLError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://apps.agriculture.ny.gov/MunicipalShelterReports/MunicipalShelter/Reports/6644": {
+   "code": 500,
+   "err": null,
+   "where": [
+    "dist/listings/north-country-animal-control-center-malone/index.html",
+    "dist_adopt/shelters/north-country-animal-control-center-malone/index.html"
+   ]
+  },
+  "https://arbucklevetclinic.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/oklahoma/index.html",
+    "dist_adopt/find-a-vet/oklahoma/index.html",
+    "vets/OK.json"
+   ]
+  },
+  "https://arkanimalcare.org/": {
+   "code": null,
+   "err": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "https://aspenparkvet.com": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "https://assisi.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/assisi-animal-foundation-crystal-lake/index.html",
+    "dist_adopt/shelters/assisi-animal-foundation-crystal-lake/index.html"
+   ]
+  },
+  "https://augusta-redesign.prod.govaccess.org/government/departments-and-offices/animal-control": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/shenandoah-valley-animal-services-center-staunton-augusta-waynesboro-lyndhurst/index.html",
+    "dist_adopt/shelters/shenandoah-valley-animal-services-center-staunton-augusta-waynesboro-lyndhurst/index.html"
+   ]
+  },
+  "https://avonervet.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/connecticut/index.html",
+    "dist_adopt/find-a-vet/connecticut/index.html",
+    "vets/CT.json"
+   ]
+  },
+  "https://awsomanimals.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/animal-welfare-society-of-monroe-awsom-stroudsburg/index.html",
+    "dist_adopt/shelters/animal-welfare-society-of-monroe-awsom-stroudsburg/index.html"
+   ]
+  },
+  "https://bahspets.org/foster/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/belleville-area-humane-society-belleville/index.html",
+    "dist_adopt/shelters/belleville-area-humane-society-belleville/index.html"
+   ]
+  },
+  "https://bakersfieldspca.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/bakersfield-spca-bakersfield/index.html",
+    "dist_adopt/shelters/bakersfield-spca-bakersfield/index.html"
+   ]
+  },
+  "https://bangorhumane.org/?p=248": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/bangor-humane-society-bangor/index.html",
+    "dist_adopt/shelters/bangor-humane-society-bangor/index.html"
+   ]
+  },
+  "https://bchsnu.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/brown-county-humane-society-new-ulm/index.html",
+    "dist_adopt/shelters/brown-county-humane-society-new-ulm/index.html"
+   ]
+  },
+  "https://beacon.vet/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://belchertownveterinaryhospital.com/": {
+   "code": 522,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/massachusetts/index.html",
+    "dist_adopt/find-a-vet/massachusetts/index.html",
+    "vets/MA.json"
+   ]
+  },
+  "https://bluepearlvet.com/florida": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://bluepearlvet.com/georgia/overview/sandysprings/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://bluepearlvet.com/queens-ny/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://blueridgeanimalleague.org/": {
+   "code": null,
+   "err": "URLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/virginia/index.html",
+    "dist_adopt/find-a-vet/virginia/index.html",
+    "vets/VA.json"
+   ]
+  },
+  "https://bmtwest.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://borretanimalhospital.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/utah/index.html",
+    "dist_adopt/find-a-vet/utah/index.html",
+    "vets/UT.json"
+   ]
+  },
+  "https://bradleyvet.vetstreet.com": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/tennessee/index.html",
+    "dist_adopt/find-a-vet/tennessee/index.html",
+    "vets/TN.json"
+   ]
+  },
+  "https://branchcounty.gov/departments/animal-shelter/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/branch-county-animal-shelter-coldwater/index.html",
+    "dist_adopt/shelters/branch-county-animal-shelter-coldwater/index.html"
+   ]
+  },
+  "https://brightsideanimals.org/dog-day-out/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/listings/brightside-animal-center-redmond/index.html",
+    "dist_adopt/shelters/brightside-animal-center-redmond/index.html"
+   ]
+  },
+  "https://brightsideanimals.org/events/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/listings/brightside-animal-center-redmond/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/2027-01/index.html",
+    "dist_adopt/events/2027-02/index.html",
+    "dist_adopt/events/2027-03/index.html"
+   ]
+  },
+  "https://broadwaypethospital.com/": {
+   "code": null,
+   "err": "URLError: [Errno -5] No address associated with hostname",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://brownstownanimal.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://buckroadanimalhospital.com/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://canyonviewvet.com": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/utah/index.html",
+    "dist_adopt/find-a-vet/utah/index.html",
+    "vets/UT.json"
+   ]
+  },
+  "https://capitaldistrict.ethosvet.com/": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://caringhandshs.org/volunteer/adventure-tails/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/listings/caring-hands-humane-society-newton/index.html",
+    "dist_adopt/shelters/caring-hands-humane-society-newton/index.html"
+   ]
+  },
+  "https://carldogs.org/events-2/strey-cellars-puppies-pinot/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/canine-adoption-and-rescue-league-c-a-r-l-santa-paula/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/canine-adoption-and-rescue-league-c-a-r-l-santa-paula/index.html"
+   ]
+  },
+  "https://carlislecounty.ky.gov/Services/Pages/Animal-Shelter.aspx": {
+   "code": null,
+   "err": "URLError: [Errno -5] No address associated with hostname",
+   "where": [
+    "dist/listings/carlisle-county-animal-shelter-bardwell/index.html",
+    "dist_adopt/shelters/carlisle-county-animal-shelter-bardwell/index.html"
+   ]
+  },
+  "https://carrollcovetservices.com/": {
+   "code": 526,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/missouri/index.html",
+    "dist_adopt/find-a-vet/missouri/index.html",
+    "vets/MO.json"
+   ]
+  },
+  "https://catsangels.org/adoptions/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/cats-angels-inc-spca-fernandina-beach/index.html",
+    "dist_adopt/shelters/cats-angels-inc-spca-fernandina-beach/index.html"
+   ]
+  },
+  "https://catsontheweb.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/pat-brody-shelter-for-cats-lunenburg/index.html",
+    "dist_adopt/shelters/pat-brody-shelter-for-cats-lunenburg/index.html"
+   ]
+  },
+  "https://cavavet.com": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/delaware/index.html",
+    "dist_adopt/find-a-vet/delaware/index.html",
+    "vets/DE.json"
+   ]
+  },
+  "https://ccfoa.info/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/listings/carbon-county-friends-of-animals-jim-thorpe/index.html",
+    "dist_adopt/shelters/carbon-county-friends-of-animals-jim-thorpe/index.html"
+   ]
+  },
+  "https://cherokeeanimalhospital.com/contact/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://cheyenneanimalshelter.org/doggydayout": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/cheyenne-animal-shelter-cheyenne/index.html",
+    "dist_adopt/shelters/cheyenne-animal-shelter-cheyenne/index.html"
+   ]
+  },
+  "https://chicagocaninerescue.org/volunteer/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/chicago-canine-rescue-chicago/index.html",
+    "dist_adopt/shelters/chicago-canine-rescue-chicago/index.html"
+   ]
+  },
+  "https://chicagoequine.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/illinois/index.html",
+    "dist_adopt/find-a-vet/illinois/index.html",
+    "vets/IL.json"
+   ]
+  },
+  "https://chqhumane.org/expawditions/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/chautauqua-county-humane-society-jamestown/index.html",
+    "dist_adopt/shelters/chautauqua-county-humane-society-jamestown/index.html"
+   ]
+  },
+  "https://citycatclinic.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/minnesota/index.html",
+    "dist_adopt/find-a-vet/minnesota/index.html",
+    "vets/MN.json"
+   ]
+  },
+  "https://cityofls.net/animal-control/pet-adoptions": {
+   "code": null,
+   "err": "TimeoutError: The read operation timed out",
+   "where": [
+    "dist/listings/lee-s-summit-animal-shelter-lee-s-summit/index.html",
+    "dist_adopt/shelters/lee-s-summit-animal-shelter-lee-s-summit/index.html"
+   ]
+  },
+  "https://cityofneedles.com/departments/animal-shelter-control/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/needles-animal-shelter-city-of-needles-animal-shelter-and-control-needles/index.html",
+    "dist_adopt/shelters/needles-animal-shelter-city-of-needles-animal-shelter-and-control-needles/index.html"
+   ]
+  },
+  "https://cityofpowell.com/resources/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/powell-animal-shelter-city-of-powell-powell/index.html",
+    "dist_adopt/shelters/powell-animal-shelter-city-of-powell-powell/index.html"
+   ]
+  },
+  "https://cityofriverrouge.com/animal-control/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/river-rouge-animal-shelter-river-rouge/index.html",
+    "dist_adopt/shelters/river-rouge-animal-shelter-river-rouge/index.html"
+   ]
+  },
+  "https://cityofseymour.org/?p=8111": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/city-of-seymour-animal-shelter-seymour/index.html",
+    "dist_adopt/shelters/city-of-seymour-animal-shelter-seymour/index.html"
+   ]
+  },
+  "https://cityofstroud.com/dog-pound/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/listings/city-of-stroud-dog-pound-stroud/index.html",
+    "dist_adopt/shelters/city-of-stroud-dog-pound-stroud/index.html"
+   ]
+  },
+  "https://cityoftuscumbia.org/animal-control/": {
+   "code": 511,
+   "err": null,
+   "where": [
+    "dist/listings/colbert-county-animal-shelter-tuscumbia/index.html",
+    "dist_adopt/shelters/colbert-county-animal-shelter-tuscumbia/index.html"
+   ]
+  },
+  "https://cityofvidor.gov/depts/animal-control": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/vidor-animal-control-shelter-vidor/index.html",
+    "dist_adopt/shelters/vidor-animal-control-shelter-vidor/index.html"
+   ]
+  },
+  "https://cleburnecountyanimalshelter.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/cleburne-county-animal-shelter-heflin/index.html",
+    "dist_adopt/shelters/cleburne-county-animal-shelter-heflin/index.html"
+   ]
+  },
+  "https://clinics.petvet.vippetcare.com/petvet-wellness-center-00987cd7b907": {
+   "code": null,
+   "err": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/virginia/index.html",
+    "dist_adopt/find-a-vet/virginia/index.html",
+    "vets/VA.json"
+   ]
+  },
+  "https://clintoncounty.ky.gov/Pages/services.aspx": {
+   "code": null,
+   "err": "URLError: [Errno -5] No address associated with hostname",
+   "where": [
+    "dist/listings/tri-county-animal-shelter-albany/index.html",
+    "dist_adopt/shelters/tri-county-animal-shelter-albany/index.html"
+   ]
+  },
+  "https://cnyspca.org/ruff-day-out/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/central-new-york-spca-cnyspca-syracuse/index.html",
+    "dist_adopt/shelters/central-new-york-spca-cnyspca-syracuse/index.html"
+   ]
+  },
+  "https://codypethospital.com/pet-care/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'codypethosp",
+   "where": [
+    "dist/find-a-vet/massachusetts/index.html",
+    "dist_adopt/find-a-vet/massachusetts/index.html",
+    "vets/MA.json"
+   ]
+  },
+  "https://concordvetcenter.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://crystalfallsvet.com": {
+   "code": null,
+   "err": "URLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://cvets.net/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/south-carolina/index.html",
+    "dist_adopt/find-a-vet/south-carolina/index.html",
+    "vets/SC.json"
+   ]
+  },
+  "https://dekalbcountysheriff.org/press_view.php?id=810": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/dekalb-county-animal-adoption-center-fort-payne/index.html"
+   ]
+  },
+  "https://dirksfund.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/dirk-s-fund-pacific/index.html",
+    "dist_adopt/shelters/dirk-s-fund-pacific/index.html"
+   ]
+  },
+  "https://docpac.net/events/home-for-the-holidays/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/dorothy-h-o-connor-pet-adoption-center-docpac-victoria/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/dorothy-h-o-connor-pet-adoption-center-docpac-victoria/index.html"
+   ]
+  },
+  "https://docpac.net/get-involved/volunteer/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/dorothy-h-o-connor-pet-adoption-center-docpac-victoria/index.html",
+    "dist_adopt/shelters/dorothy-h-o-connor-pet-adoption-center-docpac-victoria/index.html"
+   ]
+  },
+  "https://docsue.org/": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://dorchesterpaws.org/event/adoption-event-at-azalea-petsmart-3/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/dorchester-paws-summerville/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/dorchester-paws-summerville/index.html"
+   ]
+  },
+  "https://dorchesterpaws.org/event/adoption-event-at-dorchester-petsmart-2/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/dorchester-paws-summerville/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/dorchester-paws-summerville/index.html"
+   ]
+  },
+  "https://dorchesterpaws.org/event/campers-and-companions-x-dorchester-paws-adoption-event/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/dorchester-paws-summerville/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/dorchester-paws-summerville/index.html"
+   ]
+  },
+  "https://dorchesterpaws.org/event/third-thursday-adoption-event/2027-02-18/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/dorchester-paws-summerville/index.html",
+    "dist_adopt/events/2027-02/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/dorchester-paws-summerville/index.html"
+   ]
+  },
+  "https://dorchesterpaws.org/our-events/#doggie-date": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/dorchester-paws-summerville/index.html",
+    "dist_adopt/shelters/dorchester-paws-summerville/index.html"
+   ]
+  },
+  "https://drburtvetcare.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/idaho/index.html",
+    "dist_adopt/find-a-vet/idaho/index.html",
+    "vets/ID.json"
+   ]
+  },
+  "https://duboiscountyanimalhospital.com/": {
+   "code": null,
+   "err": "URLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/indiana/index.html",
+    "dist_adopt/find-a-vet/indiana/index.html",
+    "vets/IN.json"
+   ]
+  },
+  "https://dullesanimalemergency.com/": {
+   "code": null,
+   "err": "URLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/virginia/index.html",
+    "dist_adopt/find-a-vet/virginia/index.html",
+    "vets/VA.json"
+   ]
+  },
+  "https://eastlandctyvc.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://eastsidevethosp.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://eastwoodranch.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/eastwood-ranch-foundation-rescue-and-adoption-center-the-ranch-agoura-hills/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/eastwood-ranch-foundation-rescue-and-adoption-center-the-ranch-agoura-hills/index.html"
+   ]
+  },
+  "https://eastwoodranch.org/erf-facility-agoura": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/eastwood-ranch-foundation-rescue-and-adoption-center-the-ranch-agoura-hills/index.html",
+    "dist_adopt/shelters/eastwood-ranch-foundation-rescue-and-adoption-center-the-ranch-agoura-hills/index.html"
+   ]
+  },
+  "https://eastwoodranch.org/holiday-event-quentin-lake/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/eastwood-ranch-foundation-rescue-and-adoption-center-the-ranch-agoura-hills/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/eastwood-ranch-foundation-rescue-and-adoption-center-the-ranch-agoura-hills/index.html"
+   ]
+  },
+  "https://edgewateranimalshelter.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/edgewater-animal-shelter-edgewater/index.html",
+    "dist_adopt/shelters/edgewater-animal-shelter-edgewater/index.html"
+   ]
+  },
+  "https://emmetcountyanimalshelter.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/emmet-county-animal-shelter-estherville/index.html",
+    "dist_adopt/shelters/emmet-county-animal-shelter-estherville/index.html"
+   ]
+  },
+  "https://evergreenholisticvet.com": {
+   "code": 500,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "https://familyfriendvet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://familypetcaresugarland.com/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://felinesandcanines.org/": {
+   "code": null,
+   "err": "URLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+   "where": [
+    "dist/listings/felines-and-canines-chicago/index.html",
+    "dist_adopt/shelters/felines-and-canines-chicago/index.html"
+   ]
+  },
+  "https://ffhumane.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/furry-friends-humane-jupiter/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/furry-friends-humane-jupiter/index.html"
+   ]
+  },
+  "https://ffhumane.org/cafe/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/furry-friends-humane-jupiter/index.html",
+    "dist_adopt/shelters/furry-friends-humane-jupiter/index.html"
+   ]
+  },
+  "https://ffhumane.org/events/pictures-with-santa-paws-2/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/furry-friends-humane-jupiter/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/furry-friends-humane-jupiter/index.html"
+   ]
+  },
+  "https://fl-fortpierce.civicplus.com/1053/fort-pierce-animal-adoption-center": {
+   "code": null,
+   "err": "URLError: [Errno -5] No address associated with hostname",
+   "where": [
+    "dist/listings/fort-pierce-animal-adoption-center-city-of-fort-pierce-fort-pierce/index.html",
+    "dist_adopt/shelters/fort-pierce-animal-adoption-center-city-of-fort-pierce-fort-pierce/index.html"
+   ]
+  },
+  "https://florenceah.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/south-carolina/index.html",
+    "dist_adopt/find-a-vet/south-carolina/index.html",
+    "vets/SC.json"
+   ]
+  },
+  "https://furkids.org/about-us/location-and-hours/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/listings/furkids-cat-adoption-center-east-cobb-marietta/index.html",
+    "dist/listings/furkids-johns-creek-cat-adoption-and-community-resource-center-johns-creek/index.html",
+    "dist/listings/furkids-peachtree-corners-cat-adoption-and-community-resource-center-peachtree-corners/index.html",
+    "dist_adopt/shelters/furkids-cat-adoption-center-east-cobb-marietta/index.html",
+    "dist_adopt/shelters/furkids-johns-creek-cat-adoption-and-community-resource-center-johns-creek/index.html"
+   ]
+  },
+  "https://furkids.org/event/cat-kitten-adoptions-petsmart-buckhead/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/listings/furkids-headquarters-sutherlin-dog-shelter-and-felker-cat-shelter-cumming/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/furkids-headquarters-sutherlin-dog-shelter-and-felker-cat-shelter-cumming/index.html"
+   ]
+  },
+  "https://furkids.org/event/dog-adoptions-petsmart-peachtree-corners/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/listings/furkids-headquarters-sutherlin-dog-shelter-and-felker-cat-shelter-cumming/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/furkids-headquarters-sutherlin-dog-shelter-and-felker-cat-shelter-cumming/index.html"
+   ]
+  },
+  "https://furkids.org/furkids-field-trips-a-doggies-day-out": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/listings/furkids-headquarters-sutherlin-dog-shelter-and-felker-cat-shelter-cumming/index.html",
+    "dist_adopt/shelters/furkids-headquarters-sutherlin-dog-shelter-and-felker-cat-shelter-cumming/index.html"
+   ]
+  },
+  "https://furrypets.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/lincoln-county-humane-society-merrill/index.html",
+    "dist_adopt/shelters/lincoln-county-humane-society-merrill/index.html"
+   ]
+  },
+  "https://gahumane.org/event/holiday-open-house-4/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/greater-androscoggin-humane-society-lewiston/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/greater-androscoggin-humane-society-lewiston/index.html"
+   ]
+  },
+  "https://gahumane.org/event/let-it-snow-holiday-foster-2/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/greater-androscoggin-humane-society-lewiston/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/greater-androscoggin-humane-society-lewiston/index.html"
+   ]
+  },
+  "https://gahumane.org/event/let-it-snow-holiday-foster/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/greater-androscoggin-humane-society-lewiston/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/greater-androscoggin-humane-society-lewiston/index.html"
+   ]
+  },
+  "https://gahumane.org/what-we-do/behavior-and-enrichment/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/greater-androscoggin-humane-society-lewiston/index.html",
+    "dist_adopt/shelters/greater-androscoggin-humane-society-lewiston/index.html"
+   ]
+  },
+  "https://gcva.us/county-services/animal-shelter": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/greene-county-animal-shelter-ruckersville/index.html",
+    "dist_adopt/shelters/greene-county-animal-shelter-ruckersville/index.html"
+   ]
+  },
+  "https://georgetown.org/?p=1083": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'georgetown.",
+   "where": [
+    "dist/listings/city-of-georgetown-animal-shelter-georgetown/index.html",
+    "dist_adopt/shelters/city-of-georgetown-animal-shelter-georgetown/index.html"
+   ]
+  },
+  "https://gladwincounty-mi.gov/departments/animal-shelter-control/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/gladwin-county-animal-control-shelter-gladwin/index.html",
+    "dist_adopt/shelters/gladwin-county-animal-control-shelter-gladwin/index.html"
+   ]
+  },
+  "https://goodlifevetdbq.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/iowa/index.html",
+    "dist_adopt/find-a-vet/iowa/index.html",
+    "vets/IA.json"
+   ]
+  },
+  "https://gracevets.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gracevets.c",
+   "where": [
+    "dist/find-a-vet/tennessee/index.html",
+    "dist_adopt/find-a-vet/tennessee/index.html",
+    "vets/TN.json"
+   ]
+  },
+  "https://grandavevet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/minnesota/index.html",
+    "dist_adopt/find-a-vet/minnesota/index.html",
+    "vets/MN.json"
+   ]
+  },
+  "https://greeceny.gov/departments/animal-services/animal-services-faqs/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/town-of-greece-animal-services-greece/index.html",
+    "dist_adopt/shelters/town-of-greece-animal-services-greece/index.html"
+   ]
+  },
+  "https://greenanimalclinic.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/nebraska/index.html",
+    "dist_adopt/find-a-vet/nebraska/index.html",
+    "vets/NE.json"
+   ]
+  },
+  "https://greeneveterinary.top": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/iowa/index.html",
+    "dist_adopt/find-a-vet/iowa/index.html",
+    "vets/IA.json"
+   ]
+  },
+  "https://greenglenequinehospital.com": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://habitatboise.com/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/idaho/index.html",
+    "dist_adopt/find-a-vet/idaho/index.html",
+    "vets/ID.json"
+   ]
+  },
+  "https://happytailstexas.org/": {
+   "code": null,
+   "err": "URLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+   "where": [
+    "dist/listings/happy-tails-adoption-center-animal-shelter-of-shelby-county-center/index.html",
+    "dist_adopt/shelters/happy-tails-adoption-center-animal-shelter-of-shelby-county-center/index.html"
+   ]
+  },
+  "https://harborcityanimal.com/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://harmonyhospitalforpets.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "https://hcanimalshelter.com/about-us": {
+   "code": 522,
+   "err": null,
+   "where": [
+    "dist/listings/harrison-county-animal-control-and-shelter-corydon/index.html",
+    "dist_adopt/shelters/harrison-county-animal-control-and-shelter-corydon/index.html"
+   ]
+  },
+  "https://hchswaverly.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/humphreys-county-humane-society-waverly/index.html",
+    "dist_adopt/shelters/humphreys-county-humane-society-waverly/index.html"
+   ]
+  },
+  "https://hcwanimalshelter.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/huntington-cabell-wayne-animal-control-shelter-huntington/index.html",
+    "dist_adopt/shelters/huntington-cabell-wayne-animal-control-shelter-huntington/index.html"
+   ]
+  },
+  "https://healingartsanimalcare.com": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "https://healingartsanimalcare.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "https://healthypawsvetclinic.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/north-dakota/index.html",
+    "dist_adopt/find-a-vet/north-dakota/index.html",
+    "vets/ND.json"
+   ]
+  },
+  "https://healthypetsspayneuter.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/south-carolina/index.html",
+    "dist_adopt/find-a-vet/south-carolina/index.html",
+    "vets/SC.json"
+   ]
+  },
+  "https://heartofid.org": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/heart-of-idaho-animal-sanctuary-challis/index.html",
+    "dist_adopt/shelters/heart-of-idaho-animal-sanctuary-challis/index.html"
+   ]
+  },
+  "https://heidisvillage.org": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/heidi-s-village-phoenix/index.html",
+    "dist_adopt/shelters/heidi-s-village-phoenix/index.html"
+   ]
+  },
+  "https://helpingpawswi.org/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/listings/helpingpaws-pet-rescue-washburn/index.html",
+    "dist_adopt/shelters/helpingpaws-pet-rescue-washburn/index.html"
+   ]
+  },
+  "https://hillcountryhumanesociety.org/": {
+   "code": 521,
+   "err": null,
+   "where": [
+    "dist/listings/hill-country-humane-society-buchanan-dam/index.html",
+    "dist_adopt/shelters/hill-country-humane-society-buchanan-dam/index.html"
+   ]
+  },
+  "https://hinesburgvet.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/vermont/index.html",
+    "dist_adopt/find-a-vet/vermont/index.html",
+    "vets/VT.json"
+   ]
+  },
+  "https://houltonhumanesociety.org/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/houlton-humane-society-houlton/index.html",
+    "dist_adopt/shelters/houlton-humane-society-houlton/index.html"
+   ]
+  },
+  "https://howardcountyvet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/missouri/index.html",
+    "dist_adopt/find-a-vet/missouri/index.html",
+    "vets/MO.json"
+   ]
+  },
+  "https://hrahvets.wixsite.com/hooverrdanimalhosp": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/michigan/index.html",
+    "dist_adopt/find-a-vet/michigan/index.html",
+    "vets/MI.json"
+   ]
+  },
+  "https://hsdcpets.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/humane-society-of-douglas-county-superior/index.html",
+    "dist_adopt/shelters/humane-society-of-douglas-county-superior/index.html"
+   ]
+  },
+  "https://hslcnm.org/index.php/dog-walker-or-cat-cuddles/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/humane-society-of-lincoln-county-ruidoso/index.html",
+    "dist_adopt/shelters/humane-society-of-lincoln-county-ruidoso/index.html"
+   ]
+  },
+  "https://hslwr.org/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/the-humane-society-at-lakewood-ranch-myakka-city/index.html",
+    "dist_adopt/shelters/the-humane-society-at-lakewood-ranch-myakka-city/index.html"
+   ]
+  },
+  "https://hsrcwv.org/get-involved/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/humane-society-of-raleigh-county-beckley/index.html",
+    "dist_adopt/shelters/humane-society-of-raleigh-county-beckley/index.html"
+   ]
+  },
+  "https://hsspca.org/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/listings/humane-society-of-sumter-county-lake-panasoffkee/index.html",
+    "dist_adopt/shelters/humane-society-of-sumter-county-lake-panasoffkee/index.html"
+   ]
+  },
+  "https://hstc1.org/Home-for-the-Holidays": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/humane-society-of-the-treasure-coast-palm-city/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/humane-society-of-the-treasure-coast-palm-city/index.html"
+   ]
+  },
+  "https://humane.org/events/companion-meadow-adoption-event/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/suncoast-humane-society-englewood/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/suncoast-humane-society-englewood/index.html"
+   ]
+  },
+  "https://humane.org/events/n-venice-pet-supermarket-adoption-event-4/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/suncoast-humane-society-englewood/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/suncoast-humane-society-englewood/index.html"
+   ]
+  },
+  "https://humane.org/events/s-venice-pet-supermarket-adoption-event-4/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/suncoast-humane-society-englewood/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/suncoast-humane-society-englewood/index.html"
+   ]
+  },
+  "https://humane.org/events/venice-petco-adoption-event-3/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/suncoast-humane-society-englewood/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/suncoast-humane-society-englewood/index.html"
+   ]
+  },
+  "https://humane.org/foster-care-program/#doggy-day-out": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/suncoast-humane-society-englewood/index.html",
+    "dist_adopt/shelters/suncoast-humane-society-englewood/index.html"
+   ]
+  },
+  "https://humane.org/our-preventive-health-care-clinic/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://humanemanatee.org/clinic/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://humanemanatee.org/schedule/dog-adoptions/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/humane-society-of-manatee-county-bradenton/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/humane-society-of-manatee-county-bradenton/index.html"
+   ]
+  },
+  "https://humanemanatee.org/shelter/sleepover-program/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/humane-society-of-manatee-county-bradenton/index.html",
+    "dist_adopt/shelters/humane-society-of-manatee-county-bradenton/index.html"
+   ]
+  },
+  "https://humanepa.org/partners/freedom-center-for-animal-life-saving/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/humane-pennsylvania-reading-freedom-center-for-animal-life-saving-reading/index.html",
+    "dist_adopt/shelters/humane-pennsylvania-reading-freedom-center-for-animal-life-saving-reading/index.html"
+   ]
+  },
+  "https://humanesocietyoferiecounty.org/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/humane-society-of-erie-county-sandusky/index.html",
+    "dist_adopt/shelters/humane-society-of-erie-county-sandusky/index.html"
+   ]
+  },
+  "https://humanesocietyofwa.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/humane-society-of-west-alabama-northport/index.html",
+    "dist_adopt/shelters/humane-society-of-west-alabama-northport/index.html"
+   ]
+  },
+  "https://humanesocietytampabay.org/how-to-help/doggie-day-out/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/humane-society-of-tampa-bay-pinellas-campus-clearwater/index.html",
+    "dist/listings/humane-society-of-tampa-bay-tampa/index.html",
+    "dist_adopt/shelters/humane-society-of-tampa-bay-pinellas-campus-clearwater/index.html",
+    "dist_adopt/shelters/humane-society-of-tampa-bay-tampa/index.html"
+   ]
+  },
+  "https://humanewalton.org/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/humane-society-of-walton-county-monroe/index.html",
+    "dist_adopt/shelters/humane-society-of-walton-county-monroe/index.html"
+   ]
+  },
+  "https://iosco.net/about/county-contacts/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/iosco-county-animal-shelter-tawas-city/index.html",
+    "dist_adopt/shelters/iosco-county-animal-shelter-tawas-city/index.html"
+   ]
+  },
+  "https://jacksontn.gov/government/departments/animalservices/animal_care_center": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/jackson-animal-care-center-jackson/index.html",
+    "dist_adopt/shelters/jackson-animal-care-center-jackson/index.html"
+   ]
+  },
+  "https://jancollinsmi.tripod.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/peke-a-tzu-rescue-trufant/index.html",
+    "dist_adopt/shelters/peke-a-tzu-rescue-trufant/index.html"
+   ]
+  },
+  "https://jaycohumane.org/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/jay-county-humane-society-portland/index.html",
+    "dist_adopt/shelters/jay-county-humane-society-portland/index.html"
+   ]
+  },
+  "https://joshuatreenokillshelter.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/joshua-tree-no-kill-animal-shelter-joshua-tree/index.html",
+    "dist_adopt/shelters/joshua-tree-no-kill-animal-shelter-joshua-tree/index.html"
+   ]
+  },
+  "https://keywoodanimalclinic.com/": {
+   "code": 503,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/virginia/index.html",
+    "dist_adopt/find-a-vet/virginia/index.html",
+    "vets/VA.json"
+   ]
+  },
+  "https://kittyqueencatrescue.com/the-cat-lounge/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/kitty-queen-cat-rescue-pittsburgh/index.html",
+    "dist_adopt/shelters/kitty-queen-cat-rescue-pittsburgh/index.html"
+   ]
+  },
+  "https://kittyrescuenh.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/monadnock-kitty-rescue-and-adoption-jaffrey/index.html",
+    "dist_adopt/shelters/monadnock-kitty-rescue-and-adoption-jaffrey/index.html"
+   ]
+  },
+  "https://kylepetvet.com": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://lacuevapetcare.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/new-mexico/index.html",
+    "dist_adopt/find-a-vet/new-mexico/index.html",
+    "vets/NM.json"
+   ]
+  },
+  "https://lakecountyhumanesociety.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/lake-county-humane-society-two-harbors/index.html",
+    "dist_adopt/shelters/lake-county-humane-society-two-harbors/index.html"
+   ]
+  },
+  "https://lakewissotaanimalhospital.com/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/wisconsin/index.html",
+    "dist_adopt/find-a-vet/wisconsin/index.html",
+    "vets/WI.json"
+   ]
+  },
+  "https://lancersvet.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://lapazcountyanimalcontrol.com/": {
+   "code": null,
+   "err": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)",
+   "where": [
+    "dist/listings/la-paz-county-animal-control-parker/index.html",
+    "dist_adopt/shelters/la-paz-county-animal-control-parker/index.html"
+   ]
+  },
+  "https://lassencounty.org/living/animals": {
+   "code": null,
+   "err": "URLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)",
+   "where": [
+    "dist/listings/lassen-county-animal-shelter-susanville/index.html",
+    "dist_adopt/shelters/lassen-county-animal-shelter-susanville/index.html"
+   ]
+  },
+  "https://lawrencecountyal.org/animal-shelter/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/lawrence-county-animal-shelter-moulton/index.html",
+    "dist_adopt/shelters/lawrence-county-animal-shelter-moulton/index.html"
+   ]
+  },
+  "https://lcshelter.org/volunteer/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/lewis-clark-animal-shelter-lewiston/index.html",
+    "dist_adopt/shelters/lewis-clark-animal-shelter-lewiston/index.html"
+   ]
+  },
+  "https://leesburghumanesociety.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/leesburg-humane-society-leesburg/index.html",
+    "dist_adopt/shelters/leesburg-humane-society-leesburg/index.html"
+   ]
+  },
+  "https://levycounty.org/department/animal_services_-_new_page/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/levy-county-animal-services-bronson/index.html",
+    "dist_adopt/shelters/levy-county-animal-services-bronson/index.html"
+   ]
+  },
+  "https://lifelineanimal.org/lifeline-events/free-dog-fridays-at-lifeline-animal-project/2026-12-25/": {
+   "code": null,
+   "err": "TimeoutError: The read operation timed out",
+   "where": [
+    "dist/listings/fulton-county-animal-services-atlanta/index.html",
+    "dist/listings/lifeline-animal-project-dekalb-county-animal-services-and-community-animal-center-atlanta/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/fulton-county-animal-services-atlanta/index.html"
+   ]
+  },
+  "https://locations.99only.com/az/glendale/discount-store-207.html": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/arizona/index.html",
+    "dist_adopt/find-a-vet/arizona/index.html",
+    "vets/AZ.json"
+   ]
+  },
+  "https://longmonthumane.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/longmont-humane-society-longmont/index.html",
+    "dist_adopt/shelters/longmont-humane-society-longmont/index.html"
+   ]
+  },
+  "https://longmonthumane.org/services/well-pet-clinic/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "https://losbanos.org/city-government/departments/police/code-enforcement/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/los-banos-animal-shelter-los-banos/index.html",
+    "dist_adopt/shelters/los-banos-animal-shelter-los-banos/index.html"
+   ]
+  },
+  "https://lovefamilyvet.com/team/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/missouri/index.html",
+    "dist_adopt/find-a-vet/missouri/index.html",
+    "vets/MO.json"
+   ]
+  },
+  "https://lowellhumanesociety.org/get-involved/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/lowell-humane-society-lowell/index.html",
+    "dist_adopt/shelters/lowell-humane-society-lowell/index.html"
+   ]
+  },
+  "https://lyon-county.org/168/Animal-Services": {
+   "code": null,
+   "err": "TimeoutError: The read operation timed out",
+   "where": [
+    "dist/listings/lyon-county-animal-services-silver-springs/index.html",
+    "dist_adopt/shelters/lyon-county-animal-services-silver-springs/index.html"
+   ]
+  },
+  "https://madisoncountyky.gov/animal/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/madison-county-animal-shelter-berea/index.html",
+    "dist_adopt/shelters/madison-county-animal-shelter-berea/index.html"
+   ]
+  },
+  "https://marinhumane.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://marinhumane.org/event/mobile-adoption-event-tiburon-7/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/marin-humane-novato/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/marin-humane-novato/index.html"
+   ]
+  },
+  "https://marinhumane.org/events/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/marin-humane-novato/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/marin-humane-novato/index.html"
+   ]
+  },
+  "https://marionvet.net/": {
+   "code": 500,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/ohio/index.html",
+    "dist_adopt/find-a-vet/ohio/index.html",
+    "vets/OH.json"
+   ]
+  },
+  "https://mc-aac.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/maclean-cameron-animal-adoption-center-great-falls/index.html",
+    "dist_adopt/shelters/maclean-cameron-animal-adoption-center-great-falls/index.html"
+   ]
+  },
+  "https://mcdowellcountycommission.com/county-directory/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/mcdowell-county-humane-society-welch/index.html",
+    "dist_adopt/shelters/mcdowell-county-humane-society-welch/index.html"
+   ]
+  },
+  "https://meadeky.com/animal-control-shelter/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/meade-county-animal-control-shelter-brandenburg/index.html",
+    "dist_adopt/shelters/meade-county-animal-control-shelter-brandenburg/index.html"
+   ]
+  },
+  "https://medicinelodge.kansas.gov/animal-adoption": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/city-of-medicine-lodge-animal-adoption-city-hall-medicine-lodge/index.html",
+    "dist_adopt/shelters/city-of-medicine-lodge-animal-adoption-city-hall-medicine-lodge/index.html"
+   ]
+  },
+  "https://metcalfecountyanimals.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/metcalfe-county-animal-shelter-edmonton/index.html",
+    "dist_adopt/shelters/metcalfe-county-animal-shelter-edmonton/index.html"
+   ]
+  },
+  "https://michianapets.org/get-involved/fetch-some-fun/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/michiana-humane-society-michigan-city/index.html",
+    "dist_adopt/shelters/michiana-humane-society-michigan-city/index.html"
+   ]
+  },
+  "https://mighty-mutts.squarespace.com/findus": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/ollie-s-place-mighty-mutts-new-york/index.html",
+    "dist_adopt/shelters/ollie-s-place-mighty-mutts-new-york/index.html"
+   ]
+  },
+  "https://milivcounty.gov/animal-shelter/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/livingston-county-animal-shelter-howell/index.html",
+    "dist_adopt/shelters/livingston-county-animal-shelter-howell/index.html"
+   ]
+  },
+  "https://milivcounty.gov/animal-shelter/spay-neuter-clinic/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/michigan/index.html",
+    "dist_adopt/find-a-vet/michigan/index.html",
+    "vets/MI.json"
+   ]
+  },
+  "https://millcreek-vet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://missoulapublichealth.org/animals/adopt/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/missoula-animal-services-missoula/index.html",
+    "dist_adopt/shelters/missoula-animal-services-missoula/index.html"
+   ]
+  },
+  "https://montgomerycounty.ky.gov/departments-and-agencies-overview/montgomery-county-animal-shelter/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/montgomery-county-animal-shelter-mount-sterling/index.html",
+    "dist_adopt/shelters/montgomery-county-animal-shelter-mount-sterling/index.html"
+   ]
+  },
+  "https://mooresrescueranch.org/the-kitty-crib/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/moore-s-rescue-ranch-champaign/index.html",
+    "dist_adopt/shelters/moore-s-rescue-ranch-champaign/index.html"
+   ]
+  },
+  "https://mountvernonvethospital.com/": {
+   "code": null,
+   "err": "URLError: [Errno 111] Connection refused",
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "https://naamansanimalhospital.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/delaware/index.html",
+    "dist_adopt/find-a-vet/delaware/index.html",
+    "vets/DE.json"
+   ]
+  },
+  "https://naperville-veterinarian.business.site/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/illinois/index.html",
+    "dist_adopt/find-a-vet/illinois/index.html",
+    "vets/IL.json"
+   ]
+  },
+  "https://naplescatalliance.org/": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/listings/naples-cat-alliance-naples/index.html",
+    "dist_adopt/shelters/naples-cat-alliance-naples/index.html"
+   ]
+  },
+  "https://natchitocheshumanesociety.rescuegroups.org/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/natchitoches-humane-society-natchitoches/index.html",
+    "dist_adopt/shelters/natchitoches-humane-society-natchitoches/index.html"
+   ]
+  },
+  "https://nevadaspca.org/foster-field-trips/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/nevada-spca-las-vegas/index.html",
+    "dist_adopt/shelters/nevada-spca-las-vegas/index.html"
+   ]
+  },
+  "https://new.tpcg.org/AnimalShelter": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/terrebonne-parish-animal-shelter-gray/index.html",
+    "dist_adopt/shelters/terrebonne-parish-animal-shelter-gray/index.html"
+   ]
+  },
+  "https://noahsark.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/noah-s-ark-animal-foundation-fairfield/index.html",
+    "dist_adopt/shelters/noah-s-ark-animal-foundation-fairfield/index.html"
+   ]
+  },
+  "https://noahsarktx.com/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/listings/noah-s-ark-s-p-c-a-noah-s-ark-animal-shelter-gainesville/index.html",
+    "dist_adopt/shelters/noah-s-ark-s-p-c-a-noah-s-ark-animal-shelter-gainesville/index.html"
+   ]
+  },
+  "https://northalabamaequinehospital.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/alabama/index.html",
+    "dist_adopt/find-a-vet/alabama/index.html",
+    "vets/AL.json"
+   ]
+  },
+  "https://nvsatlanta.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://oahuspca.org/Doggy-Day-Trips": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/oahu-spca-wahiawa/index.html",
+    "dist_adopt/shelters/oahu-spca-wahiawa/index.html"
+   ]
+  },
+  "https://oahuspca.org/Events/details/552/Petco-Pearl-City-Adoption-Event": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/oahu-spca-wahiawa/index.html",
+    "dist_adopt/events/2026-11/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/oahu-spca-wahiawa/index.html"
+   ]
+  },
+  "https://oakwoodhillsanimalhospital.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/wisconsin/index.html",
+    "dist_adopt/find-a-vet/wisconsin/index.html",
+    "vets/WI.json"
+   ]
+  },
+  "https://pahoa.vet": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/find-a-vet/hawaii/index.html",
+    "dist_adopt/find-a-vet/hawaii/index.html",
+    "vets/HI.json"
+   ]
+  },
+  "https://papaya-grapefruit-4rfs.squarespace.com/about-us": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/sumter-spca-sumter/index.html",
+    "dist_adopt/shelters/sumter-spca-sumter/index.html"
+   ]
+  },
+  "https://pascovets.com": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "https://pawspueblo.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/paws-for-life-animal-welfare-and-protection-society-pueblo/index.html",
+    "dist_adopt/shelters/paws-for-life-animal-welfare-and-protection-society-pueblo/index.html"
+   ]
+  },
+  "https://pdsvet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "https://peopleforpets.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/people-for-pets-spencer/index.html",
+    "dist_adopt/shelters/people-for-pets-spencer/index.html"
+   ]
+  },
+  "https://perrycountyil.gov/perry-county-animal-control/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/perry-county-animal-control-pinckneyville/index.html",
+    "dist_adopt/shelters/perry-county-animal-control-pinckneyville/index.html"
+   ]
+  },
+  "https://persimmoncah.com/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://pethelpers.org/doggy-day-out/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/pet-helpers-charleston/index.html",
+    "dist_adopt/shelters/pet-helpers-charleston/index.html"
+   ]
+  },
+  "https://pethoodga.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://petmedicurgentcare.com/locations/portsmouth-nh": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-hampshire/index.html",
+    "dist_adopt/find-a-vet/new-hampshire/index.html",
+    "vets/NH.json"
+   ]
+  },
+  "https://petmedicurgentcare.com/locations/washington-dc-navy-yard/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/district-of-columbia/index.html",
+    "dist_adopt/find-a-vet/district-of-columbia/index.html",
+    "vets/DC.json"
+   ]
+  },
+  "https://petpalaceusa.net/vet.html": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "https://phc.amedd.army.mil/organization/Pages/VtfDetails.aspx?VtfID=6": {
+   "code": null,
+   "err": "URLError: [Errno -5] No address associated with hostname",
+   "where": [
+    "dist/find-a-vet/virginia/index.html",
+    "dist_adopt/find-a-vet/virginia/index.html",
+    "vets/VA.json"
+   ]
+  },
+  "https://phxcatcafe.org/visit/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/phx-cat-cafe-phoenix/index.html",
+    "dist_adopt/shelters/phx-cat-cafe-phoenix/index.html"
+   ]
+  },
+  "https://portcityanimalhospital.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/north-carolina/index.html",
+    "dist_adopt/find-a-vet/north-carolina/index.html",
+    "vets/NC.json"
+   ]
+  },
+  "https://potterleague.org/services": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/rhode-island/index.html",
+    "dist_adopt/find-a-vet/rhode-island/index.html",
+    "vets/RI.json"
+   ]
+  },
+  "https://prairiehavenah.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/illinois/index.html",
+    "dist_adopt/find-a-vet/illinois/index.html",
+    "vets/IL.json"
+   ]
+  },
+  "https://providenceac.org/rover-all-over/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/providence-animal-center-media/index.html",
+    "dist_adopt/shelters/providence-animal-center-media/index.html"
+   ]
+  },
+  "https://rchsvt.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/rutland-county-humane-society-pittsford/index.html",
+    "dist_adopt/shelters/rutland-county-humane-society-pittsford/index.html"
+   ]
+  },
+  "https://richlandcounty.illinois.gov/?p=348": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/richland-county-animal-control-olney/index.html",
+    "dist_adopt/shelters/richland-county-animal-control-olney/index.html"
+   ]
+  },
+  "https://rockportfultonhumanesociety.org/volunteer/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/humane-society-of-rockport-fulton-rockport/index.html",
+    "dist_adopt/shelters/humane-society-of-rockport-fulton-rockport/index.html"
+   ]
+  },
+  "https://routthumane.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/routt-county-humane-society-steamboat-springs/index.html",
+    "dist_adopt/shelters/routt-county-humane-society-steamboat-springs/index.html"
+   ]
+  },
+  "https://routthumane.org/event/holiday-adopt-a-thon-2026/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/routt-county-humane-society-steamboat-springs/index.html",
+    "dist_adopt/events/2026-11/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/routt-county-humane-society-steamboat-springs/index.html"
+   ]
+  },
+  "https://routthumane.org/event/picture-your-pet-with-santa-2026/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/routt-county-humane-society-steamboat-springs/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/routt-county-humane-society-steamboat-springs/index.html"
+   ]
+  },
+  "https://rpanimalshelter.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/rohnert-park-animal-shelter-rohnert-park/index.html",
+    "dist_adopt/shelters/rohnert-park-animal-shelter-rohnert-park/index.html"
+   ]
+  },
+  "https://rraeh.com": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/north-dakota/index.html",
+    "dist_adopt/find-a-vet/north-dakota/index.html",
+    "vets/ND.json"
+   ]
+  },
+  "https://rvspca.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/roanoke-valley-spca-roanoke/index.html",
+    "dist_adopt/shelters/roanoke-valley-spca-roanoke/index.html"
+   ]
+  },
+  "https://sandlakevet.com/": {
+   "code": null,
+   "err": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/michigan/index.html",
+    "dist_adopt/find-a-vet/michigan/index.html",
+    "vets/MI.json"
+   ]
+  },
+  "https://saves.ethosvet.com/": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-hampshire/index.html",
+    "dist_adopt/find-a-vet/new-hampshire/index.html",
+    "vets/NH.json"
+   ]
+  },
+  "https://savinggracenc.org/calendar/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/saving-grace-animals-for-adoption-wake-forest/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/saving-grace-animals-for-adoption-wake-forest/index.html"
+   ]
+  },
+  "https://savinggracenc.org/sleepover/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/saving-grace-animals-for-adoption-wake-forest/index.html",
+    "dist_adopt/shelters/saving-grace-animals-for-adoption-wake-forest/index.html"
+   ]
+  },
+  "https://sbhumane.org/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist/listings/santa-barbara-humane-santa-barbara-campus-santa-barbara/index.html",
+    "dist/listings/santa-barbara-humane-santa-maria-campus-santa-maria/index.html",
+    "dist_adopt/events/2026-11/index.html",
+    "dist_adopt/events/index.html"
+   ]
+  },
+  "https://sbhumane.org/clinic/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://sfahnewyork.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://sgndvm.com/appointment": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://shannonanimalhospital.com/": {
+   "code": 522,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://sjras.org/": {
+   "code": null,
+   "err": "URLError: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)",
+   "where": [
+    "dist/listings/south-jersey-regional-animal-shelter-cumberland-county-spca-vineland/index.html",
+    "dist_adopt/shelters/south-jersey-regional-animal-shelter-cumberland-county-spca-vineland/index.html"
+   ]
+  },
+  "https://southsuburbanhumane.org/dogs-day-out": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/south-suburban-humane-society-matteson/index.html",
+    "dist_adopt/shelters/south-suburban-humane-society-matteson/index.html"
+   ]
+  },
+  "https://spayaz.com/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://spayneutercenter.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://spayneuterspot.org/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/indiana/index.html",
+    "dist_adopt/find-a-vet/indiana/index.html",
+    "vets/IN.json"
+   ]
+  },
+  "https://spcasc.org/who-we-are/faqs/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/santa-cruz-spca-santa-cruz/index.html",
+    "dist_adopt/shelters/santa-cruz-spca-santa-cruz/index.html"
+   ]
+  },
+  "https://spcasuncoast.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/spca-suncoast-new-port-richey/index.html",
+    "dist_adopt/shelters/spca-suncoast-new-port-richey/index.html"
+   ]
+  },
+  "https://spokanimal.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/spokanimal-spokane/index.html",
+    "dist_adopt/shelters/spokanimal-spokane/index.html"
+   ]
+  },
+  "https://stores.petco.com/co/boulder/vet-hospital-boulder-co-1419.html": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "https://stores.petco.com/fl/ftmyers/vet-hospital-ftmyers-fl-1773.html": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://sugarfactoryvetclinicmt.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/montana/index.html",
+    "dist_adopt/find-a-vet/montana/index.html",
+    "vets/MT.json"
+   ]
+  },
+  "https://sullivancountytn.gov/?p=129": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/sullivan-county-animal-shelter-blountville/index.html",
+    "dist_adopt/shelters/sullivan-county-animal-shelter-blountville/index.html"
+   ]
+  },
+  "https://sullivanspca.org": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/sullivan-county-spca-rock-hill/index.html",
+    "dist_adopt/shelters/sullivan-county-spca-rock-hill/index.html"
+   ]
+  },
+  "https://tails-a-wagging.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "https://tailsofkc.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/missouri/index.html",
+    "dist_adopt/find-a-vet/missouri/index.html",
+    "vets/MO.json"
+   ]
+  },
+  "https://tazewellcountyva.org/departments/animal-shelter": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/listings/tazewell-county-animal-shelter-bluefield/index.html",
+    "dist_adopt/shelters/tazewell-county-animal-shelter-bluefield/index.html"
+   ]
+  },
+  "https://tendertouchvethosp.org": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://theanimalhavenct.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/the-animal-haven-north-haven/index.html",
+    "dist_adopt/shelters/the-animal-haven-north-haven/index.html"
+   ]
+  },
+  "https://theanimalhavenct.org/open-houses/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/the-animal-haven-north-haven/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/the-animal-haven-north-haven/index.html"
+   ]
+  },
+  "https://thecatconnection.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/the-cat-connection-brighton/index.html",
+    "dist_adopt/shelters/the-cat-connection-brighton/index.html"
+   ]
+  },
+  "https://thecatsmeowcatclinic.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://thecityofprichard.org/?p=1429": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/city-of-prichard-animal-shelter-prichard/index.html",
+    "dist_adopt/shelters/city-of-prichard-animal-shelter-prichard/index.html"
+   ]
+  },
+  "https://thefrenchquartervet.vetmatrixbase.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/louisiana/index.html",
+    "dist_adopt/find-a-vet/louisiana/index.html",
+    "vets/LA.json"
+   ]
+  },
+  "https://thomsonmcduffieanimalhospital.com/contact/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://tillamookanimalshelter.org/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/tillamook-animal-shelter-tillamook/index.html",
+    "dist_adopt/shelters/tillamook-animal-shelter-tillamook/index.html"
+   ]
+  },
+  "https://toledoanimalrescue.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/toledo-animal-rescue-toledo/index.html",
+    "dist_adopt/shelters/toledo-animal-rescue-toledo/index.html"
+   ]
+  },
+  "https://totalbondvet.com/mooresville-nc/": {
+   "code": 500,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/north-carolina/index.html",
+    "dist_adopt/find-a-vet/north-carolina/index.html",
+    "vets/NC.json"
+   ]
+  },
+  "https://townofcantonct.org/animal-control": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/canton-animal-control-canton/index.html",
+    "dist_adopt/shelters/canton-animal-control-canton/index.html"
+   ]
+  },
+  "https://tricountyanimalhospitaldillsburg.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://tricountyanimalrescue.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/tri-county-animal-rescue-boca-raton/index.html",
+    "dist_adopt/shelters/tri-county-animal-rescue-boca-raton/index.html"
+   ]
+  },
+  "https://tricountyanimalrescue.org/lois-pope-pet-clinic/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://tschs.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/toccoa-stephens-county-humane-shelter-toccoa/index.html",
+    "dist_adopt/shelters/toccoa-stephens-county-humane-shelter-toccoa/index.html"
+   ]
+  },
+  "https://tuolumnecountysheriff.com/divisions/animal-control/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/listings/tuolumne-county-animal-control-jamestown/index.html",
+    "dist_adopt/shelters/tuolumne-county-animal-control-jamestown/index.html"
+   ]
+  },
+  "https://unipetclinic.com/locations/uni-pet-clinic-san-jose/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://urgentvet.com/location/lakewood/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://urvetcare.com/locations/tribeca-clinic/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://uvveterinaryservices.com/": {
+   "code": 503,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-hampshire/index.html",
+    "dist_adopt/find-a-vet/new-hampshire/index.html",
+    "vets/NH.json"
+   ]
+  },
+  "https://valleyriverhumanesociety.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/valley-river-humane-society-marble/index.html",
+    "dist_adopt/shelters/valley-river-humane-society-marble/index.html"
+   ]
+  },
+  "https://valleyverdevets.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/arizona/index.html",
+    "dist_adopt/find-a-vet/arizona/index.html",
+    "vets/AZ.json"
+   ]
+  },
+  "https://valleyviewvet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/minnesota/index.html",
+    "dist_adopt/find-a-vet/minnesota/index.html",
+    "vets/MN.json"
+   ]
+  },
+  "https://vcahospitals.com/abe": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://vcahospitals.com/chestatee": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://vcahospitals.com/lynnwood": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "https://verdevalleyhumane.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/verde-valley-humane-society-cottonwood/index.html",
+    "dist_adopt/shelters/verde-valley-humane-society-cottonwood/index.html"
+   ]
+  },
+  "https://vetbehaviormn.com": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/minnesota/index.html",
+    "dist_adopt/find-a-vet/minnesota/index.html",
+    "vets/MN.json"
+   ]
+  },
+  "https://vetcity.com/": {
+   "code": null,
+   "err": "URLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/kentucky/index.html",
+    "dist_adopt/find-a-vet/kentucky/index.html",
+    "vets/KY.json"
+   ]
+  },
+  "https://vetlongislandcityny.com/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://vetmed.tennessee.edu/vmc/EquineHospital/Pages/default.aspx": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/tennessee/index.html",
+    "dist_adopt/find-a-vet/tennessee/index.html",
+    "vets/TN.json"
+   ]
+  },
+  "https://vetmed.tennessee.edu/vmc/SmallAnimalHospital/Pages/default.aspx": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/tennessee/index.html",
+    "dist_adopt/find-a-vet/tennessee/index.html",
+    "vets/TN.json"
+   ]
+  },
+  "https://villageanimalhospitalcincy.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/ohio/index.html",
+    "dist_adopt/find-a-vet/ohio/index.html",
+    "vets/OH.json"
+   ]
+  },
+  "https://vinsonanimalhospital.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/maryland/index.html",
+    "dist_adopt/find-a-vet/maryland/index.html",
+    "vets/MD.json"
+   ]
+  },
+  "https://walker.la.us/animal-control": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/walker-animal-control-and-shelter-walker/index.html",
+    "dist_adopt/shelters/walker-animal-control-and-shelter-walker/index.html"
+   ]
+  },
+  "https://walkeranimal.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/south-carolina/index.html",
+    "dist_adopt/find-a-vet/south-carolina/index.html",
+    "vets/SC.json"
+   ]
+  },
+  "https://walkercountyga.gov/residents/animal-shelter/doggy-day-out/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/walker-county-animal-shelter-chickamauga/index.html",
+    "dist_adopt/shelters/walker-county-animal-shelter-chickamauga/index.html"
+   ]
+  },
+  "https://watertownpaws.org/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
+   "where": [
+    "dist/listings/glacial-lakes-humane-society-watertown/index.html",
+    "dist_adopt/shelters/glacial-lakes-humane-society-watertown/index.html"
+   ]
+  },
+  "https://waynetownship.com/health-home-page/animal-shelter-main/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/alan-purcell-wayne-animal-shelter-wayne/index.html",
+    "dist_adopt/shelters/alan-purcell-wayne-animal-shelter-wayne/index.html"
+   ]
+  },
+  "https://wcghs.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/west-columbia-gorge-humane-society-washougal/index.html",
+    "dist_adopt/shelters/west-columbia-gorge-humane-society-washougal/index.html"
+   ]
+  },
+  "https://wcghs.org/event/petco-adoption-event-3/2026-12-05/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/west-columbia-gorge-humane-society-washougal/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/west-columbia-gorge-humane-society-washougal/index.html"
+   ]
+  },
+  "https://wcghs.org/event/petco-adoption-event-3/2027-01-02/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/west-columbia-gorge-humane-society-washougal/index.html",
+    "dist_adopt/events/2027-01/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/west-columbia-gorge-humane-society-washougal/index.html"
+   ]
+  },
+  "https://wcghs.org/event/petco-adoption-event-3/2027-02-06/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/west-columbia-gorge-humane-society-washougal/index.html",
+    "dist_adopt/events/2027-02/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/west-columbia-gorge-humane-society-washougal/index.html"
+   ]
+  },
+  "https://wcghs.org/event/petco-adoption-event-3/2027-03-06/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/west-columbia-gorge-humane-society-washougal/index.html",
+    "dist_adopt/events/2027-03/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/west-columbia-gorge-humane-society-washougal/index.html"
+   ]
+  },
+  "https://windwardanimalhospital.com/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://wiregrasspetrescue.org/pet-foster-programs/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/wiregrass-pet-rescue-and-adoption-center-dothan/index.html",
+    "dist_adopt/shelters/wiregrass-pet-rescue-and-adoption-center-dothan/index.html"
+   ]
+  },
+  "https://wonderdogny.org/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/wonder-dog-rescue-san-francisco/index.html",
+    "dist_adopt/shelters/wonder-dog-rescue-san-francisco/index.html"
+   ]
+  },
+  "https://woodlandtrailsanimalhospital.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/oklahoma/index.html",
+    "dist_adopt/find-a-vet/oklahoma/index.html",
+    "vets/OK.json"
+   ]
+  },
+  "https://www.acaringvet.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.acaring",
+   "where": [
+    "dist/find-a-vet/utah/index.html",
+    "dist_adopt/find-a-vet/utah/index.html",
+    "vets/UT.json"
+   ]
+  },
+  "https://www.adoptourdogs.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/montgomery-county-animal-rescue-red-oak/index.html",
+    "dist_adopt/shelters/montgomery-county-animal-rescue-red-oak/index.html"
+   ]
+  },
+  "https://www.afv.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist/listings/animal-friends-of-the-valleys-wildomar/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "dist_adopt/shelters/animal-friends-of-the-valleys-wildomar/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://www.afv.org/event-calendar/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/animal-friends-of-the-valleys-wildomar/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/animal-friends-of-the-valleys-wildomar/index.html"
+   ]
+  },
+  "https://www.ahscares.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/associated-humane-societies-newark-newark/index.html",
+    "dist_adopt/shelters/associated-humane-societies-newark-newark/index.html"
+   ]
+  },
+  "https://www.alaskaspca.org/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/alaska/index.html",
+    "dist_adopt/find-a-vet/alaska/index.html",
+    "vets/AK.json"
+   ]
+  },
+  "https://www.allaboutanimalsmaconrescue.org/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/all-about-animals-rescue-macon/index.html",
+    "dist_adopt/shelters/all-about-animals-rescue-macon/index.html"
+   ]
+  },
+  "https://www.alliedanimaler.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/arkansas/index.html",
+    "dist_adopt/find-a-vet/arkansas/index.html",
+    "vets/AR.json"
+   ]
+  },
+  "https://www.alliedervet.com/locations/eau-claire/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/wisconsin/index.html",
+    "dist_adopt/find-a-vet/wisconsin/index.html",
+    "vets/WI.json"
+   ]
+  },
+  "https://www.almosthomeshelter.org": {
+   "code": null,
+   "err": "URLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+   "where": [
+    "dist/listings/almost-home-shelter-and-rescue-van-buren/index.html",
+    "dist_adopt/shelters/almost-home-shelter-and-rescue-van-buren/index.html"
+   ]
+  },
+  "https://www.americanheritageah.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://www.amoryshelter.com/": {
+   "code": null,
+   "err": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)",
+   "where": [
+    "dist/listings/amory-humane-society-amory/index.html",
+    "dist_adopt/shelters/amory-humane-society-amory/index.html"
+   ]
+  },
+  "https://www.animal-birth-control.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "https://www.animal-dr.com/littleriver/little-river-animal-hospital.shtml": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://www.animalaidpdx.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist/listings/animal-aid-portland/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "dist_adopt/shelters/animal-aid-portland/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "https://www.animalaidsociety.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/animal-aid-society-hampton/index.html",
+    "dist_adopt/shelters/animal-aid-society-hampton/index.html"
+   ]
+  },
+  "https://www.animalcaresanctuary.org/acs-blog/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/animal-care-sanctuary-wellsboro-wellsboro/index.html",
+    "dist_adopt/shelters/animal-care-sanctuary-wellsboro-wellsboro/index.html"
+   ]
+  },
+  "https://www.animaleyecareva.com/": {
+   "code": null,
+   "err": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/virginia/index.html",
+    "dist_adopt/find-a-vet/virginia/index.html",
+    "vets/VA.json"
+   ]
+  },
+  "https://www.ankenyanimalandavian.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ankenya",
+   "where": [
+    "dist/find-a-vet/iowa/index.html",
+    "dist_adopt/find-a-vet/iowa/index.html",
+    "vets/IA.json"
+   ]
+  },
+  "https://www.apetclinicofkent.com/": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "https://www.applelakevet.com/": {
+   "code": null,
+   "err": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/minnesota/index.html",
+    "dist_adopt/find-a-vet/minnesota/index.html",
+    "vets/MN.json"
+   ]
+  },
+  "https://www.apsofdurham.org/how-you-can-help/volunteer/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/animal-protection-society-of-durham-durham/index.html",
+    "dist_adopt/shelters/animal-protection-society-of-durham-durham/index.html"
+   ]
+  },
+  "https://www.artmuseumvet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://www.ascmv.org/field-trip-program/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/animal-services-center-of-the-mesilla-valley-las-cruces/index.html",
+    "dist_adopt/shelters/animal-services-center-of-the-mesilla-valley-las-cruces/index.html"
+   ]
+  },
+  "https://www.atascosacounty.texas.gov/page/atascosa.AnimalControl": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/atascosa-county-animal-control-jourdanton/index.html",
+    "dist_adopt/shelters/atascosa-county-animal-control-jourdanton/index.html"
+   ]
+  },
+  "https://www.ausablevalleyanimalshelter.org/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/ausable-valley-animal-shelter-animal-shelter-of-crawford-county-grayling/index.html",
+    "dist_adopt/shelters/ausable-valley-animal-shelter-animal-shelter-of-crawford-county-grayling/index.html"
+   ]
+  },
+  "https://www.bardstownvet.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/kentucky/index.html",
+    "dist_adopt/find-a-vet/kentucky/index.html",
+    "vets/KY.json"
+   ]
+  },
+  "https://www.barebonesdogwash.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "https://www.bideawee.org/community/events/whisker-wonderland-on-12-5/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/bideawee-manhattan-new-york/index.html",
+    "dist/listings/bideawee-westhampton-westhampton/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/bideawee-manhattan-new-york/index.html"
+   ]
+  },
+  "https://www.bowiepetclinic.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://www.burbankpethospital.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://www.bwar.org/outward-hounds/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/brother-wolf-animal-rescue-asheville/index.html",
+    "dist_adopt/shelters/brother-wolf-animal-rescue-asheville/index.html"
+   ]
+  },
+  "https://www.cabq.gov/pets/shelters-rescue-groups/lucky-paws": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/lucky-paws-adoption-center-city-of-albuquerque-animal-welfare-albuquerque/index.html",
+    "dist_adopt/shelters/lucky-paws-adoption-center-city-of-albuquerque-animal-welfare-albuquerque/index.html"
+   ]
+  },
+  "https://www.canyonviewcares.com/layton-utah": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/utah/index.html",
+    "dist_adopt/find-a-vet/utah/index.html",
+    "vets/UT.json"
+   ]
+  },
+  "https://www.carlsonvet.com/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/iowa/index.html",
+    "dist_adopt/find-a-vet/iowa/index.html",
+    "vets/IA.json"
+   ]
+  },
+  "https://www.carrollcountyil.gov/county_departments/animal_control.php": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/carroll-county-animal-control-mount-carroll/index.html",
+    "dist_adopt/shelters/carroll-county-animal-control-mount-carroll/index.html"
+   ]
+  },
+  "https://www.cartersvilleanimalhospital.com/cartersville-animal-hospital/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://www.catonsvillecatclinic.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/maryland/index.html",
+    "dist_adopt/find-a-vet/maryland/index.html",
+    "vets/MD.json"
+   ]
+  },
+  "https://www.catskillvetservices.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://www.catsvermont.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/vermont/index.html",
+    "dist_adopt/find-a-vet/vermont/index.html",
+    "vets/VT.json"
+   ]
+  },
+  "https://www.cedarcreekah.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://www.cedarcreekanimalhospital.com/": {
+   "code": 410,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://www.centrecountypaws.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/centre-county-paws-state-college/index.html",
+    "dist_adopt/shelters/centre-county-paws-state-college/index.html"
+   ]
+  },
+  "https://www.chaskavet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/minnesota/index.html",
+    "dist_adopt/find-a-vet/minnesota/index.html",
+    "vets/MN.json"
+   ]
+  },
+  "https://www.chinohillsanimalhospital.com/appointments/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://www.cityofirving.org/387/Volunteer": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/city-of-irving-animal-services-irving/index.html",
+    "dist_adopt/shelters/city-of-irving-animal-services-irving/index.html"
+   ]
+  },
+  "https://www.clinton-norrisanimalhospital.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/tennessee/index.html",
+    "dist_adopt/find-a-vet/tennessee/index.html",
+    "vets/TN.json"
+   ]
+  },
+  "https://www.co.coles.il.us/foia/offices.html": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/coles-county-animal-shelter-charleston/index.html",
+    "dist_adopt/shelters/coles-county-animal-shelter-charleston/index.html"
+   ]
+  },
+  "https://www.coastalvetvb.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/virginia/index.html",
+    "dist_adopt/find-a-vet/virginia/index.html",
+    "vets/VA.json"
+   ]
+  },
+  "https://www.columbianacountyhumanesociety.com/adoption/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/listings/columbiana-county-humane-society-salem/index.html",
+    "dist_adopt/shelters/columbiana-county-humane-society-salem/index.html"
+   ]
+  },
+  "https://www.cornellroadveterinaryclinic.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "https://www.cozycatcottage.org/book-buddies": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/cozy-cat-cottage-adoption-center-powell/index.html",
+    "dist_adopt/shelters/cozy-cat-cottage-adoption-center-powell/index.html"
+   ]
+  },
+  "https://www.ctsanimalcenter.org/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
+   "where": [
+    "dist/listings/corinne-t-smith-animal-center-brownwood/index.html",
+    "dist_adopt/shelters/corinne-t-smith-animal-center-brownwood/index.html"
+   ]
+  },
+  "https://www.denbighanimalhospital.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/virginia/index.html",
+    "dist_adopt/find-a-vet/virginia/index.html",
+    "vets/VA.json"
+   ]
+  },
+  "https://www.dillinghamak.us/publicsafety/page/animals-shelteredadopt-pet": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/city-of-dillingham-animal-shelter-dillingham/index.html",
+    "dist_adopt/shelters/city-of-dillingham-animal-shelter-dillingham/index.html"
+   ]
+  },
+  "https://www.drdomotor.net/": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://www.drkellysvet.com/tucson-clinic/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/arizona/index.html",
+    "dist_adopt/find-a-vet/arizona/index.html",
+    "vets/AZ.json"
+   ]
+  },
+  "https://www.duboiscountyhumane.org/dog-day-out.html": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/dubois-county-humane-society-jasper/index.html",
+    "dist_adopt/shelters/dubois-county-humane-society-jasper/index.html"
+   ]
+  },
+  "https://www.easthaven-ct.gov/node/281": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/east-haven-animal-control-east-haven/index.html",
+    "dist_adopt/shelters/east-haven-animal-control-east-haven/index.html"
+   ]
+  },
+  "https://www.elmorespca.org/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/elmore-spca-peru/index.html",
+    "dist_adopt/shelters/elmore-spca-peru/index.html"
+   ]
+  },
+  "https://www.everhartvet.com/contact-us/everhart-wellpet-center/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/maryland/index.html",
+    "dist_adopt/find-a-vet/maryland/index.html",
+    "vets/MD.json"
+   ]
+  },
+  "https://www.extonveterinarian.com": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://www.facebook.com/Hendricks-Veterinary-Clinic-158291449640/": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/minnesota/index.html",
+    "dist_adopt/find-a-vet/minnesota/index.html",
+    "vets/MN.json"
+   ]
+  },
+  "https://www.facebook.com/OroValleyPetClinic": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/arizona/index.html",
+    "dist_adopt/find-a-vet/arizona/index.html",
+    "vets/AZ.json"
+   ]
+  },
+  "https://www.facebook.com/Parajon-Animal-Clinic-452648924756303/": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://www.facebook.com/advancedveterinarysurgeryandrehabilitationcenter/": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/arkansas/index.html",
+    "dist_adopt/find-a-vet/arkansas/index.html",
+    "vets/AR.json"
+   ]
+  },
+  "https://www.facebook.com/p/Farmington-Veterinary-Clinic-100049282676510/": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-mexico/index.html",
+    "dist_adopt/find-a-vet/new-mexico/index.html",
+    "vets/NM.json"
+   ]
+  },
+  "https://www.facebook.com/pages/All-Creatures-Great-Small-Vet-Clinic/161099247243551": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/wyoming/index.html",
+    "dist_adopt/find-a-vet/wyoming/index.html",
+    "vets/WY.json"
+   ]
+  },
+  "https://www.facebook.com/pages/Blue-Cross-Animal-Clinic/660861717388747": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-mexico/index.html",
+    "dist_adopt/find-a-vet/new-mexico/index.html",
+    "vets/NM.json"
+   ]
+  },
+  "https://www.facebook.com/pages/Pocomoke-Animal-Hospital-Inc/408261845892618": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/maryland/index.html",
+    "dist_adopt/find-a-vet/maryland/index.html",
+    "vets/MD.json"
+   ]
+  },
+  "https://www.facebook.com/pages/category/Hospital/Blanchard-Animal-Hospital-312376892206835/": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/oklahoma/index.html",
+    "dist_adopt/find-a-vet/oklahoma/index.html",
+    "vets/OK.json"
+   ]
+  },
+  "https://www.facebook.com/rhvet/": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://www.facebook.com/shelteradoption": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist_adopt/404.html",
+    "dist_adopt/about/index.html",
+    "dist_adopt/adopting-a-dog-with-kids/index.html",
+    "dist_adopt/adopting-a-senior-dog/index.html",
+    "dist_adopt/adoption-checklist/index.html"
+   ]
+  },
+  "https://www.facebook.com/shelterdayout": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/404.html",
+    "dist/about/index.html",
+    "dist/cats/index.html",
+    "dist/cities/aberdeen-wa/index.html",
+    "dist/cities/ada-ok/index.html"
+   ]
+  },
+  "https://www.facebook.com/steveltsvetclinic": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/ohio/index.html",
+    "dist_adopt/find-a-vet/ohio/index.html",
+    "vets/OH.json"
+   ]
+  },
+  "https://www.fairfaxvet.com/FVC/Home.html": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://www.fatherjohns.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/father-john-s-animal-house-lafayette/index.html",
+    "dist_adopt/shelters/father-john-s-animal-house-lafayette/index.html"
+   ]
+  },
+  "https://www.forpawscanton.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.forpaws",
+   "where": [
+    "dist/find-a-vet/ohio/index.html",
+    "dist_adopt/find-a-vet/ohio/index.html",
+    "vets/OH.json"
+   ]
+  },
+  "https://www.fourpawsvetcenter.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "https://www.greenfieldin.org/government/animal-control": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/greenfield-hancock-county-animal-management-greenfield/index.html",
+    "dist_adopt/shelters/greenfield-hancock-county-animal-management-greenfield/index.html"
+   ]
+  },
+  "https://www.hardeecountyfl.gov/departments/animal-control": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/hardee-county-animal-control-wauchula/index.html",
+    "dist_adopt/shelters/hardee-county-animal-control-wauchula/index.html"
+   ]
+  },
+  "https://www.harlemvet.com/": {
+   "code": null,
+   "err": "URLError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/find-a-vet/new-jersey/index.html",
+    "dist_adopt/find-a-vet/new-jersey/index.html",
+    "vets/NJ.json"
+   ]
+  },
+  "https://www.heartofbrooklynveterinary.com/fort-greene/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://www.hermitagecatshelter.org/events/list/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/hermitage-no-kill-cat-shelter-tucson/index.html",
+    "dist_adopt/shelters/hermitage-no-kill-cat-shelter-tucson/index.html"
+   ]
+  },
+  "https://www.hillmountanimalhospital.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.hillmou",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://www.honnas.vet": {
+   "code": null,
+   "err": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://www.hopkintonri.gov/animal-control/pages/animal-adoptions": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/hopkinton-animal-shelter-hopkinton/index.html",
+    "dist_adopt/shelters/hopkinton-animal-shelter-hopkinton/index.html"
+   ]
+  },
+  "https://www.hsccvt.org/Foster": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/humane-society-of-chittenden-county-south-burlington/index.html",
+    "dist_adopt/shelters/humane-society-of-chittenden-county-south-burlington/index.html"
+   ]
+  },
+  "https://www.hssc.org/hssc-services/animal-clinic-of-hssc": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://www.hstc1.org/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/listings/humane-society-of-the-treasure-coast-palm-city/index.html",
+    "dist_adopt/shelters/humane-society-of-the-treasure-coast-palm-city/index.html"
+   ]
+  },
+  "https://www.humanesocietyfc.org": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/humane-society-of-fulton-county-canton/index.html",
+    "dist_adopt/shelters/humane-society-of-fulton-county-canton/index.html"
+   ]
+  },
+  "https://www.humanesocietyofvaldosta.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/humane-society-of-valdosta-lowndes-county-valdosta/index.html",
+    "dist_adopt/shelters/humane-society-of-valdosta-lowndes-county-valdosta/index.html"
+   ]
+  },
+  "https://www.humanesocietyofwa.org/contact": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/humane-society-of-west-alabama-northport/index.html"
+   ]
+  },
+  "https://www.illinoisvalleyanimalrescue.org/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/illinois-valley-animal-rescue-lasalle/index.html",
+    "dist_adopt/shelters/illinois-valley-animal-rescue-lasalle/index.html"
+   ]
+  },
+  "https://www.jacobsonvet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/nebraska/index.html",
+    "dist_adopt/find-a-vet/nebraska/index.html",
+    "vets/NE.json"
+   ]
+  },
+  "https://www.jarrettsmallanimalclinic.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/kansas/index.html",
+    "dist_adopt/find-a-vet/kansas/index.html",
+    "vets/KS.json"
+   ]
+  },
+  "https://www.jerseyshoreanimalcenter.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/jersey-shore-animal-center-brick/index.html",
+    "dist_adopt/shelters/jersey-shore-animal-center-brick/index.html"
+   ]
+  },
+  "https://www.karnescountyhumane.org/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/karnes-county-humane-organization-kenedy/index.html",
+    "dist_adopt/shelters/karnes-county-humane-organization-kenedy/index.html"
+   ]
+  },
+  "https://www.kishvet.vetsuite.com": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://www.kvasnj.org/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/listings/kinnelon-volunteer-animal-shelter-kinnelon/index.html",
+    "dist_adopt/shelters/kinnelon-volunteer-animal-shelter-kinnelon/index.html"
+   ]
+  },
+  "https://www.lake.vet/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.lake.ve",
+   "where": [
+    "dist/find-a-vet/missouri/index.html",
+    "dist_adopt/find-a-vet/missouri/index.html",
+    "vets/MO.json"
+   ]
+  },
+  "https://www.lapawanimalhospital.com/": {
+   "code": null,
+   "err": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "https://www.laurelstoneveterinaryhospital.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.laurels",
+   "where": [
+    "dist/find-a-vet/virginia/index.html",
+    "dist_adopt/find-a-vet/virginia/index.html",
+    "vets/VA.json"
+   ]
+  },
+  "https://www.lincolncityanimalclinic.com/": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "https://www.linnanimalhospital.com/south-location/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/iowa/index.html",
+    "dist_adopt/find-a-vet/iowa/index.html",
+    "vets/IA.json"
+   ]
+  },
+  "https://www.littleapplevet.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/kansas/index.html",
+    "dist_adopt/find-a-vet/kansas/index.html",
+    "vets/KS.json"
+   ]
+  },
+  "https://www.localvets.com/profile/narberth-animal-hospital-narberth-pennsylvania.html": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://www.lrvc.net/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/minnesota/index.html",
+    "dist_adopt/find-a-vet/minnesota/index.html",
+    "vets/MN.json"
+   ]
+  },
+  "https://www.madisoncountync.gov/Animal-Shelter.html": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/madison-county-animal-shelter-marshall/index.html",
+    "dist_adopt/shelters/madison-county-animal-shelter-marshall/index.html"
+   ]
+  },
+  "https://www.mainlinevetmalvern.com/index.html": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://www.managingpetpain.com": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://www.marinhumane.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/marin-humane-novato/index.html",
+    "dist_adopt/shelters/marin-humane-novato/index.html"
+   ]
+  },
+  "https://www.marioncountyga.org/by-department/animal-control-services/": {
+   "code": 500,
+   "err": null,
+   "where": [
+    "dist/listings/marion-county-animal-control-services-buena-vista/index.html",
+    "dist_adopt/shelters/marion-county-animal-control-services-buena-vista/index.html"
+   ]
+  },
+  "https://www.mastersonanimalclinic.com/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/kentucky/index.html",
+    "dist_adopt/find-a-vet/kentucky/index.html",
+    "vets/KY.json"
+   ]
+  },
+  "https://www.maysvilleanimalhospital.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/ohio/index.html",
+    "dist_adopt/find-a-vet/ohio/index.html",
+    "vets/OH.json"
+   ]
+  },
+  "https://www.medinaco.org/dog-shelter/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/medina-county-dog-warden-and-shelter-medina/index.html",
+    "dist_adopt/shelters/medina-county-dog-warden-and-shelter-medina/index.html"
+   ]
+  },
+  "https://www.medvetforpets.com/location/medvet-richardson/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://www.midwestcityok.org/node/1831": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/midwest-city-animal-welfare-midwest-city/index.html",
+    "dist_adopt/shelters/midwest-city-animal-welfare-midwest-city/index.html"
+   ]
+  },
+  "https://www.mineola.com/page/mineola-animal-shelter/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/mineola-animal-shelter-mineola/index.html",
+    "dist_adopt/shelters/mineola-animal-shelter-mineola/index.html"
+   ]
+  },
+  "https://www.modernanimal.com/locations/dallas-fort-worth/lakewood": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://www.musketeersveterinarypractice.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "https://www.myvetcoble.com/": {
+   "code": null,
+   "err": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/illinois/index.html",
+    "dist_adopt/find-a-vet/illinois/index.html",
+    "vets/IL.json"
+   ]
+  },
+  "https://www.nashuapetcareclinic.com/": {
+   "code": null,
+   "err": "URLError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/find-a-vet/new-hampshire/index.html",
+    "dist_adopt/find-a-vet/new-hampshire/index.html",
+    "vets/NH.json"
+   ]
+  },
+  "https://www.nebraskavetservices.com/": {
+   "code": null,
+   "err": "URLError: [Errno 101] Network is unreachable",
+   "where": [
+    "dist/find-a-vet/nebraska/index.html",
+    "dist_adopt/find-a-vet/nebraska/index.html",
+    "vets/NE.json"
+   ]
+  },
+  "https://www.newmanvets.com/": {
+   "code": null,
+   "err": "URLError: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://www.newportvetcenter.com/index.pml": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-jersey/index.html",
+    "dist_adopt/find-a-vet/new-jersey/index.html",
+    "vets/NJ.json"
+   ]
+  },
+  "https://www.nuvasa.org": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/listings/north-utah-valley-animal-shelter-lindon/index.html",
+    "dist_adopt/shelters/north-utah-valley-animal-shelter-lindon/index.html"
+   ]
+  },
+  "https://www.pacvetemergency.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://www.papayapet.com/locations/encinitas/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://www.parksanimalhospital.com/": {
+   "code": 503,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/illinois/index.html",
+    "dist_adopt/find-a-vet/illinois/index.html",
+    "vets/IL.json"
+   ]
+  },
+  "https://www.parkway-animal-hospital.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/michigan/index.html",
+    "dist_adopt/find-a-vet/michigan/index.html",
+    "vets/MI.json"
+   ]
+  },
+  "https://www.paws4you.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/paws4you-rescue-miami/index.html",
+    "dist_adopt/shelters/paws4you-rescue-miami/index.html"
+   ]
+  },
+  "https://www.paws4you.org/events/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/paws4you-rescue-miami/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/paws4you-rescue-miami/index.html"
+   ]
+  },
+  "https://www.pawsadoption.org/": {
+   "code": null,
+   "err": "URLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+   "where": [
+    "dist/listings/p-a-w-s-animal-adoption-center-camden/index.html",
+    "dist_adopt/shelters/p-a-w-s-animal-adoption-center-camden/index.html"
+   ]
+  },
+  "https://www.pawshs.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/paws-humane-society-rockford/index.html",
+    "dist_adopt/shelters/paws-humane-society-rockford/index.html"
+   ]
+  },
+  "https://www.penrynpet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://www.pet-er.net/locations/columbia/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/maryland/index.html",
+    "dist_adopt/find-a-vet/maryland/index.html",
+    "vets/MD.json"
+   ]
+  },
+  "https://www.pet-er.net/locations/towson/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/maryland/index.html",
+    "dist_adopt/find-a-vet/maryland/index.html",
+    "vets/MD.json"
+   ]
+  },
+  "https://www.petsadoption.org/index.php/news/event-calendar/274-adopt-a-cat-for-20-or-a-dog-for-50-in-riverside-december-1-11": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/mary-s-roberts-pet-adoption-center-riverside/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/mary-s-roberts-pet-adoption-center-riverside/index.html"
+   ]
+  },
+  "https://www.petsadoption.org/index.php/services/field-trips-for-shelter-dogs": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/mary-s-roberts-pet-adoption-center-riverside/index.html",
+    "dist_adopt/shelters/mary-s-roberts-pet-adoption-center-riverside/index.html"
+   ]
+  },
+  "https://www.phillipsvet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/ohio/index.html",
+    "dist_adopt/find-a-vet/ohio/index.html",
+    "vets/OH.json"
+   ]
+  },
+  "https://www.pixieproject.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist/listings/the-pixie-project-portland/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "dist_adopt/shelters/the-pixie-project-portland/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "https://www.poseyhumane.org/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)",
+   "where": [
+    "dist/listings/posey-humane-society-mount-vernon/index.html",
+    "dist_adopt/shelters/posey-humane-society-mount-vernon/index.html"
+   ]
+  },
+  "https://www.postfallspolice.com/services-view/canine-control-center-dog-adoptions/": {
+   "code": null,
+   "err": "URLError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/listings/post-falls-police-canine-control-center-post-falls/index.html",
+    "dist_adopt/shelters/post-falls-police-canine-control-center-post-falls/index.html"
+   ]
+  },
+  "https://www.radfordva.gov/338/Animal-Control": {
+   "code": 400,
+   "err": null,
+   "where": [
+    "dist/listings/radford-police-animal-shelter-radford/index.html",
+    "dist_adopt/shelters/radford-police-animal-shelter-radford/index.html"
+   ]
+  },
+  "https://www.ramonahumanesociety.org": {
+   "code": null,
+   "err": "URLError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/listings/ramona-humane-society-san-jacinto/index.html",
+    "dist_adopt/shelters/ramona-humane-society-san-jacinto/index.html"
+   ]
+  },
+  "https://www.rayne.org/copy-of-rayne-recreation": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/rayne-animal-shelter-rayne/index.html",
+    "dist_adopt/shelters/rayne-animal-shelter-rayne/index.html"
+   ]
+  },
+  "https://www.rescueandrelax.com/visit/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/rescue-and-relax-edgewood/index.html",
+    "dist_adopt/shelters/rescue-and-relax-edgewood/index.html"
+   ]
+  },
+  "https://www.richmondbeachvet.com": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.richmon",
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "https://www.ritchievethosp.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://www.ruidosoanimalclinic.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/new-mexico/index.html",
+    "dist_adopt/find-a-vet/new-mexico/index.html",
+    "vets/NM.json"
+   ]
+  },
+  "https://www.safeharborhumanesociety.org/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.safehar",
+   "where": [
+    "dist/find-a-vet/wisconsin/index.html",
+    "dist_adopt/find-a-vet/wisconsin/index.html",
+    "vets/WI.json"
+   ]
+  },
+  "https://www.sageranimalhospital.com/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/massachusetts/index.html",
+    "dist_adopt/find-a-vet/massachusetts/index.html",
+    "vets/MA.json"
+   ]
+  },
+  "https://www.sandypawsilm.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/north-carolina/index.html",
+    "dist_adopt/find-a-vet/north-carolina/index.html",
+    "vets/NC.json"
+   ]
+  },
+  "https://www.schertz.com/270/Animal-Services": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/schertz-animal-adoption-center-schertz/index.html",
+    "dist_adopt/shelters/schertz-animal-adoption-center-schertz/index.html"
+   ]
+  },
+  "https://www.secondchancepetsponsors.org": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/second-chance-pet-rescue-humane-society-of-grove-grove/index.html",
+    "dist_adopt/shelters/second-chance-pet-rescue-humane-society-of-grove-grove/index.html"
+   ]
+  },
+  "https://www.sedrovet.com/": {
+   "code": null,
+   "err": "URLError: timed out",
+   "where": [
+    "dist/find-a-vet/washington/index.html",
+    "dist_adopt/find-a-vet/washington/index.html",
+    "vets/WA.json"
+   ]
+  },
+  "https://www.sfurbanpethospital.com/index.html": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/california/index.html",
+    "dist_adopt/find-a-vet/california/index.html",
+    "vets/CA.json"
+   ]
+  },
+  "https://www.sheppardcare.com/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/michigan/index.html",
+    "dist_adopt/find-a-vet/michigan/index.html",
+    "vets/MI.json"
+   ]
+  },
+  "https://www.sioux-city.org/services/animal-adoption": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/sioux-city-animal-adoption-and-rescue-center-sioux-city/index.html",
+    "dist_adopt/shelters/sioux-city-animal-adoption-and-rescue-center-sioux-city/index.html"
+   ]
+  },
+  "https://www.snakeriveranimalshelter.org/wp-content/uploads/Doggy-Day-Break-Dater-Manual_Draft.pdf": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/snake-river-animal-shelter-idaho-falls/index.html",
+    "dist_adopt/shelters/snake-river-animal-shelter-idaho-falls/index.html"
+   ]
+  },
+  "https://www.socospay.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "https://www.southhyland.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.southhy",
+   "where": [
+    "dist/find-a-vet/minnesota/index.html",
+    "dist_adopt/find-a-vet/minnesota/index.html",
+    "vets/MN.json"
+   ]
+  },
+  "https://www.spcahancockcounty.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/spca-of-hancock-county-trenton/index.html",
+    "dist_adopt/shelters/spca-of-hancock-county-trenton/index.html"
+   ]
+  },
+  "https://www.spotsylvaniasheriff.org/animal-control": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/spotsylvania-county-animal-shelter-fredericksburg/index.html",
+    "dist_adopt/shelters/spotsylvania-county-animal-shelter-fredericksburg/index.html"
+   ]
+  },
+  "https://www.sqspca.org/support/": {
+   "code": 520,
+   "err": null,
+   "where": [
+    "dist/listings/susquehanna-spca-cooperstown/index.html",
+    "dist_adopt/shelters/susquehanna-spca-cooperstown/index.html"
+   ]
+  },
+  "https://www.ssvhvero.com/": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/find-a-vet/florida/index.html",
+    "dist_adopt/find-a-vet/florida/index.html",
+    "vets/FL.json"
+   ]
+  },
+  "https://www.strayrescue.org/adoption-events/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/stray-rescue-of-st-louis-st-louis/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/stray-rescue-of-st-louis-st-louis/index.html"
+   ]
+  },
+  "https://www.strayrescue.org/rovernight/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/stray-rescue-of-st-louis-st-louis/index.html",
+    "dist_adopt/shelters/stray-rescue-of-st-louis-st-louis/index.html"
+   ]
+  },
+  "https://www.sunsetanimal.com/": {
+   "code": null,
+   "err": "URLError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "https://www.swanimalhospital.net/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/oregon/index.html",
+    "dist_adopt/find-a-vet/oregon/index.html",
+    "vets/OR.json"
+   ]
+  },
+  "https://www.swanseama.gov/residents/animal_control/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/town-of-swansea-animal-shelter-swansea/index.html",
+    "dist_adopt/shelters/town-of-swansea-animal-shelter-swansea/index.html"
+   ]
+  },
+  "https://www.tah12883.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://www.talbothumane.org/dog-day-out/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/talbot-humane-easton/index.html",
+    "dist_adopt/shelters/talbot-humane-easton/index.html"
+   ]
+  },
+  "https://www.talbothumane.org/events/list/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/talbot-humane-easton/index.html",
+    "dist_adopt/events/2026-12/index.html",
+    "dist_adopt/events/index.html",
+    "dist_adopt/shelters/talbot-humane-easton/index.html"
+   ]
+  },
+  "https://www.tbeah.com/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://www.thecathospitalofmedia.com/": {
+   "code": 502,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://www.thenoahcenter.org/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/the-noah-center-northwest-organization-for-animal-help-stanwood/index.html",
+    "dist_adopt/shelters/the-noah-center-northwest-organization-for-animal-help-stanwood/index.html"
+   ]
+  },
+  "https://www.thomson-mcduffie.gov/animal": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/mcduffie-county-animal-shelter-thomson/index.html",
+    "dist_adopt/shelters/mcduffie-county-animal-shelter-thomson/index.html"
+   ]
+  },
+  "https://www.thrivepetcare.com/locations/georgia/marietta/sandy-plains-road": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/georgia/index.html",
+    "dist_adopt/find-a-vet/georgia/index.html",
+    "vets/GA.json"
+   ]
+  },
+  "https://www.thrivevet.com/locations/highlands-ranch-colorado": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "https://www.thrivevet.com/locations/texas/plano/legacy/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://www.townofparadise.com/animal": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/paradise-animal-shelter-town-of-paradise-paradise/index.html",
+    "dist_adopt/shelters/paradise-animal-shelter-town-of-paradise-paradise/index.html"
+   ]
+  },
+  "https://www.trentonga.gov/animal-control": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/trenton-dade-animal-center-trenton/index.html",
+    "dist_adopt/shelters/trenton-dade-animal-center-trenton/index.html"
+   ]
+  },
+  "https://www.trilbyanimalhospital.com/": {
+   "code": null,
+   "err": "URLError: [Errno -3] Temporary failure in name resolution",
+   "where": [
+    "dist/find-a-vet/ohio/index.html",
+    "dist_adopt/find-a-vet/ohio/index.html",
+    "vets/OH.json"
+   ]
+  },
+  "https://www.tyngvet.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/massachusetts/index.html",
+    "dist_adopt/find-a-vet/massachusetts/index.html",
+    "vets/MA.json"
+   ]
+  },
+  "https://www.upstateanimalclinic.com/home/": {
+   "code": null,
+   "err": "URLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://www.uvsonline.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://www.vercounty.org/animal-shelter/news/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)",
+   "where": [
+    "dist/listings/vermilion-county-animal-shelter-danville/index.html",
+    "dist_adopt/shelters/vermilion-county-animal-shelter-danville/index.html"
+   ]
+  },
+  "https://www.vetcor.com/salemnh/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/new-hampshire/index.html",
+    "dist_adopt/find-a-vet/new-hampshire/index.html",
+    "vets/NH.json"
+   ]
+  },
+  "https://www.veterinarians-usa.com/usa/ia/veterinarians-cedar-rapids-ia/family-pet-hospital": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/find-a-vet/iowa/index.html",
+    "dist_adopt/find-a-vet/iowa/index.html",
+    "vets/IA.json"
+   ]
+  },
+  "https://www.vhvetgroup.com": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/new-york/index.html",
+    "dist_adopt/find-a-vet/new-york/index.html",
+    "vets/NY.json"
+   ]
+  },
+  "https://www.vitalpet.com/locations/kings-crossing-animal-hospital/": {
+   "code": null,
+   "err": "URLError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/find-a-vet/texas/index.html",
+    "dist_adopt/find-a-vet/texas/index.html",
+    "vets/TX.json"
+   ]
+  },
+  "https://www.walterboroanimalhospital.com/": {
+   "code": null,
+   "err": "URLError: [Errno -2] Name or service not known",
+   "where": [
+    "dist/find-a-vet/south-carolina/index.html",
+    "dist_adopt/find-a-vet/south-carolina/index.html",
+    "vets/SC.json"
+   ]
+  },
+  "https://www.warminsterhorshamvet.com/": {
+   "code": null,
+   "err": "URLError: [Errno 104] Connection reset by peer",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://www.watertownhumanesociety.org/": {
+   "code": null,
+   "err": "URLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+   "where": [
+    "dist/listings/watertown-humane-society-watertown/index.html",
+    "dist_adopt/shelters/watertown-humane-society-watertown/index.html"
+   ]
+  },
+  "https://www.westalabamawatchman.com/bigbee-humane-society-continues-the-fight-to-save-animals/": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/bigbee-humane-society-demopolis/index.html"
+   ]
+  },
+  "https://www.weymouth.ma.us/node/2016": {
+   "code": 404,
+   "err": null,
+   "where": [
+    "dist/listings/town-of-weymouth-police-animal-control-weymouth/index.html",
+    "dist_adopt/shelters/town-of-weymouth-police-animal-control-weymouth/index.html"
+   ]
+  },
+  "https://www.wheatridgeanimal.com/": {
+   "code": null,
+   "err": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)",
+   "where": [
+    "dist/find-a-vet/colorado/index.html",
+    "dist_adopt/find-a-vet/colorado/index.html",
+    "vets/CO.json"
+   ]
+  },
+  "https://www.whitelandsah.com/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/find-a-vet/pennsylvania/index.html",
+    "dist_adopt/find-a-vet/pennsylvania/index.html",
+    "vets/PA.json"
+   ]
+  },
+  "https://www.williamsoncountyil.gov/departments/animal-control/": {
+   "code": null,
+   "err": "RemoteDisconnected: Remote end closed connection without response",
+   "where": [
+    "dist/listings/williamson-county-animal-control-marion/index.html",
+    "dist_adopt/shelters/williamson-county-animal-control-marion/index.html"
+   ]
+  }
+ },
+ "bad_count": 616,
+ "checked": 26654,
+ "generated": "2026-11-30T22:54Z"
+}
