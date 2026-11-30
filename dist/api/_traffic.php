@@ -67,6 +67,14 @@ function sdo_impact_summary(): array {
             if ($n) { $days[$d]['onlinevet_clicks'] = ($days[$d]['onlinevet_clicks'] ?? 0) + $n; $days[$d]["onlinevet_from_$site"] = ($days[$d]["onlinevet_from_$site"] ?? 0) + $n; }
         }
     }
+    // Pet-insurance guide link clicks (added Nov 30, 2026), logged apart from shelter click-throughs.
+    foreach (['dayout', 'adopt'] as $site) {
+        foreach (glob("$priv/clicks_insurance/$site/*.log") ?: [] as $file) {
+            $d = basename($file, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
+            $n = count(file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: []);
+            if ($n) { $days[$d]['insurance_clicks'] = ($days[$d]['insurance_clicks'] ?? 0) + $n; $days[$d]["insurance_from_$site"] = ($days[$d]["insurance_from_$site"] ?? 0) + $n; }
+        }
+    }
     $shelters = [];
     foreach (['dayout' => '#^/listings/([a-z0-9-]+)/#', 'adopt' => '#^/shelters/([a-z0-9-]+)/#'] as $site => $re) {
         foreach (glob("$priv/clicks/$site/*.log") ?: [] as $file) {

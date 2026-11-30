@@ -129,6 +129,7 @@ clicks_p = sum(isum(k, True) for k in ("clicks_from_adopt", "clicks_from_dayout"
 clicks_t = sum(isum(k) for k in ("clicks_from_adopt", "clicks_from_dayout"))
 req_p, req_t = isum("requests_sent", True), isum("requests_sent")
 helped_p = clicks_p + req_p
+ins_p = isum("insurance_clicks", True); ins_t = isum("insurance_clicks")   # pet-insurance guide link on Find a Vet pages (added Nov 30, 2026)
 ov_p = isum("onlinevet_clicks", True); ov_t = isum("onlinevet_clicks")   # online-vet link on Find a Vet pages (test, added Nov 30, 2026)
 top = list((imp.get("top_shelters_by_clicks") or {}).items())[:10]
 def pretty(slug): return " ".join(w.capitalize() if len(w) > 2 else w.upper() for w in slug.split("-"))
@@ -173,6 +174,7 @@ html = f"""<!DOCTYPE html><html><body style="margin:0;background:#fff7ee;font-fa
 <h2 style="color:#e15779;margin:22px 0 6px">🐾 Impact: people you sent to shelters</h2>
 <p style="font-size:15px">Last 15 days: <b>{clicks_p}</b> click-throughs to shelters' own pages and <b>{req_p}</b> outing requests emailed straight to shelters. Since launch: <b>{clicks_t}</b> click-throughs and <b>{req_t}</b> outing requests.</p>
 <p style="font-size:15px">Online vet link (Find a Vet pages, test): <b>{ov_p}</b> clicks in the last 15 days, <b>{ov_t}</b> since it was added on Nov 30, 2026. These are counted apart from shelter click-throughs.</p>
+<p style="font-size:15px">Pet insurance guide link (Find a Vet pages, to petinsurancedatabase.com): <b>{ins_p}</b> clicks in the last 15 days, <b>{ins_t}</b> since it was added on Nov 30, 2026. Also counted apart from shelter click-throughs.</p>
 <img src="{c6}" width="600" style="width:100%;max-width:600px;display:block;margin:6px 0">
 <img src="{c7}" width="600" style="width:100%;max-width:600px;display:block;margin:6px 0">
 <p style="font-size:15px;margin-bottom:4px"><b>Shelters people were sent to most:</b></p><ol style="font-size:14px;margin-top:4px">{top_html}</ol>

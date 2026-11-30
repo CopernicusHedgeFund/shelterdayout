@@ -31,6 +31,13 @@ if (!empty($in['o'])) {
         file_put_contents("$dir/$day.log", (new DateTime('now', $tz))->format('H:i:s') . "\t$vid\t$path\tonlinevet\tvetster.com\n", FILE_APPEND | LOCK_EX);
         http_response_code(204); exit;
     }
+    // Clicks on the pet-insurance guide link (added Nov 30, 2026) are also kept apart from shelter impact.
+    if (preg_match('#^https?://(www\.)?petinsurancedatabase\.com#', $ol)) {
+        $dir = sdo_private() . "/clicks_insurance/$site";
+        if (!is_dir($dir)) @mkdir($dir, 0700, true);
+        file_put_contents("$dir/$day.log", (new DateTime('now', $tz))->format('H:i:s') . "\t$vid\t$path\tinsurance\tpetinsurancedatabase.com\n", FILE_APPEND | LOCK_EX);
+        http_response_code(204); exit;
+    }
     $type = str_starts_with($ol, 'mailto:') ? 'email' : (str_starts_with($ol, 'tel:') ? 'phone'
         : (preg_match('/event|calendar|special/', $ol) ? 'events'
         : (preg_match('/program|volunteer|foster|day-?out|field-?trip|outing|sleepover|adventure|borrow|lounge|cafe/', $ol) ? 'program'
