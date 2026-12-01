@@ -10,6 +10,8 @@
 
 **Stay in the foreground until the job is finished.** Do every step yourself in this one session. No Agent/Task tool, no subagents (the only exception: the foreground "web-fetch" page-reader agent, used just to read web pages when WebFetch is missing), no background commands. Do not end your reply until your scope is saved and pushed. Commit and push after every 20 listings checked.
 
+**A batch push is NOT the end of the job.** "Your scope" means every listing `tools/worklist.py <STATES>` prints, not the first 20. After each push, go straight back to the worklist and take the next listing. Only stop when every listing has checked_on = today or was skipped because its site never appeared in search results (or you are truly out of time). Before your final reply, re-run `python3 tools/worklist.py <STATES>` and count listings whose checked_on is not today; if that number is more than about 10% of your scope and you still have time, keep going. (On 2026-12-01 the NY, OH and GA runs each pushed one batch of 11-20 listings and then ended after 5-11 minutes, leaving 130-160 listings unchecked.)
+
 Follow the data rules in tools/sweep_round5.md (facts only from shelters' own sites and government pages, respect robots.txt, no headless browsers, never use directories as sources). Commit messages: "Monthly check <STATE>: N checked, +E events, -P past events, +G programs, F fixes".
 
 ## The fast path
