@@ -355,9 +355,16 @@ def write(path, content):
     p.write_text(content)
 
 
-def row_html(r, show_state=True):
+def row_html(r, show_state=True, bare=False):
     loc = f"{esc(r['city'])}, {r['state']}" if show_state else esc(r["city"])
     types = " ".join(r["types"])
+    if bare:  # static guide pages: no filter script reads the data-* attributes, so leave them out (keeps big guides small)
+        return f"""<tr>
+<td class="org"><a href="/listings/{r['slug']}/">{esc(r['org'])}{seo.tracer("SDO", "/listings/" + r["slug"] + "/")}</a><div class="prog">{esc(r['program'])}</div></td>
+<td>{loc}</td>
+<td>{''.join(ICONS[t] for t in r['types'])}{esc(r['offers'])}<div class="animal">{esc(r['animals'])}</div></td>
+<td>{badge(r['status'])}</td>
+</tr>"""
     ll = coords(r["city"], r["state"])
     return f"""<tr data-ll="{(str(ll[0]) + ',' + str(ll[1])) if ll else ''}" data-state="{r['state']}" data-animals="{esc(r['animals'])}" data-types="{types}" data-status="{esc(r['status'])}" data-q="{esc((r['org']+' '+r['city']+' '+r['state_name']+' '+r['program']).lower())}">
 <td class="org"><a href="/listings/{r['slug']}/">{esc(r['org'])}{seo.tracer("SDO", "/listings/" + r["slug"] + "/")}</a><div class="prog">{esc(r['program'])}</div></td>
@@ -367,8 +374,8 @@ def row_html(r, show_state=True):
 </tr>"""
 
 
-def table(rows, show_state=True, lazy_src=None):
-    body = "\n".join(row_html(r, show_state) for r in rows)
+def table(rows, show_state=True, lazy_src=None, bare=False):
+    body = "\n".join(row_html(r, show_state, bare) for r in rows)
     if lazy_src:  # home page: rows are loaded only when someone searches
         (DIST / lazy_src.lstrip("/")).parent.mkdir(parents=True, exist_ok=True)
         (DIST / lazy_src.lstrip("/")).write_text(json.dumps(body, ensure_ascii=False))
@@ -1306,7 +1313,7 @@ def build_guides(progs):
 <h1>{esc(g['h1'])}</h1>
 <div class="prose"><p class="lede">{esc(g['intro'])}</p></div>
 <h2>{len(lst)} programs</h2>
-{table(lst)}
+{table(lst, bare=True)}
 <h2>Good to know</h2>
 {faq_html}"""
         write(path, page(g["title"], g["desc"], body, path, faq_ld + crumbs_ld([("Home", "/"), (g["h1"], path)])))

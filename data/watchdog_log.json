@@ -404,5 +404,16 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 07:55Z-10:55Z (25 min to 3 h ago). Finished and passed: M06 VA 121/139, M07 NC/DE/DC 135/143 (24 min), M08 PA 113/125 (37 min), M09 IN/MD 143/152 (31 min), M10 CT/MA 164/183 (41 min), M11 KY/NE/SD/ND 123/147 (34 min), M12 MO/KS 125/137 (40 min); all over half their scope, so the 08:55Z batch-push fix worked. Still running with commits: M13 TN/MS (TN 78/87, MS 1/36), M14 AL/LA (AL 71/83, LA 23/66). M15 NJ/AZ fired 10:35Z, too new to judge. No quarterly sweeps in window. Unchanged from 09:05Z: NY 18/172, OH 23/177, GA 16/149 (failed before this window). Build: 4072 ShelterAdoption shelters, 690 events, 12603 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, all JSON loads, 0 duplicates, 0 past events. Live: build passes, deploy current; no own-page fetches. Outreach: 2026-11-30 40 shelters + 8 press; today's window not open yet (before 7am Mountain). No email."
+ },
+ {
+  "at": "2026-12-01T12:55Z",
+  "runs_checked": 11,
+  "failed": [],
+  "causes_fixed": [
+   "build.py: guide pages no longer emit the unused per-row data-* filter attributes; /volunteer-at-an-animal-shelter/ was 900010 bytes (over site_check's 900000 limit), now 737774"
+  ],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 09:49Z-12:24Z (25 min to 3 h ago). Finished and passed: M12 MO/KS 125/137 (40 min), M13 TN/MS 109/123 (52 min), M14 AL/LA 131/149 (39 min), M15 NJ/AZ 126/144 (46 min), M16 WI/MN 133/138 (31 min), M17 WA/OR/AK/HI 145/157 (41 min), M18 OK/AR 136/157 (44 min), M19 IA/SC 125/132 (44 min), M20 CO/UT/NM 134/150 (54 min), M21 WV/RI/VT/NH/ME 131/148 (41 min). Still running with commits: M22 ID/MT/WY/NV 84/120 (NV 2/31 so far). M23 TX fired 12:36Z, too new to judge. No quarterly sweeps in window. Unchanged since 09:05Z: NY 18/172, OH 23/177, GA 16/149 (failed before this window). Build: 4066 ShelterAdoption shelters, 726 events, 12587 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages after fix, 0 conflict markers, all JSON loads, 0 duplicates, 0 past events (by end date). Live: build passes, deploy current; no own-page fetches. Outreach: 2026-11-30 40 shelters + 8 press; today's window opens 14:00Z. No email."
  }
 ]
