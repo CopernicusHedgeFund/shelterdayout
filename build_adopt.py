@@ -92,7 +92,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 <body>
 <header class="site"><div class="wrap">
 <a class="logo" href="/">{logo_html()}</a>
-<nav class="main"><a href="/#find">Find a shelter</a><a href="/events/">Adoption events</a><a href="/guides/">Guides</a><a href="/find-a-vet/">Find a vet</a><a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Pet insurance</a><a href="{SDO}/" rel="noopener">Dog day outs</a></nav>
+<nav class="main"><a href="/#find">Find a shelter</a><a href="/events/">Adoption events</a><a href="/guides/">Guides</a><a href="/find-a-vet/">Find a vet</a><a href="/shop/">Shop</a><a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Pet insurance</a><a href="{SDO}/" rel="noopener">Dog day outs</a></nav>
 </div></header>
 <main><div class="wrap">
 {body}
@@ -102,7 +102,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 <p><a href="/guides/">All guides</a><a href="/adopt-a-shelter-pet/">Adopt a shelter pet</a><a href="/how-to-adopt-a-dog/">How to adopt a dog</a><a href="/how-to-adopt-a-cat/">How to adopt a cat</a><a href="/adoption-checklist/">Adoption checklist</a><a href="/adoption-fees/">Adoption fees</a><a href="/fee-waived-adoption-events/">Fee-waived events</a><a href="/cities/">Browse by city</a></p>
 <p><a href="/questions-to-ask-before-adopting/">Questions to ask</a><a href="/first-week-with-a-rescue-dog/">First week home</a><a href="/adopting-a-senior-dog/">Senior dogs</a><a href="/fostering-vs-adopting/">Fostering vs adopting</a><a href="/adopting-a-dog-with-kids/">Adopting with kids</a></p>
 <p><a href="/puppy-adoption/">Puppy adoption</a><a href="/kitten-adoption/">Kitten adoption</a><a href="/rescue-dogs-near-me/">Rescue dogs</a><a href="/humane-society-near-me/">Humane societies</a><a href="/animal-control-near-me/">Animal control</a></p>
-<p><a href="/about/">About</a><a href="/events/">Adoption events</a><a href="/events/this-weekend/">Events this weekend</a><a href="/counties/">Shelters by county</a><a href="{SDO}/suggest/" rel="noopener">Suggest a shelter</a><a href="/badge/">Website badge</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
+<p><a href="/about/">About</a><a href="/shop/">Shop</a><a href="/events/">Adoption events</a><a href="/events/this-weekend/">Events this weekend</a><a href="/counties/">Shelters by county</a><a href="{SDO}/suggest/" rel="noopener">Suggest a shelter</a><a href="/badge/">Website badge</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
 <p>Follow us: <a href="https://www.facebook.com/shelteradoption" rel="noopener">Facebook</a><a href="https://www.instagram.com/shelteradoptionhq/" rel="noopener">Instagram</a></p>
 <p>{BRAND} is a free directory of animal shelters. We don't place animals or handle adoptions; each shelter runs its own adoption process. Listings are checked monthly, but details change, so confirm with the shelter before you go.</p>
 <p>Not ready to adopt? <a href="{SDO}/" rel="noopener">ShelterDayOut</a>, our sister site, lists shelters that let you take a dog out for the day.</p>
@@ -674,6 +674,12 @@ GUIDES = {
 }
 
 
+def build_shop():
+    import shop
+    title, desc, body = shop.shop_page("adopt", BRAND)
+    write("/shop/", page(f"{title} | {BRAND}", desc, body, "/shop/", crumbs_ld([("Home", "/"), ("Shop", "/shop/")])))
+
+
 def build_guides():
     for path, (title, desc, h1, html_) in GUIDES.items():
         ic = {"/how-to-adopt-a-dog/": "puppy", "/how-to-adopt-a-cat/": "kitten", "/adoption-checklist/": "checklist", "/adoption-fees/": "home", "/questions-to-ask-before-adopting/": "checklist", "/first-week-with-a-rescue-dog/": "puppy", "/adopting-a-senior-dog/": "puppy", "/fostering-vs-adopting/": "home", "/adopting-a-dog-with-kids/": "puppy"}.get(path, "home")
@@ -798,6 +804,7 @@ def main(rows=None):
     build_cities(rows)
     build_counties(rows)
     build_guides()
+    build_shop()
     build_keyword_pages(rows)
     build_static(rows)
     sdo.build_vets(DIST, page, write, BRAND, crumbs_ld, f"{SDO}/suggest/")

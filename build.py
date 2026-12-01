@@ -310,7 +310,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 <body>
 <header class="site"><div class="wrap">
 <a class="logo" href="/">{LOGO}<span>Shelter<b>DayOut</b></span></a>
-<nav class="main"><a href="/#find">Find an outing</a><a href="/events/">Adoption events</a><a href="/cats/">Cats</a><a href="/guides/">Guides</a><a href="/find-a-vet/">Find a vet</a><a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Pet insurance</a><a href="/for-shelters/">For shelters</a><a href="https://shelteradoption.com/" rel="noopener">Adopt</a></nav>
+<nav class="main"><a href="/#find">Find an outing</a><a href="/events/">Adoption events</a><a href="/cats/">Cats</a><a href="/guides/">Guides</a><a href="/find-a-vet/">Find a vet</a><a href="/shop/">Shop</a><a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Pet insurance</a><a href="/for-shelters/">For shelters</a><a href="https://shelteradoption.com/" rel="noopener">Adopt</a></nav>
 </div></header>
 <main><div class="wrap">
 {body}
@@ -319,7 +319,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 <footer class="site"><div class="wrap">
 <div class="logo">{LOGO}<span>Shelter<b>DayOut</b></span></div>
 <p><a href="/guides/">All guides</a><a href="/cities/">Programs by city</a><a href="/counties/">Programs by county</a><a href="/rent-a-dog/">Rent or borrow a dog</a><a href="/shelter-dog-sleepovers/">Shelter dog sleepovers</a><a href="/hike-with-a-shelter-dog/">Hike with a shelter dog</a><a href="/doggy-day-out/">Doggy day out</a><a href="/foster-a-dog-for-a-day/">Foster a dog for a day</a><a href="/volunteer-at-an-animal-shelter/">Volunteer at a shelter</a><a href="/cities/">Browse by city</a><a href="/events/">Adoption events</a></p>
-<p><a href="/about/">About</a><a href="/how-it-works/">How it works</a><a href="/cats/">Cats</a><a href="/for-shelters/">For shelters</a><a href="/suggest/">Suggest a shelter</a><a href="/report/">National report</a><a href="/new-programs/">New programs</a><a href="/for-shelters/badge/">Website badge</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
+<p><a href="/about/">About</a><a href="/shop/">Shop</a><a href="/how-it-works/">How it works</a><a href="/cats/">Cats</a><a href="/for-shelters/">For shelters</a><a href="/suggest/">Suggest a shelter</a><a href="/report/">National report</a><a href="/new-programs/">New programs</a><a href="/for-shelters/badge/">Website badge</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
 <p>Follow us: <a href="https://www.facebook.com/shelterdayout" rel="noopener">Facebook</a><a href="https://www.instagram.com/shelterdayout/" rel="noopener">Instagram</a></p>
 <p>{BRAND} is a free directory. We don't run outings or handle bookings; each shelter sets its own rules. Listings are checked monthly, but details change, so confirm with the shelter before you go.</p>
 <p>Ready to adopt? <a href="https://shelteradoption.com/" rel="noopener">ShelterAdoption</a>, our sister site, lists every shelter near you plus upcoming adoption events.</p>
@@ -1659,6 +1659,9 @@ def main():
     build_events(rows)
     build_cities(progs)
     build_counties(progs)
+    import shop
+    _t, _d, _b = shop.shop_page("dayout", BRAND)
+    write("/shop/", page(f"{_t} | {BRAND}", _d, _b, "/shop/", crumbs_ld([("Home", "/"), ("Shop", "/shop/")])))
     build_guides(progs)
     build_vets()
     me = sys.modules[__name__]
