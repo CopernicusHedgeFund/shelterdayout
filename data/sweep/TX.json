@@ -43,7 +43,7 @@
   "offers": "Day trip, overnight or weekend",
   "url": "https://www.petcirclewaco.org/Programs/Animal-Adventures",
   "notes": "Bark Break: day outing (neighborhood walk, Cameron Park, or home). Pick a dog, fill out a form at the front desk and show valid ID. Sleepover Rover: overnight or weekend check-out, also works as a no-commitment adoption trial. Adoption center hours Mon-Fri noon-6pm, Sat 10am-5pm, Sun 1-5pm.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "FrontDesk@petcirclewaco.org",
   "email_main": "FrontDesk@petcirclewaco.org",
   "events": [
@@ -52,6 +52,12 @@
     "title": "First Friday FREE Adoptions",
     "url": "https://www.petcirclewaco.org/Events",
     "place": "Pet Circle Regional Animal Center, 2032 Circle Road, Waco 76706"
+   },
+   {
+    "date": "2026-12-05",
+    "title": "Half Price Adoptions every weekend (50% off, 10am-5pm)",
+    "url": "https://www.petcirclewaco.org/Events/Weekends",
+    "place": "Pet Circle Regional Animal Center, 2032 Circle Road, Waco"
    },
    {
     "date": "2026-12-12",
@@ -64,7 +70,7 @@
   "phone": "(254) 754-1454",
   "events_url": "https://www.petcirclewaco.org/Events",
   "programs_url": "https://www.petcirclewaco.org/Programs/Animal-Adventures",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -185,15 +191,16 @@
   "offers": "Day trip, weekend",
   "url": "https://aggielandhumane.org/dog-day-out/",
   "notes": "18+. Back by 4pm and reachable by phone. Sign up online.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@aggielandhumane.org",
   "source_list": "",
   "phone": "(979) 775-5755",
   "programs_url": "https://aggielandhumane.org/dog-day-out/",
   "events_url": "https://aggielandhumane.org/upcoming-events/",
   "contact_url": "https://aggielandhumane.org/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events": []
  },
  {
   "state": "TX",
@@ -244,7 +251,7 @@
   "offers": "Day trip, weekend sleepover",
   "url": "https://www.pvastx.org/short-term-foster",
   "notes": "Paw-Jama Party: weekend foster, pick up Fri/Sat, return Sun/Mon (supplies provided). Tails Around Town: few-hour day outing, check out in the morning and return by closing. Complete foster questionnaire first; PVAS matches you with a dog. Pickup at the Trenton Center (2501 W Trenton Rd) or the Laurie P. Andrews Center (2451 N US Expressway 281), Edinburg, from 12pm. Questions: foster@pvastx.org or text 956-278-0702.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "foster@pvastx.org",
   "email_main": "info@pvastx.org",
   "source_list": "",
@@ -252,7 +259,7 @@
   "events_url": "https://www.pvastx.org/events",
   "programs_url": "https://www.pvastx.org/short-term-foster",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -264,7 +271,7 @@
   "offers": "Day trip, overnight",
   "url": "https://www.victoriacountytx.gov/page/animal.control.Doggy%20day%20out",
   "notes": "Members of the public take shelter dogs on outings (hikes, beach or lake trips, pet-friendly restaurants, or a sleepover at home) after only a brief orientation, with no minimum number of outings.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "animalservices@vctx.org",
   "source_list": "",
@@ -272,7 +279,7 @@
   "events": [],
   "programs_url": "https://www.victoriacountytx.gov/page/animal.control.Doggy%20day%20out",
   "contact_url": "https://www.victoriacountytx.gov/178/Animal-Services",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -361,14 +368,52 @@
   "offers": "Day trip",
   "url": "https://www.hsnt.org/doggy-day-out",
   "notes": "Registered volunteers take an adoptable dog out for a few hours or a full day; review the handbook and complete the volunteer form, adult handler 18+, cell phone needed. HSNT supplies leash, seat belt, water bowl and poop bags.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "fwadoptions@hsnt.org",
   "email_main": "fwadoptions@hsnt.org",
   "source_list": "",
   "phone": "(817) 332-4768",
   "programs_url": "https://www.hsnt.org/doggy-day-out",
-  "events_url": "https://www.hsnt.org/mega",
-  "checked_on": "2026-11-28"
+  "events_url": "https://www.hsnt.org/offsite-adoption-events",
+  "checked_on": "2026-12-01",
+  "events": [
+   {
+    "date": "2026-12-02",
+    "title": "PetSmart Adoption Event at Montgomery Plaza (10am-3pm)",
+    "url": "https://www.hsnt.org/offsite-adoption-events",
+    "place": "PetSmart, 415 Carroll St, Fort Worth"
+   },
+   {
+    "date": "2026-12-03",
+    "title": "Petco Presidio Adoption Event (10am-3pm)",
+    "url": "https://www.hsnt.org/offsite-adoption-events",
+    "place": "Petco, 2241 Porter Creek Dr, Fort Worth"
+   },
+   {
+    "date": "2026-12-04",
+    "title": "PetSmart Adoption Event at Lake Worth (10am-3pm)",
+    "url": "https://www.hsnt.org/offsite-adoption-events",
+    "place": "PetSmart, 6572 Lake Worth Blvd, Fort Worth"
+   },
+   {
+    "date": "2026-12-04",
+    "title": "PetSmart Adoption Event at Montgomery Plaza (10am-3pm)",
+    "url": "https://www.hsnt.org/offsite-adoption-events",
+    "place": "PetSmart, 415 Carroll St, Fort Worth"
+   },
+   {
+    "date": "2026-12-11",
+    "title": "Watauga Petco Adoption Event (10am-3pm)",
+    "url": "https://www.hsnt.org/offsite-adoption-events",
+    "place": "Petco, 8004 Denton Hwy #132, Watauga"
+   },
+   {
+    "date": "2026-12-11",
+    "title": "Petco Presidio Adoption Event (10am-3pm)",
+    "url": "https://www.hsnt.org/offsite-adoption-events",
+    "place": "Petco, 2241 Porter Creek Dr, Fort Worth"
+   }
+  ]
  },
  {
   "state": "TX",
@@ -401,16 +446,24 @@
   "offers": "Day trip",
   "url": "https://www.hsnt.org/doggy-day-out",
   "notes": "Registered HSNT volunteers take a shelter dog out for a few hours or a full day (hike, pup cup, park); HSNT supplies leash, seat belt and water bowl. Sign up with the Doggy Day Out volunteer form after reading the handbook.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "keller@hsnt.org",
   "email_main": "keller@hsnt.org",
   "phone": "(817) 743-4711",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/2244906298",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-05",
+    "title": "The Polar Express PJ's & Pets: Open House",
+    "url": "https://www.hsnt.org/events",
+    "place": "330 Rufe Snow Dr"
+   }
+  ],
   "programs_url": "https://www.hsnt.org/doggy-day-out",
   "contact_url": "https://www.hsnt.org/contact-us",
-  "checked_on": "2026-11-29"
+  "checked_on": "2026-12-01",
+  "events_url": "https://www.hsnt.org/events"
  },
  {
   "state": "TX",
@@ -504,14 +557,14 @@
   "offers": "Day trip, weekend",
   "url": "https://www.operationkindness.org/foster/",
   "notes": "Kindness on the Go: day-foster an adult shelter dog for an hour up to a full day, no appointment needed after signing up through the foster application; leash, harness and itinerary provided at pickup in Carrollton. Friends for the Weekend: 1-3 day stay with an adult dog, 18+, no experience needed, supplies provided. Foster First also allows a pet home for up to 3 days as an adoption trial.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "foster@operationkindness.org",
   "email_main": "",
   "phone": "(972) 418-7297",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/10157155115",
   "programs_url": "https://www.operationkindness.org/foster/",
-  "events_url": "https://www.operationkindness.org/community-events/",
+  "events_url": "https://www.operationkindness.org/events/",
   "contact_url": "https://www.operationkindness.org/contact/",
   "events": [
    {
@@ -522,7 +575,7 @@
     "place": "Galleria Dallas, Level 1 near Banana Republic, Dallas"
    }
   ],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -777,7 +830,7 @@
   "offers": "Cat lounge visits (book online)",
   "url": "https://www.cathavenlounge.com/",
   "notes": "Cat lounge at 23015 Colonial Pkwy Ste B205, Katy, with adoptable cats from local rescues (adoptions through the rescue). Visits are about an hour; booking online recommended, walk-ins wait if at capacity. Open Tue-Sun.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "lounge.cathaven@gmail.com",
   "phone": "(346) 550-6661",
@@ -787,7 +840,7 @@
   "events_url": "https://www.cathavenlounge.com/events",
   "programs_url": "https://www.cathavenlounge.com/faqs",
   "contact_url": "https://www.cathavenlounge.com/contact",
-  "checked_on": "2026-11-29"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -999,7 +1052,7 @@
   "offers": "Day trip, weekend",
   "url": "https://spca.org/borrow-a-buddy/",
   "notes": "Take an SPCA of Texas shelter dog out for a few hours, a day or a weekend (hikes, pup cups, couch time). Submit the foster application choosing Borrow-A-Buddy (processing 24-72 hours); must be 18+ and live within 50 miles of the Dallas Animal Care Center; background check may be required.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "foster@spca.org",
   "email_main": "spca@spca.org",
   "phone": "(214) 742-7722",
@@ -1017,7 +1070,7 @@
     "place": "NorthPark Center, Dallas"
    }
   ],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -1029,7 +1082,7 @@
   "offers": "",
   "url": "https://www.littleelm.org/81/Animal-Services",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "AnimalControl@littleelm.org",
   "phone": "(972) 377-1898",
@@ -1038,7 +1091,7 @@
   "contact_url": "https://www.littleelm.org/81/Animal-Services",
   "events_url": "https://www.littleelm.org/calendar.aspx?CID=38",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -1357,7 +1410,7 @@
   "offers": "Day out, weekend and holiday stays",
   "url": "https://www.burlesontx.com/2684/Borrowed-Buddies-Program",
   "notes": "Take an adoptable shelter pet for a day out or a weekend stay (Saturday 3:30pm to Tuesday 11am), plus holiday stays. Apply with the Borrowed Buddies application on the city site; rules are in the program SOP.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "phone": "(817) 426-9283",
@@ -1366,7 +1419,7 @@
   "events": [],
   "programs_url": "https://www.burlesontx.com/2684/Borrowed-Buddies-Program",
   "contact_url": "https://www.burlesontx.com/directory.aspx",
-  "checked_on": "2026-11-29"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -1576,17 +1629,17 @@
   "offers": "Field trip, sleepover, weekend/week-long foster",
   "url": "https://gchscc.org/get-involved/volunteer/tails-around-town/",
   "notes": "Community members take a dog out for a few hours or overnight: fill out the foster application, visit during open hours, get matched to a dog, then return it with photos and notes. Shelter: 3118 Cabaniss Pkwy, Corpus Christi.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "volunteer@gchscc.org",
   "email_main": "",
   "phone": "(361) 225-0845",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/961475080",
   "events": [],
-  "programs_url": "https://gchscc.org/get-involved/volunteer/tails-around-town/",
+  "programs_url": "https://gchscc.org/get-involved/foster/",
   "events_url": "https://gchscc.org/events/",
   "contact_url": "https://gchscc.org/",
-  "checked_on": "2026-11-29"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -2010,7 +2063,7 @@
   "offers": "Day trip",
   "url": "https://www.cityofbrenham.org/city_government/departments/animal_services/volunteering.php",
   "notes": "Registered volunteers over 18 can take a shelter dog on a Doggy Day Out after an extra in-person application and approval. Volunteer orientation is the second Tuesday of each month at 5:15pm (apply online first).",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "animalservices@cityofbrenham.org",
   "phone": "(979) 337-7351",
@@ -2020,7 +2073,7 @@
   "programs_url": "https://www.cityofbrenham.org/city_government/departments/animal_services/volunteering.php",
   "events_url": "https://www.cityofbrenham.org/city_government/departments/animal_services/events.php",
   "contact_url": "https://www.cityofbrenham.org/city_government/departments/animal_services/index.php",
-  "checked_on": "2026-11-29"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -2110,7 +2163,7 @@
   "offers": "Day trip",
   "url": "https://harkerheights.gov/pac-services",
   "notes": "Adults 18+. Sign-outs start 10am Mon-Sat; dogs back by 3pm. Stop by the center at 403 Indian Trail and fill out the liability waiver. Phone 254-953-5472.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "contactus@harkerheights.gov",
   "source_list": "shelter website",
@@ -2118,7 +2171,7 @@
   "events": [],
   "programs_url": "https://www.harkerheights.gov/pac-services",
   "contact_url": "https://www.harkerheights.gov/departments/pac",
-  "checked_on": "2026-11-29"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -2240,14 +2293,15 @@
   "offers": "Day trip, overnight",
   "url": "https://www.fortworthtexas.gov/departments/code-compliance/animals/foster-program",
   "notes": "FWACC's foster page offers short-term placements such as 'just an afternoon out', day camp or an overnight sleepover to give pets a break from the shelter; sign up through the foster program and email FWACCfoster@fortworthtexas.gov for details. Volunteers also run the Fort Woof Run Club.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "FWACCfoster@fortworthtexas.gov",
   "email_main": "",
   "source_list": "shelter website",
   "events": [],
   "programs_url": "https://www.fortworthtexas.gov/departments/code-compliance/animals/foster-program",
   "contact_url": "https://www.fortworthtexas.gov/contact",
-  "checked_on": "2026-11-29"
+  "checked_on": "2026-12-01",
+  "phone": "(817) 392-1234"
  },
  {
   "state": "TX",
@@ -2300,7 +2354,7 @@
   "offers": "Day trip",
   "url": "https://baytown.org/1425/Doggie-Dates",
   "notes": "Tuesdays, Thursdays and Saturdays: check out 8:30-11am, return 12-5pm. Must be 18+ with valid ID; complete the online sign-up form, sign the foster contract, and fill out a report card after the outing.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "foster@baytown.org",
   "email_main": "animalcontrol@baytown.org",
   "source_list": "shelter website",
@@ -2308,7 +2362,7 @@
   "events": [],
   "programs_url": "https://baytown.org/1425/Doggie-Dates",
   "contact_url": "https://www.baytown.org/1160/Animal-Services",
-  "checked_on": "2026-11-29"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -2361,7 +2415,7 @@
   "offers": "Day trip, short-term foster (overnight+)",
   "url": "https://www.fortbendcountytx.gov/sites/default/files/document-central/document-central/animal-services-documents/upcoming-events/april-2024/Fort-Bend-County-Animal-Services-Fostering-Programs-(2).pdf",
   "notes": "County fostering-programs flyer (April 2024) lists a Doggy Day Trip: take a fixed, adoption-ready dog on a short outing during kennel hours and send photos afterward; not found on the current site (Nov 2026). The current site offers Foster Adoption Ambassador: anyone can pick a dog at the shelter, take it home and to dog-friendly places and adoption events, ideally until adopted within two weeks.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "lifesavingprograms@fortbendcountytx.gov",
   "source_list": "shelter website",
@@ -2369,7 +2423,8 @@
   "programs_url": "https://www.fortbendcountytx.gov/government/departments/health-and-human-services/animal-services/lifesaving-programs/foster-with-fbcas/foster-adoption-ambassador",
   "events_url": "https://www.fortbendcountytx.gov/upcoming-events",
   "contact_url": "https://www.fortbendcountytx.gov/government/departments/health-and-human-services/animal-services/contact-us",
-  "checked_on": "2026-11-29"
+  "checked_on": "2026-12-01",
+  "phone": "(281) 342-3411"
  },
  {
   "state": "TX",
@@ -2735,7 +2790,7 @@
   "offers": "Day trip",
   "url": "https://www.midlandtexas.gov/1512/Doggy-Day-Out",
   "notes": "Adults 18+ with valid ID attend a short orientation, sign waivers and the sign-in/out log, then take a shelter dog on a leashed outing within Midland city limits (within 15 minutes of the shelter, no dog parks) and return it on schedule with photos and a feedback form. No overnight option listed.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "njordan@midlandtexas.gov",
   "email_main": "animalservices@midlandtexas.gov",
   "source_list": "shelter website",
@@ -2743,7 +2798,7 @@
   "events": [],
   "programs_url": "https://www.midlandtexas.gov/1512/Doggy-Day-Out",
   "contact_url": "https://www.midlandtexas.gov/404/Animal-Services",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -2851,7 +2906,7 @@
   "offers": "Day trip",
   "url": "https://www.mcaspets.org/about-3",
   "notes": "Take a medium or large shelter dog out for some fresh air (coffee run, park stroll or a cozy hangout); book a slot online through the shelter's Foster for the Day booking page linked from the Dog Day Out page.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "shelter.counter@mctx.org",
   "source_list": "shelter website",
@@ -2860,7 +2915,7 @@
   "programs_url": "https://www.mcaspets.org/about-3",
   "contact_url": "https://www.mcaspets.org/contact",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -2891,16 +2946,24 @@
   "offers": "Day trip, overnight, weekend, holiday foster",
   "url": "https://www.leaguecitytx.gov/3906/Foster",
   "notes": "Dog Day Getaway: stop by the shelter (755 W Walker St) during business hours to take a dog on a short outing or field trip. Sleepovers/weekend and Home for the Holidays short-term fosters also offered.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "FosterAPet@leaguecitytx.gov",
   "email_main": "LCACvolunteer@LeagueCityTX.gov",
   "source_list": "shelter website",
   "phone": "(281) 554-1377",
-  "events_url": "https://www.leaguecity.com/calendar.aspx?CID=75",
+  "events_url": "https://leaguecitytx.gov/m/newsflash",
   "programs_url": "https://www.leaguecity.com/3906/Foster",
   "contact_url": "https://www.leaguecity.com/3926/Contact-Us",
-  "events": [],
-  "checked_on": "2026-11-28"
+  "events": [
+   {
+    "date": "2026-12-01",
+    "end": "2026-12-10",
+    "title": "Holiday Hope: 50% off adoptions (Empty the Shelters)",
+    "url": "https://leaguecitytx.gov/m/newsflash/Home/Detail/6486",
+    "place": "League City Animal Care, 755 W Walker St, League City"
+   }
+  ],
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -2912,14 +2975,14 @@
   "offers": "Day trip",
   "url": "https://www.gchd.org/animal-services/galveston-county-animal-resource-center",
   "notes": "GCHD's ARC page lists a Borrow-A-Dog program letting citizens take a pet out for the day; details/sign-up not posted. Shelter at 3412 Loop 197 N, Texas City; open Tue-Sat.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "acr@gchd.org",
   "source_list": "shelter website",
   "phone": "(409) 948-2485",
   "programs_url": "https://www.gchd.org/animal-services/volunteering-at-the-arc",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -2990,14 +3053,14 @@
   "offers": "Day trip",
   "url": "https://www.missouricitytx.gov/398/Adopt-A-Pet",
   "notes": "Listed on the shelter's own website; contact the shelter to confirm details.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(281) 403-8707",
   "contact_url": "https://www.missouricitytx.gov/92/Animal-Services",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -3029,15 +3092,15 @@
   "offers": "Day trip (up to 3 hours), holiday overnight",
   "url": "https://www.mansfieldtexas.gov/2210/Doggy-Day-Out",
   "notes": "Doggy Day Out: come in during open hours with ID, fill out a short registration and sign the agreement, then take a shelter dog out for up to 3 hours (dogs checked out after 1pm must be back by 4pm); Doggy Night Out is an approved short-term foster over holiday and long-weekend closures, with dogs back by 10:30am the next business day.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(817) 276-4200",
   "events": [],
-  "events_url": "https://www.mansfieldtexas.gov/1940/Events",
+  "events_url": "https://mansfieldtexas.gov/1940/Events-Programs",
   "programs_url": "https://www.mansfieldtexas.gov/2175/Programs",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -3107,7 +3170,7 @@
   "offers": "Day trip",
   "url": "https://www.cowtx.org/2009/Doggy-Days-Out-Program",
   "notes": "Approved applicants 18+ with photo ID take one staff-selected shelter dog out for a few hours (walk, car ride, pet-friendly store or home); pick up 9-11am, return the same day by 6pm Mon-Fri or 5pm Sat. Leash, bags, water, treats and adopt-me bandana provided; apply with the form on the program page.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "AServices@WataugaTX.org",
   "email_main": "AServices@WataugaTX.org",
   "source_list": "shelter website",
@@ -3116,7 +3179,7 @@
   "programs_url": "https://www.cowtx.org/2009/Doggy-Days-Out-Program",
   "events_url": "https://www.cowtx.org/1692/Adoption-Promotions",
   "contact_url": "https://www.cowtx.org/814/Animal-Services",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -3243,16 +3306,16 @@
   "offers": "Day trip",
   "url": "https://sanmarcostx.gov/3843/Dogs-Day-Out-Program",
   "notes": "Mon, Fri, Sat, Sun 8:30am-noon and Wednesday all day. Submit the DDO application, pick a timeslot by email, then pick up at 750 River Road; valid government photo ID required, no need to be a volunteer. No dog parks or contact with other dogs.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "foster@sanmarcostx.gov",
-  "email_main": "foster@sanmarcostx.gov",
+  "email_main": "animalservicesinfo@sanmarcostx.gov",
   "source_list": "shelter website",
   "phone": "(512) 805-2650",
   "events_url": "https://sanmarcostx.gov/CivicAlerts.aspx?CID=39",
   "programs_url": "https://sanmarcostx.gov/3843/Dogs-Day-Out-Program",
   "contact_url": "https://sanmarcostx.gov/203/Animal-Services",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -3453,7 +3516,7 @@
   "offers": "Day trip; 1-3 day foster-to-adopt",
   "url": "https://www.seguintexas.gov/1404/Dogs-Day-out",
   "notes": "Community members visit the shelter, choose a dog, sign the Dog Day Out foster agreement and take it out (park, dog-friendly store or cafe, walk, or a day at home), returning it at the agreed time; leash, harness and Adopt Me vest provided. Shelter at 555 Fred Byrd Dr, open Mon-Fri 9-5, Sat 9:30-noon.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "animalservices@seguintexas.gov",
   "source_list": "shelter website",
@@ -3461,7 +3524,7 @@
   "programs_url": "https://www.seguintexas.gov/167/Programs",
   "contact_url": "https://www.seguintexas.gov/158/Animal-Services",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -3735,7 +3798,7 @@
   "offers": "Reading to shelter animals (kids K-6)",
   "url": "https://hshc-paws.org/volunteer/",
   "notes": "Children in grades K-6 read aloud to adoptable dogs and cats year-round; schedule a visit in advance and bring a book from home if you like. Shelter open Mon-Fri 10am-4:30pm.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
@@ -3744,7 +3807,7 @@
   "events_url": "https://hshc-paws.org/category/news-and-events/",
   "contact_url": "https://hshc-paws.org/contact-us/",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -3832,7 +3895,7 @@
   "offers": "Day trip",
   "url": "https://www.spcapolk.org/volunteer",
   "notes": "Volunteers apply online and can then take a dog out for a day; the shelter also holds guided Dog Day Out walks at Lake Livingston State Park, and solo or group visits to the cattery are welcome. 802 S. Houston Ave, Livingston.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "contact@spcapolk.org",
   "source_list": "shelter website",
@@ -3847,7 +3910,7 @@
   "phone": "(936) 755-3020",
   "events_url": "https://www.spcapolk.org/upcomingevents",
   "programs_url": "https://www.spcapolk.org/volunteer",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -4565,7 +4628,7 @@
   "offers": "Day trip, 1-2 night sleepover",
   "url": "https://www.rgvhs.org/foster",
   "notes": "Field Trip: take an adult dog out for the day (walk, home visit, car ride, drive-thru treat), on leash and away from other animals, back an hour before closing. Sleepover: take an adult dog home for a night or two. Apply with the online form, then come by Mon-Fri 1-5pm.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "admin@rgvhs.org",
   "source_list": "shelter website",
@@ -4574,7 +4637,7 @@
   "events_url": "https://www.rgvhs.org/events",
   "contact_url": "https://www.rgvhs.org/",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -4714,7 +4777,7 @@
   "offers": "Day trip",
   "url": "https://www.collincountytx.gov/services/animal-services",
   "notes": "County shelter page invites people to 'volunteer for Doggie Day Out' via an online application (apps.collincountytx.gov/Forms/DogDayOutApp-Prod); no further details on how outings work are published.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "animalshelter@collincountytx.gov",
   "source_list": "government page",
@@ -4722,7 +4785,7 @@
   "events": [],
   "programs_url": "https://apps.collincountytx.gov/Forms/DogDayOutApp-Prod",
   "contact_url": "https://www.collincountytx.gov/services/animal-services",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -6226,7 +6289,7 @@
   "offers": "Day trip outings with a shelter dog (park visit, hike, pup cup)",
   "url": "https://docpac.net/get-involved/volunteer/",
   "notes": "Registered DOCPAC volunteers can take a shelter dog on a day trip such as a park visit, hike or pup-cup outing.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(361) 575-8573",
   "email_program": "volunteers@docpac.net",
   "email_main": "petadoptions@docpac.net",
@@ -6241,9 +6304,9 @@
    }
   ],
   "events_url": "https://docpac.net/events/",
-  "programs_url": "https://docpac.net/get-involved/foster-care/",
+  "programs_url": "https://docpac.net/get-involved/volunteer/",
   "contact_url": "https://docpac.net/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "TX",
@@ -6412,13 +6475,13 @@
   "animals": "Dogs and cats",
   "offers": "Day trips, sleepovers",
   "notes": "Apply online; once approved, pick up a dog Wednesday-Sunday from 7am and return by 7pm the same day, or start a sleepover (pets 6 months and older) any day of the week.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(409) 797-6033",
   "email_program": "info@lifelinetx.org",
   "email_main": "info@lifelinetx.org",
   "source_list": "shelter website",
   "events": [],
-  "checked_on": "2026-11-28",
+  "checked_on": "2026-12-01",
   "city": "Webster",
   "org": "Lifeline of Galveston County Pet Adoption Center",
   "url": "https://www.lifelinetx.org/outings",
