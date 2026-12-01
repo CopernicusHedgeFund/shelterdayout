@@ -635,14 +635,15 @@
   "offers": "",
   "url": "https://milivcounty.gov/animal-shelter/",
   "notes": "418 S Highlander Way, Howell. Run by Livingston County Animal Control. Adoption fees: dogs $140, puppies $175, cats $80, kittens $90.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "lcac@livgov.com",
   "source_list": "shelter website",
   "phone": "(517) 546-2154",
   "events": [],
   "programs_url": "https://milivcounty.gov/animal-shelter/volunteer/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://milivcounty.gov/animal-shelter/"
  },
  {
   "state": "MI",
@@ -654,13 +655,14 @@
   "offers": "",
   "url": "https://www.stclaircounty.org/Offices/4",
   "notes": "3378 Griswold Rd, Port Huron. Adoptions Mon-Fri 10:30am-3pm (closed Sat-Sun); online adoption application; fees from $75 cats, $120 dogs.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(810) 984-3155",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.stclaircounty.org/offices/animal_control/Default.aspx"
  },
  {
   "state": "MI",
@@ -704,16 +706,24 @@
   "offers": "Hike or walk",
   "url": "https://lenhumanesoc.org/become-a-running-buddy/",
   "notes": "Volunteers 17+ run with high-energy shelter dogs that need to run; sign up online, shelter calls within 2 business days to schedule orientation before first run. Also takes in Lenawee County strays.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "adoption@lenhumanesoc.org",
   "source_list": "shelter website",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-11-27",
+    "end": "2026-12-01",
+    "title": "Home for the Pawlidays adoption event: 50% off adoption fees while funds last",
+    "url": "https://lenhumanesoc.org/home-for-the-pawlidays/",
+    "place": "705 W. Beecher St., Adrian"
+   }
+  ],
   "phone": "(517) 263-3463",
   "events_url": "https://lenhumanesoc.org/events-fundraisers/",
   "programs_url": "https://lenhumanesoc.org/become-a-running-buddy/",
   "contact_url": "https://lenhumanesoc.org/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "MI",
@@ -761,15 +771,15 @@
   "offers": "",
   "url": "https://www.lapeercountymi.gov/departments/animal_control/index.php",
   "notes": "2396 W Genesee St, Lapeer. Adoptions by appointment only (apply online; no walk-ins). Office Mon 9-4, Tue 9-5, Wed 10-4, Thu 9-5, Fri 9-4.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "animal@lapeercounty.org",
   "source_list": "shelter website",
   "phone": "(810) 667-0236",
   "events": [],
   "programs_url": "https://lapeercountymi.gov/departments/animal_control/friends_of_lapeer_county_animal_control.php",
   "contact_url": "https://lapeercountymi.gov/departments/animal_control/index.php",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "MI",
@@ -898,14 +908,15 @@
   "offers": "",
   "url": "https://www.shspets.org/",
   "notes": "Listed on MDARD licensed animal shelter list (2752 W Bennington Rd, Owosso; 989-723-4262). Own site not verified.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "events": [],
   "phone": "(989) 723-4262",
   "programs_url": "https://www.shspets.org/volunteer",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.shspets.org/"
  },
  {
   "state": "MI",
@@ -932,16 +943,16 @@
   "offers": "Day trip",
   "url": "https://www.hswestmi.org/dogsdayout.html",
   "notes": "Suggested $20 donation. 1-2 hr outdoor outings (no dog parks/beaches, no businesses or homes). Group members 12+, minors with adult, only adults handle dog. Tue-Fri 12-2 or 3-5, Sat 1-3; sign up online.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "behavior@hswestmi.org",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(616) 453-8900",
   "events": [],
-  "events_url": "https://www.hswestmi.org/events.html",
+  "events_url": "https://www.hswestmi.org/events-calendar.html",
   "programs_url": "https://www.hswestmi.org/dogsdayout.html",
   "contact_url": "https://www.hswestmi.org/contact.html",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "MI",
@@ -953,13 +964,15 @@
   "offers": "Day trip, Sleepover",
   "url": "https://accesskent.com/Departments/AnimalShelter/volunteer.htm",
   "notes": "Volunteers 18+ may take dogs on field trips or overnight stays. Submit volunteer application by email, then attend orientation.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "KCAS@kentcountymi.gov",
   "email_main": "KCAS@kentcountymi.gov",
   "source_list": "shelter website",
   "events": [],
   "programs_url": "https://accesskent.com/Departments/AnimalShelter/volunteer.htm",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "phone": "(616) 632-7300",
+  "contact_url": "https://www.kentcountymi.gov/187/About"
  },
  {
   "state": "MI",
@@ -971,7 +984,7 @@
   "offers": "Visit",
   "url": "https://sccatswm.org/",
   "notes": "Lounge & adoption center at 1120 Knapp St NE Ste B. Walk-ins Fri 11-2, Sat-Sun 11-4; suggested $10 donation, waiver required.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "adoption@sccatswm.org",
   "source_list": "shelter website",
@@ -979,7 +992,7 @@
   "events_url": "https://sccatswm.org/events/",
   "programs_url": "https://sccatswm.org/adoption-center/",
   "contact_url": "https://sccatswm.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "MI",
@@ -991,13 +1004,14 @@
   "offers": "Visit",
   "url": "https://www.happycatgr.com/book-a-visit",
   "notes": "All cafe cats adoptable. Lounge time from $7/30 min, $13/hour; book online. Open 7 days.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "events": [],
   "programs_url": "https://www.happycatgr.com/book-a-visit",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events_url": "https://www.happycatgr.com/events"
  },
  {
   "state": "MI",
@@ -1027,16 +1041,16 @@
   "offers": "Sleepover",
   "url": "https://harborhumane.org/foster/",
   "notes": "Approved fosters can take long-stay dogs for as little as a single night; foster application required.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "foster@harborhumane.org",
   "email_main": "sheltermanager@harborhumane.org",
   "source_list": "shelter website",
   "phone": "(616) 399-2119",
   "events": [],
-  "events_url": "https://harborhumane.org/events",
+  "events_url": "https://harborhumane.org/additional-events/",
   "programs_url": "https://harborhumane.org/foster/",
   "contact_url": "https://harborhumane.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "MI",
@@ -1143,7 +1157,7 @@
   "offers": "",
   "url": "https://biglakehumane.org/",
   "notes": "Formerly Muskegon Humane Society. Listed on MDARD registered-shelter list; own website not yet verified.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "BigLakeHumane@gmail.com",
   "source": "https://www.michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list",
@@ -1160,7 +1174,7 @@
   "events_url": "https://biglakehumane.org/events/",
   "programs_url": "https://biglakehumane.org/volunteer/",
   "contact_url": "https://biglakehumane.org/connect-with-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "MI",
@@ -1212,7 +1226,7 @@
   "offers": "",
   "url": "https://www.poundbuddies.org/",
   "notes": "Listed on MDARD registered-shelter list; own website not yet verified.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@poundbuddies.org",
   "source": "https://www.michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list",
@@ -1222,7 +1236,7 @@
   "events_url": "https://www.poundbuddies.org/events",
   "programs_url": "https://www.poundbuddies.org/volunteer",
   "contact_url": "https://www.poundbuddies.org/contact-us",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "MI",
@@ -1313,15 +1327,15 @@
   "offers": "",
   "url": "https://www.icas.pet/",
   "notes": "3853 Sparrow Dr., Ionia. County page: https://ioniacounty.org/public-safety/animal-control/",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "ICAS@ioniacounty.org",
   "source": "https://www.michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list",
   "source_list": "shelter website",
   "phone": "(616) 527-9040",
   "events": [],
-  "contact_url": "https://ioniacounty.org/public-safety/animal-control/",
-  "checked_on": "2026-11-28"
+  "contact_url": "https://www.icas.pet/contact-us.html",
+  "checked_on": "2026-12-01"
  },
  {
   "state": "MI",
@@ -1354,7 +1368,7 @@
   "offers": "",
   "url": "https://montcalmcountymi.gov/835/Adoption",
   "notes": "154 W. Quarterline St., Stanton. From Nov 2, 2026 open Mon 1-3pm, Tue-Thu 10am-3pm, Fri 10am-1pm; dog surrenders and cat intakes by appointment.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source": "https://www.michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list",
@@ -1362,7 +1376,8 @@
   "phone": "(989) 831-7302",
   "events": [],
   "programs_url": "https://montcalmcountymi.gov/828/Volunteer",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://montcalmcountymi.gov/160/Animal-Control"
  },
  {
   "state": "MI",
@@ -1452,14 +1467,15 @@
   "offers": "",
   "url": "https://www.newaygocountymi.gov/departments/animal-shelter/adoptions/",
   "notes": "78 N. Webster St., White Cloud. Open Mon-Fri 8am-2pm; appointments available.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "animalshelter@newaygocountymi.gov",
   "source": "https://www.michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list",
   "source_list": "shelter website",
-  "phone": "(231) 689-1867",
+  "phone": "(231) 689-7020",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.newaygocountymi.gov/departments/animal-shelter/animal-shelter/"
  },
  {
   "state": "MI",
