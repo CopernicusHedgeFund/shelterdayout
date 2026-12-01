@@ -1161,13 +1161,14 @@
   "offers": "",
   "url": "https://www.second-chance-adoptions.com/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "director@danvillehumane.org",
   "source_list": "shelter website",
   "phone": "(217) 446-4110",
   "events_url": "https://www.second-chance-adoptions.com/blank-3",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.second-chance-adoptions.com/contact"
  },
  {
   "state": "IL",
@@ -1179,13 +1180,16 @@
   "offers": "",
   "url": "https://www.naperhumane.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@naperhumane.org",
   "source_list": "shelter website",
   "phone": "(630) 420-8989",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events_url": "https://www.naperhumane.org/events",
+  "programs_url": "https://www.naperhumane.org/volunteer",
+  "contact_url": "https://www.naperhumane.org/contact"
  },
  {
   "state": "IL",
@@ -1243,7 +1247,7 @@
   "offers": "",
   "url": "https://www.helpingpaws.net/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@helpingpaws.net",
   "source_list": "shelter website",
@@ -1256,7 +1260,7 @@
     "place": "The Starline Factory, Harvard, IL"
    }
   ],
-  "checked_on": "2026-11-28",
+  "checked_on": "2026-12-01",
   "events_url": "https://www.helpingpaws.net/events",
   "contact_url": "https://www.helpingpaws.net/contact-us"
  },
@@ -1270,7 +1274,7 @@
   "offers": "",
   "url": "https://www.willcountyhumane.com/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
@@ -1278,7 +1282,8 @@
   "events": [],
   "events_url": "https://www.willcountyhumane.com/events/",
   "programs_url": "https://www.willcountyhumane.com/volunteer/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.willcountyhumane.com/about-us/contact-us/"
  },
  {
   "state": "IL",
@@ -1396,13 +1401,22 @@
   "offers": "Day trips, sleepovers",
   "url": "https://chicagocaninerescue.org/volunteer/",
   "notes": "Signed-up volunteers take a staff-chosen dog out for a few hours (walk, hike, coffee); approved participants can also take a dog home overnight or for a weekend with supplies provided.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@chicagocaninerescue.org",
   "source_list": "shelter website",
   "phone": "(773) 481-1820",
   "programs_url": "https://chicagocaninerescue.org/foster/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events": [
+   {
+    "date": "2026-12-19",
+    "title": "Pet Photos With Santa (12-3pm)",
+    "url": "https://chicagocaninerescue.org/event/pet-photos-with-santa/",
+    "place": "Dovetail Brewery, 1800 W Belle Plaine Ave, Chicago, IL"
+   }
+  ],
+  "events_url": "https://chicagocaninerescue.org/events/list/"
  },
  {
   "state": "IL",
@@ -1433,15 +1447,16 @@
   "offers": "",
   "url": "https://heartlandanimalshelter.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(847) 296-6400",
   "events": [],
-  "checked_on": "2026-11-28",
+  "checked_on": "2026-12-01",
   "events_url": "https://heartlandanimalshelter.org/news_events/adoption-event/",
-  "programs_url": "https://heartlandanimalshelter.org/volunteer/foster/"
+  "programs_url": "https://heartlandanimalshelter.org/volunteer/foster/",
+  "contact_url": "https://heartlandanimalshelter.org/contact-us/"
  },
  {
   "state": "IL",
@@ -1453,32 +1468,42 @@
   "offers": "",
   "url": "https://wright-wayrescue.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "rescue@wright-wayrescue.org",
   "source_list": "shelter website",
   "phone": "(847) 728-5434",
   "events_url": "https://wright-wayrescue.org/calendar",
   "programs_url": "https://wright-wayrescue.org/volunteer",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
   "city": "Oak Park",
   "org": "Animal Care League",
-  "program": "No day-out program yet",
-  "status": "No program yet",
-  "animals": "Dogs and cats",
-  "offers": "",
-  "url": "https://www.animalcareleague.org/",
-  "notes": "",
-  "checked": "November 2026",
-  "email_program": "",
-  "email_main": "",
+  "program": "Hang out with a Dog (Real Life Room)",
+  "status": "Open to public",
+  "animals": "Dogs",
+  "offers": "In-shelter dog hangout",
+  "url": "https://www.animalcareleague.org/hangoutwithadog",
+  "notes": "Ages 21+. Book a time slot in the Real Life Room, a living-room-style space at the Oak Park adoption center, to spend time with a shelter dog ($10 room fee; slots open 60 days ahead; you may request a dog, staff decide).",
+  "checked": "December 2026",
+  "email_program": "kennellead@animalcareleague.org",
+  "email_main": "adoption@animalcareleague.org",
   "source_list": "shelter website",
   "phone": "(708) 848-8155",
-  "programs_url": "https://www.animalcareleague.org/volunteer",
-  "checked_on": "2026-11-28"
+  "programs_url": "https://www.animalcareleague.org/hangoutwithadog",
+  "checked_on": "2026-12-01",
+  "events": [
+   {
+    "date": "2026-12-06",
+    "title": "Photos with Santa (10am-2pm)",
+    "url": "https://www.animalcareleague.org/santa",
+    "place": "Animal Care League Adoption Center, 1009 Garfield St, Oak Park, IL"
+   }
+  ],
+  "events_url": "https://www.animalcareleague.org/event-list",
+  "contact_url": "https://www.animalcareleague.org/contact"
  },
  {
   "state": "IL",
@@ -1490,13 +1515,15 @@
   "offers": "",
   "url": "https://animalwelfareleague.com/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "adoptions@animalwelfareleague.com",
   "source_list": "shelter website",
   "events_url": "https://animalwelfareleague.com/news/",
   "programs_url": "https://animalwelfareleague.com/programs-services/volunteers/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "phone": "(708) 636-8586",
+  "contact_url": "https://animalwelfareleague.com/general-info/contact-info/"
  },
  {
   "state": "IL",
@@ -1508,14 +1535,15 @@
   "offers": "",
   "url": "https://pawstinleypark.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(815) 464-7298",
   "programs_url": "https://pawstinleypark.org/volunteer/",
   "events_url": "https://pawstinleypark.org/event/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://pawstinleypark.org/contact-us/"
  },
  {
   "state": "IL",
@@ -1545,9 +1573,9 @@
   "offers": "",
   "url": "https://www.carenorthshore.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "CARE@CAREnorthshore.org",
   "source_list": "shelter website",
   "phone": "(847) 705-2653",
   "events": [
@@ -1558,8 +1586,10 @@
     "place": "Pet People by Hollywood Feed, 2672 Green Bay Rd, Evanston, IL"
    }
   ],
-  "checked_on": "2026-11-28",
-  "events_url": "https://www.carenorthshore.org/events/"
+  "checked_on": "2026-12-01",
+  "events_url": "https://www.carenorthshore.org/events/",
+  "contact_url": "https://www.carenorthshore.org/contact-care",
+  "programs_url": "https://www.carenorthshore.org/volunteer"
  },
  {
   "state": "IL",
@@ -1814,14 +1844,15 @@
   "offers": "",
   "url": "https://winnebagoanimals.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "wcas@wcas.wincoil.gov",
   "source_list": "shelter website",
   "phone": "(815) 319-4100",
   "events": [],
   "programs_url": "https://winnebagoanimals.org/volunteer/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://winnebagoanimals.org/contact-us"
  },
  {
   "state": "IL",
@@ -1918,13 +1949,14 @@
   "offers": "",
   "url": "https://www.happytailshumanesociety.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "mlongtin@happytailshumanesociety.org",
   "source_list": "shelter website",
   "phone": "(815) 626-2994",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events_url": "https://happytailshumanesociety.org/events/"
  },
  {
   "state": "IL",
@@ -2009,13 +2041,14 @@
   "offers": "",
   "url": "https://www.humanesocietyfc.org",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(309) 647-5077",
   "programs_url": "https://www.humanesocietyfc.org/about/volunteer-opportunities/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.humanesocietyfc.org/contact-us/"
  },
  {
   "state": "IL",
@@ -2102,14 +2135,14 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.stclaircountyil.gov/departments/animal-services",
+  "url": "https://www.co.st-clair.il.us/departments/animal-services/adoption",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "petadoption@co.st-clair.il.us",
   "source_list": "shelter website",
   "phone": "(618) 235-0585",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -2140,15 +2173,15 @@
   "offers": "Day trips",
   "url": "https://bahspets.org/foster/",
   "notes": "Anyone can take a shelter dog out for an hour or more with no appointment after signing a quick form; Tue-Sat 10am-4pm, Sun 10am-2pm, closed Monday.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "admin@bahspets.org",
   "source_list": "shelter website",
   "phone": "(618) 235-3712",
-  "events_url": "https://bahspets.org/?p=events",
+  "events_url": "https://bahspets.org/events/",
   "programs_url": "https://bahspets.org/volunteer/",
   "contact_url": "https://bahspets.org/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -2160,12 +2193,12 @@
   "offers": "",
   "url": "https://www.fiveas.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "events_url": "https://www.fiveas.org/adoption-days",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -2177,12 +2210,14 @@
   "offers": "",
   "url": "https://gcapa.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "apacritters@gcapa.org",
   "source_list": "shelter website",
   "programs_url": "https://gcapa.org/volunteer-2/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events_url": "https://gcapa.org/events/",
+  "contact_url": "https://gcapa.org/contact/"
  },
  {
   "state": "IL",
@@ -2212,14 +2247,15 @@
   "offers": "",
   "url": "https://www.partnersforpetsil.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@partnersforpetsil.org",
   "source_list": "shelter website",
   "events_url": "https://www.partnersforpetsil.org/events",
   "programs_url": "https://www.partnersforpetsil.org/help",
   "contact_url": "https://www.partnersforpetsil.org/contact",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "phone": "(618) 540-7387"
  },
  {
   "state": "IL",
@@ -2323,14 +2359,14 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.lakecountyil.gov/AnimalCare",
+  "url": "https://www.lakecountyil.gov/152/Animal-Care-Control",
   "phone": "",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -2343,13 +2379,14 @@
   "url": "https://effinghamcountyhumanesociety.org/",
   "phone": "",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "events_url": "https://effinghamcountyhumanesociety.org/news/",
   "programs_url": "https://effinghamcountyhumanesociety.org/volunteer/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://effinghamcountyhumanesociety.org/contact/"
  },
  {
   "state": "IL",
@@ -2414,11 +2451,11 @@
   "url": "https://ccilhs.org/",
   "phone": "(618) 526-4500",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "ccilhs@gmail.com",
   "source_list": "shelter website",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -2576,13 +2613,14 @@
   "url": "https://www.hsmcil.org/",
   "phone": "",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "events_url": "https://www.hsmcil.org/category/events/",
   "programs_url": "https://www.hsmcil.org/programs/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.hsmcil.org/contact/"
  },
  {
   "state": "IL",
