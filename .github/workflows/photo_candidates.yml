@@ -1,0 +1,38 @@
+name: Photo candidates
+
+# Quarterly photo refill, step 1 (see tools/photo_refill.md): collects public-domain dog and cat photos into
+# src/social_new/ with contact sheets for review. Nothing is posted from that folder.
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "How many candidates to collect"
+        default: "260"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: photo-candidates
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect
+        run: |
+          sudo apt-get -qq install -y imagemagick >/dev/null 2>&1 || true
+          git rm -q -r --ignore-unmatch src/social_new >/dev/null 2>&1 || true
+          rm -rf src/social_new
+          python3 tools/photo_candidates.py "${{ inputs.count }}"
+      - name: Commit
+        run: |
+          git config user.name "shelterdayout-bot"
+          git config user.email "hello@shelterdayout.com"
+          git add -A src/social_new data/photo_candidates.json
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Photo candidates for review"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 7; done

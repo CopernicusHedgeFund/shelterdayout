@@ -53,15 +53,22 @@ if ($item) {
     if ($fixed && !empty($st['img'])) {
         $img = $st['img'];
     } else {
-        // not a photo used in the last posts (as many as the pool allows, up to 20)
+        // never a photo this account has posted before. New photos are added every quarter
+        // (tools/photo_refill.md). Only if every photo of the kind is used up: the one posted longest ago.
         $usedP = $st['photos'] ?? [];
-        $avoid = array_slice($usedP, -min(20, max(0, count($pick) - 1)));
-        $left = array_values(array_diff($pick, $avoid));
-        if (!$left) $left = $pick;
-        $file = $left ? $left[($n * 31 + 7 + ($site === 'adopt' ? 5 : 0)) % count($left)] : '';
+        $left = array_values(array_diff($pick, $usedP));
+        if (!$left) $left = array_values(array_diff($photos, $usedP));
+        if ($left) {
+            $file = $left[($n * 31 + 7 + ($site === 'adopt' ? 5 : 0)) % count($left)];
+        } else {
+            $file = '';
+            foreach ($usedP as $u) { if (in_array($u, $pick, true)) { $file = $u; break; } }
+            if ($file === '' && $pick) $file = $pick[0];
+            $usedP = array_values(array_diff($usedP, [$file]));
+        }
         $img = $file ? $base . '/assets/social/' . $file : $base . '/og.png';
         $st = ['day' => $day, 'item' => $item, 'img' => $img,
-               'photos' => array_slice(array_merge($usedP, $file ? [$file] : []), -40),
+               'photos' => array_slice(array_merge($usedP, $file ? [$file] : []), -20000),
                'ids' => array_slice(array_merge($st['ids'] ?? [], [$item['id'] ?? '']), -120)];
         @file_put_contents($stFile, json_encode($st, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), LOCK_EX);
     }

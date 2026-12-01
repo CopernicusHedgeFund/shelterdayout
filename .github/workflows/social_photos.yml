@@ -29,6 +29,8 @@ jobs:
           d = json.load(open("data/social_photos.json"))
           ok = bad = 0
           for p in d["photos"]:
+              if p.get("src", "pexels") != "pexels":
+                  continue
               out = f"src/social/{p['kind']}-{p['id']}.jpg"
               if os.path.exists(out):
                   continue
