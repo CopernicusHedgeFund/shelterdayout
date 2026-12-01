@@ -16,12 +16,13 @@ UA = {"User-Agent": "ShelterDayOutPhotoRefill/1.0 (+https://shelterdayout.com; h
 QUERIES = {
     "dog": ["happy dog", "dog portrait", "puppy", "dog walk park", "dog hiking", "dog smiling", "rescue dog",
             "dog playing fetch", "dog beach", "dog grass", "old dog", "mixed breed dog", "dog car ride",
-            "dog leash walk", "dog snow", "dog sleeping", "dog running", "puppy playing", "dog face", "dog tongue"],
+            "dog leash walk", "dog snow", "dog sleeping", "dog running", "puppy playing", "dog face", "dog tongue",
+            "dog close up", "labrador", "golden retriever", "terrier", "dog field", "dog autumn leaves"],
     "cat": ["cat portrait", "kitten", "tabby cat", "cat sleeping", "cat window", "black cat", "orange cat",
-            "cat playing", "cat face", "kitten playing", "cat sunbathing", "cat couch"],
+            "cat playing", "cat face", "kitten playing", "cat sunbathing", "cat couch", "white cat", "calico cat",
+            "grey cat", "cat garden", "cat yawning", "fluffy cat"],
 }
 SHARE = {"dog": 0.62, "cat": 0.38}
-GOOD_SOURCES = ["stocksnap", "rawpixel", "wikimedia", "flickr"]
 
 
 def get(url, timeout=40):
@@ -46,9 +47,9 @@ def main():
         qs = qs[:]
         rnd.shuffle(qs)
         for q in qs:
-            if len(got) >= need * 2 or calls >= 90:
+            if calls >= 90:
                 break
-            for page in (1, 2, 3):
+            for page in (1, 2):
                 params = {"q": q, "license": "cc0,pdm", "page_size": 20, "page": page, "category": "photograph",
                           "size": "large", "mature": "false"}
                 try:
@@ -74,8 +75,21 @@ def main():
                                 "url": r.get("url") or "", "query": q})
                 if len(rows) < 20:
                     break
-        got.sort(key=lambda c: GOOD_SOURCES.index(c["source"]) if c["source"] in GOOD_SOURCES else 9)
-        found += got
+        # variety: take turns between the searches, and at most 5 photos from any one photographer
+        # (one photo shoot can otherwise fill the whole batch)
+        byq = {}
+        for c in got:
+            byq.setdefault(c["query"], []).append(c)
+        mixed, per_creator = [], {}
+        while any(byq.values()):
+            for q in list(byq):
+                if byq[q]:
+                    c = byq[q].pop(0)
+                    who = (c["source"], c["creator"].lower())
+                    if per_creator.get(who, 0) < 5:
+                        per_creator[who] = per_creator.get(who, 0) + 1
+                        mixed.append(c)
+        found += mixed
         print(kind, "matches", len(got), "wanted", need)
     out, per = [], {"dog": 0, "cat": 0}
     for c in found:
