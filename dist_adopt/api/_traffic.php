@@ -10,8 +10,9 @@ function sdo_traffic_summary(): array {
         foreach (['hits', 'hits_people'] as $sub) {
             foreach (glob(sdo_private() . "/$sub/$key/*.log") ?: [] as $f) {
                 $d = basename($f, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
-                foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
-                    $x = explode("\t", $line); if (count($x) < 5) continue;
+                if ($sub === 'hits_people') { [$rows, $bad] = sdo_people_lines($key, $f); if ($bad) $days[$d]['scr'] = $bad; }
+                else { $rows = []; foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) { $x = explode("\t", $line); if (count($x) >= 5) $rows[] = $x; } }
+                foreach ($rows as $x) {
                     $p = $sub === 'hits' ? '' : 'p';
                     $days[$d][$p . 'v'] = ($days[$d][$p . 'v'] ?? 0) + 1; $days[$d][$p . 'u'][$x[1]] = 1;
                     if ($x[3] !== '' && preg_match($SE, $x[3])) $days[$d][$p . 's'] = ($days[$d][$p . 's'] ?? 0) + 1;
@@ -24,7 +25,7 @@ function sdo_traffic_summary(): array {
             $u = count($x['u'] ?? []); $pu = count($x['pu'] ?? []);
             $tv += $x['v'] ?? 0; $tu += $u; $tpv += $x['pv'] ?? 0; $tpu += $pu;
             $daily[] = ['date' => $d, 'views' => $x['v'] ?? 0, 'visitors' => $u, 'search_visits' => $x['s'] ?? 0,
-                'people_views' => $x['pv'] ?? 0, 'people_visitors' => $pu, 'people_search_visits' => $x['ps'] ?? 0,
+                'people_views' => $x['pv'] ?? 0, 'people_visitors' => $pu, 'people_search_visits' => $x['ps'] ?? 0, 'scraper_visits_removed' => $x['scr'] ?? 0,
                 'total_views' => $tv, 'total_visitors' => $tu, 'total_people_views' => $tpv, 'total_people_visitors' => $tpu];
         }
         arsort($pages); arsort($refs);
@@ -111,6 +112,33 @@ function sdo_source_name(string $ref): string {
     foreach ($map as $name => $re) if (preg_match($re, $ref)) return $name;
     return 'other sites';
 }
+// "Real visitor" lines of one day's log with scraper traffic taken out. A scraper runs a real browser and clicks, so it
+// passes the people test; it is recognised by (1) one network source showing up as 15 or more different "visitors" in
+// a day, or (2) a known burst listed in $bursts (found by hand from the hour/page/browser breakdown).
+// Returns [kept lines (already split), number of scraper lines removed].
+function sdo_people_lines(string $key, string $f): array {
+    static $cache = [];
+    if (isset($cache[$f])) return $cache[$f];
+    $bursts = [   // site, day, from, to (Mountain time), page sections. Nov 30 2026: ~1,800 single-page desktop visits in 4 hours, rotating browser names.
+        ['adopt', '2026-11-30', '19:30:00', '23:59:59', '~^/(shelters|badge)/~'],
+        ['dayout', '2026-11-30', '18:30:00', '21:59:59', '~^/listings/~'],
+    ];
+    $d = basename($f, '.log'); $rows = []; $per = [];
+    foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
+        $x = explode("\t", $line); if (count($x) < 5) continue;
+        $rows[] = $x; if (!empty($x[6])) $per[$x[6]][$x[1]] = 1;
+    }
+    $views = []; foreach ($rows as $x) $views[$x[1]] = ($views[$x[1]] ?? 0) + 1;
+    $keep = []; $bad = 0;
+    foreach ($rows as $x) {
+        $scr = !empty($x[6]) && count($per[$x[6]]) >= 15;
+        if (!$scr) foreach ($bursts as $b) {
+            if ($b[0] === $key && $b[1] === $d && $x[0] >= $b[2] && $x[0] <= $b[3] && $x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1 && preg_match($b[4], $x[2])) { $scr = true; break; }
+        }
+        if ($scr) $bad++; else $keep[] = $x;
+    }
+    return $cache[$f] = [$keep, $bad];
+}
 // Counts only (no visitor ids): what the last 3 days of "real visitor" hits look like, to spot a crawler that
 // slipped past the bot filter. By hour, top pages (query strings dropped), browser/system and device.
 function sdo_diag(string $key): array {
@@ -118,8 +146,8 @@ function sdo_diag(string $key): array {
     $files = glob(sdo_private() . "/hits_people/$key/*.log") ?: []; sort($files);
     foreach (array_slice($files, -3) as $f) {
         $d = basename($f, '.log'); $h = []; $p = []; $b = []; $dv = []; $seen = []; $views = [];
-        foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
-            $x = explode("\t", $line); if (count($x) < 5) continue;
+        [$rows, $bad] = sdo_people_lines($key, $f);
+        foreach ($rows as $x) {
             $views[$x[1]] = ($views[$x[1]] ?? 0) + 1;
             if (isset($seen[$x[1]])) continue; $seen[$x[1]] = 1;
             $hr = substr($x[0], 0, 2); $h[$hr] = ($h[$hr] ?? 0) + 1;
@@ -129,7 +157,7 @@ function sdo_diag(string $key): array {
         }
         ksort($h); arsort($p); arsort($b); arsort($dv);
         $one = count(array_filter($views, fn($n) => $n === 1));
-        $out[$d] = ['visitors' => count($seen), 'one_page_visitors' => $one, 'by_hour' => $h, 'first_page_section' => array_slice($p, 0, 12, true),
+        $out[$d] = ['scraper_visits_removed' => $bad, 'visitors' => count($seen), 'one_page_visitors' => $one, 'by_hour' => $h, 'first_page_section' => array_slice($p, 0, 12, true),
                     'browser_system' => array_slice($b, 0, 10, true), 'device' => $dv];
     }
     return $out;
@@ -139,8 +167,8 @@ function sdo_sources(string $key): array {
     foreach (glob(sdo_private() . "/hits_people/$key/*.log") ?: [] as $f) {
         $d = basename($f, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
         $seen = [];
-        foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
-            $x = explode("\t", $line); if (count($x) < 5 || isset($seen[$x[1]])) continue;
+        foreach (sdo_people_lines($key, $f)[0] as $x) {
+            if (isset($seen[$x[1]])) continue;
             $seen[$x[1]] = 1; $src = sdo_source_name($x[3]);
             $days[$d][$src] = ($days[$d][$src] ?? 0) + 1;
             if ($src === 'other sites') $others[$x[3]] = ($others[$x[3]] ?? 0) + 1;

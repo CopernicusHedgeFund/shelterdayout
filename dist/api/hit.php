@@ -53,5 +53,8 @@ $sub = empty($in['e']) ? 'hits' : 'hits_people';
 $dir = sdo_private() . "/$sub/$site";
 if (!is_dir($dir)) @mkdir($dir, 0700, true);
 $t = (new DateTime('now', $tz))->format('H:i:s');
-file_put_contents("$dir/$day.log", "$t\t$vid\t$path\t$ref\t$dev\t$br $os\n", FILE_APPEND | LOCK_EX);
+// $src: a one-way code for the network address alone (changes daily, the address itself is never stored). One program
+// pretending to be many different browsers shows up as one $src with many visitor codes, which is how scrapers are caught.
+$src = substr(hash('sha256', $day . '|src|' . sdo_secret() . '|' . ($_SERVER['REMOTE_ADDR'] ?? '')), 0, 10);
+file_put_contents("$dir/$day.log", "$t\t$vid\t$path\t$ref\t$dev\t$br $os\t$src\n", FILE_APPEND | LOCK_EX);
 http_response_code(204);
