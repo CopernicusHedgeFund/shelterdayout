@@ -44,6 +44,10 @@ def main():
                                       "rowLimit": 50, "dataState": "all"})
             pages = query(s, prop, {"startDate": top_start, "endDate": str(end), "dimensions": ["page"],
                                     "rowLimit": 50, "dataState": "all"})
+            # searches where we already show up just below the top (positions 4-25): the ones a better title or
+            # fuller page can move. Used by the monthly search tune-up (tools/seo_tuneup.md).
+            qp = query(s, prop, {"startDate": top_start, "endDate": str(end), "dimensions": ["query", "page"],
+                                 "rowLimit": 5000, "dataState": "all"})
         except Exception as e:  # keep the other site's numbers if one fails
             out["errors"][site] = str(e)
             continue
@@ -55,6 +59,10 @@ def main():
                                 for r in queries],
             "top_pages_28d": [{"page": r["keys"][0], "clicks": int(r["clicks"]),
                                "impressions": int(r["impressions"])} for r in pages],
+            "opportunities_28d": sorted(
+                [{"query": r["keys"][0], "page": r["keys"][1], "clicks": int(r["clicks"]), "impressions": int(r["impressions"]),
+                  "position": round(r["position"], 2)} for r in qp if 4 <= r["position"] <= 25 and r["impressions"] >= 2],
+                key=lambda x: -x["impressions"])[:600],
         }
     os.makedirs("out/data", exist_ok=True)
     json.dump(out, open("out/data/gsc_daily.json", "w"), indent=1)
