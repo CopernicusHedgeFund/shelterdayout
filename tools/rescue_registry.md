@@ -94,8 +94,11 @@ Leave a field out when the site does not say. Never guess, never fill a field fr
 ## Saving
 - After every 15 groups: write the files, run `python3 rescues.py check <ST>`, commit ("Rescues <ST>: +N records, P with
   a page") ending with the attribution lines this session supplies, `git pull -q --rebase -X theirs origin main`, push
-  (retry up to 3 times). Do not run build.py (the daily rebuild publishes the pages).
+  (retry up to 3 times). Do not rebuild after each batch.
 - Keep going until the state's list has no `todo` left or you are out of room. A push is not the end of the job.
+- Once, at the end of the run: `python3 build.py && python3 tools/site_check.py`, open one new rescue page under
+  `dist_adopt/rescue/` and read it through for mistakes, then commit and push (on dist/ or dist_adopt/ conflicts take
+  either side, rebuild, recommit).
 - Before your final reply append to `data/rescues/log.json`:
   `{"date", "state", "step", "groups_checked", "records_saved", "with_page", "name_only", "existing", "skipped", "todo_left"}`
   and push.
