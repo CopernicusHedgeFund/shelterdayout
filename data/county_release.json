@@ -1,0 +1,12 @@
+{
+ "note": "County pages search engines may index. Empty = none. See the comment above COUNTY_RELEASED in build_adopt.py. ShelterDayOut's county pages are not gated (that site was not affected).",
+ "adopt": {
+  "released": [],
+  "log": [
+   {
+    "date": "2026-12-01",
+    "action": "all 2,162 ShelterAdoption county pages set to noindex,follow after the Nov 30 demotion; Google had shown 0 of them"
+   }
+  ]
+ }
+}

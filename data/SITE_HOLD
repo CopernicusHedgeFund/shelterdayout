@@ -6,3 +6,7 @@ added pages too fast. Until Ward lifts the hold:
 - no changes to page titles, descriptions, headings, internal links or sitemaps
 - routine upkeep is fine: fixing facts on existing listings, events coming and going, removing closed shelters
 Only Ward or the main session removes this file. Scheduled runs never do.
+
+Dec 1 2026, 10:13am MT, Ward ("ok do it"): one change made under the hold. All 2,162 ShelterAdoption county pages were set
+to "noindex,follow" and taken out of the sitemap (pages still live and linked). Google had shown none of them. Release
+list: data/county_release.json. Do not release any without Ward's say.

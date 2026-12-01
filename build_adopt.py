@@ -21,6 +21,14 @@ DIST = ROOT / "dist_adopt"
 SITE = "https://shelteradoption.com"
 SDO = "https://shelterdayout.com"
 BRAND = "ShelterAdoption"
+# County pages are offered to search engines only once released (data/county_release.json). Dec 1 2026: all 2,162 went
+# live at once on Nov 30 and Google demoted the whole site four hours later, so they were pulled back to "noindex,follow"
+# (still live and linked, out of the sitemap). Google had shown none of them. Release in small weekly batches, counties
+# with the most shelters of their own first, and only while Google's numbers are healthy. Same rule as AltMountain.
+try:
+    COUNTY_RELEASED = set(json.loads((ROOT / "data" / "county_release.json").read_text())["adopt"]["released"])
+except Exception:
+    COUNTY_RELEASED = set()
 _reg, _resc = rescues.load()
 RESCUE_STATES = {r["state"] for r in _resc if rescues.ok(r)}  # states that have a /rescues/<state>/ page
 CONTACT = "hello@shelteradoption.com"
@@ -575,7 +583,8 @@ def build_counties(rows):
 <div class="note">Hours, fees and requirements are set by each shelter and can change. Call the shelter to confirm before you visit.</div>"""
         write(path, page(f"{county}, {st} Animal Shelters: Adopt a Dog or Cat | {BRAND}",
             f"Animal shelters in {county}, {sname}: {n} shelter{'s' if n != 1 else ''} and humane societ{'ies' if n != 1 else 'y'}{(' in ' + ', '.join(cities[:4])) if cities else ''}. Addresses, phone, hours and adoptable dogs and cats.",
-            body, path, crumbs_ld([("Home", "/"), (sname, f"/states/{slugify(sname)}/"), (county, path)]) + faq_ld + f'<script type="application/ld+json">{ilist}</script>'))
+            body, path, ("" if slug in COUNTY_RELEASED else '<meta name="robots" content="noindex,follow">')
+            + crumbs_ld([("Home", "/"), (sname, f"/states/{slugify(sname)}/"), (county, path)]) + faq_ld + f'<script type="application/ld+json">{ilist}</script>'))
     groups, cur = "", None
     for sname, county, slug, n in idx:
         if sname != cur:
