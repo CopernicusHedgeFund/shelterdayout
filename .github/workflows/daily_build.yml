@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "11 8 * * *"     # 1:11 am Mountain
+    - cron: "41 10 * * *"    # second try at 3:41 am: GitHub sometimes skips a scheduled run; a no-change build commits nothing
 
 permissions:
   contents: write

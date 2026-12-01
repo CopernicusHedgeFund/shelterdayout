@@ -33,7 +33,7 @@ function sdo_traffic_summary(): array {
     $out['impact'] = sdo_impact_summary();
     $of = dirname(__DIR__) . '/forms/_outreach.php';
     if (is_file($of)) { try { require_once $of; $out['outreach'] = outreach_summary(); } catch (Throwable $e) {} }
-    foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com'] as $k => $h) $out['sites'][$h]['people_sources'] = sdo_sources($k);
+    foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com'] as $k => $h) { $out['sites'][$h]['people_sources'] = sdo_sources($k); $out['sites'][$h]['diag'] = sdo_diag($k); }
     return $out;
 }
 
@@ -110,6 +110,29 @@ function sdo_source_name(string $ref): string {
     ];
     foreach ($map as $name => $re) if (preg_match($re, $ref)) return $name;
     return 'other sites';
+}
+// Counts only (no visitor ids): what the last 3 days of "real visitor" hits look like, to spot a crawler that
+// slipped past the bot filter. By hour, top pages (query strings dropped), browser/system and device.
+function sdo_diag(string $key): array {
+    $out = [];
+    $files = glob(sdo_private() . "/hits_people/$key/*.log") ?: []; sort($files);
+    foreach (array_slice($files, -3) as $f) {
+        $d = basename($f, '.log'); $h = []; $p = []; $b = []; $dv = []; $seen = []; $views = [];
+        foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
+            $x = explode("\t", $line); if (count($x) < 5) continue;
+            $views[$x[1]] = ($views[$x[1]] ?? 0) + 1;
+            if (isset($seen[$x[1]])) continue; $seen[$x[1]] = 1;
+            $hr = substr($x[0], 0, 2); $h[$hr] = ($h[$hr] ?? 0) + 1;
+            $path = preg_replace('~^(/[^/?]*/?)[^?]*~', '$1', strtok($x[2], '?')) . (strpos($x[2], '?') !== false ? '?' : '');
+            $p[$path] = ($p[$path] ?? 0) + 1;
+            $bb = $x[5] ?? '?'; $b[$bb] = ($b[$bb] ?? 0) + 1; $dv[$x[4]] = ($dv[$x[4]] ?? 0) + 1;
+        }
+        ksort($h); arsort($p); arsort($b); arsort($dv);
+        $one = count(array_filter($views, fn($n) => $n === 1));
+        $out[$d] = ['visitors' => count($seen), 'one_page_visitors' => $one, 'by_hour' => $h, 'first_page_section' => array_slice($p, 0, 12, true),
+                    'browser_system' => array_slice($b, 0, 10, true), 'device' => $dv];
+    }
+    return $out;
 }
 function sdo_sources(string $key): array {
     $days = []; $others = [];
