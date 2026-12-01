@@ -395,5 +395,14 @@
   "entries_done_by_watchdog": 12,
   "site_ok": true,
   "notes": "Checked M01 FL (48 min, 137/146), M02 MI (47 min, 154/184), M03 NY, M04 OH, M05 GA. M06 VA and M07 NC/DE/DC still running with commits; M08 PA just fired. No quarterly sweeps in window. Watchdog did GA 6 (Good Mews, Etowah Valley, Furkids HQ +1 event, Humane Walton, Coweta, Carroll), NY 3 (Lollypop, SPCA Westchester, HumaneCNY), OH 3 (Cleveland APL, Cuyahoga, Parma) = 12 marked checked; 8 GA never-checked rural entries tried but unreadable (bot check, robots unreachable, server error), left unset. Liberty County GA: Mar 2026 WTOC news says the county stopped intake under a state probe; news is not an allowed source, entry unchanged. Remaining unchecked today: NY 154, OH 154, GA 132 (next month's runs take them first). Build: 4070 ShelterAdoption shelters, 659 events, 12595 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, all JSON loads, 0 duplicates. Live: build passes, deploy current; no own-page fetches. Outreach: 2026-11-30 40 shelters + 8 press pitches, working. No email."
+ },
+ {
+  "at": "2026-12-01T10:55Z",
+  "runs_checked": 9,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 07:55Z-10:55Z (25 min to 3 h ago). Finished and passed: M06 VA 121/139, M07 NC/DE/DC 135/143 (24 min), M08 PA 113/125 (37 min), M09 IN/MD 143/152 (31 min), M10 CT/MA 164/183 (41 min), M11 KY/NE/SD/ND 123/147 (34 min), M12 MO/KS 125/137 (40 min); all over half their scope, so the 08:55Z batch-push fix worked. Still running with commits: M13 TN/MS (TN 78/87, MS 1/36), M14 AL/LA (AL 71/83, LA 23/66). M15 NJ/AZ fired 10:35Z, too new to judge. No quarterly sweeps in window. Unchanged from 09:05Z: NY 18/172, OH 23/177, GA 16/149 (failed before this window). Build: 4072 ShelterAdoption shelters, 690 events, 12603 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, all JSON loads, 0 duplicates, 0 past events. Live: build passes, deploy current; no own-page fetches. Outreach: 2026-11-30 40 shelters + 8 press; today's window not open yet (before 7am Mountain). No email."
  }
 ]
