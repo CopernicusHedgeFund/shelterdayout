@@ -12,6 +12,8 @@
 
 **A batch push is NOT the end of the job.** "Your scope" means every listing `tools/worklist.py <STATES>` prints, not the first 20. After each push, go straight back to the worklist and take the next listing. Only stop when every listing has checked_on = today or was skipped because its site never appeared in search results (or you are truly out of time). Before your final reply, re-run `python3 tools/worklist.py <STATES>` and count listings whose checked_on is not today; if that number is more than about 10% of your scope and you still have time, keep going. (On 2026-12-01 the NY, OH and GA runs each pushed one batch of 11-20 listings and then ended after 5-11 minutes, leaving 130-160 listings unchecked.)
 
+**Big scopes (over about 200 listings, e.g. TX, CA) run out of session room after roughly an hour** (on 2026-12-01 TX stopped at 143/326 and CA at 112/291). To get further: check listings with a program (status "Open to public", "Volunteers only", "Paused", "Needs check") first, then the rest oldest-checked first; give the reader several URLs per call and ask for a short report with only the facts you need; don't re-read a page you've already confirmed; skip a listing at once when its own site doesn't show up in search. Push every 20 as usual so nothing is lost when the session ends.
+
 Follow the data rules in tools/sweep_round5.md (facts only from shelters' own sites and government pages, respect robots.txt, no headless browsers, never use directories as sources). Commit messages: "Monthly check <STATE>: N checked, +E events, -P past events, +G programs, F fixes".
 
 ## The fast path

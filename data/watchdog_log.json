@@ -415,5 +415,19 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 09:49Z-12:24Z (25 min to 3 h ago). Finished and passed: M12 MO/KS 125/137 (40 min), M13 TN/MS 109/123 (52 min), M14 AL/LA 131/149 (39 min), M15 NJ/AZ 126/144 (46 min), M16 WI/MN 133/138 (31 min), M17 WA/OR/AK/HI 145/157 (41 min), M18 OK/AR 136/157 (44 min), M19 IA/SC 125/132 (44 min), M20 CO/UT/NM 134/150 (54 min), M21 WV/RI/VT/NH/ME 131/148 (41 min). Still running with commits: M22 ID/MT/WY/NV 84/120 (NV 2/31 so far). M23 TX fired 12:36Z, too new to judge. No quarterly sweeps in window. Unchanged since 09:05Z: NY 18/172, OH 23/177, GA 16/149 (failed before this window). Build: 4066 ShelterAdoption shelters, 726 events, 12587 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages after fix, 0 conflict markers, all JSON loads, 0 duplicates, 0 past events (by end date). Live: build passes, deploy current; no own-page fetches. Outreach: 2026-11-30 40 shelters + 8 press; today's window opens 14:00Z. No email."
+ },
+ {
+  "at": "2026-12-01T15:05Z",
+  "runs_checked": 4,
+  "failed": [
+   "Monthly check M23: Texas (57 min, 143 of 326 checked)",
+   "Monthly check M24: California (64 min, 112 of 291 checked)"
+  ],
+  "causes_fixed": [
+   "monthly_check.md: big scopes (TX, CA) run out of session room after about an hour; check program listings first, save room on reader calls (splitting the tasks would need Ward, not urgent: leftovers sort first next month)"
+  ],
+  "entries_done_by_watchdog": 6,
+  "site_ok": true,
+  "notes": "Window 11:48Z-14:23Z (25 min to 3 h ago). Passed: M22 ID/MT/WY/NV 111/120 (44 min), M25 IL 168/177 (59 min). Failed (under half of scope): M23 TX 143/326, M24 CA 112/291. M20 CO/UT/NM and M21 already judged at 12:55Z. No quarterly sweeps in window. Watchdog checked 6 CA program listings (San Diego Humane Society El Cajon, Escondido, Oceanside, San Diego campuses; Mendocino Coast Humane Society; Best Friends Los Angeles); all confirmed, no field changes. Not marked: Riverside County x3 (rcdas.org fails at site through reader), Santa Barbara County x2 (Doggy Day Trip page body empty), Kern (only events page read: one vaccine clinic 2026-12-08, no adoption events). TX never-checked entries only appear on directories, skipped. Unchecked after this run: TX 183, CA 173, NY 154, OH 154, GA 133. Build: 854 programs + 3212 other shelters, ShelterAdoption 4066 shelters, 765 events, 12592 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages, 0 conflict markers, all JSON loads, 0 duplicates, 0 past events. Live: build passes, deploy current; no own-page fetches. Outreach: 2026-11-30 40 shelters + 8 press; today's window opened 14:00Z, not yet in traffic data. No email."
  }
 ]
