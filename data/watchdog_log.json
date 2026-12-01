@@ -379,5 +379,21 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "note": "No sweep runs in window (25 min-3 h before 04:26Z). Non-sweep ShelterDayOut runs in window: weekly local press pitches 02:23-02:26Z (succeeded, committed 9 pitches), inbox relay kick 03:36-03:38Z (succeeded). 0 failed. Build healthy, no changes on rebuild: ShelterDayOut 849 programs + 3222 other shelters, ShelterAdoption 4071 shelters, 690 events, 9639 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, all data JSON loads, 0 duplicate listings (1273 rows), 0 past events (US Eastern today 2026-11-29). Live: build passes and newest main commit ~1 h old, deploy counts as current; no own-page fetches. Outreach: all 0, by_day empty; still Sunday evening Mountain time, nothing to judge before Monday. No email."
+ },
+ {
+  "at": "2026-12-01T09:05Z",
+  "runs_checked": 5,
+  "failed": [
+   "Monthly check M03: New York (4 min 59 s, 15 of 172 checked, then ended)",
+   "Monthly check M04: Ohio (7 min, 20 of 177 checked, then ended)",
+   "Monthly check M05: Georgia (11 min, 12 of 149 checked, then ended)"
+  ],
+  "causes_fixed": [
+   "monthly_check.md: a batch push is not the end of the job; re-count the worklist before finishing (runs were ending after their first push)",
+   "removed 38 past events (dated before 2026-12-01 US Eastern) across 18 state files"
+  ],
+  "entries_done_by_watchdog": 15,
+  "site_ok": true,
+  "notes": "Checked M01 FL (48 min, 137/146), M02 MI (47 min, 154/184), M03 NY, M04 OH, M05 GA. M06 VA and M07 NC/DE/DC still running with commits; M08 PA just fired. No quarterly sweeps in window. Watchdog did GA 6 (Good Mews, Etowah Valley, Furkids HQ +1 event, Humane Walton, Coweta, Carroll), NY 3 (Lollypop, SPCA Westchester, HumaneCNY), OH 3 (Cleveland APL, Cuyahoga, Parma) = 12 marked checked; 8 GA never-checked rural entries tried but unreadable (bot check, robots unreachable, server error), left unset. Liberty County GA: Mar 2026 WTOC news says the county stopped intake under a state probe; news is not an allowed source, entry unchanged. Remaining unchecked today: NY 154, OH 154, GA 132 (next month's runs take them first). Build: 4070 ShelterAdoption shelters, 659 events, 12595 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 conflict markers, all JSON loads, 0 duplicates. Live: build passes, deploy current; no own-page fetches. Outreach: 2026-11-30 40 shelters + 8 press pitches, working. No email."
  }
 ]
