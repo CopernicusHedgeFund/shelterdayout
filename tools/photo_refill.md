@@ -12,7 +12,7 @@ send email. Do not schedule follow-up tasks. No subagents. Stay in the foregroun
    `gh api` REST, not GraphQL). If a checkout exists: `git fetch -q origin && git checkout -q -B main origin/main
    && git reset -q --hard origin/main`.
 2. Collect candidates on a GitHub runner (the cloud shell cannot reach photo sites):
-   `gh api -X POST repos/CopernicusHedgeFund/shelterdayout/actions/workflows/photo_candidates.yml/dispatches -f ref=main -f "inputs[count]=260"`
+   `gh api -X POST repos/CopernicusHedgeFund/shelterdayout/actions/workflows/photo_candidates.yml/dispatches -f ref=main -f "inputs[count]=320"`
    Poll every 30 s (`timeout 30 tail -f /dev/null`, then
    `gh api "repos/CopernicusHedgeFund/shelterdayout/actions/workflows/photo_candidates.yml/runs?per_page=1" --jq '.workflow_runs[0] | [.status,.conclusion] | @tsv'`)
    until it completes (up to 40 minutes). If it fails, read the log (`gh run view <id> --log | tail -40`), fix
@@ -29,6 +29,8 @@ send email. Do not schedule follow-up tasks. No subagents. Stay in the foregroun
      vet or surgery scenes, no dead animals, no costumes that look demeaning.
    - Not a drawing, painting, statue, toy, screenshot, old engraving, museum scan or AI-looking picture.
    - Not a wild animal (wolf, fox, lion, tiger and so on) and not a farm animal.
+   - The animal is big enough to see well in a small phone picture: no landscapes or street scenes where it is
+     tiny or missing. No black-and-white or sepia photos.
    - The crop works: the animal's head is not cut off.
    - Not a near-duplicate of another photo kept in this batch (same animal, same scene).
    When in doubt, reject. It is fine to keep fewer than 125.
