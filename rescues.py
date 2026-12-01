@@ -22,6 +22,8 @@ RICH_FIELDS = ("adopt_url", "apply_url", "fees", "serves", "focus", "foster_url"
 
 
 def load():
+    if (DATA / "HOLD").exists() and "check" not in sys.argv:
+        return {}, []   # research continues, but no rescue pages are published while this file exists (it says why)
     regs = {}
     if (DATA / "registries.json").exists():
         regs = json.loads((DATA / "registries.json").read_text())

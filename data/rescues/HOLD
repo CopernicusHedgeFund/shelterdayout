@@ -1,0 +1,9 @@
+Rescue pages are not being published yet (set Dec 1 2026, 10:25am MT).
+
+Why: Google's hour-by-hour numbers show ShelterAdoption was demoted across the whole site at about 8:30pm Pacific on
+Nov 30 2026 (impressions fell from about 800 an hour at position 21 to about 60 an hour at position 57). No manual action,
+no security issue, no crawl errors. One possible cause is how fast the site added pages on Nov 30. Until that settles,
+no new page types go live on ShelterAdoption.
+
+The registry research (tools/rescue_registry.md) carries on as normal so the records are ready.
+To publish: delete this file. Only Ward or the main session removes it; scheduled runs never do.

@@ -20,6 +20,9 @@ background commands, never send email, never create or change scheduled tasks. F
 tools/sweep_round5.md (facts only from the group's own site and government pages, respect robots.txt, no headless
 browsers, never use directories such as Petfinder, Adopt a Pet, Facebook or Yelp as a source of facts, never copy text).
 
+**If `data/rescues/HOLD` exists:** rescue pages are on hold (the file says why). Do all the research and saving as
+normal, never delete that file, and skip the "open one new rescue page" read-through at the end (there will be none).
+
 ## Files
 - `data/rescues/registries.json`: one entry per state. `status` is one of `public list`, `to confirm`, `no public list`,
   `not covered` (the state does not license or register rescues). For `public list` it must also have `agency`,
