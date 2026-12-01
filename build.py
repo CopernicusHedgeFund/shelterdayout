@@ -1022,12 +1022,18 @@ def call_btn(r):
 
 
 def details_dd(r):
-    """Address and hours rows for a listing's facts table ("" when the shelter's site didn't give them)."""
+    """Address and hours rows for a listing's facts table ("" when the shelter's site didn't give them),
+    with a plain notice to call and confirm both before visiting."""
     out = ""
     if r.get("street"):
         out += f'<dt>Address</dt><dd><a href="{esc(r["map"])}" rel="noopener nofollow" target="_blank">{esc(r["street"])}, {esc(r["city"])}, {r["state"]} {esc(r["zip"])}</a></dd>\n'
     if r.get("hours"):
-        out += '<dt>Hours</dt><dd>' + "<br>".join(esc(h) for h in r["hours"]) + ' <span class="animal">(from the shelter\'s website; confirm before you go)</span></dd>\n'
+        out += '<dt>Hours</dt><dd>' + "<br>".join(esc(h) for h in r["hours"]) + '</dd>\n'
+    if out:
+        what = " and ".join(x for x, ok in (("hours", r.get("hours")), ("address", r.get("street"))) if ok)
+        call = f'Call <a href="tel:{r["tel"]}">{esc(r["phone"])}</a>' if r.get("phone") else "Call the shelter"
+        out += (f'<dt>Please verify</dt><dd><b>{call} to confirm the {what} before you visit.</b> '
+                f'<span class="animal">We copied {"them" if " and " in what else "it"} from the shelter\'s website and {"they" if " and " in what else "it"} can change.</span></dd>\n')
     return out
 
 
