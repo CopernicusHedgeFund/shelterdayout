@@ -17,7 +17,7 @@
   "registry_url": "https://apps.agriculture.ny.gov/PetRescueLicenseListing/PetRescue",
   "law": "New York has required animal shelters, rescue groups and other nonprofits that offer adoptions to register with the Department of Agriculture and Markets since a 2017 law. Since December 15, 2025 they must hold a state license instead of a registration.",
   "confirmed_on": "2026-12-01",
-  "notes": "The list is a lookup tool on the state's site, not a file. Size not yet counted."
+  "notes": "One static page (no search form, no export): entries grouped under county headings, each with a certificate number, name, state code and a link to inspection reports. No town, license type or last-updated date is shown, so city comes from each group's own site. Read in full on Dec 1 2026: exactly 600 entries (585 in 61 New York counties, 15 based in other states), 102 of them named 'Municipal Shelter'. We keep the county in NY_registry.json."
  },
  "RI": {
   "status": "to confirm",
