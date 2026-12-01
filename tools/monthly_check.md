@@ -26,7 +26,8 @@ Follow the data rules in tools/sweep_round5.md (facts only from shelters' own si
    - contact_url (or home page): confirm phone and email_main; fix if changed.
    - If a saved page is gone (404) or moved, find the new page on the shelter's site and save the new address.
    - If the shelter has closed for good (its own site or the government says so), remove the entry.
-3. **Quick new-shelter check (after all listings are done).** For each state in your scope, run 2 to 3 WebSearches such as
+3. **If `data/SITE_HOLD` exists, skip this step** (no new listings while the hold is on).
+   **Quick new-shelter check (after all listings are done).** For each state in your scope, run 2 to 3 WebSearches such as
    "new animal shelter opens <state>", "new humane society <state> <current year>", "animal shelter grand opening <state>".
    For any shelter that is not already in data/sweep/<STATE>.json (match by name and city), confirm it on its own site or a
    government page and add it using the new-entry format and rules in tools/sweep_round5.md, Pass B. The full county-by-county

@@ -1,3 +1,5 @@
+**If `data/SITE_HOLD` exists: stop now.** Read it, change nothing, and finish with "search tune-up: on hold".
+
 # Monthly search tune-up (ShelterDayOut + ShelterAdoption)
 
 Ward asked for this on Nov 30, 2026: a monthly job that reads which Google searches the sites rank 5 to 20
