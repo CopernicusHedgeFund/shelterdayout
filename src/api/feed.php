@@ -14,8 +14,16 @@ $tz = new DateTimeZone('America/Denver');
 $d = new DateTime('now -9 hours', $tz); $d->setTime(9, 0);
 $n = intdiv($d->getTimestamp() + $tz->getOffset($d), 86400);
 $item = null;
+// Today's post is chosen once and remembered, so a site update during the day can never swap it for a different
+// one (that made a second post go out with the same photo). The memory also keeps the recent photos and
+// shelters so they are not repeated back to back.
+$day = $d->format('Y-m-d');
+$stFile = sdo_private() . "/social_state_$site.json";
+$st = json_decode((string)@file_get_contents($stFile), true) ?: [];
+$fixed = ($st['day'] ?? '') === $day && !empty($st['item']);
+if ($fixed) $item = $st['item'];
 $sched = $s['schedule'] ?? [];
-if ($sched) {
+if (!$fixed && $sched) {
     $L = count($sched); $pos = $n % $L; $type = $sched[$pos]; $round = intdiv($n, $L);
     $off = $site === 'adopt' ? 3 : 0; // so the two accounts don't post the same caption on the same day
     $spots = $s['spots'] ?? [];
@@ -24,6 +32,9 @@ if ($sched) {
         $spots = array_values(array_filter($spots, fn($p) => ($p['date'] ?? '') >= $lo && ($p['date'] ?? '') <= $hi));
     }
     if ($type === 'spot' && $spots) {
+        $recent = array_flip($st['ids'] ?? []);
+        $fresh = array_values(array_filter($spots, fn($p) => !isset($recent[$p['id'] ?? ''])));
+        if ($fresh) $spots = $fresh;
         $item = $spots[($n * 7919) % count($spots)];
     } else {
         if ($type === 'spot') $type = 'funny';
@@ -39,7 +50,21 @@ if ($item) {
     $kind = $item['kind'] ?? 'any';
     $pick = array_values(array_filter($photos, fn($f) => $kind === 'any' || strncmp($f, $kind . '-', strlen($kind) + 1) === 0));
     if (!$pick) $pick = $photos;
-    $img = $pick ? $base . '/assets/social/' . $pick[($n * 31 + 7 + ($site === 'adopt' ? 5 : 0)) % count($pick)] : $base . '/og.png';
+    if ($fixed && !empty($st['img'])) {
+        $img = $st['img'];
+    } else {
+        // not a photo used in the last posts (as many as the pool allows, up to 20)
+        $usedP = $st['photos'] ?? [];
+        $avoid = array_slice($usedP, -min(20, max(0, count($pick) - 1)));
+        $left = array_values(array_diff($pick, $avoid));
+        if (!$left) $left = $pick;
+        $file = $left ? $left[($n * 31 + 7 + ($site === 'adopt' ? 5 : 0)) % count($left)] : '';
+        $img = $file ? $base . '/assets/social/' . $file : $base . '/og.png';
+        $st = ['day' => $day, 'item' => $item, 'img' => $img,
+               'photos' => array_slice(array_merge($usedP, $file ? [$file] : []), -40),
+               'ids' => array_slice(array_merge($st['ids'] ?? [], [$item['id'] ?? '']), -120)];
+        @file_put_contents($stFile, json_encode($st, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), LOCK_EX);
+    }
     $text = trim(preg_replace('/\s+/', ' ', $item['text'] ?? ''));
     $link = $item['link'] ?? ($base . '/');
     $sep = strpos($link, '?') === false ? '?' : '&';
