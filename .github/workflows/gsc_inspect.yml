@@ -28,4 +28,5 @@ jobs:
           workload_identity_provider: projects/851892333075/locations/global/workloadIdentityPools/github/providers/github
           service_account: gsc-reader@altmountain-gsc.iam.gserviceaccount.com
       - run: pip install -q google-auth requests
+      - run: python3 -I tools/gsc_hourly.py || true
       - run: python3 -I tools/gsc_inspect.py ${{ github.event.inputs.urls }}
