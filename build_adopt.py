@@ -99,9 +99,9 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 </div></main>
 <footer class="site"><div class="wrap">
 <div class="logo">{logo_html()}</div>
-<p><a href="/guides/">All guides</a><a href="/adopt-a-shelter-pet/">Adopt a shelter pet</a><a href="/how-to-adopt-a-dog/">How to adopt a dog</a><a href="/how-to-adopt-a-cat/">How to adopt a cat</a><a href="/adoption-checklist/">Adoption checklist</a><a href="/adoption-fees/">Adoption fees</a><a href="/fee-waived-adoption-events/">Fee-waived events</a><a href="/cities/">Browse by city</a></p>
+<p><a href="/guides/">All guides</a><a href="/adopt-a-shelter-pet/">Adopt a shelter pet</a><a href="/dogs-for-adoption/">Dogs for adoption</a><a href="/cats-for-adoption/">Cats for adoption</a><a href="/adoption-centers-near-me/">Adoption centers</a><a href="/help-shelter-animals/">Help shelter animals</a><a href="/how-to-adopt-a-dog/">How to adopt a dog</a><a href="/how-to-adopt-a-cat/">How to adopt a cat</a><a href="/adoption-checklist/">Adoption checklist</a><a href="/adoption-fees/">Adoption fees</a><a href="/fee-waived-adoption-events/">Fee-waived events</a><a href="/cities/">Browse by city</a></p>
 <p><a href="/questions-to-ask-before-adopting/">Questions to ask</a><a href="/first-week-with-a-rescue-dog/">First week home</a><a href="/adopting-a-senior-dog/">Senior dogs</a><a href="/fostering-vs-adopting/">Fostering vs adopting</a><a href="/adopting-a-dog-with-kids/">Adopting with kids</a></p>
-<p><a href="/puppy-adoption/">Puppy adoption</a><a href="/kitten-adoption/">Kitten adoption</a><a href="/rescue-dogs-near-me/">Rescue dogs</a><a href="/humane-society-near-me/">Humane societies</a><a href="/animal-control-near-me/">Animal control</a></p>
+<p><a href="/puppy-adoption/">Puppy adoption</a><a href="/kitten-adoption/">Kitten adoption</a><a href="/rescue-dogs-near-me/">Rescue dogs</a><a href="/rescue-cats-near-me/">Rescue cats</a><a href="/humane-society-near-me/">Humane societies</a><a href="/animal-control-near-me/">Animal control</a></p>
 <p><a href="/about/">About</a><a href="/shop/">Shop</a><a href="/events/">Adoption events</a><a href="/events/this-weekend/">Events this weekend</a><a href="/counties/">Shelters by county</a><a href="{SDO}/suggest/" rel="noopener">Suggest a shelter</a><a href="/badge/">Website badge</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
 <p>Follow us: <a href="https://www.facebook.com/shelteradoption" rel="noopener">Facebook</a><a href="https://www.instagram.com/shelteradoptionhq/" rel="noopener">Instagram</a></p>
 <p>{BRAND} is a free directory of animal shelters. We don't place animals or handle adoptions; each shelter runs its own adoption process. Listings are checked monthly, but details change, so confirm with the shelter before you go.</p>
@@ -670,7 +670,22 @@ GUIDES = {
 <h2>What kind of shelter pet?</h2><ul><li><a href="/how-to-adopt-a-dog/">How to adopt a dog</a> and <a href="/puppy-adoption/">puppy adoption</a></li><li><a href="/how-to-adopt-a-cat/">How to adopt a cat</a> and <a href="/kitten-adoption/">kitten adoption</a></li><li><a href="/adopting-a-senior-dog/">Adopting a senior dog</a></li><li><a href="/adopting-a-dog-with-kids/">Adopting a dog with kids</a></li></ul>
 <h2>Adoption events this week</h2><p>Shelters hold adoption events at pet stores, parks and community fairs, often with reduced fees. See <a href="/events/this-weekend/">events this weekend</a> or the full <a href="/events/">adoption events calendar</a>.</p>
 <h2>Not ready to adopt yet?</h2><p>You can still help a shelter pet. Read <a href="/fostering-vs-adopting/">fostering vs. adopting</a>, or <a href="SDO/">take a shelter dog out for the day</a>.</p>
+<h2>How do I adopt a shelter animal?</h2><p>Find a shelter, look at its adoptable animals online, visit or apply, meet the animal, then pay the fee and sign the adoption contract. Many shelters finish the whole thing in one visit.</p>
+<h2>I want to adopt a shelter dog or cat. Where do I look?</h2><p>See <a href="/dogs-for-adoption/">dogs for adoption near you</a> and <a href="/cats-for-adoption/">cats for adoption near you</a>, or go to your nearest <a href="/adoption-centers-near-me/">pet adoption center</a>.</p>
 <h2>Before you bring your pet home</h2><p>Use the <a href="/adoption-checklist/">adoption checklist</a> to get supplies ready, and <a href="/find-a-vet/">find a vet near you</a> for a first check-up.</p>"""),
+    "/help-shelter-animals/": ("How to Help Shelter Animals: 9 Ways to Help a Shelter Pet", "Nine ways to help a shelter dog or cat, with or without adopting: day outs, fostering, volunteering, donating supplies, sharing pets online and more.",
+        "How to help shelter animals", """
+<p class="lede">You do not have to adopt to help a shelter pet. Shelters need people for an afternoon, a weekend or a few weeks, and every bit of help gets an animal closer to a home.</p>
+<h2>1. Adopt</h2><p>The most direct way to help a shelter animal is to give one a home. Start with <a href="/adopt-a-shelter-pet/">how to adopt a shelter pet</a>.</p>
+<h2>2. Take a shelter dog out for the day</h2><p>Many shelters let you take a dog for a walk, a hike or a few hours away from the kennel. It lowers the dog's stress and helps the shelter learn what the dog is like outside. <a href="SDO/">Find a day out program near you</a>.</p>
+<h2>3. Host a sleepover</h2><p>A night or a weekend in a home gives a dog real rest, and your notes and photos help it get adopted.</p>
+<h2>4. Foster</h2><p>Foster homes care for kittens, puppies, and animals recovering from illness until they are ready for adoption. The shelter usually provides food and vet care. Read <a href="/fostering-vs-adopting/">fostering vs. adopting</a>.</p>
+<h2>5. Volunteer</h2><p>Shelters need dog walkers, cat socializers, laundry and dish help, drivers and people to staff adoption events. Call your local shelter and ask about volunteer orientation.</p>
+<h2>6. Donate supplies</h2><p>Towels, blankets, unopened food, cat litter and cleaning supplies are always needed. Check the shelter's wish list first.</p>
+<h2>7. Donate money</h2><p>Give directly to your local shelter. Small monthly gifts help most because shelters can plan around them.</p>
+<h2>8. Share adoptable pets</h2><p>Share a shelter's posts, especially for animals that have waited longest. A single share often reaches the person who adopts.</p>
+<h2>9. Go to an adoption event</h2><p>Bring a friend who is thinking about a pet. See <a href="/events/this-weekend/">adoption events this weekend</a>.</p>
+<h2>Find your local shelter</h2><p><a href="/#find">Search by city or state</a> or browse <a href="/counties/">shelters by county</a>, then call and ask what they need most this month.</p>"""),
 }
 
 
@@ -752,6 +767,88 @@ def build_keyword_pages(rows):
         write(path, page(f"{k['title']} | {BRAND}", k["desc"].format(n=len(lst)), body, path, faq_ld + crumbs_ld([("Home", "/"), (k["h1"], path)])))
 
 
+# Search-phrase pages (Dec 1 2026). Each answers one way people phrase the search, with its own text and
+# questions, and sends people to the state pages. They do not repeat the full shelter list.
+INTENT_PAGES = {
+    "/dogs-for-adoption/": dict(icon="puppy", animal="Dogs",
+        title="Dogs for Adoption Near Me: Find a Dog to Adopt at a Shelter",
+        desc="Find a dog to adopt near you. Browse {n:,} animal shelters and humane societies by state, open each shelter's adoptable dogs page, and see dog adoption events.",
+        h1="Dogs for adoption near you", link="Dogs for adoption in {st}",
+        intro="Looking for a dog to adopt? The dogs available today are listed on each shelter's own website, and those lists change daily. Pick your state to see every shelter near you, then open its adoptable dogs page.",
+        steps=[("Pick your state", "Each state page lists every shelter by city."),
+               ("Open the shelter's adoptable dogs", "Every shelter page links straight to the dogs it has right now."),
+               ("Look at more than one shelter", "City shelters, county shelters and humane societies all have different dogs. Small dogs and puppies go fastest."),
+               ("Visit or apply", "Bring a photo ID. Many shelters let you meet a dog the same day.")],
+        faqs=[("How do I find a dog to adopt near me?", "Choose your state below, pick a shelter in or near your city, and open its adoptable dogs page. Check two or three shelters, since each has different dogs."),
+              ("I want to adopt a shelter dog. Where do I start?", "Start with the shelters closest to you, look at their dogs online, then visit during adoption hours. Our guide on how to adopt a dog walks through each step."),
+              ("How do I find small dogs for adoption?", "Small dogs are adopted quickly. Check shelter websites daily, ask to be put on a waiting list, and go to adoption events."),
+              ("Can I spend time with a dog before adopting?", "Often, yes. Many shelters offer day outs and sleepovers; our sister site ShelterDayOut lists them.")]),
+    "/cats-for-adoption/": dict(icon="kitten", animal="Cats",
+        title="Cats for Adoption Near Me: Find a Cat to Adopt at a Shelter",
+        desc="Find a cat to adopt near you. Browse {n:,} animal shelters, humane societies and cat adoption centers by state and open each shelter's adoptable cats page.",
+        h1="Cats for adoption near you", link="Cats for adoption in {st}",
+        intro="Looking for a cat to adopt? Shelters have cats of every age all year, and the most kittens from spring through fall. Pick your state to see the shelters near you, then open each one's adoptable cats page.",
+        steps=[("Pick your state", "Each state page lists every shelter by city."),
+               ("Open the shelter's adoptable cats", "Every shelter page links to the cats it has right now."),
+               ("Ask about personality", "Staff and volunteers know which cats are lap cats, which are shy and which get along with dogs or other cats."),
+               ("Bring a carrier", "You will need one to take your cat home. Some shelters sell cardboard carriers.")],
+        faqs=[("How do I find a cat to adopt near me?", "Choose your state below, pick a shelter near you and open its adoptable cats page."),
+              ("I want to adopt a shelter cat. What do I need?", "A photo ID, a carrier and the adoption fee, which usually covers spay or neuter, vaccines and a microchip. See how to adopt a cat."),
+              ("Should I adopt an adult cat or a kitten?", "Adult cats are calmer and their personality is already known. Kittens need more time and do best in pairs."),
+              ("Are there cats in foster homes I can adopt?", "Yes. Many shelters keep cats and kittens in foster homes and show them on the same adoptable cats page.")]),
+    "/rescue-cats-near-me/": dict(icon="kitten", animal="Cats",
+        title="Rescue Cats Near Me: Rescue a Cat From a Shelter",
+        desc="Rescue a cat near you. Find {n:,} shelters, humane societies and cat adoption centers by state, with links to their rescue cats and kittens.",
+        h1="Rescue cats near you", link="Rescue cats in {st}",
+        intro="Every shelter cat is a rescue cat: a stray, a cat whose owner could not keep it, or a kitten born outdoors. When you rescue a cat from a shelter you also open a space for the next one.",
+        steps=[("Find shelters in your state", "Use the list below."),
+               ("See the rescue cats waiting now", "Each shelter page links to its adoptable cats."),
+               ("Consider the cats others pass by", "Adult, senior, black and shy cats wait the longest and make wonderful pets."),
+               ("Go slowly at home", "Give a rescue cat one quiet room for the first few days.")],
+        faqs=[("How do I rescue a shelter cat?", "Rescuing a shelter cat means adopting it. Find a shelter below, look at its cats, then visit or apply."),
+              ("What is the difference between a rescue and a shelter?", "A shelter has a building you can visit and is often run by a city, county or humane society. A rescue group is usually volunteers who keep animals in foster homes."),
+              ("How much does it cost to rescue a cat?", "Fees vary by shelter and are often lower for adult cats. See our guide to adoption fees."),
+              ("Can I foster a cat instead?", "Yes. Most shelters need cat and kitten foster homes. See fostering vs. adopting.")]),
+    "/adoption-centers-near-me/": dict(icon="home", animal=None,
+        title="Pet Adoption Centers Near Me: Find an Animal Adoption Center",
+        desc="Find a pet adoption center near you. {n:,} animal shelters, humane societies and SPCAs with adoption centers, listed by state with hours, phone and adoptable pets.",
+        h1="Pet adoption centers near you", link="Adoption centers in {st}",
+        intro="A pet adoption center is the part of a shelter or humane society where you meet animals that are ready to go home. Some are inside the shelter, and some are separate storefronts or inside pet stores.",
+        steps=[("Pick your state", "Each state page lists adoption centers and shelters by city."),
+               ("Check hours before you go", "Adoption hours are often shorter than office hours, and some centers need an appointment."),
+               ("Meet the animals", "Staff can bring a dog to a yard or a cat to a quiet room."),
+               ("Adopt the same day", "Many adoption centers send pets home the day you visit.")],
+        faqs=[("Where is the nearest pet adoption center?", "Choose your state below and look for your city or county. Each listing shows the address, phone and a link to adoptable pets."),
+              ("Is an adoption center the same as an animal shelter?", "Usually it is the public adoption area of a shelter or humane society. A few organizations run adoption centers in a separate building."),
+              ("Do I need an appointment?", "It depends on the shelter. Call or check its website first; we show the phone number on each shelter page."),
+              ("Do pet stores have adoption centers?", "Some pet stores host shelter cats and weekend adoption events. See our adoption events calendar.")]),
+}
+
+
+def build_intent_pages(rows):
+    for path, k in INTENT_PAGES.items():
+        lst = [r for r in rows if not k["animal"] or k["animal"] in (r.get("animals") or k["animal"])]
+        by = {}
+        for r in lst:
+            by.setdefault(r["state"], []).append(r)
+        states_html = '<ul class="cols">' + "".join(
+            f'<li><a href="/states/{slugify(STATES[s])}/">{esc(k["link"].format(st=STATES[s]))}</a> <span class="animal">({len(by[s])} shelters)</span></li>'
+            for s in sorted(by, key=lambda k_: STATES[k_])) + "</ul>"
+        steps = "".join(f"<h3>{i}. {esc(t)}</h3><p>{esc(x)}</p>" for i, (t, x) in enumerate(k["steps"], 1))
+        faq_html, faq_ld = faq_block(k["faqs"])
+        body = f"""<div class="crumbs"><a href="/">Home</a> / {esc(k['h1'])}</div>
+<img class="guide-ic" src="/assets/art/{k['icon']}.svg" alt="" width="72" height="72"><h1>{esc(k['h1'])}</h1>
+<div class="prose"><p class="lede">{esc(k['intro'])}</p>
+<p><a class="btn" href="/#find">Search shelters by city</a></p>
+<h2>How it works</h2>{steps}</div>
+<h2>Choose your state</h2><p class="animal">{len(lst):,} shelters in {len(by)} states and DC.</p>
+{states_html}
+<h2>Questions people ask</h2>
+{faq_html}
+<div class="prose"><h2>More help</h2><p><a href="/adopt-a-shelter-pet/">How to adopt a shelter pet</a> &middot; <a href="/how-to-adopt-a-dog/">How to adopt a dog</a> &middot; <a href="/how-to-adopt-a-cat/">How to adopt a cat</a> &middot; <a href="/adoption-fees/">Adoption fees</a> &middot; <a href="/events/">Adoption events</a> &middot; <a href="/help-shelter-animals/">Ways to help shelter animals</a></p></div>"""
+        write(path, page(f"{k['title']} | {BRAND}", k["desc"].format(n=len(lst)), body, path, faq_ld + crumbs_ld([("Home", "/"), (k["h1"], path)])))
+
+
 def build_static(rows):
     write("/about/", page(f"About | {BRAND}", f"{BRAND} is a free nationwide directory of animal shelters, run by the nonprofit Charity Good.",
         f"""<h1>About {BRAND}</h1><div class="prose">
@@ -806,6 +903,7 @@ def main(rows=None):
     build_guides()
     build_shop()
     build_keyword_pages(rows)
+    build_intent_pages(rows)
     build_static(rows)
     sdo.build_vets(DIST, page, write, BRAND, crumbs_ld, f"{SDO}/suggest/")
     me = sys.modules[__name__]
