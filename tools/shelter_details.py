@@ -108,7 +108,7 @@ def from_text(text):
         street, city, st, z = clean(m.group(1), 80), clean(m.group(2), 40), st_code(m.group(3)), m.group(4)
         if not st or re.search(r"p\.?\s*o\.?\s*box", flat[max(0, m.start() - 12):m.end()], re.I): continue
         addrs.append({"street": street, "city": city.title() if city.isupper() or city.islower() else city, "st": st, "zip": z,
-                      "ctx": flat[max(0, m.start() - 160):m.end() + 60]})
+                      "ctx": flat[max(0, m.start() - 200):m.start()]})
     hours = []
     for line in text.split("\n"):
         line = re.sub(r"\s+", " ", line).strip()
