@@ -11,6 +11,7 @@ from pathlib import Path
 from urllib.parse import quote
 import sys
 import seo
+import rescues
 
 import build as sdo
 from build import esc, slugify, STATES, NOPROG, upcoming, fmt_date, ev_when, coords, contact_html, faq_block
@@ -20,6 +21,8 @@ DIST = ROOT / "dist_adopt"
 SITE = "https://shelteradoption.com"
 SDO = "https://shelterdayout.com"
 BRAND = "ShelterAdoption"
+_reg, _resc = rescues.load()
+RESCUE_STATES = {r["state"] for r in _resc if rescues.ok(r)}  # states that have a /rescues/<state>/ page
 CONTACT = "hello@shelteradoption.com"
 
 CSS = sdo.CSS.replace("--accent:#ff7a59;--accent-d:#e55d3c", "--accent:#2a9d8f;--accent-d:#1f7a6f").replace(
@@ -101,7 +104,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 <div class="logo">{logo_html()}</div>
 <p><a href="/guides/">All guides</a><a href="/adopt-a-shelter-pet/">Adopt a shelter pet</a><a href="/dogs-for-adoption/">Dogs for adoption</a><a href="/cats-for-adoption/">Cats for adoption</a><a href="/adoption-centers-near-me/">Adoption centers</a><a href="/help-shelter-animals/">Help shelter animals</a><a href="/how-to-adopt-a-dog/">How to adopt a dog</a><a href="/how-to-adopt-a-cat/">How to adopt a cat</a><a href="/adoption-checklist/">Adoption checklist</a><a href="/adoption-fees/">Adoption fees</a><a href="/fee-waived-adoption-events/">Fee-waived events</a><a href="/cities/">Browse by city</a></p>
 <p><a href="/questions-to-ask-before-adopting/">Questions to ask</a><a href="/first-week-with-a-rescue-dog/">First week home</a><a href="/adopting-a-senior-dog/">Senior dogs</a><a href="/fostering-vs-adopting/">Fostering vs adopting</a><a href="/adopting-a-dog-with-kids/">Adopting with kids</a></p>
-<p><a href="/puppy-adoption/">Puppy adoption</a><a href="/kitten-adoption/">Kitten adoption</a><a href="/rescue-dogs-near-me/">Rescue dogs</a><a href="/rescue-cats-near-me/">Rescue cats</a><a href="/humane-society-near-me/">Humane societies</a><a href="/animal-control-near-me/">Animal control</a></p>
+<p><a href="/puppy-adoption/">Puppy adoption</a><a href="/kitten-adoption/">Kitten adoption</a><a href="/rescue-dogs-near-me/">Rescue dogs</a><a href="/rescue-cats-near-me/">Rescue cats</a>{'<a href="/rescues/">Rescue groups</a>' if RESCUE_STATES else ''}<a href="/humane-society-near-me/">Humane societies</a><a href="/animal-control-near-me/">Animal control</a></p>
 <p><a href="/about/">About</a><a href="/shop/">Shop</a><a href="/events/">Adoption events</a><a href="/events/this-weekend/">Events this weekend</a><a href="/counties/">Shelters by county</a><a href="{SDO}/suggest/" rel="noopener">Suggest a shelter</a><a href="/badge/">Website badge</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
 <p>Follow us: <a href="https://www.facebook.com/shelteradoption" rel="noopener">Facebook</a><a href="https://www.instagram.com/shelteradoptionhq/" rel="noopener">Instagram</a></p>
 <p>{BRAND} is a free directory of animal shelters. We don't place animals or handle adoptions; each shelter runs its own adoption process. Listings are checked monthly, but details change, so confirm with the shelter before you go.</p>
@@ -325,7 +328,7 @@ def build_states(rows):
 <img class="paws" src="/assets/art/paws.svg" alt="" width="600" height="40">
 <h2>Questions about adopting in {name}</h2>
 {sfaq_html}
-<p class="citylinks"><a href="/puppy-adoption/#{s}">Puppy adoption in {name}</a> <a href="/kitten-adoption/#{s}">Kitten adoption in {name}</a> <a href="/humane-society-near-me/#{s}">Humane societies in {name}</a> <a href="/animal-control-near-me/#{s}">Animal control in {name}</a></p>
+<p class="citylinks">{f'<a href="/rescues/{slugify(name)}/">Licensed rescue groups in {name}</a> ' if s in RESCUE_STATES else ''}<a href="/puppy-adoption/#{s}">Puppy adoption in {name}</a> <a href="/kitten-adoption/#{s}">Kitten adoption in {name}</a> <a href="/humane-society-near-me/#{s}">Humane societies in {name}</a> <a href="/animal-control-near-me/#{s}">Animal control in {name}</a></p>
 <div class="note">Shelters update their adoptable animals daily on their own websites. Confirm hours and requirements with the shelter before you visit.</div>
 {(sdo.NEAR_JS + SEARCH_JS) if lst else ""}"""
         write(path, page(f"Animal Shelters in {name}: Adopt a Dog, Puppy or Cat | {BRAND}",
@@ -904,6 +907,7 @@ def main(rows=None):
     build_shop()
     build_keyword_pages(rows)
     build_intent_pages(rows)
+    n_resc = rescues.build(sys.modules[__name__], rows)
     build_static(rows)
     sdo.build_vets(DIST, page, write, BRAND, crumbs_ld, f"{SDO}/suggest/")
     me = sys.modules[__name__]
@@ -920,7 +924,7 @@ def main(rows=None):
     seo.write_social(DIST, rows, "https://shelteradoption.com", "/shelters/", "adopt")
     build_sitemap()
     n = sum(1 for _ in DIST.rglob("*.html"))
-    print(f"ShelterAdoption: {len(rows)} shelters, {len(evs)} events, {n} pages into {DIST}")
+    print(f"ShelterAdoption: {len(rows)} shelters, {n_resc} rescue groups, {len(evs)} events, {n} pages into {DIST}")
 
 
 if __name__ == "__main__":

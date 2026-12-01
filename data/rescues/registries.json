@@ -1,0 +1,68 @@
+{
+ "MA": {
+  "status": "public list",
+  "agency": "Massachusetts Department of Agricultural Resources",
+  "license_word": "license",
+  "list_name": "approved shelter and rescue organizations",
+  "registry_url": "https://www.mass.gov/info-details/approved-shelter-and-rescue-organizations",
+  "law": "Massachusetts requires any person or organization that transfers animals to new owners, and is not a licensed pet shop, to hold a shelter or rescue license from the Massachusetts Department of Agricultural Resources. The rule covers foster-based rescues as well as shelters with a building, and groups that bring animals in from other states.",
+  "confirmed_on": "2026-12-01",
+  "notes": "HTML table: license no., name, state, license type (Local or Import), email. About 209 entries, about 184 in MA (first read, to be counted exactly by the sweep)."
+ },
+ "NY": {
+  "status": "public list",
+  "agency": "New York State Department of Agriculture and Markets",
+  "license_word": "license",
+  "list_name": "licensed shelters and rescues",
+  "registry_url": "https://apps.agriculture.ny.gov/PetRescueLicenseListing/PetRescue",
+  "law": "New York has required animal shelters, rescue groups and other nonprofits that offer adoptions to register with the Department of Agriculture and Markets since a 2017 law. Since December 15, 2025 they must hold a state license instead of a registration.",
+  "confirmed_on": "2026-12-01",
+  "notes": "The list is a lookup tool on the state's site, not a file. Size not yet counted."
+ },
+ "RI": {
+  "status": "to confirm",
+  "agency": "Rhode Island Department of Environmental Management, Division of Agriculture",
+  "registry_url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/programs/agriculture/documents/rscshltrcr.pdf",
+  "notes": "The PDF list found on Dec 1 2026 is dated 07/01/2020 (85 entries: 55 rescues, 15 shelters, 14 carriers, 1 broker). Too old to use as is: look for a current list (ri.gov/app/dem/shelter/reports) before using."
+ },
+ "CO": {
+  "status": "to confirm",
+  "agency": "Colorado Department of Agriculture, Pet Animal Care and Facilities Act (PACFA) program",
+  "notes": "PACFA licenses anywhere pet animals are kept for adoption, rescues with foster homes included. Confirm a public list of licensed rescues/shelters exists."
+ },
+ "WI": {
+  "status": "to confirm",
+  "agency": "Wisconsin Department of Agriculture, Trade and Consumer Protection",
+  "notes": "Licenses shelters and rescue groups that shelter or foster 25 or more dogs a year. Confirm a public list."
+ },
+ "OH": {
+  "status": "to confirm",
+  "agency": "Ohio Department of Agriculture",
+  "notes": "Dog rescues must register every year (ORC 956.06). Other animals not covered. Confirm a public list."
+ },
+ "IA": {
+  "status": "to confirm",
+  "agency": "Iowa Department of Agriculture and Land Stewardship",
+  "notes": "Animal welfare license covers rescues, shelters and pounds. Confirm a public list."
+ },
+ "MI": {
+  "status": "to confirm",
+  "notes": "Named in a 2014 Connecticut legislative report as requiring certain animal welfare groups to register. Verify what is covered today and whether a list is public."
+ },
+ "VT": {
+  "status": "to confirm",
+  "notes": "Same 2014 report. Verify."
+ },
+ "NE": {
+  "status": "to confirm",
+  "notes": "State law defines animal rescue. Verify licensing and public list."
+ },
+ "VA": {
+  "status": "to confirm",
+  "notes": "State law defines foster care and rescue. Verify registration and public list."
+ },
+ "CT": {
+  "status": "to confirm",
+  "notes": "Registers groups that bring dogs or cats into the state for adoption (animal importers). Narrower than a rescue registry: verify whether the published list is usable."
+ }
+}

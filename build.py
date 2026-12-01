@@ -1522,7 +1522,7 @@ def build_counties(progs):
         f'<div class="crumbs"><a href="/">Home</a> / Counties</div><h1>Find a shelter dog day out by county</h1><p class="lede">{len(idx)} counties with shelters that let you take a dog out for the day.</p>{groups}', "/counties/"))
 
 
-SITEMAP_SECTIONS = [("listings", "listings"), ("shelters", "shelters"), ("states", "states"), ("cities", "cities"), ("counties", "counties"), ("find-a-vet", "vets"), ("events", "events")]
+SITEMAP_SECTIONS = [("listings", "listings"), ("shelters", "shelters"), ("states", "states"), ("cities", "cities"), ("counties", "counties"), ("find-a-vet", "vets"), ("events", "events"), ("rescues", "rescues"), ("rescue", "rescues")]
 
 
 def split_sitemaps(dist, site, key, skip=()):
