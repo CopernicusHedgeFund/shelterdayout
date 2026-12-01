@@ -99,7 +99,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 </div></main>
 <footer class="site"><div class="wrap">
 <div class="logo">{logo_html()}</div>
-<p><a href="/guides/">All guides</a><a href="/how-to-adopt-a-dog/">How to adopt a dog</a><a href="/how-to-adopt-a-cat/">How to adopt a cat</a><a href="/adoption-checklist/">Adoption checklist</a><a href="/adoption-fees/">Adoption fees</a><a href="/fee-waived-adoption-events/">Fee-waived events</a><a href="/cities/">Browse by city</a></p>
+<p><a href="/guides/">All guides</a><a href="/adopt-a-shelter-pet/">Adopt a shelter pet</a><a href="/how-to-adopt-a-dog/">How to adopt a dog</a><a href="/how-to-adopt-a-cat/">How to adopt a cat</a><a href="/adoption-checklist/">Adoption checklist</a><a href="/adoption-fees/">Adoption fees</a><a href="/fee-waived-adoption-events/">Fee-waived events</a><a href="/cities/">Browse by city</a></p>
 <p><a href="/questions-to-ask-before-adopting/">Questions to ask</a><a href="/first-week-with-a-rescue-dog/">First week home</a><a href="/adopting-a-senior-dog/">Senior dogs</a><a href="/fostering-vs-adopting/">Fostering vs adopting</a><a href="/adopting-a-dog-with-kids/">Adopting with kids</a></p>
 <p><a href="/puppy-adoption/">Puppy adoption</a><a href="/kitten-adoption/">Kitten adoption</a><a href="/rescue-dogs-near-me/">Rescue dogs</a><a href="/humane-society-near-me/">Humane societies</a><a href="/animal-control-near-me/">Animal control</a></p>
 <p><a href="/about/">About</a><a href="/events/">Adoption events</a><a href="/events/this-weekend/">Events this weekend</a><a href="/counties/">Shelters by county</a><a href="{SDO}/suggest/" rel="noopener">Suggest a shelter</a><a href="/badge/">Website badge</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
@@ -659,6 +659,18 @@ GUIDES = {
 <h2>House rules for kids</h2><ul><li>Leave the dog alone while eating, sleeping or chewing.</li><li>No hugging, climbing on or chasing the dog.</li><li>Always ask an adult before playing.</li><li>Give the dog a safe space, like a crate or bed, that kids stay out of.</li></ul>
 <h2>Supervise early on</h2><p>Watch kids and the dog together for the first weeks, especially with young children. Learn the signs a dog needs space: lip licking, yawning, turning away, stiffening or growling.</p>
 <h2>Next steps</h2><p>Read <a href="/questions-to-ask-before-adopting/">questions to ask before adopting</a> and our guide to <a href="/first-week-with-a-rescue-dog/">your first week with a rescue dog</a>.</p>"""),
+    "/adopt-a-shelter-pet/": ("Adopt a Shelter Pet: How to Find and Adopt a Dog or Cat Near You", "Want to adopt a shelter pet? Find animal shelters near you, see their adoptable dogs and cats, and learn what adoption costs, what to bring and how long it takes.",
+        "Adopt a shelter pet", """
+<p class="lede">Ready to adopt a shelter pet? Start with the shelters closest to you. Each one has different dogs and cats, and new animals arrive every week.</p>
+<h2>1. Find the shelters near you</h2><p><a href="/#find">Search by city or state</a>, or browse <a href="/counties/">shelters by county</a>. Check city and county shelters as well as humane societies and SPCAs: they are separate organizations with separate animals.</p>
+<h2>2. See who is available</h2><p>Every shelter page here links to that shelter's own list of adoptable pets, which is the most up-to-date place to look. Shelter pets can be adopted within a day or two, so check back often.</p>
+<h2>3. Visit, or apply online</h2><p>Many shelters let you walk in during adoption hours; some ask for an application first. Bring a photo ID and, if you rent, your landlord's pet policy. Call ahead to confirm hours, since they change.</p>
+<h2>4. Meet the pet</h2><p>Spend time with the animal in a quiet room or yard. Ask staff about energy level, health, and how the pet does with children, dogs and cats. Our list of <a href="/questions-to-ask-before-adopting/">questions to ask before adopting</a> helps.</p>
+<h2>5. Pay the fee and go home</h2><p>The adoption fee usually covers spay or neuter, vaccines and a microchip. See <a href="/adoption-fees/">what adoption fees cover</a>, and watch for <a href="/fee-waived-adoption-events/">fee-waived adoption events</a>.</p>
+<h2>What kind of shelter pet?</h2><ul><li><a href="/how-to-adopt-a-dog/">How to adopt a dog</a> and <a href="/puppy-adoption/">puppy adoption</a></li><li><a href="/how-to-adopt-a-cat/">How to adopt a cat</a> and <a href="/kitten-adoption/">kitten adoption</a></li><li><a href="/adopting-a-senior-dog/">Adopting a senior dog</a></li><li><a href="/adopting-a-dog-with-kids/">Adopting a dog with kids</a></li></ul>
+<h2>Adoption events this week</h2><p>Shelters hold adoption events at pet stores, parks and community fairs, often with reduced fees. See <a href="/events/this-weekend/">events this weekend</a> or the full <a href="/events/">adoption events calendar</a>.</p>
+<h2>Not ready to adopt yet?</h2><p>You can still help a shelter pet. Read <a href="/fostering-vs-adopting/">fostering vs. adopting</a>, or <a href="SDO/">take a shelter dog out for the day</a>.</p>
+<h2>Before you bring your pet home</h2><p>Use the <a href="/adoption-checklist/">adoption checklist</a> to get supplies ready, and <a href="/find-a-vet/">find a vet near you</a> for a first check-up.</p>"""),
 }
 
 
