@@ -30,10 +30,12 @@ jobs:
           python-version: "3.12"
       - name: Find addresses and hours
         run: python3 -I tools/shelter_details.py ${{ github.event.inputs.args }}
+      - name: Counties
+        run: pip install -q zipcodes && python3 tools/county_map.py
       - name: Save
         run: |
           git config user.name shelterdayout-bot && git config user.email hello@shelterdayout.com
-          git add data/shelter_details.json
+          git add data/shelter_details.json data/county_map.json
           git diff --cached --quiet && exit 0
           git commit -qm "Shelter addresses and hours from shelters' own websites"
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 15; done

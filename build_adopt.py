@@ -102,7 +102,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 <p><a href="/guides/">All guides</a><a href="/how-to-adopt-a-dog/">How to adopt a dog</a><a href="/how-to-adopt-a-cat/">How to adopt a cat</a><a href="/adoption-checklist/">Adoption checklist</a><a href="/adoption-fees/">Adoption fees</a><a href="/fee-waived-adoption-events/">Fee-waived events</a><a href="/cities/">Browse by city</a></p>
 <p><a href="/questions-to-ask-before-adopting/">Questions to ask</a><a href="/first-week-with-a-rescue-dog/">First week home</a><a href="/adopting-a-senior-dog/">Senior dogs</a><a href="/fostering-vs-adopting/">Fostering vs adopting</a><a href="/adopting-a-dog-with-kids/">Adopting with kids</a></p>
 <p><a href="/puppy-adoption/">Puppy adoption</a><a href="/kitten-adoption/">Kitten adoption</a><a href="/rescue-dogs-near-me/">Rescue dogs</a><a href="/humane-society-near-me/">Humane societies</a><a href="/animal-control-near-me/">Animal control</a></p>
-<p><a href="/about/">About</a><a href="/events/">Adoption events</a><a href="{SDO}/suggest/" rel="noopener">Suggest a shelter</a><a href="/badge/">Website badge</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
+<p><a href="/about/">About</a><a href="/events/">Adoption events</a><a href="/events/this-weekend/">Events this weekend</a><a href="/counties/">Shelters by county</a><a href="{SDO}/suggest/" rel="noopener">Suggest a shelter</a><a href="/badge/">Website badge</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
 <p>Follow us: <a href="https://www.facebook.com/shelteradoption" rel="noopener">Facebook</a><a href="https://www.instagram.com/shelteradoptionhq/" rel="noopener">Instagram</a></p>
 <p>{BRAND} is a free directory of animal shelters. We don't place animals or handle adoptions; each shelter runs its own adoption process. Listings are checked monthly, but details change, so confirm with the shelter before you go.</p>
 <p>Not ready to adopt? <a href="{SDO}/" rel="noopener">ShelterDayOut</a>, our sister site, lists shelters that let you take a dog out for the day.</p>
@@ -319,6 +319,7 @@ def build_states(rows):
 {state_search(s, name) if lst else ""}
 {('<ul class="slist" id="res">' + "".join(shelter_li(r, False) for r in lst) + "</ul>") if lst else f'<p>We don\'t have shelters listed in {name} yet. <a href="{SDO}/suggest/">Suggest one</a>.</p>'}
 {f'<p class="animal" style="margin-top:14px">{len(progs)} of these shelters let you take a dog out for the day before adopting. <a href="{SDO}/states/{slugify(name)}/" rel="noopener">See dog day out programs in {name}</a>.</p>' if progs else ""}
+{county_links(lst)}
 <img class="paws" src="/assets/art/paws.svg" alt="" width="600" height="40">
 <h2>Questions about adopting in {name}</h2>
 {sfaq_html}
@@ -351,7 +352,7 @@ def build_shelters(rows):
 <dt>Animals</dt><dd>{esc(r.get('animals') or 'Dogs and cats')}</dd>
 <dt>Location</dt><dd>{esc(r['city'])}, {r['state_name']}</dd>
 {f'<dt>Website</dt><dd><a href="{esc(r["url"])}" rel="noopener nofollow" target="_blank">{esc(re.sub(r"^https?://(www\.)?", "", r["url"]).split("/")[0])}</a></dd>' if r.get("url") else ""}
-{sdo.details_dd(r)}{sdo.phone_dd(r)}{contact_html(r)}<dt>Last checked</dt><dd>{esc(r.get('checked', ''))}</dd>
+{sdo.county_dd(r, True)}{sdo.details_dd(r)}{sdo.phone_dd(r)}{contact_html(r)}<dt>Last checked</dt><dd>{esc(r.get('checked', ''))}</dd>
 </dl>
 <p>{visit} {sdo.call_btn(r)}</p>
 {sdo.map_line(r)}
@@ -418,10 +419,56 @@ document.querySelectorAll('.evlist li').forEach(function(li){li.style.display=(!
             f"Dog and cat adoption events in {mname(mo)}: {len(mev):,} adoption days, open houses and fee-waived events at shelters nationwide, listed by state.",
             mbody, p, mld + crumbs_ld([("Home", "/"), ("Adoption events", "/events/"), (mname(mo), p)])))
     if months:
-        body = body.replace(groups, '<p>By month: ' + " · ".join(f'<a href="/events/{o}/">{mname(o)}</a>' for o in months) + '</p>' + groups, 1)
+        body = body.replace(groups, '<p><a class="btn" href="/events/this-weekend/">This weekend</a> <a class="btn alt" href="/events/today/">Today</a></p><p>By month: ' + " · ".join(f'<a href="/events/{o}/">{mname(o)}</a>' for o in months) + '</p>' + groups, 1)
     write("/events/", page(f"Pet Adoption Events Near Me: {len(allev):,} Upcoming Dates | {BRAND}",
         f"Dog and pet adoption events near you: adoption days, open houses and fee-waived events at animal shelters nationwide. {len(allev):,} dates, updated monthly.",
         body, "/events/", ld + crumbs_ld([("Home", "/"), ("Adoption events", "/events/")])))
+    # "this weekend" and "today": the same dates people type into Google. Rebuilt every night (daily_build.yml).
+    from datetime import timedelta
+    t0 = date.today()
+    fri = t0 if t0.weekday() >= 5 else t0 + timedelta(days=4 - t0.weekday())     # Sat/Sun: the weekend we are in
+    if t0.weekday() == 6: fri = t0 - timedelta(days=2)
+    elif t0.weekday() == 5: fri = t0 - timedelta(days=1)
+    sun = fri + timedelta(days=2)
+    def on(d0, d1):      # events that run on any day from d0 to d1
+        a, b = d0.isoformat(), d1.isoformat()
+        return [x for x in allev if x[2]["date"] <= b and (x[2].get("end") or x[2]["date"]) >= a]
+    def ev_list(evs, by_state=True):
+        out, cur = "", None
+        for d, r, e in sorted(evs, key=lambda x: (STATES[x[1]["state"]], x[0], x[1]["city"])):
+            if r["state"] != cur:
+                out += ("</ul>" if cur else "") + f'<h2>{STATES[r["state"]]}</h2><ul class="evlist">'
+                cur = r["state"]
+            out += (f'<li><b>{ev_when(e)}</b> &middot; <a href="/shelters/{r["slug"]}/">{esc(r["org"])}</a> ({esc(r["city"])}, {r["state"]}): '
+                    f'{f"<a href=\"{esc(e["url"])}\" rel=\"noopener nofollow\" target=\"_blank\">{esc(e["title"])}</a>" if e.get("url") else esc(e["title"])}'
+                    f'{(" · " + esc(e["place"])) if e.get("place") else ""}</li>')
+        return out + ("</ul>" if cur else "")
+    dm = lambda d: f"{d.strftime('%B')} {d.day}"
+    span = f"{dm(fri)} to {dm(sun)}, {sun.year}"
+    wk = on(max(fri, t0), sun)
+    soon = [x for x in allev if x[2]["date"] > sun.isoformat()][:25]
+    wbody = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/events/">Adoption events</a> / This weekend</div>
+<h1>Pet adoption events this weekend</h1>
+<p class="lede">{len(wk)} dog and cat adoption event{"s" if len(wk) != 1 else ""} at animal shelters this weekend, {span} (Friday to Sunday), by state. This page is refreshed every day. Dates come from each shelter's own website, so call the shelter to confirm before you go.</p>
+{ev_list(wk) if wk else "<p>We haven't found adoption events for this weekend yet. The next ones coming up are listed here.</p>"}
+{('<h2>Coming up after this weekend</h2><ul class="evlist">' + "".join(f'<li><b>{ev_when(e)}</b> &middot; <a href="/shelters/{r["slug"]}/">{esc(r["org"])}</a> ({esc(r["city"])}, {r["state"]}): {esc(e["title"])}</li>' for _, r, e in soon) + "</ul>") if soon else ""}
+<p>No event near you? Most shelters are open for adoptions every weekend without one. <a href="/#find">Find a shelter near you</a>, or see <a href="/events/today/">adoption events today</a>, <a href="/fee-waived-adoption-events/">fee-waived events</a> and the <a href="/events/">full calendar</a>.</p>"""
+    write("/events/this-weekend/", page(f"Adoption Events This Weekend ({dm(fri)} to {dm(sun)}): Dogs & Cats Near You | {BRAND}",
+        f"Dog and cat adoption events this weekend, {span}: {len(wk)} adoption days, open houses and fee-waived events at animal shelters, by state. Updated daily.",
+        wbody, "/events/this-weekend/", "".join(f'<script type="application/ld+json">{json.dumps(event_ld(r, e))}</script>' for _, r, e in wk[:200])
+        + crumbs_ld([("Home", "/"), ("Adoption events", "/events/"), ("This weekend", "/events/this-weekend/")])))
+    td = on(t0, t0)
+    week = [x for x in on(t0 + timedelta(days=1), t0 + timedelta(days=7)) if x not in td]
+    tbody = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/events/">Adoption events</a> / Today</div>
+<h1>Pet adoption events today</h1>
+<p class="lede">{len(td)} dog and cat adoption event{"s" if len(td) != 1 else ""} at animal shelters today, {t0.strftime('%A')}, {dm(t0)}, {t0.year}, by state. This page is refreshed every day. Call the shelter to confirm before you go.</p>
+{ev_list(td) if td else "<p>We haven't found an adoption event for today. Most shelters are still open for adoptions: <a href='/#find'>find a shelter near you</a> and call ahead.</p>"}
+{('<h2>In the next 7 days</h2>' + ev_list(week)) if week else ""}
+<p>See also <a href="/events/this-weekend/">adoption events this weekend</a>, <a href="/fee-waived-adoption-events/">fee-waived events</a> and the <a href="/events/">full calendar</a>.</p>"""
+    write("/events/today/", page(f"Adoption Events Today ({t0.strftime('%A')}, {dm(t0)}): Dogs & Cats Near You | {BRAND}",
+        f"Dog and cat adoption events today, {t0.strftime('%A')}, {dm(t0)}: {len(td)} at animal shelters, plus {len(week)} more in the next 7 days. Updated daily.",
+        tbody, "/events/today/", "".join(f'<script type="application/ld+json">{json.dumps(event_ld(r, e))}</script>' for _, r, e in td[:200])
+        + crumbs_ld([("Home", "/"), ("Adoption events", "/events/"), ("Today", "/events/today/")])))
     # fee-waived subset
     fw = [x for x in allev if re.search(r"fee|free|waiv|\$|half|reduced|clear the shelter|empty the shelter|discount", x[2]["title"], re.I)]
     items = "".join(f'<li><b>{ev_when(e)}</b> &middot; <a href="/shelters/{r["slug"]}/">{esc(r["org"])}</a> ({esc(r["city"])}, {r["state"]}): {esc(e["title"])}</li>' for _, r, e in fw)
@@ -455,6 +502,84 @@ def build_cities(rows):
     write("/cities/", page(f"Animal Shelters by City | {BRAND}", "Browse animal shelters by city and adopt a dog or cat near you.",
         f'<div class="crumbs"><a href="/">Home</a> / Cities</div><h1>Animal shelters by city</h1><p class="lede">Cities with two or more shelters. For everywhere else, <a href="/#find">search</a> or browse by state.</p><p class="citylinks">{links}</p>',
         "/cities/"))
+
+
+def county_links(lst):
+    cs = sorted({(r["county"], r["county_slug"]) for r in lst if r.get("county")})
+    if not cs:
+        return ""
+    return '<h2>Browse by county</h2><p class="citylinks">' + "".join(f'<a href="/counties/{slug}/">{esc(c)}</a>' for c, slug in cs) + "</p>"
+
+
+def build_counties(rows):
+    """One page per county: people search "<county> animal shelter" and "<county> humane society". Lists every shelter
+    in the county with its address and phone, the county's upcoming adoption events, then the nearest shelters outside it."""
+    by = {}
+    for r in rows:
+        if r.get("county"):
+            by.setdefault((r["county"], r["state"]), []).append(r)
+    idx = []
+    for (county, st), lst in sorted(by.items(), key=lambda kv: (STATES[kv[0][1]], kv[0][0])):
+        lst = sorted(lst, key=lambda r: (r["city"], r["org"]))
+        slug = lst[0]["county_slug"]; sname = STATES[st]; path = f"/counties/{slug}/"
+        idx.append((sname, county, slug, len(lst)))
+        cities = sorted({r["city"] for r in lst})
+        n = len(lst)
+        evs = sorted(((e["date"], r, e) for r in lst for e in upcoming(r)), key=lambda x: x[0])
+        ev_html = "".join(f'<li><b>{ev_when(e)}</b> &middot; <a href="/shelters/{r["slug"]}/">{esc(r["org"])}</a> ({esc(r["city"])}): {esc(e["title"])}</li>' for _, r, e in evs)
+        cards = ""
+        for r in lst:
+            bits = []
+            if r.get("street"): bits.append(f'{esc(r["street"])}, {esc(r["city"])}, {st} {esc(r["zip"])}')
+            else: bits.append(f'{esc(r["city"])}, {st}')
+            if r.get("phone"): bits.append(f'<a href="tel:{r["tel"]}">{esc(r["phone"])}</a>')
+            hrs = f'<div class="meta">Hours: {esc("; ".join(r["hours"][:3]))}</div>' if r.get("hours") else ""
+            cards += (f'<li><b><a href="/shelters/{r["slug"]}/">{esc(r["org"])}</a></b><div class="meta">{" &middot; ".join(bits)}</div>{hrs}'
+                      f'<div class="meta">{esc(r.get("animals") or "Dogs and cats")}</div>{tags(r)}</li>')
+        here = [r["ll"] for r in lst if r.get("ll")]
+        near = []
+        if here:
+            for p in rows:
+                if p.get("county") == county and p["state"] == st: continue
+                pc = p.get("ll")
+                if pc:
+                    d = min(sdo._miles(h, pc) for h in here)
+                    if d <= 60: near.append((d, p))
+            near = sorted(near, key=lambda x: (x[0], x[1]["org"]))[:6]
+        near_html = (f'<h2>Shelters near {esc(county)}</h2><ul class="evlist">' + "".join(
+            f'<li><a href="/shelters/{p["slug"]}/">{esc(p["org"])}</a> &middot; {esc(p["city"])}, {p["state"]}'
+            f'{(" (" + esc(p["county"]) + ")") if p.get("county") else ""} &middot; about {d:,.0f} miles away</li>' for d, p in near) + "</ul>") if near else ""
+        progs = [r for r in lst if has_program(r)]
+        faq_html, faq_ld = faq_block([
+            (f"How many animal shelters are in {county}, {sname}?", f"We list {n} animal shelter{'s' if n != 1 else ''}, humane societies and animal control offices in {county}" + (f", in {', '.join(cities[:6])}." if cities else ".") + " The list is checked every month."),
+            (f"Where can I adopt a dog or cat in {county}?", "At any shelter listed here. Each one links to its own adoptable animals page. Call first to confirm hours."),
+            (f"Are there adoption events in {county}?", (f"Yes: {len(evs)} upcoming adoption event{'s are' if len(evs) != 1 else ' is'} listed on this page, taken from the shelters' own websites." if evs else "None are listed right now. See adoption events across the state and nationwide on our events page."))])
+        ilist = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": f"Animal shelters in {county}, {sname}", "numberOfItems": n,
+            "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + f"/shelters/{r['slug']}/", "name": r["org"]} for i, r in enumerate(lst[:100])]})
+        body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/states/{slugify(sname)}/">{sname}</a> / {esc(county)}</div>
+<h1>Animal shelters in {esc(county)}, {sname}</h1>
+<p class="lede">{n} animal shelter{"s" if n != 1 else ""} and humane societ{"ies" if n != 1 else "y"} in {esc(county)}, {st}{(": " + ", ".join(esc(c) for c in cities[:6])) if cities else ""}. Adopt a dog, puppy, cat or kitten, with addresses, phone numbers and hours where the shelter publishes them.</p>
+{f'<h2>Upcoming adoption events in {esc(county)}</h2><ul class="evlist">{ev_html}</ul>' if ev_html else ""}
+<h2>Shelters in {esc(county)}</h2>
+<ul class="slist">{cards}</ul>
+{f'<p class="animal" style="margin-top:14px">{len(progs)} of these shelters let you take a dog out for the day before adopting. <a href="{SDO}/counties/{slug}/" rel="noopener">See dog day out programs in {esc(county)}</a>.</p>' if progs else ""}
+{near_html}
+<h2>Questions about adopting in {esc(county)}</h2>
+{faq_html}
+<p class="animal">More: <a href="/states/{slugify(sname)}/">all animal shelters in {sname}</a> &middot; <a href="/events/">adoption events</a> &middot; <a href="/adoption-checklist/">adoption checklist</a></p>
+<div class="note">Hours, fees and requirements are set by each shelter and can change. Call the shelter to confirm before you visit.</div>"""
+        write(path, page(f"{county}, {st} Animal Shelters: Adopt a Dog or Cat | {BRAND}",
+            f"Animal shelters in {county}, {sname}: {n} shelter{'s' if n != 1 else ''} and humane societ{'ies' if n != 1 else 'y'}{(' in ' + ', '.join(cities[:4])) if cities else ''}. Addresses, phone, hours and adoptable dogs and cats.",
+            body, path, crumbs_ld([("Home", "/"), (sname, f"/states/{slugify(sname)}/"), (county, path)]) + faq_ld + f'<script type="application/ld+json">{ilist}</script>'))
+    groups, cur = "", None
+    for sname, county, slug, n in idx:
+        if sname != cur:
+            groups += ("</p>" if cur else "") + f'<h2>{sname}</h2><p class="citylinks">'
+            cur = sname
+        groups += f'<a href="/counties/{slug}/">{esc(county)}</a>'
+    groups += "</p>"
+    write("/counties/", page(f"Animal Shelters by County | {BRAND}", f"Browse animal shelters in {len(idx):,} US counties and adopt a dog or cat near you.",
+        f'<div class="crumbs"><a href="/">Home</a> / Counties</div><h1>Animal shelters by county</h1><p class="lede">{len(idx):,} counties, parishes and boroughs with at least one shelter listed.</p>{groups}', "/counties/"))
 
 
 GUIDES = {
@@ -657,6 +782,7 @@ def main(rows=None):
     build_shelters(rows)
     build_events(rows)
     build_cities(rows)
+    build_counties(rows)
     build_guides()
     build_keyword_pages(rows)
     build_static(rows)

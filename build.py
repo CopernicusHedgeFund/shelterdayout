@@ -93,9 +93,16 @@ def load():
     seen = set()
     dp = ROOT / "data" / "shelter_details.json"     # street address + hours read from each shelter's own website (tools/shelter_details.py)
     details = json.loads(dp.read_text()) if dp.exists() else {}
+    cp = ROOT / "data" / "county_map.json"
+    counties = json.loads(cp.read_text()) if cp.exists() else {}
     for r in rows:
         d = details.get(f"{(r.get('org') or '').strip().lower()}|{(r.get('city') or '').strip().lower()}|{(r.get('state') or '').strip().upper()}") or {}
         r["street"], r["zip"], r["hours"] = d.get("street", ""), d.get("zip", ""), d.get("hours") or []
+        ck = f"{(r.get('org') or '').strip().lower()}|{(r.get('city') or '').strip().lower()}|{(r.get('state') or '').strip().upper()}"
+        cm = counties.get(ck) or {}
+        r["county"] = re.sub(r" city$", " City", cm.get("c", ""))       # tools/county_map.py
+        r["ll"] = coords(r["city"], r["state"]) or cm.get("ll")
+        r["county_slug"] = slugify(r["county"] + " " + r["state"]) if r["county"] else ""
         slug = slugify(f"{r['org']} {r['city']}")
         while slug in seen:
             slug += "-2"
@@ -311,7 +318,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 </div></main>
 <footer class="site"><div class="wrap">
 <div class="logo">{LOGO}<span>Shelter<b>DayOut</b></span></div>
-<p><a href="/guides/">All guides</a><a href="/rent-a-dog/">Rent or borrow a dog</a><a href="/shelter-dog-sleepovers/">Shelter dog sleepovers</a><a href="/hike-with-a-shelter-dog/">Hike with a shelter dog</a><a href="/doggy-day-out/">Doggy day out</a><a href="/foster-a-dog-for-a-day/">Foster a dog for a day</a><a href="/volunteer-at-an-animal-shelter/">Volunteer at a shelter</a><a href="/cities/">Browse by city</a><a href="/events/">Adoption events</a></p>
+<p><a href="/guides/">All guides</a><a href="/cities/">Programs by city</a><a href="/counties/">Programs by county</a><a href="/rent-a-dog/">Rent or borrow a dog</a><a href="/shelter-dog-sleepovers/">Shelter dog sleepovers</a><a href="/hike-with-a-shelter-dog/">Hike with a shelter dog</a><a href="/doggy-day-out/">Doggy day out</a><a href="/foster-a-dog-for-a-day/">Foster a dog for a day</a><a href="/volunteer-at-an-animal-shelter/">Volunteer at a shelter</a><a href="/cities/">Browse by city</a><a href="/events/">Adoption events</a></p>
 <p><a href="/about/">About</a><a href="/how-it-works/">How it works</a><a href="/cats/">Cats</a><a href="/for-shelters/">For shelters</a><a href="/suggest/">Suggest a shelter</a><a href="/report/">National report</a><a href="/new-programs/">New programs</a><a href="/for-shelters/badge/">Website badge</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
 <p>Follow us: <a href="https://www.facebook.com/shelterdayout" rel="noopener">Facebook</a><a href="https://www.instagram.com/shelterdayout/" rel="noopener">Instagram</a></p>
 <p>{BRAND} is a free directory. We don't run outings or handle bookings; each shelter sets its own rules. Listings are checked monthly, but details change, so confirm with the shelter before you go.</p>
@@ -637,6 +644,7 @@ def build_states(rows):
 {filters(False, state_code=s)}
 {table(lst, show_state=False)}
 <p class="animal" style="margin-top:12px">Don't see your shelter? <a href="/suggest/">Suggest one</a>. Shelter staff can <a href="/for-shelters/">claim a listing</a>.</p>
+{county_links(lst)}
 {np_html}
 {NEAR_JS}{FILTER_JS}"""
         write(f"/states/{slugify(name)}/", page(
@@ -719,7 +727,7 @@ def build_listings(rows):
 {f"<dt>What you can do</dt><dd>{offers}</dd>" if offers else ""}
 <dt>Animals</dt><dd>{esc(r['animals'])}</dd>
 <dt>Location</dt><dd>{esc(r['city'])}, {r['state_name']}</dd>
-{details_dd(r)}{phone_dd(r)}{contact_html(r)}<dt>Last checked</dt><dd>{esc(r['checked'])}</dd>
+{county_dd(r, r.get("county_slug") in COUNTY_PAGES)}{details_dd(r)}{phone_dd(r)}{contact_html(r)}<dt>Last checked</dt><dd>{esc(r['checked'])}</dd>
 </dl>
 {note}
 {f'<h2>Upcoming events</h2><ul class="evlist">{events_html(r, upcoming(r))}</ul>' if upcoming(r) else ""}
@@ -1126,6 +1134,19 @@ def build_events(rows):
     return allev
 
 
+def city_faq(city, st, n, nearest=None):
+    """Short FAQ for a city page, in the words people search with."""
+    if n:
+        a1 = f"Yes. {n} shelter program{'s' if n != 1 else ''} in {city} let{'' if n != 1 else 's'} you take an adoptable dog out for a few hours or overnight, free. You sign up with the shelter, they match you with a dog and lend you a leash and supplies."
+    else:
+        d, p = nearest
+        a1 = f"Not inside {city} that we've found, but {p['org']} in {p['city']}, about {max(d, 1):,.0f} miles away, does. You sign up with the shelter, they match you with a dog and lend you a leash and supplies."
+    return faq_block([
+        (f"Can I adopt a dog for a day in {city}, {st}?", a1),
+        (f"Can I rent a dog in {city}?", "Not from a business, but borrowing a shelter dog is free and helps the dog get adopted. Programs go by names like doggy day out, dog field trip or sleepover."),
+        ("What does it cost and who can go?", "It's free. Most programs ask for a photo ID and a short sign-up, and some are for adults 18 and over. Each listing says whether it's open to the public or to shelter volunteers.")])
+
+
 def build_cities(progs):
     by = {}
     for r in progs:
@@ -1138,13 +1159,45 @@ def build_cities(progs):
         types = sorted({TYPE_LABEL[t].lower() for r in lst for t in r["types"]})
         body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/states/{slugify(sname)}/">{sname}</a> / {esc(city)}</div>
 <h1>Take a shelter dog out for the day in {esc(city)}, {st}</h1>
-<p class="lede">Looking to rent or borrow a dog in {esc(city)}? {len(lst)} local shelter program{"s" if len(lst) != 1 else ""} let{"" if len(lst) != 1 else "s"} you take an adoptable dog out for free: {", ".join(types)}.</p>
+<p class="lede">Want to adopt a dog for a day in {esc(city)}, or rent or borrow one for an afternoon? {len(lst)} local shelter program{"s" if len(lst) != 1 else ""} let{"" if len(lst) != 1 else "s"} you take an adoptable dog out for free: {", ".join(types)}. Shelters often call it a doggy day out or a dog field trip.</p>
 {table(lst, show_state=False)}
+{city_faq(city, st, len(lst))[0]}
 <p class="animal" style="margin-top:12px">More nearby: see every program in <a href="/states/{slugify(sname)}/">{sname}</a>. New to this? Read <a href="/how-it-works/">how shelter dog day trips work</a>.</p>"""
         write(f"/cities/{slug}/", page(
             f"Borrow a Shelter Dog in {city}, {st}: Day Out Programs | {BRAND}",
             f"Borrow a shelter dog for the day in {city}, {sname}, free: {len(lst)} program{'s' if len(lst) != 1 else ''} for {', '.join(types)}. Rules, hours and sign-up links.",
-            body, f"/cities/{slug}/", crumbs_ld([("Home", "/"), (sname, f"/states/{slugify(sname)}/"), (city, f"/cities/{slug}/")])))
+            body, f"/cities/{slug}/", city_faq(city, st, len(lst))[1] + crumbs_ld([("Home", "/"), (sname, f"/states/{slugify(sname)}/"), (city, f"/cities/{slug}/")])))
+    # larger cities with no program of their own: the nearest programs, so "adopt a dog for a day <city>" still has an answer
+    bp = ROOT / "data" / "big_cities.json"
+    cn = lambda c: re.sub(r"[^a-z]", "", re.sub(r"\b(st|saint)\b\.?", "saint", re.sub(r"\b(ft|fort)\b\.?", "fort", re.sub(r"\b(mt|mount)\b\.?", "mount", c.lower()))))
+    have = {(cn(c), s_) for (c, s_) in by}
+    for st, cs in (json.loads(bp.read_text()) if bp.exists() else {}).items():
+        for city, (la, lo, _n) in sorted(cs.items()):
+            if (cn(city), st) in have or st not in STATES:
+                continue
+            near = sorted(((_miles((la, lo), p["ll"]), p) for p in progs if p.get("ll")), key=lambda x: x[0])
+            near = [(d, p) for d, p in near if d <= 40][:8]
+            if not near:
+                continue
+            slug = slugify(city + " " + st); sname = STATES[st]
+            idx.append((sname, city, st, slug, len(near)))
+            items = "".join(
+                f'<li><a href="/listings/{p["slug"]}/">{esc(p["org"])}</a> &middot; {esc(p["city"])}, {p["state"]} &middot; '
+                f'{"under 1 mile" if d < 1 else f"about {d:,.0f} miles"} from {esc(city)} &middot; {esc(p["program"])}'
+                f'{" (" + esc(p["offers"]) + ")" if p.get("offers") else ""} &middot; {esc(STATUS_LABEL[p["status"]])}</li>' for d, p in near)
+            fq, fld = city_faq(city, st, 0, near[0])
+            body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/states/{slugify(sname)}/">{sname}</a> / {esc(city)}</div>
+<h1>Adopt a dog for a day near {esc(city)}, {st}</h1>
+<p class="lede">We haven't found a shelter day-out program inside {esc(city)} itself, but {len(near)} nearby shelter{"s" if len(near) != 1 else ""} let{"" if len(near) != 1 else "s"} you take an adoptable dog out for free. The closest is {esc(near[0][1]["org"])} in {esc(near[0][1]["city"])}, about {max(near[0][0], 1):,.0f} miles away.</p>
+<h2>Closest dog day out programs to {esc(city)}</h2>
+<ul class="evlist">{items}</ul>
+{fq}
+<p class="animal" style="margin-top:12px">More: every program in <a href="/states/{slugify(sname)}/">{sname}</a>. Does a shelter in {esc(city)} run one we missed? <a href="/suggest/">Tell us</a>. New to this? Read <a href="/how-it-works/">how shelter dog day trips work</a>.</p>"""
+            write(f"/cities/{slug}/", page(
+                f"Adopt a Dog for a Day Near {city}, {st}: Closest Shelter Programs | {BRAND}",
+                f"Take a shelter dog out for the day near {city}, {sname}: the {len(near)} closest free day-out programs, from about {max(near[0][0], 1):,.0f} miles away. Rules and sign-up links.",
+                body, f"/cities/{slug}/", fld + crumbs_ld([("Home", "/"), (sname, f"/states/{slugify(sname)}/"), (city, f"/cities/{slug}/")])))
+    idx.sort(key=lambda x: (x[0], x[1]))
     groups = ""
     cur = None
     for sname, city, st, slug, n in idx:
@@ -1372,7 +1425,72 @@ def remember_lastmod(dist, key):
         PREV_LASTMOD[key] = {}
 
 
-SITEMAP_SECTIONS = [("listings", "listings"), ("shelters", "shelters"), ("states", "states"), ("cities", "cities"), ("find-a-vet", "vets"), ("events", "events")]
+def county_links(lst):
+    """ "Browse by county" links for a state page (counties that have a page on this site)."""
+    cs = sorted({(r["county"], r["county_slug"]) for r in lst if r.get("county") and r["county_slug"] in COUNTY_PAGES})
+    if not cs:
+        return ""
+    return '<h2>Browse by county</h2><p class="citylinks">' + "".join(f'<a href="/counties/{slug}/">{esc(c)}</a>' for c, slug in cs) + "</p>"
+
+
+def county_dd(r, has_page):
+    """County row for a listing's facts table, linked when that county has a page on this site."""
+    if not r.get("county"):
+        return ""
+    name = esc(r["county"])
+    return f'<dt>County</dt><dd>{f"""<a href="/counties/{r["county_slug"]}/">{name}</a>""" if has_page else name}</dd>\n'
+
+
+COUNTY_PAGES = set()
+
+
+def build_counties(progs):
+    """One page per county that has at least one day-out program: people search "<county> animal shelter" and
+    "dog day out <county>". Lists the county's programs, then the nearest programs outside it."""
+    by = {}
+    for r in progs:
+        if r.get("county"):
+            by.setdefault((r["county"], r["state"]), []).append(r)
+    idx = []
+    for (county, st), lst in sorted(by.items(), key=lambda kv: (STATES[kv[0][1]], kv[0][0])):
+        slug = lst[0]["county_slug"]; sname = STATES[st]; COUNTY_PAGES.add(slug)
+        idx.append((sname, county, slug))
+        cities = sorted({r["city"] for r in lst})
+        types = sorted({TYPE_LABEL[t].lower() for r in lst for t in r["types"]})
+        here = [r["ll"] for r in lst if r.get("ll")]
+        near = []
+        if here:
+            for p in progs:
+                if p.get("county") == county and p["state"] == st: continue
+                pc = p.get("ll")
+                if pc: near.append((min(_miles(h, pc) for h in here), p))
+            near = sorted(near, key=lambda x: x[0])[:5]
+        near_html = ("<h2>Day-out programs near " + esc(county) + '</h2><ul class="evlist">' + "".join(
+            f'<li><a href="/listings/{p["slug"]}/">{esc(p["org"])}</a> &middot; {esc(p["city"])}, {p["state"]} &middot; about {d:,.0f} miles away</li>' for d, p in near if d <= 150) + "</ul>") if any(d <= 150 for d, _ in near) else ""
+        n = len(lst)
+        body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/states/{slugify(sname)}/">{sname}</a> / {esc(county)}</div>
+<h1>Take a shelter dog out for the day in {esc(county)}, {st}</h1>
+<p class="lede">{n} animal shelter program{"s" if n != 1 else ""} in {esc(county)}, {sname} let{"" if n != 1 else "s"} you take an adoptable dog out for free ({", ".join(types)}), in {", ".join(esc(c) for c in cities[:6])}.</p>
+{table(lst, show_state=False)}
+{near_html}
+<p class="animal" style="margin-top:12px">Looking to adopt? See <a href="https://shelteradoption.com/counties/{slug}/" rel="noopener">every animal shelter in {esc(county)}</a> on ShelterAdoption. More programs: <a href="/states/{slugify(sname)}/">all of {sname}</a>. New to this? Read <a href="/how-it-works/">how shelter dog day trips work</a>.</p>"""
+        write(f"/counties/{slug}/", page(
+            f"Dog Day Out in {county}, {st}: Take a Shelter Dog Out | {BRAND}",
+            f"Take a shelter dog out for the day in {county}, {sname}, free: {n} program{'s' if n != 1 else ''} in {', '.join(cities[:4])}. Rules, hours and sign-up links.",
+            body, f"/counties/{slug}/", crumbs_ld([("Home", "/"), (sname, f"/states/{slugify(sname)}/"), (county, f"/counties/{slug}/")])))
+    groups, cur = "", None
+    for sname, county, slug in idx:
+        if sname != cur:
+            groups += ("</p>" if cur else "") + f'<h2>{sname}</h2><p class="citylinks">'
+            cur = sname
+        groups += f'<a href="/counties/{slug}/">{esc(county)}</a>'
+    groups += "</p>"
+    write("/counties/", page(f"Shelter Dog Day Out Programs by County | {BRAND}",
+        f"Find a shelter dog day trip, hike or sleepover program in {len(idx)} US counties. Free to join, checked monthly.",
+        f'<div class="crumbs"><a href="/">Home</a> / Counties</div><h1>Find a shelter dog day out by county</h1><p class="lede">{len(idx)} counties with shelters that let you take a dog out for the day.</p>{groups}', "/counties/"))
+
+
+SITEMAP_SECTIONS = [("listings", "listings"), ("shelters", "shelters"), ("states", "states"), ("cities", "cities"), ("counties", "counties"), ("find-a-vet", "vets"), ("events", "events")]
 
 
 def split_sitemaps(dist, site, key, skip=()):
@@ -1500,6 +1618,7 @@ def main():
     build_assets(rows, optins)
     progs = [r for r in rows if r["status"] != NOPROG]
     build_home(progs, rows)
+    COUNTY_PAGES.clear(); COUNTY_PAGES.update(r["county_slug"] for r in progs if r.get("county_slug"))
     build_states(rows)
     build_listings(rows)
     build_cats(progs)
@@ -1507,6 +1626,7 @@ def main():
     build_static_pages(rows)
     build_events(rows)
     build_cities(progs)
+    build_counties(progs)
     build_guides(progs)
     build_vets()
     me = sys.modules[__name__]

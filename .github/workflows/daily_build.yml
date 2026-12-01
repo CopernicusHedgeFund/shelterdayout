@@ -1,0 +1,38 @@
+name: Daily rebuild
+
+# Rebuilds both sites every night so date-based pages stay right: "adoption events today", "this weekend",
+# upcoming-event lists (past events drop off) and anything the weekly data jobs saved without building.
+# Commits only when a page actually changed. The server picks the result up at its next hourly update.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 8 * * *"     # 1:11 am Mountain
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build and publish
+        run: |
+          git config user.name shelterdayout-bot && git config user.email hello@shelterdayout.com
+          for i in 1 2 3 4; do
+            python3 build.py | tail -2
+            git add dist dist_adopt
+            git diff --cached --quiet && break
+            git commit -qm "Daily rebuild $(date -u +%F)"
+            git pull -q --rebase -X theirs origin main || { git rebase --abort; git reset -q --hard origin/main; continue; }
+            git push -q origin HEAD:main && break
+            sleep 15
+          done
