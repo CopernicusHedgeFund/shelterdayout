@@ -9,14 +9,14 @@
   "offers": "Day trip",
   "url": "https://www.dupagecounty.gov/government/departments/animal_services/helping_homeless_pets/volunteering.php",
   "notes": "Take a shelter dog on a field trip without a long-term volunteer commitment. Mon-Fri only; pickup Mon & Thu 10am-4pm, Tue/Wed/Fri 10am-2pm. Minimum 2 hours. Check available dogs on the county Trello board, then apply online. No groups.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(630) 407-6500",
   "events": [],
   "events_url": "https://www.dupagecounty.gov/government/departments/animal_services/education_and_events.php",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -28,18 +28,12 @@
   "offers": "Day trip",
   "url": "https://hinsdalehumanesociety.org/dog-day-out/",
   "notes": "Ages 18+. Submit interest form, then meet the Animal Behavior Team at the shelter to review the program and walking tiers. Leash, harness and backpack with treats, water bottle and toys provided.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "pawsandplaygetaways@hinsdalehumanesociety.org",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(630) 323-5630",
   "events": [
-   {
-    "date": "2026-12-01",
-    "title": "Giving Tuesday Community Open House + Puppy Play Social",
-    "url": "https://hinsdalehumanesociety.org/event/giving-tuesday-open-house/",
-    "place": "Hinsdale Humane Society, 21 Salt Creek Lane, Hinsdale, IL"
-   },
    {
     "date": "2026-12-12",
     "title": "Santa Paws",
@@ -54,7 +48,7 @@
    }
   ],
   "events_url": "https://hinsdalehumanesociety.org/events/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -87,7 +81,7 @@
   "offers": "Day trip",
   "url": "https://anticruelty.org/dogdayout",
   "notes": "Adults 18+ sign up in person at the River North shelter, get training and sign a waiver, then take an eligible dog on a neighborhood field trip of up to 2 hours.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "adoption@anticruelty.org",
   "source_list": "shelter website",
@@ -101,7 +95,7 @@
    }
   ],
   "events_url": "https://anticruelty.org/events",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -113,14 +107,14 @@
   "offers": "Day trip, sleepover",
   "url": "https://www.tailshumanesociety.org/dogs-day-out/",
   "notes": "Adults 18+ with photo ID pick up an eligible adult dog any day 12-4pm for a few hours, a day or a sleepover of up to three nights, keeping it leashed and away from dog parks and other pets.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@tailshumanesociety.org",
   "source_list": "shelter website",
   "phone": "(815) 758-2457",
   "events": [],
   "programs_url": "https://www.tailshumanesociety.org/dogs-day-out/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -151,14 +145,21 @@
   "offers": "Cat visits",
   "url": "https://www.pawsandclawscatrescue.org/visitus",
   "notes": "Book a 45-minute visit online ($15 donation per person) on Tuesdays, Thursdays or Saturdays to play with adoptable cats at the Evanston adoption center, no adoption interest needed. Also ticketed Cat Yoga sessions with kittens at the adoption center (Dec 5, 12 and 19).",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@pawsandclawscatrescue.org",
   "source_list": "shelter website",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-05",
+    "title": "Foster Open House",
+    "url": "https://www.pawsandclawscatrescue.org/upcoming-events",
+    "place": "Paws & Claws Adoption Center, 829 Chicago Ave., Evanston, IL"
+   }
+  ],
   "events_url": "https://www.pawsandclawscatrescue.org/upcoming-events",
   "programs_url": "https://www.pawsandclawscatrescue.org/visitus",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -170,15 +171,29 @@
   "offers": "",
   "url": "https://www.animalhouseshelter.com/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "phone": "(847) 961-5541",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/5629481701",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-05",
+    "end": "2026-12-13",
+    "title": "Pictures with Santa (Dec 5, 6, 12 & 13; register for a time slot)",
+    "url": "https://www.animalhouseshelter.com/news-events/",
+    "place": "Animal House Shelter, 13005 Ernesti Road, Huntley, IL"
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Cookies with Santa & Mrs. Claus (3-5pm)",
+    "url": "https://www.animalhouseshelter.com/news-events/",
+    "place": "Animal House Shelter, Huntley, IL"
+   }
+  ],
   "events_url": "https://www.animalhouseshelter.com/news-events/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -210,7 +225,7 @@
   "offers": "",
   "url": "https://www.petcentralhelps.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@petcentralhelps.org",
   "source_list": "shelter website",
@@ -218,7 +233,7 @@
   "events": [],
   "events_url": "https://www.petcentralhelps.org/Events",
   "programs_url": "https://www.petcentralhelps.org/Volunteer",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -249,14 +264,14 @@
   "offers": "",
   "url": "https://www.tapsshelter.org",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "tapsfrontdesk@tapsshelter.org",
   "source_list": "shelter website",
   "phone": "(309) 353-8277",
   "events_url": "https://tapsshelter.org/events/",
   "programs_url": "https://tapsshelter.org/foster-manual",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -268,14 +283,14 @@
   "offers": "",
   "url": "https://www.catnapfromtheheart.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "catnapvet@yahoo.com",
   "source_list": "shelter website",
   "events_url": "https://www.catnapfromtheheart.org/post/upcoming-cat-adoption-events-in-chicago",
   "contact_url": "https://www.catnapfromtheheart.org/contact-4",
   "phone": "(708) 352-3914",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -287,13 +302,13 @@
   "offers": "",
   "url": "https://cloverscatclub.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "CloversCatClub@gmail.com",
   "source_list": "shelter website",
   "phone": "(309) 319-2838",
   "programs_url": "https://cloverscatclub.org/foster/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -305,13 +320,13 @@
   "offers": "",
   "url": "https://health.mcleancountyil.gov/941/Animal-Adoption",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(309) 888-5060",
   "programs_url": "https://www.mcleancountyil.gov/969/Volunteer-at-Animal-Services",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -323,13 +338,13 @@
   "offers": "Day trip",
   "url": "https://www.peoriacounty.gov/996/Fostering",
   "notes": "Volunteers take long-term shelter dogs out for a day of enrichment and to meet potential adopters; volunteers complete an orientation and training first.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(309) 672-2440",
   "programs_url": "https://www.peoriacounty.gov/996/Fostering",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -341,13 +356,13 @@
   "offers": "Day trip",
   "url": "https://www.chicago.gov/content/city/en/depts/cacc/supp_info/FosterCare.html",
   "notes": "Approved CACC fosters can check out dogs that have been in care 30+ days, Tuesday to Thursday, for up to 4 hours, to dog-friendly public places or a private home with no contact with other animals.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "caccfoster@cityofchicago.org",
   "email_main": "",
   "source_list": "shelter website",
   "events": [],
   "programs_url": "https://www.chicago.gov/city/en/depts/cacc/supp_info/FosterCare.html",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -359,13 +374,14 @@
   "offers": "",
   "url": "https://www.onetail.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "events_url": "https://www.onetail.org/events/",
   "programs_url": "https://www.onetail.org/volunteer/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.onetail.org/contact/"
  },
  {
   "state": "IL",
@@ -377,7 +393,7 @@
   "offers": "",
   "url": "https://www.adoptpetshelter.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@adoptpetshelter.org",
   "source_list": "shelter website",
@@ -387,12 +403,19 @@
     "end": "2026-12-01",
     "title": "Free Senior Dog Adoptions (dogs 7+)",
     "url": "https://www.adoptpetshelter.org/event/free-senior-dog-adoptions/"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Cookie Walk & Santa Photos (9am-1pm)",
+    "url": "https://www.adoptpetshelter.org/event/cookie-walk-2/",
+    "place": "See event page"
    }
   ],
   "phone": "(630) 355-2299",
-  "events_url": "https://www.adoptpetshelter.org/category/event/",
+  "events_url": "https://www.adoptpetshelter.org/events/",
   "programs_url": "https://www.adoptpetshelter.org/get-involved/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.adoptpetshelter.org/contact-us/"
  },
  {
   "state": "IL",
@@ -421,7 +444,7 @@
   "offers": "",
   "url": "https://www.arf-il.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@arf-il.org",
   "source_list": "shelter website",
@@ -458,7 +481,10 @@
     "place": "PetSmart, 63 Rice Lake Square, Wheaton, IL"
    }
   ],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events_url": "https://www.arf-il.org/events/",
+  "programs_url": "https://www.arf-il.org/volunteer/",
+  "contact_url": "https://www.arf-il.org/contact-us/"
  },
  {
   "state": "IL",
@@ -507,15 +533,15 @@
   "offers": "",
   "url": "https://www.pawshs.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "rockfordpaws@gmail.com",
   "source_list": "shelter website",
   "phone": "(815) 299-7297",
-  "events_url": "https://pawshs.org/events-programs/",
+  "events_url": "https://pawshs.org/events/",
   "programs_url": "https://pawshs.org/fostering/",
   "contact_url": "https://pawshs.org/connect-with-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -527,14 +553,14 @@
   "offers": "",
   "url": "https://knoxcountyhumanesociety.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(309) 342-1275",
   "programs_url": "https://knoxcountyhumanesociety.org/get-involved/",
   "contact_url": "https://knoxcountyhumanesociety.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -546,13 +572,13 @@
   "offers": "",
   "url": "https://stfrancis-care.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@stfrancis-care.org",
   "source_list": "shelter website",
   "phone": "(618) 687-2079",
   "contact_url": "https://stfrancis-care.org/",
-  "checked_on": "2026-11-28",
+  "checked_on": "2026-12-01",
   "events": []
  },
  {
@@ -583,14 +609,16 @@
   "offers": "",
   "url": "https://www.wshs-dg.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "director@wshs-dg.org",
   "source_list": "shelter website",
   "phone": "(630) 960-9600",
   "events": [],
   "programs_url": "https://www.wshs-dg.org/get-involved/volunteer",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events_url": "https://www.wshs-dg.org/news-events/upcoming-events",
+  "contact_url": "https://www.wshs-dg.org/about-us/contact-us"
  },
  {
   "state": "IL",
@@ -602,7 +630,7 @@
   "offers": "Day trip, sleepover",
   "url": "https://www.mehs.org/foster",
   "notes": "Dogventures: take a shelter dog out for a few hours (walk, hike, dog-friendly outing). Pawjama Parties: dog stays overnight, a weekend or a holiday. Must be 18+. Sign up in person during walk-in adoption hours (daily 11:30am-5pm) at the Edwardsville or Highland shelter; bring back photos/notes on the dog.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "foster@mehs.org",
   "email_main": "info@mehs.org",
   "source_list": "shelter website",
@@ -615,7 +643,8 @@
     "place": "Petco Edwardsville, 6631 Edwardsville Crossing Dr, Edwardsville, IL"
    }
   ],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events_url": "https://www.mehs.org/eventcalendar"
  },
  {
   "state": "IL",
@@ -627,14 +656,14 @@
   "offers": "",
   "url": "https://tlcanimalshelter.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "nicetruck8@aol.com",
   "phone": "(708) 301-1594",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/1198855818",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -665,15 +694,23 @@
   "offers": "",
   "url": "https://www.cuhumane.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(217) 344-7297",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-12",
+    "title": "Paw-traits with Santa (10:30am-1pm, pre-register)",
+    "url": "https://www.cuhumane.org/",
+    "place": "Serra Subaru Champaign, 1402 N. Dunlap Ave, Savoy, IL"
+   }
+  ],
   "events_url": "https://www.cuhumane.org/news-and-events/news/",
   "programs_url": "https://www.cuhumane.org/programs-and-services/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.cuhumane.org/contact-us/"
  },
  {
   "state": "IL",
@@ -685,13 +722,16 @@
   "offers": "",
   "url": "https://evanstonanimalshelter.net/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@evanstonanimalshelter.net",
   "source_list": "shelter website",
   "phone": "(847) 866-5082",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events_url": "https://evanstonanimalshelter.net/events/",
+  "programs_url": "https://evanstonanimalshelter.net/volunteer/",
+  "contact_url": "https://evanstonanimalshelter.net/contact-us/"
  },
  {
   "state": "IL",
@@ -703,7 +743,7 @@
   "offers": "Day trip",
   "url": "https://ahconnects.org/doggie-day-out/",
   "notes": "Ages 18+. Requires $35 volunteer membership, info form and virtual Safety & Protocols training; team schedules first outing. Calm walks/hikes only, no dog parks. Pickup hours South Elgin Mon-Fri 10:30am-4pm, Sat-Sun 10:15am-12pm; also from Bloomingdale location (412 Army Trail Rd).",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@ahconnects.org",
   "source_list": "shelter website",
@@ -728,10 +768,18 @@
     "title": "Santa's Little Paws - Bloomingdale",
     "url": "https://ahconnects.org/events/",
     "place": "Petco Bloomingdale"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Pet Supplies Plus Jolly Jubilee Adoption Event (11am-2pm)",
+    "url": "https://ahconnects.org/event/pet-supplies-plus-jolly-jubilee-adoption-event/",
+    "place": "Pet Supplies Plus, North Aurora, IL"
    }
   ],
   "events_url": "https://ahconnects.org/events/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "programs_url": "https://ahconnects.org/doggie-day-out/",
+  "contact_url": "https://ahconnects.org/contact-us/"
  },
  {
   "state": "IL",
@@ -743,7 +791,7 @@
   "offers": "",
   "url": "https://stsff.com/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "info@stsff.org",
   "source_list": "shelter website",
@@ -801,7 +849,9 @@
    }
   ],
   "events_url": "https://stsff.com/events/list/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://stsff.com/contact-us/",
+  "programs_url": "https://stsff.com/volunteer/opportunities/"
  },
  {
   "state": "IL",
@@ -813,7 +863,7 @@
   "offers": "",
   "url": "https://www.henrycountyhumanesociety.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "geneseosheltermanager2014@gmail.com",
   "source_list": "shelter website",
@@ -822,7 +872,7 @@
   "programs_url": "https://www.henrycountyhumanesociety.org/volunteer.html",
   "events_url": "https://www.henrycountyhumanesociety.org/news.html",
   "contact_url": "https://www.henrycountyhumanesociety.org/contact.html",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -1074,14 +1124,14 @@
   "offers": "",
   "url": "https://hsdmc.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "admin@hsdmc.org",
   "source_list": "shelter website",
   "phone": "(217) 876-0000",
   "events_url": "https://hsdmc.org/events.html",
   "programs_url": "https://hsdmc.org/volunteer.html",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -1534,13 +1584,24 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "http://www.barbspreciousrescue.org/",
+  "url": "https://www.barbsrescue.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "phone": "(847) 406-6968"
+  "phone": "(847) 406-6968",
+  "events": [
+   {
+    "date": "2026-12-06",
+    "title": "Whiskers & Wishes: Pet Photos with Santa (1-4pm)",
+    "url": "https://www.barbsrescue.org/events",
+    "place": "Barb's Precious Rescue, 313 N. Quentin Rd, Palatine, IL"
+   }
+  ],
+  "events_url": "https://www.barbsrescue.org/events",
+  "programs_url": "https://www.barbsrescue.org/volunteer",
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -1891,13 +1952,15 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.illinoisvalleyanimalrescue.org/",
+  "url": "https://www.illinoisvalleyanimalrescue.net/",
   "notes": "Facility city not stated on site (phone 815-224-0061, LaSalle/Peru area).",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
-  "email_main": "",
+  "email_main": "info@illinoisvalleyanimalrescue.net",
   "source_list": "shelter website",
-  "phone": "(815) 224-0061"
+  "phone": "(815) 224-0061",
+  "contact_url": "https://www.illinoisvalleyanimalrescue.net/make-a-difference.html",
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -2401,13 +2464,15 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://shawneetown.municipalimpact.com/animal-services",
-  "phone": "",
+  "url": "https://cityofshawneetown.com/animal-services",
+  "phone": "(618) 269-3018",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "contact_url": "https://cityofshawneetown.com/contact-us",
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -2621,12 +2686,15 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://wchs91.wixsite.com/my-site",
-  "phone": "",
+  "phone": "(618) 847-4012",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "contact_url": "https://wchs91.wixsite.com/my-site/contact-us",
+  "programs_url": "https://wchs91.wixsite.com/my-site/volunteer",
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -2690,13 +2758,14 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.projecthopehumanesociety.org/",
-  "phone": "",
-  "notes": "",
-  "checked": "November 2026",
+  "url": "https://illinoiscomptroller.gov/constituent-services/public-services-community-programs/comptrollers-critters/animal-shelters/project-hope-humane-society",
+  "phone": "(618) 524-8939",
+  "notes": "1698 W. 10th St., Metropolis. The shelter's old website address now redirects to an unrelated site, so this listing links to the Illinois Comptroller's shelter page.",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3140,7 +3209,7 @@
   "offers": "Take a shelter dog out for a few hours (walks, hikes, dog-friendly outings); Pawjama Parties sleepovers also listed",
   "url": "https://www.mehs.org/foster",
   "notes": "Adults 18+ can take a dog from the Edwardsville or Highland shelter on an afternoon outing and bring back photos and notes to help it get adopted; sign up in person during walk-in adoption hours.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(618) 654-6067",
   "email_program": "foster@mehs.org",
   "email_main": "highland@mehs.org",
@@ -3149,7 +3218,7 @@
   "events_url": "https://www.mehs.org/eventcalendar",
   "programs_url": "https://www.mehs.org/foster",
   "contact_url": "https://www.mehs.org/contact",
-  "checked_on": "2026-11-29"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
