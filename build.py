@@ -1109,6 +1109,28 @@ def events_html(r, evs):
                    f'{(" · " + esc(e["place"])) if e.get("place") else ""}</li>' for e in evs)
 
 
+def ev_filter(states):
+    """Search box for an events list: type a city or shelter and/or pick a state. Works on <ul class="evlist"> items
+    that carry data-state and data-q (lower-case "city shelter"); month headings with nothing left are hidden."""
+    opts = "".join(f'<option value="{s}">{STATES[s]}</option>' for s in sorted(states, key=lambda k: STATES[k]))
+    return f"""<form class="evsearch" onsubmit="return false" style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 6px">
+<input id="evq" type="search" placeholder="City or shelter name" aria-label="Search events by city or shelter" autocomplete="off" style="flex:2 1 220px;min-width:0;padding:12px 14px;font:inherit;border:2px solid var(--line,#e6dccb);border-radius:12px;background:#fff">
+<select id="evst" aria-label="Filter events by state" style="flex:1 1 150px;min-width:0;padding:12px 14px;font:inherit;border:2px solid var(--line,#e6dccb);border-radius:12px;background:#fff"><option value="">All states</option>{opts}</select>
+</form><p id="evcount" class="animal" aria-live="polite" style="margin:0 0 14px"></p>
+<script>(function(){{var q=document.getElementById('evq'),s=document.getElementById('evst'),c=document.getElementById('evcount');
+function run(){{var t=q.value.trim().toLowerCase(),v=s.value,n=0;
+document.querySelectorAll('ul.evlist').forEach(function(ul){{var any=0;ul.querySelectorAll('li').forEach(function(li){{
+var ok=(!v||li.dataset.state===v)&&(!t||(li.dataset.q||'').indexOf(t)>-1);li.style.display=ok?'':'none';if(ok){{any++;n++}}}});
+ul.style.display=any?'':'none';var h=ul.previousElementSibling;if(h&&h.tagName==='H2')h.style.display=any?'':'none';}});
+c.textContent=(t||v)?(n?n.toLocaleString('en-US')+' event'+(n===1?'':'s')+' found':'No events found for that search. Try a nearby city or just the state.'):'';}}
+q.addEventListener('input',run);s.addEventListener('change',run);
+try{{var p=new URLSearchParams(location.search);if(p.get('state')){{s.value=p.get('state').toUpperCase();}}if(p.get('q')){{q.value=p.get('q');}}if(s.value||q.value)run();}}catch(e){{}}}})();</script>"""
+
+
+def ev_attrs(r):
+    return f'data-state="{r["state"]}" data-q="{esc((r["city"] + " " + r["org"] + " " + (r.get("county") or "")).lower())}"'
+
+
 def build_events(rows):
     allev = []
     for r in rows:
@@ -1121,12 +1143,13 @@ def build_events(rows):
         if m != cur:
             groups += ("</ul>" if cur else "") + f'<h2>{datetime.strptime(m, "%Y-%m").strftime("%B %Y")}</h2><ul class="evlist">'
             cur = m
-        groups += f'<li><b>{ev_when(e)}</b> · <a href="/listings/{r["slug"]}/">{esc(r["org"])}</a> ({esc(r["city"])}, {r["state"]}): {esc(e["title"])}</li>'
+        groups += f'<li {ev_attrs(r)}><b>{ev_when(e)}</b> · <a href="/listings/{r["slug"]}/">{esc(r["org"])}</a> ({esc(r["city"])}, {r["state"]}): {esc(e["title"])}</li>'
     if cur:
         groups += "</ul>"
     ld = "".join(f'<script type="application/ld+json">{json.dumps(event_ld(r, e))}</script>' for _, r, e in allev[:200])
     body = f"""<h1>Upcoming shelter adoption events</h1>
 <p class="lede">{len(allev)} upcoming adoption events, open houses and fee-waived days at shelters nationwide. Dates come from each shelter's own website; confirm with the shelter before you go.</p>
+{ev_filter({r["state"] for _, r, _ in allev}) if allev else ""}
 {groups or '<p>No upcoming events listed right now. Check back soon.</p>'}"""
     write("/events/", page(f"Shelter Adoption Events Near You: {len(allev)} Upcoming Dates | {BRAND}",
         f"Upcoming pet adoption events, open houses and fee-waived adoption days at {len({id(r) for _, r, _ in allev})} shelters nationwide. Updated monthly.",

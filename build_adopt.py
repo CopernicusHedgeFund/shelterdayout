@@ -376,7 +376,7 @@ def build_events(rows):
         if m != cur:
             groups += ("</ul>" if cur else "") + f'<h2>{datetime.strptime(m, "%Y-%m").strftime("%B %Y")}</h2><ul class="evlist">'
             cur = m
-        groups += (f'<li data-state="{r["state"]}"><b>{ev_when(e)}</b> &middot; '
+        groups += (f'<li {sdo.ev_attrs(r)}><b>{ev_when(e)}</b> &middot; '
                    f'<a href="/shelters/{r["slug"]}/">{esc(r["org"])}</a> ({esc(r["city"])}, {r["state"]}): '
                    f'{f"<a href=\"{esc(e["url"])}\" rel=\"noopener nofollow\" target=\"_blank\">{esc(e["title"])}</a>" if e.get("url") else esc(e["title"])}'
                    f'{(" · " + esc(e["place"])) if e.get("place") else ""}</li>')
@@ -390,9 +390,9 @@ document.querySelectorAll('.evlist li').forEach(function(li){li.style.display=(!
     body = f"""<div class="crumbs"><a href="/">Home</a> / Adoption events</div>
 <div class="head-art"><div><h1>Pet and dog adoption events near you</h1>
 <p class="lede">{len(allev):,} upcoming adoption days, open houses and fee-waived events at shelters nationwide. Dates come from each shelter's own website; confirm with the shelter before you go.</p></div><img src="/assets/art/events.svg" alt="A calendar with a paw print and a party hat" width="420" height="240"></div>
-{f'<p><label class="animal" for="evst">Show state: </label><select id="evst"><option value="">All states</option>{opts}</select></p>' if allev else ""}
+{sdo.ev_filter(sts) if allev else ""}
 {groups or '<p>No upcoming events listed right now. Check back soon: we update monthly.</p>'}
-{js if allev else ""}"""
+"""
     months = sorted({d[:7] for d, _, _ in allev})
     mname = lambda m: datetime.strptime(m, "%Y-%m").strftime("%B %Y")
     for mo in months:
@@ -439,7 +439,7 @@ document.querySelectorAll('.evlist li').forEach(function(li){li.style.display=(!
             if r["state"] != cur:
                 out += ("</ul>" if cur else "") + f'<h2>{STATES[r["state"]]}</h2><ul class="evlist">'
                 cur = r["state"]
-            out += (f'<li><b>{ev_when(e)}</b> &middot; <a href="/shelters/{r["slug"]}/">{esc(r["org"])}</a> ({esc(r["city"])}, {r["state"]}): '
+            out += (f'<li {sdo.ev_attrs(r)}><b>{ev_when(e)}</b> &middot; <a href="/shelters/{r["slug"]}/">{esc(r["org"])}</a> ({esc(r["city"])}, {r["state"]}): '
                     f'{f"<a href=\"{esc(e["url"])}\" rel=\"noopener nofollow\" target=\"_blank\">{esc(e["title"])}</a>" if e.get("url") else esc(e["title"])}'
                     f'{(" · " + esc(e["place"])) if e.get("place") else ""}</li>')
         return out + ("</ul>" if cur else "")
@@ -450,7 +450,7 @@ document.querySelectorAll('.evlist li').forEach(function(li){li.style.display=(!
     wbody = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/events/">Adoption events</a> / This weekend</div>
 <h1>Pet adoption events this weekend</h1>
 <p class="lede">{len(wk)} dog and cat adoption event{"s" if len(wk) != 1 else ""} at animal shelters this weekend, {span} (Friday to Sunday), by state. This page is refreshed every day. Dates come from each shelter's own website, so call the shelter to confirm before you go.</p>
-{ev_list(wk) if wk else "<p>We haven't found adoption events for this weekend yet. The next ones coming up are listed here.</p>"}
+{(sdo.ev_filter({r["state"] for _, r, _ in wk}) + ev_list(wk)) if wk else "<p>We haven't found adoption events for this weekend yet. The next ones coming up are listed here.</p>"}
 {('<h2>Coming up after this weekend</h2><ul class="evlist">' + "".join(f'<li><b>{ev_when(e)}</b> &middot; <a href="/shelters/{r["slug"]}/">{esc(r["org"])}</a> ({esc(r["city"])}, {r["state"]}): {esc(e["title"])}</li>' for _, r, e in soon) + "</ul>") if soon else ""}
 <p>No event near you? Most shelters are open for adoptions every weekend without one. <a href="/#find">Find a shelter near you</a>, or see <a href="/events/today/">adoption events today</a>, <a href="/fee-waived-adoption-events/">fee-waived events</a> and the <a href="/events/">full calendar</a>.</p>"""
     write("/events/this-weekend/", page(f"Adoption Events This Weekend ({dm(fri)} to {dm(sun)}): Dogs & Cats Near You | {BRAND}",
