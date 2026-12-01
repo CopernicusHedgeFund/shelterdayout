@@ -28,3 +28,13 @@ for site, prop in PROPS.items():
     if r.ok:
         for row in r.json().get("rows", []):
             print("   top page", row["keys"][0], row["keys"][1][-60:], int(row["clicks"]), int(row["impressions"]), round(row["position"], 1))
+
+# County pages Google has shown at least once (28 days). Pages Google has already shown are never withdrawn.
+for site, prop in PROPS.items():
+    url = f"https://www.googleapis.com/webmasters/v3/sites/{urllib.parse.quote(prop, safe='')}/searchAnalytics/query"
+    r = s.post(url, json={"startDate": str(end - dt.timedelta(days=28)), "endDate": str(end), "dimensions": ["page"], "rowLimit": 25000,
+                          "dataState": "all", "dimensionFilterGroups": [{"filters": [{"dimension": "page", "operator": "contains", "expression": "/counties/"}]}]})
+    rows = r.json().get("rows", []) if r.ok else []
+    print("COUNTYSHOWN", site, len(rows), r.status_code)
+    for row in rows:
+        print("SHOWN", row["keys"][0], int(row["clicks"]), int(row["impressions"]))
