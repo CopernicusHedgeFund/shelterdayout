@@ -2893,13 +2893,13 @@
   "url": "https://pets.kanecountyil.gov/",
   "phone": "(630) 232-3555",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "AnimalControl@KaneCountyIL.gov",
   "source_list": "shelter website",
   "events": [],
   "contact_url": "https://pets.kanecountyil.gov/Contact.aspx",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -2930,13 +2930,14 @@
   "url": "https://mchenrycountyil.gov/county-government/building-info-directions/animal-control-building",
   "phone": "(815) 459-6222",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "events": [],
   "programs_url": "https://www.mchenrycountyil.gov/departments/health-department/veterinary-division-animal-control/volunteer",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events_url": "https://www.mchenrycountyil.gov/departments/health-department/veterinary-division-animal-control/events"
  },
  {
   "state": "IL",
@@ -2949,13 +2950,13 @@
   "url": "https://www.saveapetil.org/",
   "phone": "(847) 740-7788",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "events_url": "https://www.saveapetil.org/events/",
   "programs_url": "https://saveapetil.org/volunteer/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3116,12 +3117,21 @@
   "url": "https://www.friendsforeverhs.org/",
   "phone": "(815) 232-6164",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events_url": "https://www.friendsforeverhs.org/news/",
-  "checked_on": "2026-11-28"
+  "events_url": "https://www.friendsforeverhs.org/news/events/",
+  "checked_on": "2026-12-01",
+  "events": [
+   {
+    "date": "2026-12-05",
+    "title": "FFHS Pictures with Santa",
+    "url": "https://www.friendsforeverhs.org/2026/10/ffhs-pictures-with-santa-dec-5-2026/",
+    "place": "See event page"
+   }
+  ],
+  "contact_url": "https://www.friendsforeverhs.org/contact/"
  },
  {
   "state": "IL",
@@ -3133,14 +3143,15 @@
   "offers": "",
   "url": "https://www.reddoorshelter.org/",
   "notes": "No-kill shelter in Rogers Park with cageless rooms for cats and rabbits; dogs are kept in foster homes and adopted by appointment. 'Be a Buddy' is a remote sponsorship, not an outing program.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(773) 764-2242",
   "email_program": "",
   "email_main": "info@RedDoorShelter.org",
   "source_list": "shelter website",
   "events": [],
   "programs_url": "https://www.reddoorshelter.org/volunteer/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.reddoorshelter.org/contact-us/"
  },
  {
   "state": "IL",
@@ -3152,7 +3163,7 @@
   "offers": "",
   "url": "https://assisi.org/",
   "notes": "No-kill shelter in rural Crystal Lake (founded 1983); visits by phone appointment. Holds undated weekly Saturday cat adoption hours at the McHenry Petco and runs an animal-assisted therapy visit program, but nothing where people take shelter animals out.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(815) 455-9411",
   "email_program": "",
   "email_main": "info@assisi.org",
@@ -3161,7 +3172,7 @@
   "events_url": "https://assisi.org/events/",
   "programs_url": "https://assisi.org/volunteer/",
   "contact_url": "https://assisi.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3173,14 +3184,15 @@
   "offers": "",
   "url": "https://www.thebarnonbaseline.org/",
   "notes": "Long-running DeKalb County shelter (since 1974) caring for 120+ dogs and cats; a pet care center next door does boarding, daycare and grooming to help fund it. Adoptable animals are listed on Petfinder.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(815) 784-5924",
   "email_program": "",
   "email_main": "thebarnonbaseline@gmail.com",
   "source_list": "shelter website",
   "events": [],
   "programs_url": "https://www.thebarnonbaseline.org/volunteer",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "contact_url": "https://www.thebarnonbaseline.org/contact-us"
  },
  {
   "state": "IL",
@@ -3192,14 +3204,16 @@
   "offers": "Day trips, short-term foster",
   "url": "https://www.k3chf.org/volunteer",
   "notes": "Approved volunteers 18+ take a dog out for a few hours (pickup from 10am, back by 4pm); approved fosters can host a dog for a weekend or holiday break through Couch Crashers.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(815) 933-5999",
   "email_program": "k3humanefoundation@gmail.com",
   "email_main": "k3humanefoundation@gmail.com",
   "source_list": "shelter website",
   "events": [],
   "programs_url": "https://www.k3chf.org/volunteer",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01",
+  "events_url": "https://www.k3chf.org/events",
+  "contact_url": "https://www.k3chf.org/contact"
  },
  {
   "state": "IL",
@@ -3268,14 +3282,14 @@
   "offers": "",
   "url": "https://www.pikecountyanimalshelter.com/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(217) 285-4811",
   "email_program": "",
   "email_main": "petadoptions@pikecountyil.org",
   "source_list": "shelter website",
   "events": [],
   "contact_url": "https://www.pikecountyanimalshelter.com/about",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3287,7 +3301,7 @@
   "offers": "",
   "url": "https://www.dmcasf.org/how-to-adopt",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(217) 425-4508",
   "email_program": "",
   "email_main": "adopt@sheriff-macon-il.us",
@@ -3296,7 +3310,7 @@
   "events_url": "https://www.dmcasf.org/events",
   "programs_url": "https://www.dmcasf.org/special-programs",
   "contact_url": "https://www.dmcasf.org/contact-us",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3308,7 +3322,7 @@
   "offers": "Day trips",
   "url": "https://www.hslclincoln.org/programs",
   "notes": "Approved volunteers (foster application required) take an adoptable dog off shelter grounds for a few hours of fun and exercise, then return it to the shelter.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(217) 737-4042",
   "email_program": "",
   "email_main": "",
@@ -3317,7 +3331,7 @@
   "events_url": "https://www.hslclincoln.org/events",
   "programs_url": "https://www.hslclincoln.org/programs",
   "contact_url": "https://www.hslclincoln.org/contact",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3329,16 +3343,29 @@
   "offers": "",
   "url": "https://helpingstrays.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(618) 939-7389",
   "email_program": "",
   "email_main": "info@helpingstrays.org",
   "source_list": "shelter website",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-01",
+    "title": "Giving Tuesday & Dine at Joe Boccardi's (adoptable dogs on site 11:30am-1:30pm and 4:30-6:30pm)",
+    "url": "https://helpingstrays.org/events/giving-tuesday-dine-at-joe-boccardis/",
+    "place": "Joe Boccardi's, 117 S. Main St., Columbia, IL"
+   },
+   {
+    "date": "2026-12-05",
+    "title": "Dog Adoption Event at PetSmart Belleville (11am-1pm)",
+    "url": "https://helpingstrays.org/events/dog-adoption-event-at-rural-king-721/",
+    "place": "PetSmart, Belleville, IL"
+   }
+  ],
   "events_url": "https://helpingstrays.org/events/",
   "programs_url": "https://helpingstrays.org/programs/",
   "contact_url": "https://helpingstrays.org/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3350,15 +3377,15 @@
   "offers": "",
   "url": "https://www.samsrescue.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(309) 565-4821",
   "email_program": "",
-  "email_main": "",
+  "email_main": "samsadoptions@gmail.com",
   "source_list": "shelter website",
   "events": [],
   "programs_url": "https://www.samsrescue.org/foster.html",
   "contact_url": "https://www.samsrescue.org/contact-us.html",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3370,7 +3397,7 @@
   "offers": "",
   "url": "https://centraliahumanesocietyil.org/adopt/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "",
   "email_program": "",
   "email_main": "centraliahumanesociety@gmail.com",
@@ -3379,7 +3406,7 @@
   "events_url": "https://centraliahumanesocietyil.org/calendar/",
   "programs_url": "https://centraliahumanesocietyil.org/volunteer/",
   "contact_url": "https://centraliahumanesocietyil.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3391,16 +3418,16 @@
   "offers": "",
   "url": "https://www.hchskewaneeshelter.org/adopt-a-dog.html",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(309) 852-0040",
   "email_program": "",
   "email_main": "kewaneeshelter@hotmail.com",
   "source_list": "shelter website",
   "events": [],
-  "events_url": "https://www.hchskewaneeshelter.org/recent-newsupcoming-events.html",
+  "events_url": "https://www.hchskewaneeshelter.org/upcoming-events.html",
   "programs_url": "https://www.hchskewaneeshelter.org/foster.html",
   "contact_url": "https://www.hchskewaneeshelter.org/contact-us.html",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3412,7 +3439,7 @@
   "offers": "",
   "url": "https://safehavenforpets.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(815) 858-2265",
   "email_program": "",
   "email_main": "",
@@ -3421,7 +3448,7 @@
   "events_url": "https://safehavenforpets.org/event-calendar/",
   "programs_url": "https://safehavenforpets.org/volunteer-with-us/",
   "contact_url": "https://safehavenforpets.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3453,7 +3480,7 @@
   "offers": "Group hikes",
   "url": "https://humanesocietysil.org/get-involved/shelter-volunteers/",
   "notes": "Volunteers who have helped at the shelter a few times and checked the hiking option on their application join coordinator-led group hikes with shelter dogs in the Shawnee National Forest.",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(618) 457-2362",
   "email_program": "",
   "email_main": "",
@@ -3461,7 +3488,7 @@
   "events": [],
   "programs_url": "https://humanesocietysil.org/get-involved/",
   "contact_url": "https://humanesocietysil.org/about/visitshelter/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3473,7 +3500,7 @@
   "offers": "",
   "url": "https://www.benldadoptapet.org/adoptions.html",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(217) 835-2538",
   "email_program": "",
   "email_main": "",
@@ -3489,7 +3516,7 @@
   "events_url": "https://www.benldadoptapet.org/news--events.html",
   "programs_url": "https://www.benldadoptapet.org/applications.html",
   "contact_url": "https://www.benldadoptapet.org/about-us.html",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3501,7 +3528,7 @@
   "offers": "",
   "url": "https://www.wiarrescue.com/adoption",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(309) 715-7109",
   "email_program": "",
   "email_main": "wiarrescue@yahoo.com",
@@ -3510,7 +3537,7 @@
   "events_url": "https://www.wiarrescue.com/s-projects-side-by-side",
   "programs_url": "https://www.wiarrescue.com/get-involved",
   "contact_url": "https://www.wiarrescue.com/contact",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3522,7 +3549,7 @@
   "offers": "",
   "url": "https://www.bondcohumane.org/adopt.html",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(618) 664-4068",
   "email_program": "",
   "email_main": "bchs4pets@sbcglobal.net",
@@ -3550,7 +3577,7 @@
   "events_url": "https://www.bondcohumane.org/events.html",
   "programs_url": "https://www.bondcohumane.org/volunteer.html",
   "contact_url": "https://www.bondcohumane.org/about.html",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3562,16 +3589,24 @@
   "offers": "",
   "url": "https://nawsus.org/adoptioncenter/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(708) 478-5102",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-11",
+    "end": "2026-12-12",
+    "title": "Grinchmas Pajama Party ($35 tickets)",
+    "url": "https://nawsus.org/events/",
+    "place": "NAWS Humane Society, 9981 W 190th St, Mokena, IL"
+   }
+  ],
   "events_url": "https://nawsus.org/events/",
   "programs_url": "https://nawsus.org/foster/",
   "contact_url": "https://nawsus.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3583,7 +3618,7 @@
   "offers": "",
   "url": "https://heartlandpetwelfare.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(815) 273-0556",
   "email_program": "",
   "email_main": "heartlandpetwelfare@gmail.com",
@@ -3592,7 +3627,7 @@
   "events_url": "https://heartlandpetwelfare.org/events",
   "programs_url": "https://heartlandpetwelfare.org/volunteer",
   "contact_url": "https://heartlandpetwelfare.org/about",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
@@ -3604,7 +3639,7 @@
   "offers": "",
   "url": "https://www.lpmv.org/",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "December 2026",
   "phone": "(314) 494-4792",
   "email_program": "",
   "email_main": "littlepawsofmtvernon@gmail.com",
@@ -3613,7 +3648,7 @@
   "events_url": "https://www.lpmv.org/events",
   "programs_url": "https://www.lpmv.org/get-involved",
   "contact_url": "https://www.lpmv.org/our-mission",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "IL",
