@@ -739,7 +739,7 @@
   ],
   "events_url": "https://www.bdrr.org/event-list",
   "contact_url": "https://www.bdrr.org/contact",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -759,7 +759,7 @@
   "osm": "way/895996141",
   "events": [],
   "contact_url": "https://www.mymanatee.org/connect/contact-us",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -779,7 +779,7 @@
   "osm": "way/1074636521",
   "events": [],
   "programs_url": "https://www.cityoflynnhaven.com/416/How-Can-You-Help",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -801,7 +801,7 @@
   "events_url": "https://peggyadams.org/events/",
   "programs_url": "https://peggyadams.org/help/foster/",
   "contact_url": "https://peggyadams.org/about-us/location-hours/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -854,7 +854,7 @@
   "events_url": "https://gulfcoasthumanesociety.org/news-events/calendar/",
   "programs_url": "https://gulfcoasthumanesociety.org/programs/",
   "contact_url": "https://gulfcoasthumanesociety.org/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -874,7 +874,7 @@
   "osm": "relation/14615602",
   "events": [],
   "contact_url": "https://www.mymanatee.org/connect/contact-us",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -893,7 +893,7 @@
   "phone": "(850) 595-3075",
   "events": [],
   "programs_url": "https://myescambia.com/our-services/animal-welfare/animal-shelter/volunteer-information",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -912,7 +912,7 @@
   "phone": "(850) 767-3333",
   "events": [],
   "contact_url": "https://www.baycountyfl.gov/149/Animal-Control",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -932,7 +932,7 @@
   "events": [],
   "programs_url": "https://waltonso.org/volunteer/",
   "contact_url": "https://waltonso.org/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -979,7 +979,7 @@
   "phone": "(352) 373-5855",
   "events_url": "https://www.humanesocietyncfl.org/events/category/adoption-events/",
   "programs_url": "https://www.humanesocietyncfl.org/doggiedayout/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -999,7 +999,7 @@
   "events": [],
   "events_url": "https://lakecityhumane.org/events/list/",
   "programs_url": "https://lakecityhumane.org/volunteering/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1056,7 +1056,7 @@
   "source_list": "shelter website",
   "phone": "(386) 329-0396",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1074,7 +1074,7 @@
   "source_list": "shelter website",
   "phone": "(904) 259-6786",
   "events": [],
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1103,7 +1103,7 @@
   "events_url": "https://flaglerhumanesociety.org/upcoming-adoption-events/",
   "programs_url": "https://flaglerhumanesociety.org/volunteer/",
   "contact_url": "https://flaglerhumanesociety.org/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1124,7 +1124,7 @@
   "events_url": "https://www.orangecountyanimalservicesfl.net/Adopt/PromosEvents.aspx",
   "programs_url": "https://orangecountyanimalservicesfl.net/ProgramsServices/PetSleepover.aspx",
   "contact_url": "https://www.orangecountyanimalservicesfl.net/AboutUs/ContactUs.aspx",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1152,14 +1152,27 @@
   "url": "https://www.halifaxhumanesociety.org/program/dogs-day-out/",
   "notes": "Volunteers register online, eSign a Volunteer Waiver & Photo Release, get a staff briefing on the outing backpack and emergency plan, then take a staff-selected dog on an outing and bring it back to the shelter.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "dogsdayout@halifaxhumanesociety.org",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(386) 274-4703",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-05",
+    "title": "PetSmart Joy Adoption Event",
+    "url": "https://www.halifaxhumanesociety.org/aec-events/petsmart-joy-adoption-event-6/",
+    "place": "See event page"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Subaru Share the Love Adoption Event",
+    "url": "https://www.halifaxhumanesociety.org/aec-events/subaru-share-the-love-adoption-event/",
+    "place": "See event page"
+   }
+  ],
   "events_url": "https://www.halifaxhumanesociety.org/community-events/",
   "programs_url": "https://www.halifaxhumanesociety.org/dogs-day-out/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1178,7 +1191,7 @@
   "phone": "(386) 248-1790",
   "events": [],
   "contact_url": "https://www.volusia.org/services/public-protection/animal-services/shelter.stml",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1198,7 +1211,7 @@
   "events": [],
   "events_url": "https://www.newhopeanimalshelter.com/adoption-events",
   "programs_url": "https://www.newhopeanimalshelter.com/volunteering",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1219,7 +1232,7 @@
   "events_url": "https://sevhumanesociety.org/sev-humane-society-events/",
   "programs_url": "https://sevhumanesociety.org/volunteer-opportunities/",
   "contact_url": "https://sevhumanesociety.org/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1239,7 +1252,7 @@
   "events": [],
   "programs_url": "https://edgewateranimalshelter.org/get-involved/",
   "contact_url": "https://edgewateranimalshelter.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1259,7 +1272,7 @@
   "events": [],
   "events_url": "https://www.brevardsheriff.com/bcso_events/",
   "programs_url": "https://www.brevardsheriff.com/bcso_events/fosters-needed/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1280,7 +1293,7 @@
   "events_url": "https://www.osceolacountypets.com/annual-special-events/",
   "programs_url": "https://www.osceolacountypets.com/volunteer/volunteer-positions/",
   "contact_url": "https://www.osceolacountypets.com/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1310,7 +1323,7 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://support.sumtercountyfl.gov/hc/en-us/articles/42480483051540",
-  "notes": "Adoption fees waived (microchip, spay/neuter, vaccines included). Adoption appointments daily 12-6; walk-ins Thu-Mon 12-6.",
+  "notes": "Adoption fees waived (microchip, spay/neuter, vaccines included). Adoption appointments daily 12-6; walk-ins Thu-Mon 12-6. From Dec 1, 2026 the county limits intake to capacity (owner surrenders only when space allows, routine stray pickup and walk-in stray intake suspended); adoptions, foster and rescue placements continue.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
@@ -1320,7 +1333,7 @@
   "programs_url": "https://www.sumtercountyfl.gov/1379/Volunteer-and-Foster",
   "contact_url": "https://www.sumtercountyfl.gov/1183/Contact-Us",
   "events_url": "https://www.sumtercountyfl.gov/m/NewsFlash",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1360,7 +1373,7 @@
   "events": [],
   "contact_url": "https://www.polksheriff.org/contact-us",
   "events_url": "https://www.polksheriff.org/events",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1380,7 +1393,7 @@
   "events": [],
   "programs_url": "https://www.leegov.com/animalservices/weekendwarrior",
   "contact_url": "https://www.leegov.com/animalservices/about/hours",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1421,7 +1434,7 @@
   "events": [],
   "contact_url": "https://www.helpingpawsanimalsanctuary.com/contact",
   "programs_url": "https://www.helpingpawsanimalsanctuary.com/get-involved",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1449,7 +1462,7 @@
   "programs_url": "https://pensacolahumane.org/volunteer-humane-society/",
   "contact_url": "https://pensacolahumane.org/contact-us/",
   "events_url": "https://pensacolahumane.org/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1468,7 +1481,7 @@
   "phone": "(850) 983-4680",
   "events": [],
   "programs_url": "https://www.santarosa.fl.gov/863/Doggy-Day-Out-Program",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
@@ -1487,7 +1500,7 @@
   "phone": "(850) 331-3560",
   "events": [],
   "contact_url": "https://www.cityofcrestview.org/Facilities/Facility/Details/Crestview-Animal-Services-20",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-01"
  },
  {
   "state": "FL",
