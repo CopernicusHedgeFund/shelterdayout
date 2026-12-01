@@ -7,3 +7,9 @@ no new page types go live on ShelterAdoption.
 
 The registry research (tools/rescue_registry.md) carries on as normal so the records are ready.
 To publish: delete this file. Only Ward or the main session removes it; scheduled runs never do.
+
+Dec 1 2026, 4:48pm MT, Ward: "lets just wait then release them very slow". Plan when the hold lifts (Ward decides when):
+- nothing is published until ShelterAdoption's Google numbers have recovered or settled, and Ward says go
+- then a slow release: a small first batch (about 25 rescue pages, the fullest records first), check Google's hourly
+  numbers for a week, and only then the next batch; never a whole state at once
+- same slow release for the county pages (data/county_release.json)
