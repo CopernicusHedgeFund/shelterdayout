@@ -91,7 +91,11 @@ def load():
     optins_path = ROOT / "data" / "optins.json"
     optins = json.loads(optins_path.read_text()) if optins_path.exists() else {}
     seen = set()
+    dp = ROOT / "data" / "shelter_details.json"     # street address + hours read from each shelter's own website (tools/shelter_details.py)
+    details = json.loads(dp.read_text()) if dp.exists() else {}
     for r in rows:
+        d = details.get(f"{(r.get('org') or '').strip().lower()}|{(r.get('city') or '').strip().lower()}|{(r.get('state') or '').strip().upper()}") or {}
+        r["street"], r["zip"], r["hours"] = d.get("street", ""), d.get("zip", ""), d.get("hours") or []
         slug = slugify(f"{r['org']} {r['city']}")
         while slug in seen:
             slug += "-2"
@@ -111,7 +115,7 @@ def load():
         for e in r.get("events", []):
             if is_dead(e.get("url")):
                 e["url"] = ""
-        r["map"] = map_url(r["org"], r["city"], r["state"])
+        r["map"] = map_url(r["org"], r["city"], r["state"], r["street"])
         r["phone"], r["tel"] = clean_phone(r.get("phone", ""))
         r["requests"] = bool(r.get("email_main") or r.get("email_program") or optins.get(slug)) or r["status"] == NOPROG
     rows.sort(key=lambda r: (r["state"], STATUS_ORDER[r["status"]], r["city"], r["org"]))
@@ -702,7 +706,7 @@ def build_listings(rows):
         status_help = STATUS_HELP[r["status"]]
         ld = json.dumps({
             "@context": "https://schema.org", "@type": "AnimalShelter", "name": name,
-            "address": {"@type": "PostalAddress", "addressLocality": r["city"], "addressRegion": r["state"], "addressCountry": "US"},
+            "address": addr_ld(r),
             "url": SITE + f"/listings/{r['slug']}/",
             **({"telephone": "+1-" + r["tel"][2:5] + "-" + r["tel"][5:8] + "-" + r["tel"][8:12]} if r.get("tel") else {}),
         })
@@ -715,7 +719,7 @@ def build_listings(rows):
 {f"<dt>What you can do</dt><dd>{offers}</dd>" if offers else ""}
 <dt>Animals</dt><dd>{esc(r['animals'])}</dd>
 <dt>Location</dt><dd>{esc(r['city'])}, {r['state_name']}</dd>
-{phone_dd(r)}{contact_html(r)}<dt>Last checked</dt><dd>{esc(r['checked'])}</dd>
+{details_dd(r)}{phone_dd(r)}{contact_html(r)}<dt>Last checked</dt><dd>{esc(r['checked'])}</dd>
 </dl>
 {note}
 {f'<h2>Upcoming events</h2><ul class="evlist">{events_html(r, upcoming(r))}</ul>' if upcoming(r) else ""}
@@ -1015,6 +1019,22 @@ def phone_dd(r):
 
 def call_btn(r):
     return f'<a class="btn alt" href="tel:{r["tel"]}">Call {esc(r["phone"])}</a> ' if r.get("phone") else ""
+
+
+def details_dd(r):
+    """Address and hours rows for a listing's facts table ("" when the shelter's site didn't give them)."""
+    out = ""
+    if r.get("street"):
+        out += f'<dt>Address</dt><dd><a href="{esc(r["map"])}" rel="noopener nofollow" target="_blank">{esc(r["street"])}, {esc(r["city"])}, {r["state"]} {esc(r["zip"])}</a></dd>\n'
+    if r.get("hours"):
+        out += '<dt>Hours</dt><dd>' + "<br>".join(esc(h) for h in r["hours"]) + ' <span class="animal">(from the shelter\'s website; confirm before you go)</span></dd>\n'
+    return out
+
+
+def addr_ld(r):
+    """schema.org PostalAddress for a listing, with the street and ZIP when known."""
+    return {"@type": "PostalAddress", **({"streetAddress": r["street"], "postalCode": r["zip"]} if r.get("street") else {}),
+            "addressLocality": r["city"], "addressRegion": r["state"], "addressCountry": "US"}
 
 
 def map_line(r):
