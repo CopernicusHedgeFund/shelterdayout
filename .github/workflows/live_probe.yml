@@ -15,14 +15,16 @@ jobs:
       - name: Probe
         run: |
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-          for u in https://shelteradoption.com/ https://shelteradoption.com/shelters/2nd-chance-4-life-rescue-windsor/ https://shelteradoption.com/states/texas/ https://shelteradoption.com/counties/eagle-county-co/ https://shelteradoption.com/shop/ https://shelteradoption.com/robots.txt https://shelteradoption.com/sitemap.xml https://shelterdayout.com/ https://shelterdayout.com/listings/2nd-chance-4-life-rescue-windsor/ https://shelterdayout.com/states/texas/; do
+          dig +short shelterdayout.com shelteradoption.com || true
+          curl -sS -m 8 -o /dev/null -w "my ip check %{http_code}\n" https://api.github.com/zen || true
+          for u in https://shelterdayout.com/robots.txt https://shelteradoption.com/robots.txt https://shelterdayout.com/ https://shelteradoption.com/ https://shelteradoption.com/shelters/2nd-chance-4-life-rescue-windsor/ https://shelterdayout.com/states/texas/ https://shelteradoption.com/states/texas/; do
             for ref in "" "https://www.google.com/"; do
-              code=$(curl -sS -m 30 -A "$UA" ${ref:+-e "$ref"} -o /tmp/b -D /tmp/h -w "%{http_code} %{size_download} %{time_total}" "$u" || echo "ERR")
+              code=$(curl -sS -m 9 -A "$UA" ${ref:+-e "$ref"} -o /tmp/b -D /tmp/h -w "%{http_code} %{size_download} %{time_total}" "$u" || echo "ERR")
               title=$(grep -o -i "<title>[^<]*" /tmp/b | head -1 | cut -c1-70)
               srv=$(grep -i -E "^(server|x-imunify|cf-|x-cache|retry-after)" /tmp/h | tr -d '\r' | tr '\n' ' ' | cut -c1-120)
               echo "$code | ref=${ref:-none} | $u | $title | $srv"
             done
           done
           echo "--- as Googlebot name (identification only, to see whether the host treats crawlers differently)"
-          curl -sS -m 30 -A "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" -o /tmp/b -w "%{http_code} %{size_download}\n" https://shelteradoption.com/shelters/2nd-chance-4-life-rescue-windsor/ || true
+          curl -sS -m 9 -A "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" -o /tmp/b -w "%{http_code} %{size_download}\n" https://shelteradoption.com/shelters/2nd-chance-4-life-rescue-windsor/ || true
           grep -o -i "<title>[^<]*" /tmp/b | head -1
