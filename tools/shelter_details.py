@@ -107,7 +107,8 @@ def from_text(text):
     for m in ADDR.finditer(flat):
         street, city, st, z = clean(m.group(1), 80), clean(m.group(2), 40), st_code(m.group(3)), m.group(4)
         if not st or re.search(r"p\.?\s*o\.?\s*box", flat[max(0, m.start() - 12):m.end()], re.I): continue
-        addrs.append({"street": street, "city": city.title() if city.isupper() or city.islower() else city, "st": st, "zip": z})
+        addrs.append({"street": street, "city": city.title() if city.isupper() or city.islower() else city, "st": st, "zip": z,
+                      "ctx": flat[max(0, m.start() - 160):m.end() + 60]})
     hours = []
     for line in text.split("\n"):
         line = re.sub(r"\s+", " ", line).strip()
@@ -134,6 +135,9 @@ def look(r):
         la, lh = from_ld(html); ta, th = from_text(text_of(html))
         for a, w in [(x, 3) for x in la] + [(x, 1) for x in ta]:
             if st_code(a["st"]) != st: continue
+            # on a government site an address counts only when it is printed next to the shelter itself
+            # (a city hall or county office address is not where the animals are)
+            if gov and "ctx" in a and not pf.ANIMAL.search(a["ctx"]): continue
             k = (re.sub(r"[^a-z0-9]", "", a["street"].lower()), a["zip"])
             cand[k] += w; keep.setdefault(k, (a, got[0]))
         if lh and not ld_hours: ld_hours = lh
@@ -154,8 +158,36 @@ def look(r):
     return key(r), out
 
 
+def norm_city(c):
+    c = re.sub(r"[^a-z ]", "", c.lower().replace("-", " "))
+    c = re.sub(r"\b(mt|mount)\b", "mount", c); c = re.sub(r"\b(st|saint)\b", "saint", c); c = re.sub(r"\b(ft|fort)\b", "fort", c)
+    return re.sub(r"\b(city|town|township|village|creek) of\b|\s+", " ", c).strip()
+
+
+def tidy(have):
+    """Drop anything doubtful before it is saved: PO boxes, addresses in a different city than the listing (usually a
+    head office shared by several branches), one address claimed by several listings, garbled streets, and hours in
+    the compact machine format that reads badly."""
+    used = collections.Counter((v["street"].lower(), v["zip"]) for v in have.values() if v.get("street"))
+    for k, v in have.items():
+        if v.get("street"):
+            city = k.split("|")[1]; a, b = norm_city(v.get("city", "")), norm_city(city)
+            same = bool(a) and (a == b or a in b or b in a)
+            bad = (re.search(r"p\.?\s*o\.?\s*box|\b[ap]\.?m\b|located|\d{5}", v["street"], re.I) or len(v["street"]) > 45
+                   or not same or used[(v["street"].lower(), v["zip"])] > 1 and a != b)
+            if bad:
+                for f in ("street", "city", "zip"): v.pop(f, None)
+        if v.get("hours"):
+            hrs = [h for h in v["hours"] if not re.match(r"(Mo|Tu|We|Th|Fr|Sa|Su)\b", h) and len(h) < 70]
+            if len(hrs) != len(v["hours"]): hrs = []
+            if hrs: v["hours"] = hrs
+            else: v.pop("hours", None)
+    return have
+
+
 def main():
-    states = {s.upper() for s in sys.argv[1:]}
+    force = "--all" in sys.argv
+    states = {s.upper() for s in sys.argv[1:] if not s.startswith("--")}
     have = json.loads(OUT.read_text()) if OUT.exists() else {}
     today = datetime.date.today(); stale = (today - datetime.timedelta(days=60)).isoformat()
     rows, seen = [], set()
@@ -163,7 +195,7 @@ def main():
         if states and Path(f).stem.upper() not in states: continue
         for r in json.loads(Path(f).read_text()):
             k = key(r)
-            if k in seen or have.get(k, {}).get("checked", "") >= stale: continue
+            if k in seen or (not force and have.get(k, {}).get("checked", "") >= stale): continue
             seen.add(k); rows.append(r)
     print(f"checking {len(rows)} shelters")
     n = collections.Counter()
@@ -172,7 +204,9 @@ def main():
             if res is None: continue
             res["checked"] = today.isoformat(); have[k] = res
             n["addr"] += "street" in res; n["hours"] += "hours" in res
+    have = tidy(have)
     OUT.write_text(json.dumps(dict(sorted(have.items())), indent=0, ensure_ascii=False) + "\n")
+    print(f"kept after checks: address {sum('street' in v for v in have.values())}, hours {sum('hours' in v for v in have.values())}")
     print(f"found address {n['addr']}, hours {n['hours']}; on file {len(have)}")
 
 

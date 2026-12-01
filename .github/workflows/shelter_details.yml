@@ -4,6 +4,11 @@ name: Shelter addresses and hours
 # pages can show them. Weekly; only new or stale (60+ days) shelters are re-checked. The next site build shows them.
 on:
   workflow_dispatch:
+    inputs:
+      args:
+        description: "--all to re-check every shelter; or state codes"
+        required: false
+        default: ""
   schedule:
     - cron: "23 8 * * 4"
 
@@ -24,7 +29,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Find addresses and hours
-        run: python3 -I tools/shelter_details.py
+        run: python3 -I tools/shelter_details.py ${{ github.event.inputs.args }}
       - name: Save
         run: |
           git config user.name shelterdayout-bot && git config user.email hello@shelterdayout.com
