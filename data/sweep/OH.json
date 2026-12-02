@@ -103,7 +103,7 @@
   "events_url": "https://www.bereaanimalrescue.com/arf-events/",
   "programs_url": "https://www.bereaanimalrescue.com/volunteer-opportunities/",
   "contact_url": "https://www.bereaanimalrescue.com/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -125,7 +125,7 @@
   "events_url": "https://rescuevillage.org/events/",
   "programs_url": "https://www.rescuevillage.org/get-involved/volunteer-opportunities/",
   "contact_url": "https://rescuevillage.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -384,7 +384,7 @@
   "events_url": "https://www.waynedogshelter.org/events",
   "programs_url": "https://www.waynedogshelter.org/dogs-day-out-programdd3c2f40",
   "contact_url": "https://www.waynedogshelter.org/contact",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -523,11 +523,18 @@
   "email_main": "info@starkhumane.org",
   "source_list": "shelter website",
   "phone": "(330) 453-5529",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-19",
+    "title": "Photos with Santa (12-3 pm, bring your own camera)",
+    "url": "https://www.starkhumane.org/pet-adoption-events",
+    "place": "Stark County Humane Society"
+   }
+  ],
   "events_url": "https://www.starkhumane.org/pet-adoption-events",
   "programs_url": "https://www.starkhumane.org/home/support/humane-society-volunteer",
   "contact_url": "https://www.starkhumane.org/contact-us",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -722,7 +729,7 @@
   ],
   "events_url": "https://www.loveastraydog.com/events/",
   "contact_url": "https://www.loveastraydog.com/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -997,7 +1004,7 @@
   "events_url": "https://lucascountydogs.com/events/",
   "programs_url": "https://lucascountydogs.com/about-us/snout-and-about/",
   "contact_url": "https://lucascountydogs.com/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -1138,7 +1145,7 @@
   "events_url": "https://www.pawsandwhiskers.org/events",
   "programs_url": "https://www.pawsandwhiskers.org/programs-item/reading-with-cats-program",
   "contact_url": "https://www.pawsandwhiskers.org/contact",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -1156,11 +1163,18 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/726132068",
   "phone": "(419) 891-0705",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-05",
+    "end": "2026-12-06",
+    "title": "THS Crafters Christmas Craft Show",
+    "url": "https://toledohumane.org/events"
+   }
+  ],
   "events_url": "https://toledohumane.org/events",
   "programs_url": "https://toledohumane.org/education-and-community-programs/tails-around-toledo",
   "contact_url": "https://toledohumane.org/contact",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -1178,10 +1192,18 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/973876588",
   "phone": "(937) 642-6716",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-05",
+    "end": "2026-12-06",
+    "title": "Pet Photos With Santa (from noon)",
+    "url": "https://www.uchspets.org/events.php",
+    "place": "Union County Services Building"
+   }
+  ],
   "events_url": "https://www.uchspets.org/events.php",
   "programs_url": "https://uchspets.org/fieldtrip.php",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -1360,11 +1382,22 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(740) 369-7387",
   "osm": "node/12868315654",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-05",
+    "title": "Tots & Tails: Pictures with Santa (10 am-noon)",
+    "url": "https://hsdcohio.org/events/category/events/"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "HSDC Foster Open House (5:30-6:30 pm)",
+    "url": "https://hsdcohio.org/events/category/events/"
+   }
+  ],
   "events_url": "https://hsdcohio.org/events/category/events/",
   "programs_url": "https://hsdcohio.org/foster/",
   "contact_url": "https://hsdcohio.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -1645,17 +1678,27 @@
     "place": "Petco Englewood, 1150 S Main St, Englewood"
    },
    {
+    "date": "2026-12-05",
+    "title": "Photos with Santa (12-3 pm)",
+    "url": "https://hsdayton.org/events-calendar/"
+   },
+   {
     "date": "2026-12-12",
     "title": "Home for the Holidays Adoption Event (dogs, special adoption pricing; with SICSA and Montgomery County ARC)",
     "url": "https://hsdayton.org/event/home-for-the-holidays-adoption-event-3/",
     "place": "Dayton Mall, JC Penney Courtyard, 2700 Miamisburg Centerville Rd, Dayton"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "Photos with Santa (12-3 pm)",
+    "url": "https://hsdayton.org/events-calendar/"
    }
   ],
   "phone": "(937) 902-2665",
   "events_url": "https://hsdayton.org/events-calendar/",
   "programs_url": "https://hsdayton.org/programs-services/doggy-day-out/",
   "contact_url": "https://hsdayton.org/who-we-are/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -1683,7 +1726,7 @@
   ],
   "events_url": "https://hsdayton.org/events-calendar/",
   "contact_url": "https://hsdayton.org/who-we-are/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -1705,7 +1748,7 @@
   "events_url": "https://sicsa.org/events/",
   "programs_url": "https://sicsa.org/adoption-process/",
   "contact_url": "https://sicsa.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -1727,7 +1770,7 @@
   "events_url": "https://www.spcacincinnati.org/events/",
   "programs_url": "https://www.spcacincinnati.org/",
   "contact_url": "https://www.spcacincinnati.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -1755,7 +1798,7 @@
   "events_url": "https://staf.org/events/",
   "programs_url": "https://staf.org/volunteer/ways-to-volunteer/",
   "contact_url": "https://staf.org/about/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
@@ -1873,10 +1916,59 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "phone": "(513) 735-2299",
   "osm": "way/1285742660",
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-05",
+    "title": "Hops and Homes Adoption Event (2-5 pm)",
+    "url": "https://www.lfaw.org/events/",
+    "place": "Hops & Berry, 118 Karl Brown Wy, Loveland"
+   },
+   {
+    "date": "2026-12-06",
+    "title": "First Sunday Shelter Hike (9-11 am)",
+    "url": "https://www.lfaw.org/events/",
+    "place": "Clear Creek Park, 6200 Batavia Rd, Cincinnati"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Paws and Pies Adoption Event (12-3 pm)",
+    "url": "https://www.lfaw.org/events/",
+    "place": "Wayfarer Tavern, 635 6th Ave, Dayton, KY"
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Paws and Claus Adoption Event (11 am-2 pm)",
+    "url": "https://www.lfaw.org/events/",
+    "place": "Oakley Greens, 3065 Vandercar Way, Cincinnati"
+   },
+   {
+    "date": "2026-12-27",
+    "title": "Purrs and Paws Adoption Event (12-3 pm)",
+    "url": "https://www.lfaw.org/events/",
+    "place": "Hollywood Feed, 867 Montgomery Rd, Cincinnati"
+   },
+   {
+    "date": "2027-01-03",
+    "title": "First Sunday Shelter Hike (9-11 am)",
+    "url": "https://www.lfaw.org/events/",
+    "place": "Sharon Woods, 11450 Lebanon Rd, Sharonville"
+   },
+   {
+    "date": "2027-02-07",
+    "title": "First Sunday Shelter Hike (9-11 am)",
+    "url": "https://www.lfaw.org/events/",
+    "place": "Clear Creek Park, 6200 Batavia Rd, Cincinnati"
+   },
+   {
+    "date": "2027-03-07",
+    "title": "First Sunday Shelter Hike (9-11 am)",
+    "url": "https://www.lfaw.org/events/",
+    "place": "Sycamore Park, 4082 OH-132, Batavia"
+   }
+  ],
   "events_url": "https://www.lfaw.org/events/",
   "programs_url": "https://www.lfaw.org/get-involved/volunteer/ways-to-volunteer/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2026-12-02"
  },
  {
   "state": "OH",
