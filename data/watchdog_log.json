@@ -447,5 +447,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 05:58Z-08:33Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly sweeps on the 6th of Feb/May/Aug/Nov). Commits in window: social handles (07:15Z). Data: 0 conflict markers, all JSON loads, 0 duplicate org+city+program entries; removed 14 past events (dated 2026-12-01 or earlier) from 10 sweep files (AR 1, CA 3, CO 1, ID 1, IL 3, LA 1, MI 1, MT 1, SC 1, SD 1). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups (data/rescues/HOLD in place), 751 events, 6886 pages; site check 12600 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages, 0 missing h1. Live: build passes, deploy current; no own-page fetches. Outreach: 80 shelters emailed, 9 press pitches total (11-30: 40+8, 12-01: 40+1; press queue of 9 used up, refills Sunday); today's window not open yet. No email."
+ },
+ {
+  "at": "2026-12-02T10:55Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 07:48Z-10:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly sweeps on the 6th of Feb/May/Aug/Nov). Commits in window: copycat watch (10:20Z). Data: 0 conflict markers, all JSON loads, 0 duplicate org+city+program entries, 0 ended events (58 events started before today but all have end dates on or after 2026-12-02, so they stay). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups, 751 events, 6886 pages; site check 12600 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages, 0 missing h1. Live: build passes, deploy current; no own-page fetches. Outreach: 80 shelters emailed, 9 press pitches total (11-30: 40+8, 12-01: 40+1); snapshot 10:37Z is before today's 7am Mountain window. No email."
  }
 ]
