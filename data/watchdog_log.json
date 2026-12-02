@@ -474,5 +474,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 11:48Z-14:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly sweeps on the 6th of Feb/May/Aug/Nov). Commits in window: visit counter rule (13:40Z). Data: 0 conflict markers, all JSON loads, 0 duplicate org+city+program listings, 0 past events (769 event records scanned, today 2026-12-02 ET). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups, 751 events, 6886 pages; site check 12600 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages, 0 missing h1. Live: build passes, newest main commit (13:40Z) over 1 h old, deploy current; no own-page fetches. Outreach: 85 shelters emailed, 9 press pitches total (11-30: 40+8, 12-01: 40+1, 12-02: 5+0 so far; snapshot 14:37Z). No email."
+ },
+ {
+  "at": "2026-12-02T16:55Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 13:48Z-16:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly sweeps on the 6th of Feb/May/Aug/Nov). Commits in window: page reader workflow (15:27Z) and three monthly upkeep commits (15:38Z-15:44Z). Data: 0 conflict markers, all JSON loads, 0 duplicate org+city+program listings (4066 rows), 0 past events (784 event records scanned, today 2026-12-02 ET). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups, 784 events, 6886 pages; site check 12600 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages, 0 missing h1. Live: build passes, newest main commit (15:44Z) over 1 h old, deploy current; no own-page fetches. Outreach: 95 shelters emailed, 9 press pitches total (11-30: 40+8, 12-01: 40+1, 12-02: 15+0 so far; snapshot 16:37Z). No email."
  }
 ]
