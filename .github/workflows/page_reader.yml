@@ -1,0 +1,39 @@
+name: Read shelter pages (on demand)
+
+# Read-only page reader for the monthly upkeep run (used when WebFetch is not available).
+# Same polite fetcher as phone_fill.py: robots.txt respected, per-site pacing, directories blocked.
+# Results: pages.json on the page-reader branch. Never edits listings or the sites.
+# Run: gh api -X POST repos/CopernicusHedgeFund/shelterdayout/actions/workflows/page_reader.yml/dispatches -f ref=main -f inputs[urls]="URL URL ..."
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Whitespace-separated URLs (max 120)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: page-reader
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read pages
+        env:
+          URLS: ${{ inputs.urls }}
+        run: python3 -I tools/page_reader.py
+      - name: Save results
+        if: always()
+        run: |
+          cd out && git init -q -b page-reader && git config user.name shelterdayout-bot && git config user.email hello@shelterdayout.com
+          git add pages.json && git commit -qm "Pages read $(date -u +%FT%H:%MZ) run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" page-reader
