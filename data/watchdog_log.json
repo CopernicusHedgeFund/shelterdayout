@@ -438,5 +438,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 13:49Z-16:24Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (M25 IL fired 13:06Z, M24 CA 12:51Z, both judged at 15:05Z; quarterly sweeps run on the 6th of Feb/May/Aug/Nov; rescue registry sweep first runs 17:40Z). Commits in window are site features (guide page, shop page, search-phrase pages, rescue registry builder, live probe workflow). Build: 854 programs + 3212 other shelters, ShelterAdoption 4066 shelters, 0 rescue groups, 765 events, 12600 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages, 0 missing h1, 0 conflict markers, all JSON loads, 0 duplicates, 0 past events (28 events started before today, all with end dates on or after 2026-12-01). Live: build passes, deploy current; no own-page fetches. Outreach: 70 shelters emailed, 9 press pitches total; 2026-12-01 so far 30 shelters + 1 press (growing). No email."
+ },
+ {
+  "at": "2026-12-02T08:52Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 05:58Z-08:33Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly sweeps on the 6th of Feb/May/Aug/Nov). Commits in window: social handles (07:15Z). Data: 0 conflict markers, all JSON loads, 0 duplicate org+city+program entries; removed 14 past events (dated 2026-12-01 or earlier) from 10 sweep files (AR 1, CA 3, CO 1, ID 1, IL 3, LA 1, MI 1, MT 1, SC 1, SD 1). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups (data/rescues/HOLD in place), 751 events, 6886 pages; site check 12600 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages, 0 missing h1. Live: build passes, deploy current; no own-page fetches. Outreach: 80 shelters emailed, 9 press pitches total (11-30: 40+8, 12-01: 40+1; press queue of 9 used up, refills Sunday); today's window not open yet. No email."
  }
 ]
