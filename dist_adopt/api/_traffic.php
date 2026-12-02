@@ -129,9 +129,17 @@ function sdo_people_lines(string $key, string $f): array {
         $rows[] = $x; if (!empty($x[6])) $per[$x[6]][$x[1]] = 1;
     }
     $views = []; foreach ($rows as $x) $views[$x[1]] = ($views[$x[1]] ?? 0) + 1;
+    // Automatic burst rule (Dec 2 2026): the scraper comes back in waves from ever-changing addresses, so no single
+    // source reaches 15. Its visits are all alike: no referrer, desktop, one page only. 12 or more of those inside
+    // one 10-minute window is not something real visitors do on these sites, so that window's look-alikes are removed.
+    $win = [];
+    foreach ($rows as $x) {
+        if ($x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1) { $w = substr($x[0], 0, 4); $win[$w] = ($win[$w] ?? 0) + 1; }
+    }
     $keep = []; $bad = 0;
     foreach ($rows as $x) {
         $scr = !empty($x[6]) && count($per[$x[6]]) >= 15;
+        if (!$scr && $x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1 && ($win[substr($x[0], 0, 4)] ?? 0) >= 12) $scr = true;
         if (!$scr) foreach ($bursts as $b) {
             if ($b[0] === $key && $b[1] === $d && $x[0] >= $b[2] && $x[0] <= $b[3] && $x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1 && preg_match($b[4], $x[2])) { $scr = true; break; }
         }
