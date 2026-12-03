@@ -46,6 +46,7 @@ if ($op === 'pull') {
     // response has gone out, so slow mail sends can never time out or blank the relay's reply
     if (function_exists('fastcgi_finish_request')) { @fastcgi_finish_request(); } else { @ob_end_flush(); @flush(); }
     @ignore_user_abort(true); @set_time_limit(120);
+    try { require_once dirname(__DIR__) . '/forms/_retry.php'; retry_tick(); } catch (Throwable $e) { inbox_log('retry error: ' . $e->getMessage()); }
     try { require_once dirname(__DIR__) . '/forms/_outreach.php'; outreach_tick(); } catch (Throwable $e) { inbox_log('outreach error: ' . $e->getMessage()); }
 } elseif ($op === 'send') {
     $p = inbox_decrypt_from_task((string)($_POST['r'] ?? ''));

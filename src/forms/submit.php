@@ -134,10 +134,18 @@ if ($form === 'request') {
     ]);
     $ok = sdo_mail(implode(', ', $to), 'New outing request from ShelterDayOut.com: ' . $name, $body, $html, $name . ' <' . $email . '>', SITE_EMAIL);
     log_row($PRIVATE, [$stamp, 'request', $listing, implode(' ', $to), $name, $email, $fields['phone'] ?? '', $fields['when'] ?? '', $ok ? 'sent' : 'FAILED']);
+    // If the email could not go out right now, keep the request and send it again automatically (forms/_retry.php)
+    // rather than losing it and showing the person an error.
+    $held = false;
+    if (!$ok) {
+        require_once __DIR__ . '/_retry.php';
+        $held = retry_save(['listing' => $listing, 'to' => $to, 'subject' => 'New outing request from ShelterDayOut.com: ' . $name, 'body' => $body, 'html' => $html,
+                            'reply' => $name . ' <' . $email . '>', 'name' => $name, 'email' => $email, 'phone' => $fields['phone'] ?? '', 'when' => $fields['when'] ?? '']);
+    }
     // Confirmation to the requester.
     send($email, 'Your outing request to ' . $L['org'],
-        "Hi " . $name . ",\n\nYour outing request was sent to " . $L['org'] . " (" . $L['city'] . ", " . $L['state'] . "). The shelter will reply to you directly. Shelters are busy, so if you don't hear back in a few days, call them or use the sign-up link on their listing.\n\nYour request:\n" . $summary . "\n\nThanks for helping shelter animals!\n" . BRAND . " (shelterdayout.com)\nCharity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n", SITE_EMAIL);
-    back($ok ? 'thanks' : 'oops');
+        "Hi " . $name . ",\n\nYour outing request " . ($ok ? 'was sent' : 'is on its way') . " to " . $L['org'] . " (" . $L['city'] . ", " . $L['state'] . "). The shelter will reply to you directly. Shelters are busy, so if you don't hear back in a few days, call them or use the sign-up link on their listing.\n\nYour request:\n" . $summary . "\n\nThanks for helping shelter animals!\n" . BRAND . " (shelterdayout.com)\nCharity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n", SITE_EMAIL);
+    back(($ok || $held) ? 'thanks' : 'oops');
 }
 
 if ($form === 'shelter') {

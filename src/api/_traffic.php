@@ -114,7 +114,7 @@ function sdo_impact_summary(): array {
         $check[$d] = ['requests' => $c['n'], 'different_shelters' => count($c['listings']), 'different_senders' => count($c['senders']), 'different_names' => count($c['names']),
                       'failed' => $c['failed'] ?? 0, 'sender_email_domains' => array_slice($c['domains'], 0, 6, true), 'by_hour' => $c['by_hour']];
     }
-    return ['since_launch' => $tot, 'daily' => $daily, 'top_shelters_by_clicks' => array_slice($shelters, 0, 25, true), 'shelters_clicked' => count($shelters), 'requests_check' => $check];
+    return ['since_launch' => $tot, 'daily' => $daily, 'top_shelters_by_clicks' => array_slice($shelters, 0, 25, true), 'shelters_clicked' => count($shelters), 'requests_check' => $check, 'requests_retry' => ['waiting' => count(@file("$priv/retry_requests.jsonl", FILE_SKIP_EMPTY_LINES) ?: []), 'log_tail' => array_slice(@file("$priv/retry.log", FILE_IGNORE_NEW_LINES) ?: [], -4)]];
 }
 
 // Where real visitors (bots removed) came from, per day: each visitor counted once a day, under the

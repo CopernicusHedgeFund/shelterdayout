@@ -1,0 +1,101 @@
+<?php
+// Outing requests that could not be emailed to the shelter are kept here and sent again automatically
+// (twice an hour, from api/inbox.php) instead of being lost. Private folder only; logs hold counts, never text.
+declare(strict_types=1);
+require_once __DIR__ . '/_email.php';
+
+function retry_dir(): string {
+    $p = dirname(__DIR__, 3) . '/sdo_private';
+    return is_dir($p) ? $p : dirname(__DIR__, 2) . '/sdo_private';
+}
+function retry_log(string $s): void { @file_put_contents(retry_dir() . '/retry.log', gmdate('c') . " $s\n", FILE_APPEND | LOCK_EX); }
+
+/** Keep a request that failed to send. Returns true when it is safely stored. */
+function retry_save(array $item): bool {
+    $item += ['tries' => 0, 'first' => gmdate('c')];
+    return (bool)@file_put_contents(retry_dir() . '/retry_requests.jsonl', json_encode($item, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX);
+}
+
+/** Try one stored request: all addresses together first, then one by one. */
+function retry_send(array $x): bool {
+    $to = array_values(array_filter((array)($x['to'] ?? []), fn($e) => filter_var($e, FILTER_VALIDATE_EMAIL)));
+    if (!$to) return false;
+    if (sdo_mail(implode(', ', $to), (string)$x['subject'], (string)$x['body'], (string)$x['html'], (string)($x['reply'] ?? ''), 'hello@shelterdayout.com')) return true;
+    $any = false;
+    if (count($to) > 1) foreach ($to as $one) { if (sdo_mail($one, (string)$x['subject'], (string)$x['body'], (string)$x['html'], (string)($x['reply'] ?? ''), 'hello@shelterdayout.com')) $any = true; }
+    return $any;
+}
+
+/** One-time: rebuild the requests that failed before this safety net existed (Nov 29 - Dec 3, 2026) from the private log. */
+function retry_backfill(): void {
+    $dir = retry_dir(); $mark = $dir . '/retry_backfill_done';
+    if (is_file($mark)) return;
+    @file_put_contents($mark, gmdate('c'));
+    $listings = json_decode((string)@file_get_contents(__DIR__ . '/listings.json'), true) ?: [];
+    $rows = []; $f = @fopen($dir . '/submissions.csv', 'r'); if (!$f) return;
+    while (($r = fgetcsv($f, null, ",", "\"", "\\")) !== false) { if (count($r) >= 9 && $r[1] === 'request') $rows[] = $r; }
+    fclose($f);
+    $sent = []; foreach ($rows as $r) if ($r[8] === 'sent') $sent[$r[2] . '|' . strtolower(trim($r[5]))] = 1;
+    $done = []; $n = 0;
+    foreach ($rows as $r) {
+        if ($r[8] !== 'FAILED') continue;
+        $key = $r[2] . '|' . strtolower(trim($r[5]));
+        if (isset($sent[$key]) || isset($done[$key])) continue;   // already reached this shelter, or already rebuilt once
+        $done[$key] = 1;
+        $L = $listings[$r[2]] ?? null; if (!$L || !filter_var($r[5], FILTER_VALIDATE_EMAIL)) continue;
+        $to = array_values(array_filter(array_unique(array_merge(!empty($L['email_program']) ? [$L['email_program']] : [], !empty($L['email_main']) ? [$L['email_main']] : [])), fn($e) => filter_var($e, FILTER_VALIDATE_EMAIL)));
+        if (!$to) continue;
+        $name = $r[4]; $email = $r[5]; $page = 'https://shelterdayout.com/listings/' . $r[2] . '/';
+        $summary = "Name: $name\nEmail: $email" . ($r[6] !== '' ? "\nPhone: " . $r[6] : '') . ($r[7] !== '' ? "\nPreferred date(s): " . $r[7] : '');
+        $body = "NEW OUTING REQUEST FROM SHELTERDAYOUT.COM\n==========================================\n\nHello " . $L['org'] . ",\n\n"
+            . $name . " found your program on ShelterDayOut.com (https://shelterdayout.com) and sent this request through your listing on " . substr($r[0], 0, 10) . ". A sending problem on our side delayed it, and we're sorry for the wait.\n" . $page . "\n\n"
+            . "Reply to this email to reach " . $name . " directly. ShelterDayOut doesn't arrange outings; you decide whether to approve this request under your own rules and agreements.\n\n"
+            . "----- Request sent via ShelterDayOut.com -----\n" . $summary . "\n----------------------------------------------\n\n"
+            . "Your listing: " . $page . "\nTo stop receiving requests, reply STOP.\n\n"
+            . "ShelterDayOut.com - https://shelterdayout.com\nA free program of Charity Good (charitygood.org).\nCharity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n";
+        $html = sdo_html_email([
+            'kicker' => 'New outing request from ShelterDayOut.com',
+            'title' => $name . ' wants to take one of your animals out!',
+            'intro' => $name . ' found ' . $L['org'] . "'s program on ShelterDayOut.com and sent this request on " . substr($r[0], 0, 10) . ". A sending problem on our side delayed it, and we're sorry for the wait. Just hit Reply to answer them directly. You decide whether to approve the outing under your own rules.",
+            'rows' => ['Name' => $name, 'Email' => $email, 'Phone' => $r[6], 'Preferred date(s)' => $r[7], 'First sent' => $r[0]],
+            'message' => '',
+            'buttons' => [['Reply to ' . $name, 'mailto:' . $email . '?subject=' . rawurlencode('Your outing request for ' . $L['org']), true], ['View your ShelterDayOut listing', $page]],
+            'note' => 'To stop receiving requests, reply STOP.',
+            'footer_links' => [['ShelterDayOut.com', 'https://shelterdayout.com'], ['Your listing', $page]],
+        ]);
+        if (retry_save(['listing' => $r[2], 'to' => $to, 'subject' => 'New outing request from ShelterDayOut.com: ' . $name, 'body' => $body, 'html' => $html,
+                        'reply' => $name . ' <' . $email . '>', 'name' => $name, 'email' => $email, 'phone' => $r[6], 'when' => $r[7], 'backfill' => 1])) $n++;
+    }
+    retry_log("backfill queued $n");
+}
+
+/** Send what is waiting. A request is tried twice an hour for 3 days, then handed to the inbox as a note. */
+function retry_tick(): array {
+    $dir = retry_dir(); $file = $dir . '/retry_requests.jsonl';
+    $lock = @fopen($dir . '/retry.lock', 'c'); if (!$lock || !flock($lock, LOCK_EX | LOCK_NB)) return ['busy' => true];
+    retry_backfill();
+    $lines = @file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [];
+    if (!$lines) { flock($lock, LOCK_UN); return ['waiting' => 0]; }
+    @file_put_contents($file, '', LOCK_EX);   // anything saved while we work is appended after this and kept
+    $keep = []; $ok = 0; $gave = 0;
+    foreach ($lines as $ln) {
+        $x = json_decode($ln, true); if (!is_array($x)) continue;
+        if ($ok < 10 && retry_send($x)) {
+            $ok++;
+            $f = @fopen($dir . '/submissions.csv', 'a');
+            if ($f) { fputcsv($f, [gmdate('Y-m-d H:i:s') . ' UTC', 'request', (string)($x['listing'] ?? ''), implode(' ', (array)$x['to']), (string)($x['name'] ?? ''), (string)($x['email'] ?? ''), (string)($x['phone'] ?? ''), (string)($x['when'] ?? ''), 'sent', 'retry']); fclose($f); }
+            continue;
+        }
+        $x['tries'] = (int)($x['tries'] ?? 0) + 1;
+        if ($x['tries'] >= 144) {
+            $gave++;
+            @mail('hello@shelterdayout.com', 'Outing request could not be delivered', "An outing request for listing " . ($x['listing'] ?? '') . " could not be emailed to the shelter after 3 days of trying. Shelter address(es): " . implode(', ', (array)$x['to']) . "\nRequester: " . ($x['name'] ?? '') . ' <' . ($x['email'] ?? '') . ">\nPlease check the shelter's address and pass the request on.\n", "From: ShelterDayOut <hello@shelterdayout.com>", '-fhello@shelterdayout.com');
+            continue;
+        }
+        $keep[] = json_encode($x, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+    }
+    if ($keep) @file_put_contents($file, implode("\n", $keep) . "\n", FILE_APPEND | LOCK_EX);
+    retry_log("sent $ok waiting " . count($keep) . " gave_up $gave");
+    flock($lock, LOCK_UN);
+    return ['sent' => $ok, 'waiting' => count($keep), 'gave_up' => $gave];
+}
