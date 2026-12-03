@@ -19,6 +19,21 @@ replies come back to the hello@ inbox.
   new, skip it; a run with fewer than 12 areas, or none, is fine. Never re-send an old pitch.
 - If an outlet replied asking not to be contacted, or its address is in the opt-out list, never pitch it again.
 
+- **Follow-ups are automatic; never write one.** The server sends one short follow-up 7 to 21 days after a pitch, only to
+  outlets that have not written back, and never a second one (forms/_outreach.php).
+
+## Once: the national data story (first run on or after March 1, 2027)
+Skip this section if data/outreach/national_story.json exists. Otherwise, in addition to the normal run:
+1. Count from our own data only (data/sweep/*.json): shelters listed, shelters with an open day-out, field-trip or sleepover
+   program, the 10 states with the most programs, and how many programs are open to the public versus volunteers only.
+   Use exact numbers and say they come from shelters' own websites as collected by ShelterDayOut.
+2. Find up to 12 writers or desks that cover pets, animal welfare or lifestyle at national or large regional outlets, each with
+   a work address published on the outlet's own site (same address rules as step 2 below). Skip anyone pitched before.
+3. Write one pitch each (150 to 200 words): the hook is the numbers ("N shelters in S states now let you take a dog out for
+   the day"), then the who-we-are sentence, both site links, the credit ask and the gentle link ask, and the usual sign-off.
+4. Queue and log them like any other pitch, with "city":"National","state":"US", and write data/outreach/national_story.json
+   with the date and the numbers used, so this never runs twice.
+
 ## Steps
 1. `python3 tools/press_targets.py 12` lists this run's 12 areas (not pitched in the last 180 days), with their open
    day-out programs and upcoming adoption events from our own data.

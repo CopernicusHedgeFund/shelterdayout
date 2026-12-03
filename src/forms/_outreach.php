@@ -115,6 +115,15 @@ function outreach_in_window(): bool {
     return $dow <= 5 && $h >= 7 && $h <= 15;   // weekdays, 7am-3pm Mountain (9am-5pm Eastern)
 }
 
+/** Addresses and domains that have written to us (from the inbox log), so nobody who replied gets a follow-up. */
+function outreach_replied(): array {
+    $out = [];
+    foreach (@file(sdo_private() . '/inbox.log', FILE_IGNORE_NEW_LINES) ?: [] as $ln) {
+        if (preg_match('/ queued \S+ from ([\w.+-]+@([\w.-]+))/', $ln, $m)) { $out[strtolower($m[1])] = 1; $out['@' . strtolower($m[2])] = 1; }
+    }
+    return $out;
+}
+
 function outreach_tick(): array {
     if (!outreach_in_window()) return ['window' => false];
     $lock = @fopen(sdo_private() . '/outreach.lock', 'c'); if (!$lock || !flock($lock, LOCK_EX | LOCK_NB)) return ['busy' => true];
@@ -151,6 +160,29 @@ function outreach_tick(): array {
             $st['press'][$id] = $day; $st['days'][$day]['p']++; $sent++; outreach_log("press $id -> $to");
         } else { outreach_log("FAILED press $id"); }
     }
+    // one short follow-up, 7 to 21 days after a pitch, only to outlets that have not written back (Ward, Dec 3, 2026)
+    $st += ['press_fu' => []]; $replied = outreach_replied();
+    foreach (outreach_load('_press_queue.php') as $p) {
+        if ($sent >= OUTREACH_PER_TICK + 2 || $st['days'][$day]['p'] >= OUTREACH_PRESS_PER_DAY) break;
+        $id = (string)($p['id'] ?? ''); $to = strtolower(trim($p['to'] ?? ''));
+        $when = $st['press'][$id] ?? '';
+        if ($id === '' || $when === '' || isset($st['press_fu'][$id]) || !filter_var($to, FILTER_VALIDATE_EMAIL) || isset($opt[$to])) continue;
+        $age = (int)floor((strtotime($day) - strtotime($when)) / 86400);
+        if ($age < 7 || $age > 21) continue;
+        $dom = substr(strrchr($to, '@'), 1);
+        if (isset($replied[$to]) || (!in_array($dom, ['gmail.com', 'yahoo.com', 'outlook.com', 'hotmail.com', 'aol.com', 'icloud.com'], true) && isset($replied['@' . $dom]))) { $st['press_fu'][$id] = 'replied'; continue; }
+        $city = (string)($p['city'] ?? ''); $state = (string)($p['state'] ?? '');
+        $page = 'https://shelterdayout.com/cities/' . trim(preg_replace('/[^a-z0-9]+/', '-', strtolower(str_replace('&', ' and ', $city . ' ' . $state))), '-') . '/';
+        $body = "Hello again,\n\nA quick follow-up on the story idea I sent last week about " . ($city !== '' ? $city . ' ' : 'local ') . "shelters that let people take a dog out for the day. "
+              . "In case it's useful, every local program and how to sign up is listed at " . $page . ", and upcoming adoption events are at https://shelteradoption.com/events/.\n\n"
+              . "Happy to share local numbers or the shelters' contacts if you'd like to look into it. If it's not a fit, there's no need to reply, and I won't follow up again.\n\n"
+              . "Philip \"Ward\" McKinley III\nFounder, Charity Good (charitygood.org)\nhello@shelterdayout.com";
+        $text = $body . outreach_footer_text($to);
+        $html = '<div style="font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.55;color:#2b2d42;max-width:640px">' . nl2br(sdo_linkify($body)) . outreach_footer_html($to) . '</div>';
+        if (outreach_mail($to, 'Re: ' . (string)$p['subject'], $text, $html)) {
+            $st['press_fu'][$id] = $day; $st['days'][$day]['p']++; $sent++; outreach_log("press follow-up $id -> $to");
+        } else { outreach_log("FAILED press follow-up $id"); }
+    }
     foreach ($st['days'] as $k => $v) if ($k < gmdate('Y-m-d', time() - 400 * 86400)) unset($st['days'][$k]);
     outreach_save($st); flock($lock, LOCK_UN);
     return ['sent' => $sent];
@@ -161,5 +193,6 @@ function outreach_summary(): array {
     $st = outreach_state(); $linking = 0;
     try { $h = outreach_linking_hosts(); define_once(); foreach (outreach_load('_outreach_list.php') as $s) if (($s['host'] ?? '') !== '' && isset($h[$s['host']])) $linking++; } catch (Throwable $e) {}
     return ['shelters_emailed' => count($st['shelters'] ?? []), 'shelter_sites_linking_to_us' => $linking, 'press_pitches_sent' => count($st['press'] ?? []),
+            'press_followups_sent' => count(array_filter($st['press_fu'] ?? [], fn($v) => $v !== 'replied')), 'press_outlets_replied' => count(array_filter($st['press_fu'] ?? [], fn($v) => $v === 'replied')),
             'by_day' => array_map(fn($v) => ['shelters' => $v['s'] ?? 0, 'press' => $v['p'] ?? 0], $st['days'] ?? [])];
 }
