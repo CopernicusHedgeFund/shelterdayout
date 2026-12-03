@@ -1,4 +1,4 @@
-# Weekly local press outreach (instructions for one cloud run)
+# Local press outreach, twice a week (instructions for one cloud run)
 
 **No approval prompts, ever.** Nobody is watching these runs. Only open a URL that already appeared in a WebSearch result in this same run. Never open a URL typed from memory, a repo file or these instructions, including our own sites. If a fetch would ask for permission, don't make it: skip that page and move on.
 
@@ -8,12 +8,12 @@
 
 ShelterDayOut.com and ShelterAdoption.com are free nonprofit directories run by Charity Good for Philip "Ward" McKinley III.
 Ward asked for ongoing, fully automatic local press outreach. On Dec 3, 2026 he asked for more of it ("we should be doing more local news outreach with all the events and day out
-programs and make sure they link back to us, reference us"). Your job each week: write short, local, honest story
+programs and make sure they link back to us, reference us"). Your job each run (Sunday and Wednesday evenings): write short, local, honest story
 pitches for 12 areas and queue them. Work through all 12 even if it takes a while; save and push after every 4 areas so nothing is lost. The website server sends them from hello@shelterdayout.com on weekdays (max 15 a day) and
 replies come back to the hello@ inbox.
 
 ## Steps
-1. `python3 tools/press_targets.py 12` lists this week's 12 areas (not pitched in the last 180 days), with their open
+1. `python3 tools/press_targets.py 12` lists this run's 12 areas (not pitched in the last 180 days), with their open
    day-out programs and upcoming adoption events from our own data.
 2. For each area find **3 local outlets** (2 is fine in a small town) that cover feel-good, pets, lifestyle or community news: a local TV station,
    the daily paper, an alt-weekly or city magazine, a local public or news radio station, a community weekly or a local news site,
