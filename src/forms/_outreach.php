@@ -12,7 +12,7 @@ require_once __DIR__ . '/_email.php';
 
 const OUTREACH_PER_TICK = 5;
 const OUTREACH_SHELTERS_PER_DAY = 40;
-const OUTREACH_PRESS_PER_DAY = 8;
+const OUTREACH_PRESS_PER_DAY = 15;
 const OUTREACH_REPEAT_DAYS = 365;   // a shelter that hasn't added the badge gets one friendly re-invite a year
 const OUTREACH_SIGNOFF = "Philip \"Ward\" McKinley III\nFounder, Charity Good";
 

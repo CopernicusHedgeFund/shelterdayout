@@ -1,4 +1,4 @@
-# Weekly local press outreach (instructions for one cloud run)
+# Local press outreach, twice a week (instructions for one cloud run)
 
 **No approval prompts, ever.** Nobody is watching these runs. Only open a URL that already appeared in a WebSearch result in this same run. Never open a URL typed from memory, a repo file or these instructions, including our own sites. If a fetch would ask for permission, don't make it: skip that page and move on.
 
@@ -7,15 +7,17 @@
 **If `git clone` says the folder already exists:** `cd shelterdayout && git fetch origin && git checkout -B main origin/main && git reset --hard origin/main`.
 
 ShelterDayOut.com and ShelterAdoption.com are free nonprofit directories run by Charity Good for Philip "Ward" McKinley III.
-Ward asked for ongoing, fully automatic local press outreach. Your job each week: write a few short, local, honest story
-pitches and queue them. The website server sends them from hello@shelterdayout.com on weekdays (max 8 a day) and
+Ward asked for ongoing, fully automatic local press outreach. On Dec 3, 2026 he asked for more of it ("we should be doing more local news outreach with all the events and day out
+programs and make sure they link back to us, reference us"). Your job each run (Sunday and Wednesday): write short, local, honest story
+pitches for 8 areas and queue them. The website server sends them from hello@shelterdayout.com on weekdays (max 15 a day) and
 replies come back to the hello@ inbox.
 
 ## Steps
-1. `python3 tools/press_targets.py 3` lists this week's 3 areas (not pitched in the last 180 days), with their open
+1. `python3 tools/press_targets.py 8` lists this run's 8 areas (not pitched in the last 180 days), with their open
    day-out programs and upcoming adoption events from our own data.
-2. For each area find **2 to 3 local outlets** that cover feel-good, pets, lifestyle or community news: a local TV station,
-   the daily paper, an alt-weekly or city magazine. WebSearch e.g. "<city> news tips email", "<station> newsroom contact",
+2. For each area find **3 local outlets** (2 is fine in a small town) that cover feel-good, pets, lifestyle or community news: a local TV station,
+   the daily paper, an alt-weekly or city magazine, a local public or news radio station, a community weekly or a local news site,
+   and the outlet's community calendar or events desk when the area has an upcoming adoption event. WebSearch e.g. "<city> news tips email", "<station> newsroom contact",
    "<paper> submit a story idea". Use only an address published **on the outlet's own website** (newsroom, tips,
    features desk, assignment desk, community desk, or a pets/lifestyle reporter's work email listed there). Never guess an
    address, never use a personal email, skip outlets that only have a web form, and skip national outlets.
@@ -31,8 +33,13 @@ replies come back to the hello@ inbox.
      run by Charity Good (charitygood.org), a not-for-profit charity. They are free for everyone, shelters and visitors alike; the
      goal is simply to get more shelter animals out of the kennel and adopted." This must be in every pitch.
    - Why now (holidays, summer, a new program, an upcoming event) only if true.
+   - **Event-led pitches:** when the area has an adoption event in the next 21 days, send at least one of its outlets a pitch
+     that leads with the event (what, who runs it, the date, taken from step 1 only) with the subject
+     "Story idea: <event> on <date> in <city>", and mention the day-out programs second. Vary the hook between outlets in
+     the same area so no two get the same email.
    - Links (always both): the area's ShelterDayOut city page (the "page" from step 1), which lists every local day-out
      program, and https://shelteradoption.com/events/ for upcoming adoption events.
+   - A credit ask, in one sentence: "If you use any of this, please credit ShelterDayOut.com (or ShelterAdoption.com for the events) as the source."
    - A gentle link ask, in one sentence: "If you do a story, readers can find every local program and how to sign up at
      <city page>, so a link there would help people act on it." (Never make the link a condition or offer anything for it.)
    - Offer: "Happy to share more local data or point you to the shelters' contacts."
