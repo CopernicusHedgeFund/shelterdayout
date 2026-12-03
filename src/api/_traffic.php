@@ -91,7 +91,30 @@ function sdo_impact_summary(): array {
     ksort($days); arsort($shelters);
     $tot = []; $daily = [];
     foreach ($days as $d => $x) { foreach ($x as $k => $v) $tot[$k] = ($tot[$k] ?? 0) + $v; $daily[] = ['date' => $d] + $x; }
-    return ['since_launch' => $tot, 'daily' => $daily, 'top_shelters_by_clicks' => array_slice($shelters, 0, 25, true), 'shelters_clicked' => count($shelters)];
+    // Sanity check on outing requests (counts only, nothing that identifies a person): a wave of form spam would show
+    // as many requests from few senders, or many to one shelter, or all in one hour.
+    $chk = [];
+    $f = @fopen("$priv/submissions.csv", 'r');
+    if ($f) {
+        while (($r = fgetcsv($f, null, ",", "\"", "\\")) !== false) {
+            if (count($r) < 6 || !in_array($r[1], ['request', 'request-queued'], true)) continue;
+            try { $dt = (new DateTime(str_replace(' UTC', '', $r[0]), new DateTimeZone('UTC')))->setTimezone($tz); } catch (Throwable $e) { continue; }
+            $d = $dt->format('Y-m-d'); $c = &$chk[$d];
+            $c['n'] = ($c['n'] ?? 0) + 1; $c['listings'][$r[2]] = 1; $c['senders'][strtolower(trim($r[5]))] = 1; $c['names'][strtolower(trim($r[4]))] = 1;
+            $dom = strtolower(substr(strrchr($r[5], '@') ?: '@none', 1)); $c['domains'][$dom] = ($c['domains'][$dom] ?? 0) + 1;
+            $h = $dt->format('H'); $c['by_hour'][$h] = ($c['by_hour'][$h] ?? 0) + 1;
+            if (in_array('FAILED', $r, true)) $c['failed'] = ($c['failed'] ?? 0) + 1;
+            unset($c);
+        }
+        fclose($f);
+    }
+    ksort($chk); $check = [];
+    foreach (array_slice($chk, -4, null, true) as $d => $c) {
+        arsort($c['domains']); ksort($c['by_hour']);
+        $check[$d] = ['requests' => $c['n'], 'different_shelters' => count($c['listings']), 'different_senders' => count($c['senders']), 'different_names' => count($c['names']),
+                      'failed' => $c['failed'] ?? 0, 'sender_email_domains' => array_slice($c['domains'], 0, 6, true), 'by_hour' => $c['by_hour']];
+    }
+    return ['since_launch' => $tot, 'daily' => $daily, 'top_shelters_by_clicks' => array_slice($shelters, 0, 25, true), 'shelters_clicked' => count($shelters), 'requests_check' => $check];
 }
 
 // Where real visitors (bots removed) came from, per day: each visitor counted once a day, under the
