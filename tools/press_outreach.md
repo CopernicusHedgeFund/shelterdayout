@@ -12,6 +12,13 @@ programs and make sure they link back to us, reference us"). Your job each run (
 pitches for 12 areas and queue them. Work through all 12 even if it takes a while; save and push after every 4 areas so nothing is lost. The website server sends them from hello@shelterdayout.com on weekdays (max 15 a day) and
 replies come back to the hello@ inbox.
 
+## Keep it from being too much (Ward, Dec 3, 2026: "i dont want it to be too much")
+- No outlet gets more than one pitch in 180 days, and no area is pitched more than once in 180 days.
+- An area that was pitched before (any date in data/outreach/press_log.json) is pitched again only when there is something new
+  to say: an adoption event in the next 21 days, or a day-out program that was not in our data at the last pitch. With nothing
+  new, skip it; a run with fewer than 12 areas, or none, is fine. Never re-send an old pitch.
+- If an outlet replied asking not to be contacted, or its address is in the opt-out list, never pitch it again.
+
 ## Steps
 1. `python3 tools/press_targets.py 12` lists this run's 12 areas (not pitched in the last 180 days), with their open
    day-out programs and upcoming adoption events from our own data.
