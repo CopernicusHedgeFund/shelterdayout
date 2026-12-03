@@ -46,7 +46,9 @@ if (!$fixed && $sched) {
 }
 $items = [];
 if ($item) {
-    $photos = $s['photos'] ?? [];
+    // Photos posted before the feed kept a memory of what it had used (Nov 29-30, 2026). Never post them again.
+    $retired = ['dog-27176310.jpg'];
+    $photos = array_values(array_diff($s['photos'] ?? [], $retired));
     $kind = $item['kind'] ?? 'any';
     $pick = array_values(array_filter($photos, fn($f) => $kind === 'any' || strncmp($f, $kind . '-', strlen($kind) + 1) === 0));
     if (!$pick) $pick = $photos;
