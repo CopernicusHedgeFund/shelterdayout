@@ -15,5 +15,22 @@
   "state": "down",
   "emailed": false,
   "note": "Window is entirely before the Nov 30 demotion, so its numbers would read as 'recovered' by the rule; that is not a recovery. Recorded as down: the only post-drop day (Dec 1, incomplete) shows 1200 impressions at position 59.59. First window with post-drop days arrives Dec 3."
+ },
+ {
+  "date": "2026-12-02",
+  "window": "2026-11-28..2026-11-30",
+  "adopt": {
+   "impr_3d": 17583.67,
+   "pos_3d": 23.73,
+   "clicks_3d": 244
+  },
+  "dayout": {
+   "impr_3d": 2942.0,
+   "pos_3d": 20.24,
+   "clicks_3d": 92
+  },
+  "state": "down",
+  "emailed": false,
+  "note": "Window is still entirely before the demotion took effect (Nov 30 at about 8:30pm Pacific), so its numbers would read as 'recovered' by the rule; that is not a recovery. Recorded as down: the post-drop days (incomplete) show Dec 1 1965 impressions at position 59.93 and Dec 2 680 at 60.34, 0 clicks both days. ShelterDayOut not dropping (Nov 29 2667, Nov 30 4630, Dec 1 5354 so far). First window with a post-drop day arrives Dec 3."
  }
 ]
