@@ -1,7 +1,19 @@
 **First step, before anything else: load the web tools.** Call ToolSearch with query "select:WebFetch,WebSearch", then use
 WebSearch and WebFetch for every web page. Do not use curl or the shell for websites.
 
-**No approval prompts, ever.** Nobody is watching. Only open a URL that already appeared in a WebSearch result in this same
+**NO APPROVAL PROMPTS, EVER (Ward, Dec 4 2026: "no approvals !!").** A fetch that asks for permission stops the whole run until
+a person answers, and nobody is watching. So:
+- Read pages with **WebFetch in this session only. Do NOT use the "web-fetch" page-reader agent or any other agent while WebFetch
+  works**: a page an agent opens is the one that asks for approval. (Use the agent only if the WebFetch tool does not exist at all.)
+- Open a URL only if that exact URL was printed in a WebSearch result or a WebFetch result earlier in this same run. Never build a
+  URL yourself (no adding /fees, /adopt, /about to a domain) and never take one from memory or a repo file.
+- To reach a group's inner pages: when you WebFetch its home page, ask in the prompt for "the full URLs of the adopt, adoptable
+  animals, application, fees, foster, volunteer, donate and events pages". Open only the URLs that answer lists. If the answer
+  lists none, WebSearch "<group name> adoption fees" and use result URLs on the group's own domain. Still nothing: fill the record
+  from what you have and move on.
+- If you are not sure a fetch is allowed, do not make it.
+
+Nobody is watching. Only open a URL that already appeared in a WebSearch result in this same
 run (never one typed from memory, a repo file or these instructions). If a fetch would ask for permission, skip that page.
 
 **If `git clone` says the folder already exists:** `cd shelterdayout && git fetch origin && git checkout -B main origin/main
