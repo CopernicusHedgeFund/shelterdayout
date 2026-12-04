@@ -195,5 +195,25 @@
    2,
    3
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "state": "KY, MN, ME",
+  "step": "3a fast path (lane 3): KY pre-read parts 4-5 (KY pre-read done), MN pre-read parts 1-8 (MN pre-read done), ME part 1; thin sites saved name-only/thin, horses/farm/sanctuary/parked marked not_rescue/gone",
+  "groups_checked": 99,
+  "records_saved": 57,
+  "with_page": null,
+  "name_only": null,
+  "existing": 0,
+  "skipped": 42,
+  "todo_left": 2195,
+  "todo_by_state": {
+   "FL": 1356,
+   "KY": 289,
+   "MN": 212,
+   "ME": 111,
+   "MT": 101,
+   "ND": 126
+  }
  }
 ]
