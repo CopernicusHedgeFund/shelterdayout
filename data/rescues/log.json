@@ -193,5 +193,17 @@
   "existing": 0,
   "skipped": 0,
   "todo_left": 0
+ },
+ {
+  "date": "2026-12-04",
+  "state": "CA",
+  "step": "3b IRS state (lane 1; no public-list state had work left): built CA_registry.json (3460 IRS entries: 2804 todo, 627 not_rescue by name, 29 existing), then fast path pre-read parts 1-6. HOLD file present so no build/read-through. Reader and WebFetch not needed.",
+  "groups_checked": 60,
+  "records_saved": 36,
+  "with_page": 23,
+  "name_only": 13,
+  "existing": 29,
+  "skipped": 24,
+  "todo_left": 2750
  }
 ]
