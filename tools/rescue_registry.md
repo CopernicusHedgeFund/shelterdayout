@@ -176,6 +176,32 @@ its own: save the name-only record and move on.
  "address": "public location only, see Privacy", "mailing": "PO Box ..., City, ST ZIP", "zip": "5 digits",
  "facebook_url": "the group's own Facebook page, as a link only", "checked_on": "YYYY-MM-DD"}
 ```
+**Capture everything the site gives, this pass (Ward, Dec 4 2026: "get as much data as you can this run for the best foundation").**
+Besides the fields above, save every one of these the pages answer. They cost nothing extra to write now and a second pass later
+is expensive. Leave out what the site does not say; never guess.
+```
+ "ein": "from the IRS entry", "irs_since": "YYYY-MM from the IRS entry's ruling field", "zip": "from the site, else the IRS entry",
+ "hours": "posted hours of a public adoption center or regular adoption event, as written",
+ "adopt_area_rule": "e.g. adopts within 2 hours of Austin / Texas residents only / out-of-state adopters welcome",
+ "requirements": ["each stated adopter requirement: minimum age 21, fenced yard for large dogs, landlord approval, home visit,
+                  vet reference, all household members meet the dog, current pets vaccinated, no declawing, indoor-only cats ..."],
+ "home_visit": true | false, "trial_adoption": "foster-to-adopt or trial period terms if offered",
+ "return_policy": "what the site says about returning an animal",
+ "included": ["what the fee covers: spay/neuter, vaccines, rabies, microchip, heartworm test, deworming, flea treatment ..."],
+ "app_fee": "application fee if any", "hold_deposit": "deposit terms if any",
+ "fee_table": [{"who": "Puppies under 6 months", "fee": "$450"}, {"who": "Adult dogs", "fee": "$300"}],
+ "sources": "where its animals come from: named shelters, owner surrenders, strays, out-of-state transport from ...",
+ "transport": "whether it transports animals in from elsewhere or to adopters, and how",
+ "breeds": ["breeds or types it names"], "ages": "puppies / adults / seniors, as stated", "special": "medical, hospice, FIV+, bonded pairs ...",
+ "placed": "number adopted or rescued if stated, with the period, e.g. 4,200 since 2011", "active_fosters": "number of foster homes if stated",
+ "foster_terms": "what it provides to fosters (food, supplies, vet care) and commitment asked",
+ "volunteer_roles": ["transport", "events", "home checks", ...], "wishlist_url": "", "newsletter_url": "",
+ "instagram_url": "", "facebook_url": "", "tiktok_url": "", "youtube_url": "",   (links only, found on the group's own site)
+ "partner_locations": [{"name": "PetSmart Round Rock", "city": "Round Rock", "when": "Saturdays 11-3"}],
+ "surrender": "whether and how it takes owner surrenders", "services": ["low-cost spay/neuter", "pet food pantry", "TNR", "training help"],
+ "languages": ["Spanish"] if the site offers another language, "paused": "note if adoptions or intake are paused, with the date seen",
+ "addr_pass": "today's date"
+```
 Leave a field out when the site does not say. Never guess, never fill a field from another group's site.
 
 ### Writing rules (this is what keeps the pages full and honest)
