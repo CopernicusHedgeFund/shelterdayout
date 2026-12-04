@@ -166,7 +166,8 @@ its own: save the name-only record and move on.
  "about": "60 to 110 words, see below", "process": ["step", "step", "step", "step"],
  "events": [{"date": "YYYY-MM-DD", "title": "", "place": "", "url": ""}],
  "email_main": "the group's public contact email", "phone": "only an organisation phone the site publishes",
- "checked_on": "YYYY-MM-DD"}
+ "address": "public location only, see Privacy", "mailing": "PO Box ..., City, ST ZIP", "zip": "5 digits",
+ "facebook_url": "the group's own Facebook page, as a link only", "checked_on": "YYYY-MM-DD"}
 ```
 Leave a field out when the site does not say. Never guess, never fill a field from another group's site.
 
@@ -178,8 +179,18 @@ Leave a field out when the site does not say. Never guess, never fill a field fr
   search for where they fit naturally (for example "dog rescue in <city>", "adopt a rescue cat"), once each, never stuffed.
 - `process`: the group's own adoption steps, 3 to 6 short steps in order, in our words.
 - `fees`, `serves`, `focus`, `meet`: specifics from the site. These details are what make the page useful.
-- **Privacy:** rescues are run from people's homes. Never save a person's name, a home street address, or a personal
-  mobile number. City only. Use an email or phone only if the site shows it as the organisation's public contact.
+- **Privacy:** rescues are run from people's homes. Never save a person's name or a personal mobile number.
+  Use an email or phone only if the site shows it as the organisation's public contact; when it does, always save it
+  (Ward, Dec 4 2026: "i think we should have addresses and phone numbers").
+- **Addresses (Ward, Dec 4 2026).** Save `address` (street, city, state, ZIP) ONLY when the group's own site gives it as a place
+  the public can come to: an adoption center, shelter, kennel, store-front or a regular adoption location with posted hours.
+  Save `mailing` when the site gives a PO Box. For a foster-based group with no public facility, a street address on its site
+  is almost always someone's home: do NOT save it; save the PO Box if there is one, otherwise city and `zip` only.
+  Never take an address from the IRS file, a state list or anywhere other than the group's own site.
+- **Facebook (Ward, Dec 4 2026: "facebook is ok").** A group's own Facebook page may be saved as `facebook_url` and linked. It is
+  a link only: Facebook does not allow automated reading, so never open, fetch or copy facts from a Facebook page. Take the
+  address from the IRS entry's `fb` field, from a link on the group's own site, or from a WebSearch result that is clearly this
+  group's page (same name and town). For a group with no website of its own, save the name-only record with `facebook_url`.
 - A record gets its own page only if `python3 rescues.py check <ST>` counts it as "with a page" (own website, a city,
   45+ words of about text, 2+ adoption steps, 4+ of the detail fields, a way to contact or apply). Do not pad a thin record
   to pass: if the site does not give enough, leave it name-only. Thin pages hurt the whole site.

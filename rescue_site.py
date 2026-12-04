@@ -203,7 +203,10 @@ def build_rescues():
             if r.get("nonprofit"): facts.append(("Nonprofit status", esc(r["nonprofit"])))
         if r.get("founded"): facts.append(("Founded", esc(r["founded"])))
         if r.get("fees"): facts.append(("Adoption fees", esc(r["fees"])))
+        if r.get("address"): facts.append(("Address", esc(r["address"])))
+        if r.get("mailing"): facts.append(("Mailing address", esc(r["mailing"])))
         facts.append(("Website", ext(r["url"], host(r["url"]))))
+        if r.get("facebook_url"): facts.append(("Facebook", ext(r["facebook_url"], "Facebook page")))
         if r.get("tel"): facts.append(("Phone", f'<a href="tel:{r["tel"]}">{esc(r["phone"])}</a>'))
         if r.get("email_main"): facts.append(("Email", f'<a href="mailto:{esc(r["email_main"])}">{esc(r["email_main"])}</a>'))
         facts.append(("Last checked", esc(r.get("checked_on", ""))))
@@ -255,6 +258,9 @@ def build_rescues():
         desc = f"Adopt a rescue {aw} from {r['org']} in {r['city']}, {sname}{focus}: how to apply, adoption fees, where to see adoptable {aw}s, and its {'charity registration' if irs(st) else 'state ' + lw}."
         j = {"@context": "https://schema.org", "@type": "AnimalShelter", "name": r["org"], "url": r["url"],
              "address": {"@type": "PostalAddress", "addressLocality": r["city"], "addressRegion": st, "addressCountry": "US"}}
+        if r.get("zip"): j["address"]["postalCode"] = str(r["zip"])
+        if r.get("address"): j["address"]["streetAddress"] = r["address"].split(",")[0]
+        if r.get("tel"): j["telephone"] = r["tel"]
         if r.get("serves"): j["areaServed"] = r["serves"]
         if r.get("founded"): j["foundingDate"] = str(r["founded"])
         write(path, page(f"{r['org']} ({r['city']}, {st}): Adopt a Rescue {aw.capitalize()} | {BRAND}", desc[:300], body, path,
@@ -292,7 +298,7 @@ def build_states():
         if rest:
             rest_html = (f"<h2>Also registered in {sname}</h2><p>These groups " + ("are IRS-registered animal charities too. We name them from the IRS record; " if irs(st) else f"hold a state {lw} too. We name them from the state's record; ")
                          + "we could not confirm enough detail from a website of their own to give them a full page.</p><ul class=\"cols\">"
-                         + "".join(f"<li>{esc(r['org'])}{(', ' + esc(r['city'])) if r.get('city') else ''}{(' &middot; no. ' + esc(r['license_no'])) if r.get('license_no') else ''}</li>" for r in rest) + "</ul>")
+                         + "".join(f"<li>{esc(r['org'])}{(', ' + esc(r['city'])) if r.get('city') else ''}{(' &middot; no. ' + esc(r['license_no'])) if r.get('license_no') else ''}{(' &middot; ' + ext(r['facebook_url'], 'Facebook page')) if r.get('facebook_url') else ''}</li>" for r in rest) + "</ul>")
         faqs = [((f"Are rescue groups licensed in {sname}?", esc(reg["law"])) if irs(st) else (f"Do rescue groups in {sname} need a {lw}?", esc(reg["law"]))),
                 ((f"How do I check that a {sname} rescue is a real charity?", f"Search its name or EIN on the {ext(reg['registry_url'], 'IRS Tax Exempt Organization Search')}. Every rescue with a page here was on the IRS list when we last checked, and its page shows the EIN.") if irs(st) else
                  (f"How do I check that a {sname} rescue is {lw}d?", f"Look it up on the {ext(reg['registry_url'], reg['agency'] + ' list')}. Every rescue with a page here was on that list when we last checked.")),
