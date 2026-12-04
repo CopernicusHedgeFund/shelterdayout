@@ -1,5 +1,6 @@
-**First step, before anything else: load the web tools.** Call ToolSearch with query "select:WebFetch,WebSearch", then use
-WebSearch and WebFetch for every web page. Do not use curl or the shell for websites.
+**First step, before anything else: load the web tools.** Call ToolSearch with query "select:WebFetch,WebSearch". Use
+**WebSearch** to find websites. Rescue groups' pages are read with the page reader below, NOT with WebFetch. Do not use curl or
+the shell for websites.
 
 **NO APPROVAL PROMPTS, EVER (Ward, Dec 4 2026: "no approvals !!", then "im still getting alot of approvals ... no more!").**
 A WebFetch that asks for permission stops the whole run until a person answers, and nobody is watching. So for rescue groups'
