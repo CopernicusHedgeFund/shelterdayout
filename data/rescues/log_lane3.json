@@ -236,5 +236,27 @@
    "ND": 36
   },
   "reader": "ok"
+ },
+ {
+  "date": "2026-12-04",
+  "state": "FL",
+  "step": "3a-2 + 3b (lane 3)",
+  "groups_checked": 57,
+  "records_saved": 22,
+  "with_page": 1,
+  "name_only": 20,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": 2024,
+  "todo_by_state": {
+   "FL": 1320,
+   "KY": 289,
+   "MN": 211,
+   "ME": 86,
+   "MT": 82,
+   "ND": 36
+  },
+  "reader": "ok",
+  "note": "FL address pass 32 records (7 sites did not load, left without addr_pass); search method 25 groups, results mostly directories so name-only; Husky Life Rescue saved in full (page-ready), Saving Paws partial; buddysanimalrescue.org is Mason County, discarded"
  }
 ]
