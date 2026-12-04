@@ -154,5 +154,46 @@
    23,
    24
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "state": "FL",
+  "step": "3a fast path (lane 3): FL pre-read parts 25-34 finished (FL pre-read done)",
+  "groups_checked": 87,
+  "records_saved": 58,
+  "with_page": null,
+  "name_only": null,
+  "existing": 0,
+  "skipped": 29,
+  "todo_left": 1356,
+  "parts": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "state": "KY",
+  "step": "3a: wrote KY, MN, ME, MT, ND registries; KY pre-read parts 1-3",
+  "groups_checked": 28,
+  "records_saved": 22,
+  "with_page": null,
+  "name_only": null,
+  "existing": 0,
+  "skipped": 6,
+  "todo_left": 301,
+  "parts": [
+   1,
+   2,
+   3
+  ]
  }
 ]
