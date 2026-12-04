@@ -92,5 +92,19 @@
   "todo_left": 1987,
   "note": "Lane 4: MI pre-read parts 4-13 done (MI pre-read finished except groups whose pages did not load), MO pre-read parts 1-2. not_rescue after reading sites: horses, sanctuaries, TNR-only, land trust, lost-pet pages, DV pet-foster, directories. Spam/parked/empty sites saved name-only. HOLD present so no read-through; no build.",
   "_run": "s3"
+ },
+ {
+  "date": "2026-12-04",
+  "state": "MO",
+  "step": "3a",
+  "groups_checked": 70,
+  "records_saved": 48,
+  "with_page": 31,
+  "name_only": 10,
+  "existing": 0,
+  "skipped": 22,
+  "todo_left": 315,
+  "note": "Lane 4: MO pre-read parts 3-9 done (part 2 earlier). not_rescue after reading sites: horses, TNR-only, vet-fund and pet-food charities, shelter-support groups, rabbits, overseas, sanctuaries. Spam/empty sites saved name-only. HOLD present so no read-through; no build. Run ended on context limits.",
+  "_run": "s4"
  }
 ]
