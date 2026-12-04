@@ -608,7 +608,7 @@
   "name": "ANNA FOUNDATION INC",
   "city": "Erie",
   "ein": "201512416",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "COMPANION ANIMAL COALITION",
@@ -620,7 +620,8 @@
   "name": "CRATE ESCAPE CRISIS COMFORT",
   "city": "Erie",
   "ein": "331493936",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "pet crisis support"
  },
  {
   "name": "ERIE ANIMAL NETWORK",
@@ -716,13 +717,13 @@
   "name": "OPERATION SCARLET INC",
   "city": "Lancaster",
   "ein": "232707881",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ORGANIZATION FOR RESPONSIBLE CARE OF ANIMALS",
   "city": "Lancaster",
   "ein": "232250613",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "PET PANTRY OF LANCASTER COUNTY INC",
@@ -747,7 +748,7 @@
   "name": "ANIMAL HOUSE PROJECT",
   "city": "Pottstown",
   "ein": "233098089",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BORN TO RUN FARM SANCTUARY",
@@ -765,7 +766,7 @@
   "name": "DIANES PET RESCUE",
   "city": "Pottstown",
   "ein": "332052296",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "MALARNEY MUTT RESCUE",
@@ -813,7 +814,7 @@
   "name": "ANIMEALS OF PA",
   "city": "Mechanicsburg",
   "ein": "205203074",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BENNYS PET FOUNDATION",
@@ -995,7 +996,7 @@
   "name": "LEHIGH COUNTY HUMANE SOCIETY",
   "city": "Allentown",
   "ein": "231365372",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "LINDA ANNS GREYHOUND ADOPTION INC",
@@ -1075,7 +1076,8 @@
   "name": "STEELTON COMMUNITY CATS",
   "city": "Harrisburg",
   "ein": "272526663",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "TNVR only"
  },
  {
   "name": "ALMOST HOME ANIMAL SANCTUARY",
@@ -1087,7 +1089,7 @@
   "name": "BERKS COMMUNITY CATS",
   "city": "Reading",
   "ein": "874075018",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BUDDY RESCUE FOUNDATION",
@@ -1105,19 +1107,20 @@
   "name": "HUMANE PENNSYLVANIA",
   "city": "Reading",
   "ein": "231384936",
-  "status": "todo"
+  "status": "existing",
+  "note": "Humane Pennsylvania - Reading (Freedom Center for Animal Life-Saving)"
  },
  {
   "name": "PAWS FOR LIFE FOUNDATION INC",
   "city": "Reading",
   "ein": "208709110",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "PAWSITIVE HEARTS PET THERAPY AND RESCUE INC",
   "city": "Reading",
   "ein": "843978724",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "READING POLICE RETIRED K9 FUND",
@@ -1149,7 +1152,7 @@
   "name": "CAT HAVEN AND RESCUE MISSION",
   "city": "West Chester",
   "ein": "263991906",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "CHESTER COUNTY BEEKEEPERS ASSOCIATION",
@@ -1188,7 +1191,8 @@
   "name": "EVO AND ELI S LOVE BOX INC",
   "city": "Chambersburg",
   "ein": "453849856",
-  "status": "todo"
+  "status": "done",
+  "note": "sanctuary, adoption by email only"
  },
  {
   "name": "JUSTICE RESCUE",
@@ -1213,7 +1217,7 @@
   "name": "SOCIAL ISLAND ANIMAL CHARITIES INC",
   "city": "Chambersburg",
   "ein": "372071474",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "TABBY TRAPPERS",
@@ -1405,7 +1409,7 @@
   "name": "COZY KITTY RESCUE & ADOPTION",
   "city": "Stroudsburg",
   "ein": "414929525",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "DOWN AND OUT DELTA PAWS RESCUE INC",
@@ -1430,7 +1434,7 @@
   "name": "PETALS & PAWS RESCUE & SANCTUARY",
   "city": "Stroudsburg",
   "ein": "414274695",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "POCONO ANIMAL WELFARE SOCIETY INC",
@@ -1515,7 +1519,8 @@
   "name": "ADAMS COUNTY SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
   "city": "Gettysburg",
   "ein": "232044352",
-  "status": "todo"
+  "status": "existing",
+  "note": "Adams County SPCA"
  },
  {
   "name": "CHESAPEAKE AREA ALASKAN MALAMUTE PROTECTION",
@@ -1564,7 +1569,7 @@
   "name": "HEARTS PROMISE SHELTIE RESCUE",
   "city": "New Castle",
   "ein": "810690458",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "LAWRENCE COUNTY ANIMAL RELIEF FUND",
@@ -1584,7 +1589,7 @@
   "name": "PENNSYLVANIA GREAT DANE RESCUE",
   "city": "New Castle",
   "ein": "261885340",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "FRIENDS WITH PAWS PET RESCUE",
@@ -1650,13 +1655,14 @@
   "name": "LAST DOG RESCUE INC",
   "city": "York",
   "ein": "455580628",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "YORK COUNTY SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
   "city": "York",
   "ein": "231399588",
-  "status": "todo"
+  "status": "existing",
+  "note": "York County SPCA"
  },
  {
   "name": "CENTRAL PENNSYLVANIA HUMANE SOCIETY",
@@ -1820,7 +1826,7 @@
   "name": "DELAWARE VALLEY CAT RETREAT INC",
   "city": "Levittown",
   "ein": "474878711",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "FOUR HEALING PAWS",
@@ -1844,13 +1850,14 @@
   "name": "ARCADIA ANIMAL RESCUE",
   "city": "Morrisville",
   "ein": "872814342",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "small animal sanctuary"
  },
  {
   "name": "BEAGLE RESCUE LEAGUE INC",
   "city": "Morrisville",
   "ein": "273698937",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "DOXIE RESCUE OF BUCKS",
@@ -1910,7 +1917,7 @@
   "name": "KITTY CONDO",
   "city": "Norristown",
   "ein": "842831455",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "KITTY COTTAGE ADOPTION CENTER INC",
@@ -1929,7 +1936,7 @@
   "name": "PHILLY BULLY TEAM",
   "city": "Norristown",
   "ein": "825308345",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ANGEL RIDGE ANIMAL RESCUE INC",
@@ -1953,7 +1960,7 @@
   "name": "HOUND HAVEN OF LONE PINE INC",
   "city": "Washington",
   "ein": "814827020",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "PET SEARCH",
@@ -2039,7 +2046,7 @@
   "name": "LUCKY DAWG ANIMAL RESCUE INC",
   "city": "Avondale",
   "ein": "823052288",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "K-9 CONNECTION INC",
@@ -2051,7 +2058,7 @@
   "name": "LONG DOGS AND FRIENDS RESCUE",
   "city": "Bensalem",
   "ein": "843395122",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "TURNING FOR HOME INC",
@@ -2081,13 +2088,14 @@
   "name": "KITTY JUNCTION INC",
   "city": "Doylestown",
   "ein": "460777303",
-  "status": "todo"
+  "status": "existing",
+  "note": "Kitty Junction"
  },
  {
   "name": "RESCUE ANIMAL PLACEMENTS",
   "city": "Doylestown",
   "ein": "510458472",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ADOLESCENTS FOR ANIMALS",
@@ -2100,7 +2108,7 @@
   "name": "AIREDALE RESCUE AND ADOPTION OF THE DELAWARE VALLEY",
   "city": "Glen Mills",
   "ein": "870753869",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "GILU FUNDS",
@@ -2260,7 +2268,7 @@
   "name": "PEACE LOVE AND POMS RESCUE",
   "city": "Lebanon",
   "ein": "852719806",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ARMINS RANCH INC",
