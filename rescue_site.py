@@ -148,7 +148,8 @@ for r in ROWS:
 BY = {}
 for r in ROWS:
     BY.setdefault(r["state"], []).append(r)
-BY = {s: v for s, v in BY.items() if any(x["_ok"] for x in v) and REGS.get(s, {}).get("registry_url")}
+# IRS-list states are researched but not built into pages until the page wording for them exists (they are not state-licensed).
+BY = {s: v for s, v in BY.items() if any(x["_ok"] for x in v) and REGS.get(s, {}).get("registry_url") and REGS[s].get("status") == "public list"}
 GOOD = [r for s in BY for r in BY[s] if r["_ok"]]
 CITIES = {}
 for r in GOOD:

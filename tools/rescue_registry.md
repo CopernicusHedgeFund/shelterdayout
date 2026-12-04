@@ -46,6 +46,26 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
    it licenses or registers rescue groups (foster-based ones included) and publishes the list. A list more than two years
    old does not count unless the state has a current lookup tool. Fill in the entry and set the status. If it is
    `public list`, carry on with step 2 for it.
+3b. **IRS state (all other states).** Ward asked on Dec 4, 2026 for ALL states ("we need ALL states! not just 12"). When no
+   `public list` state has work left, do this before steps 3 and 4. Take the first state in `data/rescues/irs_order.json` `order`
+   that has no finished `<ST>_registry.json`. Its source is the IRS public file of tax-exempt organizations, already filtered to
+   animal welfare charities: `git fetch -q origin irs-data && git show origin/irs-data:data/irs/<ST>.json`
+   (fields: name, city, state, zip, ein, ntee, ruling). If the state has no entry in registries.json, add one:
+   `{"status": "irs list", "agency": "Internal Revenue Service", "license_word": "registration", "list_name": "tax-exempt organizations",
+   "registry_url": "https://apps.irs.gov/app/eos/", "law": "<State> does not license rescue groups. Each group listed here is a charity
+   recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+   "confirmed_on": "<today>"}`. Write `<ST>_registry.json` once with every IRS entry as `{name, city, ein, status}`:
+   - `not_rescue` straight from the name, without research: horses and other equines, farm animals, wildlife, birds, reptiles,
+     marine animals, zoos, police or military K9 groups, service or therapy dog training, breed clubs with no rescue, pet food banks,
+     spay/neuter-only and trap-neuter-return-only groups, veterinary funds, "friends of" a public shelter, advocacy and lobbying groups.
+   - `existing` when it is already one of our shelters in `data/sweep/<ST>.json` (match name and city).
+   - everything else `todo`.
+   Then research the `todo` groups exactly as under "Research", **cities with the most entries first**, then the rest by city name.
+   Records use `"ein": "<from the IRS file>"` and `"source": "irs"` instead of `license_no`. A group whose own website shows it is
+   not a dog or cat rescue that adopts to the public: mark `not_rescue`, save no record. Never copy a street address or a person's
+   name from anywhere. A state is finished when it has no `todo` left; then move to the next state in the order.
+   These records are saved and checked like any other, but pages for IRS-list states are not built yet (rescue_site.py leaves them
+   out until their page wording is ready), so do not expect a page count for them.
 4. **Discover.** States missing from registries.json: check the next 6 (alphabetical) the same way and add an entry for each.
 5. **Monthly comparison.** If every `public list` state is finished: take the one with the oldest `rechecked_on` if that is
    more than 30 days ago. Re-read the official list. Groups no longer on it: remove their record and mark the registry
