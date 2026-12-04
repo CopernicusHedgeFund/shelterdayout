@@ -51,5 +51,19 @@
   "todo_left": 594,
   "note": "Lane 4 fast-path pre-read parts 1-16 (5 pre-read groups remain: page not loaded). Read from rescue-pages branch; not_rescue: horses, spay/neuter, TNVR, breeders, rabbits, transport, lost-pet, toy company, service-dog trainers. Spam/empty sites saved name-only.",
   "_run": "s1"
+ },
+ {
+  "date": "2026-12-04",
+  "state": "IL",
+  "step": "3a",
+  "groups_checked": 100,
+  "records_saved": 73,
+  "with_page": 56,
+  "name_only": 9,
+  "existing": 0,
+  "skipped": 27,
+  "todo_left": 593,
+  "note": "Lane 4 run: wrote IL_registry.json (766 IRS groups: 693 todo, 44 not_rescue by name, 29 existing), then fast-path pre-read parts 1-10 of 15. not_rescue after reading sites: TNR only, sanctuaries, foundations, fundraisers, pet pantries, mattress recycler, farm and exotic sanctuaries. Empty or spam sites saved name-only. PA pre-read parts done earlier except 5 groups.",
+  "_run": "s2"
  }
 ]
