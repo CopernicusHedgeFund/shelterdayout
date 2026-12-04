@@ -57,7 +57,7 @@
   "name_only": 0,
   "existing": 0,
   "skipped": 3,
-  "todo_left": null,
+  "todo_left": 1594,
   "parts": [
    1
   ]
@@ -72,7 +72,7 @@
   "name_only": 2,
   "existing": 0,
   "skipped": 1,
-  "todo_left": null,
+  "todo_left": 1594,
   "parts": [
    2
   ]
@@ -87,9 +87,24 @@
   "name_only": 1,
   "existing": 0,
   "skipped": 1,
-  "todo_left": null,
+  "todo_left": 1594,
   "parts": [
    3
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "state": "FL",
+  "step": "3a fast path (lane 3): pre-read part 4",
+  "groups_checked": 8,
+  "records_saved": 7,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 1594,
+  "parts": [
+   4
   ]
  }
 ]
