@@ -204,5 +204,19 @@
   "todo_left": 312,
   "note": "Lane 4: pre-read parts finished; not_rescue = pantries, TNR-only, equine, sanctuaries, wrong-site. HOLD present, no build.",
   "_run": "s5"
+ },
+ {
+  "date": "2026-12-04",
+  "state": "PA/SD/DE",
+  "step": "3a-2 + 3b",
+  "groups_checked": 64,
+  "records_saved": 60,
+  "with_page": 8,
+  "name_only": 52,
+  "existing": 0,
+  "skipped": 13,
+  "todo_left": 2326,
+  "note": "Lane 4: all pre-read parts finished (DE Hartly Meadows site unreadable, name-only). PA address pass 57 of 64 records (8 sites unreadable by reader, left for retry). Search batches with directory domains blocked: PA, SD, DE; most groups have no own site so saved name-only after one search each; full records for EnVi, Almost Home, Dakota Dachshund, Sarah's Treasures, Mitchell Animal Rescue, All Cats Rescue, Purr-fect Haven (partial: Forgotten Cats). Reader failed on a few sites (Home at Last, Tails of the Rescued, Homeward Bound, Savage Cat). HOLD present, no build.",
+  "_run": "s6"
  }
 ]
