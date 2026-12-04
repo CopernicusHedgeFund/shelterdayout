@@ -2477,13 +2477,7 @@
   "donate_url": "https://www.ruffugees.com/donate",
   "animals": "Dogs, Cats",
   "focus": "homeless shelter animals helped through funding, fostering and transport",
-  "about": "The Ruffugees Foundation is a small animal rescue that helps homeless animals through funding, fostering and transporting. It was founded in 2017 in Virginia by a husband and wife who began by helping local shelters, and it now works from Hertford, North Carolina. It is funded entirely by donations, and its volunteers care for stray cats and kittens, with supply wish lists on Chewy and Amazon.",
-  "process": [
-   "Contact the rescue by email about an animal",
-   "Complete its screening",
-   "Meet the animal and finish the adoption"
-  ],
-  "transport": "Transports shelter animals to safety",
+  "about": "The Ruffugees Foundation is a small animal rescue that helps homeless animals through funding, fostering and transporting. It was founded in 2017 in Virginia by a husband and wife who began by helping local shelters, and it is listed in Hertford, North Carolina. It is funded entirely by donations, and its volunteers care for stray cats and kittens, with supply wish lists on Chewy and Amazon.",
   "email_main": "ruffugees@gmail.com",
   "ein": "822040265",
   "state": "NC",
@@ -2569,5 +2563,68 @@
   "addr_pass": "2026-12-04",
   "irs_since": "2017-08",
   "zip": "28602"
+ },
+ {
+  "org": "The Unforgotten Souls",
+  "city": "Sunset Beach",
+  "url": "https://theunforgottensouls.com/",
+  "animals": "Dogs",
+  "ein": "823762830",
+  "state": "NC",
+  "source": "irs",
+  "checked_on": "2026-12-04",
+  "addr_pass": "2026-12-04",
+  "irs_since": "2018-01",
+  "zip": "28468"
+ },
+ {
+  "org": "Rovers Rescue & Retreat",
+  "city": "Waxhaw",
+  "url": "https://www.roversrescueretreat.org",
+  "animals": "Dogs",
+  "email_main": "admin@roversrescueretreat.org",
+  "ein": "824844433",
+  "state": "NC",
+  "source": "irs",
+  "checked_on": "2026-12-04",
+  "addr_pass": "2026-12-04",
+  "irs_since": "2018-06",
+  "zip": "28173"
+ },
+ {
+  "org": "Velvet Acres Animal Rescue",
+  "city": "Zebulon",
+  "foster_based": true,
+  "url": "https://velvetacres.org",
+  "adopt_url": "https://velvetacres.org/adopt/",
+  "apply_url": "https://velvetacres.org/adoption-application/",
+  "foster_url": "https://velvetacres.org/foster/",
+  "animals": "Dogs, Cats, Small animals",
+  "focus": "dogs, cats and small animals, with a sanctuary for hard-to-place animals",
+  "nonprofit": "501(c)(3)",
+  "founded": 2017,
+  "meet": "Animals are in foster homes; cats may be in the rescue's Cat Adoption Room.",
+  "about": "Velvet Acres Animal Rescue is a non-profit animal rescue in Zebulon, North Carolina, formed in 2017. Its dogs, cats and small animals wait for adoption in foster homes, and cats can sometimes stay in a Cat Adoption Room. Animals come from local animal control agencies and shelters as well as owner surrenders, and the group runs a sanctuary for animals who do not do well in ordinary homes or need extra care first. Adopters must first contact an adoption counselor about a specific animal.",
+  "process": [
+   "Contact an adoption counselor about the animal you want",
+   "The counselor says whether the animal is available and gives you a unique application code",
+   "Complete the online application with that code; you must be 18 or older with a valid ID",
+   "The application stays active for 90 days or until you choose an animal"
+  ],
+  "requirements": [
+   "adopter at least 18 with valid ID",
+   "application code from an adoption counselor first"
+  ],
+  "sources": "Local animal control, shelters and owner surrenders",
+  "services": [
+   "sanctuary for animals not suited to normal homes"
+  ],
+  "ein": "825089435",
+  "state": "NC",
+  "source": "irs",
+  "checked_on": "2026-12-04",
+  "addr_pass": "2026-12-04",
+  "irs_since": "2018-12",
+  "zip": "27597"
  }
 ]
