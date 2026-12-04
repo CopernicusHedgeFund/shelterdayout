@@ -11,5 +11,18 @@
   "skipped": 201,
   "todo_left": 798,
   "note": "IRS registry written (1098 entries: 181 not_rescue by name, 48 existing). Pittsburgh and part of Philadelphia researched. Many sites blocked by robots or not found; name-only records saved for those. gsr-sp.com returned spam, ignored."
+ },
+ {
+  "date": "2026-12-04",
+  "state": "PA",
+  "step": "3b",
+  "groups_checked": 27,
+  "records_saved": 27,
+  "with_page": 20,
+  "name_only": 47,
+  "existing": 0,
+  "skipped": 8,
+  "todo_left": 763,
+  "note": "Run 2. Page reader dispatch was refused by the harness, so pages were read with the web-fetch agent (small batches). Lucky Cat Rescue is in Baltimore MD (out_of_state). GreySave site shows a California address, so kept name-only. Several sites blocked by robots or verification pages."
  }
 ]
