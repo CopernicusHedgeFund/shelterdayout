@@ -100,6 +100,13 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
      website on file) with the search method in 3b.
    Lane 1: the same pre-read exists for RI, CO, WI and IA. When a group on a state's license list matches a pre-read group by
    name and city, use its pre-read pages instead of searching.
+3a-2. **Address pass (queued Dec 4 2026 at Ward's request).** Records saved before the address, PO Box, ZIP, phone-always and
+   Facebook-link rules lack those fields. When every pre-read part in ALL of your states is finished, and before the search
+   method in 3b, go back over your states' records that have a `url` and no `"addr_pass"` field (lane 1 also does MA and NY):
+   re-read the group's home and contact pages (its pre-read part when it has one, otherwise the page reader), add `address` /
+   `mailing` / `zip` / `phone` / `email_main` / `facebook_url` under the Privacy and Addresses rules, change nothing else unless
+   it is plainly wrong, and set `"addr_pass": "<today>"` on every record you looked at, whether or not anything was added.
+   60 or more records a run. New records written from now on get `"addr_pass"` set when they are first saved.
 3b. **IRS state (all other states).** Ward asked on Dec 4, 2026 for ALL states ("we need ALL states! not just 12"). When no
    `public list` state has work left, do this before steps 3 and 4. Take the first state in `data/rescues/irs_order.json` `order`
    that has no finished `<ST>_registry.json`. Its source is the IRS public file of tax-exempt organizations, already filtered to
