@@ -107,6 +107,11 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
    `mailing` / `zip` / `phone` / `email_main` / `facebook_url` under the Privacy and Addresses rules, change nothing else unless
    it is plainly wrong, and set `"addr_pass": "<today>"` on every record you looked at, whether or not anything was added.
    60 or more records a run. New records written from now on get `"addr_pass"` set when they are first saved.
+**Who does the slow search method (set Dec 4 2026, 4:50pm).** The search method in 3b is slow and mostly ends in name-only
+   records, so only lanes 1 and 2 do it, each for the states marked with its number in `irs_order.json` `search_lanes`, and only
+   after every pre-read part in every state is finished. **Lanes 3 to 8:** when all the pre-read parts (3a) and the address pass
+   (3a-2) for your states are done, do nothing more: end the run at once with the one line "lane <N> idle: pre-read and address
+   pass complete". Do not start the search method.
 3b. **IRS state (all other states).** Ward asked on Dec 4, 2026 for ALL states ("we need ALL states! not just 12"). When no
    `public list` state has work left, do this before steps 3 and 4. Take the first state in `data/rescues/irs_order.json` `order`
    that has no finished `<ST>_registry.json`. Its source is the IRS public file of tax-exempt organizations, already filtered to
