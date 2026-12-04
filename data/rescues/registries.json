@@ -60,9 +60,9 @@
   "earlier_notes": "Checked Dec 4 2026: ORC 956.06 requires dog rescues to register with the Director of Agriculture, who must maintain a database of registered rescues. The public address of that database was not found in search results yet. Find it on agri.ohio.gov; if it is not published, set 'no public list'. Dogs only."
  },
  "IA": {
-  "status": "public list",
+  "status": "no public list",
   "agency": "Iowa Department of Agriculture and Land Stewardship",
-  "notes": "Confirmed Dec 4 2026. The list at data.iowaagriculture.gov is a table: company name, owner, city, county, license number, expiration date. It covers every animal welfare license type (breeders, kennels, pet shops, dealers, shelters, pounds). Keep only animal shelters and rescues (dealers operating as a rescue); if the table does not show the license type, decide from the name and the group's own website and mark the rest not_rescue without saving them. NEVER copy the Owner column (personal names) into any file.",
+  "notes": "Re-checked Dec 4 2026: the Iowa list (data.iowaagriculture.gov) is a paginated search form of 1,775 entries (25 a page) that the page reader cannot submit; it shows company (owner's personal name), city, county, license number and expiry but no license type, so shelters and rescues cannot be told from breeders; its own banner says it was last updated December 2025 and is being migrated to a new system. Not usable as a current registry. Revisit if Iowa publishes the new list with a license type.",
   "license_word": "license",
   "list_name": "licensed animal welfare establishments",
   "registry_url": "https://data.iowaagriculture.gov/licensing_lists/animal_welfare/",
