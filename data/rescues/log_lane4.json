@@ -37,5 +37,19 @@
   "skipped": 13,
   "todo_left": 697,
   "note": "Run 3. Page reader worked (one batch collision lost a result set; re-sent). Most searches returned only directory sites, so many groups saved name-only. Arctic Spirit Rescue closed (gone). Marked not_rescue: TNR, equine, vet-fund and wheelchair charities. with_page counts the 17 new records that pass rescues.why_not."
+ },
+ {
+  "date": "2026-12-04",
+  "state": "PA",
+  "step": "3a",
+  "groups_checked": 90,
+  "records_saved": 48,
+  "with_page": 41,
+  "name_only": 7,
+  "existing": 0,
+  "skipped": 42,
+  "todo_left": 639,
+  "note": "Lane 4 fast-path pre-read parts 1-9. Read from rescue-pages branch; not_rescue: horses, spay/neuter, TNVR, breeders, rabbits, transport, lost-pet, toy company, service-dog trainers. Spam/empty sites saved name-only.",
+  "_run": "s1"
  }
 ]
