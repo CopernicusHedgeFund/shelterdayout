@@ -20,34 +20,54 @@
   "notes": "One static page (no search form, no export): entries grouped under county headings, each with a certificate number, name, state code and a link to inspection reports. No town, license type or last-updated date is shown, so city comes from each group's own site. Read in full on Dec 1 2026: exactly 600 entries (585 in 61 New York counties, 15 based in other states), 102 of them named 'Municipal Shelter'. We keep the county in NY_registry.json."
  },
  "RI": {
-  "status": "to confirm",
+  "status": "public list",
   "agency": "Rhode Island Department of Environmental Management, Division of Agriculture",
   "registry_url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/programs/agriculture/documents/rscshltrcr.pdf",
-  "notes": "The PDF list found on Dec 1 2026 is dated 07/01/2020 (85 entries: 55 rescues, 15 shelters, 14 carriers, 1 broker). Too old to use as is: look for a current list (ri.gov/app/dem/shelter/reports) before using."
+  "notes": "Confirmed Dec 4 2026 from dem.ri.gov (rescues page and the PDF list 'RI Registered Shelters, Brokers, Rescues and Carriers'). PDF lists entity, town, state and category (Category A, Category B, RI Only Dogs/Cats). Many rescues on it are based in other states: mark those out_of_state. Municipal pounds are not on it. Use only the RESCUES and SHELTERS sections; skip BROKERS and CARRIERS (not_rescue).",
+  "license_word": "license",
+  "list_name": "registered shelters, brokers, rescues and carriers",
+  "law": "Rhode Island's Department of Environmental Management licenses privately run animal shelters located in the state, and rescues that operate within its borders even when they are based in another state. A rescue or shelter must be a nonprofit to be licensed, and there is no fee.",
+  "confirmed_on": "2026-12-04"
  },
  "CO": {
-  "status": "to confirm",
+  "status": "public list",
   "agency": "Colorado Department of Agriculture, Pet Animal Care and Facilities Act (PACFA) program",
-  "notes": "PACFA licenses anywhere pet animals are kept for adoption, rescues with foster homes included. Confirm a public list of licensed rescues/shelters exists."
+  "notes": "Confirmed Dec 4 2026 from ag.colorado.gov. The Active PACFA Facilities list is a spreadsheet linked from the registry_url page, updated weekly, covering every license type. Keep only the Animal Rescue, Animal Shelter and Animal Sanctuary categories (small and large); everything else (grooming, boarding, breeders, retail, transporters, handlers) is not_rescue and should not be written to the registry file at all. If the spreadsheet cannot be opened by WebFetch, try the page-reader agent; if still blocked, set status to 'no public list' with the reason.",
+  "license_word": "license",
+  "list_name": "active PACFA licensed facilities",
+  "registry_url": "https://ag.colorado.gov/animal-welfare/pet-animal-care-facilities-act-pacfa/active-pacfa-facilities",
+  "law": "Colorado licenses pet animal facilities, including animal rescues and animal shelters, under the Pet Animal Care and Facilities Act (PACFA), run by the Colorado Department of Agriculture. Licenses are renewed every year, and the department publishes its list of active licensed facilities every week.",
+  "confirmed_on": "2026-12-04"
  },
  "WI": {
-  "status": "to confirm",
-  "agency": "Wisconsin Department of Agriculture, Trade and Consumer Protection",
-  "notes": "Licenses shelters and rescue groups that shelter or foster 25 or more dogs a year. Confirm a public list."
+  "status": "public list",
+  "agency": "Wisconsin Department of Agriculture, Trade and Consumer Protection (DATCP)",
+  "notes": "Confirmed Dec 4 2026 from datcp.wi.gov. The consumer page links an online lookup of licensed breeders, rescues and other dog sellers. Keep only shelters and rescue groups (license category for animal shelters / rescue groups, and animal control facilities are pounds: not_rescue). Breeders and dealers are not_rescue and should not be written to the registry file. If the lookup needs a search term, search by county or letter until every entry is read. Cat-only rescues will not appear; do not add them from other sources.",
+  "license_word": "license",
+  "list_name": "licensed dog sellers and dog facility operators",
+  "registry_url": "https://datcp.wi.gov/Pages/Programs_Services/DogSellerConsInfo.aspx",
+  "law": "Wisconsin licenses and inspects nonprofit animal shelters and rescue groups that shelter or foster 25 or more dogs a year, under its dog seller and dog facility law. The law covers dogs only, so a group that fosters fewer than 25 dogs a year does not need this license.",
+  "confirmed_on": "2026-12-04"
  },
  "OH": {
   "status": "to confirm",
   "agency": "Ohio Department of Agriculture",
-  "notes": "Dog rescues must register every year (ORC 956.06). Other animals not covered. Confirm a public list."
+  "notes": "Checked Dec 4 2026: ORC 956.06 requires dog rescues to register with the Director of Agriculture, who must maintain a database of registered rescues. The public address of that database was not found in search results yet. Find it on agri.ohio.gov; if it is not published, set 'no public list'. Dogs only."
  },
  "IA": {
-  "status": "to confirm",
+  "status": "public list",
   "agency": "Iowa Department of Agriculture and Land Stewardship",
-  "notes": "Animal welfare license covers rescues, shelters and pounds. Confirm a public list."
+  "notes": "Confirmed Dec 4 2026. The list at data.iowaagriculture.gov is a table: company name, owner, city, county, license number, expiration date. It covers every animal welfare license type (breeders, kennels, pet shops, dealers, shelters, pounds). Keep only animal shelters and rescues (dealers operating as a rescue); if the table does not show the license type, decide from the name and the group's own website and mark the rest not_rescue without saving them. NEVER copy the Owner column (personal names) into any file.",
+  "license_word": "license",
+  "list_name": "licensed animal welfare establishments",
+  "registry_url": "https://data.iowaagriculture.gov/licensing_lists/animal_welfare/",
+  "law": "Iowa requires animal shelters, pounds and rescues to be authorized by the Iowa Department of Agriculture and Land Stewardship before they operate. A shelter or pound holds a certificate of registration, and a rescue that relies on foster homes is licensed as a dealer.",
+  "confirmed_on": "2026-12-04"
  },
  "MI": {
-  "status": "to confirm",
-  "notes": "Named in a 2014 Connecticut legislative report as requiring certain animal welfare groups to register. Verify what is covered today and whether a list is public."
+  "status": "no public list",
+  "notes": "Checked Dec 4 2026: MDARD registers animal control shelters and animal protection shelters that operate a facility, and publishes that list (michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list). MDARD's own annual report Q&A says a rescue organization that only uses foster homes and does not operate a shelter is not registered. So there is no rescue registry; the shelter list is for the shelter sites, not this one.",
+  "confirmed_on": "2026-12-04"
  },
  "VT": {
   "status": "to confirm",
@@ -59,10 +79,10 @@
  },
  "VA": {
   "status": "to confirm",
-  "notes": "State law defines foster care and rescue. Verify registration and public list."
+  "notes": "Checked Dec 4 2026: VDACS publishes a public searchable database of Animal Custody Record reports (arr.vdacs.virginia.gov) with a 'Rescue Group' report type. That is annual reporting by releasing agencies (Va. Code 3.2-6549, 3.2-6557), not a license or registration, so pages must not call these groups licensed. Decide whether a reporting list meets the bar; if used, license_word must not be 'license' and the page wording needs a variant first. Leave as to confirm until then."
  },
  "CT": {
   "status": "to confirm",
-  "notes": "Registers groups that bring dogs or cats into the state for adoption (animal importers). Narrower than a rescue registry: verify whether the published list is usable."
+  "notes": "Checked Dec 4 2026: animal importers (including nonprofit rescues that bring animals into the state) must register with the CT Department of Agriculture (CGS 22-344). No published list of registrants was found in search results. Look on portal.ct.gov/DOAG; if none is published set 'no public list'."
  }
 }
