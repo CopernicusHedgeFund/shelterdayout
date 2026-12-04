@@ -1,17 +1,25 @@
 **First step, before anything else: load the web tools.** Call ToolSearch with query "select:WebFetch,WebSearch", then use
 WebSearch and WebFetch for every web page. Do not use curl or the shell for websites.
 
-**NO APPROVAL PROMPTS, EVER (Ward, Dec 4 2026: "no approvals !!").** A fetch that asks for permission stops the whole run until
-a person answers, and nobody is watching. So:
-- Read pages with **WebFetch in this session only. Do NOT use the "web-fetch" page-reader agent or any other agent while WebFetch
-  works**: a page an agent opens is the one that asks for approval. (Use the agent only if the WebFetch tool does not exist at all.)
-- Open a URL only if that exact URL was printed in a WebSearch result or a WebFetch result earlier in this same run. Never build a
-  URL yourself (no adding /fees, /adopt, /about to a domain) and never take one from memory or a repo file.
-- To reach a group's inner pages: when you WebFetch its home page, ask in the prompt for "the full URLs of the adopt, adoptable
-  animals, application, fees, foster, volunteer, donate and events pages". Open only the URLs that answer lists. If the answer
-  lists none, WebSearch "<group name> adoption fees" and use result URLs on the group's own domain. Still nothing: fill the record
-  from what you have and move on.
-- If you are not sure a fetch is allowed, do not make it.
+**NO APPROVAL PROMPTS, EVER (Ward, Dec 4 2026: "no approvals !!", then "im still getting alot of approvals ... no more!").**
+A WebFetch that asks for permission stops the whole run until a person answers, and nobody is watching. So for rescue groups'
+websites **do not use WebFetch at all, and do not use any agent.** Read them with the repo's page reader, which runs on GitHub
+and never asks anyone anything:
+
+1. Find each group's own website with **WebSearch** (WebSearch never asks for approval). Take the home page address from the results.
+2. Send a batch of addresses (up to 120, e.g. the home pages of the next 15 to 25 groups) to the reader, with your lane as the name:
+   `gh api -X POST repos/CopernicusHedgeFund/shelterdayout/actions/workflows/page_reader.yml/dispatches -f ref=main -f "inputs[lane]=lane<N>" -f "inputs[urls]=URL URL URL"`
+   (lane 1 uses `lane1`). Wait for it: `timeout 60 tail -f /dev/null`, then poll
+   `gh api "repos/CopernicusHedgeFund/shelterdayout/actions/workflows/page_reader.yml/runs?per_page=5" --jq '.workflow_runs[] | [.id,.status,.conclusion,.created_at] | @tsv'`
+   every 20 seconds until your run (the newest one created after your dispatch) is `completed`. Only one batch per lane at a time.
+3. Read the results: `git fetch -q origin page-reader-lane<N> && git show origin/page-reader-lane<N>:pages.json > /tmp/pages.json`.
+   Each entry has `url`, `ok`, `text` (the page's words), `links` ([label, address] pairs), `mailto` and `tel_links`.
+4. From each home page's `links`, pick that group's adopt / adoptable animals / application / fees / foster / volunteer / donate /
+   events / about pages (same domain only) and send those as a second batch. Then fill the records from the page text.
+   A page that did not load (`ok: false`): try once more in a later batch, then fill the record from what you have.
+The reader respects robots.txt and refuses directory sites; that is intended, do not work around it.
+For a **state government list** only (lane 1, steps 2 and 5), WebFetch is still allowed, and only on the exact address printed in a
+WebSearch result of this run; if the reader can read the list, prefer the reader. If you are not sure a fetch is allowed, do not make it.
 
 Nobody is watching. Only open a URL that already appeared in a WebSearch result in this same
 run (never one typed from memory, a repo file or these instructions). If a fetch would ask for permission, skip that page.
@@ -27,7 +35,7 @@ list makes research and upkeep reliable.
 
 ShelterAdoption.com lists rescue groups **only in states where the government licenses or registers rescue groups and
 publishes the list**. Each run does one chunk of that work, saves it and pushes. Stay in the foreground, do everything
-yourself in this one session (no subagents except the foreground "web-fetch" page reader when WebFetch is missing), no
+yourself in this one session (no subagents and no agents of any kind; pages are read with the page reader described above), no
 background commands, never send email, never create or change scheduled tasks. Follow the data rules in
 tools/sweep_round5.md (facts only from the group's own site and government pages, respect robots.txt, no headless
 browsers, never use directories such as Petfinder, Adopt a Pet, Facebook or Yelp as a source of facts, never copy text).

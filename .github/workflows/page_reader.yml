@@ -10,12 +10,16 @@ on:
       urls:
         description: "Whitespace-separated URLs (max 120)"
         required: true
+      lane:
+        description: "Optional lane name; results go to the page-reader-<lane> branch so parallel runs do not overwrite each other"
+        required: false
+        default: ""
 
 permissions:
   contents: write
 
 concurrency:
-  group: page-reader
+  group: page-reader-${{ inputs.lane }}
   cancel-in-progress: false
 
 jobs:
@@ -34,6 +38,7 @@ jobs:
       - name: Save results
         if: always()
         run: |
-          cd out && git init -q -b page-reader && git config user.name shelterdayout-bot && git config user.email hello@shelterdayout.com
+          B="page-reader${{ inputs.lane && format('-{0}', inputs.lane) || '' }}"
+          cd out && git init -q -b "$B" && git config user.name shelterdayout-bot && git config user.email hello@shelterdayout.com
           git add pages.json && git commit -qm "Pages read $(date -u +%FT%H:%MZ) run ${{ github.run_id }}"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" page-reader
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "$B"
