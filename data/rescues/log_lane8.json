@@ -82,5 +82,19 @@
   "todo_left": null,
   "note": "Lane 8 fast-path: MD pre-read parts 9-10 (MD pre-read finished), KS registry written + parts 1-4 (KS pre-read finished), MS registry written + part 1 of 3. NH registry written (not started). KS/MS/NH registries built by name sorting. PALS KS home page carries injected spam text, ignored. MD todo 276, KS 140, MS 173, NH 106 (no-website groups remain after pre-read).",
   "_run": "lane8-s6"
+ },
+ {
+  "date": "2026-12-04",
+  "state": "MS/NH",
+  "step": "3a",
+  "groups_checked": 43,
+  "records_saved": 16,
+  "with_page": null,
+  "name_only": 1,
+  "existing": 0,
+  "skipped": 26,
+  "todo_left": 1724,
+  "note": "Lane 8: MS parts 2-3 (MS pre-read finished), NH parts 1-3 (NH pre-read finished). All pre-read parts and the address pass are complete for VA, NJ, MD, MS, KS, NH; remaining todo groups have no website on file (search method is lanes 1 and 2 only). Bullied Breeds Rescue marked out_of_state (MA base). Reader not used. Todo by state: VA 519, NJ 553, MD 276, MS 159, KS 140, NH 77",
+  "_run": "lane8-s7"
  }
 ]
