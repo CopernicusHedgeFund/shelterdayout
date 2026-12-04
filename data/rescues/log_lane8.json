@@ -40,5 +40,19 @@
   "todo_left": 602,
   "note": "Lane 8 fast-path: NJ registry written (752 IRS entries) and NJ pre-read parts 1-7 of 13 done. Not rescue/gone: sanctuaries, TNR-only, pet food banks, vet programs, friends-of-shelter, dog park, PR-based, Camden Companions (closing intake). 6 pre-read parts remain (8-13).",
   "_run": "lane8-s3"
+ },
+ {
+  "date": "2026-12-04",
+  "state": "NJ+MD",
+  "step": "3a",
+  "groups_checked": 61,
+  "records_saved": 33,
+  "with_page": 21,
+  "name_only": 5,
+  "existing": 0,
+  "skipped": 28,
+  "todo_left": 907,
+  "note": "Lane 8 fast-path: NJ pre-read parts 8-13 of 13 done (all NJ pre-read finished; 553 NJ todo have no website on file). MD registry written (460 IRS entries: 12 existing, 85 not_rescue by name) and MD pre-read part 1 of 10 done (5 records; DPR of PA and Kitty Colony marked out_of_state). MD todo 354, NJ todo 553.",
+  "_run": "lane8-s4"
  }
 ]
