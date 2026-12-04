@@ -76,6 +76,30 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
    - never edit `registries.json` or `irs_order.json` for an IRS state (their entries are already written);
    - never run `build.py`, `rescue_site.py` or commit anything under `dist*`; commit data files only;
    - push with `git pull -q --rebase origin main && git push -q origin HEAD:main`, and on a rejected push just pull and push again.
+3a. **FAST PATH, do this before anything else in step 3b (added Dec 4 2026, 9:15am).** About a quarter of the IRS groups gave the
+   IRS their own website address, and those sites have ALREADY been read for you. No searching, no page reader, no WebFetch:
+   - `git fetch -q origin rescue-pages && git show origin/rescue-pages:<ST>/index.json` gives `parts` (how many part files) and
+     `part_of` (EIN -> part number). If `<ST>/index.json` does not exist yet, that state's pre-read has not finished: take the
+     next of your states that has one; only if none of your states has one, use the search method below.
+   - If `<ST>_registry.json` does not exist yet, write it first as described in 3b (the name-based sorting), then come back here.
+   - Take the lowest-numbered part that still holds a group whose registry status is `todo`:
+     `git show origin/rescue-pages:<ST>/part-NNN.json > /tmp/part.json`. A part holds 10 groups: `ein`, `name`, `city`, `web`,
+     `final` (home page address), `pages` (home page plus up to 6 inner pages: `url`, `label`, `text`), `links` (inner pages on the
+     group's own site), `offsite` (its links to an application form or its adoptable-animals listing), `mailto`, `tel`.
+   - Write each group's record from that page text alone, following "Research" and the record format below: `url` = `final`;
+     `adopt_url`, `apply_url`, `foster_url`, `volunteer_url`, `donate_url`, `events_url` from `pages`, `links` or `offsite` (the
+     group's own link to its adoptables on a listing service is fine as `adopt_url`); `about` in your own words, 45 words or
+     more; `process` = the adoption steps the site gives; `fees`, `meet`, `serves`, `focus`, `founded`, `animals`, `foster_based`
+     when the text says so. `email_main` / `phone` only from `mailto` / `tel` or the page text, and only an organization contact
+     (never a personal name, home address or a person's own phone). Take the city from the site when it differs from the IRS city.
+   - The site shows it is not a dog or cat rescue that adopts to the public (wildlife, horses, sanctuary only, spay/neuter only,
+     a pet food bank, closed down, a parked or spam page): mark `not_rescue` (or `gone`) and save no record.
+   - Mark every group in the part `done` / `not_rescue` / `gone`, save, commit, push, then take the next part. Do at least 6 parts
+     (60 groups) a run, more if time allows. Log one entry per run with the part numbers done.
+   - Only when every pre-read group in ALL of your states is finished, go on to the remaining `todo` groups (the ones with no
+     website on file) with the search method in 3b.
+   Lane 1: the same pre-read exists for RI, CO, WI and IA. When a group on a state's license list matches a pre-read group by
+   name and city, use its pre-read pages instead of searching.
 3b. **IRS state (all other states).** Ward asked on Dec 4, 2026 for ALL states ("we need ALL states! not just 12"). When no
    `public list` state has work left, do this before steps 3 and 4. Take the first state in `data/rescues/irs_order.json` `order`
    that has no finished `<ST>_registry.json`. Its source is the IRS public file of tax-exempt organizations, already filtered to
