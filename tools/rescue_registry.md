@@ -139,8 +139,7 @@ after one batch: work batch after batch (search 20 groups, read their home pages
 push) until you have checked at least 60 groups or have been working for about 45 minutes, whichever comes first. A batch where
 every search came back with directories only is not a reason to stop: save those name-only records and start the next batch.
 **If the page-reader dispatch is refused or fails:** wait 30 seconds and try once more with a smaller batch (10 addresses). If it is
-refused again, do NOT fall back to WebFetch or to any agent (that is what causes approval prompts): write records from what the
-search results themselves show, save, push, and say "reader refused" in your log note.
+refused again, do NOT fall back to WebFetch or to any agent (that is what causes approval prompts): save name-only records for the groups you could not read (never take facts from a search snippet or from Petfinder, Adopt a Pet, Facebook or any other directory), push, and say "reader refused" in your log note.
 Finding the website: try three searches before deciding a group has none ("<name> <city> <state>", then "<name> rescue adopt", then "<name> official website"). The group's own site is often lower in the results than Petfinder, Adopt a Pet, Facebook, GuideStar or Charity Navigator, so read the whole result list, not just the top few.
 A group whose only presence is Facebook, Instagram, Petfinder, Adopt a Pet, a GoFundMe or a directory entry has no website of
 its own: save the name-only record and move on.
