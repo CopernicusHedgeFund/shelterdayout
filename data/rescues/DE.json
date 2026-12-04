@@ -368,5 +368,71 @@
   "source": "irs",
   "checked_on": "2026-12-04",
   "addr_pass": "2026-12-04"
+ },
+ {
+  "ein": "921675393",
+  "org": "All Our Love Animal Rescue",
+  "city": "Claymont",
+  "url": "https://allourloveanimalrescue.com/",
+  "adopt_url": "https://allourloveanimalrescue.com/",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "serves": "Northern Delaware and southeastern Pennsylvania",
+  "phone": "302-272-5655",
+  "home_visit": true,
+  "fees": "Cats 1 year and older $50; kittens 6 months-1 year $75; kittens under 6 months $100 (second kitten half price); dogs 10+ $200; dogs 5-9 $300-$400; dogs 1-4 $400; puppies 6 months-1 year $500; puppies under 6 months $600",
+  "fee_table": [
+   {
+    "who": "Cats 1 year and older",
+    "fee": "$50"
+   },
+   {
+    "who": "Kittens 6 months to 1 year",
+    "fee": "$75"
+   },
+   {
+    "who": "Kittens under 6 months",
+    "fee": "$100"
+   },
+   {
+    "who": "Dogs 10 years and older",
+    "fee": "$200"
+   },
+   {
+    "who": "Dogs 5 to 9 years",
+    "fee": "$300-$400"
+   },
+   {
+    "who": "Dogs 1 to 4 years",
+    "fee": "$400"
+   },
+   {
+    "who": "Puppies 6 months to under 1 year",
+    "fee": "$500"
+   },
+   {
+    "who": "Puppies under 6 months",
+    "fee": "$600"
+   }
+  ],
+  "included": [
+   "vaccinations",
+   "spay/neuter",
+   "microchip",
+   "heartworm test and monthly prevention during fostering",
+   "combo/snap test for cats"
+  ],
+  "special": "Hospice care for some animals",
+  "about": "All Our Love Animal Rescue is a foster-based dog and cat rescue in Claymont, Delaware that focuses on animals in northern Delaware and nearby southeastern Pennsylvania. Adoption fees are posted by age, from $50 for adult cats to $600 for young puppies, and cover vaccinations, spay or neuter, a microchip and heartworm testing. Approval usually takes two to four days, and a home visit is scheduled, sometimes along with finalizing the adoption. Some animals with serious medical needs stay in hospice care at the rescue.",
+  "process": [
+   "Submit an adoption application for the animal you want",
+   "The application is approved in about 2-4 days",
+   "A home visit is scheduled",
+   "Finalize the adoption and pay the fee"
+  ],
+  "state": "DE",
+  "source": "irs",
+  "checked_on": "2026-12-04",
+  "addr_pass": "2026-12-04"
  }
 ]
