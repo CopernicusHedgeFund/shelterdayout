@@ -54,5 +54,17 @@
   "todo_left": 359,
   "note": "Lane 6 fast-path WA pre-read parts 8-13 of 13 done; WA pre-read complete. AZ pre-read already complete. Next: SC, NV, NE, AK (pre-reads exist, registries not yet written). Remaining todo are groups with no website on file (search method).",
   "_run": "lane6-s4"
+ },
+ {
+  "date": "2026-12-04",
+  "state": "SC, NV",
+  "step": "3a fast path (SC parts 1-7 complete, NV parts 1-2); AZ and WA pre-read already finished",
+  "groups_checked": 82,
+  "records_saved": 45,
+  "with_page": null,
+  "name_only": 3,
+  "existing": 0,
+  "skipped": 29,
+  "todo_left": 1788
  }
 ]
