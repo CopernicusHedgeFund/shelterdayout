@@ -1,0 +1,6 @@
+# PetRescueNearMe: a free public directory. No scraping or copying (see /terms/).
+User-agent: *
+Allow: /
+Disallow: /assets/rescues.json
+
+Sitemap: https://petrescuenearme.com/sitemap.xml
