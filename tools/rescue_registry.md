@@ -110,7 +110,14 @@ is not finished until you have read its home page AND its adopt / how-to-adopt /
 `about` (at least 45 words, in your own words, only from what the site says), `process` (the adoption steps, at least 2) and
 every other field the site answers. Only when those pages truly do not say it, leave the field out. Fewer groups done properly
 beats more groups done thinly: 40 to 60 complete groups a run is a good run.
-Finding the website: try two searches before deciding a group has none ("<name> <city> <state>", then "<name> rescue adopt").
+**Keep going for the whole run (added Dec 4 2026, 9am).** Several runs stopped after one batch of 8 to 20 groups. Do not stop
+after one batch: work batch after batch (search 20 groups, read their home pages, read their inner pages, write the records, save,
+push) until you have checked at least 60 groups or have been working for about 45 minutes, whichever comes first. A batch where
+every search came back with directories only is not a reason to stop: save those name-only records and start the next batch.
+**If the page-reader dispatch is refused or fails:** wait 30 seconds and try once more with a smaller batch (10 addresses). If it is
+refused again, do NOT fall back to WebFetch or to any agent (that is what causes approval prompts): write records from what the
+search results themselves show, save, push, and say "reader refused" in your log note.
+Finding the website: try three searches before deciding a group has none ("<name> <city> <state>", then "<name> rescue adopt", then "<name> official website"). The group's own site is often lower in the results than Petfinder, Adopt a Pet, Facebook, GuideStar or Charity Navigator, so read the whole result list, not just the top few.
 A group whose only presence is Facebook, Instagram, Petfinder, Adopt a Pet, a GoFundMe or a directory entry has no website of
 its own: save the name-only record and move on.
 
