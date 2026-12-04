@@ -104,6 +104,16 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
 6. Nothing due: finish with "rescue registry: nothing due".
 
 ## Research (one group at a time, in list order)
+**Depth before speed (added Dec 4 2026 after the first lane runs).** In the first runs about a third of the groups that DO have
+their own website were saved with a too-short `about` or no adoption steps, so they earned no page. A group with its own website
+is not finished until you have read its home page AND its adopt / how-to-adopt / fees pages (second reader batch) and filled
+`about` (at least 45 words, in your own words, only from what the site says), `process` (the adoption steps, at least 2) and
+every other field the site answers. Only when those pages truly do not say it, leave the field out. Fewer groups done properly
+beats more groups done thinly: 40 to 60 complete groups a run is a good run.
+Finding the website: try two searches before deciding a group has none ("<name> <city> <state>", then "<name> rescue adopt").
+A group whose only presence is Facebook, Instagram, Petfinder, Adopt a Pet, a GoFundMe or a directory entry has no website of
+its own: save the name-only record and move on.
+
 - Skip and mark: groups based in another state (`out_of_state`), municipal pounds, pet shops, carriers, brokers
   (`not_rescue`), and any group that is already one of our shelters in `data/sweep/<ST>.json` (match name and city;
   mark `existing` and put our listing's org name in `note`).
