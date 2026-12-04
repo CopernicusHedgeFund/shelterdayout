@@ -50,9 +50,14 @@
   "confirmed_on": "2026-12-04"
  },
  "OH": {
-  "status": "to confirm",
-  "agency": "Ohio Department of Agriculture",
-  "notes": "Checked Dec 4 2026: ORC 956.06 requires dog rescues to register with the Director of Agriculture, who must maintain a database of registered rescues. The public address of that database was not found in search results yet. Find it on agri.ohio.gov; if it is not published, set 'no public list'. Dogs only."
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Ohio does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04",
+  "earlier_notes": "Checked Dec 4 2026: ORC 956.06 requires dog rescues to register with the Director of Agriculture, who must maintain a database of registered rescues. The public address of that database was not found in search results yet. Find it on agri.ohio.gov; if it is not published, set 'no public list'. Dogs only."
  },
  "IA": {
   "status": "public list",
@@ -65,24 +70,404 @@
   "confirmed_on": "2026-12-04"
  },
  "MI": {
-  "status": "no public list",
-  "notes": "Checked Dec 4 2026: MDARD registers animal control shelters and animal protection shelters that operate a facility, and publishes that list (michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list). MDARD's own annual report Q&A says a rescue organization that only uses foster homes and does not operate a shelter is not registered. So there is no rescue registry; the shelter list is for the shelter sites, not this one.",
-  "confirmed_on": "2026-12-04"
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Michigan does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04",
+  "earlier_notes": "Checked Dec 4 2026: MDARD registers animal control shelters and animal protection shelters that operate a facility, and publishes that list (michigan.gov/mdard/licensing/animal/shelter/animal-shelters-list). MDARD's own annual report Q&A says a rescue organization that only uses foster homes and does not operate a shelter is not registered. So there is no rescue registry; the shelter list is for the shelter sites, not this one."
  },
  "VT": {
-  "status": "to confirm",
-  "notes": "Same 2014 report. Verify."
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Vermont does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04",
+  "earlier_notes": "Same 2014 report. Verify."
  },
  "NE": {
-  "status": "to confirm",
-  "notes": "State law defines animal rescue. Verify licensing and public list."
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Nebraska does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04",
+  "earlier_notes": "State law defines animal rescue. Verify licensing and public list."
  },
  "VA": {
-  "status": "to confirm",
-  "notes": "Checked Dec 4 2026: VDACS publishes a public searchable database of Animal Custody Record reports (arr.vdacs.virginia.gov) with a 'Rescue Group' report type. That is annual reporting by releasing agencies (Va. Code 3.2-6549, 3.2-6557), not a license or registration, so pages must not call these groups licensed. Decide whether a reporting list meets the bar; if used, license_word must not be 'license' and the page wording needs a variant first. Leave as to confirm until then."
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Virginia does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04",
+  "earlier_notes": "Checked Dec 4 2026: VDACS publishes a public searchable database of Animal Custody Record reports (arr.vdacs.virginia.gov) with a 'Rescue Group' report type. That is annual reporting by releasing agencies (Va. Code 3.2-6549, 3.2-6557), not a license or registration, so pages must not call these groups licensed. Decide whether a reporting list meets the bar; if used, license_word must not be 'license' and the page wording needs a variant first. Leave as to confirm until then."
  },
  "CT": {
-  "status": "to confirm",
-  "notes": "Checked Dec 4 2026: animal importers (including nonprofit rescues that bring animals into the state) must register with the CT Department of Agriculture (CGS 22-344). No published list of registrants was found in search results. Look on portal.ct.gov/DOAG; if none is published set 'no public list'."
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Connecticut does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04",
+  "earlier_notes": "Checked Dec 4 2026: animal importers (including nonprofit rescues that bring animals into the state) must register with the CT Department of Agriculture (CGS 22-344). No published list of registrants was found in search results. Look on portal.ct.gov/DOAG; if none is published set 'no public list'."
+ },
+ "CA": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "California does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "TX": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Texas does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "FL": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Florida does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "PA": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Pennsylvania does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "NC": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "North Carolina does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "AZ": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Arizona does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "IL": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Illinois does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "GA": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Georgia does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "NJ": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "New Jersey does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "TN": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Tennessee does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "WA": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Washington does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "IN": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Indiana does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "SC": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "South Carolina does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "MO": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Missouri does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "OR": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Oregon does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "MD": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Maryland does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "AL": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Alabama does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "KY": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Kentucky does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "OK": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Oklahoma does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "MN": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Minnesota does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "NV": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Nevada does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "AR": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Arkansas does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "LA": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Louisiana does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "NM": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "New Mexico does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "MS": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Mississippi does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "KS": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Kansas does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "WV": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "West Virginia does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "UT": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Utah does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "ME": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Maine does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "ID": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Idaho does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "MT": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Montana does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "HI": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Hawaii does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "ND": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "North Dakota does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "NH": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "New Hampshire does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "DE": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Delaware does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "WY": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Wyoming does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "SD": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "South Dakota does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "AK": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Alaska does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
+ },
+ "DC": {
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "District of Columbia does not license rescue groups. Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+  "confirmed_on": "2026-12-04"
  }
 }

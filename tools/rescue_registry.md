@@ -46,11 +46,20 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
    it licenses or registers rescue groups (foster-based ones included) and publishes the list. A list more than two years
    old does not count unless the state has a current lookup tool. Fill in the entry and set the status. If it is
    `public list`, carry on with step 2 for it.
+**Lanes (four research tasks run at the same time since Dec 4, 2026).** Your prompt names your lane, 1 to 4; with no lane named
+   you are lane 1. Lane 1 alone does steps 1 to 3 for the `public list` states, and steps 4 to 6. Lanes 2, 3 and 4 skip straight to
+   step 3b and do nothing else. In step 3b every lane works only the states whose number in `data/rescues/irs_order.json` `lanes`
+   equals its own lane, in the `order` given. To keep the lanes from colliding:
+   - touch only your own states' files (`<ST>.json`, `<ST>_registry.json`) and your own log, `data/rescues/log_lane<N>.json`
+     (same format as log.json; lane 1 keeps using log.json);
+   - never edit `registries.json` or `irs_order.json` for an IRS state (their entries are already written);
+   - never run `build.py`, `rescue_site.py` or commit anything under `dist*`; commit data files only;
+   - push with `git pull -q --rebase origin main && git push -q origin HEAD:main`, and on a rejected push just pull and push again.
 3b. **IRS state (all other states).** Ward asked on Dec 4, 2026 for ALL states ("we need ALL states! not just 12"). When no
    `public list` state has work left, do this before steps 3 and 4. Take the first state in `data/rescues/irs_order.json` `order`
    that has no finished `<ST>_registry.json`. Its source is the IRS public file of tax-exempt organizations, already filtered to
    animal welfare charities: `git fetch -q origin irs-data && git show origin/irs-data:data/irs/<ST>.json`
-   (fields: name, city, state, zip, ein, ntee, ruling). If the state has no entry in registries.json, add one:
+   (fields: name, city, state, zip, ein, ntee, ruling). The state's registries.json entry already exists and looks like this (do not edit it):
    `{"status": "irs list", "agency": "Internal Revenue Service", "license_word": "registration", "list_name": "tax-exempt organizations",
    "registry_url": "https://apps.irs.gov/app/eos/", "law": "<State> does not license rescue groups. Each group listed here is a charity
    recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
