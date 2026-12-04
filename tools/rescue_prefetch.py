@@ -2,7 +2,7 @@
 """Pre-read rescue groups' own websites so research runs do not have to search or fetch.
 For each state given, takes the IRS list (irs-data branch), keeps groups whose own website is in their IRS filing, reads the home
 page and up to 6 inner pages (adopt, fees, application, about, foster, volunteer, events) with the polite fetcher (robots.txt
-respected, directories refused), and writes out/<ST>/part-NNN.json (50 groups each) plus out/<ST>/index.json.
+respected, directories refused), and writes out/<ST>/part-NNN.json (10 groups each) plus out/<ST>/index.json.
 Read-only on the web; never keeps personal names or street addresses (the IRS list has none)."""
 import json, os, re, sys, urllib.request, concurrent.futures as cf
 from urllib.parse import urlparse
@@ -56,7 +56,7 @@ def main():
             res = list(ex.map(read_group, todo))
         d = Path("out") / st; d.mkdir(parents=True, exist_ok=True)
         good = [r for r in res if r["pages"]]
-        parts = [good[i:i + 50] for i in range(0, len(good), 50)]
+        parts = [good[i:i + 10] for i in range(0, len(good), 10)]
         for i, p in enumerate(parts, 1):
             (d / f"part-{i:03d}.json").write_text(json.dumps(p, ensure_ascii=False))
         (d / "index.json").write_text(json.dumps({"state": st, "irs_groups": len(groups), "with_website": len(todo), "read": len(good), "parts": len(parts),

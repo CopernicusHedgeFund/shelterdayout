@@ -9,9 +9,6 @@ on:
         required: true
 permissions:
   contents: write
-concurrency:
-  group: rescue-prefetch
-  cancel-in-progress: false
 jobs:
   read:
     runs-on: ubuntu-latest
@@ -30,6 +27,10 @@ jobs:
         run: |
           git config --global user.name shelterdayout-bot && git config --global user.email hello@shelterdayout.com
           R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
-          git clone -q --depth 1 -b rescue-pages "$R" /tmp/rp 2>/dev/null || (mkdir /tmp/rp && cd /tmp/rp && git init -q -b rescue-pages && git remote add origin "$R")
-          cd /tmp/rp && for d in "$GITHUB_WORKSPACE"/out/*/; do s=$(basename "$d"); rm -rf "$s"; cp -r "$d" "$s"; done
-          git add -A && git commit -qm "Pre-read pages: ${{ inputs.states }}" && git push -q origin rescue-pages
+          for try in 1 2 3 4 5; do
+            rm -rf /tmp/rp
+            git clone -q --depth 1 -b rescue-pages "$R" /tmp/rp 2>/dev/null || (mkdir /tmp/rp && cd /tmp/rp && git init -q -b rescue-pages && git remote add origin "$R")
+            cd /tmp/rp && for d in "$GITHUB_WORKSPACE"/out/*/; do s=$(basename "$d"); rm -rf "$s"; cp -r "$d" "$s"; done
+            git add -A && git commit -qm "Pre-read pages: ${{ inputs.states }}" && git push -q origin rescue-pages && break
+            sleep $((RANDOM % 20 + 5))
+          done
