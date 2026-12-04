@@ -1181,5 +1181,85 @@
   "addr_pass": "2026-12-04",
   "irs_since": "2019-01",
   "zip": "37174"
+ },
+ {
+  "ein": "813018101",
+  "org": "Lucky Farms Animal Rescue",
+  "city": "Bethpage",
+  "foster_based": true,
+  "url": "https://www.luckyfarmsrescue.org/",
+  "adopt_url": "https://www.luckyfarmsrescue.org/adoptables",
+  "apply_url": "https://www.luckyfarmsrescue.org/pre-application",
+  "foster_url": "https://www.luckyfarmsrescue.org/adoptables",
+  "animals": "Dogs",
+  "focus": "Giant breeds such as St. Bernards, Great Danes and Mastiffs, plus mixed, senior and special needs dogs",
+  "nonprofit": "501(c)(3)",
+  "serves": "Foster homes mostly in Tennessee, Georgia, North Carolina, South Carolina and Virginia",
+  "home_visit": false,
+  "fees": "St. Bernards, Great Danes, Mastiffs: $600 under 12 months, $500 ages 1 to 3, $400 age 4+; seniors, mixed and special needs case by case",
+  "fee_table": [
+   {
+    "who": "Giant breeds 0-12 months",
+    "fee": "$600"
+   },
+   {
+    "who": "Giant breeds 1-3 years",
+    "fee": "$500"
+   },
+   {
+    "who": "Giant breeds 4+ years",
+    "fee": "$400"
+   }
+  ],
+  "requirements": [
+   "All pets in the home spayed or neutered unless medically ill-advised",
+   "All pets current on rabies and parvo/distemper vaccines, dogs on heartworm preventative",
+   "Vet must be allowed to release records",
+   "Reply within 24 hours when contacted",
+   "Adopter must travel to the foster home to pick up the dog, with exceptions for seniors and special needs dogs"
+  ],
+  "included": [
+   "spay/neuter if age appropriate",
+   "vaccinations",
+   "vet check"
+  ],
+  "breeds": [
+   "Saint Bernard",
+   "Great Dane",
+   "Mastiff"
+  ],
+  "sources": "Public shelters, owner surrenders and abuse or neglect cases",
+  "about": "Lucky Farms Animal Rescue is a volunteer, foster-based dog rescue in Bethpage, Tennessee that is not breed specific but emphasizes giant breeds, which do not thrive in shelters. It takes dogs from public shelters, owner surrenders and abuse or neglect cases, with foster homes mostly in Tennessee, Georgia, the Carolinas and Virginia. Dogs get medical care and behavior assessments before adoption. Adopters apply online, and incomplete applications are not processed.",
+  "process": [
+   "Read the requirements and complete the pre-application questions",
+   "Submit the online adoption application with vet release",
+   "Reply within 24 hours when a volunteer contacts you",
+   "Travel to the foster home to pick up your adopted dog"
+  ],
+  "state": "TN",
+  "source": "irs",
+  "checked_on": "2026-12-04",
+  "addr_pass": "2026-12-04",
+  "irs_since": "2016-08",
+  "zip": "37022"
+ },
+ {
+  "ein": "813629493",
+  "org": "Unity for Animals",
+  "city": "Memphis",
+  "foster_based": true,
+  "url": "https://unityforanimals.com",
+  "animals": "Dogs, Cats",
+  "serves": "Memphis, Tennessee area",
+  "founded": 2016,
+  "nonprofit": "501(c)(3)",
+  "donate_url": "https://unityforanimals.com/donate/",
+  "about": "Unity for Animals is a Memphis, Tennessee nonprofit founded in 2016 that provides a foster home for dogs and cats until they can move to rescues or permanent adopters. It works with the community and other rescues to give animals a safe place as they transition between shelters, and recruits volunteers to help with animal care and adoption and fundraising events.",
+  "state": "TN",
+  "source": "irs",
+  "checked_on": "2026-12-04",
+  "addr_pass": "2026-12-04",
+  "irs_since": "2017-05",
+  "zip": "38117"
  }
 ]
