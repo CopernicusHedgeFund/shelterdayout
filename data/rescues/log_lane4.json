@@ -24,5 +24,18 @@
   "skipped": 8,
   "todo_left": 763,
   "note": "Run 2. Page reader dispatch was refused by the harness, so pages were read with the web-fetch agent (small batches). Lucky Cat Rescue is in Baltimore MD (out_of_state). GreySave site shows a California address, so kept name-only. Several sites blocked by robots or verification pages."
+ },
+ {
+  "date": "2026-12-04",
+  "state": "PA",
+  "step": "3b",
+  "groups_checked": 66,
+  "records_saved": 53,
+  "with_page": 17,
+  "name_only": 36,
+  "existing": 1,
+  "skipped": 13,
+  "todo_left": 697,
+  "note": "Run 3. Page reader worked (one batch collision lost a result set; re-sent). Most searches returned only directory sites, so many groups saved name-only. Arctic Spirit Rescue closed (gone). Marked not_rescue: TNR, equine, vet-fund and wheelchair charities. with_page counts the 17 new records that pass rescues.why_not."
  }
 ]
