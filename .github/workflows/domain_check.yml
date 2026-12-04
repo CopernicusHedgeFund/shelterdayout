@@ -1,0 +1,30 @@
+name: domain check
+# On demand: asks the public domain registries (RDAP) whether names are registered. Prints position and result only, never the names.
+on:
+  workflow_dispatch:
+    inputs:
+      names:
+        description: comma-separated domain names
+        required: true
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - env:
+          NAMES: ${{ inputs.names }}
+        run: |
+          i=0
+          for n in $(echo "$NAMES" | tr ',' ' '); do
+            i=$((i+1))
+            case "$n" in
+              *.com) u="https://rdap.verisign.com/com/v1/domain/$n" ;;
+              *.org) u="https://rdap.publicinterestregistry.org/rdap/domain/$n" ;;
+              *) echo "R $i skip"; continue ;;
+            esac
+            c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 15 "$u")
+            if [ "$c" = "429" ] || [ "$c" = "000" ]; then sleep 5; c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 15 "$u"); fi
+            echo "R $i $c"
+            sleep 1
+          done
