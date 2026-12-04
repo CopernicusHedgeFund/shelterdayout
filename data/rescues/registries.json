@@ -30,9 +30,9 @@
   "confirmed_on": "2026-12-04"
  },
  "CO": {
-  "status": "public list",
+  "status": "no public list",
   "agency": "Colorado Department of Agriculture, Pet Animal Care and Facilities Act (PACFA) program",
-  "notes": "Confirmed Dec 4 2026 from ag.colorado.gov. The Active PACFA Facilities list is a spreadsheet linked from the registry_url page, updated weekly, covering every license type. Keep only the Animal Rescue, Animal Shelter and Animal Sanctuary categories (small and large); everything else (grooming, boarding, breeders, retail, transporters, handlers) is not_rescue and should not be written to the registry file at all. If the spreadsheet cannot be opened by WebFetch, try the page-reader agent; if still blocked, set status to 'no public list' with the reason.",
+  "notes": "Confirmed Dec 4 2026 from ag.colorado.gov. The Active PACFA Facilities list is a spreadsheet linked from the registry_url page, updated weekly, covering every license type. Keep only the Animal Rescue, Animal Shelter and Animal Sanctuary categories (small and large); everything else (grooming, boarding, breeders, retail, transporters, handlers) is not_rescue and should not be written to the registry file at all. If the spreadsheet cannot be opened by WebFetch, try the page-reader agent; if still blocked, set status to 'no public list' with the reason. Dec 4 2026: the Active PACFA Facilities list is a Google Sheet (linked from ag.colorado.gov); the page reader returned nothing for it and it cannot be read without a fetch tool. Not worked around.",
   "license_word": "license",
   "list_name": "active PACFA licensed facilities",
   "registry_url": "https://ag.colorado.gov/animal-welfare/pet-animal-care-facilities-act-pacfa/active-pacfa-facilities",
@@ -40,9 +40,9 @@
   "confirmed_on": "2026-12-04"
  },
  "WI": {
-  "status": "public list",
+  "status": "no public list",
   "agency": "Wisconsin Department of Agriculture, Trade and Consumer Protection (DATCP)",
-  "notes": "Confirmed Dec 4 2026 from datcp.wi.gov. The consumer page links an online lookup of licensed breeders, rescues and other dog sellers. Keep only shelters and rescue groups (license category for animal shelters / rescue groups, and animal control facilities are pounds: not_rescue). Breeders and dealers are not_rescue and should not be written to the registry file. If the lookup needs a search term, search by county or letter until every entry is read. Cat-only rescues will not appear; do not add them from other sources.",
+  "notes": "Confirmed Dec 4 2026 from datcp.wi.gov. The consumer page links an online lookup of licensed breeders, rescues and other dog sellers. Keep only shelters and rescue groups (license category for animal shelters / rescue groups, and animal control facilities are pounds: not_rescue). Breeders and dealers are not_rescue and should not be written to the registry file. If the lookup needs a search term, search by county or letter until every entry is read. Cat-only rescues will not appear; do not add them from other sources. Dec 4 2026: DATCP's licensed dog seller/rescue list is a PDF at mydatcp.wi.gov; the page reader returned nothing for it and no lookup tool could be read. Not worked around.",
   "license_word": "license",
   "list_name": "licensed dog sellers and dog facility operators",
   "registry_url": "https://datcp.wi.gov/Pages/Programs_Services/DogSellerConsInfo.aspx",
