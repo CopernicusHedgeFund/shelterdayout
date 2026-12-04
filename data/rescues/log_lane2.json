@@ -128,5 +128,18 @@
   "skipped": 0,
   "todo_left": 2511,
   "note": "Address/phone/PO Box/Facebook pass over all 99 TX records lacking addr_pass (71 from pre-read, 28 via page reader; 7 sites unreadable twice). IN/AL/WV/VT already had addr_pass. Remaining todo groups have no website on file (search method next)."
+ },
+ {
+  "date": "2026-12-04",
+  "state": "TX",
+  "step": "3b (search method)",
+  "groups_checked": 6,
+  "records_saved": 6,
+  "with_page": 0,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 1667,
+  "note": "Austin groups: 2 searches each returned only directories (Petfinder, Adopt a Pet, Best Friends, Chewy), no own sites; 4 more searched once and left todo. Run stopped early: search method yields almost no own websites; reader not used."
  }
 ]
