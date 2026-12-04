@@ -1,0 +1,10 @@
+name: irs probe
+on: { workflow_dispatch: {} }
+permissions: {}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/irs_epostcard_probe.py
