@@ -29,7 +29,7 @@ GUIDES = {
 <h2>What you learn about the animal</h2><p>This is the rescue's main advantage. A foster family can tell you whether the dog is house-trained, how the cat behaves with children, and what happens when the animal is left alone. Shelter staff often know less, because a kennel is not a home.</p>
 <h2>Cost</h2><p>Rescue fees are often higher than shelter fees. Rescues receive no city or county money, and the fee helps cover vet care for all their animals.</p>
 <h2>Which is right for you</h2><ul><li>Choose a <b>shelter</b> if you want to meet many animals in one visit and adopt quickly.</li><li>Choose a <b>rescue</b> if you want an animal whose behavior in a home is already known, or a particular breed or type.</li></ul><p>Either way you are giving a home to an animal that needs one.</p>
-<h2>Are rescues regulated?</h2><p>In most states, no. A few states license or register rescue groups and publish the list. This directory covers those states, so each rescue here can be checked against an official record.</p>""",
+<h2>Are rescues regulated?</h2><p>In most states, no. A few states license or register rescue groups and publish the list. Everywhere, a rescue that is a registered charity appears on the IRS public list. Every rescue in this directory is checked against one of those records, and its page says which.</p>""",
         [("Is a rescue better than a shelter?", "Neither is better. Shelters are quicker and let you meet many animals; rescues know each animal's behavior in a home. Both place animals that need homes."),
          ("Do rescues have a building I can visit?", "Usually not. Most keep animals in foster homes, so you apply first and meet the animal by appointment or at an adoption event."),
          ("Why are rescue fees higher?", "Rescues get no government funding, and fees help pay for spay or neuter, vaccines, microchips and medical care for every animal they take in.")]),
@@ -38,7 +38,7 @@ GUIDES = {
         "How to Tell If a Rescue Is Legitimate",
         "Signs of a trustworthy dog or cat rescue and warning signs of a scam or a badly run group, plus how to check a rescue's state license.",
         """<p class="lede">Most rescues are run by honest volunteers. A few are not, and some online \"rescues\" are scams with no animals at all. Here is how to check.</p>
-<h2>Check the state's list</h2><p>Some states license or register rescue groups and publish the list. If the rescue is in one of those states, look it up. Every rescue on this site links to the state list it appears on, and shows its license number where the state gives one.</p>
+<h2>Check the official record</h2><p>Some states license or register rescue groups and publish the list. If the rescue is in one of those states, look it up there. In any state, look up its charity status with the IRS. Every rescue on this site links to the record it was checked against and shows its license number or EIN.</p>
 <h2>Good signs</h2><ul>
 <li><b>It is a registered nonprofit.</b> In the United States you can look up a charity's tax-exempt status with the IRS Tax Exempt Organization Search.</li>
 <li><b>You get vet records.</b> Spay or neuter, vaccines and any treatment, with the clinic's name.</li>
@@ -56,7 +56,7 @@ GUIDES = {
 <li><b>No refund or return policy</b>, and nobody who will answer questions after you pay.</li></ul>
 <h2>If something feels wrong</h2><p>Walk away; there are many good rescues. If you paid a scammer, report it to your bank or card company at once, and to the Federal Trade Commission. Concerns about animal care at a real rescue go to the agency that licenses it, in states that have one, or to local animal control.</p>
 <h2>What a license does and does not mean</h2><p>A state license means the group has registered with the state and met its requirements. It does not promise that every adoption goes well. Use it together with the other signs here.</p>""",
-        [("How do I check a rescue's license?", "In states that license rescues, the agriculture department or a similar agency publishes the list. Each rescue page on this site links straight to the list that rescue is on."),
+        [("How do I check a rescue's license?", "In states that license rescues, the agriculture department or a similar agency publishes the list. In other states there is no license to check, so look up the rescue's charity status with the IRS. Each rescue page on this site links to the record that rescue is on."),
          ("Do real rescues ask for money before I meet the animal?", "Some ask for a small application fee, but the adoption fee is normally paid when you adopt, after you have met the animal. A demand for full payment up front to hold or ship an animal is a warning sign."),
          ("Are all rescues nonprofits?", "Most are registered charities, and many states that license rescues expect it. A group that is not a registered nonprofit is not always a scam, but ask why.")]),
 

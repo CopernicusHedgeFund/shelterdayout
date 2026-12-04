@@ -73,8 +73,8 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
    Records use `"ein": "<from the IRS file>"` and `"source": "irs"` instead of `license_no`. A group whose own website shows it is
    not a dog or cat rescue that adopts to the public: mark `not_rescue`, save no record. Never copy a street address or a person's
    name from anywhere. A state is finished when it has no `todo` left; then move to the next state in the order.
-   These records are saved and checked like any other, but pages for IRS-list states are not built yet (rescue_site.py leaves them
-   out until their page wording is ready), so do not expect a page count for them.
+   These records are saved like any other. `python3 rescues.py check` does not report IRS-list states; to see how many of a
+   state's records are full enough for a page, count the ones where `rescues.why_not(record)` is empty.
 4. **Discover.** States missing from registries.json: check the next 6 (alphabetical) the same way and add an entry for each.
 5. **Monthly comparison.** If every `public list` state is finished: take the one with the oldest `rechecked_on` if that is
    more than 30 days ago. Re-read the official list. Groups no longer on it: remove their record and mark the registry
