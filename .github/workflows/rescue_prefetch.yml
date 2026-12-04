@@ -1,0 +1,35 @@
+name: rescue pages pre-read
+# On demand: reads rescue groups' own websites (addresses from their IRS filings) and saves the page text to the rescue-pages branch,
+# one folder per state, so research runs can write records without searching or fetching. Read-only; robots.txt respected.
+on:
+  workflow_dispatch:
+    inputs:
+      states:
+        description: "State codes, space separated (e.g. TX FL PA)"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: rescue-prefetch
+  cancel-in-progress: false
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read pages
+        env:
+          STATES: ${{ inputs.states }}
+        run: python3 -I tools/rescue_prefetch.py
+      - name: Save
+        if: always()
+        run: |
+          git config --global user.name shelterdayout-bot && git config --global user.email hello@shelterdayout.com
+          R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git clone -q --depth 1 -b rescue-pages "$R" /tmp/rp 2>/dev/null || (mkdir /tmp/rp && cd /tmp/rp && git init -q -b rescue-pages && git remote add origin "$R")
+          cd /tmp/rp && for d in "$GITHUB_WORKSPACE"/out/*/; do s=$(basename "$d"); rm -rf "$s"; cp -r "$d" "$s"; done
+          git add -A && git commit -qm "Pre-read pages: ${{ inputs.states }}" && git push -q origin rescue-pages
