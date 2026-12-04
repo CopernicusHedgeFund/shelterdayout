@@ -23,8 +23,8 @@ jobs:
               *.org) u="https://rdap.publicinterestregistry.org/rdap/domain/$n" ;;
               *) echo "R $i skip"; continue ;;
             esac
-            c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 15 "$u")
-            if [ "$c" = "429" ] || [ "$c" = "000" ]; then sleep 5; c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 15 "$u"); fi
+            c=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "$u" || true)
+            if [ "$c" = "429" ] || [ "$c" = "000" ]; then sleep 5; c=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "$u" || true); fi
             echo "R $i $c"
             sleep 1
           done
