@@ -68,5 +68,19 @@
   "todo_left": 843,
   "note": "Lane 8 fast-path: MD pre-read parts 2-8 of 10 done (VA and NJ pre-read already finished). 48 records saved, 15 not_rescue, 1 gone (Dogs XL suspended). MD todo 290 (parts 9-10 pre-read remain, then 8 groups' worth plus no-website groups); NJ 553 todo have no website on file; MS, KS, NH registries not yet written.",
   "_run": "lane8-s5"
+ },
+ {
+  "date": "2026-12-04",
+  "state": "MD/KS/MS",
+  "step": "3a",
+  "groups_checked": 57,
+  "records_saved": 35,
+  "with_page": null,
+  "name_only": 9,
+  "existing": 2,
+  "skipped": 22,
+  "todo_left": null,
+  "note": "Lane 8 fast-path: MD pre-read parts 9-10 (MD pre-read finished), KS registry written + parts 1-4 (KS pre-read finished), MS registry written + part 1 of 3. NH registry written (not started). KS/MS/NH registries built by name sorting. PALS KS home page carries injected spam text, ignored. MD todo 276, KS 140, MS 173, NH 106 (no-website groups remain after pre-read).",
+  "_run": "lane8-s6"
  }
 ]
