@@ -54,5 +54,19 @@
   "todo_left": 907,
   "note": "Lane 8 fast-path: NJ pre-read parts 8-13 of 13 done (all NJ pre-read finished; 553 NJ todo have no website on file). MD registry written (460 IRS entries: 12 existing, 85 not_rescue by name) and MD pre-read part 1 of 10 done (5 records; DPR of PA and Kitty Colony marked out_of_state). MD todo 354, NJ todo 553.",
   "_run": "lane8-s4"
+ },
+ {
+  "date": "2026-12-04",
+  "state": "MD",
+  "step": "3a",
+  "groups_checked": 64,
+  "records_saved": 48,
+  "with_page": 20,
+  "name_only": 10,
+  "existing": 0,
+  "skipped": 16,
+  "todo_left": 843,
+  "note": "Lane 8 fast-path: MD pre-read parts 2-8 of 10 done (VA and NJ pre-read already finished). 48 records saved, 15 not_rescue, 1 gone (Dogs XL suspended). MD todo 290 (parts 9-10 pre-read remain, then 8 groups' worth plus no-website groups); NJ 553 todo have no website on file; MS, KS, NH registries not yet written.",
+  "_run": "lane8-s5"
  }
 ]
