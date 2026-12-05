@@ -11290,7 +11290,39 @@
   "animals": "Dogs",
   "focus": "Bulldogs",
   "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "adopt_url": "https://dfwbulldogrescue.org/bulldogs/available-bulldogs/",
+  "apply_url": "https://dfwbulldogrescue.org/about-us/how-to-adopt-a-bulldog/",
+  "volunteer_url": "https://dfwbulldogrescue.org/about-us/volunteer/",
+  "donate_url": "https://dfwbulldogrescue.org/donate/",
+  "events_url": "https://dfwbulldogrescue.org/events/",
+  "foster_based": true,
+  "app_fee": "$20 non-refundable application processing fee",
+  "home_visit": true,
+  "email_main": "info@dfwbulldogrescue.org",
+  "requirements": [
+   "minimum age 21",
+   "dogs live indoors as family members, no chaining",
+   "all pets in the home spayed or neutered, current on rabies and distemper, heartworm tested and on prevention",
+   "fenced yard preferred",
+   "vet references and home visit"
+  ],
+  "adopt_area_rule": "Does not ship bulldogs; approved adopters must drive to meet the dog",
+  "included": [
+   "spay/neuter and other needed surgeries",
+   "vaccinations including rabies",
+   "microchip",
+   "veterinary exams and lab workup",
+   "x-rays if needed",
+   "medications"
+  ],
+  "about": "Lone Star Bulldog Club Rescue is the rescue arm of the Lone Star Bulldog Club, the Dallas-Fort Worth chapter of the Bulldog Club of America. It takes in lost, abandoned and surrendered bulldogs and places them in foster homes until a match is found. Adopters apply online, pay a small application processing fee that covers volunteer home visits and vet reference checks, and must drive to meet their dog because the group does not ship bulldogs. Adoption donations cover spay or neuter, vaccines, microchip and veterinary care.",
+  "process": [
+   "Complete and submit the adoption application",
+   "Pay the $20 non-refundable application fee",
+   "Volunteers check vet references and do a home visit",
+   "Once approved, drive to meet a matched bulldog and sign the adoption contract"
+  ]
  },
  {
   "state": "TX",
@@ -11641,6 +11673,137 @@
   "source": "irs",
   "irs_since": "2025-05",
   "zip": "79938",
+  "checked_on": "2026-12-05",
+  "addr_pass": "2026-12-05"
+ },
+ {
+  "state": "TX",
+  "org": "Animal Rescue League of El Paso",
+  "city": "El Paso",
+  "ein": "742729189",
+  "source": "irs",
+  "irs_since": "2000-01",
+  "url": "https://arlep.org/",
+  "adopt_url": "https://www.arlep.org/adopt/dogs",
+  "apply_url": "https://www.arlep.org/adopt/application",
+  "volunteer_url": "https://www.arlep.org/faqs",
+  "animals": "Dogs, Cats",
+  "focus": "No-kill shelter for stray, abandoned and orphaned companion animals",
+  "address": "7256 La Junta, Canutillo, TX 79835",
+  "mailing": "PO Box 13055, El Paso, TX 79913",
+  "zip": "79835",
+  "hours": "Shelter open every day 11:30 a.m. to 4:00 p.m., some holiday exceptions; call before visiting",
+  "phone": "(915) 877-5002",
+  "email_main": "info@arlep.org",
+  "placed": "27,000 lives saved (as stated on the site)",
+  "home_visit": false,
+  "requirements": [
+   "minimum age 21",
+   "identification with current address",
+   "landlord consent if renting",
+   "able and willing to spend the time and money to care for the animal for life",
+   "home visit may be requested"
+  ],
+  "surrender": "Takes owner surrenders based on space available at the shelter; call the office",
+  "meet": "Visit the shelter in Canutillo during open hours or apply online; applicants are screened before adoption.",
+  "about": "Animal Rescue League of El Paso is a no-kill shelter that cares for stray, abandoned and orphaned dogs and cats while it looks for lifelong homes. Its shelter is on La Junta in Canutillo and is open every day from late morning to mid afternoon. Adopters are screened with an application and reference check, must be at least 21, and may get a home visit. The site says the league has saved 27,000 lives. It also offers pet owner education, owner surrender by appointment and a volunteer program with monthly orientation.",
+  "process": [
+   "Complete the adoption application online or at the shelter",
+   "The league reviews your application and references",
+   "Sign an adoption contract if approved",
+   "Take your new pet home"
+  ],
+  "volunteer_roles": [
+   "fostering",
+   "shelter maintenance",
+   "office assistance"
+  ],
+  "services": [
+   "pet owner education"
+  ],
+  "checked_on": "2026-12-05",
+  "addr_pass": "2026-12-05"
+ },
+ {
+  "state": "TX",
+  "org": "MuttLove Dog Rescue",
+  "city": "El Paso",
+  "ein": "813470015",
+  "source": "irs",
+  "irs_since": "2025-05",
+  "zip": "79904",
+  "url": "https://muttlovin.weebly.com/",
+  "foster_url": "https://muttlovin.weebly.com/foster-for-us.html",
+  "animals": "Dogs",
+  "foster_based": true,
+  "focus": "Dogs most in need: older, sick or injured dogs and dogs needing training",
+  "sources": "Strays, dogs pulled from City of El Paso Animal Services and some owner rehomes",
+  "included": [
+   "full vaccinations including up to three DHPP rounds for puppies and bordetella",
+   "heartworm test and prevention",
+   "treatment for existing injury or illness",
+   "limited behavioral training support"
+  ],
+  "special": "Does not take dogs with a history of aggression",
+  "about": "MuttLove Dog Rescue is a 100 percent foster-based dog rescue in El Paso, Texas. It takes strays, pulls dogs from City of El Paso Animal Services and rehomes some dogs, favoring older, sick, injured or hard-to-place dogs over easy adoptions. Each dog is fully vaccinated, tested for heartworm and put on prevention, and treated for existing medical problems before adoption, and the directors offer limited training help to adopters. The group does not accept dogs with a history of aggression.",
+  "checked_on": "2026-12-05",
+  "addr_pass": "2026-12-05"
+ },
+ {
+  "state": "TX",
+  "org": "Chihuahuan Desert Animal Shelter and Sanctuary",
+  "city": "El Paso",
+  "ein": "415034065",
+  "source": "irs",
+  "irs_since": "2026-03",
+  "zip": "79911",
+  "url": "https://chihuahuandesertanimals.org/",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "El Paso, Do\u00f1a Ana County and nearby communities",
+  "phone": "(915) 299-7112",
+  "special": "Kitten nursery; takes bunnies when available",
+  "about": "Chihuahuan Desert Animal Shelter and Sanctuary is a foster-based, no-kill rescue serving El Paso, Do\u00f1a Ana County and nearby communities. It takes in dogs, cats and bunnies, cares for them in foster homes and helps them find new families, and runs a kitten nursery. The group is a 501(c)(3) nonprofit and funds food, supplies and vet care through one-time gifts and a monthly giving society, and it takes owner surrenders through a separate page.",
+  "checked_on": "2026-12-05",
+  "addr_pass": "2026-12-05"
+ },
+ {
+  "state": "TX",
+  "org": "Caring Hearts Rescue",
+  "city": "El Paso",
+  "ein": "301302814",
+  "source": "irs",
+  "irs_since": "2022-05",
+  "zip": "79936",
+  "url": "https://www.caringheartsanimalrescue.org/",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "checked_on": "2026-12-05",
+  "addr_pass": "2026-12-05"
+ },
+ {
+  "state": "TX",
+  "org": "Pets Alive El Paso",
+  "city": "El Paso",
+  "ein": "743006666",
+  "source": "irs",
+  "irs_since": "2001-11",
+  "zip": "79996",
+  "url": "https://www.petsaliveelpaso.org/",
+  "checked_on": "2026-12-05",
+  "addr_pass": "2026-12-05"
+ },
+ {
+  "state": "TX",
+  "org": "Huckleberry Hound Dog Rescue of El Paso",
+  "city": "El Paso",
+  "ein": "471621201",
+  "source": "irs",
+  "irs_since": "2016-01",
+  "zip": "79936",
+  "url": "https://hhdrep.site123.me/",
+  "animals": "Dogs",
   "checked_on": "2026-12-05",
   "addr_pass": "2026-12-05"
  }
