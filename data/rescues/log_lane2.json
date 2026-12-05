@@ -492,5 +492,18 @@
   "skipped": 34,
   "todo_left": 1063,
   "note": "Used WebSearch blocked_domains (Petfinder, Adopt a Pet, Chewy, GuideStar etc.) so own sites surfaced; 11 full records (Tibetan Mastiff Rescue, Biscuits Cat Haven, Dora's Dawgs & Katz, Central Texas Dachshund Rescue, Best Friends FurEver, German Shepherd Rescue of Central Texas, Safe Haven Animal Rescue, Blue Dog Rescue, Shadow Cats, Peewee's, Zoey Group). Reader failed on tootsiedogrescue.com, hcaltx.org, gingerspetrescue.org, pawsitivekarmarescue.org, sarasanctuary.org, texasbarksquad1.godaddysites.com, paw4thefoundation.org (name-only). baileyshope.org is a hijacked shop (not used). Spay/neuter clinics, pet pantries and sanctuaries marked not_rescue. Cities: Springtown, Richardson, Odessa, Royse City, El Paso, Irving, Tomball, Spring, Humble, Round Rock, Seguin, Lubbock, Fort Worth, Corpus Christi, Boerne."
+ },
+ {
+  "date": "2026-12-05",
+  "state": "TX",
+  "step": "3b search method (lane 2)",
+  "groups_checked": 52,
+  "records_saved": 42,
+  "with_page": 0,
+  "name_only": 38,
+  "existing": 0,
+  "skipped": 3,
+  "todo_left": 1025,
+  "note": "Searched with directory domains blocked to find own sites. Full records: Dashing Dog Rescue; partial: ARF of Texas, Rita B Huff. Reader failed on threethornranchrescue.org, sites.google.com sit-happens; aychihuahuarescue.org returned empty text (JS site); labrescuenorthtexas.org site contains injected spam text so saved name-only without url. Texas Homeward Bound (Houston) is not the Burleson Homeward Bound group, not used."
  }
 ]
