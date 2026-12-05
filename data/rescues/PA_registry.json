@@ -713,7 +713,8 @@
   "name": "LEVER FOUNDATION INC",
   "city": "Lancaster",
   "ein": "823445472",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "foundation"
  },
  {
   "name": "OPERATION SCARLET INC",
@@ -866,7 +867,8 @@
   "name": "PLEASE DONT LITTER",
   "city": "Mechanicsburg",
   "ein": "760788757",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "spay/neuter advocacy"
  },
  {
   "name": "SPERANZA ANIMAL RESCUE INC",
@@ -1313,7 +1315,8 @@
   "name": "TRAILS END CONSERVANCY",
   "city": "Hermitage",
   "ein": "454311591",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "conservancy"
  },
  {
   "name": "FLOOD CITY ANIMAL PROJECT INC",
@@ -1344,7 +1347,8 @@
   "name": "RIVERSIDE RESCUE AND RECOVERY",
   "city": "Johnstown",
   "ein": "424013113",
-  "status": "todo"
+  "status": "gone",
+  "note": "no trace of an animal group found"
  },
  {
   "name": "STRUGGLES TO SNUGGLES ANIMAL RESCUE INC",
@@ -1475,7 +1479,7 @@
   "name": "SOCIETY FOR PRESERVATION OF ANIMAL",
   "city": "Camp Hill",
   "ein": "232099002",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "SUSAN GIBLIN FOUNDATION FOR ANIMAL WELLNESS AND WELFARE INC",
@@ -1719,7 +1723,8 @@
   "name": "LONESOME CRITTERS RANCH",
   "city": "Bloomsburg",
   "ein": "450614582",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "ranch"
  },
  {
   "name": "PA PETS INC",
@@ -2025,7 +2030,8 @@
   "name": "BEST BOY FOUNDATION",
   "city": "Ambler",
   "ein": "393747859",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "foundation"
  },
  {
   "name": "HART 2 HEART ANIMAL RESCUE",
@@ -2141,7 +2147,8 @@
   "name": "HAPPY HEART-HAPPY HOME FARM AND RESCUE",
   "city": "Glen Mills",
   "ein": "825263851",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horse sanctuary"
  },
  {
   "name": "ABOVE AND BEYOND ENGLISH SETTER RESCUE",
@@ -2234,7 +2241,8 @@
   "name": "CHRISTIAN FAITH MINISTRIES",
   "city": "Jim Thorpe",
   "ein": "352265081",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "ministry"
  },
  {
   "name": "PAWS AND CLAWS RESCUE INCORPORATED",
@@ -2296,7 +2304,8 @@
   "name": "ARMINS RANCH INC",
   "city": "Lewistown",
   "ein": "422053580",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "ranch"
  },
  {
   "name": "LOVING CARE CAT RESCUE",
@@ -2327,13 +2336,14 @@
   "name": "HOUND HUNTERS OF NEPA",
   "city": "Nazareth",
   "ein": "464452613",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "lost pet recovery"
  },
  {
   "name": "PETS IN NEED INC",
   "city": "Nazareth",
   "ein": "232624347",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "RUFF LIFE RESCUE & REHABILITATION INC",
@@ -2473,7 +2483,7 @@
   "name": "BELLA REED PIT BULL RESCUE INC",
   "city": "Southampton",
   "ein": "462146398",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "PHILADOPTABLES",
@@ -2541,13 +2551,14 @@
   "name": "THE BEAGLES OF RANDOM WALK FARM FOUNDATION",
   "city": "Telford",
   "ein": "472507670",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "GOODBOY DOG RECOVERY",
   "city": "Uppr Chichstr",
   "ein": "991812212",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "lost dog recovery"
  },
  {
   "name": "HORSE ANGELS RESCUE",
@@ -2559,13 +2570,13 @@
   "name": "JOYNERS FURREEDOM RESCUE INC",
   "city": "Uppr Chichstr",
   "ein": "422949999",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "RAGS 2 RICHES ANIMAL RESCUE",
   "city": "Uppr Chichstr",
   "ein": "812733175",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "CITY OF ELDERLY LOVE",
@@ -2595,13 +2606,15 @@
   "name": "CANINE SERVICE PALS INC",
   "city": "Wexford",
   "ein": "822538826",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "service dog training"
  },
  {
   "name": "FOOD FOR FURRY FRIENDS INC",
   "city": "Wexford",
   "ein": "842388558",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "pet food bank"
  },
  {
   "name": "GOING HOME GREYHOUNDS INC",
@@ -2625,19 +2638,21 @@
   "name": "LYCOMING ANIMAL PROTECTION SOCIETY INC",
   "city": "Williamsport",
   "ein": "232675714",
-  "status": "todo"
+  "status": "existing",
+  "note": "Lycoming Animal Protection Society (LAPS)"
  },
  {
   "name": "LYCOMING COUNTY SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
   "city": "Williamsport",
   "ein": "240857714",
-  "status": "todo"
+  "status": "existing",
+  "note": "Lycoming County SPCA"
  },
  {
   "name": "THE MEOW HOUSE",
   "city": "Williamsport",
   "ein": "232812244",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "FOUR THE PAWS",
@@ -2700,7 +2715,7 @@
   "name": "KINDRED HEARTS ANIMAL RESCUE & SANCTUARY",
   "city": "Bedford",
   "ein": "995081518",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "AMERICAN HERITAGE HORSE RESCUE INC",
@@ -2750,7 +2765,7 @@
   "name": "PA CARING HEARTS",
   "city": "Breinigsville",
   "ein": "842284064",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "SANCTUARY AT HAAFSVILLE",
@@ -2763,7 +2778,7 @@
   "name": "FURRY FRIENDS NETWORK",
   "city": "Carlisle",
   "ein": "251881510",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "PHOENIX RESCUE GROUP",
@@ -2775,7 +2790,8 @@
   "name": "TRAPPED IN A PECULIAR WORLD",
   "city": "Carlisle",
   "ein": "863644820",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "no animal adoption found"
  },
  {
   "name": "FARMERS UNION COMPANY FOR THE RECOVERY OF STOLEN HORSES AND",
@@ -2811,7 +2827,8 @@
   "name": "MONTGOMERY COUNTY SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
   "city": "Conshohocken",
   "ein": "231425036",
-  "status": "todo"
+  "status": "existing",
+  "note": "Montgomery County SPCA"
  },
  {
   "name": "DOG TRAINING FEDERATION INC",
