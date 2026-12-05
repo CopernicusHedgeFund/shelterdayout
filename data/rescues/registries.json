@@ -30,24 +30,42 @@
   "confirmed_on": "2026-12-04"
  },
  "CO": {
-  "status": "no public list",
-  "agency": "Colorado Department of Agriculture, Pet Animal Care and Facilities Act (PACFA) program",
-  "notes": "Confirmed Dec 4 2026 from ag.colorado.gov. The Active PACFA Facilities list is a spreadsheet linked from the registry_url page, updated weekly, covering every license type. Keep only the Animal Rescue, Animal Shelter and Animal Sanctuary categories (small and large); everything else (grooming, boarding, breeders, retail, transporters, handlers) is not_rescue and should not be written to the registry file at all. If the spreadsheet cannot be opened by WebFetch, try the page-reader agent; if still blocked, set status to 'no public list' with the reason. Dec 4 2026: the Active PACFA Facilities list is a Google Sheet (linked from ag.colorado.gov); the page reader returned nothing for it and it cannot be read without a fetch tool. Not worked around.",
-  "license_word": "license",
-  "list_name": "active PACFA licensed facilities",
-  "registry_url": "https://ag.colorado.gov/animal-welfare/pet-animal-care-facilities-act-pacfa/active-pacfa-facilities",
-  "law": "Colorado licenses pet animal facilities, including animal rescues and animal shelters, under the Pet Animal Care and Facilities Act (PACFA), run by the Colorado Department of Agriculture. Licenses are renewed every year, and the department publishes its list of active licensed facilities every week.",
-  "confirmed_on": "2026-12-04"
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search. Colorado also licenses animal rescues; license numbers will be added to these pages.",
+  "confirmed_on": "2026-12-04",
+  "state_registry": {
+   "status": "no public list",
+   "agency": "Colorado Department of Agriculture, Pet Animal Care and Facilities Act (PACFA) program",
+   "notes": "Confirmed Dec 4 2026 from ag.colorado.gov. The Active PACFA Facilities list is a spreadsheet linked from the registry_url page, updated weekly, covering every license type. Keep only the Animal Rescue, Animal Shelter and Animal Sanctuary categories (small and large); everything else (grooming, boarding, breeders, retail, transporters, handlers) is not_rescue and should not be written to the registry file at all. If the spreadsheet cannot be opened by WebFetch, try the page-reader agent; if still blocked, set status to 'no public list' with the reason. Dec 4 2026: the Active PACFA Facilities list is a Google Sheet (linked from ag.colorado.gov); the page reader returned nothing for it and it cannot be read without a fetch tool. Not worked around.",
+   "license_word": "license",
+   "list_name": "active PACFA licensed facilities",
+   "registry_url": "https://ag.colorado.gov/animal-welfare/pet-animal-care-facilities-act-pacfa/active-pacfa-facilities",
+   "law": "Colorado licenses pet animal facilities, including animal rescues and animal shelters, under the Pet Animal Care and Facilities Act (PACFA), run by the Colorado Department of Agriculture. Licenses are renewed every year, and the department publishes its list of active licensed facilities every week.",
+   "confirmed_on": "2026-12-04"
+  }
  },
  "WI": {
-  "status": "no public list",
-  "agency": "Wisconsin Department of Agriculture, Trade and Consumer Protection (DATCP)",
-  "notes": "Confirmed Dec 4 2026 from datcp.wi.gov. The consumer page links an online lookup of licensed breeders, rescues and other dog sellers. Keep only shelters and rescue groups (license category for animal shelters / rescue groups, and animal control facilities are pounds: not_rescue). Breeders and dealers are not_rescue and should not be written to the registry file. If the lookup needs a search term, search by county or letter until every entry is read. Cat-only rescues will not appear; do not add them from other sources. Dec 4 2026: DATCP's licensed dog seller/rescue list is a PDF at mydatcp.wi.gov; the page reader returned nothing for it and no lookup tool could be read. Not worked around.",
-  "license_word": "license",
-  "list_name": "licensed dog sellers and dog facility operators",
-  "registry_url": "https://datcp.wi.gov/Pages/Programs_Services/DogSellerConsInfo.aspx",
-  "law": "Wisconsin licenses and inspects nonprofit animal shelters and rescue groups that shelter or foster 25 or more dogs a year, under its dog seller and dog facility law. The law covers dogs only, so a group that fosters fewer than 25 dogs a year does not need this license.",
-  "confirmed_on": "2026-12-04"
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search. Wisconsin also licenses animal rescues; license numbers will be added to these pages.",
+  "confirmed_on": "2026-12-04",
+  "state_registry": {
+   "status": "no public list",
+   "agency": "Wisconsin Department of Agriculture, Trade and Consumer Protection (DATCP)",
+   "notes": "Confirmed Dec 4 2026 from datcp.wi.gov. The consumer page links an online lookup of licensed breeders, rescues and other dog sellers. Keep only shelters and rescue groups (license category for animal shelters / rescue groups, and animal control facilities are pounds: not_rescue). Breeders and dealers are not_rescue and should not be written to the registry file. If the lookup needs a search term, search by county or letter until every entry is read. Cat-only rescues will not appear; do not add them from other sources. Dec 4 2026: DATCP's licensed dog seller/rescue list is a PDF at mydatcp.wi.gov; the page reader returned nothing for it and no lookup tool could be read. Not worked around.",
+   "license_word": "license",
+   "list_name": "licensed dog sellers and dog facility operators",
+   "registry_url": "https://datcp.wi.gov/Pages/Programs_Services/DogSellerConsInfo.aspx",
+   "law": "Wisconsin licenses and inspects nonprofit animal shelters and rescue groups that shelter or foster 25 or more dogs a year, under its dog seller and dog facility law. The law covers dogs only, so a group that fosters fewer than 25 dogs a year does not need this license.",
+   "confirmed_on": "2026-12-04"
+  }
  },
  "OH": {
   "status": "irs list",
@@ -60,14 +78,23 @@
   "earlier_notes": "Checked Dec 4 2026: ORC 956.06 requires dog rescues to register with the Director of Agriculture, who must maintain a database of registered rescues. The public address of that database was not found in search results yet. Find it on agri.ohio.gov; if it is not published, set 'no public list'. Dogs only."
  },
  "IA": {
-  "status": "no public list",
-  "agency": "Iowa Department of Agriculture and Land Stewardship",
-  "notes": "Re-checked Dec 4 2026: the Iowa list (data.iowaagriculture.gov) is a paginated search form of 1,775 entries (25 a page) that the page reader cannot submit; it shows company (owner's personal name), city, county, license number and expiry but no license type, so shelters and rescues cannot be told from breeders; its own banner says it was last updated December 2025 and is being migrated to a new system. Not usable as a current registry. Revisit if Iowa publishes the new list with a license type.",
-  "license_word": "license",
-  "list_name": "licensed animal welfare establishments",
-  "registry_url": "https://data.iowaagriculture.gov/licensing_lists/animal_welfare/",
-  "law": "Iowa requires animal shelters, pounds and rescues to be authorized by the Iowa Department of Agriculture and Land Stewardship before they operate. A shelter or pound holds a certificate of registration, and a rescue that relies on foster homes is licensed as a dealer.",
-  "confirmed_on": "2026-12-04"
+  "status": "irs list",
+  "agency": "Internal Revenue Service",
+  "license_word": "registration",
+  "list_name": "tax-exempt organizations",
+  "registry_url": "https://apps.irs.gov/app/eos/",
+  "law": "Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search. Iowa also licenses animal rescues; license numbers will be added to these pages.",
+  "confirmed_on": "2026-12-04",
+  "state_registry": {
+   "status": "no public list",
+   "agency": "Iowa Department of Agriculture and Land Stewardship",
+   "notes": "Re-checked Dec 4 2026: the Iowa list (data.iowaagriculture.gov) is a paginated search form of 1,775 entries (25 a page) that the page reader cannot submit; it shows company (owner's personal name), city, county, license number and expiry but no license type, so shelters and rescues cannot be told from breeders; its own banner says it was last updated December 2025 and is being migrated to a new system. Not usable as a current registry. Revisit if Iowa publishes the new list with a license type.",
+   "license_word": "license",
+   "list_name": "licensed animal welfare establishments",
+   "registry_url": "https://data.iowaagriculture.gov/licensing_lists/animal_welfare/",
+   "law": "Iowa requires animal shelters, pounds and rescues to be authorized by the Iowa Department of Agriculture and Land Stewardship before they operate. A shelter or pound holds a certificate of registration, and a rescue that relies on foster homes is licensed as a dealer.",
+   "confirmed_on": "2026-12-04"
+  }
  },
  "MI": {
   "status": "irs list",

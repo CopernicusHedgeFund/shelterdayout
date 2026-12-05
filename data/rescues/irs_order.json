@@ -1,6 +1,9 @@
 {
- "note": "States to research from the IRS list and the lane (1-8) that works each one. Lanes were rebalanced to eight on Dec 4 2026 by the number of pre-read parts. States with a state registry (RI, CO, WI, IA, MA, NY) are lane 1's. Dec 4 4:50pm: California moved from lane 1 to lane 2 (lane 2 had finished its pre-read parts). search_lanes says which of lanes 1 and 2 does the slow search method for each state once all pre-read parts are done.",
+ "note": "States to research from the IRS list and the lane (1-8) that works each one. Lanes were rebalanced to eight on Dec 4 2026 by the number of pre-read parts. States with a state registry (RI, CO, WI, IA, MA, NY) are lane 1's. Dec 4 4:50pm: California moved from lane 1 to lane 2 (lane 2 had finished its pre-read parts). search_lanes says which of lanes 1 and 2 does the slow search method for each state once all pre-read parts are done. Dec 4 5:25pm: Colorado, Wisconsin and Iowa are worked from the IRS list like the rest (lane 1); their state license lists are kept under state_registry for a later pass.",
  "order": [
+  "IA",
+  "WI",
+  "CO",
   "CA",
   "TX",
   "FL",
@@ -145,7 +148,10 @@
   "AK": 6,
   "ND": 3,
   "SD": 4,
-  "DC": 5
+  "DC": 5,
+  "CO": 1,
+  "WI": 1,
+  "IA": 1
  },
  "search_lanes": {
   "CA": 1,
@@ -192,6 +198,9 @@
   "WY": 2,
   "SD": 1,
   "AK": 2,
-  "DC": 1
+  "DC": 1,
+  "CO": 1,
+  "WI": 1,
+  "IA": 1
  }
 }
