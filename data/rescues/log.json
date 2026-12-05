@@ -277,5 +277,17 @@
   "existing": 0,
   "skipped": 9,
   "todo_left": 281
+ },
+ {
+  "date": "2026-12-05",
+  "state": "WI",
+  "step": "3b IRS state fast path (lane 1): WI pre-read parts 5, 9 and 10 finished, so all WI pre-read groups are done. Reader retry for 4 sites that did not load also failed (name-only saved). HOLD present so no build/read-through.",
+  "groups_checked": 15,
+  "records_saved": 11,
+  "with_page": 0,
+  "name_only": 5,
+  "existing": 0,
+  "skipped": 4,
+  "todo_left": 266
  }
 ]
