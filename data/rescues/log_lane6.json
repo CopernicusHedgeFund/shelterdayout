@@ -108,5 +108,19 @@
   "todo_left": null,
   "note": "Cleared last unfinished pre-read groups (AZ p18, WA p14, SC p8, NV p7, NE p4); pre-read complete; lane 6 idle.",
   "_run": "lane6-s7"
+ },
+ {
+  "date": "2026-12-05",
+  "state": "OH",
+  "step": "3b search method",
+  "groups_checked": 20,
+  "records_saved": 15,
+  "with_page": 0,
+  "name_only": 15,
+  "existing": 0,
+  "skipped": 5,
+  "todo_left": 626,
+  "note": "Searches returned directories only; name-only records. Pre-read parts all complete for lane 6 states.",
+  "_run": "lane6-s8"
  }
 ]
