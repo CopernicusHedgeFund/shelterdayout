@@ -152,5 +152,19 @@
   "todo_left": null,
   "note": "Lane 8 idle: pre-read complete for all six states; only 6 pre-read groups remain todo (NJ 3, NH 3) with empty or sign-in pages. Search method belongs to lanes 1 and 2.",
   "_run": "lane8-s11"
+ },
+ {
+  "date": "2026-12-05",
+  "state": "VA/NJ/MD/MS/KS/NH",
+  "step": "3a",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": null,
+  "note": "Lane 8 idle: pre-read and address pass complete. Only 6 pre-read groups remain todo (NJ 3, NH 3) with empty or sign-in pages. Search method belongs to lanes 1 and 2.",
+  "_run": "lane8-s12"
  }
 ]
