@@ -1,0 +1,233 @@
+<?php
+// Shared traffic summary (aggregates only), used by traffic.php and traffic_push.php.
+function sdo_traffic_summary(): array {
+    @set_time_limit(120);
+    $SE = '/(^|\.)(google|bing|duckduckgo|yahoo|ecosia|brave|startpage|yandex|baidu|kagi|perplexity|chatgpt|openai)\./';
+    $out = ['generated' => gmdate('c'), 'timezone' => 'America/Denver', 'sites' => []];
+    foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com'] as $key => $host) {
+        $days = []; $pages = []; $refs = [];
+        $d7 = (new DateTime('now', new DateTimeZone('America/Denver')))->modify('-6 days')->format('Y-m-d');
+        foreach (['hits', 'hits_people'] as $sub) {
+            foreach (glob(sdo_private() . "/$sub/$key/*.log") ?: [] as $f) {
+                $d = basename($f, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
+                if ($sub === 'hits_people') { [$rows, $bad] = sdo_people_lines($key, $f); if ($bad) $days[$d]['scr'] = $bad; }
+                else { $rows = []; foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) { $x = explode("\t", $line); if (count($x) >= 5) $rows[] = $x; } }
+                foreach ($rows as $x) {
+                    $p = $sub === 'hits' ? '' : 'p';
+                    $days[$d][$p . 'v'] = ($days[$d][$p . 'v'] ?? 0) + 1; $days[$d][$p . 'u'][$x[1]] = 1;
+                    if ($x[3] !== '' && preg_match($SE, $x[3])) $days[$d][$p . 's'] = ($days[$d][$p . 's'] ?? 0) + 1;
+                    if ($sub === 'hits' && $d >= $d7) { $pages[$x[2]] = ($pages[$x[2]] ?? 0) + 1; if ($x[3] !== '') $refs[$x[3]] = ($refs[$x[3]] ?? 0) + 1; }
+                }
+            }
+        }
+        ksort($days); $daily = []; $tv = $tu = $tpv = $tpu = 0;
+        foreach ($days as $d => $x) {
+            $u = count($x['u'] ?? []); $pu = count($x['pu'] ?? []);
+            $tv += $x['v'] ?? 0; $tu += $u; $tpv += $x['pv'] ?? 0; $tpu += $pu;
+            $daily[] = ['date' => $d, 'views' => $x['v'] ?? 0, 'visitors' => $u, 'search_visits' => $x['s'] ?? 0,
+                'people_views' => $x['pv'] ?? 0, 'people_visitors' => $pu, 'people_search_visits' => $x['ps'] ?? 0, 'scraper_visits_removed' => $x['scr'] ?? 0,
+                'total_views' => $tv, 'total_visitors' => $tu, 'total_people_views' => $tpv, 'total_people_visitors' => $tpu];
+        }
+        arsort($pages); arsort($refs);
+        $out['sites'][$host] = ['daily' => $daily, 'top_pages_7d' => array_slice($pages, 0, 25, true), 'top_referrers_7d' => array_slice($refs, 0, 25, true)];
+    }
+    $out['impact'] = sdo_impact_summary();
+    $of = dirname(__DIR__) . '/forms/_outreach.php';
+    if (is_file($of)) { try { require_once $of; $out['outreach'] = outreach_summary(); } catch (Throwable $e) {} }
+    foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com'] as $k => $h) { $out['sites'][$h]['people_sources'] = sdo_sources($k); $out['sites'][$h]['diag'] = sdo_diag($k); }
+    return $out;
+}
+
+// Click-throughs from the rescue directory (its own site) to rescue groups: website, adoptable-animal list, application,
+// phone or email. The donation page, the charity's own site, government look-up pages and our sister sites are not counted.
+function sdo_rescue_clicks(): int {
+    $n = 0;
+    foreach (glob(sdo_private() . '/clicks/rescue/*.log') ?: [] as $f) {
+        foreach (file($f, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [] as $line) {
+            $x = explode("\t", $line); $o = strtolower($x[4] ?? '');
+            if (preg_match('#paylinks\.godaddy\.com|charitygood\.org|\.gov(/|$)|shelterdayout\.com|shelteradoption\.com#', $o)) continue;
+            $n++;
+        }
+    }
+    return $n;
+}
+// Impact tally (aggregates only, no names or contact details): outing requests sent to shelters,
+// requests queued for shelters without a program, monthly batch emails delivered, and click-throughs
+// from our pages to shelters' own sites, phones and emails.
+function sdo_impact_summary(): array {
+    $tz = new DateTimeZone('America/Denver');
+    $priv = sdo_private();
+    $days = [];
+    $f = @fopen("$priv/submissions.csv", 'r');
+    if ($f) {
+        while (($r = fgetcsv($f, null, ",", "\"", "\\")) !== false) {
+            if (count($r) < 2) continue;
+            try { $d = (new DateTime(str_replace(' UTC', '', $r[0]), new DateTimeZone('UTC')))->setTimezone($tz)->format('Y-m-d'); } catch (Throwable $e) { continue; }
+            $kind = $r[1]; $ok = !in_array('FAILED', $r, true);
+            $k = ['request' => 'requests_sent', 'request-queued' => 'requests_queued', 'shelter' => 'shelter_forms', 'suggest' => 'suggestions'][$kind] ?? null;
+            if ($k && $ok) $days[$d][$k] = ($days[$d][$k] ?? 0) + 1;
+        }
+        fclose($f);
+    }
+    foreach (@file("$priv/sent_requests.jsonl", FILE_IGNORE_NEW_LINES) ?: [] as $line) {
+        $x = json_decode($line, true); if (!$x || empty($x['sent'])) continue;
+        $days[$x['sent']]['queued_requests_delivered'] = ($days[$x['sent']]['queued_requests_delivered'] ?? 0) + 1;
+    }
+    // Online-vet link clicks (Find a Vet pages), logged apart from shelter click-throughs.
+    foreach (['dayout', 'adopt'] as $site) {
+        foreach (glob("$priv/clicks_onlinevet/$site/*.log") ?: [] as $file) {
+            $d = basename($file, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
+            $n = count(file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: []);
+            if ($n) { $days[$d]['onlinevet_clicks'] = ($days[$d]['onlinevet_clicks'] ?? 0) + $n; $days[$d]["onlinevet_from_$site"] = ($days[$d]["onlinevet_from_$site"] ?? 0) + $n; }
+        }
+    }
+    // Pet-insurance guide link clicks (added Nov 30, 2026), logged apart from shelter click-throughs.
+    foreach (['dayout', 'adopt'] as $site) {
+        foreach (glob("$priv/clicks_insurance/$site/*.log") ?: [] as $file) {
+            $d = basename($file, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
+            $n = count(file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: []);
+            if ($n) { $days[$d]['insurance_clicks'] = ($days[$d]['insurance_clicks'] ?? 0) + $n; $days[$d]["insurance_from_$site"] = ($days[$d]["insurance_from_$site"] ?? 0) + $n; }
+        }
+    }
+    $shelters = [];
+    foreach (['dayout' => '#^/listings/([a-z0-9-]+)/#', 'adopt' => '#^/shelters/([a-z0-9-]+)/#'] as $site => $re) {
+        foreach (glob("$priv/clicks/$site/*.log") ?: [] as $file) {
+            $d = basename($file, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
+            foreach (file($file, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
+                $x = explode("\t", $line); if (count($x) < 4) continue;
+                $days[$d]["clicks_from_$site"] = ($days[$d]["clicks_from_$site"] ?? 0) + 1;
+                $days[$d]['clicks_' . $x[3]] = ($days[$d]['clicks_' . $x[3]] ?? 0) + 1;
+                if (preg_match($re, $x[2], $m)) $shelters[$m[1]] = ($shelters[$m[1]] ?? 0) + 1;
+            }
+        }
+    }
+    ksort($days); arsort($shelters);
+    $tot = []; $daily = [];
+    foreach ($days as $d => $x) { foreach ($x as $k => $v) $tot[$k] = ($tot[$k] ?? 0) + $v; $daily[] = ['date' => $d] + $x; }
+    // Sanity check on outing requests (counts only, nothing that identifies a person): a wave of form spam would show
+    // as many requests from few senders, or many to one shelter, or all in one hour.
+    $chk = [];
+    $f = @fopen("$priv/submissions.csv", 'r');
+    if ($f) {
+        while (($r = fgetcsv($f, null, ",", "\"", "\\")) !== false) {
+            if (count($r) < 6 || !in_array($r[1], ['request', 'request-queued'], true)) continue;
+            try { $dt = (new DateTime(str_replace(' UTC', '', $r[0]), new DateTimeZone('UTC')))->setTimezone($tz); } catch (Throwable $e) { continue; }
+            $d = $dt->format('Y-m-d'); $c = &$chk[$d];
+            $c['n'] = ($c['n'] ?? 0) + 1; $c['listings'][$r[2]] = 1; $c['senders'][strtolower(trim($r[5]))] = 1; $c['names'][strtolower(trim($r[4]))] = 1;
+            $dom = strtolower(substr(strrchr($r[5], '@') ?: '@none', 1)); $c['domains'][$dom] = ($c['domains'][$dom] ?? 0) + 1;
+            $h = $dt->format('H'); $c['by_hour'][$h] = ($c['by_hour'][$h] ?? 0) + 1;
+            if (in_array('FAILED', $r, true)) $c['failed'] = ($c['failed'] ?? 0) + 1;
+            unset($c);
+        }
+        fclose($f);
+    }
+    ksort($chk); $check = [];
+    foreach (array_slice($chk, -4, null, true) as $d => $c) {
+        arsort($c['domains']); ksort($c['by_hour']);
+        $check[$d] = ['requests' => $c['n'], 'different_shelters' => count($c['listings']), 'different_senders' => count($c['senders']), 'different_names' => count($c['names']),
+                      'failed' => $c['failed'] ?? 0, 'sender_email_domains' => array_slice($c['domains'], 0, 6, true), 'by_hour' => $c['by_hour']];
+    }
+    return ['since_launch' => $tot, 'daily' => $daily, 'top_shelters_by_clicks' => array_slice($shelters, 0, 25, true), 'shelters_clicked' => count($shelters), 'requests_check' => $check,
+            'social_memory' => array_map(function ($site) use ($priv) { $j = json_decode((string)@file_get_contents("$priv/social_state_$site.json"), true) ?: []; $c = array_count_values($j['photos'] ?? []);
+                return ['day' => $j['day'] ?? null, 'photos_remembered' => count($j['photos'] ?? []), 'repeats' => count(array_filter($c, fn($n) => $n > 1)), 'today' => basename((string)($j['img'] ?? ''))]; }, ['dayout' => 'dayout', 'adopt' => 'adopt']), 'requests_retry' => ['waiting' => count(@file("$priv/retry_requests.jsonl", FILE_SKIP_EMPTY_LINES) ?: []), 'log_tail' => array_slice(@file("$priv/retry.log", FILE_IGNORE_NEW_LINES) ?: [], -4)]];
+}
+
+// Where real visitors (bots removed) came from, per day: each visitor counted once a day, under the
+// source of their first visit that day. "direct" = no referring site (typed, bookmark, app, email).
+function sdo_source_name(string $ref): string {
+    if ($ref === '') return 'direct';
+    $map = [
+        'google' => '/(^|\.)google\./', 'bing' => '/(^|\.)bing\.com$/', 'duckduckgo' => '/duckduckgo\.com$/',
+        'yahoo' => '/(^|\.)yahoo\./', 'other search' => '/(ecosia|brave|startpage|yandex|baidu|kagi|aol|ask)\./',
+        'chatgpt / AI' => '/(chatgpt|openai|perplexity|gemini|copilot|claude|you)\.(com|ai)$/',
+        'facebook' => '/(^|\.)(facebook\.com|fb\.com|fb\.me)$/', 'instagram' => '/(^|\.)instagram\.com$/',
+        'x / twitter' => '/(^|\.)(t\.co|twitter\.com|x\.com)$/', 'reddit' => '/(^|\.)reddit\.com$/',
+        'pinterest' => '/(^|\.)pinterest\./', 'tiktok' => '/(^|\.)tiktok\.com$/', 'nextdoor' => '/(^|\.)nextdoor\.com$/',
+        'linkedin' => '/(^|\.)(linkedin\.com|lnkd\.in)$/', 'youtube' => '/(^|\.)youtube\.com$/',
+        'email' => '/(mail\.google|outlook\.|mail\.yahoo|webmail)/',
+        'sister site' => '/^(shelterdayout|shelteradoption)\.com$/',
+    ];
+    foreach ($map as $name => $re) if (preg_match($re, $ref)) return $name;
+    return 'other sites';
+}
+// "Real visitor" lines of one day's log with scraper traffic taken out. A scraper runs a real browser and clicks, so it
+// passes the people test; it is recognised by (1) one network source showing up as 15 or more different "visitors" in
+// a day, or (2) a known burst listed in $bursts (found by hand from the hour/page/browser breakdown).
+// Returns [kept lines (already split), number of scraper lines removed].
+function sdo_people_lines(string $key, string $f): array {
+    static $cache = [];
+    if (isset($cache[$f])) return $cache[$f];
+    $bursts = [   // site, day, from, to (Mountain time), page sections. Nov 30 2026: ~1,800 single-page desktop visits in 4 hours, rotating browser names.
+        ['adopt', '2026-11-30', '19:30:00', '23:59:59', '~^/(shelters|badge)/~'],
+        ['dayout', '2026-11-30', '18:30:00', '21:59:59', '~^/listings/~'],
+    ];
+    $d = basename($f, '.log'); $rows = []; $per = [];
+    foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
+        $x = explode("\t", $line); if (count($x) < 5) continue;
+        $rows[] = $x; if (!empty($x[6])) $per[$x[6]][$x[1]] = 1;
+    }
+    $views = []; foreach ($rows as $x) $views[$x[1]] = ($views[$x[1]] ?? 0) + 1;
+    // Automatic burst rule (Dec 2 2026): the scraper comes back in waves from ever-changing addresses, so no single
+    // source reaches 15. Its visits are all alike: no referrer, desktop, one page only. 12 or more of those inside
+    // one 10-minute window is not something real visitors do on these sites, so that window's look-alikes are removed.
+    $win = [];
+    foreach ($rows as $x) {
+        if ($x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1) { $w = substr($x[0], 0, 4); $win[$w] = ($win[$w] ?? 0) + 1; }
+    }
+    // Slow-drip rule (Dec 5 2026): the same scraper now paces itself under the burst rule (about 25 an hour, all day
+    // and night). Its look-alike visits all report desktop Chrome on Linux, which few real visitors use. 25 or more of
+    // those in one day is the scraper, so that day's Linux look-alikes are removed.
+    $lin = 0;
+    foreach ($rows as $x) { if ($x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1 && ($x[5] ?? '') === 'Chrome Linux') $lin++; }
+    $keep = []; $bad = 0;
+    foreach ($rows as $x) {
+        $scr = !empty($x[6]) && count($per[$x[6]]) >= 15;
+        if (!$scr && $lin >= 25 && $x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1 && ($x[5] ?? '') === 'Chrome Linux') $scr = true;
+        if (!$scr && $x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1 && ($win[substr($x[0], 0, 4)] ?? 0) >= 12) $scr = true;
+        if (!$scr) foreach ($bursts as $b) {
+            if ($b[0] === $key && $b[1] === $d && $x[0] >= $b[2] && $x[0] <= $b[3] && $x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1 && preg_match($b[4], $x[2])) { $scr = true; break; }
+        }
+        if ($scr) $bad++; else $keep[] = $x;
+    }
+    return $cache[$f] = [$keep, $bad];
+}
+// Counts only (no visitor ids): what the last 3 days of "real visitor" hits look like, to spot a crawler that
+// slipped past the bot filter. By hour, top pages (query strings dropped), browser/system and device.
+function sdo_diag(string $key): array {
+    $out = [];
+    $files = glob(sdo_private() . "/hits_people/$key/*.log") ?: []; sort($files);
+    foreach (array_slice($files, -3) as $f) {
+        $d = basename($f, '.log'); $h = []; $p = []; $b = []; $dv = []; $seen = []; $views = [];
+        [$rows, $bad] = sdo_people_lines($key, $f);
+        foreach ($rows as $x) {
+            $views[$x[1]] = ($views[$x[1]] ?? 0) + 1;
+            if (isset($seen[$x[1]])) continue; $seen[$x[1]] = 1;
+            $hr = substr($x[0], 0, 2); $h[$hr] = ($h[$hr] ?? 0) + 1;
+            $path = preg_replace('~^(/[^/?]*/?)[^?]*~', '$1', strtok($x[2], '?')) . (strpos($x[2], '?') !== false ? '?' : '');
+            $p[$path] = ($p[$path] ?? 0) + 1;
+            $bb = $x[5] ?? '?'; $b[$bb] = ($b[$bb] ?? 0) + 1; $dv[$x[4]] = ($dv[$x[4]] ?? 0) + 1;
+        }
+        ksort($h); arsort($p); arsort($b); arsort($dv);
+        $one = count(array_filter($views, fn($n) => $n === 1));
+        $out[$d] = ['scraper_visits_removed' => $bad, 'visitors' => count($seen), 'one_page_visitors' => $one, 'by_hour' => $h, 'first_page_section' => array_slice($p, 0, 12, true),
+                    'browser_system' => array_slice($b, 0, 10, true), 'device' => $dv];
+    }
+    return $out;
+}
+function sdo_sources(string $key): array {
+    $days = []; $others = [];
+    foreach (glob(sdo_private() . "/hits_people/$key/*.log") ?: [] as $f) {
+        $d = basename($f, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
+        $seen = [];
+        foreach (sdo_people_lines($key, $f)[0] as $x) {
+            if (isset($seen[$x[1]])) continue;
+            $seen[$x[1]] = 1; $src = sdo_source_name($x[3]);
+            $days[$d][$src] = ($days[$d][$src] ?? 0) + 1;
+            if ($src === 'other sites') $others[$x[3]] = ($others[$x[3]] ?? 0) + 1;
+        }
+    }
+    ksort($days); arsort($others); $tot = [];
+    foreach ($days as $x) foreach ($x as $k => $v) $tot[$k] = ($tot[$k] ?? 0) + $v;
+    arsort($tot);
+    return ['since_launch' => $tot, 'daily' => $days, 'other_sites' => array_slice($others, 0, 20, true)];
+}

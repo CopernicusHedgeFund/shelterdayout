@@ -38,6 +38,19 @@ function sdo_traffic_summary(): array {
     return $out;
 }
 
+// Click-throughs from the rescue directory (its own site) to rescue groups: website, adoptable-animal list, application,
+// phone or email. The donation page, the charity's own site, government look-up pages and our sister sites are not counted.
+function sdo_rescue_clicks(): int {
+    $n = 0;
+    foreach (glob(sdo_private() . '/clicks/rescue/*.log') ?: [] as $f) {
+        foreach (file($f, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [] as $line) {
+            $x = explode("\t", $line); $o = strtolower($x[4] ?? '');
+            if (preg_match('#paylinks\.godaddy\.com|charitygood\.org|\.gov(/|$)|shelterdayout\.com|shelteradoption\.com#', $o)) continue;
+            $n++;
+        }
+    }
+    return $n;
+}
 // Impact tally (aggregates only, no names or contact details): outing requests sent to shelters,
 // requests queued for shelters without a program, monthly batch emails delivered, and click-throughs
 // from our pages to shelters' own sites, phones and emails.

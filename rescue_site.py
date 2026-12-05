@@ -30,7 +30,7 @@ TRACK = ("<script>(function(){try{var d={p:location.pathname,r:document.referrer
          "if(/^(mailto|tel):/i.test(h)||(a.host&&a.host!==location.host))post({p:location.pathname,o:h.slice(0,300),w:innerWidth})},true);"
          "var ev=['scroll','click','touchstart','keydown','mousemove'],once=function(){s(1);ev.forEach(function(t){removeEventListener(t,once,true)})};"
          "ev.forEach(function(t){addEventListener(t,once,{capture:true,passive:true})})}catch(e){}})();</script>")
-IMPACT = ('<p id="impact" hidden class="impact">' + "🐾 Our impact: <b id=\"impact-n\"></b> people used this site to reach a rescue group, and counting</p>"
+IMPACT = ('<p id="impact" hidden class="impact">' + "🐾 Impact from all our sites: <b id=\"impact-n\"></b> people used them to reach a shelter or rescue group, and counting</p>"
           "<script>fetch('/api/impact.php').then(function(r){return r.json()}).then(function(d){if(d&&d.n>0){document.getElementById('impact-n').textContent=d.n.toLocaleString('en-US');"
           "document.getElementById('impact').hidden=false}}).catch(function(){});</script>")
 CITY_MIN = 2        # a city gets its own page with this many full listings; city pages also carry nearby rescues so none is thin
@@ -833,24 +833,21 @@ def build_static():
 
 IMPACT_PHP = r"""<?php
 @ini_set('display_errors', '0');
-// Public counter for the home page: how many times visitors went on from this site to a rescue group
-// (its website, adoptable-animal list, application, phone or email). One number only. Cached for 10 minutes.
+// Public counter for the home page: how many people ALL our sites (this rescue directory, ShelterDayOut and ShelterAdoption)
+// have sent on to a shelter or rescue group since launch. One number only, no names or details. Cached for 10 minutes.
 require __DIR__ . '/_lib.php';
 header('Content-Type: application/json; charset=utf-8'); header('X-Robots-Tag: noindex'); header('Cache-Control: public, max-age=600');
-$cache = sdo_private() . '/impact_count_rescue.json';
+$cache = sdo_private() . '/impact_count_all.json';
 $c = json_decode((string)@file_get_contents($cache), true);
 if (!is_array($c) || ($c['t'] ?? 0) < time() - 600) {
-    $n = 0;
-    foreach (glob(sdo_private() . '/clicks/rescue/*.log') ?: [] as $f) {
-        foreach (file($f, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [] as $line) {
-            $x = explode("	", $line); $o = strtolower($x[4] ?? '');
-            // not a rescue: the donation page, the charity's own site, and government look-up pages
-            if (preg_match('#paylinks\.godaddy\.com|charitygood\.org|\.gov(/|$)|shelterdayout\.com|shelteradoption\.com#', $o)) continue;
-            $n++;
-        }
-    }
-    $c = ['t' => time(), 'n' => max($n, (int)($c['n'] ?? 0))];   // never show a number lower than one already shown
-    @file_put_contents($cache, json_encode($c), LOCK_EX);
+    try {
+        require __DIR__ . '/_traffic.php';
+        $s = sdo_impact_summary()['since_launch'] ?? [];
+        $n = (int)($s['clicks_from_dayout'] ?? 0) + (int)($s['clicks_from_adopt'] ?? 0) + (int)($s['requests_sent'] ?? 0) + (int)($s['queued_requests_delivered'] ?? 0)
+            + sdo_rescue_clicks();
+        $c = ['t' => time(), 'n' => max($n, (int)($c['n'] ?? 0))];   // never show a number lower than one already shown
+        @file_put_contents($cache, json_encode($c), LOCK_EX);
+    } catch (Throwable $e) { $c = ['n' => (int)($c['n'] ?? 0)]; }
 }
 echo json_encode(['n' => (int)$c['n']]);
 """
@@ -872,6 +869,7 @@ def build_assets():
     assert own in hit, "hit.php changed: update the own-site referrer line in rescue_site.py"
     (api / "hit.php").write_text(hit.replace(own, "if ($ref === strtolower(preg_replace('/^www\\./', '', (string)($_SERVER['HTTP_HOST'] ?? '')))) $ref = '';"), encoding="utf-8")
     (api / "impact.php").write_text(IMPACT_PHP, encoding="utf-8")
+    (api / "_traffic.php").write_text((src / "_traffic.php").read_text(), encoding="utf-8")   # shared tally, so the counter covers all our sites
     (DIST / "favicon.svg").write_text(LOGO.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '), encoding="utf-8")
     (DIST / "robots.txt").write_text(f"# {BRAND}: a free public directory. No scraping or copying (see /terms/).\nUser-agent: *\nAllow: /\nDisallow: /assets/rescues.json\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{TODAY}</lastmod></url>" for p in sorted(set(PAGES)))
