@@ -261,5 +261,19 @@
   "reader": "1 batch for address pass (5 of 7 sites unreadable)",
   "note": "All pre-read parts in lane 4 states finished (PA 17-18, IL 16, MI 14, MO 10, OK 5, UT 5, DE 3, SD 2); address pass done for the 8 PA records with a url. HOLD present, no build. Slow search method is lanes 1-2 only.",
   "_run": "s9"
+ },
+ {
+  "date": "2026-12-05",
+  "state": "PA IL MI MO OK UT DE SD",
+  "step": "idle check (lane 4)",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 2114,
+  "note": "lane 4 idle: pre-read and address pass complete; search method is lanes 1-2 only.",
+  "_run": "s10"
  }
 ]
