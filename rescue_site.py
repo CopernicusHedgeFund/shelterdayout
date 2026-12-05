@@ -206,7 +206,9 @@ def build_rescues():
         if r.get("address"): facts.append(("Address", esc(r["address"])))
         if r.get("mailing"): facts.append(("Mailing address", esc(r["mailing"])))
         facts.append(("Website", ext(r["url"], host(r["url"]))))
-        if r.get("facebook_url"): facts.append(("Facebook", ext(r["facebook_url"], "Facebook page")))
+        soc = [ext(r[k], t) for k, t in (("facebook_url", "Facebook"), ("instagram_url", "Instagram"), ("tiktok_url", "TikTok"), ("youtube_url", "YouTube")) if r.get(k)]
+        if soc: facts.append(("Social", " &middot; ".join(soc)))
+        if r.get("irs_since") and irs(st): facts.append(("IRS-recognized since", esc(str(r["irs_since"])[:4])))
         if r.get("tel"): facts.append(("Phone", f'<a href="tel:{r["tel"]}">{esc(r["phone"])}</a>'))
         if r.get("email_main"): facts.append(("Email", f'<a href="mailto:{esc(r["email_main"])}">{esc(r["email_main"])}</a>'))
         facts.append(("Last checked", esc(r.get("checked_on", ""))))
@@ -219,6 +221,45 @@ def build_rescues():
         near = [x for x in BY[st] if x is not r and x["_ok"] and x["city"].lower() == r["city"].lower()][:6]
         if len(near) < 4:
             near += [x for x in BY[st] if x is not r and x["_ok"] and x not in near and R.animal_word(x) == aw][:6 - len(near)]
+        # ---- detail sections, each shown only when the rescue's own site gave the facts
+        L = lambda v: [str(x) for x in (v if isinstance(v, list) else [v]) if x not in (None, "", [])]
+        ul = lambda items: "<ul>" + "".join(f"<li>{esc(x[:1].upper() + x[1:])}</li>" for x in items) + "</ul>"
+        extra = ""
+        req = L(r.get("requirements"))
+        lines = []
+        if r.get("home_visit") is True and not any("home" in x.lower() for x in req): lines.append("A home visit is part of the process")
+        if r.get("trial_adoption"): lines.append("Trial adoption: " + str(r["trial_adoption"]))
+        if r.get("return_policy"): lines.append("Returns: " + str(r["return_policy"]))
+        if r.get("adopt_area_rule"): lines.append("Where they adopt to: " + str(r["adopt_area_rule"]))
+        if req or lines:
+            extra += f"<h2>Adoption requirements at {esc(r['org'])}</h2>" + ul(req + lines)
+        ft = [x for x in (r.get("fee_table") or []) if isinstance(x, dict) and x.get("who") and x.get("fee") and "see" not in str(x["fee"]).lower()]
+        inc = L(r.get("included"))
+        if ft or inc or r.get("app_fee") or r.get("hold_deposit"):
+            extra += "<h2>Adoption fees and what they cover</h2>"
+            if ft: extra += '<dl class="facts">' + "".join(f"<dt>{esc(x['who'])}</dt><dd>{esc(x['fee'])}</dd>" for x in ft) + "</dl>"
+            if inc: extra += "<p>The fee covers:</p>" + ul(inc)
+            more = [t for t in (("Application fee: " + str(r["app_fee"])) if r.get("app_fee") else "", ("Deposit: " + str(r["hold_deposit"])) if r.get("hold_deposit") else "") if t]
+            if more: extra += "<p>" + esc(". ".join(more)) + ".</p>"
+        pl = [x for x in (r.get("partner_locations") or []) if isinstance(x, dict) and x.get("name")]
+        if r.get("hours") or pl:
+            extra += "<h2>Where and when to meet their animals</h2>"
+            if r.get("hours"): extra += f"<p><b>Hours:</b> {esc(r['hours'])}</p>"
+            if pl: extra += "<ul>" + "".join(f"<li>{esc(x['name'])}{(', ' + esc(x['city'])) if x.get('city') else ''}{(' &middot; ' + esc(x['when'])) if x.get('when') else ''}</li>" for x in pl) + "</ul>"
+        an = [(k, r.get(v)) for k, v in (("Where their animals come from", "sources"), ("Transport", "transport"), ("Ages", "ages"), ("Special cases", "special"), ("Animals placed", "placed"), ("Foster homes", "active_fosters")) if r.get(v)]
+        br = L(r.get("breeds"))
+        if an or br:
+            extra += f"<h2>About their {aw}s</h2>" + '<dl class="facts">' + (f"<dt>Breeds and types</dt><dd>{esc(', '.join(br))}</dd>" if br else "") + "".join(f"<dt>{k}</dt><dd>{esc(v)}</dd>" for k, v in an) + "</dl>"
+        vr = L(r.get("volunteer_roles"))
+        if r.get("foster_terms") or vr:
+            extra += f"<h2>Fostering and volunteering with {esc(r['org'])}</h2>"
+            if r.get("foster_terms"): extra += f"<p><b>Fostering:</b> {esc(r['foster_terms'])}</p>"
+            if vr: extra += "<p>Volunteer roles:</p>" + ul(vr)
+        sv = L(r.get("services"))
+        if sv or r.get("surrender"):
+            extra += "<h2>Other services</h2>" + (ul(sv) if sv else "") + (f"<p><b>Owner surrenders:</b> {esc(r['surrender'])}</p>" if r.get("surrender") else "")
+        if r.get("paused"):
+            extra = f'<div class="note"><b>Note:</b> {esc(r["paused"])}</div>' + extra
         fb = r.get("foster_based", True)
         visit = ("No. It is a foster-based rescue, so its animals live in volunteer foster homes and there is no building to walk into. "
                  + (esc(r["meet"]) if r.get("meet") else "You meet an animal after you apply, by appointment or at an adoption event.")) if fb else \
@@ -248,6 +289,7 @@ def build_rescues():
 <h2>How to adopt from {esc(r['org'])}</h2><ol>{''.join(f'<li>{esc(x)}</li>' for x in r['process'])}</ol>
 {f'<p><b>Adoption fees:</b> {esc(r["fees"])}.</p>' if r.get("fees") else ""}
 {f'<h2>Meeting their animals</h2><p>{esc(r["meet"])}</p>' if r.get("meet") else ""}
+{extra}
 {f'<h2>Upcoming adoption events</h2><ul>{ev_html}</ul>' if ev_html else ""}
 {f'<h2>Ways to help</h2><p>{" &middot; ".join(helps)}</p>' if helps else ""}
 {record}</div>
