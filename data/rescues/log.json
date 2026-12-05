@@ -289,5 +289,17 @@
   "existing": 0,
   "skipped": 4,
   "todo_left": 266
+ },
+ {
+  "date": "2026-12-05",
+  "state": "CO",
+  "step": "3b IRS state fast path (lane 1): CO registry built from IRS list (591: 455 todo, 121 not_rescue, 15 existing); pre-read parts 1-2 done (parts 3-13 remain). HOLD present so no build/read-through. Reader and WebFetch not needed. Stopped after 2 parts (context limits); one spam page (savethehardheads) marked gone.",
+  "groups_checked": 20,
+  "records_saved": 11,
+  "with_page": 0,
+  "name_only": 1,
+  "existing": 0,
+  "skipped": 8,
+  "todo_left": 435
  }
 ]
