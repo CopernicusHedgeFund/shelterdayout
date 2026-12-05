@@ -578,5 +578,62 @@
   "sources": "overcrowded shelters, some out of state",
   "adopt_url": "https://www.landofmisfits.org/",
   "special": "sick, injured, mother-and-puppy and hard-to-adopt dogs"
+ },
+ {
+  "ein": "994116411",
+  "org": "Smitten Kitten Rescue Corporation",
+  "city": "Pocatello",
+  "url": "https://smittenkittenrescuecorporation.org/",
+  "state": "ID",
+  "source": "irs",
+  "checked_on": "2026-12-05",
+  "addr_pass": "2026-12-05",
+  "irs_since": "2024-08",
+  "zip": "83204",
+  "animals": "Cats, Dogs",
+  "focus": "Kittens, with a foster-to-adopt program",
+  "foster_based": true,
+  "about": "Smitten Kitten Rescue Corporation in Pocatello, Idaho, describes itself as a kitten-focused rescue that also places dogs. It rescues abandoned, stray and at-risk animals, and its foster-to-adopt program moves young kittens out of group settings into homes where they can heal and socialize while the family decides to adopt. The group also runs a community trap-neuter-return initiative and promotes spay and neuter.",
+  "fees": "Kittens $100 male, $120 female; dogs $250",
+  "fee_table": [
+   {
+    "who": "Kitten (male)",
+    "fee": "$100"
+   },
+   {
+    "who": "Kitten (female)",
+    "fee": "$120"
+   },
+   {
+    "who": "Dog",
+    "fee": "$250"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "microchip"
+  ],
+  "requirements": [
+   "adopter at least 18",
+   "complete adoption application",
+   "safe, stable home with proper nutrition and medical care",
+   "sign adoption contract agreeing to return the animal if unable to care for it"
+  ],
+  "return_policy": "Adopters sign a contract agreeing to return the animal to the rescue if they can no longer provide care",
+  "trial_adoption": "Foster-to-adopt: kittens live in the family home while the adoption is arranged",
+  "process": [
+   "Complete the adoption application in full",
+   "Meet adoption qualifications and sign the adoption contract",
+   "Choose adoption or the foster-to-adopt program for kittens",
+   "Pay the adoption fee"
+  ],
+  "adopt_url": "https://smittenkittenrescuecorporation.org/adoptable-pets-1",
+  "foster_url": "https://smittenkittenrescuecorporation.org/foster-to-adopt",
+  "events_url": "https://smittenkittenrescuecorporation.org/events-and-fundraisers",
+  "donate_url": "https://checkout.shelterluv.com/donate/SKRC",
+  "services": [
+   "community TNR initiative"
+  ]
  }
 ]
