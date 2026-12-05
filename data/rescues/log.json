@@ -241,5 +241,17 @@
   "existing": 0,
   "skipped": 14,
   "todo_left": 2621
+ },
+ {
+  "date": "2026-12-05",
+  "state": "IA, WI",
+  "step": "3b IRS state fast path (lane 1): built IA_registry.json (226) and WI_registry.json (476); IA pre-read parts 1-5 (all done); WI pre-read parts 1-2 (parts 3+ remain). HOLD present so no build/read-through. Page reader and WebFetch not needed. Stopped after about 7 parts (context limits).",
+  "groups_checked": 65,
+  "records_saved": 26,
+  "with_page": 17,
+  "name_only": 2,
+  "existing": 8,
+  "skipped": 31,
+  "todo_left": 461
  }
 ]
