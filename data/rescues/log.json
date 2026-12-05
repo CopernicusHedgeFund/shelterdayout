@@ -421,5 +421,17 @@
   "existing": 0,
   "skipped": 25,
   "todo_left": null
+ },
+ {
+  "date": "2026-12-05",
+  "state": "NY/IA",
+  "step": "3a-2 address pass (lane 1): batch of 102 via page reader (92 loaded, 10 failed, left without addr_pass for retry); 92 records got addr_pass, 100 fields added (email, phone, Facebook, PO Box, ZIP). No street addresses saved (foster-based). HOLD present so no build.",
+  "groups_checked": 92,
+  "records_saved": 92,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 10,
+  "todo_left": null
  }
 ]
