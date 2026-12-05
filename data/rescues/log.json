@@ -229,5 +229,17 @@
   "existing": 0,
   "skipped": 22,
   "todo_left": 2658
+ },
+ {
+  "date": "2026-12-05",
+  "state": "CA",
+  "step": "3b IRS state fast path (lane 1; no public-list state had work left): pre-read parts 17-20 (parts 21+ remain). HOLD present so no build/read-through. Stopped at 4 parts, short of the 6-part target (context limits).",
+  "groups_checked": 40,
+  "records_saved": 29,
+  "with_page": 0,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 14,
+  "todo_left": 2621
  }
 ]
