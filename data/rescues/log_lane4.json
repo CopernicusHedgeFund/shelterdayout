@@ -232,5 +232,19 @@
   "todo_left": 497,
   "note": "Lane 4 s7: PA search method with directory domains blocked; reader read ~70 sites in 8 batches; Cloudflare/robots-blocked sites (Catworks, Cuddles, Phoenix, Pets in Need, WPASR, GRAPE, Bella Reed) left name-only. HOLD present, no build.",
   "_run": "s7"
+ },
+ {
+  "date": "2026-12-05",
+  "state": "PA",
+  "step": "3b search method",
+  "groups_checked": 100,
+  "records_saved": 50,
+  "with_page": null,
+  "name_only": 38,
+  "existing": 9,
+  "skipped": 50,
+  "todo_left": 397,
+  "note": "Lane 4 s8: PA search method, 4 reader batches; full records for CHAAMP, R3, Abby's Angels, ROFF, PAWS of PA, Furry Friends Network, PA Caring Hearts; Angel's Retreat, PA Animal Protective Society, ESRescue, Home at Last unreadable by reader (name-only with url). HOLD present, no build.",
+  "_run": "s8"
  }
 ]
