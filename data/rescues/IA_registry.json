@@ -60,7 +60,7 @@
   "name": "K9 KINDNESS RESCUE INC",
   "city": "Bettendorf",
   "ein": "201800382",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "FLUFFYBUTTS RESCUE RESORT INCORPORATED",
@@ -213,7 +213,8 @@
   "name": "LUSCO FARMS RESCUE",
   "city": "Essex",
   "ein": "275058820",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm animals"
  },
  {
   "name": "DOG GONE RESCUE",
@@ -249,7 +250,7 @@
   "name": "CEDAR VALLEY PIT BULL RESCUE INC",
   "city": "Waterloo",
   "ein": "300774154",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ONE DOG RESCUE",
@@ -339,7 +340,8 @@
   "name": "ANKENY TNR",
   "city": "Ankeny",
   "ein": "334505915",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "TNR only"
  },
  {
   "name": "OH FOR THE LOVE OF DOGS AND CATS LLC",
@@ -375,7 +377,8 @@
   "name": "KOSSUTH COUNTY TAILS OF HOPE RESCUE",
   "city": "Algona",
   "ein": "391890975",
-  "status": "todo"
+  "status": "existing",
+  "note": "Kossuth County Tails of Hope"
  },
  {
   "name": "PRECIOUS ACRES ANIMAL RESCUE AND SANCTUARY",
@@ -532,7 +535,8 @@
   "name": "HUMANE SOCIETY OF NORTH CENTRAL IOWA",
   "city": "Fort Dodge",
   "ein": "421134183",
-  "status": "todo"
+  "status": "todo",
+  "note": "shelter called Almost Home; find site"
  },
  {
   "name": "KEOKUK HUMANE SOCIETY",
@@ -599,7 +603,8 @@
   "name": "PROTECTORS OF ANIMAL WELFARE OF NORTH LEE COUNTY",
   "city": "Fort Madison",
   "ein": "421450267",
-  "status": "todo"
+  "status": "existing",
+  "note": "PAW Animal Shelter (Protectors of Animal Welfare)"
  },
  {
   "name": "GREEN BELT HUMANE SOCIETY",
@@ -697,7 +702,8 @@
   "name": "DUBUQUE HUMANE SOCIETY",
   "city": "Dubuque",
   "ein": "426039535",
-  "status": "todo"
+  "status": "existing",
+  "note": "Dubuque Regional Humane Society"
  },
  {
   "name": "HUMANE SOCIETY OF NORTH IOWA",
@@ -715,7 +721,8 @@
   "name": "HOPE AFTER RACING THOROUGHBREDS",
   "city": "Altoona",
   "ein": "451595018",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horses"
  },
  {
   "name": "PROMISE 4 PAWS DOG RESCUE INC",
@@ -758,7 +765,8 @@
   "name": "SAFE HAVEN ANIMAL SHELTER OF NW IOWA",
   "city": "Havelock",
   "ein": "461192939",
-  "status": "todo"
+  "status": "existing",
+  "note": "Safe Haven Animal Shelter of NW Iowa"
  },
  {
   "name": "JEFF AND MARY COLLINS FOUNDATION",
@@ -813,13 +821,13 @@
   "name": "DIAMOND IN THE RUFF RESCUE INC",
   "city": "Bellevue",
   "ein": "471705594",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HAPPY TALES RANCH AND RESCUE",
   "city": "Colfax",
   "ein": "471713816",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "FUR FUN RESCUE",
@@ -910,7 +918,8 @@
   "name": "MISSYS FERAL CAT RESCUE",
   "city": "Gilman",
   "ein": "811385845",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "feral cat TNR/colony care"
  },
  {
   "name": "WILDTHUNDER WILDLIFE BAT REPTILE RAPTOR & ANIMAL REHABILITATION AND",
@@ -1025,7 +1034,8 @@
   "name": "BETSYS BARN PIG RESCUE",
   "city": "Cylinder",
   "ein": "831760280",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "pigs"
  },
  {
   "name": "HOOVES & FEATHERS BARNYARD SANCTUARY INC",
@@ -1177,7 +1187,8 @@
   "name": "STAGE ACRES FOUNDATION FOR EQUINES INC",
   "city": "Clinton",
   "ein": "881543098",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "equines"
  },
  {
   "name": "SLAUGHTER 2 SUCCESS",
