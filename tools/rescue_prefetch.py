@@ -13,6 +13,7 @@ from program_scan import text_of
 from page_reader import page_links
 
 RAW = "https://raw.githubusercontent.com/CopernicusHedgeFund/shelterdayout/irs-data/data/irs/{}.json"
+PAGES = "https://raw.githubusercontent.com/CopernicusHedgeFund/shelterdayout/rescue-pages/{}/index.json"
 NOT = re.compile(r"\b(HORSE|HORSES|EQUINE|EQUUS|PONY|DONKEY|MUSTANG|WILDLIFE|RAPTOR|BIRD|BIRDS|PARROT|AVIAN|REPTILE|TURTLE|TORTOISE|MARINE|SEA TURTLE|DOLPHIN|WHALE|ZOO|ZOOLOGICAL|AQUARIUM|PRIMATE|TIGER|WOLF|WOLVES|BEAR|BAT|BATS|BEE|BEES|FARM SANCTUARY|PIG|PIGS|GOAT|LIVESTOCK|CATTLE|K9 UNIT|POLICE|SHERIFF|SERVICE DOG|SERVICE DOGS|THERAPY|GUIDE DOG|SPAY|NEUTER|TNR|VETERINARY|KENNEL CLUB|BREEDERS|4-H|4H|FERRET|RABBIT|BUNNY|GUINEA PIG|RAT|HEDGEHOG)\b")
 WANT = re.compile(r"adopt|available|our[-_ ]?(dogs|cats|animals|pets)|fee|appl|process|how[-_ ]?to|about|who[-_ ]?we|mission|foster|volunteer|donat|event|faq|contact", re.I)
 ORDER = ["adopt", "appl", "fee", "process", "about", "foster", "faq", "event", "volunteer", "donat", "contact"]
@@ -20,7 +21,12 @@ ORDER = ["adopt", "appl", "fee", "process", "about", "foster", "faq", "event", "
 
 def read_group(g):
     out = {"ein": g["ein"], "name": g["name"], "city": g["city"], "state": g["state"], "web": g["web"], "pages": []}
-    r = pf.get(g["web"])
+    w = re.sub(r"^https?://", "", g["web"]); bare = re.sub(r"^www\.", "", w)
+    r = None
+    for cand in ("https://" + w, "https://www." + bare, "http://" + bare, "http://www." + bare):   # many small sites answer only on www or plain http
+        r = pf.get(cand)
+        if r or getattr(pf._why, "last", "") == "robots.txt says no":
+            break
     if not r:
         out["why"] = getattr(pf._why, "last", "did not load"); return out
     final, html = r
@@ -52,9 +58,25 @@ def main():
         st = st.upper()
         groups = json.load(urllib.request.urlopen(RAW.format(st), timeout=120))
         todo = [g for g in groups if g.get("web") and not NOT.search(g["name"].upper())]
+        d = Path("out") / st; d.mkdir(parents=True, exist_ok=True)
+        if os.environ.get("RETRY") == "true":
+            # second try for sites that did not load: new parts are added after the existing ones, nothing is renumbered
+            old = json.load(urllib.request.urlopen(PAGES.format(st), timeout=120))
+            miss = {x["ein"] for x in old["not_loaded"] if "robots" not in (x.get("why") or "")}
+            with cf.ThreadPoolExecutor(12) as ex:
+                res = list(ex.map(read_group, [g for g in todo if g["ein"] in miss]))
+            good = [r for r in res if r["pages"]]
+            parts = [good[i:i + 10] for i in range(0, len(good), 10)]
+            for i, p in enumerate(parts, old["parts"] + 1):
+                (d / f"part-{i:03d}.json").write_text(json.dumps(p, ensure_ascii=False))
+                for r in p: old["part_of"][r["ein"]] = i
+            got = {r["ein"] for r in good}; still = {r["ein"]: r.get("why", "") for r in res if not r["pages"]}
+            old["not_loaded"] = [dict(x, why=still.get(x["ein"], x.get("why", ""))) for x in old["not_loaded"] if x["ein"] not in got]
+            old["read"] += len(good); old["parts"] += len(parts); old["retried"] = True
+            (d / "index.json").write_text(json.dumps(old, ensure_ascii=False))
+            print(st, "retried", len(miss), "now read", len(good), "new parts", len(parts)); continue
         with cf.ThreadPoolExecutor(12) as ex:
             res = list(ex.map(read_group, todo))
-        d = Path("out") / st; d.mkdir(parents=True, exist_ok=True)
         good = [r for r in res if r["pages"]]
         parts = [good[i:i + 10] for i in range(0, len(good), 10)]
         for i, p in enumerate(parts, 1):
