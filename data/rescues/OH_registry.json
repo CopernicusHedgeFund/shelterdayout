@@ -1104,13 +1104,15 @@
   "name": "OHIO ALLEYCAT RESOURCE & SPAY NEUTER CLINIC INC",
   "city": "Cincinnati",
   "ein": "311728182",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "spay/neuter clinic"
  },
  {
   "name": "OHIO PET SANCTUARY INC",
   "city": "Cincinnati",
   "ein": "880628661",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "sanctuary"
  },
  {
   "name": "PEPPERMINT PIG ANIMAL RESCUE",
@@ -1140,7 +1142,7 @@
   "name": "PREPARED PAWS",
   "city": "Cincinnati",
   "ein": "414109418",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "PURRFECT FRIENDS CAT RESCUE",
@@ -1158,7 +1160,7 @@
   "name": "SAVE THE ANIMALS FOUNDATION",
   "city": "Cincinnati",
   "ein": "311254920",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "SCHNAUZER FRIENDS FOR RESCUE AND ADOPTION INC",
@@ -1176,7 +1178,7 @@
   "name": "SCRUFF & FLUFF FOUNDATION",
   "city": "Cincinnati",
   "ein": "990403209",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "THE HEARTT ANIMAL REFUGE",
@@ -1188,7 +1190,8 @@
   "name": "UNITED COALITION FOR ANIMALS",
   "city": "Cincinnati",
   "ein": "300024366",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "spay/neuter clinic (UCAN)"
  },
  {
   "name": "KRAZY FELINES LLC",
@@ -1218,7 +1221,7 @@
   "name": "CAT CROSSING CORP",
   "city": "Cleveland",
   "ein": "455451579",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "CATS IN NEED ANIMAL RESCUE",
@@ -1254,7 +1257,8 @@
   "name": "LAURENCE FARMS",
   "city": "Cleveland",
   "ein": "883265268",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm"
  },
  {
   "name": "MEOW AND FOREVER CAT RESCUE",
@@ -1332,7 +1336,7 @@
   "name": "SOUTHERN OHIO CAT RESCUE AND SANCTUARY INC",
   "city": "Cleveland",
   "ein": "995061767",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "TAILS FROM THE CITY",
@@ -1344,19 +1348,21 @@
   "name": "THE CLEVELAND ANIMAL PROTECTIVE LEAGUE",
   "city": "Cleveland",
   "ein": "340714644",
-  "status": "todo"
+  "status": "existing",
+  "note": "Cleveland Animal Protective League"
  },
  {
   "name": "VIVA LOS GATOS CAT RESCUE",
   "city": "Cleveland",
   "ein": "821365602",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "WATERLOO ALLEY CAT PROJECT",
   "city": "Cleveland",
   "ein": "611849310",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "TNR project"
  },
  {
   "name": "CLEVELAND CAT RESCUE",
@@ -1476,7 +1482,7 @@
   "name": "GIANT SCHNAUZERS GSOI",
   "city": "Columbus",
   "ein": "883404839",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "GIGIS",
@@ -1999,7 +2005,7 @@
   "name": "ALMOST HOME DOG RESCUE OF OHIO",
   "city": "Dublin",
   "ein": "200431201",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BOOTS AND PAWS",
@@ -2011,7 +2017,7 @@
   "name": "CENTRAL OHIO GREYHOUND RESCUE INC",
   "city": "Dublin",
   "ein": "010786032",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "OHIO PET CHARITIES",
@@ -2113,13 +2119,13 @@
   "name": "FURL 2 FUREVER",
   "city": "Elyria",
   "ein": "394384398",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "LORAIN COUNTY PIT CREW",
   "city": "Elyria",
   "ein": "813720488",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "PURRFECT LITTLE WARRIORS INC",
@@ -5051,7 +5057,8 @@
   "name": "HUMANE OHIO",
   "city": "Toledo",
   "ein": "341897582",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "spay/neuter (Humane Ohio)"
  },
  {
   "name": "LEGACY OF LOVE SANCTUARY",
@@ -5111,7 +5118,8 @@
   "name": "TOLEDO ANIMAL SHELTER ASSOCIATION",
   "city": "Toledo",
   "ein": "344434000",
-  "status": "todo"
+  "status": "existing",
+  "note": "Toledo Animal Rescue"
  },
  {
   "name": "TOLEDO OHIO PET SERVICES",
@@ -5135,7 +5143,7 @@
   "name": "WILLOW & WHISKERS",
   "city": "Toledo",
   "ein": "393329387",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ALL BARK CAMP AND RESCUE",
@@ -5778,7 +5786,7 @@
   "name": "HOWL AT THE MOON SIBERIAN HUSKY RESCUE INC",
   "city": "Zanesville",
   "ein": "451433096",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "KIND HANDS 4 PAWS",
@@ -5796,7 +5804,7 @@
   "name": "PORCH LIGHT PAWS",
   "city": "Zanesville",
   "ein": "424500658",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "RESCUE ROAD TRIPS INC",
