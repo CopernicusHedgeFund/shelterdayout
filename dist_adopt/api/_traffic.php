@@ -161,9 +161,15 @@ function sdo_people_lines(string $key, string $f): array {
     foreach ($rows as $x) {
         if ($x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1) { $w = substr($x[0], 0, 4); $win[$w] = ($win[$w] ?? 0) + 1; }
     }
+    // Slow-drip rule (Dec 5 2026): the same scraper now paces itself under the burst rule (about 25 an hour, all day
+    // and night). Its look-alike visits all report desktop Chrome on Linux, which few real visitors use. 25 or more of
+    // those in one day is the scraper, so that day's Linux look-alikes are removed.
+    $lin = 0;
+    foreach ($rows as $x) { if ($x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1 && ($x[5] ?? '') === 'Chrome Linux') $lin++; }
     $keep = []; $bad = 0;
     foreach ($rows as $x) {
         $scr = !empty($x[6]) && count($per[$x[6]]) >= 15;
+        if (!$scr && $lin >= 25 && $x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1 && ($x[5] ?? '') === 'Chrome Linux') $scr = true;
         if (!$scr && $x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1 && ($win[substr($x[0], 0, 4)] ?? 0) >= 12) $scr = true;
         if (!$scr) foreach ($bursts as $b) {
             if ($b[0] === $key && $b[1] === $d && $x[0] >= $b[2] && $x[0] <= $b[3] && $x[3] === '' && $x[4] === 'd' && $views[$x[1]] === 1 && preg_match($b[4], $x[2])) { $scr = true; break; }
