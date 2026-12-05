@@ -362,5 +362,18 @@
   "skipped": 0,
   "todo_left": 1603,
   "note": "Blocking directory domains in WebSearch (and quoting the name) surfaced own sites for 9 groups; 7 records saved from reader pages (GALT, TAGS, Stray to Play, Dallas Cat Lady, A Voice for All Paws, Love Heals Paws, Kindred Spirits). Weimaraner site failed in reader, Hearts and Bones home page not yet read; both stay todo."
+ },
+ {
+  "date": "2026-12-05",
+  "state": "TX",
+  "step": "3b search method",
+  "groups_checked": 16,
+  "records_saved": 6,
+  "with_page": null,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 1597,
+  "note": "reader refused: page_reader failed 3 times in a row (Read pages step) so 6 groups with own sites found by search saved name-only with url, no addr_pass, for a later read; others searched had no own site found."
  }
 ]
