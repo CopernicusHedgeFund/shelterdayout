@@ -409,5 +409,17 @@
   "existing": 0,
   "skipped": 8,
   "todo_left": null
+ },
+ {
+  "date": "2026-12-05",
+  "state": "MA/NY",
+  "step": "3a-2 address pass (lane 1): batch of 70 via page reader (44 loaded, 25 failed again; those got addr_pass without changes after a second try); 70 records got addr_pass. HOLD present so no build.",
+  "groups_checked": 70,
+  "records_saved": 70,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 25,
+  "todo_left": null
  }
 ]
