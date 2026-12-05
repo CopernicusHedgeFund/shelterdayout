@@ -246,5 +246,20 @@
   "todo_left": 397,
   "note": "Lane 4 s8: PA search method, 4 reader batches; full records for CHAAMP, R3, Abby's Angels, ROFF, PAWS of PA, Furry Friends Network, PA Caring Hearts; Angel's Retreat, PA Animal Protective Society, ESRescue, Home at Last unreadable by reader (name-only with url). HOLD present, no build.",
   "_run": "s8"
+ },
+ {
+  "date": "2026-12-05",
+  "state": "PA IL MI MO OK UT DE SD",
+  "step": "3a (lane 4) + 3a-2",
+  "groups_checked": 50,
+  "records_saved": 28,
+  "with_page": null,
+  "name_only": 9,
+  "existing": 0,
+  "skipped": 14,
+  "todo_left": 2114,
+  "reader": "1 batch for address pass (5 of 7 sites unreadable)",
+  "note": "All pre-read parts in lane 4 states finished (PA 17-18, IL 16, MI 14, MO 10, OK 5, UT 5, DE 3, SD 2); address pass done for the 8 PA records with a url. HOLD present, no build. Slow search method is lanes 1-2 only.",
+  "_run": "s9"
  }
 ]
