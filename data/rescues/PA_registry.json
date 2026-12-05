@@ -1637,7 +1637,7 @@
   "name": "HOMELESS PEOPLES PETS ARC INC",
   "city": "York",
   "ein": "333627959",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HOMELESS TO HOME HUSKY RESCUE INC",
@@ -1775,13 +1775,14 @@
   "name": "KEESHOND DONORS CIRCLE",
   "city": "Ellwood City",
   "ein": "260296884",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "KIBBLE FOR KOMPANIONS",
   "city": "Ellwood City",
   "ein": "874636553",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "pet food"
  },
  {
   "name": "KITTIES FOUND A HOME",
@@ -1841,7 +1842,7 @@
   "name": "FOUR HEALING PAWS",
   "city": "Levittown",
   "ein": "852685051",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HOUSE OF THE CAT",
@@ -1853,7 +1854,7 @@
   "name": "WORLD S GREATEST RESCUE",
   "city": "Levittown",
   "ein": "332132011",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ARCADIA ANIMAL RESCUE",
@@ -1916,7 +1917,8 @@
   "name": "WHEEK CARE INC",
   "city": "New Kensingtn",
   "ein": "813656153",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "small animals"
  },
  {
   "name": "FINDING SHELTER INC",
@@ -2256,7 +2258,7 @@
   "name": "HOME AT LAST DOG RESCUE INC",
   "city": "Lansdale",
   "ein": "270153653",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HOUSE OF WIGGLE GOATS",
@@ -2300,7 +2302,7 @@
   "name": "LOVING CARE CAT RESCUE",
   "city": "Lewistown",
   "ein": "812470802",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ONE DOG AT A TIME ODAAT",
@@ -2312,7 +2314,7 @@
   "name": "RESCUE OUR FURRY FRIENDS",
   "city": "Lewistown",
   "ein": "205066437",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BECAUSE OF A DOG LLC",
@@ -2337,7 +2339,7 @@
   "name": "RUFF LIFE RESCUE & REHABILITATION INC",
   "city": "Nazareth",
   "ein": "815029263",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ALL FOR THE LOVE OF CATS",
@@ -2362,13 +2364,13 @@
   "name": "PA CARING FOR K-9S INC",
   "city": "New Oxford",
   "ein": "463109278",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "CITY CATS RETIREE",
   "city": "Phoenixville",
   "ein": "334679770",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "CORR INC",
@@ -2386,19 +2388,21 @@
   "name": "POLISHED PITBULL INC",
   "city": "Phoenixville",
   "ein": "474084909",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "CRITTER CUPBOARD",
   "city": "Quakertown",
   "ein": "333080083",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "pet pantry"
  },
  {
   "name": "K911 LOST DOG SEARCH INC",
   "city": "Quakertown",
   "ein": "811510655",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "lost dog search"
  },
  {
   "name": "LAST CHANCE RANCH",
@@ -2430,7 +2434,7 @@
   "name": "NIRVANA ANIMAL RESCUE",
   "city": "Shermans Dale",
   "ein": "883466483",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "SHORT & CURLIES ANIMAL RESCUE & SANCTUARY",
@@ -2443,13 +2447,13 @@
   "name": "ABBY S ANGELS ANIMAL HAVEN INC",
   "city": "Somerset",
   "ein": "834420284",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BARK ABOUT IT RESCUE",
   "city": "Somerset",
   "ein": "923025588",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HUMANE SOCIETY OF SOMERSET COUNTY",
@@ -2462,7 +2466,8 @@
   "name": "NEUBECK ANIMAL RESCUE",
   "city": "Somerset",
   "ein": "990515760",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "animals not up for adoption"
  },
  {
   "name": "BELLA REED PIT BULL RESCUE INC",
@@ -2505,7 +2510,7 @@
   "name": "FONDAS FOUNDLINGS",
   "city": "State College",
   "ein": "223915532",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "PENNSYLVANIA FERRET RESCUE ASSOCIATION INC",
@@ -2517,13 +2522,14 @@
   "name": "CATNOIR",
   "city": "Telford",
   "ein": "462246216",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "medical funding charity"
  },
  {
   "name": "CRISSYS RAINBOW RESCUE NON PROFIT INC",
   "city": "Telford",
   "ein": "990469035",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "DOG TOWN RESCUE",
