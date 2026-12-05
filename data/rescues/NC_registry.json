@@ -274,7 +274,7 @@
   "name": "VIOLETS HOUSE CAT RESCUE",
   "city": "Charlotte",
   "ein": "883735292",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "WINDSOR KITTENS",
@@ -286,13 +286,13 @@
   "name": "YELLOW BRICK ROAD DOG RESCUE",
   "city": "Charlotte",
   "ein": "991927475",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ZACHS RESCUE",
   "city": "Charlotte",
   "ein": "455287454",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ANIMAL RESCUE AND FOSTER PROGRAM INC",
@@ -666,37 +666,39 @@
   "name": "ANIMAL ADOPTION AND RESCUE FOUNDATION OF WINSTON-SALEM INC",
   "city": "Winston Salem",
   "ein": "561932722",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "CAESARS RESCUE MISSION",
   "city": "Winston Salem",
   "ein": "424015197",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "human rescue mission"
  },
  {
   "name": "COLLIE RESCUE OF THE CAROLINAS",
   "city": "Winston Salem",
   "ein": "030384586",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "FALLEN ANGEL FUND",
   "city": "Winston Salem",
   "ein": "273101011",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "FOREVER FREE SANCTUARY",
   "city": "Winston Salem",
   "ein": "933507015",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "sanctuary"
  },
  {
   "name": "FORGOTTEN FELINES OF FORSYTH",
   "city": "Winston Salem",
   "ein": "800122293",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "FORSYTH HUMANE SOCIETY",
@@ -716,13 +718,13 @@
   "name": "HAZELJANES BLESSINGS LTD",
   "city": "Winston Salem",
   "ein": "270926617",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HELPING HANDS 4 PAWS",
   "city": "Winston Salem",
   "ein": "300634852",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HORSE EDUCATION AND RESCUEORGANIZATION INC",
@@ -742,13 +744,14 @@
   "name": "PAWZ FOUNDATION",
   "city": "Winston Salem",
   "ein": "471928605",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "RED FEATHER FARM",
   "city": "Winston Salem",
   "ein": "853666789",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm"
  },
  {
   "name": "SPAYKIND",
@@ -773,7 +776,7 @@
   "name": "THE LILA FUND",
   "city": "Winston Salem",
   "ein": "423979343",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ANIMAL PROTECTION SOCIETY OF DURHAM",
@@ -912,19 +915,20 @@
   "name": "DIZZY DOG ANIMAL RESCUE",
   "city": "Mooresville",
   "ein": "861335059",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "FELINE NETWORK RESCUE",
   "city": "Mooresville",
   "ein": "262151404",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "LAKE NORMAN HUMANE INC",
   "city": "Mooresville",
   "ein": "861160840",
-  "status": "todo"
+  "status": "existing",
+  "note": "Lake Norman Humane"
  },
  {
   "name": "MAGGIE MAYFLOWER RESCUE",
@@ -1070,7 +1074,8 @@
   "name": "ADDIE CATZ SANCTUARY",
   "city": "Wilmington",
   "ein": "414092693",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "sanctuary"
  },
  {
   "name": "AIREDALE RESCUE GROUP OF SOUTHCAROLINA",
@@ -1082,19 +1087,20 @@
   "name": "ANIMAL VICTORY DISASTER & ABUSE FUND",
   "city": "Wilmington",
   "ein": "883617975",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "fund"
  },
  {
   "name": "CAT ADOPTION TEAM",
   "city": "Wilmington",
   "ein": "561989031",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "COASTAL CANINE RESCUE INC",
   "city": "Wilmington",
   "ein": "814991601",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "COASTAL CAROLINA KITTENS",
@@ -1126,7 +1132,8 @@
   "name": "NEW HANOVER HUMANE SOCIETY INC",
   "city": "Wilmington",
   "ein": "560939608",
-  "status": "todo"
+  "status": "existing",
+  "note": "New Hanover Humane Society"
  },
  {
   "name": "RESCUECONNECT ANIMAL RESCUE",
@@ -1144,7 +1151,7 @@
   "name": "SAVING DOGS 4 BETTYS SAKE INC",
   "city": "Wilmington",
   "ein": "851582545",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "THE LONG ROAD HOME NC",
@@ -1156,31 +1163,35 @@
   "name": "TITANS DREAMS DOG SANCTUARY",
   "city": "Wilmington",
   "ein": "851389946",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "sanctuary"
  },
  {
   "name": "ANIMAL HAVEN OF ASHEVILLE",
   "city": "Asheville",
   "ein": "562157276",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ASHEVILLE CAT WEIRDOS EMERGENCY FUND",
   "city": "Asheville",
   "ein": "824005055",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "emergency fund"
  },
  {
   "name": "ASHEVILLE HUMANE SOCIETY INC",
   "city": "Asheville",
   "ein": "561444098",
-  "status": "todo"
+  "status": "existing",
+  "note": "Asheville Humane Society"
  },
  {
   "name": "ATTUNED K9 SANCTUARY",
   "city": "Asheville",
   "ein": "393181249",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "sanctuary"
  },
  {
   "name": "BINXS HOME FOR BLACK CATS CO",
@@ -1199,13 +1210,14 @@
   "name": "KENNEL KINDNESS PROJECT INC",
   "city": "Asheville",
   "ein": "412886784",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "KINDRED SPIRITS SANCTUARY",
   "city": "Asheville",
   "ein": "933411712",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "sanctuary"
  },
  {
   "name": "LUNA SEA SANCTUARY CORPORATION",
@@ -1224,13 +1236,14 @@
   "name": "NORTH CAROLINA CHICKWEED SANCTUARY INC",
   "city": "Asheville",
   "ein": "842549858",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "sanctuary"
  },
  {
   "name": "PUP N PURR RESCUE",
   "city": "Asheville",
   "ein": "990439709",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "SHARE-A-PET ORG INC",
@@ -1243,7 +1256,8 @@
   "name": "SIDEKICK SANCTUARY",
   "city": "Asheville",
   "ein": "424262971",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "sanctuary"
  },
  {
   "name": "CAT TALES RESCUE NC",
@@ -1455,7 +1469,7 @@
   "name": "CAT ANGELS PET ADOPTIONS INC",
   "city": "Cary",
   "ein": "203937950",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "GREYHOUND CARE & ADOPTION OF NORTH CAROLINA",
@@ -1485,13 +1499,13 @@
   "name": "PIT CREW PIT BULL RESCUE INC",
   "city": "Cary",
   "ein": "454305714",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ROAD HOME RESCUE INC",
   "city": "Cary",
   "ein": "272678412",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "SARHO",
@@ -1503,7 +1517,7 @@
   "name": "TWO WAYS HOME TNVR & CAT RESCUE",
   "city": "Cary",
   "ein": "424591615",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ANNA MARNAT",
