@@ -220,5 +220,19 @@
   "todo_left": 536,
   "note": "No pre-read parts left for lane 6 (AZ/WA/SC/NV/NE/AK). Searches returned directories only; name-only records; 6 marked not_rescue by name; Cleveland APL and Toledo Animal Shelter Assoc marked existing.",
   "_run": "lane6-s15"
+ },
+ {
+  "date": "2026-12-05",
+  "state": "OH",
+  "step": "3b search method",
+  "groups_checked": 9,
+  "records_saved": 8,
+  "with_page": 0,
+  "name_only": 8,
+  "existing": 1,
+  "skipped": 0,
+  "todo_left": 527,
+  "note": "Pre-read and address pass done for AZ/WA/SC/NV/NE/AK. Searches returned directories only (Adopt a Pet, Petfinder, Chewy, BBB); name-only records. Run cut short after one batch.",
+  "_run": "lane6-s16"
  }
 ]
