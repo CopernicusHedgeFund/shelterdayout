@@ -305,5 +305,14 @@
   "records_saved": 1,
   "note": "reader failed on 6 of 7 sites (URLError/RemoteDisconnected/502) after one retry; pre-read parts for FL KY MN ME MT ND all finished; lane idle",
   "todo_left": 1289
+ },
+ {
+  "date": "2026-12-05",
+  "state": "FL",
+  "step": "3a-2 address pass",
+  "groups_checked": 6,
+  "records_saved": 0,
+  "note": "second reader try returned empty/failed pages for all 6; marked addr_pass, nothing added; lane 3 pre-read and address pass complete",
+  "todo_left": 1289
  }
 ]
