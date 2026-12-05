@@ -49,5 +49,22 @@
   "state": "down",
   "emailed": false,
   "note": "Window holds two pre-drop days (Nov 29 15854 at 25.11, Nov 30 21189 at 23.19) and one post-drop day (Dec 1 1965 at 59.93, 0 clicks), so the 3-day averages would read as 'improving' by the rule; that is not an improvement. Recorded as down: every post-drop day is far below both thresholds (Dec 1 1965 at 59.93; incomplete Dec 2 1082 at 62.19, Dec 3 478 at 63.08). ShelterDayOut not dropping (Nov 30 4630, Dec 1 5355; incomplete Dec 2 4235). First window made only of post-drop days arrives Dec 5."
+ },
+ {
+  "date": "2026-12-04",
+  "window": "2026-11-30..2026-12-02",
+  "adopt": {
+   "impr_3d": 8078.67,
+   "pos_3d": 27.91,
+   "clicks_3d": 99
+  },
+  "dayout": {
+   "impr_3d": 4740.67,
+   "pos_3d": 18.64,
+   "clicks_3d": 128
+  },
+  "state": "down",
+  "emailed": false,
+  "note": "Window holds one pre-drop day (Nov 30 21189 at 23.19, 98 clicks) and two post-drop days (Dec 1 1965 at 59.93, 0 clicks; Dec 2 1082 at 62.19, 1 click), so the 3-day averages would read as 'improving' by the rule; that is not an improvement. Recorded as down: every post-drop day is far below both thresholds and still sliding (incomplete Dec 3 776 at 62.87, Dec 4 725 at 64.59). ShelterDayOut not dropping (Dec 1 5355, Dec 2 4237; incomplete Dec 3 3937 at 15.47). First window made only of post-drop days arrives Dec 5."
  }
 ]
