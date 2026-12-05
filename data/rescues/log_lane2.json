@@ -375,5 +375,18 @@
   "skipped": 0,
   "todo_left": 1597,
   "note": "reader refused: page_reader failed 3 times in a row (Read pages step) so 6 groups with own sites found by search saved name-only with url, no addr_pass, for a later read; others searched had no own site found."
+ },
+ {
+  "date": "2026-12-05",
+  "state": "IA",
+  "step": "3b search method",
+  "groups_checked": 88,
+  "records_saved": 26,
+  "with_page": null,
+  "name_only": 14,
+  "existing": 15,
+  "skipped": 22,
+  "todo_left": 61,
+  "note": "Blocking directory domains in WebSearch surfaced own sites. Full records: Muddy Paws Second Chance, GRRoIowa, Hope Animal Rescue, Hero's Haven, K9 Kindness, Heartland Rescue, Homeward Bownd, Mid-Iowa Boxer Rescue. Reader failed on some sites (Dog Paws Dane, Cat Care Network, Secondhand Soulmates, Noah's Ark, Heart Animal Rescue): saved name-only with url. TX/MN/NH not reached."
  }
 ]
