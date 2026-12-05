@@ -340,7 +340,7 @@ def build_states():
         if rest:
             rest_html = (f"<h2>Also registered in {sname}</h2><p>These groups " + ("are IRS-registered animal charities too. We name them from the IRS record; " if irs(st) else f"hold a state {lw} too. We name them from the state's record; ")
                          + "we could not confirm enough detail from a website of their own to give them a full page.</p><ul class=\"cols\">"
-                         + "".join(f"<li>{esc(r['org'])}{(', ' + esc(r['city'])) if r.get('city') else ''}{(' &middot; no. ' + esc(r['license_no'])) if r.get('license_no') else ''}{(' &middot; ' + ext(r['facebook_url'], 'Facebook page')) if r.get('facebook_url') else ''}</li>" for r in rest) + "</ul>")
+                         + "".join(f"<li>{ext(r['url'], r['org']) if str(r.get('url') or '').startswith('http') else esc(r['org'])}{(', ' + esc(r['city'])) if r.get('city') else ''}{(' &middot; no. ' + esc(r['license_no'])) if r.get('license_no') else ''}{(' &middot; ' + ext(r['facebook_url'], 'Facebook page')) if r.get('facebook_url') else ''}</li>" for r in rest) + "</ul>")
         faqs = [((f"Are rescue groups licensed in {sname}?", esc(reg["law"])) if irs(st) else (f"Do rescue groups in {sname} need a {lw}?", esc(reg["law"]))),
                 ((f"How do I check that a {sname} rescue is a real charity?", f"Search its name or EIN on the {ext(reg['registry_url'], 'IRS Tax Exempt Organization Search')}. Every rescue with a page here was on the IRS list when we last checked, and its page shows the EIN.") if irs(st) else
                  (f"How do I check that a {sname} rescue is {lw}d?", f"Look it up on the {ext(reg['registry_url'], reg['agency'] + ' list')}. Every rescue with a page here was on that list when we last checked.")),
