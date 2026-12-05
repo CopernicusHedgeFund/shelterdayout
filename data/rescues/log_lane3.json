@@ -314,5 +314,21 @@
   "records_saved": 0,
   "note": "second reader try returned empty/failed pages for all 6; marked addr_pass, nothing added; lane 3 pre-read and address pass complete",
   "todo_left": 1289
+ },
+ {
+  "date": "2026-12-05",
+  "state": "FL,KY,MN,ME,MT,ND",
+  "step": "3a idle check",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "note": "lane 3 idle: pre-read and address pass complete; search method belongs to lanes 1-2",
+  "todo_left": {
+   "FL": 1289,
+   "KY": 284,
+   "MN": 209,
+   "ME": 84,
+   "MT": 82,
+   "ND": 34
+  }
  }
 ]
