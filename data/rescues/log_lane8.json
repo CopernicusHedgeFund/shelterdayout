@@ -222,5 +222,19 @@
   "todo_left": null,
   "note": "Lane 8 idle: pre-read and address pass complete. Only 6 pre-read groups remain todo (NJ 3, NH 3), already retried with empty or sign-in pages. Search method belongs to lanes 1 and 2.",
   "_run": "lane8-s16"
+ },
+ {
+  "date": "2026-12-05",
+  "state": "WI/NJ/NH",
+  "step": "3a+3b",
+  "groups_checked": 17,
+  "records_saved": 17,
+  "with_page": 0,
+  "name_only": 17,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": null,
+  "note": "Pre-read for NJ/NH: 6 leftover groups had empty pages, reader retry empty/not loaded -> name-only. WI Milwaukee 11 groups: directories only (WHS site not readable by reader). Fewer than 6 pre-read parts existed; all pre-read parts for lane 8 states now finished.",
+  "_run": "lane8-s17"
  }
 ]
