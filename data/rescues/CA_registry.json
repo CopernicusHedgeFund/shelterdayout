@@ -760,7 +760,7 @@
   "name": "WEST LOS ANGELES OBEDIENCE TRAINING CLUB",
   "city": "Los Angeles",
   "ein": "953098877",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "WESTSIDE SHEPHERD RESCUE OF LOS ANGELES INC",
@@ -1391,13 +1391,13 @@
   "name": "2ND CHANCE RESCUE KITTIES",
   "city": "Sacramento",
   "ein": "843853793",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "4 R FRIENDS- RESCUE REHAB RE-HOME REACH OUT",
   "city": "Sacramento",
   "ein": "274223617",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ANIMAL RESCUE LEAGUE",
@@ -1409,7 +1409,7 @@
   "name": "ASGARD RESCUE COLLECTIVE",
   "city": "Sacramento",
   "ein": "424808093",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BAJA RESCUE RANCH",
@@ -1493,7 +1493,7 @@
   "name": "HOUSE HIPPO RESCUE",
   "city": "Sacramento",
   "ein": "332168844",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "IYARI",
@@ -1529,7 +1529,7 @@
   "name": "LOVING ARMS FOR PAWS",
   "city": "Sacramento",
   "ein": "422623126",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "LOVING HEARTS PET CARE",
@@ -1595,13 +1595,14 @@
   "name": "SACRAMENTO SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
   "city": "Sacramento",
   "ein": "941312343",
-  "status": "done"
+  "status": "existing",
+  "note": "Sacramento SPCA (already in data/sweep/CA.json)"
  },
  {
   "name": "SAGE & SADDLE RESCUE",
   "city": "Sacramento",
   "ein": "414404344",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "SHY CLUB RESCUE",
@@ -1625,13 +1626,13 @@
   "name": "STITCHS ANIMAL CROSSING",
   "city": "Sacramento",
   "ein": "423226034",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "TAILS TOGETHER",
   "city": "Sacramento",
   "ein": "412321619",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "TEACHING EVERYONE ANIMALS MATTER",
@@ -1643,13 +1644,13 @@
   "name": "THE PET FUND",
   "city": "Sacramento",
   "ein": "200232792",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "TRUEGRIT ANIMAL RESCUE",
   "city": "Sacramento",
   "ein": "332637070",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "TWO SHADOWS FOUNDATION",
@@ -1667,7 +1668,7 @@
   "name": "VETTED CAUSES",
   "city": "Sacramento",
   "ein": "392612508",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "WEST COAST FERRETS",
@@ -1685,13 +1686,13 @@
   "name": "A SAFEFURR PLACE ANIMAL RESCUE INC",
   "city": "Bakersfield",
   "ein": "454217031",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ALL DOGS GO TO HAVEN",
   "city": "Bakersfield",
   "ein": "334937063",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ANIMAL SOLUTIONS",
@@ -1703,37 +1704,38 @@
   "name": "BABA YAGA ANIMAL RESCUE",
   "city": "Bakersfield",
   "ein": "421878877",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BAKERSFIELD BOXERS & BULLIES RESCUE",
   "city": "Bakersfield",
   "ein": "473557733",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BAKERSFIELD CAT TRAPPERS INC",
   "city": "Bakersfield",
   "ein": "263778869",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "BAKERSFIELD SOCIETY FOR THE PREVENTION CRUELTY TO ANIMALS CORP",
   "city": "Bakersfield",
   "ein": "952141790",
-  "status": "todo"
+  "status": "existing",
+  "note": "Bakersfield SPCA (already in data/sweep/CA.json)"
  },
  {
   "name": "BASTET CAT CAFE RESCUE",
   "city": "Bakersfield",
   "ein": "424087675",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BOXERS MUTTS & WIGGLE BUTTS RESCUE INC",
   "city": "Bakersfield",
   "ein": "821777099",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BUSCHA AND OPA FOREVER FAMILY NO KI LL SHELTER",
@@ -1745,19 +1747,19 @@
   "name": "CARING FOR CATS INC",
   "city": "Bakersfield",
   "ein": "934196757",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "CAT PEOPLE INC",
   "city": "Bakersfield",
   "ein": "770272709",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "CRITTERS WITHOUT LITTERS INC",
   "city": "Bakersfield",
   "ein": "271606167",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "DRUCILA KITTY CAT RESCUE",
@@ -1769,7 +1771,7 @@
   "name": "ELLE S HOUSE INC",
   "city": "Bakersfield",
   "ein": "333367083",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "EOS AND THE BEEFS COMPANY",
@@ -1805,7 +1807,7 @@
   "name": "HOUND TOWN DOG RESCUE",
   "city": "Bakersfield",
   "ein": "464538014",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "JOEL MACK CHARITABLE TR",
@@ -1817,19 +1819,19 @@
   "name": "KERN HUMANE SOCIETY INC",
   "city": "Bakersfield",
   "ein": "953403480",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "LUCKYS CREW ANIMAL RESCUE",
   "city": "Bakersfield",
   "ein": "833083722",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "MUTTS AND RUNTS RESCUE",
   "city": "Bakersfield",
   "ein": "815033792",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "NAYS RESCUE AND HARVEST",
@@ -1853,13 +1855,13 @@
   "name": "OPERATION RESET RESCUE INC",
   "city": "Bakersfield",
   "ein": "850661890",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "PEACEFUL KINGDOM ALLIANCE 4 ANIMALS INC",
   "city": "Bakersfield",
   "ein": "770561205",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "PET PROVISIONS INCORPORATED",
@@ -1877,7 +1879,7 @@
   "name": "REDEMPTION RANCH",
   "city": "Bakersfield",
   "ein": "844959376",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "SCHRODINGY SWINK CAT RESCUE",
@@ -1889,7 +1891,7 @@
   "name": "WESTSIDE HUMANE SOCIETY",
   "city": "Bakersfield",
   "ein": "263005521",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ANGELINAS RESCUES",
