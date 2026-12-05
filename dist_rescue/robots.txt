@@ -2,5 +2,6 @@
 User-agent: *
 Allow: /
 Disallow: /assets/rescues.json
+Disallow: /api/
 
 Sitemap: https://petrescuenearme.com/sitemap.xml
