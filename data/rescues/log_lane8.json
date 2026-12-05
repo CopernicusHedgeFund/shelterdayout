@@ -79,7 +79,7 @@
   "name_only": 9,
   "existing": 2,
   "skipped": 22,
-  "todo_left": null,
+  "todo_left": 222,
   "note": "Lane 8 fast-path: MD pre-read parts 9-10 (MD pre-read finished), KS registry written + parts 1-4 (KS pre-read finished), MS registry written + part 1 of 3. NH registry written (not started). KS/MS/NH registries built by name sorting. PALS KS home page carries injected spam text, ignored. MD todo 276, KS 140, MS 173, NH 106 (no-website groups remain after pre-read).",
   "_run": "lane8-s6"
  },
@@ -107,7 +107,7 @@
   "name_only": 1,
   "existing": 0,
   "skipped": 7,
-  "todo_left": null,
+  "todo_left": 222,
   "note": "Lane 8: late pre-read parts VA 16, NJ 14, NJ 15 (Ale Brook: Google sign-in page, left todo), MD 11, NH 4 (3 empty pages, left todo). All other pre-read and address work was already complete.",
   "_run": "lane8-s8"
  },
@@ -121,7 +121,7 @@
   "name_only": 1,
   "existing": 0,
   "skipped": 1,
-  "todo_left": null,
+  "todo_left": 222,
   "note": "Lane 8 s9: only 6 pre-read groups were still todo. MS 4: Shaw PBR (record), For Pets Sake (home page only, thin). KS 5: Alexs House (record), CMT Ranch marked not_rescue (horses). NJ 14: Animal Assistance and Big East Akita pages empty, left todo. Address pass already complete. Remaining work is search-method only (lanes 1 and 2).",
   "_run": "lane8-s9"
  },
@@ -135,7 +135,7 @@
   "name_only": 0,
   "existing": 0,
   "skipped": 0,
-  "todo_left": null,
+  "todo_left": 222,
   "note": "Lane 8 idle: pre-read and address pass complete. 6 pre-read groups remain todo because their pages are empty or a sign-in (NJ Animal Assistance, Big East Akita, Ale Brook; NH Peis & Strays, Greater Derry, Hearts and Tails). Search method belongs to lanes 1 and 2.",
   "_run": "lane8-s10"
  },
@@ -149,7 +149,7 @@
   "name_only": 0,
   "existing": 0,
   "skipped": 0,
-  "todo_left": null,
+  "todo_left": 222,
   "note": "Lane 8 idle: pre-read complete for all six states; only 6 pre-read groups remain todo (NJ 3, NH 3) with empty or sign-in pages. Search method belongs to lanes 1 and 2.",
   "_run": "lane8-s11"
  },
@@ -163,7 +163,7 @@
   "name_only": 0,
   "existing": 0,
   "skipped": 0,
-  "todo_left": null,
+  "todo_left": 222,
   "note": "Lane 8 idle: pre-read and address pass complete. Only 6 pre-read groups remain todo (NJ 3, NH 3) with empty or sign-in pages. Search method belongs to lanes 1 and 2.",
   "_run": "lane8-s12"
  },
@@ -177,7 +177,7 @@
   "name_only": 0,
   "existing": 0,
   "skipped": 0,
-  "todo_left": null,
+  "todo_left": 222,
   "note": "Lane 8 idle: pre-read and address pass complete. Retried the 6 remaining pre-read groups (NJ 3, NH 3) once through the page reader; all came back empty, failed or sign-in only, so they stay todo. Search method belongs to lanes 1 and 2.",
   "_run": "lane8-s13"
  },
@@ -191,7 +191,7 @@
   "name_only": 0,
   "existing": 0,
   "skipped": 0,
-  "todo_left": null,
+  "todo_left": 222,
   "note": "Lane 8 idle: pre-read and address pass complete. Only 6 pre-read groups remain todo (NJ 3, NH 3), already retried with empty or sign-in pages. Search method belongs to lanes 1 and 2.",
   "_run": "lane8-s14"
  },
@@ -205,7 +205,7 @@
   "name_only": 0,
   "existing": 0,
   "skipped": 0,
-  "todo_left": null,
+  "todo_left": 222,
   "note": "Lane 8 idle: pre-read and address pass complete. Only 6 pre-read groups remain todo (NJ 3, NH 3), already retried with empty or sign-in pages. Search method belongs to lanes 1 and 2.",
   "_run": "lane8-s15"
  },
@@ -219,7 +219,7 @@
   "name_only": 0,
   "existing": 0,
   "skipped": 0,
-  "todo_left": null,
+  "todo_left": 222,
   "note": "Lane 8 idle: pre-read and address pass complete. Only 6 pre-read groups remain todo (NJ 3, NH 3), already retried with empty or sign-in pages. Search method belongs to lanes 1 and 2.",
   "_run": "lane8-s16"
  },
@@ -233,7 +233,7 @@
   "name_only": 17,
   "existing": 0,
   "skipped": 0,
-  "todo_left": null,
+  "todo_left": 222,
   "note": "Pre-read for NJ/NH: 6 leftover groups had empty pages, reader retry empty/not loaded -> name-only. WI Milwaukee 11 groups: directories only (WHS site not readable by reader). Fewer than 6 pre-read parts existed; all pre-read parts for lane 8 states now finished.",
   "_run": "lane8-s17"
  },
@@ -278,5 +278,19 @@
   "todo_left": 239,
   "note": "No pre-read parts or address-pass records left; Sparta searches returned directories only.",
   "_run": "lane8-s20"
+ },
+ {
+  "date": "2026-12-05",
+  "state": "WI",
+  "step": "3b",
+  "groups_checked": 17,
+  "records_saved": 17,
+  "with_page": 1,
+  "name_only": 16,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 222,
+  "note": "All pre-read parts and address pass already finished for lane 8 states; search method used. Most searches returned directories only.",
+  "_run": "lane8-s21"
  }
 ]
