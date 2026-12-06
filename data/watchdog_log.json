@@ -483,5 +483,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 13:48Z-16:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly sweeps on the 6th of Feb/May/Aug/Nov). Commits in window: page reader workflow (15:27Z) and three monthly upkeep commits (15:38Z-15:44Z). Data: 0 conflict markers, all JSON loads, 0 duplicate org+city+program listings (4066 rows), 0 past events (784 event records scanned, today 2026-12-02 ET). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups, 784 events, 6886 pages; site check 12600 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages, 0 missing h1. Live: build passes, newest main commit (15:44Z) over 1 h old, deploy current; no own-page fetches. Outreach: 95 shelters emailed, 9 press pitches total (11-30: 40+8, 12-01: 40+1, 12-02: 15+0 so far; snapshot 16:37Z). No email."
+ },
+ {
+  "at": "2026-12-06T09:00Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 05:48Z-08:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly sweeps on the 6th of Feb/May/Aug/Nov, so none today in December). Commits in window are only the Rescue research lanes 2-8 and the rescue registry sweep (outside watchdog scope; all last runs SUCCEEDED). Data: 0 conflict markers, 223 JSON files load, 0 duplicate org+city+program listings (4066 rows), 189 past events removed (of 784 event records; today 2026-12-06 ET), commit 1246a69a6. Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups, 595 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages, 0 missing h1. SITE_HOLD still on; only routine event removal done. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach: 200 shelters emailed (40 each weekday 11-30 to 12-04), press 9 total, 0 since 12-01 because all 9 queued pitches are sent and the press queue has no new items; the 'ShelterDayOut weekly local press pitches' task last fired 2026-11-30 (no Wednesday 12-03 MT run recorded); next run 2026-12-07T02:23Z should refill it. Not a code fault, no fix pushed. Note: cloud clones here are shallow (root shows as 839a123e3); history on GitHub is intact, no force push to main. No email."
  }
 ]
