@@ -563,5 +563,18 @@
   "skipped": 0,
   "todo_left": 299,
   "note": "All 12 searches returned directories only (Petfinder, Adopt a Pet, Chewy, Best Friends); name-only records. Run stopped early: search yield nil. HOLD present, no build."
+ },
+ {
+  "date": "2026-12-06",
+  "state": "FL",
+  "step": "3b search method (lane 4, sixteenth run)",
+  "groups_checked": 44,
+  "records_saved": 42,
+  "with_page": "4 full records (Coastal Boxer Rescue, Justin Bartlett Animal Rescue, Milo's, VIP Rescue likely; Canine Estates, Happy Friends Felines thinner)",
+  "name_only": 36,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": 255,
+  "note": "Searches with directory domains blocked (petfinder, adoptapet, chewy, gudsy, etc.) surface groups' own websites; use blocked_domains. Reader batches worked. HOLD present, no build."
  }
 ]
