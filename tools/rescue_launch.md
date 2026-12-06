@@ -1,0 +1,18 @@
+# Rescue site (petrescuenearme.com) launch checklist
+
+Ward will not launch until the rescue sweep is totally done (Dec 5 2026: "i dont ant to launch until our rescue sweep is totally done").
+He owns petrescuenearme.com and petrescuenearme.org. He must add the .com to hosting himself (sign-in), folder `dist_rescue`, not shared.
+
+Before launch
+1. Sweep finished: no `todo` rows in any `data/rescues/<ST>_registry.json`; rows saved with `"reread": true` re-read; the 943 sites that never loaded retried once more.
+2. `python3 rescue_site.py`; 0 duplicate titles, 0 broken internal links.
+3. On the live domain: visit counter (`/api/hit.php`), impact counter (`/api/impact.php`), contact mailbox and correction form working; .org forwards to .com.
+4. Submit the sitemap to Google and Bing. Add the site to the traffic report (`src/api/_traffic.php` site list: key `rescue`).
+
+At launch (Ward's decisions, Dec 6 2026)
+5. ShelterAdoption ONLY: add a "Looking for a specific breed?" box linking to the rescue site's breed pages (`/breeds/` and the per-breed pages). Ward: "do this only on shelteradoption. shelterday out is frozen its ranking well. once the rescue site is up". Do NOT add it, or any other change, to ShelterDayOut.
+6. Reword the two shelter home pages' impact line to cover shelters and rescue groups (ShelterAdoption only unless Ward says otherwise for ShelterDayOut, which is frozen).
+7. No menu links between the sites beyond item 5 (Ward wants the sites to stand on their own). No redirects.
+
+After launch
+8. Structure frozen. Small additions only: 1 to 2 guides a month.
