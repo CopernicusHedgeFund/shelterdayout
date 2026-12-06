@@ -3193,13 +3193,25 @@
   "name": "CEDAR FARM INC",
   "city": "Mocksville",
   "ein": "562555564",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "greatnonprofits.org",
+   "davie.ces.ncsu.edu"
+  ]
  },
  {
   "name": "DOXIE ACRE",
   "city": "Mocksville",
   "ein": "743067096",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "homes.com",
+   "zillow.com",
+   "getdoxie.com"
+  ]
  },
  {
   "name": "GODBEY CREEK CANINE RESCUE INC",
@@ -3217,7 +3229,13 @@
   "name": "PARADOX FOUNDATION",
   "city": "Mocksville",
   "ein": "272804730",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "propublica.org",
+   "sites.google.com"
+  ]
  },
  {
   "name": "BLUE MOON SHEPHERD RESCUE INC",
@@ -3669,7 +3687,8 @@
   "name": "BLUEY S HOPE 4 HORSES INCORPORATED",
   "city": "Moyock",
   "ein": "333097901",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horse group by name"
  },
  {
   "name": "OLD DOMINION BOSTON TERRIER RESCUE",
@@ -3693,7 +3712,12 @@
   "name": "LAKE BUTLER ANIMAL RESCUE INC",
   "city": "Murphy",
   "ein": "833985243",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "LOGANS RUN RESCUE",
@@ -3705,13 +3729,21 @@
   "name": "NO PAWS LEFT BEHIND ANIMAL RESCUE",
   "city": "Murphy",
   "ein": "392309140",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "VALLEY RIVER HUMANE SOCIETY INC",
   "city": "Murphy",
   "ein": "581320604",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "note": "own site found; page reader failed twice"
  },
  {
   "name": "HELP MEOWT CATAWBA INC",

@@ -504,5 +504,18 @@
   "skipped": 0,
   "todo_left": 383,
   "note": "lane 5: no pre-read parts left in any lane-5 state, address pass complete; searches returned only directories; name-only records; reader not used"
+ },
+ {
+  "date": "2026-12-06",
+  "state": "NC",
+  "step": "3b search",
+  "groups_checked": 6,
+  "records_saved": 6,
+  "with_page": 0,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 376,
+  "note": "lane 5: no pre-read parts left in any lane-5 state; only 6 groups searched this run (3 searches each); 5 name-only, Valley River saved with url + reread (reader failed twice); 1 horse group not_rescue"
  }
 ]
