@@ -5198,15 +5198,23 @@
   "name": "805 DOG RESCUE",
   "city": "Santa Barbara",
   "ein": "395157742",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "AHIMSA ANIMAL RESCUE",
   "city": "Santa Barbara",
   "ein": "825287144",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "mapquest.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ANIMAL ADOPTION SOLUTIONS",
@@ -5230,15 +5238,23 @@
   "name": "DIGGER BARKER CHASE AND COMPANY",
   "city": "Santa Barbara",
   "ein": "611726056",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "calbar.ca.gov",
+   "zoominfo.com"
+  ]
  },
  {
   "name": "DOG HAUS FOUNDATION",
   "city": "Santa Barbara",
   "ein": "393294429",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "DOUBLE TAURUS ANIMAL FOUNDATION",
@@ -5250,8 +5266,13 @@
   "name": "K-911 ANIMAL RESCUE INC",
   "city": "Santa Barbara",
   "ein": "993349793",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "mapquest.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "NIGHT SKY RESCUE INC",
@@ -5263,29 +5284,47 @@
   "name": "RESQCATS INC",
   "city": "Santa Barbara",
   "ein": "770466188",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "SANTA BARBARA HUMANE SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMA",
   "city": "Santa Barbara",
   "ein": "951643377",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "existing",
+  "q": 1,
+  "saw": [
+   "sbhumane.org",
+   "adoptapet.com"
+  ],
+  "note": "Santa Barbara Humane - Santa Barbara Campus"
  },
  {
   "name": "SOULFUL HEART RESCUE",
   "city": "Santa Barbara",
   "ein": "393625386",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "WE ARE SONAR",
   "city": "Santa Barbara",
   "ein": "812300752",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bandcamp.com"
+  ]
  },
  {
   "name": "BORN AGAIN ANIMAL RESCUE AND ADOPTION",
