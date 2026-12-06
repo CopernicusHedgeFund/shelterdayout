@@ -2984,16 +2984,18 @@
   "about": "The Catcade is a cat rescue and cat cafe in Chicago's Lakeview area, started in 2017. Its adoptable cats live loose in a 950 square foot lounge instead of cages, and guests pay a visit fee that helps cover vet bills. The group pulls cats from overcrowded county shelters across the Midwest and from as far as Puerto Rico, then vaccinates, neuters, microchips and tests them before adoption. Typically 15 to 20 cats are up for adoption at a time, and new cats arrive on Tuesdays. Anyone looking to adopt a cat in Chicago can start with a lounge visit.",
   "process": [
    "Reserve a lounge visit and meet the cats (guests must be 12 or older)",
-   "Apply to adopt only after you have visited the lounge",
-   "Have your lease or landlord approval, photo ID and the agreement of everyone in your home ready",
-   "Wait for application review, which takes 2 to 7 days; there are no same-day adoptions"
+   "Apply to adopt only after visiting, naming the cat you want",
+   "Have your lease or landlord approval, photo ID and household consent ready",
+   "Wait for review, which takes 2 to 7 days or longer when busy; there are no same-day adoptions"
   ],
-  "fees": "Lounge visit $20 per person for 55 minutes; adoption medical costs are listed per cat, for example $150 for kittens",
+  "fees": "Lounge visit $20 per person for 55 minutes. Adoption medical costs: $100 per cat over 6 months, $150 per cat under 6 months",
   "requirements": [
-   "Visit the lounge before applying",
-   "Landlord approval or lease for renters",
-   "Photo ID",
-   "Approval of everyone in the household"
+   "Visit the lounge before applying (applications must name a specific adoptable cat)",
+   "Adopters must be 21 or older",
+   "Proof of US residency",
+   "Landlord approval or a lease allowing cats for renters; ID or a utility bill for owners",
+   "All roommates and household members must consent",
+   "Current vet records for any pets in the home"
   ],
   "included": [
    "Vaccines",
@@ -3016,7 +3018,15 @@
    "Private parties"
   ],
   "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "addr_pass": "2026-12-06",
+  "foster_terms": "At-will weekly foster program. The group covers medical supplies and starter food; fosters provide ongoing food, litter and supplies, send regular check-ins and must be able to isolate a foster cat for at least two weeks.",
+  "trial_adoption": "Foster-to-adopt: a seven-day foster period for selected cats listed on its foster-to-adopt page",
+  "volunteer_roles": [
+   "Lounge cleaning and scooping",
+   "Transport",
+   "Admin help",
+   "Fostering"
+  ]
  },
  {
   "ein": "237137725",
@@ -3268,6 +3278,248 @@
   "source": "irs",
   "irs_since": "2017-08",
   "zip": "60435",
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "IL",
+  "org": "Naperville Area Humane Society",
+  "city": "Naperville",
+  "ein": "363040480",
+  "source": "irs",
+  "irs_since": "1980-05",
+  "foster_based": false,
+  "url": "https://www.naperhumane.org",
+  "adopt_url": "https://www.naperhumane.org/adopt/1",
+  "apply_url": "https://www.naperhumane.org/adoption-process",
+  "foster_url": "https://www.naperhumane.org/about-fostering",
+  "volunteer_url": "https://www.naperhumane.org/become-a-volunteer",
+  "donate_url": "https://www.naperhumane.org/donate",
+  "events_url": "https://www.naperhumane.org/events",
+  "animals": "Dogs, Cats",
+  "focus": "Limited-admission shelter with adoption, foster and owner surrender",
+  "serves": "Western suburbs of Chicago and beyond",
+  "nonprofit": "501(c)(3)",
+  "founded": 1979,
+  "fees": "Cats: seniors 7+ fee waived, adults $125, kittens $175 (pair $250). Dogs: seniors 7+ fee waived, adults $350, puppies $500",
+  "meet": "Visit the shelter at 1620 W Diehl Rd. Appointments are recommended for every animal visit; cat walk-ins are welcome on weekends from 12 to 4 pm and dog walk-ins are taken when staffing allows.",
+  "about": "Naperville Area Humane Society is a nonprofit, limited-admission animal shelter in Naperville that places dogs and cats and runs a foster program and owner surrender service for the western Chicago suburbs. It started in 1979 as a group of volunteers fostering animals at home and built its first shelter in 1988, expanding the building to 8,150 square feet in 2021. In 2025 it reported 575 intakes and 551 adoptions. Anyone who wants to adopt a dog or cat in Naperville can book a shelter visit; seniors and veterans have waived fees.",
+  "process": [
+   "Pick a dog or cat from the adoptable pets pages and fill out the dog or cat adoption application",
+   "Bring a valid driver's license or state ID and proof of current address; adopters must be at least 21",
+   "Book an appointment to meet the animal at the shelter",
+   "Complete the adoption with the shelter's counselors and take your new pet home"
+  ],
+  "requirements": [
+   "Adopters must be at least 21",
+   "Valid driver's license or state ID",
+   "Proof of current address"
+  ],
+  "included": [
+   "Initial vet exam",
+   "Spay/neuter",
+   "Microchip",
+   "Vaccinations (rabies, combo, bordetella for dogs)",
+   "FeLV/FIV test (cats)",
+   "Heartworm test and first preventive (dogs)",
+   "Deworming",
+   "Flea treatment if needed"
+  ],
+  "adopt_area_rule": "",
+  "hours": "Mon-Fri by appointment; Sat-Sun cat walk-ins 12-4pm; closed on major holidays",
+  "special": "Fee waived for senior pets (7+) through the Lucky 7 Fund, Pets for Patriots veterans program, 50% discount for first responders on animals 1 year and older, free adoption for veterans under Illinois HB 2500",
+  "foster_terms": "Fosters must be 18+, have reliable transportation and pet-friendly housing. The shelter provides food, toys and medications and pays for all vet care; fosters can take adult dogs, pregnant animals, moms with litters, orphaned puppies and kittens and medical or behavior cases for days to months.",
+  "surrender": "Limited-admission: accepts owner surrenders by appointment only when space allows, with a $50 fee for spayed/neutered pets and $100 for intact pets",
+  "volunteer_roles": [
+   "In-shelter volunteering",
+   "Court-ordered community service",
+   "Landscaping and handicraft",
+   "Pet therapy",
+   "Corporate volunteer days"
+  ],
+  "services": [
+   "Pet therapy",
+   "Training classes",
+   "Education and camps",
+   "Behavior helpline"
+  ],
+  "placed": "551 adoptions in 2025",
+  "address": "1620 W Diehl Rd, Naperville, IL 60563",
+  "zip": "60563",
+  "phone": "(630) 420-8989",
+  "email_main": "info@naperhumane.org",
+  "facebook_url": "https://www.facebook.com/naperhumane/",
+  "instagram_url": "https://www.instagram.com/naperhumane/",
+  "tiktok_url": "https://www.tiktok.com/@naperhumane1979",
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "IL",
+  "org": "A.D.O.P.T. Pet Shelter",
+  "city": "Naperville",
+  "ein": "363683984",
+  "source": "irs",
+  "irs_since": "1994-05",
+  "foster_based": false,
+  "url": "https://www.adoptpetshelter.org",
+  "adopt_url": "https://www.adoptpetshelter.org/available-animals/",
+  "apply_url": "https://www.adoptpetshelter.org/adoptions/",
+  "foster_url": "https://www.adoptpetshelter.org/get-involved/",
+  "volunteer_url": "https://www.adoptpetshelter.org/get-involved/",
+  "donate_url": "https://www.adoptpetshelter.org/donate/",
+  "events_url": "https://www.adoptpetshelter.org/events/",
+  "animals": "Dogs, Cats, Small animals",
+  "focus": "Shelter with adoption, community vet clinic and training",
+  "serves": "Within about 100 miles of the shelter",
+  "nonprofit": "501(c)(3)",
+  "founded": 1989,
+  "fees": "Dogs: puppies 4 months and under $525, puppies 5 months to 1 year $475, adults 1-6 years $350, seniors 7+ $250 (dog fees include training classes). Cats: kittens under 1 year $175 (pair $250), adults 1-7 years $100, seniors over 7 $75 (pair of seniors $112.50), special breeds $175+",
+  "meet": "Visit the shelter at 420 Industrial Drive during adoption hours and meet an adoption counselor; private get-acquainted rooms let you spend one-on-one time with an animal.",
+  "about": "A.D.O.P.T. Pet Shelter is a nonprofit dog and cat shelter in Naperville, founded by volunteers in 1989, that says it has placed more than 50,000 dogs and cats. It also runs a community vet clinic that has done over 10,000 spay and neuter surgeries since 2009, and a training program. Animals come in as space allows, with priority for the local community. People looking to adopt a dog or adopt a cat in Naperville can apply online first or visit during adoption hours; senior dogs have a free adoption event.",
+  "process": [
+   "Submit the dog, cat or small animal application online or at the shelter",
+   "Meet an adoption counselor and the animals, using a get-acquainted room if you like",
+   "Submit an adoption request and wait 24 to 48 hours for approval",
+   "Return to sign the legally binding contract and pick up your pet; animals are held only 24 hours after you meet them"
+  ],
+  "requirements": [
+   "At least 21 years old",
+   "Valid ID",
+   "All family members must be present and meet the pet",
+   "Landlord or HOA pet policy verified",
+   "Vet reference may be checked",
+   "Agree to a follow-up contact",
+   "Primary adoption area within 100 miles"
+  ],
+  "home_visit": false,
+  "return_policy": "If an adopter cannot keep the pet, it must be offered back to A.D.O.P.T. before other arrangements are made",
+  "included": [
+   "Training classes at its Naperville facility (dogs)"
+  ],
+  "hours": "Adoption hours Mon, Tue, Fri 11am-7pm; Sat-Sun 11am-4pm",
+  "placed": "More than 50,000 dogs and cats since 1989",
+  "special": "Free senior dog adoption events",
+  "surrender": "Offers an owner surrender service; see its owner surrender page",
+  "services": [
+   "Community vet clinic with low-cost spay/neuter and vaccinations",
+   "Training classes",
+   "Day camps"
+  ],
+  "volunteer_roles": [
+   "Animal care",
+   "Foster program",
+   "Facilities maintenance",
+   "Medical clinic",
+   "Marketing",
+   "Fundraising and events"
+  ],
+  "address": "420 Industrial Drive, Naperville, IL 60563",
+  "mailing": "P.O. Box 2528, Naperville, IL 60567-2528",
+  "zip": "60563",
+  "phone": "(630) 355-2299",
+  "email_main": "info@adoptpetshelter.org",
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "IL",
+  "org": "Just Giants Rescue",
+  "city": "Naperville",
+  "ein": "465355078",
+  "source": "irs",
+  "irs_since": "2014-11",
+  "foster_based": true,
+  "url": "https://justgiants.org",
+  "adopt_url": "https://justgiants.org/adopt/",
+  "apply_url": "https://justgiants.org/adopt/",
+  "volunteer_url": "https://justgiants.org/",
+  "donate_url": "https://justgiants.org/",
+  "animals": "Dogs",
+  "focus": "Giant breed dogs over 100 lbs: Great Danes, Newfoundlands, Mastiffs, St. Bernards",
+  "serves": "Midwest: IL, MO, WI, MI, IN and nearby; adopts anywhere in the continental US",
+  "nonprofit": "501(c)(3)",
+  "fees": "$750 under 12 months; $600 ages 1-3; $500 ages 4-6; $300 ages 7+",
+  "meet": "Dogs live in foster homes, and the foster family works with approved applicants on the match.",
+  "about": "Just Giants Rescue is a foster-based nonprofit dog rescue in the Chicago area that focuses on giant breed dogs, meaning breeds over 100 pounds such as Great Danes, Newfoundlands, Mastiffs and St. Bernards. It takes dogs from owner surrenders and local shelters and serves Illinois, Missouri, Wisconsin, Michigan, Indiana and nearby states. The group says about 90 percent of its budget goes to vet care. Anyone who wants to adopt a Great Dane or other giant breed dog can apply online and the group keeps an approved application on file for 12 months.",
+  "process": [
+   "Complete the online adoption application and pay the application fee",
+   "Volunteers check references and your vet, and run a virtual home check",
+   "Get approved, then the group matches you with a dog and the foster family reviews your file",
+   "Finalize the adoption and bring your giant home"
+  ],
+  "requirements": [
+   "At least 21 years old",
+   "Live in the continental US",
+   "Landlord approval verified (virtual home check, landlord call)",
+   "Dogs live indoors as companions",
+   "Resident dogs vaccinated, heartworm and fecal negative within 12 months, on prevention",
+   "Resident pets spayed or neutered"
+  ],
+  "home_visit": true,
+  "included": [
+   "Spay/neuter",
+   "Age-appropriate vaccinations",
+   "Microchip",
+   "ID tag, leash and collar",
+   "Heartworm test and preventives",
+   "Flea and tick preventives",
+   "Medical and behavior evaluation"
+  ],
+  "adopt_area_rule": "Adopts anywhere in the continental United States",
+  "sources": "Owner surrenders and local shelters",
+  "services": [
+   "Surrender intake",
+   "Snip It ticket for dogs too young to alter"
+  ],
+  "volunteer_roles": [
+   "Transport",
+   "Office work",
+   "Phones",
+   "Events",
+   "Online help"
+  ],
+  "zip": "60565",
+  "email_main": "info@JustGiants.org",
+  "phone": "",
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "IL",
+  "org": "Safe Humane Chicago",
+  "city": "Chicago",
+  "ein": "364366285",
+  "source": "irs",
+  "irs_since": "2001-02",
+  "foster_based": true,
+  "url": "https://www.safehumanechicago.org",
+  "adopt_url": "https://www.safehumanechicago.org/programs/court-case-dogs/adopt-me",
+  "animals": "Dogs",
+  "focus": "Court Case Dogs: dogs from legal cases adopted with lifetime behavior and training support",
+  "nonprofit": "501(c)(3)",
+  "mailing": "P.O. Box 10455, Chicago, IL 60610",
+  "zip": "60610",
+  "phone": "(312) 409-4790",
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "IL",
+  "org": "Pal's Place Rescue",
+  "city": "Chicago",
+  "ein": "821833971",
+  "source": "irs",
+  "irs_since": "2017-06",
+  "foster_based": true,
+  "url": "https://palsplacerescue.org",
+  "adopt_url": "https://palsplacerescue.org/adoptable-dogs/",
+  "apply_url": "https://palsplacerescue.org/adopt/",
+  "donate_url": "https://palsplacerescue.org/donate/",
+  "animals": "Dogs",
+  "focus": "Small dogs rescued from open-intake animal control facilities",
+  "meet": "All dogs live in foster homes and can be seen by appointment once an application is approved.",
+  "zip": "60618",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
  }
