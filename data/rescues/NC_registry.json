@@ -1579,7 +1579,9 @@
   "name": "ANNA MARNAT",
   "city": "Concord",
   "ein": "394516775",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "individual's name, no organization found in 3 searches"
  },
  {
   "name": "CABARRUS CARES INC",
@@ -1697,7 +1699,13 @@
   "name": "PORTUGUESE WATER DOG FOUNDATION INC",
   "city": "Sanford",
   "ein": "251821961",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "charitynavigator.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "RESCUE OASIS ANIMAL RANGERS",
@@ -1819,7 +1827,13 @@
   "name": "BRIARD CLUB OF AMERICA RESCUE TRUST",
   "city": "Hickory",
   "ein": "202153480",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "pledgeling.com",
+   "akc.org",
+   "rescueme.org"
+  ]
  },
  {
   "name": "FUR BABIES RESCUE",
@@ -1856,7 +1870,13 @@
   "name": "RESCUE TAILS ANIMAL SANCTUARY",
   "city": "Hickory",
   "ein": "923568477",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "gofundme.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "ADOPTION FIRST ANIMAL RESCUE",
@@ -2010,7 +2030,13 @@
   "name": "MACON COUNTY HUMANE SOCIETY",
   "city": "Franklin",
   "ein": "566060204",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "MOUNTAIN MAMA CANINE RESCUE",
@@ -2097,7 +2123,12 @@
   "name": "CAT SNIPS",
   "city": "Goldsboro",
   "ein": "392224275",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "CRAZYS CLAWS N PAWS",
@@ -2134,7 +2165,13 @@
   "name": "W O O F F INC",
   "city": "Goldsboro",
   "ein": "562167382",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "sosnc.gov",
+   "adoptapet.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "WAYNE COUNTY ANIMAL ADVOCATES NC",
