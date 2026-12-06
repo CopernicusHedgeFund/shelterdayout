@@ -525,7 +525,13 @@
   "name": "HUMANE SOCIETY OF FAIRFAX COUNTY INC",
   "city": "Fairfax",
   "ein": "546064956",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "MUTT LOVE RESCUE INC",
@@ -597,7 +603,13 @@
   "name": "GRACE CARD",
   "city": "Manassas",
   "ein": "882600046",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "vdacs.virginia.gov"
+  ]
  },
  {
   "name": "MILAS MISSION",
@@ -664,7 +676,13 @@
   "name": "CLIFFS COONHOUND RESCUE AND TRAPPING",
   "city": "Chesapeake",
   "ein": "852886255",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "GREAT DANE RESCUE OF THE COMMONWEALTH",
@@ -730,7 +748,13 @@
   "name": "LILIS PET SUPPORT",
   "city": "Fredericksbrg",
   "ein": "991656177",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "rover.com",
+   "bbb.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "ONE BY ONE DEATHROW DOG RESCUE INC",
@@ -887,7 +911,13 @@
   "name": "WAVEDAZE FOUNDATION",
   "city": "Norfolk",
   "ein": "991461974",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "gofundme.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "WILD HEARTS ANIMAL RESCUE AND SANCT UARY",
@@ -899,7 +929,8 @@
   "name": "ALBEMARLE SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
   "city": "Charlottesvle",
   "ein": "540595009",
-  "status": "todo"
+  "status": "todo",
+  "note": "3 searches ran 2026-12-06 (q=3), only directories seen; own site likely exists (Charlottesville-Albemarle SPCA) - left todo"
  },
  {
   "name": "CAT ACTION TEAM",
@@ -995,7 +1026,12 @@
   "name": "YOUARENOTFURGOTTEN INC",
   "city": "Centreville",
   "ein": "922132299",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "zeffy.com"
+  ]
  },
  {
   "name": "BEAUS BRIDGE CLUB",
@@ -1050,7 +1086,13 @@
   "name": "ABUSED & THROWN AWAY PET SANCTURY INC",
   "city": "Suffolk",
   "ein": "800555773",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "suffolknewsherald.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "GIANT HEARTS GIANT DOG RESCUE INC",
@@ -1327,7 +1369,8 @@
   "name": "A PETS TALE EXOTICS RESCUE",
   "city": "N Chesterfld",
   "ein": "460915145",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "exotics (reptile) rescue per name and adoptapet listings; q=1"
  },
  {
   "name": "DEXTERS CAT RESCUE",
@@ -1382,7 +1425,13 @@
   "name": "FURR FOUNDATION",
   "city": "Newport News",
   "ein": "831772344",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "FURRY HAVEN INC",
