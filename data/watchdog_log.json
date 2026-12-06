@@ -510,5 +510,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 09:48Z-12:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; none in this window). 43 commits in the last 3 h, all Rescue research lanes / rescue registry sweep / copycat watch, outside watchdog scope. Since the 10:55Z check only data/rescues/ changed. Data: 0 conflict markers, all data JSON loads; listings and events unchanged since 10:55Z (0 duplicates, 0 ended events then; still 2026-12-06 ET). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 595 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1; build changed no tracked files. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach: 200 shelters emailed, 9 press pitches; Sunday, no growth expected. No email."
+ },
+ {
+  "at": "2026-12-06T14:50Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 11:48Z-14:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks ran Dec 1; quarterly sweeps next run Feb 6). Commits in the last 3 h are all Rescue research lanes / rescue registry sweep, outside watchdog scope. Since the 12:55Z check only data/rescues/, dist_rescue/ and tools/rescue_registry.md changed; listings and events unchanged (0 duplicates, 0 ended events at 12:55Z; still 2026-12-06 ET). Data: 0 conflict markers, all data JSON loads. Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 595 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1; build changed no tracked files. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach: 200 shelters emailed, 9 press pitches; by_day has no entry for Fri 2026-12-05 (1 weekday without growth; if Mon 2026-12-07 also shows none, check src/forms/_outreach.php and src/api/inbox.php). No email."
  }
 ]
