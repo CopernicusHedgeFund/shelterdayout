@@ -492,5 +492,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 05:48Z-08:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly sweeps on the 6th of Feb/May/Aug/Nov, so none today in December). Commits in window are only the Rescue research lanes 2-8 and the rescue registry sweep (outside watchdog scope; all last runs SUCCEEDED). Data: 0 conflict markers, 223 JSON files load, 0 duplicate org+city+program listings (4066 rows), 189 past events removed (of 784 event records; today 2026-12-06 ET), commit 1246a69a6. Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups, 595 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 too-big pages, 0 missing h1. SITE_HOLD still on; only routine event removal done. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach: 200 shelters emailed (40 each weekday 11-30 to 12-04), press 9 total, 0 since 12-01 because all 9 queued pitches are sent and the press queue has no new items; the 'ShelterDayOut weekly local press pitches' task last fired 2026-11-30 (no Wednesday 12-03 MT run recorded); next run 2026-12-07T02:23Z should refill it. Not a code fault, no fix pushed. Note: cloud clones here are shallow (root shows as 839a123e3); history on GitHub is intact, no force push to main. No email."
+ },
+ {
+  "at": "2026-12-06T10:55Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 07:48Z-10:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly sweeps on the 6th of Feb/May/Aug/Nov, none in December). Other runs in window: daily copycat watch 10:17Z SUCCEEDED with its commit; Rescue research lanes and the rescue registry sweep committed normally (outside watchdog scope). Data: 0 conflict markers, all data JSON loads, 0 duplicate org+city+program listings (4066 rows), 0 ended events (595 events; 74 started before 2026-12-06 ET but run until a later end date, so they stay). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 595 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1; the build changed no tracked files. Live: build passes, so the deploy is current through the hourly :37 pull; no own-page fetches. Outreach: 200 shelters emailed (40 each weekday 11-30 to 12-04), 9 press pitches; today is Sunday, so no growth is expected. No email."
  }
 ]
