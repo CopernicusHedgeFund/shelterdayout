@@ -488,8 +488,11 @@
   "name": "MAS TOP O THE WORLD",
   "city": "Los Angeles",
   "ein": "364865682",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bizprofile.net"
+  ]
  },
  {
   "name": "MERCY FOR ANIMALS",
@@ -692,8 +695,9 @@
   "name": "SPRING INNOVATION FUND",
   "city": "Los Angeles",
   "ein": "422259612",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "venture philanthropy fund for animal-welfare tech (agfundernews, venturecapitalarchive); not an adopting rescue"
  },
  {
   "name": "STARFISH ANIMAL RESCUE",
@@ -736,8 +740,12 @@
   "name": "THE ODYSSEY CAMPAIGN",
   "city": "Los Angeles",
   "ein": "423928961",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "aspca.org"
+  ]
  },
  {
   "name": "TOE BEAN FOUNDATION",
@@ -1616,8 +1624,13 @@
   "name": "HOUSE HIPPO RESCUE",
   "city": "Sacramento",
   "ein": "332168844",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "IYARI",
@@ -1641,8 +1654,12 @@
   "name": "LILA HOPE FOUNDATION",
   "city": "Sacramento",
   "ein": "931708242",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "LITTLE PAWS DOGGIE RESCUE",
@@ -1654,8 +1671,12 @@
   "name": "LOVING ARMS FOR PAWS",
   "city": "Sacramento",
   "ein": "422623126",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "LOVING HEARTS PET CARE",
@@ -1667,8 +1688,13 @@
   "name": "MISFIT MUTTS DOG RESCUE",
   "city": "Sacramento",
   "ein": "415135115",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "NORTH LONG BEACH FOSTERS INC",
@@ -1735,8 +1761,13 @@
   "name": "SHY CLUB RESCUE",
   "city": "Sacramento",
   "ein": "993139868",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "SIERRA OVERLOOK ANIMAL RESCUE INC",
@@ -1754,15 +1785,23 @@
   "name": "STITCHS ANIMAL CROSSING",
   "city": "Sacramento",
   "ein": "423226034",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "nookipedia.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "TAILS TOGETHER",
   "city": "Sacramento",
   "ein": "412321619",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "TEACHING EVERYONE ANIMALS MATTER",
@@ -1780,8 +1819,12 @@
   "name": "TRUEGRIT ANIMAL RESCUE",
   "city": "Sacramento",
   "ein": "332637070",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "dogtrekker.com"
+  ]
  },
  {
   "name": "TWO SHADOWS FOUNDATION",
