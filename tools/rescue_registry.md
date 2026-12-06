@@ -115,7 +115,23 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
    group in its search states still has status `todo`. Work your states in the order they appear in `order`. Work through as
    many groups as the run allows, saving and pushing every 10 to 15 groups, and never stop early because results are thin: a
    group that turns out to have only a Facebook page or directory entries is still a finished group (name-only record with
-   `facebook_url` when it has its own Facebook page, per the Facebook rules; Ward: "we can link to facebook"). **Re-read `irs_order.json` `search_lanes` at the start of every run** (it was rebalanced on Dec 6 and states moved between lanes; never work a state that is not marked with your number, even if you worked it before). **Pace (Dec 6):** lanes 2, 3 and 4 clear 40 to 80 groups a run; a run that checks fewer than 40 groups and then stops is too short, so keep taking batches of 20 until about 45 minutes have passed. When every group
+   `facebook_url` when it has its own Facebook page, per the Facebook rules; Ward: "we can link to facebook"). **Re-read `irs_order.json` `search_lanes` at the start of every run** (it was rebalanced on Dec 6 and states moved between lanes; never work a state that is not marked with your number, even if you worked it before). **One real search per group, no exceptions (Dec 6 2026, 9:50am; this overrides "aim for 100 or more" in your task prompt and any
+   earlier pace note).** A check on Dec 6 found runs that marked 100 to 318 groups "no website" in a few minutes without searching
+   each one; a spot check then found real websites for groups saved that way (Animal Wellness Foundation, Marina del Rey). 1,872
+   such rows were put back to `todo` (they carry `"recheck": "2026-12-06"`). So:
+   - A group may be marked `done` with a name-only record ONLY after you ran WebSearch calls for THAT group by name (the three
+     searches in "Finding the website") and read the result lists. Never mark a group from its name, from a batch judgement, or
+     because "this kind of group usually has no site". The only marks allowed without a search are `not_rescue` and
+     `out_of_state` when the IRS name or city itself makes that certain (horse, wildlife, bird, spay/neuter clinic, pound).
+   - On every registry row you finish by search, write `"q": <number of WebSearch calls you ran for this group>` and, for a
+     name-only result, `"saw": [up to 3 site names from the results, e.g. "petfinder.com", "facebook.com"]`. A row marked `done`
+     by search without `q` of at least 1 counts as not done and will be reset.
+   - The search tool allows about 200 calls a run. That is roughly 65 groups at three searches each. When the calls run out,
+     STOP: save, push, log, and leave every remaining group `todo`. Never finish groups after the search tool stops answering.
+   - When a search shows the group's own website, it is not name-only: read it with the page reader and write the full record.
+     If the reader fails, save the record with `url` set and `"reread": true` so it can be read later; do not drop the website.
+   - Accuracy beats speed. 40 to 65 honestly searched groups is a full run.
+   When every group
    in all your search states is no longer `todo`, end each run at once with "lane <N> done: no groups left".
 3b. **IRS state (all other states).** Ward asked on Dec 4, 2026 for ALL states ("we need ALL states! not just 12"). When no
    `public list` state has work left, do this before steps 3 and 4. Take the first state in `data/rescues/irs_order.json` `order`
