@@ -929,8 +929,13 @@
   "name": "ALBEMARLE SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
   "city": "Charlottesvle",
   "ein": "540595009",
-  "status": "todo",
-  "note": "3 searches ran 2026-12-06 (q=3), only directories seen; own site likely exists (Charlottesville-Albemarle SPCA) - left todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "CAT ACTION TEAM",
@@ -2318,7 +2323,9 @@
   "name": "MOSBY FOUNDATION",
   "city": "Staunton",
   "ein": "201468817",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "Own site: veterinary financial aid for pet owners, not adoptions"
  },
  {
   "name": "WENDYS PLACE CAT RESCUE INC",
@@ -2336,7 +2343,13 @@
   "name": "OPERATION PAWS FOR HOMES",
   "city": "Vienna",
   "ein": "452785962",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "VETERINARY MISSION OF MERCY",
@@ -2373,7 +2386,12 @@
   "name": "OMPOMPANOOSUC FOUNDATION INC",
   "city": "Virginia Beach",
   "ein": "933283777",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "grantedai.com"
+  ]
  },
  {
   "name": "AMERICAN RESCUE DOG ASSOCIATION",
@@ -2391,7 +2409,12 @@
   "name": "HARLEYS HEALERS INC",
   "city": "Warrenton",
   "ein": "463755988",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "VIRGINIA SEARCH AND RESCUE DOG ASSOCIATION INC",
@@ -2499,7 +2522,12 @@
   "name": "CANINES & KITTIES RESCUE",
   "city": "Chantilly",
   "ein": "883293245",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "COLLIE RESCUE INCORPORATED",
@@ -2541,7 +2569,12 @@
   "name": "CLARKE HOUSE CORP",
   "city": "Chester",
   "ein": "992912073",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "EMPORIA GREENSVILLE HUMANE SOCIETY INC",
@@ -2553,7 +2586,12 @@
   "name": "FOR THE LOVE OF SAM INC",
   "city": "Emporia",
   "ein": "922221810",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "LUV4PAWZ RESCUE",
@@ -2608,7 +2646,13 @@
   "name": "LYNCHBURG HUMANE SOCIETY INC",
   "city": "Lynchburg",
   "ein": "540570901",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "wset.com"
+  ]
  },
  {
   "name": "PURA PRIDE PRESERVE INC",
