@@ -674,5 +674,18 @@
   "skipped": 73,
   "todo_left": null,
   "note": "search found directories only; name-only records"
+ },
+ {
+  "date": "2026-12-06",
+  "state": "PA",
+  "step": "3b",
+  "groups_checked": 240,
+  "records_saved": 224,
+  "with_page": 32,
+  "name_only": 192,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 84,
+  "note": "WebSearch limit (200 calls) reached mid-run; PA continues next run; about two thirds had no own site; registry.md HOLD file present so no build"
  }
 ]
