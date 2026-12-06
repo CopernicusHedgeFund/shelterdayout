@@ -276,5 +276,19 @@
   "todo_left": 497,
   "note": "No pre-read parts left in lane 6 states; searches returned directories only; name-only records.",
   "_run": "lane6-s19"
+ },
+ {
+  "date": "2026-12-06",
+  "state": "AZ",
+  "step": "3b search method",
+  "groups_checked": 26,
+  "records_saved": 18,
+  "with_page": 0,
+  "name_only": 18,
+  "existing": 0,
+  "skipped": 8,
+  "todo_left": null,
+  "note": "No pre-read parts or address-pass records left in lane 6 states (AZ, WA, SC, NV, NE, AK); searches returned directories only; name-only records, 8 not_rescue by name. Run cut short.",
+  "_run": "lane6-s20"
  }
 ]
