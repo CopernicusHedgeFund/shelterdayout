@@ -164,7 +164,7 @@
   "name": "AMHERST DOG PARK INC",
   "city": "Amherst",
   "ein": "471933673",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "FIDOS COMPANION RESCUE INC",
@@ -194,7 +194,8 @@
   "name": "DESERT ROSE EXOTIC RESCUE",
   "city": "Arcadia",
   "ein": "862292785",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3
  },
  {
   "name": "FULTON COUNTY HUMANE SOCIETY",
@@ -350,7 +351,12 @@
   "name": "TEDDYS TREATS INC",
   "city": "Aurora",
   "ein": "331584283",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "punchbowl.com"
+  ]
  },
  {
   "name": "SILVER FUR K9 RESCUE AND RETIREMENT",
@@ -385,19 +391,34 @@
   "name": "SIMPLE ACTS OF KINDNESS INC",
   "city": "Avon Lake",
   "ein": "461182616",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "CASSIES WHISKER WARRIORS",
   "city": "Baltic",
   "ein": "931632117",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "BLINDSIDE RESCUE CORP",
   "city": "Baltimore",
   "ein": "394600591",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "FURR FETCHERS",
@@ -422,7 +443,13 @@
   "name": "LAKE ERIE LABRADOR RETIEVER RESCUE INC",
   "city": "Bath",
   "ein": "341892257",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "guidestar.org",
+   "jotform.com"
+  ]
  },
  {
   "name": "FRIENDS OF BAY VILLAGE COMMUNITY CATS",
@@ -434,13 +461,19 @@
   "name": "NEW BAY VILLAGE DOG KENNEL FUND",
   "city": "Bay Village",
   "ein": "883502631",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3
  },
  {
   "name": "TENTH LIFE",
   "city": "Beavercrk Twp",
   "ein": "311127562",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "daytondailynews.com",
+   "benevity.org"
+  ]
  },
  {
   "name": "ROAD HOME ANIMAL PROJECT",
