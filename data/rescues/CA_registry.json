@@ -2728,8 +2728,9 @@
   "name": "DKR FOUNDATION",
   "city": "Fresno",
   "ein": "455305623",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "search shows a grant-making private foundation, not an adopting rescue"
  },
  {
   "name": "ELDER PAWS SENIOR DOG FOUNDATION",
@@ -2796,8 +2797,9 @@
   "name": "PASHAYAN FOUNDATION",
   "city": "Fresno",
   "ein": "260054484",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "search shows a grant-making private foundation, not an adopting rescue"
  },
  {
   "name": "PAWSITIVE CONNECTIONS INC",
@@ -3008,15 +3010,21 @@
   "name": "GOODEST",
   "city": "Long Beach",
   "ein": "393442498",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "HEAVENLY SANCT CHIHUARY",
   "city": "Long Beach",
   "ein": "474471929",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "K9HUBB DOG RESCUE",
@@ -3130,15 +3138,25 @@
   "name": "2 CRUE RESCUE INC",
   "city": "Riverside",
   "ein": "833412575",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "ACT 2 RESCUE",
   "city": "Riverside",
   "ein": "873869521",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "werescue.pet"
+  ]
  },
  {
   "name": "ALL THINGS HOOVED ANIMAL RESCUE",
@@ -3156,8 +3174,12 @@
   "name": "CHRIS JOHN VAUGHAN FOUNDATION",
   "city": "Riverside",
   "ein": "471168849",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "iegives.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "DONKEYLAND",
@@ -3169,8 +3191,9 @@
   "name": "FISHLINGER FAMILY FOUNDATION INC",
   "city": "Riverside",
   "ein": "872535462",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "search shows a grant-making family foundation, not an adopting rescue"
  },
  {
   "name": "FOSTER ARMY ANIMAL RESCUE",
@@ -3182,8 +3205,13 @@
   "name": "GIVE PAWS A CHANCE",
   "city": "Riverside",
   "ein": "332990779",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gofundme.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "GUARDIAN SPCA",
@@ -3201,8 +3229,13 @@
   "name": "KATY CAT LADY RESCUE",
   "city": "Riverside",
   "ein": "872280153",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "rescueme.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "ONE MUTT AT A TIME RESCUE FOUNDATION",
@@ -3226,8 +3259,9 @@
   "name": "RIVERSIDE HUMANE SOCIETY PET ADOPTION CENTER",
   "city": "Riverside",
   "ein": "951458062",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "existing",
+  "q": 3,
+  "note": "Mary S. Roberts Pet Adoption Center (already in our shelter listings)"
  },
  {
   "name": "ROOM 8 MEMORIAL CAT FOUNDATION",
@@ -3245,8 +3279,13 @@
   "name": "TIPS & WHISKERS",
   "city": "Riverside",
   "ein": "932514566",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "idealist.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "UNDERDOG HEROES INC",
