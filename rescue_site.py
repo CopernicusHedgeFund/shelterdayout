@@ -7,7 +7,7 @@ stays frozen: after launch only listings data and one or two guides a month chan
 
     python3 rescue_site.py          build dist_rescue/
 """
-import html, json, re, shutil, sys
+import html, json, math, re, shutil, sys
 from datetime import date
 from pathlib import Path
 
@@ -84,7 +84,8 @@ details{background:var(--card);border:1px solid var(--line);border-radius:10px;p
 .banner{display:flex;align-items:center;gap:22px;justify-content:space-between;background:var(--soft);border:1px solid #cfe7e2;border-radius:14px;padding:18px 22px;margin:6px 0 18px}.banner h1{margin:.1em 0 .3em}.banner .lede{margin:0}.banner img{flex:none}
 .hero.pic{display:flex;gap:22px;align-items:center;justify-content:space-between}.hero.pic>div{flex:1;min-width:0}.hero.pic img{flex:none}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;padding:0;list-style:none;margin:14px 0}.steps li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-align:center}.steps h3{margin:.4em 0 .2em}.steps p{font-size:15px;color:var(--mut);margin:.2em 0}
-h2 img.art{vertical-align:middle;margin-right:6px}.impact{text-align:center;font-weight:700;color:var(--mut);margin:4px 0 6px}.impact b{font-size:1.35rem;color:var(--acc)}.give{text-align:center;color:var(--mut);max-width:680px;margin:6px auto 22px}.give a{font-weight:700}
+h2 img.art{vertical-align:middle;margin-right:6px}.tag.g{background:#eef7ee;color:#256b2c}.tag.p{background:#fdecec;color:#a02222}.near{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.near li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:15px}
+.impact{text-align:center;font-weight:700;color:var(--mut);margin:4px 0 6px}.impact b{font-size:1.35rem;color:var(--acc)}.give{text-align:center;color:var(--mut);max-width:680px;margin:6px auto 22px}.give a{font-weight:700}
 .titlerow{display:flex;align-items:center;gap:14px}.titlerow h1{margin:.2em 0}.pawline{display:block;margin:26px auto 6px;opacity:.9}.card.pic{display:flex;gap:12px;align-items:center}.card.pic img{flex:none}
 @media(max-width:700px){.banner img,.hero.pic img{width:96px;height:auto}.banner,.hero.pic{gap:12px}}
 ul.list{list-style:none;padding:0;display:grid;gap:14px}ul.list .card h3{font-size:19px}ul.list .card p{color:var(--ink);font-size:16px}ul.list .card p.small{color:var(--mut);font-size:14.5px}
@@ -190,7 +191,7 @@ def page(title, desc, body, path, head=""):
 <div><b>Find</b><ul><li><a href="/dog-rescues/">Dog rescues</a></li><li><a href="/cat-rescues/">Cat rescues</a></li><li><a href="/foster/">Foster a dog or cat</a></li><li><a href="/guides/">Adoption guides</a></li></ul></div>
 <div><b>About</b><ul><li><a href="/about/">About and how we check</a></li><li><a href="/contact/">Contact and corrections</a></li><li><a href="{DONATE}" rel="noopener">Donate to {esc(CFG['owner'])}</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
 </div><p>💛 {esc(BRAND)} is free to use and always will be. It is run by {esc(CFG['owner'])}, a 501(c)(3) nonprofit, and needs your support. <a href="{DONATE}" rel="noopener" style="font-weight:700;text-decoration:underline">Please donate to help keep it running</a></p>
-<p class="small">{esc(BRAND)} is not a rescue and does not handle adoptions. Listings come from government records and each rescue's own website; fees and requirements change, so confirm with the rescue. No scraping or copying of this directory.</p></div></footer>
+<p class="small">{esc(BRAND)} is not a rescue and does not handle adoptions. Listings come from government records and each rescue's own website; fees and requirements change, so confirm with the rescue. No scraping or copying of this directory. Distances are approximate and use <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> city data (CC BY 4.0).</p></div></footer>
 {TRACK}</body></html>"""
 
 
@@ -228,10 +229,21 @@ def takes(r, kind):
     return R.animal_word(r) in (kind, "pet")
 
 
-def card(r, show_state=False):
+def fact_tags(r):
+    """At-a-glance labels, each from something the rescue's own site says."""
+    t = ""
+    if r.get("paused"): t += '<span class="tag p">Paused</span>'
+    if wants_fosters(r): t += '<span class="tag g">Needs fosters</span>'
+    if re.search(r"\$\s?\d", str(r.get("fees") or "")): t += '<span class="tag g">Fees published</span>'
+    if r.get("volunteer_url"): t += '<span class="tag g">Volunteers welcome</span>'
+    return t
+
+
+def card(r, show_state=False, miles=None):
     tags = f'<span class="tag">{esc(r.get("animals") or "Dogs and cats")}</span>'
     tags += '<span class="tag o">Foster homes</span>' if r.get("foster_based", True) else '<span class="tag o">Adoption center</span>'
-    where = esc(r["city"]) + (", " + STATES[r["state"]] if show_state else "")
+    tags += fact_tags(r)
+    where = esc(r["city"]) + (", " + STATES[r["state"]] if show_state else "") + (f" &middot; about {miles} mi away" if miles is not None else "")
     focus = f'<p>{esc(r["focus"])}</p>' if r.get("focus") else ""
     return f'<li class="card"><h3><a href="/rescue/{r["slug"]}/">{esc(r["org"])}</a></h3><p>{where}</p>{focus}<p>{tags}</p></li>'
 
@@ -258,6 +270,7 @@ def detail(r, kind=None, foster=False):
     aw = kind or R.animal_word(r)
     tags = f'<span class="tag">{esc(r.get("animals") or "Dogs and cats")}</span>'
     tags += '<span class="tag o">Foster homes</span>' if r.get("foster_based", True) else '<span class="tag o">Adoption center</span>'
+    tags += fact_tags(r)
     if r.get("focus"): tags += f'<span class="tag">{esc(r["focus"])}</span>'
     bits = []
     if foster:
@@ -341,14 +354,72 @@ def kind_city_path(kind, st, city):
     return f"/{kind}-rescues/{slugify(STATES[st])}/{slugify(city)}/"
 
 
+NEAR_MILES = 40
+_PLACES = json.loads((ROOT / "data" / "us_places.json").read_text()) if (ROOT / "data" / "us_places.json").exists() else {}
+
+
+def geo(st, city):
+    """Approximate centre of a US city (GeoNames city data, CC BY 4.0), or None."""
+    pl, c = _PLACES.get(st, {}), (city or "").lower().strip()
+    for k in (c, re.sub(r"^(city of|town of|village of)\s+", "", c), re.sub(r"\s+(city|township|twp\.?|village|town)$", "", c),
+              c.replace("saint ", "st. "), c.replace("st. ", "saint "), c.replace("mount ", "mt. "), c.replace("ft. ", "fort ")):
+        if k in pl:
+            return pl[k]
+    return None
+
+
+def miles_between(a, b):
+    la1, lo1, la2, lo2 = map(math.radians, (a[0], a[1], b[0], b[1]))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 3958.8 * 2 * math.asin(math.sqrt(h))
+
+
+_CITY_GEO = {k: geo(*k) for k in CITIES}
+
+
+def near_cities(st, city, kind=None):
+    """Other cities with rescues within NEAR_MILES (any state), nearest first: (miles, state, city, how many rescues)."""
+    here = _CITY_GEO.get((st, city))
+    if not here:
+        return []
+    out = []
+    for (s2, c2), rs in CITIES.items():
+        g = _CITY_GEO.get((s2, c2))
+        if not g or (s2, c2) == (st, city):
+            continue
+        n = sum(1 for r in rs if not kind or takes(r, kind))
+        d = miles_between(here, g)
+        if n and d <= NEAR_MILES:
+            out.append((d, s2, c2, n))
+    return sorted(out)
+
+
 def nearby(st, city, rs, kind=None, limit=8):
-    """Rescues based elsewhere in the state that say they serve this city, then ones in the same ZIP area."""
+    """Nearest rescues based in other cities, as (rescue, miles). Without a location for the city: ones that say they serve it (miles None)."""
+    nc = near_cities(st, city, kind)
+    if nc:
+        out = []
+        for d, s2, c2, _ in nc:
+            out += [(x, max(1, round(d))) for x in sorted(CITIES[(s2, c2)], key=lambda r: r["org"]) if not kind or takes(x, kind)]
+            if len(out) >= limit:
+                break
+        return out[:limit]
     pool = [x for x in BY[st] if x["_ok"] and x["city"] != city and (not kind or takes(x, kind))]
     pat = re.compile(r"\b" + re.escape(city.lower()) + r"\b")
-    out = [x for x in pool if pat.search(str(x.get("serves") or "").lower())]
-    z3 = {str(r["zip"])[:3] for r in rs if r.get("zip")}
-    out += [x for x in pool if x not in out and x.get("zip") and str(x["zip"])[:3] in z3]
-    return sorted(out[:limit], key=lambda r: r["org"])
+    return [(x, None) for x in sorted([x for x in pool if pat.search(str(x.get("serves") or "").lower())][:limit], key=lambda r: r["org"])]
+
+
+def near_links(st, city, kind=None, limit=12):
+    """Row of nearby cities with distance and count; a city links to its own page when it has one."""
+    bits = []
+    for d, s2, c2, n in near_cities(st, city, kind)[:limit]:
+        if kind and (s2, c2) in KIND_CITY[kind]: href = kind_city_path(kind, s2, c2)
+        elif (s2, c2) in CITY_PAGES: href = city_path(s2, c2)
+        else: href = None
+        name = esc(c2) + ("" if s2 == st else ", " + s2)
+        label = f"{max(1, round(d))} mi, {n} rescue{'s' if n != 1 else ''}"
+        bits.append(f'<li>{("<a href=" + chr(34) + href + chr(34) + ">" + name + "</a>") if href else name} <span class="small">({label})</span></li>')
+    return ('<ul class="near">' + "".join(bits) + "</ul>") if bits else ""
 
 
 # ---------------------------------------------------------------- pages
@@ -620,7 +691,8 @@ def build_cities():
 {banner("pets", f"Animal rescues in {esc(city)}, {sname}", f"{len(rs)} {badge(st)} dog and cat rescue groups based in {esc(city)}. {dogs} take dogs and {cats} take cats.")}
 {('<p>' + ' '.join(f'<a class="btn alt" href="{kind_city_path(k, st, city)}">{n} {k} rescues in {esc(city)}</a>' for k, n in kinds) + '</p>') if kinds else ''}
 <ul class="list">{''.join(detail(r) for r in rs)}</ul>
-{('<h2>Rescues near ' + esc(city) + '</h2><p>These groups are based in other ' + sname + ' towns and serve the ' + esc(city) + ' area or are close by.</p><ul class="grid">' + ''.join(card(r) for r in near) + '</ul>') if near else ''}
+{('<h2>Rescues near ' + esc(city) + '</h2><p>The closest rescue groups based in other towns, with the approximate distance from ' + esc(city) + '. Most foster-based rescues adopt to homes well beyond their own town.</p><ul class="grid">' + ''.join(card(r, r["state"] != st, m) for r, m in near) + '</ul>') if near else ''}
+{('<h3>Nearby cities with rescues</h3>' + near_links(st, city)) if near_links(st, city) else ''}
 {('<h2>Also registered in ' + esc(city) + '</h2><p>These groups are on the official record too. We could not confirm enough detail from a website of their own to give them a full page.</p><ul class="cols">' + named + '</ul>') if named else ''}
 <div class="prose"><h2>Adopting from a rescue in {esc(city)}</h2><p>Each group above is {'an IRS-registered charity' if irs(st) else 'on the ' + ext(reg['registry_url'], reg['agency']) + ' list'}. Open a rescue's page for its adoption steps, fees and a link to its adoptable animals. Most ask for an application before you meet an animal, then a phone call and a reference check.</p>
 <p>New to this? Read <a href="/guides/how-rescue-adoption-works/">how rescue adoption works</a> and <a href="/guides/is-this-rescue-legitimate/">how to tell a rescue is legitimate</a>.</p></div>
@@ -654,7 +726,8 @@ def build_kind_cities(kind):
         body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/{kind}-rescues/">{K} rescues</a> / <a href="/{kind}-rescues/{sslug}/">{sname}</a> / {esc(city)}</div>
 {banner(kind, f"{K} rescues in {esc(city)}, {sname}", f"{len(rs)} {badge(st)} rescue groups based in {esc(city)} that take {plural}. {only} work only with {plural}{('; ' + str(len(focus)) + ' describe a focus such as a breed, seniors or medical cases') if focus else ''}.")}
 <ul class="list">{''.join(detail(r, kind) for r in rs)}</ul>
-{('<h2>' + K + ' rescues near ' + esc(city) + '</h2><ul class="grid">' + ''.join(card(r) for r in near) + '</ul>') if near else ''}
+{('<h2>' + K + ' rescues near ' + esc(city) + '</h2><ul class="grid">' + ''.join(card(r, r["state"] != st, m) for r, m in near) + '</ul>') if near else ''}
+{('<h3>Nearby cities with ' + kind + ' rescues</h3>' + near_links(st, city, kind)) if near_links(st, city, kind) else ''}
 <div class="prose"><h2>Adopting a rescue {kind} in {esc(city)}</h2><p>Each group above is {'an IRS-registered charity' if irs(st) else 'on the ' + ext(reg['registry_url'], reg['agency']) + ' list'}, and we read its own website for its adoption steps and fees. Most {kind} rescues ask for an application first, so apply before you set your heart on one {kind}.</p></div>
 <h2>Questions people ask</h2>{fh}
 <p><a href="{city_path(st, city)}">All rescues in {esc(city)}</a> &middot; <a href="/{kind}-rescues/{sslug}/">{K} rescues in {sname}</a>{(' &middot; <a href="' + kind_city_path(other, st, city) + '">' + other.capitalize() + ' rescues in ' + esc(city) + '</a>') if (st, city) in KIND_CITY[other] else ''}</p>"""
