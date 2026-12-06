@@ -346,5 +346,19 @@
   "todo_left": 477,
   "note": "No pre-read parts or address-pass records left in lane 6 states (AZ, WA, SC, NV, NE, AK); searches returned directories only; name-only records.",
   "_run": "lane6-s24"
+ },
+ {
+  "date": "2026-12-06",
+  "state": "OH",
+  "step": "3b search method",
+  "groups_checked": 8,
+  "records_saved": 8,
+  "with_page": 0,
+  "name_only": 8,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 469,
+  "note": "No pre-read parts left in lane 6 pre-read states; searches returned directories only; name-only records.",
+  "_run": "lane6-s25"
  }
 ]
