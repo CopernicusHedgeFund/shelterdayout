@@ -1903,8 +1903,13 @@
   "name": "F I N O DOGGIE RESCUE INC",
   "city": "Parkland",
   "ein": "311783877",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "DOGS FOR LIFE INC",
@@ -1929,8 +1934,9 @@
   "name": "ROOTERVILLE A SANCTUARY INC",
   "city": "Melrose",
   "ein": "320110655",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "farm animal sanctuary (own site rooterville.org), not a dog or cat adoption rescue"
  },
  {
   "name": "CANDYS CATS INC",
@@ -1972,8 +1978,13 @@
   "name": "ANIMAL RESCUE AND VETERAN SUPPORT SERVICES CORP",
   "city": "Satsuma",
   "ein": "320337515",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "greatnonprofits.org",
+   "benevity.org"
+  ]
  },
  {
   "name": "PIT SISTERS INC",
@@ -2041,8 +2052,13 @@
   "name": "COMPASSIONATE ANIMAL RESCUE TEAM INC",
   "city": "Defuniak Spgs",
   "ein": "331226245",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "rescueme.org",
+   "savearescue.org"
+  ]
  },
  {
   "name": "LA CASA PAWS",
@@ -2126,8 +2142,12 @@
   "name": "BIG MAX AND FRIENDS FOUNDATION INC",
   "city": "Palm City",
   "ein": "331477627",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "taxexemptworld.com",
+   "sunbiz.org"
+  ]
  },
  {
   "name": "STAND UP 4 ELEPHANTS US",
@@ -2218,8 +2238,12 @@
   "name": "NEW HORIZON INC RESCUE SANCTUARY FOR PETS AND CHILDREN",
   "city": "Ft Lauderdale",
   "ein": "331875597",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "sunbiz.org",
+   "wptv.com"
+  ]
  },
  {
   "name": "HEARTS OF PAWS INC",
@@ -2255,8 +2279,12 @@
   "name": "JT CAT RESCUE INC",
   "city": "Bradenton",
   "ein": "331990735",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "humanemanatee.org"
+  ]
  },
  {
   "name": "FLUFFY FARMS FERRET SANCTUARY",
@@ -2280,8 +2308,9 @@
   "name": "WILD & WHISKERED RESCUE INCORPORATED",
   "city": "Cocoa",
   "ein": "332201789",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "ferret rescue (own site wildandwhiskered.net), not dogs or cats"
  },
  {
   "name": "WAKULLA ANIMAL GROUP INC",
@@ -2324,8 +2353,13 @@
   "name": "WHISKERS RESCUE SOS",
   "city": "Bonita Spgs",
   "ein": "332313034",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "whiskersrescuefl.com",
+   "ewhiskers.com",
+   "animalshelter.net"
+  ]
  },
  {
   "name": "TOP PRO FOUNDATION",
@@ -2337,15 +2371,25 @@
   "name": "SAVE ALL DOGS RESCUE INC",
   "city": "Clearwater",
   "ein": "332450358",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "savealldogsrescue.com (Connecticut group)",
+   "rescueme.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "PAYASA S CASA CORPORATION",
   "city": "Oakland Park",
   "ein": "332469575",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "browardbark.com",
+   "charitynavigator.org",
+   "pactman.org"
+  ]
  },
  {
   "name": "CRITTER SITTERS COMPANIONS",
@@ -2405,8 +2449,12 @@
   "name": "MIRACLES LEGACY INC",
   "city": "Dade City",
   "ein": "332726898",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "spotfund.com",
+   "rescueshelter.com"
+  ]
  },
  {
   "name": "EXOTIC ANIMAL DISASTER RESOURCES INC",
@@ -2455,8 +2503,8 @@
   "name": "VILLAGE OF PAWSITIVITY INC",
   "city": "Dade City",
   "ein": "332934466",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "PAWSITIVE EXPOSURE PROJECT",
@@ -2594,8 +2642,8 @@
   "name": "WINNIES WHISKER WARRIORS INC",
   "city": "Davenport",
   "ein": "333844165",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "SUNSHINE PASTURES AND SANCTUARY",
@@ -2625,8 +2673,12 @@
   "name": "HARRYS HIDDEN ACRES SANCTUARY INC",
   "city": "Fellsmere",
   "ein": "334229740",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "givebutter.com",
+   "w9ein.com"
+  ]
  },
  {
   "name": "CANINE COMMUNICATION FOUNDATION OF FLORIDA INC",
