@@ -350,7 +350,13 @@
   "name": "CALHOUN COUNTY ANIMAL SHELTER",
   "city": "Mount Zion",
   "ein": "334308141",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "alphapaw.com"
+  ]
  },
  {
   "name": "SAFE HAVEN ANIMAL SANCTUARY",
@@ -374,7 +380,13 @@
   "name": "ARF ANIMAL RIGHTS FUR-EVER INC",
   "city": "Ravenswood",
   "ein": "364677469",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "MOUNTAINEERS FOR MUTTS CORP",
@@ -386,25 +398,45 @@
   "name": "NELSON ANIMAL RETREAT INC",
   "city": "Palestine",
   "ein": "371930213",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "causeiq.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "TUCKER COUNTY ANIMAL SHELTER ADVISORY BOARD",
   "city": "Parsons",
   "ein": "393366566",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "county animal shelter run through the Tucker County Commission"
  },
  {
   "name": "BUDDY PLACE ANIMAL RESCUE INC",
   "city": "Clay",
   "ein": "393370440",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "petfinder.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "SAINTS RESCUE",
   "city": "Weirton",
   "ein": "393476936",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "saintsrescue.ca (Canadian, different group)"
+  ]
  },
  {
   "name": "S AND S ANIMAL SANCTUARY INC",
