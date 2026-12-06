@@ -115,7 +115,7 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
    group in its search states still has status `todo`. Work your states in the order they appear in `order`. Work through as
    many groups as the run allows, saving and pushing every 10 to 15 groups, and never stop early because results are thin: a
    group that turns out to have only a Facebook page or directory entries is still a finished group (name-only record with
-   `facebook_url` when it has its own Facebook page, per the Facebook rules; Ward: "we can link to facebook"). When every group
+   `facebook_url` when it has its own Facebook page, per the Facebook rules; Ward: "we can link to facebook"). **Re-read `irs_order.json` `search_lanes` at the start of every run** (it was rebalanced on Dec 6 and states moved between lanes; never work a state that is not marked with your number, even if you worked it before). **Pace (Dec 6):** lanes 2, 3 and 4 clear 40 to 80 groups a run; a run that checks fewer than 40 groups and then stops is too short, so keep taking batches of 20 until about 45 minutes have passed. When every group
    in all your search states is no longer `todo`, end each run at once with "lane <N> done: no groups left".
 3b. **IRS state (all other states).** Ward asked on Dec 4, 2026 for ALL states ("we need ALL states! not just 12"). When no
    `public list` state has work left, do this before steps 3 and 4. Take the first state in `data/rescues/irs_order.json` `order`
