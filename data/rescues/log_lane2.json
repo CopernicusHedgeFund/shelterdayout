@@ -713,5 +713,18 @@
   "skipped": 0,
   "todo_left": 415,
   "note": "counts approximate; with_page/name_only are file totals for IL. Reader worked after retry; blocking directory domains in WebSearch helped. IL continues next run."
+ },
+ {
+  "date": "2026-12-06",
+  "state": "TX",
+  "step": "3b",
+  "groups_checked": 39,
+  "records_saved": 36,
+  "with_page": 4,
+  "name_only": 26,
+  "existing": 0,
+  "skipped": 3,
+  "todo_left": 489,
+  "note": "lane 2: every group searched by name (up to 3 searches, directories blocked); own-site groups read via page reader; 8 saved with url + reread:true because reader could not load the site; 1 gone (OWNC Rescue dissolved), 2 not_rescue."
  }
 ]

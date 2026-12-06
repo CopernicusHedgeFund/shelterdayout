@@ -1697,8 +1697,9 @@
   "name": "BRAZOS RIVER RESCUE RANCH",
   "city": "Kopperl",
   "ein": "273175101",
-  "status": "done",
-  "q": 3
+  "status": "not_rescue",
+  "q": 3,
+  "note": "Own site (wordpress) describes low-cost spay/neuter and TNR only, no adoptions"
  },
  {
   "name": "THE PADDOCK FOUNDATION",
@@ -2118,8 +2119,8 @@
   "name": "SANTA PAWS ANIMAL RESCUE",
   "city": "Kempner",
   "ein": "331525685",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "SEED AND SANCTUARY",
