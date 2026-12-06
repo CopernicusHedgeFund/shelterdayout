@@ -700,5 +700,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "PA finished; search results were nearly all directories (Petfinder/Adopt a Pet). IL started: 15 Chicago groups checked, 4 existing, 1 not_rescue, 10 name-only, IL todo 528 left."
+ },
+ {
+  "date": "2026-12-06",
+  "state": "IL",
+  "step": "3b",
+  "groups_checked": 113,
+  "records_saved": 113,
+  "with_page": 116,
+  "name_only": 94,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 415,
+  "note": "counts approximate; with_page/name_only are file totals for IL. Reader worked after retry; blocking directory domains in WebSearch helped. IL continues next run."
  }
 ]
