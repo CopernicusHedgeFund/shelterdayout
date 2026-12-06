@@ -582,5 +582,18 @@
   "skipped": 0,
   "todo_left": 327,
   "note": "lane 5: no pre-read parts or address pass left in lane-5 states; NC search q=3 per group, directory results only, name-only; run limited by context size (each search returns ~1.5k tokens)"
+ },
+ {
+  "date": "2026-12-06",
+  "state": "NC",
+  "step": "3b search",
+  "groups_checked": 4,
+  "records_saved": 4,
+  "with_page": 0,
+  "name_only": 4,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 323,
+  "note": "lane 5: all pre-read parts and address pass already done in lane-5 states; NC search q=3 per group, directory results only, name-only; stopped early, search results use heavy context"
  }
 ]
