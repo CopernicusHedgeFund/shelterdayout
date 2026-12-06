@@ -183,12 +183,12 @@ def page(title, desc, body, path, head=""):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}{path}"><meta property="og:site_name" content="{esc(BRAND)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css">{head}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/">{LOGO}<span>{esc(BRAND)}</span></a>
-<nav class="main"><a href="/#find">Find a rescue</a><a href="/dog-rescues/">Dog rescues</a><a href="/cat-rescues/">Cat rescues</a><a href="/foster/">Foster</a><a href="/guides/">Guides</a><a href="/about/">About</a></nav></div></header>
+<nav class="main"><a href="/#find">Find a rescue</a><a href="/dog-rescues/">Dog rescues</a><a href="/cat-rescues/">Cat rescues</a><a href="/breeds/">Breeds</a><a href="/foster/">Foster</a><a href="/guides/">Guides</a><a href="/about/">About</a></nav></div></header>
 <main><div class="wrap">{body}{art("paws", 300, cls="pawline")}</div></main>
 <footer><div class="wrap"><div class="cols4">
 <div><b>{esc(BRAND)}</b><p>A free directory of dog and cat rescue groups, each checked against an official record. Run by <a href="{CFG['owner_url']}" rel="noopener">{esc(CFG['owner'])}</a>, {esc(CFG['owner_line'])}.</p></div>
 <div><b>By state</b><ul>{states_nav}</ul></div>
-<div><b>Find</b><ul><li><a href="/dog-rescues/">Dog rescues</a></li><li><a href="/cat-rescues/">Cat rescues</a></li><li><a href="/foster/">Foster a dog or cat</a></li><li><a href="/guides/">Adoption guides</a></li></ul></div>
+<div><b>Find</b><ul><li><a href="/dog-rescues/">Dog rescues</a></li><li><a href="/cat-rescues/">Cat rescues</a></li><li><a href="/breeds/">Rescues by breed</a></li><li><a href="/foster/">Foster a dog or cat</a></li><li><a href="/guides/">Adoption guides</a></li></ul></div>
 <div><b>About</b><ul><li><a href="/about/">About and how we check</a></li><li><a href="/contact/">Contact and corrections</a></li><li><a href="{DONATE}" rel="noopener">Donate to {esc(CFG['owner'])}</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
 </div><p>💛 {esc(BRAND)} is free to use and always will be. It is run by {esc(CFG['owner'])}, a 501(c)(3) nonprofit, and needs your support. <a href="{DONATE}" rel="noopener" style="font-weight:700;text-decoration:underline">Please donate to help keep it running</a></p>
 <p class="small">{esc(BRAND)} is not a rescue and does not handle adoptions. Listings come from government records and each rescue's own website; fees and requirements change, so confirm with the rescue. No scraping or copying of this directory. Distances are approximate and use <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> city data (CC BY 4.0).</p></div></footer>
@@ -422,6 +422,110 @@ def near_links(st, city, kind=None, limit=12):
     return ('<ul class="near">' + "".join(bits) + "</ul>") if bits else ""
 
 
+
+# ---------------------------------------------------------------- breeds and special focus (national pages, one per breed)
+BREED_MIN = 10   # a breed gets a page only with this many rescues, so no breed page is thin
+BREED_DEFS = [   # slug, name used in headings, plural for sentences, pattern, kind
+    ("pit-bull", "Pit Bull", "pit bulls", r"pit ?bulls?|pitt?ies?\b|bully breeds?|staffordshire|\bstaffy|\bamstaff", "dog"),
+    ("german-shepherd", "German Shepherd", "German shepherds", r"german shepherds?|\bgsds?\b", "dog"),
+    ("golden-retriever", "Golden Retriever", "golden retrievers", r"golden retrievers?|\bgoldens\b", "dog"),
+    ("labrador", "Labrador Retriever", "Labradors", r"labradors?|\blabs?\b(?! (test|result))", "dog"),
+    ("husky", "Husky", "huskies", r"husk(y|ies)|malamutes?", "dog"),
+    ("collie-sheltie", "Collie and Sheltie", "collies and shelties", r"(?<!border )\bcollies?\b|shelties?|shetland sheepdogs?", "dog"),
+    ("border-collie", "Border Collie", "border collies", r"border collies?", "dog"),
+    ("australian-shepherd", "Australian Shepherd", "Australian shepherds", r"australian shepherds?|\baussies?\b", "dog"),
+    ("greyhound", "Greyhound", "greyhounds", r"greyhounds?|galgos?|sighthounds?", "dog"),
+    ("bulldog", "Bulldog", "bulldogs", r"bulldogs?|frenchies?\b", "dog"),
+    ("dachshund", "Dachshund", "dachshunds", r"dachshunds?|doxies?\b", "dog"),
+    ("beagle", "Beagle", "beagles", r"beagles?", "dog"),
+    ("pug", "Pug", "pugs", r"\bpugs?\b", "dog"),
+    ("great-dane", "Great Dane", "Great Danes", r"great danes?", "dog"),
+    ("boxer", "Boxer", "boxers", r"\bboxers?\b", "dog"),
+    ("doberman", "Doberman", "Dobermans", r"dobermans?|\bdobies?\b", "dog"),
+    ("rottweiler", "Rottweiler", "Rottweilers", r"rottweilers?|\brotties?\b", "dog"),
+    ("basset-hound", "Basset Hound", "basset hounds", r"bassets?\b", "dog"),
+    ("great-pyrenees", "Great Pyrenees", "Great Pyrenees", r"pyrenees|\bpyrs?\b", "dog"),
+    ("cocker-spaniel", "Cocker Spaniel and Spaniel", "spaniels", r"cocker|spaniels?", "dog"),
+    ("poodle-doodle", "Poodle and Doodle", "poodles and doodles", r"poodles?|doodles?", "dog"),
+    ("corgi", "Corgi", "corgis", r"corgis?", "dog"),
+    ("chihuahua", "Chihuahua", "Chihuahuas", r"chihuahuas?", "dog"),
+    ("shih-tzu", "Shih Tzu", "Shih Tzus", r"shih[ -]?tzus?", "dog"),
+    ("yorkie", "Yorkshire Terrier", "Yorkies", r"york(ies?|shire)", "dog"),
+    ("schnauzer", "Schnauzer", "schnauzers", r"schnauzers?", "dog"),
+    ("boston-terrier", "Boston Terrier", "Boston terriers", r"boston terriers?", "dog"),
+    ("mastiff", "Mastiff", "mastiffs", r"mastiffs?|cane corsos?", "dog"),
+    ("saint-bernard", "Saint Bernard", "Saint Bernards", r"st\.? bernards?|saint bernards?", "dog"),
+    ("small-dog", "Small Dog", "small dogs", r"small[- ](breed|dog)s?|toy breeds?|little dogs?", "dog"),
+    ("senior-pet", "Senior Dog and Cat", "senior dogs and cats", r"senior (dog|cat|pet|animal)s?|\bseniors\b|old(er)? dogs?|hospice", None),
+    ("siamese", "Siamese Cat", "Siamese cats", r"siamese", "cat"),
+    ("maine-coon", "Maine Coon", "Maine coons", r"maine coons?", "cat"),
+]
+
+
+def breed_text(r):
+    b = r.get("breeds")
+    b = " , ".join(str(x) for x in b) if isinstance(b, list) else str(b or "")
+    return " | ".join([b, str(r.get("focus") or ""), str(r.get("special") or ""), r["org"]]).lower()
+
+
+BREEDS = {}
+for _slug, _name, _plural, _rx, _kind in BREED_DEFS:
+    _rs = [r for r in GOOD if re.search(_rx, breed_text(r)) and (not _kind or takes(r, _kind))]
+    if len(_rs) >= BREED_MIN:
+        BREEDS[_slug] = {"name": _name, "plural": _plural, "kind": _kind, "rs": sorted(_rs, key=lambda r: (STATES[r["state"]], r["city"], r["org"]))}
+for r in GOOD:
+    r["_breeds"] = [k for k, v in BREEDS.items() if r in v["rs"]]
+
+
+def breed_path(slug):
+    return f"/breeds/{slug}-rescues/"
+
+
+def build_breeds():
+    hub = []
+    for slug, b in sorted(BREEDS.items(), key=lambda kv: kv[1]["name"]):
+        name, plural, rs, path = b["name"], b["plural"], b["rs"], breed_path(slug)
+        sts = sorted({r["state"] for r in rs}, key=lambda s: STATES[s])
+        fost, fees = [r for r in rs if wants_fosters(r)], [r for r in rs if re.search(r"\$\s?\d", str(r.get("fees") or ""))]
+        wide = [r for r in rs if re.search(r"nationwide|national|multi-?state|several states|out[- ]of[- ]state|across the (country|u\.?s)|tri-?state|region", str(r.get("serves") or "") + " " + str(r.get("transport") or ""), re.I)]
+        by_state = "".join(f'<h3 id="{slugify(STATES[st])}">{STATES[st]}</h3><ul class="grid">' + "".join(card(r) for r in rs if r["state"] == st) + "</ul>" for st in sts)
+        jump = " &middot; ".join(f'<a href="#{slugify(STATES[st])}">{STATES[st]}</a> ({sum(1 for r in rs if r["state"] == st)})' for st in sts)
+        one = name.lower() if slug not in ("senior-pet", "small-dog") else plural[:-1] if slug == "small-dog" else "senior pet"
+        fh, fj = faq_block([
+            (f"How do I find a {name.lower()} rescue near me?", f"We list {len(rs)} rescue groups that work with {plural}, in {len(sts)} states. Jump to your state above. If your state has none, look at nearby states: breed rescues are spread thin, and many adopt to homes several hours away."),
+            (f"Will a {name.lower()} rescue adopt to another state?", (f"Some do. {len(wide)} of these groups describe a regional or multi-state area on their own sites. " if wide else "Some do. ") + 'Each rescue\'s page shows the area it serves, and most want to do a home visit, which limits how far they will go. Read <a href="/guides/adopting-a-rescue-from-another-state/">adopting from a rescue in another state</a>.'),
+            (f"How much does it cost to adopt from a {name.lower()} rescue?", (f"{len(fees)} of the {len(rs)} publish their fees; they are shown on each rescue's page. " if fees else "") + 'Fees usually cover spay or neuter, vaccines and a microchip. See <a href="/guides/rescue-adoption-fees/">what rescue adoption fees cover</a>.'),
+            (f"Can I foster {plural}?", (f"Yes. {len(fost)} of these rescues publish a foster application or explain how fostering works with them; look for the Needs fosters tag. " if fost else "Most foster-based rescues need more foster homes; ask the rescue. ") + 'Read <a href="/guides/fostering-for-a-rescue/">how fostering for a rescue works</a>.'),
+            ("Why adopt through a breed or specialty rescue?", "The volunteers know the type well: its energy, health issues and what kind of home suits it. The animal has usually lived in a foster home, so the rescue can tell you how it behaves with children, cats and other dogs."),
+        ])
+        body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/breeds/">Breeds</a> / {name} rescues</div>
+{banner(b["kind"] or "pets", f"{name} rescues", f"{len(rs)} rescue groups in {len(sts)} states that work with {plural}, each checked against an official record and its own website.")}
+<p><b>Jump to a state:</b> {jump}</p>
+{by_state}
+<div class="prose"><h2>How {one} rescue works</h2><p>A breed or specialty rescue is a nonprofit, usually run by volunteers who know the type well. Most keep their animals in foster homes, so you apply first, talk with a volunteer, and then meet the animal with its foster family. We list a group here when its own website, its name or its stated focus says it works with {plural}; many also take mixes and a few take other animals.</p>
+<p>New to rescue adoption? Start with <a href="/guides/how-rescue-adoption-works/">how rescue adoption works</a> and <a href="/guides/is-this-rescue-legitimate/">how to tell a rescue is legitimate</a>.</p></div>
+<h2>Questions people ask</h2>{fh}
+<p><a href="/breeds/">All breeds</a> &middot; <a href="/dog-rescues/">Dog rescues by state</a> &middot; <a href="/cat-rescues/">Cat rescues by state</a></p>"""
+        j = {"@context": "https://schema.org", "@type": "ItemList", "name": f"{name} rescues",
+             "itemListElement": [{"@type": "ListItem", "position": i, "name": r["org"], "url": f"{SITE}/rescue/{r['slug']}/"} for i, r in enumerate(rs, 1)]}
+        write(path, page(fit(f"{name} Rescues Near Me: {len(rs)} Rescue Groups by State", f"{name} Rescues: {len(rs)} Rescue Groups by State", f"{name} Rescues by State"),
+                         f"{len(rs)} {name.lower()} rescue groups in {len(sts)} states, each checked against an official record. Adoptable {plural}, fees and how to apply.",
+                         body, path, ld(j) + fj + crumbs_ld([("Home", "/"), ("Breeds", "/breeds/"), (f"{name} rescues", path)])))
+        hub.append(f'<li class="card"><h3><a href="{path}">{name} rescues</a></h3><p>{len(rs)} rescue groups in {len(sts)} states</p></li>')
+    fh, fj = faq_block([
+        ("How do I find a rescue for one breed?", "Pick the breed above. Each breed page lists the rescue groups that work with it, state by state, with links to their adoptable animals."),
+        ("My breed is not listed. What now?", f"A breed gets its own page once we have at least {BREED_MIN} rescues for it. Until then, use the search box on the home page: type the breed name and it finds every rescue whose name or stated focus mentions it. All-breed rescues take purebreds and mixes too."),
+        ("Do breed rescues only have purebred dogs?", "No. Most take mixes of their breed, and many take other dogs when they have room."),
+    ])
+    body = f"""<div class="crumbs"><a href="/">Home</a> / Breeds</div>
+{banner("pets", "Find a rescue by breed", f"{len(BREEDS)} breeds and specialties, {len({r['slug'] for b in BREEDS.values() for r in b['rs']}):,} rescue groups, each checked against an official record.")}
+<ul class="grid">{''.join(hub)}</ul>
+<div class="prose"><h2>How breed rescue works</h2><p>Breed rescues are run by people who know one type of dog or cat well. They pull animals from shelters, take in owner surrenders and place them through foster homes. Because there are only a few for each breed, many adopt to homes hours away or in neighbouring states.</p></div>
+<h2>Questions people ask</h2>{fh}"""
+    write("/breeds/", page("Rescue by Breed: Find a Breed Rescue Near Me", f"Find rescue groups by breed: {', '.join(b['name'].lower() for b in list(BREEDS.values())[:6])} and more. {len(BREEDS)} breeds, each rescue checked against an official record.",
+                           body, "/breeds/", fj + crumbs_ld([("Home", "/"), ("Breeds", "/breeds/")])))
+
+
 # ---------------------------------------------------------------- pages
 def build_rescues():
     for r in GOOD:
@@ -520,6 +624,7 @@ def build_rescues():
                       f"You can look it up yourself on the {ext(reg['registry_url'], reg['agency'] + ' website')}.</p>")
         body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/{sslug}/">{sname}</a> / {esc(r['org'])}</div>
 <div class="titlerow">{kind_art(r)}<h1>{esc(r['org'])}</h1></div>
+{('<p class="small">Listed under: ' + ' &middot; '.join(f'<a href="{breed_path(k)}">{BREEDS[k]["name"]} rescues</a>' for k in r["_breeds"]) + '</p>') if r["_breeds"] else ''}
 <p class="lede">A {badge(st)} {aw} rescue in {city_link}, {sname}{(', serving ' + esc(r['serves'])) if r.get('serves') else ''}.</p>
 <p>{' '.join(btns)}</p>
 <dl class="facts">{''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in facts)}</dl>
@@ -788,7 +893,7 @@ def build_foster():
 
 def build_home():
     opts = "".join(f'<option value="/{slugify(STATES[s])}/">{STATES[s]} ({sum(1 for r in BY[s] if r["_ok"])} rescues)</option>' for s in sorted(BY, key=lambda s: STATES[s]))
-    idx = [{"n": r["org"], "c": r["city"], "s": r["state"], "u": f"/rescue/{r['slug']}/", "a": r.get("animals") or ""} for r in GOOD]
+    idx = [{"n": r["org"], "c": r["city"], "s": r["state"], "u": f"/rescue/{r['slug']}/", "a": r.get("animals") or "", "b": " ".join(BREEDS[k]["plural"] + " " + BREEDS[k]["name"] for k in r["_breeds"]) + " " + str(r.get("focus") or "")} for r in GOOD]
     (DIST / "assets").mkdir(parents=True, exist_ok=True)
     (DIST / "assets" / "rescues.json").write_text(json.dumps(idx, ensure_ascii=False), encoding="utf-8")
     state_cards = "".join(
@@ -806,13 +911,14 @@ def build_home():
     body = f"""<div class="hero pic"><div><h1>Find a pet rescue near you</h1>
 <p class="lede">{len(GOOD):,} dog and cat rescue groups in {names}, each checked against an official record and the rescue's own website.</p>
 <div class="find" id="find"><select id="st" aria-label="Choose a state"><option value="">Choose a state</option>{opts}</select>
-<input type="search" id="q" placeholder="Or type a city or rescue name" aria-label="Search by city or rescue name"></div>
+<input type="search" id="q" placeholder="Or type a city, breed or rescue name" aria-label="Search by city, breed or rescue name"></div>
 </div>{art("hero", 300, "A dog and a cat side by side", eager=True)}</div>
 <ul class="grid" id="hits" style="margin-top:14px"></ul>
 {IMPACT}
 <p class="give">💛 This site is free to use, but it needs your support. <a href="{DONATE}" rel="noopener">Please donate to help keep it running</a>. Gifts go to {esc(CFG['owner'])}, the 501(c)(3) nonprofit that runs it.</p>
 <h2 id="states">Rescues by state</h2><ul class="grid">{state_cards}</ul>
 {('<h2>Rescues by city</h2><ul class="cols">' + cities + '</ul>') if cities else ''}
+<p><b>By breed:</b> {' &middot; '.join(f'<a href="{breed_path(k)}">{v["name"]}</a>' for k, v in sorted(BREEDS.items(), key=lambda kv: -len(kv[1]["rs"]))[:12])} &middot; <a href="/breeds/">all breeds</a></p>
 <p><a class="btn" href="/dog-rescues/">Dog rescues near me</a> <a class="btn" href="/cat-rescues/">Cat rescues near me</a> <a class="btn alt" href="/foster/">Foster a dog or cat</a></p>
 <div class="prose"><h2>Looking for a pet rescue near me?</h2><p>Searching for an animal rescue near you turns up a mix of shelters, ads and groups you cannot check. This directory lists rescue groups only: nonprofit dog rescues and cat rescues, most of them run by volunteers who keep animals in foster homes. Choose your state, then your city, and each rescue's page shows how to adopt, what it charges and where to see its adoptable pets.</p>
 <h2>How adopting from a rescue works</h2></div>
@@ -826,7 +932,7 @@ def build_home():
 (function(){{var st=document.getElementById('st'),q=document.getElementById('q'),hits=document.getElementById('hits'),data=null;
 st.onchange=function(){{if(st.value)location.href=st.value}};
 function show(){{var t=q.value.trim().toLowerCase();hits.innerHTML='';if(t.length<2||!data)return;var n=0;
-for(var i=0;i<data.length&&n<12;i++){{var d=data[i];if((d.n+' '+d.c+' '+d.s).toLowerCase().indexOf(t)<0)continue;n++;
+for(var i=0;i<data.length&&n<12;i++){{var d=data[i];if((d.n+' '+d.c+' '+d.s+' '+(d.b||'')).toLowerCase().indexOf(t)<0)continue;n++;
 var li=document.createElement('li');li.className='card';var h=document.createElement('h3'),a=document.createElement('a');a.href=d.u;a.textContent=d.n;h.appendChild(a);
 var p=document.createElement('p');p.textContent=d.c+', '+d.s+(d.a?' \\u00b7 '+d.a:'');li.appendChild(h);li.appendChild(p);hits.appendChild(li)}}
 if(!n){{var e=document.createElement('li');e.textContent='No rescue matches that yet. Try a nearby city or choose a state.';hits.appendChild(e)}}}}
@@ -954,7 +1060,7 @@ def main():
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
-    build_home(); build_states(); build_kind("dog"); build_kind("cat"); build_cities(); build_kind_cities("dog"); build_kind_cities("cat"); build_foster(); build_rescues(); build_guides(); build_static(); build_assets()
+    build_home(); build_states(); build_kind("dog"); build_kind("cat"); build_cities(); build_kind_cities("dog"); build_kind_cities("cat"); build_foster(); build_breeds(); build_rescues(); build_guides(); build_static(); build_assets()
     print(f"{BRAND} ({SITE}): {len(set(PAGES))} pages; {len(GOOD)} rescue pages, {len(BY)} states, {len(CITY_PAGES)} city pages, {len(KIND_CITY['dog']) + len(KIND_CITY['cat'])} dog/cat city pages, {len(FOSTER)} foster state pages")
 
 
