@@ -2785,7 +2785,8 @@
   "name": "SUSTAINABLE HONEYBEE PROGRAM INC",
   "city": "Purcellville",
   "ein": "263620983",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "bees (name)"
  },
  {
   "name": "TUCKER WRLD INC",
@@ -2999,7 +3000,13 @@
   "name": "MIX N MATCH ANIMAL RESCUE",
   "city": "Bumpass",
   "ein": "931406608",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "getholdings.com",
+   "501c3lookup.org",
+   "donatestock.com"
+  ]
  },
  {
   "name": "PRINCE WILLIAM HUMANE SOCIETY",
@@ -3060,7 +3067,9 @@
   "name": "AIRWOLF RESCUE ALLIANCE",
   "city": "Dunn Loring",
   "ein": "922707222",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "Own site: no-cost animal airlift between shelters and adoption centers; does not adopt to the public"
  },
  {
   "name": "WESTIE RESCUE USA INC",
@@ -3114,7 +3123,8 @@
   "name": "MID-ATLANTIC ENGLISH SPRINGER SPANIEL RESCUE INC",
   "city": "Goochland",
   "ein": "043696894",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "HALIFAX DOG SQUAD INC",
@@ -3150,7 +3160,13 @@
   "name": "HOME FOR WAYWARD CATS",
   "city": "Hopewell",
   "ein": "393026366",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "taxexemptworld.com",
+   "adoptapet.com",
+   "bigglesworthsanctuary.org"
+  ]
  },
  {
   "name": "ALL-AMERICAN MUTT RESCUE INC",
@@ -3162,7 +3178,9 @@
   "name": "BEDFORD CARES",
   "city": "Huddleston",
   "ein": "475194253",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "note": "own site bedfordcarestnr.org (TNR); reader failed, reread"
  },
  {
   "name": "COLBYS CREW RESCUE",
@@ -3204,7 +3222,13 @@
   "name": "BLUE RIDGE CAT RESCUE ALLIANCE INC",
   "city": "Lk Frederick",
   "ein": "352565987",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petcurious.com",
+   "grantwatch.com"
+  ]
  },
  {
   "name": "NOVA CATS REST ASSURED INC",
@@ -3222,7 +3246,8 @@
   "name": "SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS MARTINSVILLE",
   "city": "Martinsville",
   "ein": "237381113",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "4 PAWS RESCUE TEAM INC",
@@ -3294,7 +3319,9 @@
   "name": "GOOCHLAND PET LOVERS",
   "city": "Oilville",
   "ein": "813232722",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "note": "own site found; reader returned empty page, reread"
  },
  {
   "name": "PETERSBURG ANIMAL WELFARE SOCIETY",
@@ -3306,7 +3333,9 @@
   "name": "SPCA OF PETERSBURG-COLONIAL HEIGHTS",
   "city": "Petersburg",
   "ein": "540788401",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "own site: cruelty reporting, spay/neuter assistance, trap rental; no adoptions of its own"
  },
  {
   "name": "BOXER RESCUE AND ADOPTION INC",
@@ -3390,7 +3419,8 @@
   "name": "THOROUGHBRED TRANSITION PROJECT INC",
   "city": "The Plains",
   "ein": "393341835",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horses (name)"
  },
  {
   "name": "EAST COAST BENGAL RESCUE",

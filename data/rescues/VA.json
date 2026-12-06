@@ -6185,5 +6185,184 @@
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "VA",
+  "org": "Mix N Match Animal Rescue",
+  "city": "Bumpass",
+  "ein": "931406608",
+  "source": "irs",
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "VA",
+  "org": "Home for Wayward Cats",
+  "city": "Hopewell",
+  "ein": "393026366",
+  "source": "irs",
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "VA",
+  "org": "Blue Ridge Cat Rescue Alliance Inc",
+  "city": "Lake Frederick",
+  "ein": "352565987",
+  "source": "irs",
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "VA",
+  "org": "Goochland Pet Lovers",
+  "city": "Oilville",
+  "ein": "813232722",
+  "source": "irs",
+  "url": "https://goochlandpetlovers.com/",
+  "adopt_url": "https://www.goochlandpetlovers.com/adopt",
+  "reread": true,
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "VA",
+  "org": "Bedford Cares",
+  "city": "Huddleston",
+  "ein": "475194253",
+  "source": "irs",
+  "url": "https://bedfordcarestnr.org/",
+  "reread": true,
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "VA",
+  "org": "SPCA of Martinsville & Henry County",
+  "city": "Martinsville",
+  "ein": "237381113",
+  "source": "irs",
+  "url": "https://spcamhc.org/",
+  "adopt_url": "https://spcamhc.org/what-we-do/adoption.html",
+  "apply_url": "https://spcamhc.org/what-we-do/adoption.html",
+  "foster_url": "https://spcamhc.org/how-to-help/foster-families.html",
+  "volunteer_url": "https://spcamhc.org/how-to-help/volunteer.html",
+  "donate_url": "https://spcamhc.org/how-to-help/donate.html",
+  "events_url": "https://spcamhc.org/news-events/event-calendar.html",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "foster_based": false,
+  "fees": "Adult cats $40, kittens $60, adult dogs under 20 lb $150, adult dogs over 20 lb $100, puppies $160",
+  "fee_table": [
+   {
+    "who": "Adult cats",
+    "fee": "$40"
+   },
+   {
+    "who": "Kittens",
+    "fee": "$60"
+   },
+   {
+    "who": "Adult dogs under 20 pounds",
+    "fee": "$150"
+   },
+   {
+    "who": "Adult dogs over 20 pounds",
+    "fee": "$100"
+   },
+   {
+    "who": "Puppies",
+    "fee": "$160"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "age-appropriate vaccines",
+   "rabies vaccine if old enough",
+   "heartworm and flea/tick prevention",
+   "heartworm test for adult dogs",
+   "FeLV/FIV and heartworm tests for cats and kittens",
+   "free ID tag"
+  ],
+  "requirements": [
+   "minimum age 18",
+   "approved adoption or foster application",
+   "consent of all adults in the household",
+   "a meet and greet with a current dog may be required"
+  ],
+  "hours": "Tuesday to Friday 12:00-6:00 pm, Saturday 12:00-4:00 pm, closed Sunday and Monday",
+  "meet": "Visit the SPCA shelter during public hours to meet adoptable dogs and cats; the site also lists offsite adoption events such as a Petsense event.",
+  "serves": "Martinsville and Henry County, Virginia",
+  "about": "The SPCA of Martinsville & Henry County runs an animal shelter on Joseph Martin Highway in Martinsville, Virginia, with adoptable dogs and cats listed on its website. Adoption fees cover spay or neuter, a microchip, vaccines and parasite prevention. It also runs a low-cost spay and neuter clinic and wellness clinics for local pet owners, a foster program for orphaned kittens and puppies and animals recovering from surgery, and a thrift store that supports its work. It holds adoption events on site and offsite, including Empty the Shelter events supported by Bissell Pet Foundation.",
+  "process": [
+   "Browse the available cats and dogs on the SPCA website",
+   "Fill out an adoption application online or in person; the online form speeds up review",
+   "Meet the animal at the shelter, with a meet and greet if you already have a dog",
+   "Pay the adoption fee and take your pet home with the included vetting"
+  ],
+  "services": [
+   "low-cost spay/neuter clinic",
+   "wellness clinics",
+   "foster program",
+   "thrift store",
+   "lost and found help"
+  ],
+  "email_main": "exec@spcamhc.org",
+  "phone": "(276) 638-7297",
+  "address": "132 Joseph Martin Hwy, Martinsville, VA 24112",
+  "zip": "24112",
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
+ },
+ {
+  "state": "VA",
+  "org": "Mid-Atlantic English Springer Spaniel Rescue (MAESSR)",
+  "city": "Goochland",
+  "ein": "043696894",
+  "source": "irs",
+  "url": "https://www.maessr.org/",
+  "adopt_url": "https://maessr.org/",
+  "foster_url": "https://maessr.org/foster/",
+  "volunteer_url": "https://maessr.org/volunteer-information/",
+  "donate_url": "https://maessr.org/make-a-donation/",
+  "events_url": "https://maessr.org/events/",
+  "animals": "Dogs",
+  "focus": "English Springer Spaniels",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 1998,
+  "serves": "New Jersey, New York, Pennsylvania, Maryland, Delaware, Washington DC, Virginia, West Virginia and North Carolina; does not place dogs outside these states",
+  "ages": "typically 5 months to 10 years",
+  "sources": "shelters, humane societies, people who find strays, veterinarians and owner relinquishments",
+  "included": [
+   "vet check",
+   "spay/neuter",
+   "up-to-date vaccinations",
+   "heartworm test"
+  ],
+  "requirements": [
+   "dogs are not placed with infants or toddlers unless the dog has lived with them before"
+  ],
+  "surrender": "Owners and shelters can ask to relinquish an English Springer via an online form; accepted dogs go to a foster home first",
+  "about": "Mid-Atlantic English Springer Spaniel Rescue, known as MAESSR, is a volunteer English Springer Spaniel rescue founded in 1998 and based in Goochland, Virginia. It takes in strays, shelter dogs and owner surrenders and keeps them in foster homes rather than a shelter. Each dog is vet checked, spayed or neutered, vaccinated and heartworm tested before placement, and homes are screened. It places dogs in nine mid-Atlantic states and DC, usually dogs aged 5 months to 10 years.",
+  "process": [
+   "Look through the available English Springers on the MAESSR website",
+   "Contact the rescue through its adoption form to ask about a dog",
+   "Your home is screened to match you with a dog from foster care",
+   "Adopt a dog that has been vetted, altered and vaccinated"
+  ],
+  "volunteer_roles": [
+   "fostering"
+  ],
+  "foster_terms": "Fosters take vet visits at MAESSR's expense and assess the dog's temperament for at least 2 weeks",
+  "instagram_url": "https://www.instagram.com/maessr_dogs/?hl=en",
+  "facebook_url": "https://www.facebook.com/maessr.org",
+  "youtube_url": "https://www.youtube.com/channel/UCn1WaiT1dov0uldQUDgZQdA",
+  "mailing": "PO Box 807, Goochland, VA 23063",
+  "phone": "(804) 774-6730",
+  "zip": "23063",
+  "checked_on": "2026-12-06",
+  "addr_pass": "2026-12-06"
  }
 ]
