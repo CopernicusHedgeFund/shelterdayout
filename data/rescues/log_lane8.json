@@ -641,5 +641,19 @@
   "skipped": 0,
   "todo_left": 173,
   "note": "Lane 8: all pre-read parts and address pass already finished for lane 8 states, so went to search method for VA. Searches returned directories only (Petfinder, Adopt a Pet, GuideStar); no own sites found for these 24, saved name-only. Page reader not used."
+ },
+ {
+  "date": "2026-12-06",
+  "state": "VA",
+  "step": "3b search (no pre-read parts left in lane 8 states; address pass already complete)",
+  "groups_checked": 10,
+  "records_saved": 10,
+  "with_page": 0,
+  "name_only": 8,
+  "reread_needed": 2,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 162,
+  "note": "run stopped early; page reader could not read barncatbuddies.org or the razorsedgerescue Google site (ok false twice), saved with reread:true"
  }
 ]
