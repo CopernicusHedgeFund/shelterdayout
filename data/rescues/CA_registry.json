@@ -685,8 +685,8 @@
   "name": "STRAY CAT ALLIANCE",
   "city": "Los Angeles",
   "ein": "954787231",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "TAILS OF THE CITY ANIMAL RESCUE",
@@ -704,8 +704,13 @@
   "name": "THE DAWG SQUAD",
   "city": "Los Angeles",
   "ein": "352353214",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "letsvolunteerla.org"
+  ]
  },
  {
   "name": "THE ODYSSEY CAMPAIGN",
@@ -718,8 +723,9 @@
   "name": "TOE BEAN FOUNDATION",
   "city": "Los Angeles",
   "ein": "422366253",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "TOE BEANS ANIMAL RESCUE INC",
@@ -822,8 +828,8 @@
   "name": "YORKIE RESCUE OF AMERICA",
   "city": "Los Angeles",
   "ein": "451584329",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "4 PAWS OF LOVE",
@@ -1442,8 +1448,12 @@
   "name": "2ND CHANCE RESCUE KITTIES",
   "city": "Sacramento",
   "ein": "843853793",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "4 R FRIENDS- RESCUE REHAB RE-HOME REACH OUT",
@@ -1463,8 +1473,9 @@
   "name": "ASGARD RESCUE COLLECTIVE",
   "city": "Sacramento",
   "ein": "424808093",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "BAJA RESCUE RANCH",
@@ -1476,8 +1487,13 @@
   "name": "CATS ABOUT TOWN SOCIETY",
   "city": "Sacramento",
   "ein": "680407757",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "CHAKO PIT BULL RESCUE",
@@ -1525,8 +1541,12 @@
   "name": "GOOD SNOOTS DOG RESCUE",
   "city": "Sacramento",
   "ein": "414699566",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "GUARDIANS OF THE GAMPRS",
@@ -1538,15 +1558,23 @@
   "name": "HAPPY CAMPER DOG RESCUE",
   "city": "Sacramento",
   "ein": "333392206",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "HAVEN DOG RESCUE",
   "city": "Sacramento",
   "ein": "464506260",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "HOUSE HIPPO RESCUE",
