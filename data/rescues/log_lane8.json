@@ -488,5 +488,19 @@
   "todo_left": 410,
   "note": "All lane 8 pre-read parts and address pass already complete. One search batch (8 groups): directories only, name-only records. Reader not used. Second batch of 6 also directories only.",
   "_run": "lane8-s35"
+ },
+ {
+  "date": "2026-12-06",
+  "state": "VA",
+  "step": "3b",
+  "groups_checked": 15,
+  "records_saved": 14,
+  "with_page": 0,
+  "name_only": 14,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 395,
+  "note": "Pre-read and address pass already complete. 14 searches returned directories only (Petfinder, Adopt a Pet, Chewy); name-only records. Pet Food Collective marked not_rescue by name.",
+  "_run": "lane8-s36"
  }
 ]
