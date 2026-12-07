@@ -289,5 +289,18 @@
   "skipped": 0,
   "todo_left": 37,
   "note": "run 6 (Dec 7 evening): search tool rate limited at start (429s), then answered; 3 searches per group; only directory results found"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IN",
+  "step": "3a-0 guessed pages + 3b search",
+  "groups_checked": 32,
+  "records_saved": 29,
+  "with_page": 0,
+  "name_only": 19,
+  "existing": 0,
+  "skipped": 3,
+  "todo_left": 17,
+  "note": "Lane 16 run (Dec 7 evening): 12 guessed-site groups (11 IN/KY full or rejected; 9 full records KY 8 + IN 1, 2 not_rescue, 1 guess rejected), then 20 IN groups searched (58 WebSearch calls, 3 each except Forster 2 and White County 2 where a site was found). White County Animal Wellness Center saved with url + reread:true: page reader dispatch was refused by the auto-mode classifier, so no pages were read. Stopped to avoid thin work; KY (178 todo) and ND (26 todo) not reached."
  }
 ]
