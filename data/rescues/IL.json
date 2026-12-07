@@ -7559,13 +7559,30 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Buddies and Pals Animal Rescue",
   "state": "IL",
+  "org": "Buddies and Pals Animal Rescue",
   "city": "Medinah",
   "ein": "414295641",
   "source": "irs",
+  "foster_based": true,
+  "url": "https://www.buddiesandpalsanimalrescue.com/",
+  "adopt_url": "https://www.buddiesandpalsanimalrescue.com/adoption-process",
+  "apply_url": "https://www.buddiesandpalsanimalrescue.com/adoption-process",
+  "foster_url": "https://www.buddiesandpalsanimalrescue.com/",
+  "donate_url": "https://www.zeffy.com/en-US/donation-form/help-us-help-them-21",
+  "animals": "Dogs, Cats",
+  "focus": "Dogs and cats cared for in foster homes",
+  "meet": "The group welcomes meet and greets with adoptable pets before an adopter commits.",
+  "about": "Buddies and Pals Animal Rescue is a foster-based dog and cat rescue in Medinah, Illinois that rescues, rehabilitates and rehomes animals and promotes responsible pet ownership. Unlike a traditional shelter, its animals are cared for in the community by fosters. Separate dog and cat adoption applications are posted on its adoption process page, meet and greets are welcome, and the director follows up after adoption to check that the pet is settling in. Its available pets page lists current dogs and cats.",
+  "process": [
+   "Fill out the dog or cat adoption application",
+   "Arrange a meet and greet with the pet",
+   "Complete the adoption",
+   "Get follow-up support from the director while the pet settles in"
+  ],
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
   "org": "Second Chance Thrift and Rescue",
