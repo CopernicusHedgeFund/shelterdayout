@@ -1617,13 +1617,13 @@
   "name": "THE OUTLAW HORSEY WALES FOUNDATION",
   "city": "Placitas",
   "ein": "415185444",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "FEATHERS AND SLITHERS RESCUE",
   "city": "Portales",
   "ein": "415310390",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "NEW MEXICO LABOR OF LOVE PROJECT",
@@ -1677,13 +1677,24 @@
   "name": "AMIGA ANIMAL RESCUE CORPORATION",
   "city": "Rio Comm",
   "ein": "831298337",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "chewy.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "BEAST AND NUGGETS DOGGY RESCUE",
   "city": "Rio Rancho",
   "ein": "992528508",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "NINE LIVES RESCUE INC",
@@ -1695,7 +1706,13 @@
   "name": "NM K-911",
   "city": "Rio Rancho",
   "ein": "474897650",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "chewy.com",
+   "rrobserver.com"
+  ]
  },
  {
   "name": "PENNY LANE FOAL RESCUE",
@@ -1707,7 +1724,12 @@
   "name": "SPOKANE TINY BREED RESCUE CREW",
   "city": "Rio Rancho",
   "ein": "271196535",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "propublica.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "WATERMELON MOUNTAIN RANCH INC",
@@ -1725,7 +1747,13 @@
   "name": "TAOS FERAL FELINE FRIENDS",
   "city": "Rnch De Taos",
   "ein": "770635095",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "alleycat.org",
+   "sharenm.org",
+   "groundworksnm.org"
+  ]
  },
  {
   "name": "HARMONY AND HOPE HORSE HAVEN INC",
@@ -1743,13 +1771,25 @@
   "name": "LAZY CAT SANCTUARY",
   "city": "Roswell",
   "ein": "432271834",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com (meow refuge only)",
+   "give-freely.netlify.app",
+   "catster.com"
+  ]
  },
  {
   "name": "MEOW",
   "city": "Roswell",
   "ein": "923858438",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "meowwolf.com (unrelated)"
+  ]
  },
  {
   "name": "RANGERS LEGACY EQUINE RESCUE",
@@ -1761,7 +1801,13 @@
   "name": "ROSWELL HUMANE SOCIETY INCORPORATED",
   "city": "Roswell",
   "ein": "237100296",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "sharenm.org",
+   "mapquest.com"
+  ]
  },
  {
   "name": "KOOPERS LEGACY",
