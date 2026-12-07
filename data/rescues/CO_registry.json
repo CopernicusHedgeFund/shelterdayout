@@ -44,7 +44,9 @@
   "name": "ANIMAL RESCUE OF THE ROCKIES",
   "city": "Aurora",
   "ein": "201055815",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "ROCKY MOUNTAIN HORSE RESCUE",
@@ -121,7 +123,9 @@
   "name": "GRAND RIVERS HUMANE SOCIETY",
   "city": "Grand Junction",
   "ein": "203116137",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "CHIHUAHUA & SMALL DOG RESCUE INC",
@@ -179,7 +183,9 @@
   "name": "COLORADO ANIMAL CARE FOUNDATION",
   "city": "Lone Tree",
   "ein": "205465585",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "PAWS AND PEOPLE",
@@ -271,7 +277,9 @@
   "name": "ROCKY MOUNTAIN LAB RESCUE",
   "city": "Broomfield",
   "ein": "261359301",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "DREAMCATCHERS EQUINE RESCUE LLC",
@@ -335,7 +343,9 @@
   "name": "PROJECT ANIMALAID",
   "city": "Boulder",
   "ein": "263938168",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "site: grants/supplies to other animal groups, not adopting"
  },
  {
   "name": "ROCKY MOUNTAIN COCKER RESCUE",
@@ -515,13 +525,17 @@
   "name": "LIFE IS BETTER RESCUE",
   "city": "Denver",
   "ein": "274360086",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "ALL MIXED UP DOG RESCUE",
   "city": "Fort Morgan",
   "ein": "274575751",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "IZZYS PLACE SENIOR DOG RESCUE",
@@ -729,7 +743,10 @@
   "name": "TAILWIND RESCUE INC",
   "city": "Lakewood",
   "ein": "334251269",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0,
+  "note": "thin site, name+url"
  },
  {
   "name": "PURR MANOR",
@@ -780,7 +797,11 @@
   "name": "LONESOME DOVE RESCUE INC",
   "city": "Kiowa",
   "ein": "352450660",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "guess_rejected": true,
+  "q": 0,
+  "note": "generic template page with personal contact, no adoption info"
  },
  {
   "name": "COOPERS COMPANIONS ANIMAL RESCUE",
@@ -799,7 +820,9 @@
   "name": "GOLDEN RETRIEVER FREEDOM RESCUE INC",
   "city": "Denver",
   "ein": "364470790",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "FRONT RANGE GERMAN SHEPHERD RESCUE INC",
@@ -846,7 +869,9 @@
   "name": "SUMMIT DOG RESCUE",
   "city": "Boulder",
   "ein": "371664228",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "KATMANDU PAONIA",
@@ -932,7 +957,10 @@
   "name": "WYNTERS FUND",
   "city": "Colorado Springs",
   "ein": "393302421",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "vet-bill aid for service dogs",
+  "q": 0
  },
  {
   "name": "DAPHNE LEGACY TOUR",
@@ -1116,7 +1144,10 @@
   "name": "GRAYHAVEN RESCUE",
   "city": "Colorado Spgs",
   "ein": "421993818",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "senior/unadoptable dogs not adopted out",
+  "q": 0
  },
  {
   "name": "HEART DOG & CAT FUND",
@@ -1239,7 +1270,10 @@
   "name": "CARE FOR STRAYS INC",
   "city": "Golden",
   "ein": "450669362",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0,
+  "note": "thin template-like site, no process"
  },
  {
   "name": "MAJESTIC CANINE RESCUE",
@@ -1251,7 +1285,9 @@
   "name": "HAPPY CATS HAVEN INC",
   "city": "Manitou Spgs",
   "ein": "451633134",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "DOGGY DOG WORLD RESCUE",
@@ -1303,7 +1339,9 @@
   "name": "SAVE THE GIANTS",
   "city": "Arvada",
   "ein": "453748620",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "EASTERN PLAINS ANIMAL WELFARE ALLIANCE",
@@ -1358,7 +1396,9 @@
   "name": "4 PAWS 4 LIFE RESCUE",
   "city": "Sedalia",
   "ein": "454932922",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "SHIBA SCOUT RESCUE",
@@ -1437,7 +1477,10 @@
   "name": "OH BE DOGFUL RESCUE INC",
   "city": "Crested Butte",
   "ein": "461380406",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "dog daycare",
+  "q": 0
  },
  {
   "name": "REZDAWG RESCUE INC",
@@ -1475,7 +1518,10 @@
   "name": "NO KILL COLORADO",
   "city": "Denver",
   "ein": "462180014",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "advocacy",
+  "q": 0
  },
  {
   "name": "DENVER DACHSHUNDS RESCUE AND TRANSPORT",
@@ -1488,7 +1534,9 @@
   "name": "CATS ALIVE SLV",
   "city": "Alamosa",
   "ein": "462674156",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "COUCHES FOR AFGHANS",
@@ -1571,7 +1619,11 @@
   "name": "DOGGIDY DOO",
   "city": "Delta",
   "ein": "465030241",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "guess_rejected": true,
+  "q": 0,
+  "note": "page mentions Las Vegas adopters, not clearly this Delta CO group"
  },
  {
   "name": "DOGS PLAYING FOR LIFE",
@@ -1590,7 +1642,10 @@
   "name": "JJS HELPING PAWS INC",
   "city": "Canon City",
   "ein": "471580908",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0,
+  "note": "spay/neuter focus, small foster cat program"
  },
  {
   "name": "HOG HAVEN FARM",
@@ -1608,7 +1663,9 @@
   "name": "MISFITS DOG RESCUE",
   "city": "Penrose",
   "ein": "472036663",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "DRIFTERS HEARTS OF HOPE INC",
@@ -1686,7 +1743,9 @@
   "name": "MILE HIGH DACHSHUNDS RESCUE INC",
   "city": "Denver",
   "ein": "473750445",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "BUDDYS BUILDERS",
@@ -1699,7 +1758,9 @@
   "name": "SAVING DOBERMANKIND ANIMAL RESCUE",
   "city": "Fountain",
   "ein": "474227875",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "RANGELY RESCUE AND REHOME REFUGE INC",
@@ -1750,7 +1811,9 @@
   "name": "BOUNCE ANIMAL RESCUE",
   "city": "Fort Collins",
   "ein": "475045769",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "SAVE A SOUL ANIMAL RESCUE",
@@ -1917,7 +1980,9 @@
   "name": "SAFE HARBOR LAB RESCUE",
   "city": "Golden",
   "ein": "743046240",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "GREYHOUND CONNECTION LLC",
@@ -1930,7 +1995,9 @@
   "name": "SURFACE CREEK ANIMAL SHELTER",
   "city": "Cedaredge",
   "ein": "753047960",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "LAZARUS FUND",
@@ -1991,7 +2058,10 @@
   "name": "GRAND VALLEY PETS ALIVE",
   "city": "Grand Jct",
   "ein": "800886107",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "spay/neuter and TNR only",
+  "q": 0
  },
  {
   "name": "COLORADO HORSE EDUCATION AND EQUINE RESCUE",
@@ -2016,7 +2086,9 @@
   "name": "ROCKY MOUNTAIN SCOTTIE RESCUE INC",
   "city": "Aurora",
   "ein": "811056796",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "CAYLEBS KINDRED SENIOR DOG RESCUE",
@@ -2028,7 +2100,9 @@
   "name": "PAWS ON THE GROUND COLORADO",
   "city": "Littleton",
   "ein": "811208881",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "WOLF HEART RESCUE",
@@ -2086,7 +2160,10 @@
   "name": "HOPE FOR PAWS COLORADO",
   "city": "Englewood",
   "ein": "813083699",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "animal transport volunteers, not adopting",
+  "q": 0
  },
  {
   "name": "TEAM LEO ANIMAL RESCUE",
@@ -2139,13 +2216,15 @@
   "name": "RESCUED FRIENDS ANIMAL SANCTUARY",
   "city": "Fort Collins",
   "ein": "814663583",
-  "status": "done",
-  "q": 3,
+  "status": "not_rescue",
+  "q": 0,
   "saw": [
    "idealist.org",
    "benevity.org",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "sanctuary"
  },
  {
   "name": "MOTHER GAIA ANIMAL RESCUE",
@@ -2158,7 +2237,9 @@
   "name": "PAWSITIVE RESTORATIONS ANIMAL RESCUE",
   "city": "Aurora",
   "ein": "820837218",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "OLD MUTT HUT",
@@ -2245,13 +2326,15 @@
   "name": "LEAP OF FAITH RESCUE RANCH FOUNDATION",
   "city": "Elbert",
   "ein": "822893832",
-  "status": "done",
-  "q": 3,
+  "status": "not_rescue",
+  "q": 0,
   "saw": [
    "guidestar.org",
    "gofundme.com",
    "greatnonprofits.org"
-  ]
+  ],
+  "from_guess": true,
+  "note": "sanctuary / disaster response"
  },
  {
   "name": "LASTING IMPRESSIONS RESCUE AND REHABILITATION",
@@ -2430,7 +2513,9 @@
   "name": "DOGS UNBROKEN",
   "city": "Berthoud",
   "ein": "832230591",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "RED FERN ANIMAL RESCUE",
@@ -2468,19 +2553,27 @@
   "name": "FLYING SHEPHERD RANCH INC",
   "city": "Durango",
   "ein": "832846609",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "transport and funding for rescues",
+  "q": 0
  },
  {
   "name": "EL PASO COUNTY CANINE RESCUE",
   "city": "Elbert",
   "ein": "832935184",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "FRONT RANGE FREEDOM RESCUE INC",
   "city": "Boulder",
   "ein": "833364318",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0,
+  "note": "site shows board statement about former director; no adoption steps"
  },
  {
   "name": "PROTEGO FOUNDATION",
@@ -2645,7 +2738,9 @@
   "name": "COLORADO ANIMAL RESCUE INC A NONPROFIT CORPORATION",
   "city": "Glenwood Spgs",
   "ein": "841208087",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "SEARCH & RESCUE DOGS OF THE UNITED STATES",
@@ -2678,7 +2773,9 @@
   "name": "SECOND CHANCE HUMANE SOCIETY INC",
   "city": "Ridgway",
   "ein": "841266231",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "HORSE PROTECTION LEAGUE",
@@ -2735,7 +2832,9 @@
   "name": "COLORADO GREY HOUND ADOPTION",
   "city": "Littleton",
   "ein": "841415276",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "ANIMAL ASSISTANCE LEAGUE OF NORTHWE ST COLORADO",
@@ -2787,13 +2886,15 @@
   "name": "CREATIVE ACRES INC",
   "city": "Brighton",
   "ein": "841474063",
-  "status": "done",
-  "q": 3,
+  "status": "not_rescue",
+  "q": 0,
   "saw": [
    "coloradogives.org",
    "halepetdoor.com",
    "mapquest.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "sanctuary"
  },
  {
   "name": "THE DREAMPOWER FOUNDATION",
@@ -2968,12 +3069,14 @@
   "name": "SOCCER PANTS SENIOR PAWS",
   "city": "Centennial",
   "ein": "842534029",
-  "status": "done",
-  "q": 3,
+  "status": "not_rescue",
+  "q": 0,
   "saw": [
    "decathlon.ca",
    "dickssportinggoods.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "assistance fund / advocacy for senior animals, not adopting"
  },
  {
   "name": "RABBIT TRACK TRAIL RESCUE",
@@ -3021,10 +3124,11 @@
   "city": "Log Lane Vlg",
   "ein": "843477586",
   "status": "done",
-  "q": 3,
+  "q": 0,
   "saw": [
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ROARING FORK VALLEY BEAR COALITION",
@@ -3043,13 +3147,17 @@
   "name": "WHIMPERS TO WAGS RESCUE INC",
   "city": "Colorado Spgs",
   "ein": "843737194",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "MILE HIGH CANINE RESCUE INC",
   "city": "Castle Rock",
   "ein": "843745308",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "ROCKY MOUNTAIN PARROT",
@@ -3121,13 +3229,15 @@
   "name": "FOSTERING LOVE RESCUES",
   "city": "Larkspur",
   "ein": "845012434",
-  "status": "done",
-  "q": 3,
+  "status": "not_rescue",
+  "q": 0,
   "saw": [
    "idealist.org",
    "coloradogives.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "site says not licensed as a shelter and does not adopt out"
  },
  {
   "name": "ROICE-HURST HUMANE SOCIETY INC",
@@ -3140,7 +3250,9 @@
   "name": "EAGLE VALLEY HUMANE SOCIETY A NONPROFIT CORPORATION",
   "city": "Eagle",
   "ein": "846119027",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "HUMANE SOCIETY OF BOULDER VALLEY TRUST",
@@ -3191,7 +3303,9 @@
   "name": "A FRIEND OF JACK RESCUE",
   "city": "Denver",
   "ein": "852423946",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "GOING MY WAY DRAFT HORSE SANCTUARY",
@@ -3221,7 +3335,10 @@
   "name": "FOREVER LOVING HOMES",
   "city": "Denver",
   "ein": "852911365",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "fundraising partner of rescues and a sanctuary, not adopting",
+  "q": 0
  },
  {
   "name": "BIRD RESCUE",
@@ -3262,7 +3379,9 @@
   "name": "TREVORS ANIMAL RESCUE",
   "city": "Parker",
   "ein": "862087474",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "GRETTAS HAMSTER RESCUE",
@@ -3587,7 +3706,10 @@
   "name": "ROMOS RESCUE FUND",
   "city": "Boulder",
   "ein": "921766399",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "comfort bags and donations to shelters",
+  "q": 0
  },
  {
   "name": "PET ASSISTANCE LEAGUE STORE",
@@ -3624,13 +3746,15 @@
   "name": "VETERANS RESCUE RANCH LTD",
   "city": "Westcliffe",
   "ein": "922566999",
-  "status": "done",
-  "q": 3,
+  "status": "not_rescue",
+  "q": 0,
   "saw": [
    "dogdog.org",
    "benevity.org",
    "wetmountaintribune.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "veteran retreat ranch"
  },
  {
   "name": "ROCKIN VETS RANCH",
@@ -3718,12 +3842,13 @@
   "city": "Thornton",
   "ein": "932190050",
   "status": "done",
-  "q": 3,
+  "q": 0,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PAWSITIVE PATHWAYS INC",
@@ -3775,7 +3900,9 @@
   "name": "KARLS CANINE KREW",
   "city": "Colorado Spgs",
   "ein": "933304109",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "SILVER STABLES RANCH INC",
@@ -3864,12 +3991,13 @@
   "city": "Westminster",
   "ein": "990462745",
   "status": "done",
-  "q": 3,
+  "q": 0,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WOOF AND WILLOW COMPANY",
@@ -4006,7 +4134,9 @@
   "name": "BLUE SKY SATOS ANIMAL RESCUE",
   "city": "Littleton",
   "ein": "993899576",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "RED ROCKS KITTEN RESCUE",
