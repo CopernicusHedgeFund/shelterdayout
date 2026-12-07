@@ -808,5 +808,19 @@
   "todo_left": 0,
   "note": "lane 6: no pre-read parts left in any lane-6 state (all pre-read groups finished). Address pass: 3 SC records (Google Sites) could not be read by the page reader (ok:false), left without addr_pass. No search run this firing (fast path only).",
   "_run": "lane6-s55"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "AZ/WA/SC/NV/NE/AK",
+  "step": "3a",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "lane 6: re-verified by EIN that no pre-read parts remain with todo groups in any lane-6 state. Remaining todo groups (AZ 130, WA 23, NV 222, NE 106, AK 49) have no pre-read site and belong to other lanes' search_lanes (lane 6 searches only OH/MD/HI), so none worked, to avoid collisions.",
+  "_run": "lane6-s56"
  }
 ]
