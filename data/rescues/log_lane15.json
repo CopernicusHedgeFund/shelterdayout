@@ -101,5 +101,21 @@
   "skipped": 0,
   "todo_left": 99,
   "note": "Every group got 3 WebSearch calls (name+state, name rescue adopt, name official website); all results were directories/aggregators only, so all saved name-only with q and saw. Page-reader dispatch was blocked by the permission classifier this run, so no site reading was attempted and it was not worked around. Stopped on session size, not on search failure; rest of WA stays todo, LA and NH not started."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WA",
+  "step": "3b",
+  "groups_checked": 26,
+  "searches_run": 70,
+  "records_saved": 23,
+  "with_page": 0,
+  "name_only": 22,
+  "reread": 1,
+  "not_rescue": 3,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 73,
+  "note": "Second lane-15 run today. Three WebSearch calls per group (Norwegian Elkhound foundation 2, Kitsap Dog Parks 1, PAWS 1 because its own site paws.org showed in the first results; Sr3 Sealife marked not_rescue from the name). Page-reader dispatch was blocked by the permission classifier and not worked around, so PAWS Lynnwood is saved with url and reread:true. Stopped on session size, not search failure; remaining WA stays todo, LA and NH not started."
  }
 ]
