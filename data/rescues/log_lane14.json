@@ -117,5 +117,20 @@
   "searches": 39,
   "todo_left": 58,
   "note": "Short run (context limit). 3 WebSearch calls per group; SC Community Cat Project has its own neocities site, read via page reader (6 pages) and saved as a full record (intake currently closed). 11 groups showed directories only: name-only with q and saw. 4 more groups had 1 search each (Rescue Paws International, New Hope Animal Rescue, Safe Now Cat Rescue, Upstate SC Hearts for Paws) and were left todo. CT and VT untouched."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "SC",
+  "step": "3b search method",
+  "groups_checked": 49,
+  "records_saved": 47,
+  "with_page": 0,
+  "name_only": 46,
+  "with_own_site": 1,
+  "existing": 0,
+  "skipped": 3,
+  "searches": 165,
+  "todo_left": 0,
+  "note": "Second SC run today. 3 WebSearch calls per group (46 groups); 3 groups (Crazy4Chickens, Paisley's Bunny Rescue, Friends of Edgefield Animal Shelter) marked not_rescue from the name with no search. Love 4 Paws Rescue has a Google Sites page; the page-reader dispatch was blocked by the permission classifier, so it was saved with url and reread: true (not retried or worked around). All others showed directories only: name-only with q and saw. CT and VT untouched."
  }
 ]
