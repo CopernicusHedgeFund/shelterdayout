@@ -1701,7 +1701,8 @@
   "name": "ALL GODS CREATURES PET FOOD PROGRAM",
   "city": "Lakeview",
   "ein": "352526255",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0
  },
  {
   "name": "BEATY BUTTE WILD HORSE TRAINING FACILITY",
@@ -1725,13 +1726,25 @@
   "name": "FATE FROM THE HEART ANIMAL RESCUEINC",
   "city": "Lebanon",
   "ein": "204610050",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "LINN COUNTY ANIMAL RESCUE",
   "city": "Lebanon",
   "ein": "262147632",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "greatnonprofits.org",
+   "idealist.org"
+  ]
  },
  {
   "name": "SAVING BAJA PAWS",
@@ -1743,7 +1756,12 @@
   "name": "WATERLOO CAT FOUNDATION",
   "city": "Lebanon",
   "ein": "423371574",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "ONE LIFE AT A TIME ANIMAL RESCUE INC",
@@ -1761,7 +1779,12 @@
   "name": "GOOD SHEPHERD FOUNDATION INC",
   "city": "Lowell",
   "ein": "951617840",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "grantable.co"
+  ]
  },
  {
   "name": "WHISKERS TAILS AND SCALES INC",
@@ -1812,7 +1835,13 @@
   "name": "PACIFIC NORTHWEST BULLDOG RESCUE",
   "city": "Mcminnville",
   "ein": "912161100",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "gofundme.com",
+   "gogophotocontest.com"
+  ]
  },
  {
   "name": "YC COMMUNITY PET HEROES",
