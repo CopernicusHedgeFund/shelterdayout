@@ -6655,7 +6655,8 @@
   "name": "LUCKY DOG RESCUE RANCH INC",
   "city": "Uvalda",
   "ein": "923678540",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "ALYSSA S ANIMAL SANCTUARY INC",
@@ -6667,8 +6668,14 @@
   "name": "B A R C HUMANE SOCIETY INC",
   "city": "Valdosta",
   "ein": "611565794",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "BURTON FLETCHER FOUNDATION FOR ANIMALS INC",
@@ -6689,8 +6696,14 @@
   "name": "EVERY ANIMAL MATTERS RESCUE",
   "city": "Valdosta",
   "ein": "423632130",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF VALDOSTA LOWNDES COUNTY INC",
@@ -6702,15 +6715,26 @@
   "name": "SAVING ANIMALS FUR EVER HAVEN",
   "city": "Valdosta",
   "ein": "413256337",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "UNITED SAVING ANIMALS RESCUE TEAM INC",
   "city": "Valdosta",
   "ein": "831849019",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "charitynavigator.org",
+   "gudsy.org"
+  ]
  },
  {
   "name": "WILLOW CREEK ANIMAL SANCTUARY INC",
@@ -6722,55 +6746,100 @@
   "name": "SWEET ONION ANIMAL PROTECTION SOCIETY",
   "city": "Vidalia",
   "ein": "582589689",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "charitynavigator.org",
+   "daffy.org"
+  ]
  },
  {
   "name": "SWEET ONION KITTEN CLUB INC",
   "city": "Vidalia",
   "ein": "854273631",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "THE NANCY A SHAW FOUNDATION INC",
   "city": "Vidalia",
   "ein": "874610010",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "501c3lookup.org",
+   "gudsy.org",
+   "grantable.co"
+  ]
  },
  {
   "name": "FLINT HUMANE SOCIETY INC",
   "city": "Vienna",
   "ein": "113826403",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gudsy.org",
+   "iheartdogs.com"
+  ]
  },
  {
   "name": "E A R L S HOPE RESCUE INC",
   "city": "Waco",
   "ein": "474529879",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gagives.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "BY THE LIGHT OF THE MOON",
   "city": "Waleska",
   "ein": "832749795",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "every.org"
+  ]
  },
  {
   "name": "IRON GAIT PERCHERONS INC",
   "city": "Waleska",
   "ein": "451733782",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Percherons (horses) by name"
  },
  {
   "name": "PROTECTING & ENSURING THEIR SURVIVAL INC",
   "city": "Warner Robins",
   "ein": "010850944",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "WASHINGTON-WILKES HUMANE SHELTER ASSOCIATION INC",
   "city": "Washington",
   "ein": "581793692",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "zeffy.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "ASHTON HOPE KEEGAN FOUNDATION INC",
@@ -6788,25 +6857,43 @@
   "name": "SECOND CHANCE FARMS INC",
   "city": "Watkinsville",
   "ein": "933205416",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "localharvest.org"
+  ]
  },
  {
   "name": "TAILS OF TALLASSEE",
   "city": "Watkinsville",
   "ein": "413701031",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bonfire.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "AFGHAN HOUND RESCUE CENTRAL OHIO",
   "city": "Waycross",
   "ein": "270635140",
-  "status": "todo"
+  "status": "out_of_state",
+  "q": 1,
+  "note": "Central Ohio afghan hound rescue by name"
  },
  {
   "name": "OLD FELLA BURKE COUNTY ANIMAL RESCUE INC",
   "city": "Waynesboro",
   "ein": "582327163",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org",
+   "gofundme.com"
+  ]
  },
  {
   "name": "SOUTH GEORGIA EQUINE RESCUE INC",
@@ -6831,7 +6918,12 @@
   "name": "SHELTER DOG RESCUE LTD",
   "city": "Williamson",
   "ein": "472528052",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gudsy.org"
+  ]
  },
  {
   "name": "FRANKIE AND ANDYS PLACE INC",
@@ -6850,13 +6942,24 @@
   "name": "PUP & CAT CO",
   "city": "Winder",
   "ein": "582478288",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "ANIMAL RESPONSE VOLUNTEERS",
   "city": "Winterville",
   "ein": "831856511",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "redrover.org",
+   "atlantahumane.org"
+  ]
  },
  {
   "name": "SWEET OLIVE FARM ANIMAL RESCUE INC",
