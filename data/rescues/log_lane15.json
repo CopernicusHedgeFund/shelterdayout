@@ -71,5 +71,21 @@
   "skipped": 11,
   "todo_left": 145,
   "note": "Page reader dispatch refused by the permission classifier (not retried, no WebFetch). Rescue Every Dog saved with url + reread:true. Caught 3 groups already in data/sweep/WA.json (Cat's Meow, Orcas Animal Protection Society, Benton-Franklin Humane Society) and marked them existing. 11 not_rescue (7 by name only: ponies, equines, TNR, rooster, snake, henhouse, goats; 4 after searching). Stopped at about 140 searches. LA (188 todo) and NH (74 todo) not started."
+ },
+ {
+  "date": "2026-12-07",
+  "lane": 15,
+  "run": "third run of the day",
+  "state": "WA",
+  "step": "search method 3b",
+  "groups_checked": 19,
+  "searches_run": 53,
+  "records_saved": 17,
+  "with_page": 0,
+  "name_only": 15,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": 126,
+  "note": "Page reader worked this run (2 batches). Old Dog Haven (permanent-foster senior hospice, no adoptions) and Okanogan Regional Humane (spay/neuter clinic) marked not_rescue after reading their sites. Okanogan County Animal Foster Care Association and Seattle Area Feline Rescue saved with url + reread:true. Searches mostly returned directories. Stopped early on tool-output size; rest stays todo. LA and NH not started."
  }
 ]

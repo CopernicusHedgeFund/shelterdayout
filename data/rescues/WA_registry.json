@@ -2621,49 +2621,89 @@
   "name": "Animals In Need",
   "city": "Oak Harbor",
   "ein": "200060918",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "causeiq.com",
+   "pawlicy.com"
+  ]
  },
  {
   "name": "Olddog Haven",
   "city": "Oak Harbor",
   "ein": "651249528",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "Own site olddoghaven.org: senior-dog permanent foster and hospice network; no dogs for adoption (courtesy postings of other groups dogs only)"
  },
  {
   "name": "Wiggle Butts Rescue Inc",
   "city": "Oak Harbor",
   "ein": "810734965",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "Okanogan County Animal Foster Care Association",
   "city": "Omak",
   "ein": "911290463",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "benevity.org",
+   "ok-humane.squarespace.com"
+  ]
  },
  {
   "name": "Okanogan Regional Humane",
   "city": "Omak",
   "ein": "010555614",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "Own site (ok-humane.squarespace.com): primarily a spay/neuter clinic that partners with rescues"
  },
  {
   "name": "Team Okanogan Animal Rescue",
   "city": "Omak",
   "ein": "922212538",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wagives.org",
+   "givebutter.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "Olympic Peninsula Humane Society",
   "city": "Port Angeles",
   "ein": "916001724",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "ccwa.doh.wa.gov",
+   "locable.com"
+  ]
  },
  {
   "name": "Pawsitive Animal Impact Rescue",
   "city": "Port Angeles",
   "ein": "994409082",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "givebutter.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Pet Posse",
@@ -2675,37 +2715,74 @@
   "name": "Humane Society Of Jefferson County Wa",
   "city": "Port Townsend",
   "ein": "263626034",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "Pet Helpers Of Port Townsend",
   "city": "Port Townsend",
   "ein": "882681067",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ptleader.com",
+   "peninsuladailynews.com",
+   "care.com"
+  ],
+  "note": "news coverage describes a pet-aid nonprofit; no own site or adoption page found"
  },
  {
   "name": "The Big Fix",
   "city": "Port Townsend",
   "ein": "300019352",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "idealist.org",
+   "peninsuladailynews.com"
+  ],
+  "note": "no own site found; possibly spay/neuter"
  },
  {
   "name": "Caesars Fostercare",
   "city": "Redmond",
   "ein": "205828767",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "lawinfo.com",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "Pacos Rescue Network",
   "city": "Redmond",
   "ein": "820960882",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "Seattle Purebred Dog Rescue",
   "city": "Redmond",
   "ein": "911647180",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "Ferry County Edible Resource Team",
@@ -2717,13 +2794,25 @@
   "name": "Knob Hill Animal Refuge",
   "city": "Republic",
   "ein": "371931276",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "greatnonprofits.org"
+  ],
+  "note": "results unrelated"
  },
  {
   "name": "Wagabond Dog Rescue",
   "city": "Republic",
   "ein": "332941158",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petsmartcharities.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Feisty Felines",
@@ -2735,7 +2824,13 @@
   "name": "For Heavens Sake Animal Rescue And Rehabilitation",
   "city": "Rochester",
   "ein": "273457699",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "mapquest.com",
+   "gofundme.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "Red Rose Animal Rescue",
@@ -2753,7 +2848,12 @@
   "name": "Furry Hearts Street Dog Rescue",
   "city": "Sedro Woolley",
   "ein": "993966188",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "Sergey Foundation",
@@ -2777,7 +2877,13 @@
   "name": "Seattle Area Feline Rescue",
   "city": "Shoreline",
   "ein": "912041961",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "sites.google.com (own volunteer page)"
+  ]
  },
  {
   "name": "Mostly Mutts Animal Rescue",
