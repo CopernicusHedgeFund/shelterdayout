@@ -310,5 +310,19 @@
   "searches_run": 32,
   "todo_left": 330,
   "note": "8 Metairie groups searched 3x each (directories only, saved name-only with q and saw). Then WebSearch returned HTTP 429 on every call (4 attempts over ~5 minutes), so stopped; Safe Haven Animal Rescue (1 search) and all other groups left todo. Pre-read parts for LA, NM, MS, ME were already finished. Page reader not used."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "LA",
+  "step": "3b search",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "searches_run": 0,
+  "todo_left": 124,
+  "note": "WebSearch returned HTTP 429 (rate limit) on 3 attempts over ~4 minutes; stopped without searching. All groups left todo."
  }
 ]
