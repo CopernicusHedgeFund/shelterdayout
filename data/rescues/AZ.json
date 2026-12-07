@@ -1950,7 +1950,7 @@
   "focus": "Stray and unwanted cats and kittens across southeastern Arizona",
   "serves": "Graham, Greenlee, Cochise and Pima counties, including Tucson and Green Valley",
   "founded": 2016,
-  "meet": "Not open to the public. Cats are shown at partner adoption centers: El Jefe Cat Caf\u00e9, PetSmart Tucson Spectrum and Petco on E Broadway, Tucson.",
+  "meet": "Not open to the public. Cats are shown at partner adoption centers: El Jefe Cat Café, PetSmart Tucson Spectrum and Petco on E Broadway, Tucson.",
   "about": "Desert Cat Rescue & Sanctuary of Arizona has rescued stray and unwanted cats and kittens since 2016, taking them from owners in hard circumstances, crowded animal control facilities and the street. It is foster-based and has no public shelter; cats are shown at partner adoption centers in Tucson, where the partner staff handle adoptions. Each cat is vetted and microchipped, and the group also offers spay/neuter vouchers and a pet food pantry.",
   "process": [
    "Visit a partner adoption location and choose a cat",
@@ -1970,7 +1970,7 @@
   ],
   "partner_locations": [
    {
-    "name": "El Jefe Cat Caf\u00e9",
+    "name": "El Jefe Cat Café",
     "city": "Tucson"
    },
    {
@@ -3914,22 +3914,71 @@
   "addr_pass": "2026-12-05"
  },
  {
-  "state": "AZ",
+  "ein": "271549755",
   "org": "Arizona Bernese Mountain Dog Rescue",
   "city": "Phoenix",
-  "ein": "271549755",
+  "url": "https://arizonabernesemountaindogrescue.com",
+  "adopt_url": "https://arizonabernesemountaindogrescue.com/dog-adoption",
+  "apply_url": "https://arizonabernesemountaindogrescue.com/dog-adoption",
+  "donate_url": "https://arizonabernesemountaindogrescue.com/donate",
+  "animals": "Dogs",
+  "nonprofit": "501(c)(3)",
+  "email_main": "ABMDRescue@gmail.com",
+  "phone": "480-283-1846",
+  "breeds": [
+   "Bernese Mountain Dog"
+  ],
+  "focus": "Bernese Mountain Dogs; Arizona's only breed-specific Berner rescue",
+  "fees": "Adoption fee $550",
+  "fee_table": [
+   {
+    "who": "Any Bernese Mountain Dog",
+    "fee": "$550"
+   }
+  ],
+  "included": [
+   "spay/neuter"
+  ],
+  "home_visit": true,
+  "surrender": "Release of Surrendered Dog form for owners",
+  "about": "Arizona Bernese Mountain Dog Rescue is a 501(c)(3) breed rescue in the Phoenix area that describes itself as Arizona's only breed-specific rescue for Berners. Dogs become available unpredictably, sometimes none for months and then two or three in a week, so applicants can send an application in advance. The adoption fee is $550, every dog is spayed or neutered before adoption, and the rescue evaluates each home to see whether it can meet that dog's needs.",
+  "process": [
+   "Submit the adoption or foster application by email or mail",
+   "The rescue evaluates your home against the needs of the dog",
+   "You are contacted if the home and a dog seem a good fit",
+   "Complete the adoption of your spayed or neutered Berner"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
-  "state": "AZ",
-  "org": "Arizona Poodle Rescue Inc",
-  "city": "Phoenix",
   "ein": "870799983",
+  "org": "Arizona Poodle Rescue",
+  "city": "Phoenix",
+  "url": "https://arizonapoodlerescue.org",
+  "adopt_url": "https://arizonapoodlerescue.org/so-you-want-to-adopt/",
+  "apply_url": "https://arizonapoodlerescue.org/dog-adoption/",
+  "foster_url": "https://arizonapoodlerescue.org/dog-foster/",
+  "volunteer_url": "https://arizonapoodlerescue.org/apply-to-volunteer/",
+  "animals": "Dogs",
+  "foster_based": true,
+  "breeds": [
+   "Poodle",
+   "Doodle"
+  ],
+  "focus": "Poodles, doodles and small mixed breeds",
+  "about": "Arizona Poodle Rescue is a Phoenix dog rescue for poodles, doodles and small mixed breeds. Its website lists adoptable dogs, explains how adoption fees are determined, provides an adoption kit and FAQ, and takes dog adoption, foster and volunteer applications. It asks would-be adopters to think through the time, cost and commitment of a dog, which can run over 15 years, before applying.",
+  "process": [
+   "Read the adoption guidance and fee explanation",
+   "Fill out the dog adoption application",
+   "The rescue reviews the application and matches a dog"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -3966,12 +4015,43 @@
   "checked_on": "2026-12-05"
  },
  {
-  "state": "AZ",
+  "ein": "452587603",
   "org": "Cavalier Rescue Foundation",
   "city": "Phoenix",
-  "ein": "452587603",
+  "url": "https://www.cavalierrescuefoundation.com/",
+  "adopt_url": "https://www.cavalierrescuefoundation.com/available-cavaliers",
+  "apply_url": "https://www.cavalierrescuefoundation.com/adoption-application-1",
+  "foster_url": "https://www.cavalierrescuefoundation.com/foster-1",
+  "donate_url": "https://www.cavalierrescuefoundation.com/donate",
+  "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2011,
+  "email_main": "info@cavalierrescuefoundation.com",
+  "breeds": [
+   "Cavalier King Charles Spaniel"
+  ],
+  "focus": "Cavalier King Charles Spaniels",
+  "app_fee": "$25 application fee",
+  "home_visit": true,
+  "requirements": [
+   "$25 application fee",
+   "Phone interview",
+   "Home check",
+   "Travel to the foster family's home (usually Phoenix/Scottsdale area) to meet the dog"
+  ],
+  "about": "Cavalier Rescue Foundation is an all-volunteer 501(c)(3) rescuing Cavalier King Charles Spaniels in Arizona since 2011. Dogs live with foster families, mostly in the Phoenix and Scottsdale area, and available dogs are posted on Instagram and Facebook with details of their needs. Adopters pay a $25 application fee, complete a phone interview and home check, and email interest in a specific dog. Because of high volume, the rescue contacts only likely matches.",
+  "process": [
+   "Submit the adoption application with the $25 fee",
+   "Phone interview and home check",
+   "Email the rescue about a specific dog you have seen posted",
+   "Meet and greet at the foster family's home",
+   "Adoption day"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -4099,13 +4179,33 @@
   "addr_pass": "2026-12-05"
  },
  {
-  "state": "AZ",
-  "org": "Cheles Cat Care",
-  "city": "Phoenix",
   "ein": "922000785",
+  "org": "Chele's Cat Care",
+  "city": "Phoenix",
+  "url": "https://www.chelescatcare.org/",
+  "adopt_url": "https://www.chelescatcare.org/copy-of-foster-or-adopt",
+  "apply_url": "https://www.chelescatcare.org/adoption-application",
+  "foster_url": "https://www.chelescatcare.org/copy-of-volunteer-form",
+  "volunteer_url": "https://www.chelescatcare.org/copy-of-adoption-form",
+  "donate_url": "https://www.chelescatcare.org/get-involved",
+  "animals": "Cats",
+  "email_main": "info@chelescatcare.org",
+  "services": [
+   "Trap-neuter-return"
+  ],
+  "placed": "267 community cats trapped, neutered and returned in 2025",
+  "focus": "Cats and kittens, plus community cat TNR",
+  "about": "Chele's Cat Care is a Phoenix cat rescue that adopts out house cats, kittens and mousers and also runs trap-neuter-return for community cats, reporting 267 cats neutered and returned in 2025. Families first complete an online adoption application and are interviewed to make sure the cat is a fit. After approval they sign an adoption agreement and pay the fee online. People can also visit to meet newly arrived cats.",
+  "process": [
+   "Complete the online adoption application",
+   "Interview with the rescue",
+   "Once approved, sign the adoption agreement",
+   "Pay the adoption fee and take the cat home"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -4153,13 +4253,19 @@
   "addr_pass": "2026-12-05"
  },
  {
-  "state": "AZ",
+  "ein": "333103122",
   "org": "Diamond & Daisy Project",
   "city": "Phoenix",
-  "ein": "333103122",
+  "url": "https://diamondanddaisyproject.com",
+  "animals": "Dogs",
+  "email_main": "diamondanddaisyproject@gmail.com",
+  "founded": 2020,
+  "focus": "Dog adoption, fostering and awareness of canine overpopulation",
+  "about": "Diamond and Daisy Project is a Phoenix dog rescue founded in 2020 by a longtime shelter volunteer. It works to raise awareness of canine overpopulation, find adopters and fosters for dogs, and encourage adopting instead of buying. The website asks visitors to adopt, donate to cover medical care and nutrition, and sign up for dog stories and event news.",
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -4235,12 +4341,57 @@
  },
  {
   "ein": "920684196",
-  "org": "Kd S Husky Rescue Az",
+  "org": "KD's Husky Rescue AZ",
   "city": "Phoenix",
+  "url": "https://www.kdshuskyrescueaz.com/",
+  "adopt_url": "https://www.kdshuskyrescueaz.com/dogs/",
+  "apply_url": "https://www.kdshuskyrescueaz.com/adopt/",
+  "foster_url": "https://www.kdshuskyrescueaz.com/foster/",
+  "volunteer_url": "https://www.kdshuskyrescueaz.com/volunteer/",
+  "donate_url": "https://www.kdshuskyrescueaz.com/donate/",
+  "events_url": "https://www.kdshuskyrescueaz.com/events/",
+  "animals": "Dogs",
+  "nonprofit": "501(c)(3)",
+  "phone": "602-321-8076",
+  "breeds": [
+   "Siberian Husky",
+   "Husky mix"
+  ],
+  "focus": "Huskies and husky mixes from shelters, streets and difficult situations",
+  "fees": "Puppies $500, young and adult dogs $400, seniors $300",
+  "fee_table": [
+   {
+    "who": "Puppies",
+    "fee": "$500"
+   },
+   {
+    "who": "Young and adult dogs",
+    "fee": "$400"
+   },
+   {
+    "who": "Seniors",
+    "fee": "$300"
+   }
+  ],
+  "return_policy": "Seven-day return window on every adoption",
+  "trial_adoption": "Foster-with-intent: live with the dog first while the rescue pays vet care until the adoption is final",
+  "requirements": [
+   "Six-foot locking fence",
+   "Dogs meet the adopter's dogs on neutral ground",
+   "Photos or video of the yard"
+  ],
+  "about": "KD's Husky Rescue AZ is a 501(c)(3) in Phoenix that pulls huskies and husky mixes out of shelters, streets and other hard situations. Adoption begins with a long application, then a conversation about your home and photos or video of a fence that is six feet tall and locks. Dogs meet the adopter's dogs on neutral ground. Fees are $500 for puppies, $400 for adults and $300 for seniors, and every adoption has a seven-day return window.",
+  "process": [
+   "Complete the adoption application",
+   "Talk with the rescue and send photos or video of your yard",
+   "Your dogs meet theirs on leash on neutral ground",
+   "Choose adoption or foster-with-intent",
+   "Adopt, with a seven-day return window"
+  ],
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "ein": "463948346",
@@ -4298,14 +4449,6 @@
  },
  {
   "state": "AZ",
-  "org": "Freed Spirits Animal Rescue",
-  "city": "Phoenix",
-  "ein": "830769464",
-  "source": "irs",
-  "checked_on": "2026-12-06"
- },
- {
-  "state": "AZ",
   "org": "H A L O",
   "city": "Phoenix",
   "ein": "860832160",
@@ -4329,12 +4472,27 @@
   "checked_on": "2026-12-06"
  },
  {
-  "state": "AZ",
-  "org": "Living The Dream Rescue",
-  "city": "Phoenix",
   "ein": "822485963",
+  "org": "Living the Dream Rescue",
+  "city": "Phoenix",
+  "url": "https://livingthedreamrescue.com",
+  "adopt_url": "https://livingthedreamrescue.com/adopt.html",
+  "apply_url": "https://livingthedreamrescue.com/adopt.html",
+  "volunteer_url": "https://livingthedreamrescue.com/volunteer.html",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "focus": "Foster-based animal rescue in Phoenix",
+  "about": "Living the Dream Rescue is a volunteer-run, foster-based 501(c)(3) animal rescue in Phoenix, Arizona. Its adopt page lists kittens and other animals, links to downloadable adoption forms (an adoption questionnaire and contract), and invites people to foster. Because it is run entirely by volunteers, it asks for up to 48 hours for replies to messages.",
+  "process": [
+   "Download and fill out the adoption questionnaire",
+   "Sign the adoption contract",
+   "Visit the adoption center to meet the animal"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -4513,12 +4671,31 @@
   "checked_on": "2026-12-06"
  },
  {
-  "state": "AZ",
-  "org": "Paw Posse Animal Rescue",
-  "city": "Phoenix",
   "ein": "332864445",
+  "org": "Paw Posse Animal Rescue",
+  "city": "Glendale",
+  "zip": "85310",
+  "mailing": "6635 W. Happy Valley Rd. Suite A104 #157, Glendale, AZ 85310",
+  "url": "https://pawposseanimalrescue.org",
+  "adopt_url": "https://pawposseanimalrescue.org/adopt-from-our-animal-rescue",
+  "foster_url": "https://pawposseanimalrescue.org/be-a-superhero-foster-for-a-dog-rescue",
+  "volunteer_url": "https://pawposseanimalrescue.org/volunteer",
+  "donate_url": "https://pawposseanimalrescue.org/donate-to-help-our-animal-rescue",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2024,
+  "email_main": "info@pawposseanimalrescue.org",
+  "about": "Paw Posse Animal Rescue is a 501(c)(3) started in 2024 by two women to reduce animal homelessness in Arizona, taking in homeless pets and those surrendered by their owners. It places dogs and cats through foster homes, where volunteers do meet and greets with potential adopters and work with a foster coordinator on vet care. People apply for a dog or a cat on its adopt page.",
+  "process": [
+   "Fill out the dog or cat adoption application",
+   "Meet the animal at a meet and greet with its foster",
+   "Complete the adoption"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
