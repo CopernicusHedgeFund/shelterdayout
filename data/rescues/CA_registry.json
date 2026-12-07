@@ -9001,7 +9001,7 @@
   "name": "4 RESCUE PAWS",
   "city": "Orange",
   "ein": "301496771",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "CALIFIA CAT RESCUE",
@@ -9180,7 +9180,7 @@
   "name": "BIG BAY RAY",
   "city": "Pleasanton",
   "ein": "824097348",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": []
  },
@@ -9407,7 +9407,7 @@
   "name": "PRINCE AND PALS",
   "city": "Roseville",
   "ein": "933417230",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "ROSEVARG RANCH AND RESCUE",
@@ -9478,7 +9478,7 @@
   "name": "MIKOS RESCUE MISSION",
   "city": "Simi Valley",
   "ein": "993394466",
-  "status": "done",
+  "status": "gone",
   "q": 3,
   "saw": [
    "chewy.com",
@@ -9495,7 +9495,8 @@
    "adoptapet.com",
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "PET STOP RESCUE",
@@ -9831,7 +9832,8 @@
   "saw": [
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "ONELOVE FOURPAWS",
@@ -10076,7 +10078,7 @@
   "name": "BIG HEART RANCH",
   "city": "Malibu",
   "ein": "562581354",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "BOOMERS BUDDIES RESCUE",
@@ -10154,7 +10156,8 @@
   "saw": [
    "adoptapet.com",
    "bbb.org"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "BRONCO BIJOU AND FRIENDS RESCUE RANCH INC",
@@ -10166,7 +10169,7 @@
   "name": "CRUZ EBERLE FOUNDATION",
   "city": "Palm Springs",
   "ein": "412287877",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "siviq.co",
@@ -10213,7 +10216,7 @@
   "name": "PETS IN RECOVERY",
   "city": "Palm Springs",
   "ein": "332565420",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "UNGROOMABLES",
@@ -10543,7 +10546,7 @@
   "name": "CLOVERLANE FOUNDATION",
   "city": "Santa Ynez",
   "ein": "770324667",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "guidestar.org",
@@ -10776,7 +10779,8 @@
   "name": "SHELTER STREET DOGS",
   "city": "Whittier",
   "ein": "992732428",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true
  },
  {
   "name": "SOUTHERN CALIFORNIA ABYSSINIANRESCUE",
@@ -10881,7 +10885,7 @@
   "name": "JOEYS HOME ANIMAL RESCUE",
   "city": "Yucca Valley",
   "ein": "465205916",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "LUNA SIBERIAN HUSKY RESCUE",
@@ -11816,7 +11820,8 @@
   "saw": [
    "chewy.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FORTUNATE DOG",
@@ -12056,7 +12061,8 @@
   "saw": [
    "adoptapet.com",
    "idealist.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MENDED WINGS FOUNDATION",
@@ -12132,7 +12138,7 @@
   "name": "KALEIDOSCOPE DESERT FOUNDATION",
   "city": "Morongo Vly",
   "ein": "991757517",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "gofundme.com",
@@ -12449,7 +12455,8 @@
    "petfinder.com",
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PUGNONYMOUS",
@@ -12929,7 +12936,8 @@
   "name": "BULLIES IN PARADISE",
   "city": "Encinitas",
   "ein": "932527916",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "DHARAMSALA ANIMAL RESCUE",
