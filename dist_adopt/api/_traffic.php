@@ -46,7 +46,7 @@ function sdo_traffic_summary(): array {
 function sdo_scraper_probe(string $host): array {
     $cache = sdo_private() . "/scraper_probe_$host.json";
     $c = json_decode((string)@file_get_contents($cache), true);
-    if (is_array($c) && ($c['t'] ?? 0) > time() - 3600 && !empty($c['v3'])) return $c['d'];
+    if (is_array($c) && ($c['t'] ?? 0) > time() - 1500 && !empty($c['v4'])) return $c['d'];
     $d = ['log_found' => false];
     try {
         // Hosts keep the per-site access log in different places and under different names; look in the usual ones.
@@ -106,7 +106,26 @@ function sdo_scraper_probe(string $host): array {
                    'top_networks' => $top, 'browser_versions' => array_slice($uas, 0, 5, true)];
         }
     } catch (Throwable $e) { $d['error'] = substr($e->getMessage(), 0, 120); }
-    @file_put_contents($cache, json_encode(['t' => time(), 'v3' => 1, 'd' => $d]), LOCK_EX);
+    if (empty($d['log_found'])) {
+        // Host log not readable: use the network ranges our own counter notes for scraper look-alikes (see hit.php).
+        $site = strpos($host, 'adoption') !== false ? 'adopt' : (strpos($host, 'dayout') !== false ? 'dayout' : 'rescue');
+        $per = []; $ver = []; $n = 0; $days = 0;
+        $tz = new DateTimeZone('America/Denver');
+        foreach ([0, 1] as $back) {
+            $f = sdo_private() . "/scraper_nets/$site/" . (new DateTime("-$back day", $tz))->format('Y-m-d') . '.log';
+            if (!is_file($f)) continue;
+            $days++;
+            foreach (file($f, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [] as $line) {
+                $x = explode("\t", $line); $per[$x[0]] = ($per[$x[0]] ?? 0) + 1; $n++;
+                if (!empty($x[1])) $ver['Chrome ' . $x[1]] = ($ver['Chrome ' . $x[1]] ?? 0) + 1;
+            }
+        }
+        arsort($per); arsort($ver);
+        $top = [];
+        foreach (array_slice($per, 0, 60, true) as $net => $c) { $row = ['requests' => $c]; if ($c >= 20) $row['network'] = $net; $top[] = $row; }
+        $d += ['source' => 'own counter', 'days_read' => $days, 'pattern_requests' => $n, 'pattern_networks' => count($per), 'top_networks' => $top, 'browser_versions' => array_slice($ver, 0, 5, true)];
+    }
+    @file_put_contents($cache, json_encode(['t' => time(), 'v4' => 1, 'd' => $d]), LOCK_EX);
     return $d;
 }
 

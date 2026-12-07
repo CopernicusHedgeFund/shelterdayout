@@ -1,6 +1,7 @@
 <?php
 // Cookie-free visit counter (same design as AltMountain's). Stores the page, referring site, device type, browser family
 // and a daily anonymous visitor code. No IP address or cookie is stored; the visitor code is a one-way hash that changes daily.
+// (One exception, at the bottom: the network range of visits that fit the scraper's disguise.)
 // e=0: page loaded. e=1: the visitor scrolled, clicked, touched or typed (a person, not a program) -> separate "people" log.
 require __DIR__ . '/_lib.php';
 header('Cache-Control: no-store'); header('X-Robots-Tag: noindex');
@@ -57,4 +58,18 @@ $t = (new DateTime('now', $tz))->format('H:i:s');
 // pretending to be many different browsers shows up as one $src with many visitor codes, which is how scrapers are caught.
 $src = substr(hash('sha256', $day . '|src|' . sdo_secret() . '|' . ($_SERVER['REMOTE_ADDR'] ?? '')), 0, 10);
 file_put_contents("$dir/$day.log", "$t\t$vid\t$path\t$ref\t$dev\t$br $os\t$src\n", FILE_APPEND | LOCK_EX);
+// Scraper watch (Dec 7 2026; the owner asked for the directory-copying scraper to be identified and blocked). For a page load
+// that fits the scraper's disguise (desktop Chrome on Linux arriving with no referring page) we note the NETWORK RANGE it came
+// from: the first three numbers of an IPv4 address or the first three groups of an IPv6 one, never the full address. The
+// privacy pages say so. Real visitors on other systems are never noted. Files older than 14 days are deleted.
+if ($sub === 'hits' && $ref === '' && $dev === 'd' && "$br $os" === 'Chrome Linux') {
+    $ip = (string)($_SERVER['REMOTE_ADDR'] ?? '');
+    $net = strpos($ip, ':') !== false ? implode(':', array_slice(explode(':', $ip), 0, 3)) : implode('.', array_slice(explode('.', $ip), 0, 3));
+    if ($net !== '') {
+        $nd = sdo_private() . "/scraper_nets/$site";
+        if (!is_dir($nd)) @mkdir($nd, 0700, true);
+        file_put_contents("$nd/$day.log", "$net\t" . (preg_match('/Chrome\/(\d+)/', $ua, $mm) ? $mm[1] : '') . "\n", FILE_APPEND | LOCK_EX);
+        if (mt_rand(1, 200) === 1) foreach (glob("$nd/*.log") ?: [] as $f) if (filemtime($f) < time() - 14 * 86400) @unlink($f);
+    }
+}
 http_response_code(204);

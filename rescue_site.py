@@ -1046,7 +1046,7 @@ def build_static():
     write("/contact/", page(f"Contact {BRAND}: Fix, Add or Remove a Rescue Listing", f"Contact {BRAND} to correct, add or remove a rescue listing. Rescues can send updates from their own email address and we change the page within days.", contact, "/contact/"))
     privacy = f"""<div class="crumbs"><a href="/">Home</a> / Privacy</div><h1>Privacy</h1><div class="prose">
 <p>{esc(BRAND)} has no accounts and asks for no personal information to browse.</p>
-<h2>What we record</h2><p>We count page views to learn which pages are useful: the page, the time, the referring site and the kind of device and browser. We do not use advertising trackers and we do not sell or share visitor data.</p>
+<h2>What we record</h2><p>We count page views to learn which pages are useful: the page, the time, the referring site and the kind of device and browser. We do not use advertising trackers and we do not sell or share visitor data. One exception protects the directory from being copied: when a visit looks like an automated scraper pretending to be a person, we note the network range it came from (never the full address) so we can block it.</p>
 <h2>Email</h2><p>If you email us, we use your address only to reply.</p>
 <h2>Rescue contact details</h2><p>Phone numbers and email addresses shown on rescue pages are the ones each rescue publishes on its own website for the public. We do not list personal names, home addresses or personal phone numbers. A rescue can ask us to change or remove its details at any time: see <a href="/contact/">contact</a>.</p>
 <h2>Links</h2><p>Links to rescue and state websites take you to sites we do not control.</p></div>"""
