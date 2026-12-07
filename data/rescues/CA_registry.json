@@ -15455,8 +15455,7 @@
   "name": "PIBBLES N KIBBLES ANIMAL RESCUE",
   "city": "Reseda",
   "ein": "822648358",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done"
  },
  {
   "name": "SCAN LOST ANIMALS",
@@ -15516,8 +15515,7 @@
   "name": "FELINE ADVOCATS TEAM SACRAMENTO",
   "city": "Rncho Cordova",
   "ein": "414738037",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done"
  },
  {
   "name": "HERCULES ANIMAL RESCUE INC",
@@ -15625,7 +15623,7 @@
   "name": "EVERY PET S DREAM",
   "city": "Santa Clara",
   "ein": "820646999",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "SCRITCH KITTENS",
@@ -15764,7 +15762,7 @@
   "name": "BALOOJAS FOUNDATION INC",
   "city": "Upland",
   "ein": "814553913",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HELPING OUT PETS EVERYDAY",
@@ -16108,7 +16106,7 @@
   "name": "WINE COUNTRY ANIMAL LOVERS INC",
   "city": "Calistoga",
   "ein": "271454400",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ANIMAL RESOURCES INC",
@@ -16330,7 +16328,7 @@
   "name": "KITTY HAVEN RESCUE",
   "city": "El Dorado Hls",
   "ein": "394080823",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BABY KITTEN RESCUE",
@@ -16985,8 +16983,7 @@
   "name": "KARMA CAT RESCUE",
   "city": "Mountain View",
   "ein": "473356799",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done"
  },
  {
   "name": "KAVIK",
@@ -17063,7 +17060,7 @@
   "name": "PET CARE FOUNDATION",
   "city": "Northridge",
   "ein": "562322380",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "DESERT DOG PROJECT INC",
@@ -17164,13 +17161,13 @@
   "name": "FARMSTRONG RESCUE",
   "city": "Redlands",
   "ein": "333531126",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "FETCH MEDIA MATTERS",
   "city": "Redlands",
   "ein": "844239468",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "FURRY FRIEND FUND",
@@ -17200,7 +17197,7 @@
   "name": "ALMOST EDEN RESCUE",
   "city": "Ridgecrest",
   "ein": "471064476",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "MISSION DOG RESCUE",
@@ -17308,7 +17305,7 @@
   "name": "ROSSLOR RESCUE",
   "city": "Sn Jun Batsta",
   "ein": "923454552",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "THULANI SENIOR GERMAN SHEPHERD RESCUE INC",
@@ -17339,7 +17336,7 @@
   "name": "PAWS ARE THE CAUSE FOUNDATION",
   "city": "Springville",
   "ein": "332707009",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ROCKET CAT RESCUE",
@@ -17435,7 +17432,7 @@
   "name": "BARK N BITCHES RESCUE",
   "city": "Valley Glen",
   "ein": "993525838",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BUCKINGHAM CATS",
@@ -17495,7 +17492,7 @@
   "name": "FUREVER COMPANIONS CAT RESCUE INC",
   "city": "Walnut",
   "ein": "831103687",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "POWER OF PURR INC",
@@ -17513,7 +17510,11 @@
   "name": "ROTTS OF FRIENDS",
   "city": "Woodland",
   "ein": "260723143",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "saw": [
+   "own-site is a warning campaign, not the group"
+  ]
  },
  {
   "name": "THERAPEUTIC RIDING AND OFF-TRACK REHABILITATION",
@@ -17537,7 +17538,11 @@
   "name": "WAGGIN TRAILS RESCUE FOUNDATION",
   "city": "Yountville",
   "ein": "460896202",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "saw": [
+   "waggintrailsrescue.com (no adoption steps)"
+  ]
  },
  {
   "name": "SHOWCASE ANIMAL RESCUE FOUNDATION",
@@ -17561,13 +17566,13 @@
   "name": "MY SPECKLED CALF RESCUE",
   "city": "Agoura",
   "ein": "823228662",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "SADDLE UP RANCH",
   "city": "Aguanga",
   "ein": "873238132",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "SWEET PEAS RESCUE RANCH",
@@ -17585,7 +17590,11 @@
   "name": "LA RUSSA RESCUE CHAMPIONS INC",
   "city": "Alamo",
   "ein": "392508356",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "saw": [
+   "larussarescuechampions.org (fundraising event page)"
+  ]
  },
  {
   "name": "GLOBAL PAWS RESCUE CORPORATION",
@@ -17597,7 +17606,7 @@
   "name": "MILO FOUNDATION",
   "city": "Albany",
   "ein": "680337858",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "LOVE & LIGHT FOUNDATION INC",
@@ -17639,7 +17648,7 @@
   "name": "3CS RESCUE",
   "city": "American Cyn",
   "ein": "423376736",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "AMERICAN CANYON COMMUNITY CATS CORPORATION",
@@ -17706,7 +17715,11 @@
   "name": "TENDER LOVING CRITTERS ANIMAL RESCUE",
   "city": "Banning",
   "ein": "330510385",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "saw": [
+   "page looks like a directory-style listing, unverified"
+  ]
  },
  {
   "name": "DAWG FOUNDERS FUND INC",
@@ -17790,7 +17803,7 @@
   "name": "GALLOPING HEARTS RESCUE",
   "city": "Bonsall",
   "ein": "423498141",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "BARK PARTY CHARITIES",
@@ -17862,7 +17875,7 @@
   "name": "NORCAL COCKER RESCUE",
   "city": "Cameron Park",
   "ein": "461718543",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ANGELS OF RAWLEY FOUNDATION",
@@ -17880,7 +17893,7 @@
   "name": "FOREVERHOME PET RESCUE INC",
   "city": "Castaic",
   "ein": "204861446",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "WRARE FOUNDATION",
@@ -17940,7 +17953,7 @@
   "name": "LOVEBUGS RESCUE",
   "city": "Corona Dl Mar",
   "ein": "271698561",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "USED PETS INC",
@@ -18018,7 +18031,7 @@
   "name": "PET RESCUE SOLUTIONS",
   "city": "El Monte",
   "ein": "462411550",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HIDDEN PAWS",
@@ -18090,7 +18103,7 @@
   "name": "DREAM TEAM ANGELS RESCUE",
   "city": "Grand Terrace",
   "ein": "825314698",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "AUSTRALIAN SHEPHERD HEALTH AND GEMETICS INSTITUTE INC",
@@ -18204,7 +18217,7 @@
   "name": "GRANDMA BETTY S ANIMAL RESCUE",
   "city": "Julian",
   "ein": "873991264",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "WOLF EDUCATION PROJECT",
@@ -18222,7 +18235,7 @@
   "name": "SPCA OF LAKE COUNTY",
   "city": "Kelseyville",
   "ein": "942856600",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "HAPPY STRAYS RESCUE",
@@ -18330,7 +18343,8 @@
   "name": "CALIFORNIA HUMANE SOCIETY",
   "city": "Lemon Grove",
   "ein": "422281439",
-  "status": "todo"
+  "status": "todo",
+  "guess_rejected": true
  },
  {
   "name": "ROSIES BROKEN TO BRAVE HEROES",
@@ -18486,7 +18500,7 @@
   "name": "THE RESCUE TRAIN",
   "city": "North Hollywood",
   "ein": "201897642",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "LEO S ANIMAL RESCUE",
