@@ -822,5 +822,19 @@
   "todo_left": 0,
   "note": "lane 6: re-verified by EIN that no pre-read parts remain with todo groups in any lane-6 state. Remaining todo groups (AZ 130, WA 23, NV 222, NE 106, AK 49) have no pre-read site and belong to other lanes' search_lanes (lane 6 searches only OH/MD/HI), so none worked, to avoid collisions.",
   "_run": "lane6-s56"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OH",
+  "step": "3b",
+  "groups_checked": 17,
+  "records_saved": 17,
+  "with_page": 0,
+  "name_only": 17,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 133,
+  "note": "lane 6: no pre-read parts left in OH/OR/VT (search_lanes); ran 3 searches per group for 17 OH groups, none showed an own website (directories only), all saved name-only. Stopped early after about 50 searches.",
+  "_run": "lane6-s57"
  }
 ]
