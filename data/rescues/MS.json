@@ -548,20 +548,35 @@
  {
   "ein": "421952310",
   "state": "MS",
-  "org": "RIFF RAFF SANCTUARY",
-  "city": "Jackson",
+  "org": "Riff Raff Sanctuary",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://riffraffsanctuary.com",
+  "adopt_url": "https://riffraffsanctuary.com/adoptable-animals",
+  "donate_url": "https://riffraffsanctuary.com/donations",
+  "animals": "Dogs, other",
+  "focus": "senior and special-needs animals with lifetime placement",
+  "founded": 2020,
+  "about": "Riff Raff Sanctuary is a nonprofit animal sanctuary for unwanted and hard-to-place animals that began as a South Carolina rescue in 2020 and moved to Mississippi in 2025. It now works as a limited sanctuary: dogs and horses can be adopted, and those who cannot be responsibly placed stay as permanent residents. Intake is limited to surrenders or animal control seizures so every animal keeps its place."
  },
  {
   "ein": "472396939",
   "state": "MS",
-  "org": "BIG RIVER ANIMAL SOCIETY INC",
+  "org": "Big River Animal Society",
   "city": "Olive Branch",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://www.bigriveranimalsociety.com/",
+  "apply_url": "https://www.bigriveranimalsociety.com/adoption-application/",
+  "donate_url": "https://www.bigriveranimalsociety.com/donate/",
+  "animals": "Dogs",
+  "focus": "Akita rescue (Southern Akita Rescue Alliance) and a planned sanctuary",
+  "nonprofit": "501(c)(3)",
+  "email_main": "bigriveranimalsociety@gmail.com",
+  "phone": "901-491-7474",
+  "about": "Big River Animal Society in Olive Branch, Mississippi runs Southern Akita Rescue Alliance and is working toward a permanent sanctuary modelled on Best Friends Animal Society, seeking at least 100 acres in northwest Mississippi or southwest Tennessee. It aims to give temporary refuge and rehabilitation to animals and a lasting home to those seen as unadoptable because of age or disability. Adopters apply through a multi-step online application."
  },
  {
   "ein": "274875144",
@@ -593,11 +608,24 @@
  {
   "ein": "272215302",
   "state": "MS",
-  "org": "SOUTHERN JEWEL DOG RESCUE",
+  "org": "Southern Jewel Dog Rescue",
   "city": "Olive Branch",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://www.southernjeweldogrescue.com/",
+  "adopt_url": "https://www.southernjeweldogrescue.com/adoptable-pets",
+  "donate_url": "https://www.southernjeweldogrescue.com/donate",
+  "animals": "Dogs",
+  "focus": "dogs pulled from shelters in the Memphis area and North Mississippi",
+  "nonprofit": "501(c)(3)",
+  "email_main": "sjdrapplication@gmail.com",
+  "foster_based": true,
+  "about": "Southern Jewel Dog Rescue is a dog rescue serving the Greater Memphis, Tennessee and northwest Mississippi area, with a northern chapter in Connecticut. It was started by the founders of the Animal Planet series Last Chance Highway and relies on volunteers and foster families. Dogs come from shelters, pounds, the street and owner surrenders, are spayed or neutered, and are placed locally and in the northeastern states.",
+  "sources": "shelters, pounds, strays and owner surrenders",
+  "transport": "Dogs are placed locally and in the northeastern states.",
+  "surrender": "Takes dogs from individuals who wish to surrender them",
+  "serves": "Mississippi, Tennessee and the northeastern states"
  },
  {
   "ein": "454809806",
@@ -724,11 +752,44 @@
  {
   "ein": "461447153",
   "state": "MS",
-  "org": "TIRED DOG RESCUE",
+  "org": "Tired Dog Rescue",
   "city": "Gulfport",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://tireddogrescue.org",
+  "adopt_url": "https://tireddogrescue.org/adopt-a-dog/",
+  "foster_url": "https://tireddogrescue.org/become-a-foster/",
+  "volunteer_url": "https://tireddogrescue.org/become-a-volunteer/",
+  "animals": "Dogs",
+  "focus": "dogs 20 pounds or less along the Gulf Coast",
+  "nonprofit": "501(c)(3)",
+  "mailing": "PO Box 10751, Gulfport, MS 39505",
+  "zip": "39505",
+  "fees": "$0 to $450, covering vaccinations, heartworm and fecal tests, spay/neuter and microchip",
+  "home_visit": true,
+  "serves": "Mississippi and Louisiana Gulf Coast",
+  "founded": 2008,
+  "about": "Tired Dog Rescue is a Gulfport, Mississippi rescue that has worked along the Mississippi and Louisiana Gulf Coast since 2008, taking in abused, abandoned and neglected dogs and dogs whose owners can no longer keep them, with a focus on dogs of 20 pounds or less. Each dog gets full veterinary care before placement, and it offers foster and volunteer programs and a yearly story-reading adoption event.",
+  "process": [
+   "Browse the available dogs",
+   "Fill out the adoption application",
+   "Volunteer schedules a friendly home visit after review",
+   "Finalize the adoption contract and take your dog home"
+  ],
+  "requirements": [
+   "current and past pets vaccinated",
+   "current dogs on heartworm prevention",
+   "all pets spayed or neutered unless medical reason",
+   "vet records verified"
+  ],
+  "included": [
+   "vaccinations",
+   "heartworm test",
+   "fecal test",
+   "spay/neuter",
+   "microchip"
+  ]
  },
  {
   "ein": "273075716",
@@ -742,11 +803,53 @@
  {
   "ein": "640886760",
   "state": "MS",
-  "org": "MARSHALL COUNTY HUMANE SOCIETY",
+  "org": "Marshall County Humane Society",
   "city": "Holly Springs",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://www.marshallcountyhumanesociety.org/",
+  "adopt_url": "https://www.marshallcountyhumanesociety.org/info/adoption",
+  "apply_url": "https://www.marshallcountyhumanesociety.org/forms",
+  "donate_url": "https://www.marshallcountyhumanesociety.org/info/donate",
+  "animals": "Dogs, Cats",
+  "nonprofit": "non-profit volunteer group",
+  "email_main": "dogsncats11@gmail.com",
+  "phone": "662-564-2900",
+  "mailing": "PO Box 625, Holly Springs, MS 38635",
+  "zip": "38635",
+  "fees": "Dogs $175, cats $105 (exceptions for special situations)",
+  "adopt_area_rule": "Adopts only within 125 miles of Holly Springs",
+  "home_visit": true,
+  "about": "Marshall County Humane Society is a volunteer nonprofit in Holly Springs, Mississippi that places dogs and cats and works to teach responsible pet ownership and cut the number of homeless pets. Animals are spayed or neutered, have puppy shots, are tested for heartworm (and treated if positive) and are on flea, tick and heartworm preventatives. It adopts only within 125 miles of Holly Springs.",
+  "process": [
+   "Fill out the adoption application online",
+   "Give two references that are not family, one a veterinarian if you have pets",
+   "Home visit so the family can meet the animal and the fence can be checked",
+   "Pay the adoption fee and complete the adoption"
+  ],
+  "requirements": [
+   "two non-family references",
+   "vet reference if you have pets",
+   "home visit",
+   "secure fence check"
+  ],
+  "included": [
+   "spay/neuter",
+   "puppy shots",
+   "heartworm test",
+   "flea/tick and heartworm preventatives"
+  ],
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$175"
+   },
+   {
+    "who": "Cats",
+    "fee": "$105"
+   }
+  ]
  },
  {
   "ein": "842412540",
@@ -778,11 +881,31 @@
  {
   "ein": "842268874",
   "state": "MS",
-  "org": "ERIN REGAN ANIMAL SANCTUARY",
+  "org": "Erin Regan Animal Sanctuary and Rescue",
   "city": "Picayune",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://www.erinregananimalsanctuary.com/",
+  "adopt_url": "https://www.erinregananimalsanctuary.com/adopt.html",
+  "foster_url": "https://www.erinregananimalsanctuary.com/foster.html",
+  "donate_url": "https://www.erinregananimalsanctuary.com/donate.html",
+  "animals": "Dogs, Cats, farm animals",
+  "focus": "old, injured and neglected animals; farm animal sanctuary",
+  "nonprofit": "501(c)(3)",
+  "founded": 2019,
+  "foster_terms": "Provides food, supplies and pays medical costs for dogs in foster; fosters give space, training and love, usually 2 to 4 weeks",
+  "adopt_area_rule": "Long-distance adoptions; no first-time pet owners or adopters without a documented vet history",
+  "about": "Erin Regan Animal Sanctuary and Rescue is a volunteer nonprofit on a 40-acre property in Picayune, Mississippi, started in 2019. It rescues farm and companion animals, including old, injured and neglected ones, and keeps a sanctuary for farm animals and some feral dogs and cats. Adoptable dogs and cats go to screened homes, often long distance, and applications without a vet reference are rejected.",
+  "process": [
+   "Complete the dog and cat application online",
+   "Provide a documented veterinary reference",
+   "Application screened before approval"
+  ],
+  "requirements": [
+   "documented veterinary history",
+   "not first-time pet owners"
+  ]
  },
  {
   "ein": "832157886",
