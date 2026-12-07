@@ -6865,8 +6865,9 @@
   "name": "HUMANE SOCIETY OF LIVE OAK",
   "city": "Live Oak",
   "ein": "464519228",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "volunteer support group for city animal control; site read, does not adopt out"
  },
  {
   "name": "LEISURE CAT ANIMAL RESCUE",
@@ -6908,8 +6909,13 @@
   "name": "LEVELLAND ANIMAL FRIENDS",
   "city": "Levelland",
   "ein": "464736269",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "levellandtexas.org"
+  ]
  },
  {
   "name": "365 PET CONNECTION",
@@ -6959,8 +6965,13 @@
   "name": "FREEDOM DOG SANCTUARY",
   "city": "Emory",
   "ein": "465254467",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "DOMINION ANIMAL ADVOCATES GROUP",
