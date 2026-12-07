@@ -3784,7 +3784,12 @@
   "name": "Rocket Rescue",
   "city": "Bow",
   "ein": "832196191",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Snip Happens Services Fund",
@@ -3796,31 +3801,57 @@
   "name": "Community Animal Resource & Education Society",
   "city": "Burien",
   "ein": "451680913",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "westsideseattle.com",
+   "wagives.org"
+  ]
  },
  {
   "name": "S P O T",
   "city": "Burlington",
   "ein": "912008766",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "Camano Animal Shelter Association",
   "city": "Camano Island",
   "ein": "911913293",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "camanoisland.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Special Bunny",
   "city": "Carnation",
   "ein": "274072237",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "rabbit rescue only (Petfinder lists rabbits); no dogs or cats"
  },
  {
   "name": "Okandogs",
   "city": "Cashmere",
   "ein": "843829266",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "leavenworth.org"
+  ]
  },
  {
   "name": "Pacific Northwest Husky Rescue",
