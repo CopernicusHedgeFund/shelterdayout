@@ -16928,8 +16928,15 @@
   "city": "Manhattan Beach",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "url": "https://www.treasuredpup.org",
+  "animals": "Dogs",
+  "foster_based": true,
+  "founded": 2025,
+  "foster_url": "https://www.treasuredpup.org/foster-application",
+  "volunteer_url": "https://www.treasuredpup.org/volunteer-application",
+  "events_url": "https://www.treasuredpup.org/upcoming-events"
  },
  {
   "ein": "263185739",
@@ -17237,17 +17244,32 @@
   "city": "Lakeport",
   "ein": "922349151",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
-  "org": "All Kitties Go To Heaven",
-  "city": "Lakeport",
-  "ein": "393041258",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "url": "https://littlebigpaws.org",
+  "adopt_url": "https://littlebigpaws.org/adopt",
+  "foster_url": "https://littlebigpaws.org/foster",
+  "donate_url": "https://littlebigpaws.org/donate",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "founded": 2023,
+  "nonprofit": "501(c)(3)",
+  "focus": "Dogs from overcrowded shelters and euthanasia lists; spay/neuter for stray cats",
+  "serves": "Lake County and Northern California",
+  "about": "Little Big Paws Pet Rescue is a woman-founded, volunteer-run, foster-based dog and cat rescue in Lakeport, started in February 2023. It pulls dogs from overcrowded shelters and euthanasia lists and places every cat and kitten in a foster home to decompress before adoption. It also runs spay and neuter programs for stray cats in Lake County and Northern California. Adoptable pets are spayed or neutered and vaccinated, and applications are matched to each pet rather than first come, first served.",
+  "process": [
+   "Browse the adoptable dogs and cats",
+   "Apply for a cat or a pup online",
+   "The rescue works with each adopter to find the right match; applications are not first-come-first-served",
+   "Adopt a spayed or neutered, vaccinated pet"
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccines"
+  ],
+  "services": [
+   "spay/neuter for stray cats"
+  ]
  },
  {
   "state": "CA",
@@ -20597,7 +20619,29 @@
   "ein": "465769290",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://www.bittenbyakitten.org/",
+  "animals": "Cats",
+  "focus": "Orphan kittens, bottle babies and disabled kittens",
+  "serves": "San Francisco East Bay and South Bay",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "about": "Bitten By A Kitten Rescue is a private cat rescue in the San Francisco East Bay that pulls orphan kittens, emergency cats and disabled kittens from local shelters and takes litters from private parties. It often bottle-feeds orphan litters, raises kittens underfoot in homes so they are socialized and litter-box trained, and has them spayed or neutered before adoption. It is headquartered in Crockett and serves the East and South Bay. Anyone wanting to adopt a rescue kitten in the Bay Area applies by email.",
+  "process": [
+   "See the current kittens on the rescue's Facebook page, which it updates daily",
+   "Fill out the simple adoption application and email it back",
+   "The rescue reviews the application to match the kitten to a good home",
+   "Pay the adoption donation and take your kitten home spayed or neutered"
+  ],
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccinations",
+   "de-worming",
+   "de-fleaing",
+   "healthy-kitten vet check"
+  ],
+  "meet": "Adoption events are held on the 2nd and 4th Saturday of the month; the 4th Saturday is at Pinole Petfoodexpress, 12:00-2:00 pm.",
+  "events_url": "https://www.bittenbyakitten.org/about/"
  },
  {
   "state": "CA",
@@ -20777,7 +20821,12 @@
   "ein": "423025100",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://hprrescue.org",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "founded": 2006,
+  "donate_url": "https://hprrescue.org/donate"
  },
  {
   "state": "CA",
@@ -20894,7 +20943,50 @@
   "ein": "954473261",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://www.brittanyfoundationonline.org/",
+  "adopt_url": "https://www.brittanyfoundationonline.org/adopt.html",
+  "apply_url": "https://www.brittanyfoundationonline.org/adoption-application.html",
+  "volunteer_url": "https://www.brittanyfoundationonline.org/volunteer.html",
+  "animals": "Dogs",
+  "focus": "Dog rescue and sanctuary, special-needs dogs",
+  "serves": "Santa Clarita Valley and Southern California, adopters must visit in person",
+  "founded": 1994,
+  "nonprofit": "501(c)(3)",
+  "foster_based": false,
+  "about": "The Brittany Foundation is a dog rescue and sanctuary in Agua Dulce, in the Santa Clarita Valley, running since 1994. It can house up to 50 dogs at a time in kennel rooms with beds, couches and cooling, with daily enrichment, training and walks, and a dog that is not adopted can stay as long as it needs. Adopters visit the ranch and accept an in-person home check. Anyone looking for a dog rescue near Santa Clarita can apply online.",
+  "process": [
+   "Fill out the adoption application; applications are considered in the order received but the best home is chosen",
+   "Meet the dog at the rescue; everyone in the home must attend",
+   "Email a short video or photos of your home and fenced yard",
+   "Pass the required home check",
+   "Sign the adoption contract and pay the adoption fee"
+  ],
+  "fees": "$300 to $500 adoption fee",
+  "requirements": [
+   "adopter 25 or older",
+   "ID and owner or primary renter and decision maker",
+   "all yards fenced and secure",
+   "home check required",
+   "everyone in the home meets the dog",
+   "visit to the rescue required"
+  ],
+  "home_visit": true,
+  "meet": "By appointment at the rescue in Agua Dulce after an application is approved; visits to the rescue are required.",
+  "included": [
+   "spay/neuter",
+   "microchip"
+  ],
+  "hours": "Volunteer hours daily 9:00 AM to 12:00 PM",
+  "volunteer_roles": [
+   "dog walking",
+   "play with dogs",
+   "sit with seniors",
+   "community service hours",
+   "group events",
+   "adoption events"
+  ],
+  "special": "Special-needs dogs sponsorship; dogs may live at the sanctuary for life"
  },
  {
   "state": "CA",
@@ -20984,7 +21076,36 @@
   "ein": "364726511",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://homelesstoforever.org",
+  "adopt_url": "https://homelesstoforever.org/adoption-information/",
+  "apply_url": "https://homelesstoforever.org/adoption-information/",
+  "donate_url": "https://homelesstoforever.org",
+  "animals": "Dogs, Cats, other small animals",
+  "focus": "Animals from Riverside County and Devore shelters, community surrenders",
+  "serves": "Los Angeles, Orange, San Bernardino and San Diego Counties",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "about": "Homeless To Forever Foundation is an Arcadia-based animal rescue that takes dogs, cats and small animals mainly from the Riverside County shelter system and the Devore shelter in San Bernardino County, and also accepts community surrenders so pets avoid the shelter. It says it commits to each animal for life. Adoptions go through an application, phone interview, meet and greet, home and yard visit and a contract. It has placed animals across Los Angeles, Orange, San Bernardino and San Diego counties.",
+  "process": [
+   "Fill out the dog, cat or critter application online or by Word doc",
+   "Email the application or mail it to the rescue's PO Box",
+   "Phone interview",
+   "Meet and greet",
+   "Home and yard visit, then sign the contract and pay the adoption fee"
+  ],
+  "requirements": [
+   "applicant 21 or older",
+   "landlord consent for renters",
+   "home visit",
+   "may decline any application"
+  ],
+  "home_visit": true,
+  "sources": "Riverside County shelters, Devore shelter in San Bernardino County, community surrenders",
+  "surrender": "Accepts community surrenders directly",
+  "mailing": "P.O. Box 662533, Arcadia, CA 91066",
+  "zip": "91066",
+  "email_main": "homelesstoforever@gmail.com"
  },
  {
   "state": "CA",
@@ -21104,7 +21225,12 @@
   "ein": "333414063",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://heartdogharbor.org",
+  "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "email_main": "info@heartdogharbor.org"
  },
  {
   "state": "CA",
@@ -21149,7 +21275,38 @@
   "ein": "813709872",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://hugheartsfoundation.org",
+  "adopt_url": "https://hugheartsfoundation.org/adopt-a-pet/",
+  "apply_url": "https://hugheartsfoundation.org/pre-adoption-form/",
+  "foster_url": "https://hugheartsfoundation.org/foster/",
+  "donate_url": "https://hugheartsfoundation.org",
+  "animals": "Dogs",
+  "focus": "Large-breed dogs and bully breeds pulled from California shelters",
+  "serves": "California",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "about": "H.U.G. Hearts Foundation is a small dog rescue in Hermosa Beach that focuses on large-breed dogs and bully breeds pulled from overcrowded California shelters, sometimes with only hours left. Its founder has more than 20 years of hands-on experience handling shelter dogs. The group runs on quality over quantity, relies on foster homes, and posts current dogs on its Facebook page. Adopters email an application and agree to a trial period with regular updates.",
+  "process": [
+   "See the current dogs on the rescue's Facebook page",
+   "Email the adoption application or complete the pre-adoption information form",
+   "Agree to the adoption terms, including licensing, microchip registration and a trial period with updates",
+   "Contact the rescue, not a shelter, if the placement does not work out"
+  ],
+  "requirements": [
+   "license the dog and register the microchip",
+   "send updated photos during the trial period",
+   "keep vaccinations current",
+   "no off-leash dog parks",
+   "return the dog to the rescue if it does not work out"
+  ],
+  "return_policy": "Adopters must contact HUG Hearts rather than a shelter or another rescue if it does not work out",
+  "trial_adoption": "Trial period with photo updates",
+  "email_main": "HugHeartsFoundation@gmail.com",
+  "breeds": [
+   "large breeds",
+   "bully breeds"
+  ]
  },
  {
   "state": "CA",
@@ -21203,7 +21360,13 @@
   "ein": "994730991",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://www.stfrancissafehaven.com/",
+  "adopt_url": "https://www.stfrancissafehaven.com/cats-and-kittens-available-for-adoption",
+  "events_url": "https://www.stfrancissafehaven.com/events-2-1",
+  "animals": "Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)"
  },
  {
   "state": "CA",
@@ -21573,7 +21736,30 @@
   "ein": "880817296",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://bellaandsunshinerescue.org",
+  "adopt_url": "https://bellaandsunshinerescue.org/adoptionfaqs/",
+  "apply_url": "https://bellaandsunshinerescue.org/adoption-application/",
+  "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "focus": "Dobermans and other shelter dogs",
+  "about": "Bella and Sunshine Rescue is a foster-based dog rescue in Ontario that helps homeless and shelter dogs, with guides for new Doberman owners on its site. Dogs decompress in loving foster homes with structure and are dog-tested and stranger-tested, so the rescue can advise adopters on temperament. It says it will always take a dog back for any reason. Adopters submit an application and agree to a home check, an indoor dog and a secure fenced yard.",
+  "process": [
+   "Read the adoption FAQs",
+   "Submit the adoption application",
+   "Complete a home check (virtual allowed)",
+   "Adopt and keep the dog indoors, with a secure fenced yard"
+  ],
+  "requirements": [
+   "primary caregiver 21 or older",
+   "home check",
+   "dog kept indoors",
+   "yard fenced and secured",
+   "pool fenced or barriered"
+  ],
+  "home_visit": true,
+  "return_policy": "Will always take the dog back for any reason"
  },
  {
   "state": "CA",
