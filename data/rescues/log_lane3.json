@@ -1246,13 +1246,13 @@
   "date": "2026-12-07",
   "state": "CA",
   "step": "3b search (lane 3, shared with lane 1)",
-  "groups_checked": 30,
-  "records_saved": 30,
+  "groups_checked": 33,
+  "records_saved": 33,
   "with_page": null,
-  "name_only": 29,
+  "name_only": 32,
   "existing": 0,
   "skipped": 0,
-  "todo_left": 970,
-  "note": "q=3 each; 24 name-only (directories only in results); Jindo Love Rescue found own site jindoloverescue.org via IDA partner page, home page read, saved with url and reread:true (inner pages not yet read); stopped to stay within shared-state window before lane 1"
+  "todo_left": 967,
+  "note": "q=3 each; 24 name-only (directories only in results); Jindo Love Rescue found own site jindoloverescue.org via IDA partner page, home page read, saved with url and reread:true (inner pages not yet read); stopped to stay within shared-state window before lane 1; stopped after 33 groups to stay inside the 25-minute shared-state window with lane 1"
  }
 ]
