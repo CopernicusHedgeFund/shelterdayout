@@ -20,7 +20,8 @@
   "name": "CAT ALLIES PROJECT",
   "city": "Jersey City",
   "ein": "934376152",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CLAWS PAWS RESCUE INC",
@@ -253,11 +254,13 @@
   "name": "CARNS FUREVER FARM CAT SANCTUARY",
   "city": "Mount Laurel",
   "ein": "415278201",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "none relevant"
-  ]
+  ],
+  "note": "cat sanctuary for unadoptable cats",
+  "from_guess": true
  },
  {
   "name": "EMPATH PROJECT",
@@ -370,7 +373,8 @@
   "name": "HOMELESS TAILS INC",
   "city": "Wayne",
   "ein": "223776707",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HOUNDS IN POUNDS INC",
@@ -494,7 +498,8 @@
    "jotform.com",
    "bbb.org",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CALLING ALL CATS RESCUES INC",
@@ -633,7 +638,8 @@
    "petfinder.com",
    "adoptapet.com",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FRIENDS OF THE MONTCLAIR TOWNSHIP ANIMAL SHELTER INC",
@@ -657,13 +663,15 @@
   "name": "PARTNERS IN ANIMAL WELFARE INC",
   "city": "Montclair",
   "ein": "882991345",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "jerseybee.org",
    "idealist.org",
    "patch.com"
-  ]
+  ],
+  "note": "grant-making coalition, no adoptions",
+  "from_guess": true
  },
  {
   "name": "POUND ANIMAL WELFARE SOCIETY OF MONTCLAIR INC",
@@ -711,7 +719,8 @@
    "petfinder.com",
    "gofundme.com",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CATMAMMA RESCUE",
@@ -734,12 +743,14 @@
   "name": "IRONBOUND CATS INC",
   "city": "Newark",
   "ein": "334257045",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "note": "spay/neuter and TNR services",
+  "from_guess": true
  },
  {
   "name": "ROOT - RESCUED OUT OF TRAUMA",
@@ -833,12 +844,14 @@
   "name": "CJS COMMUNITY CAT PROJECT",
   "city": "Bayonne",
   "ein": "424983573",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
    "petfinder.com"
-  ]
+  ],
+  "note": "TNR project only",
+  "from_guess": true
  },
  {
   "name": "COMPANION ANIMAL RESCUE & EDUCATION INC",
@@ -880,7 +893,8 @@
    "adoptapet.com",
    "gofundme.com",
    "gudsy.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ANIMAL SANCTUARY SOCIETY INC",

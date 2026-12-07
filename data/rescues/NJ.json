@@ -3195,15 +3195,6 @@
  },
  {
   "state": "NJ",
-  "org": "Homeless Tails Inc",
-  "city": "Wayne",
-  "ein": "223776707",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NJ",
   "org": "Hounds in Pounds Inc",
   "city": "Wayne",
   "ein": "473593757",
@@ -3216,15 +3207,6 @@
   "org": "A Purrfect Jc",
   "city": "Jersey City",
   "ein": "923760619",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NJ",
-  "org": "Cat Allies Project",
-  "city": "Jersey City",
-  "ein": "934376152",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -3518,15 +3500,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "394042994",
-  "org": "Whitsend Animal Rescue Inc",
-  "city": "Blairstown",
-  "state": "NJ",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "900756121",
   "org": "Calling All Cats Rescues Inc",
   "city": "Jackson",
@@ -3599,15 +3572,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "933716587",
-  "org": "Cameron Animal Rescue Inc",
-  "city": "Montclair",
-  "state": "NJ",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "463464629",
   "org": "Kitty Krusade Inc",
   "city": "Montclair",
@@ -3638,15 +3602,6 @@
   "ein": "223731195",
   "org": "Sammyvale Animal Sanctuary Corporation",
   "city": "Montclair",
-  "state": "NJ",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "880885091",
-  "org": "Brick City Kitties Rescue",
-  "city": "Newark",
   "state": "NJ",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -3736,15 +3691,6 @@
  {
   "ein": "521886443",
   "org": "Hudson County Animal League Inc",
-  "city": "Bayonne",
-  "state": "NJ",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "453828769",
-  "org": "Rescue the Cats",
   "city": "Bayonne",
   "state": "NJ",
   "source": "irs",
@@ -5976,5 +5922,106 @@
   ],
   "home_visit": true,
   "serves": "New Jersey and nearby areas"
+ },
+ {
+  "state": "NJ",
+  "org": "CAT ALLIES PROJECT",
+  "city": "Jersey City",
+  "ein": "934376152",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "url": "https://www.catalliesproject.com/",
+  "adopt_url": "https://www.catalliesproject.com/adoption101",
+  "foster_url": "https://www.catalliesproject.com/foster101",
+  "donate_url": "https://www.catalliesproject.com/donate",
+  "animals": "Cats",
+  "nonprofit": "501(c)(3)",
+  "serves": "NY/NJ area",
+  "email_main": "catalliesproject@gmail.com",
+  "focus": "Stray cats: rescue, recovery and placement, with help for rescuers and trappers"
+ },
+ {
+  "state": "NJ",
+  "org": "HOMELESS TAILS INC",
+  "city": "Wayne",
+  "ein": "223776707",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "url": "https://www.homelesstails.com/",
+  "donate_url": "https://www.homelesstails.com/donate",
+  "animals": "Cats",
+  "nonprofit": "501(c)(3)",
+  "focus": "No-kill cat rescue with low-cost spay/neuter and TNR",
+  "mailing": "PO Box 1422, Wayne, NJ 07474",
+  "zip": "07474",
+  "email_main": "homelesstailsrescue@gmail.com",
+  "services": [
+   "low-cost spay/neuter",
+   "trap-neuter-return",
+   "temporary shelter"
+  ]
+ },
+ {
+  "state": "NJ",
+  "org": "WHITSEND ANIMAL RESCUE INC",
+  "city": "Blairstown",
+  "ein": "394042994",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "url": "https://whitsendanimalrescue.org",
+  "adopt_url": "https://whitsendanimalrescue.org/adoptables/",
+  "nonprofit": "501(c)(3)",
+  "animals": "Cats",
+  "phone": "973-462-9524",
+  "email_main": "connect@whitsendanimalrescue.org",
+  "zip": "07825"
+ },
+ {
+  "state": "NJ",
+  "org": "CAMERON ANIMAL RESCUE INC",
+  "city": "Montclair",
+  "ein": "933716587",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "url": "https://cameronanimalrescue.org",
+  "adopt_url": "https://cameronanimalrescue.org/adoption/",
+  "apply_url": "https://cameronanimalrescue.org/adoption-application/",
+  "animals": "Dogs, Cats",
+  "email_main": "adoption@cameronanimalrescue.org",
+  "phone": "(973) 744-2052"
+ },
+ {
+  "state": "NJ",
+  "org": "BRICK CITY KITTIES RESCUE",
+  "city": "Newark",
+  "ein": "880885091",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "url": "https://www.brickcitykittiesrescue.org",
+  "adopt_url": "https://www.petfinder.com/member/us/nj/newark/brick-city-kitties-rescue-nj1004/",
+  "apply_url": "https://form.jotform.com/230954715137054",
+  "animals": "Cats",
+  "nonprofit": "501(c)(3)",
+  "founded": 2022,
+  "email_main": "info@brickcitykittiesrescue.org",
+  "phone": "201-349-6621"
+ },
+ {
+  "state": "NJ",
+  "org": "RESCUE THE CATS",
+  "city": "Bayonne",
+  "ein": "453828769",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "url": "https://rescuethecats.com",
+  "animals": "Cats",
+  "phone": "(201) 376-4474",
+  "focus": "Stray and homeless cats and kittens in Bayonne"
  }
 ]
