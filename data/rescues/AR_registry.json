@@ -1858,7 +1858,8 @@
   "name": "ROSCO P COAL TRAINS COMMUNITY OUTREACH",
   "city": "Mountain View",
   "ein": "471779250",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "STONE COUNTY HUMANE SOCIETY INC",
@@ -2057,19 +2058,27 @@
   "name": "HUMANE SOCIETY FOR ANIMALS INC",
   "city": "Rogers",
   "ein": "710462466",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "NOAHS ARK ANIMAL RESCUE INC",
   "city": "Rogers",
   "ein": "680562887",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "geniusvets.com",
+   "instrumentl.com",
+   "petfinnly.com"
+  ]
  },
  {
   "name": "PIT RIDGE RESCUE",
   "city": "Rogers",
   "ein": "844387316",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "ARKANSAS EQUINE RESCUE AND RETIREMENT SANCTUARY",
@@ -2147,19 +2156,28 @@
   "name": "NWA BULLY HAVEN RESCUE",
   "city": "Springdale",
   "ein": "461685906",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "getbuddy.com",
+   "petfinnly.com"
+  ]
  },
  {
   "name": "RUBY S RESCUE & REFUGE INC",
   "city": "Springdale",
   "ein": "850658339",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "SPAYARKANSAS",
   "city": "Springdale",
   "ein": "061833843",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "spay/neuter only by name"
  },
  {
   "name": "AMYS ANIMAL RESCUE OF STAR CITY INC",
