@@ -40,7 +40,8 @@ TITLE_MAX = 60      # search results cut titles off past about this length
 
 sys.argv_backup = sys.argv
 sys.argv = [sys.argv[0], "check"]          # rescues.load() ignores the ShelterAdoption HOLD in check mode
-import rescues as R                          # noqa: E402
+import rescues as R
+import seo                          # noqa: E402
 from build import STATES, slugify            # noqa: E402
 sys.argv = sys.argv_backup
 REGS = json.loads((DATA / "registries.json").read_text())
@@ -199,6 +200,7 @@ def page(title, desc, body, path, head=""):
     if len(title) > TITLE_MAX:   # a very long rescue name: cut at a word, never mid-word
         title = title[:TITLE_MAX - 1].rsplit(" ", 1)[0].rstrip(" ,:;(&-") + "…"
     desc = clip(desc)
+    body = seo.add_tracer(body, "PRN", path)   # invisible mark naming this page, so a copy can be proved (see tools/find_tracer.py)
     crumb = "" if ("BreadcrumbList" in head or path in ("/", "/404.html")) else crumbs_ld([("Home", "/"), (title.split(" | ")[0].split(":")[0], path)])
     top = sorted(BY, key=lambda s: -sum(1 for r in BY[s] if r["_ok"]))[:8]
     states_nav = "".join(f'<li><a href="/{slugify(STATES[s])}/">{STATES[s]} rescues</a></li>' for s in sorted(top, key=lambda s: STATES[s])) + ('<li><a href="/#states">All states</a></li>' if len(BY) > 8 else "")
@@ -270,7 +272,7 @@ def card(r, show_state=False, miles=None):
     tags += fact_tags(r)
     where = esc(r["city"]) + (", " + STATES[r["state"]] if show_state else "") + (f" &middot; about {miles} mi away" if miles is not None else "")
     focus = f'<p>{esc(r["focus"])}</p>' if r.get("focus") else ""
-    return f'<li class="card"><h3><a href="/rescue/{r["slug"]}/">{esc(r["org"])}</a></h3><p>{where}</p>{focus}<p>{tags}</p></li>'
+    return f'<li class="card"><h3><a href="/rescue/{r["slug"]}/">{esc(r["org"])}{seo.tracer("PRN", "/rescue/" + r["slug"] + "/")}</a></h3><p>{where}</p>{focus}<p>{tags}</p></li>'
 
 
 def fit(*titles):

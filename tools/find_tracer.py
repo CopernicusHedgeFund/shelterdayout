@@ -1,4 +1,4 @@
-"""Find ShelterDayOut / ShelterAdoption tracer marks in copied text.
+"""Find ShelterDayOut / ShelterAdoption / PetRescueNearMe tracer marks in copied text.
 Usage: python3 tools/find_tracer.py file [more files]   (or pipe text on stdin)
 Each mark is 16 invisible characters between two word-joiners (U+2060). It encodes
 an 8-hex id = sha1(site + path)[:8]; this script names the exact page or record."""
@@ -18,7 +18,7 @@ def decode(text):
 def index():
     root = pathlib.Path(__file__).resolve().parent.parent
     idx = {}
-    for d, site in (("dist", "SDO"), ("dist_adopt", "SA")):
+    for d, site in (("dist", "SDO"), ("dist_adopt", "SA"), ("dist_rescue", "PRN")):
         for f in (root / d).rglob("index.html"):
             rel = str(f.parent.relative_to(root / d))
             p = "/" if rel == "." else "/" + rel + "/"

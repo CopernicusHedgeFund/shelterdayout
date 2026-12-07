@@ -12,6 +12,8 @@ Runs once a day as a cloud scheduled task. Goal: find sites that copied our page
 2. Pick 12 distinctive sentences at random from our own content: 6 from dist/listings/*/index.html
    (program descriptions, "offers" text) and 6 from dist_adopt (guides, shelter pages, event write-ups).
    Prefer long, specific sentences that only we would have written.
+   Once petrescuenearme.com is live (dist_rescue; see tools/rescue_launch.md), also pick 4 sentences from its rescue pages
+   and guides, and treat petrescuenearme.com as one of our own sites in step 4. Its pages carry the same marks (site code PRN).
 3. WebSearch each sentence in quotes (standard mode). Also search 3 of our page titles and
    "ShelterDayOut" / "ShelterAdoption" brand names to spot clones using our names.
 4. Ignore: shelterdayout.com, shelteradoption.com, charitygood.org, search engines, the shelter's own
