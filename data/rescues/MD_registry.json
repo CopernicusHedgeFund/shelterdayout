@@ -3487,7 +3487,13 @@
   "name": "WHERE THE WILD THINGS ARE RESCUE",
   "city": "Glen Burnie",
   "ein": "851418383",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "petfinder.com (Augusta GA)",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "TASCAS LOVE COOPERATIVE INC",
@@ -3499,7 +3505,13 @@
   "name": "LITTLE BEANS ORPHAN ARK RESCUE CORP",
   "city": "La Plata",
   "ein": "853200706",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "FOUR-LEGGED FORGOTTEN OLDIES SENIOR ANIMAL FARM INC",
@@ -3533,19 +3545,33 @@
   "name": "LITTLE FLOWER RESCUE INC",
   "city": "Parkville",
   "ein": "861080710",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "BALTIMORE ANIMAL RESCUE AND CARE SHELTER INC",
   "city": "Brooklyn",
   "ein": "861130456",
-  "status": "todo"
+  "status": "existing",
+  "q": 2,
+  "note": "BARCS, already in data/sweep/MD.json as Baltimore Animal Rescue & Care Shelter (BARCS)"
  },
  {
   "name": "FRIENDS OF CHARLIES ANGELS CR INC",
   "city": "Willards",
   "ein": "861923322",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "guidestar.org",
+   "gofundme.com"
+  ]
  },
  {
   "name": "XENIA DOGS",
@@ -3582,13 +3608,25 @@
   "name": "FRIENDS OF KC",
   "city": "Boonsboro",
   "ein": "863558536",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "STEP UP TO SAVE ANIMAL NETWORK INC",
   "city": "Joppa",
   "ein": "863616860",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "SAINTS FOR LIFE",
@@ -3612,25 +3650,49 @@
   "name": "QUEEN CITY ANIMAL RESCUE INC",
   "city": "Cumberland",
   "ein": "871556280",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "getbuddy.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "STEPHANIES SAVING GRACE ANIMAL RESCUE INC",
   "city": "Hanover",
   "ein": "872289737",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "causeiq.com",
+   "501c3lookup.org"
+  ]
  },
  {
   "name": "TULA VIDA FOUNDATION INC",
   "city": "Lutherville",
   "ein": "873010748",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "adoptapet.com",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "PAWS AND CLAWS ANIMAL WELFARE SOCIETY INC",
   "city": "White Plains",
   "ein": "873022106",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "JUST ONE MORE KITTY",
@@ -3689,13 +3751,25 @@
   "name": "BRING EM HOME ANIMAL RESCUE & TRAPPING",
   "city": "Essex",
   "ein": "882276764",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "zeffy.com (donate page only)"
+  ]
  },
  {
   "name": "SERENDIPITYANIMALRESCUEINC",
   "city": "La Plata",
   "ein": "882299365",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "FURRY PAWS FOSTER INN INC",
@@ -3727,13 +3801,25 @@
   "name": "REEDS RESCUE INC",
   "city": "Parkton",
   "ein": "883685307",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "getbuddy.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "MAD CATTER INC",
   "city": "Manchester",
   "ein": "884076498",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "jotform.com (adoption form only)",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "3 ACRES RESCUE",
