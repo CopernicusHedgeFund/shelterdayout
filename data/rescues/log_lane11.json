@@ -258,5 +258,19 @@
   "todo_left": 547,
   "note": "TX: 6 pre-read records, 3 not_rescue; 6 pre-read pages were empty or expired and stay todo. TN: 48 guessed sites written as records (1 rejected as another organization, 8 not_rescue); Kindness Counts (suspended site) stays todo. Search method: 8 groups worked in file order with 22 WebSearch calls (7 name-only after 3 searches each, 1 grant trust marked not_rescue). Stopped for context budget, not search-tool failure. Next: TX from COMPANION onward in file order (first todo is ANIMALS UNITED RESCUE ORGANIZATION, Santa Fe).",
   "searches": 22
+ },
+ {
+  "date": "2026-12-07",
+  "state": "TX",
+  "step": "3b search",
+  "groups_checked": 8,
+  "records_saved": 8,
+  "with_page": 0,
+  "name_only": 8,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 539,
+  "note": "Run 2: 8 TX groups x 3 WebSearch each (24 searches), all name-only; run stopped early on context budget, not search failure.",
+  "searches": 24
  }
 ]
