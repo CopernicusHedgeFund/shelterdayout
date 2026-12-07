@@ -2037,13 +2037,20 @@
   "name": "SOUTHERN NEVADA BOSTON TERRIER RESCUE",
   "city": "N Las Vegas",
   "ein": "871516615",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "SPOTTYTOM ANIMAL RESCUE INC",
   "city": "Henderson",
   "ein": "871761441",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PRANA ANIMAL HAVEN",
@@ -2137,25 +2144,41 @@
   "name": "NEVADA SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
   "city": "Las Vegas",
   "ein": "880187383",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "note": "Nevada SPCA (already our shelter listing); own site nevadaspca.org"
  },
  {
   "name": "CHURCHILL ANIMAL PROTECTION SOCIETY",
   "city": "Fallon",
   "ein": "880223315",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "note": "Churchill Animal Protection Society (CAPS) (already our shelter listing); own site capsnevada.org"
  },
  {
   "name": "LAS VEGAS VALLEY HUMANE SOCIETY",
   "city": "Las Vegas",
   "ein": "880277449",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "FOR PETS SAKE",
   "city": "Reno",
   "ein": "880334209",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "washoecounty.gov"
+  ]
  },
  {
   "name": "WE CARE FOR ANIMALS",
