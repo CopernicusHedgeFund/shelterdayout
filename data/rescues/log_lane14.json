@@ -304,5 +304,24 @@
    "SC": 0
   },
   "note": "page_reader dispatch denied by permission classifier, not worked around; Fairhope Cat Coalition saved with url + reread (own Google Sites page); 4 not_rescue (Vietnam shelter, therapy charity, grant trust, city shelter foundation); every group got 3 searches except those where an own site or a clear non-rescue showed first; stopped at about the 200-call budget; CT and VT untouched; searches_run is the sum of q on the rows"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "AL",
+  "step": "3b search (lane 14, evening run)",
+  "groups_checked": 25,
+  "records_saved": 22,
+  "with_page": 0,
+  "name_only": 22,
+  "existing": 0,
+  "skipped": 3,
+  "searches_run": 68,
+  "todo_left": {
+   "AL": 166,
+   "CT": 17,
+   "VT": 49,
+   "SC": 0
+  },
+  "note": "page_reader dispatch denied by permission classifier, not retried; no pre-read or guessed groups were pending; 3 not_rescue (deer farmers association, wild mammal care, spay/neuter clinic); Willow Farms (EIN 208103113) left todo: willowfarms.pages.dev appeared in one result but identity unverified and reader refused; stopped early because of context limits, not search tool; CT and VT untouched"
  }
 ]
