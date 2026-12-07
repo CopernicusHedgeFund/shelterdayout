@@ -929,5 +929,23 @@
    "VA": 0,
    "PA": 147
   }
+ },
+ {
+  "date": "2026-12-07",
+  "state": "PA/AL/ND",
+  "step": "3a/3a-2 already finished in all lane-8 states (VA,NJ,MD,KS,MS,NH); 3b search blocked: WebSearch HTTP 429 rate limit on 3 tries incl. after 65s wait; no groups processed",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "PA": 147,
+   "AL": 290,
+   "ND": 34,
+   "VA": 0,
+   "WI": 0
+  }
  }
 ]
