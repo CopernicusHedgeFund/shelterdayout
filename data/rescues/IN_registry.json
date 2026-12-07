@@ -261,7 +261,14 @@
   "name": "LOLIN INC",
   "city": "Indianapolis",
   "ein": "260111910",
-  "status": "todo"
+  "status": "done",
+  "q": 4,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "charitynavigator.org"
+  ],
+  "note": "also known as Love of Labs; no own site in results"
  },
  {
   "name": "HUMANE SOCIETY OF SULLIVAN COUNTY",
@@ -712,7 +719,9 @@
   "name": "HUMANE SOCIETY OF INDIANAPOLIS INC",
   "city": "Indianapolis",
   "ein": "350876385",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "IndyHumane (our listing)"
  },
  {
   "name": "TERRE HAUTE HUMANE SOCIETY",
@@ -1066,7 +1075,9 @@
   "name": "KENTUCKIANA PUG RESCUE",
   "city": "Indianapolis",
   "ein": "352129894",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "note": "own site found in search; page reader dispatch was denied so not read yet"
  },
  {
   "name": "LOW COST SPAY-NEUTER CLINIC INC",
@@ -1228,7 +1239,9 @@
   "name": "OPERATION INDY ANIMALS",
   "city": "Indianapolis",
   "ein": "393383425",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "free spay/neuter program (Operation Indy Animals)"
  },
  {
   "name": "RACCOON RANCH INC",
@@ -1324,7 +1337,14 @@
   "name": "RIDES 4 PAWS RESCUE",
   "city": "Indianapolis",
   "ein": "413083533",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "petworks.com"
+  ],
+  "note": "transport-oriented; no own site in results"
  },
  {
   "name": "WITCHY WOMANS WIENERS",
@@ -1492,13 +1512,27 @@
   "name": "PETS UNITED RESCUE RESOURCES",
   "city": "Indianapolis",
   "ein": "424260582",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ],
+  "note": "no result matched this group"
  },
  {
   "name": "THE GRAYSON FOUNDATION INC",
   "city": "Indianapolis",
   "ein": "424317499",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "guidestar.org",
+   "jotform.com"
+  ],
+  "note": "no own site in results; unclear whether animal rescue"
  },
  {
   "name": "CARRIE CAN PROJECT",
@@ -1558,7 +1592,14 @@
   "name": "LUV A DOG RESCUE",
   "city": "Indianapolis",
   "ein": "452670986",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "werescue.pet"
+  ],
+  "note": "no own site in results"
  },
  {
   "name": "ANIMAL CARE ALLIANCE COMPANY",
@@ -1618,7 +1659,14 @@
   "name": "LUCKY DOG RETREAT RESCUE",
   "city": "Indianapolis",
   "ein": "454018108",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "nokillnetwork.org",
+   "chewy.com"
+  ],
+  "note": "no own site in results"
  },
  {
   "name": "MY NEW CAT",
@@ -1804,7 +1852,14 @@
   "name": "TAILS AND TRAILS RESCUE",
   "city": "Indianapolis",
   "ein": "471123595",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "gogophotocontest.com"
+  ],
+  "note": "no own site in results"
  },
  {
   "name": "EMILIE BEARD FOUNDATION FOR FELINES",
@@ -1944,7 +1999,14 @@
   "name": "MIDAMERICA BORDER COLLIE RESCUE INC",
   "city": "Indianapolis",
   "ein": "651232676",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "jotform.com"
+  ],
+  "note": "multi-state group; no own site in results"
  },
  {
   "name": "BICHON FRISE CLUB OF AMERICA CHARITABLE TRUST",
