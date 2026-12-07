@@ -193,14 +193,6 @@
  },
  {
   "state": "FL",
-  "org": "Furever Saved",
-  "city": "Miami",
-  "ein": "833247990",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
-  "state": "FL",
   "org": "Bubba Rose Foundation",
   "city": "Miami",
   "ein": "834578873",
@@ -937,14 +929,6 @@
  },
  {
   "state": "FL",
-  "org": "Alicatz Rescue",
-  "city": "Tampa",
-  "ein": "854342247",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
-  "state": "FL",
   "org": "Feline Dreams",
   "city": "Tampa",
   "ein": "862096114",
@@ -953,25 +937,9 @@
  },
  {
   "state": "FL",
-  "org": "Tampa Bay Strays",
-  "city": "Tampa",
-  "ein": "881825457",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
-  "state": "FL",
   "org": "Rags to Riches Animal Rescue",
   "city": "Tampa",
   "ein": "882294769",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
-  "state": "FL",
-  "org": "Sunshine State Humane Society",
-  "city": "Tampa",
-  "ein": "882785867",
   "source": "irs",
   "checked_on": "2026-12-04"
  },
@@ -1644,22 +1612,6 @@
  },
  {
   "state": "FL",
-  "org": "House Meow, Inc.",
-  "city": "Ocala",
-  "ein": "933783456",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
-  "state": "FL",
-  "org": "Quality Of Life Rehab & Foster, Inc.",
-  "city": "Ocala",
-  "ein": "834578014",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
-  "state": "FL",
   "org": "K9 Rescue And Sanctuary",
   "city": "Ocala",
   "ein": "922095579",
@@ -1842,22 +1794,6 @@
  },
  {
   "state": "FL",
-  "org": "Qt Kittens Inc",
-  "city": "Naples",
-  "ein": "862188066",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
-  "state": "FL",
-  "org": "Bark It Up Inc",
-  "city": "Naples",
-  "ein": "883208013",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
-  "state": "FL",
   "org": "Camp Many Paws Inc",
   "city": "Naples",
   "ein": "900872362",
@@ -1869,14 +1805,6 @@
   "org": "Florida Animal Protection Foundation",
   "city": "Naples",
   "ein": "932133168",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
-  "state": "FL",
-  "org": "Empty Meow Corral Inc",
-  "city": "Naples",
-  "ein": "933859085",
   "source": "irs",
   "checked_on": "2026-12-04"
  },
@@ -18011,6 +17939,277 @@
   "nonprofit": "501(c)(3)",
   "state": "FL",
   "ein": "650931340",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Buddies for Life, Inc.",
+  "city": "Orlando",
+  "url": "https://www.buddiesforlifeinc.com/",
+  "adopt_url": "https://www.buddiesforlifeinc.com/adopt.html",
+  "apply_url": "https://www.buddiesforlifeinc.com/applications.html",
+  "animals": "Dogs, Cats",
+  "founded": 2003,
+  "placed": "hundreds of dogs and some cats since 2003",
+  "services": [
+   "funded spay/neuter campaigns in Ecuador, Mexico and the Caribbean"
+  ],
+  "about": "Buddies for Life, Inc. was incorporated in Orlando, Florida in 2003 and says it has placed hundreds of dogs and some cats in homes. The group argues that the root problem is too many animals and too few homes, so alongside adoptions it has funded spay/neuter for many more animals and backed large spay/neuter campaigns in places with little veterinary care, including Ecuador, Mexico and the Caribbean. Its adoption application asks about housing, landlord details and household members.",
+  "process": [
+   "Browse the pets ready for adoption on the website",
+   "Complete the adoption application with household and housing details",
+   "Rescue reviews the application",
+   "Adopt the pet if approved"
+  ],
+  "state": "FL",
+  "ein": "731685720",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Paws South Florida Rescue Inc",
+  "city": "Fort Lauderdale",
+  "url": "https://www.pawssouthflorida.org",
+  "animals": "Cats",
+  "focus": "Feral cat TNR plus fostering and adopting out adoptable cats and kittens",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "services": [
+   "trap-neuter-return",
+   "rabies and distemper vaccination"
+  ],
+  "state": "FL",
+  "ein": "800360710",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Zeena's Sanctuary & Pet Rescue, Inc.",
+  "city": "Orlando",
+  "url": "https://www.zeenassanctuary.org",
+  "adopt_url": "https://www.zeenassanctuary.org/adoption-info-here",
+  "apply_url": "https://www.zeenassanctuary.org/adoption-application",
+  "animals": "Dogs, Cats",
+  "surrender": "Owner surrender form on the website",
+  "state": "FL",
+  "ein": "810732413",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Catapalooza, Inc.",
+  "city": "Orlando",
+  "url": "https://www.catapalooza.org",
+  "adopt_url": "https://www.catapalooza.org/info/adoption",
+  "apply_url": "https://www.catapalooza.org/forms/",
+  "events_url": "https://www.catapalooza.org/info/events",
+  "animals": "Cats",
+  "process": [
+   "Complete the online application for the cat or kitten you like",
+   "Wait for the rescue to review it"
+  ],
+  "state": "FL",
+  "ein": "821351830",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Kneady Kitty Rescue",
+  "city": "St. Petersburg",
+  "url": "https://kneadykittyrescue.org",
+  "adopt_url": "https://kneadykittyrescue.org/adopt",
+  "apply_url": "https://kneadykittyrescue.org/adoption-application",
+  "foster_url": "https://kneadykittyrescue.org/foster-application",
+  "donate_url": "https://kneadykittyrescue.org/donate",
+  "animals": "Cats",
+  "phone": "727-282-2630",
+  "state": "FL",
+  "ein": "823847450",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Liberation Cat House",
+  "city": "Orlando",
+  "url": "https://www.liberationcathouse.com",
+  "adopt_url": "https://www.liberationcathouse.com/adoptable-cats",
+  "apply_url": "https://www.liberationcathouse.com/adopt",
+  "animals": "Cats",
+  "email_main": "liberationcathouse@gmail.com",
+  "focus": "At-risk cats and kittens in Central Florida",
+  "state": "FL",
+  "ein": "831162649",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Furever Saved, Inc.",
+  "city": "Miami",
+  "url": "https://fureversaved.org",
+  "adopt_url": "https://fureversaved.org/adoption/",
+  "animals": "Cats",
+  "focus": "Abandoned, homeless and injured cats and kittens",
+  "state": "FL",
+  "ein": "833247990",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Quality of Life Rehab & Foster Inc",
+  "city": "Ocala",
+  "url": "https://qualityofliferehab.com/",
+  "phone": "352-843-6858",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "state": "FL",
+  "ein": "834578014",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Animal Rescue Krewe Inc",
+  "city": "St. Petersburg",
+  "url": "https://www.animalrescuekrewe.com",
+  "reread": true,
+  "state": "FL",
+  "ein": "850667830",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Animals Come First Inc",
+  "city": "Jacksonville",
+  "url": "https://sites.google.com/view/acf-animals/home",
+  "animals": "Cats",
+  "focus": "Keeping kittens together",
+  "state": "FL",
+  "ein": "854161866",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "AliCatz Rescue Inc",
+  "city": "Tampa",
+  "url": "https://alicatzrescue.com",
+  "animals": "Cats",
+  "focus": "Injured and abandoned cats; sanctuary for cats that cannot be adopted",
+  "donate_url": "https://alicatzrescue.com",
+  "state": "FL",
+  "ein": "854342247",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "QT Kittens Inc",
+  "city": "Naples",
+  "url": "https://qtkittens.org",
+  "adopt_url": "https://qtkittens.org/adopt",
+  "animals": "Cats",
+  "special": "Special needs cats",
+  "state": "FL",
+  "ein": "862188066",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Tampa Bay Strays Inc",
+  "city": "Tampa",
+  "url": "https://tampabaystrays.org",
+  "adopt_url": "https://tampabaystrays.org/our-adoptables/",
+  "animals": "Dogs, Cats",
+  "focus": "All-volunteer rescue",
+  "state": "FL",
+  "ein": "881825457",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Sunshine State Humane Society Inc",
+  "city": "Tampa",
+  "url": "https://www.sunshinehumane.org/",
+  "apply_url": "https://www.sunshinehumane.org/adopt",
+  "email_main": "Hello@SunshineHumane.org",
+  "animals": "Dogs",
+  "state": "FL",
+  "ein": "882785867",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Bark It Up Inc",
+  "city": "Naples",
+  "url": "https://www.barkitup.org",
+  "email_main": "barkitupinc@gmail.com",
+  "animals": "Dogs",
+  "nonprofit": "501(c)(3)",
+  "state": "FL",
+  "ein": "883208013",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "House Meow Inc",
+  "city": "Ocala",
+  "url": "https://housemeow.org/",
+  "adopt_url": "https://housemeow.org/adopt/",
+  "animals": "Cats",
+  "foster_based": true,
+  "serves": "Marion County, Florida",
+  "nonprofit": "501(c)(3)",
+  "focus": "Foster-based cat rescue with a bookstore and cat lounge",
+  "state": "FL",
+  "ein": "933783456",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Empty Meow Corral Inc",
+  "city": "Naples",
+  "url": "https://emptymeowcorral.com",
+  "animals": "Cats",
+  "services": [
+   "trap-neuter-return"
+  ],
+  "state": "FL",
+  "ein": "933859085",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Palm Beach Foster Dog Project Inc",
+  "city": "Vero Beach",
+  "animals": "Dogs",
+  "state": "FL",
+  "ein": "473353154",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Ladyhawk Animal Foundation",
+  "city": "Pembroke Pines",
+  "url": "http://ladyhawkanimalfoundation.com",
+  "reread": true,
+  "state": "FL",
+  "ein": "873825482",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
