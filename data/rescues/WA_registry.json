@@ -2254,13 +2254,9 @@
   "name": "Cats Meow",
   "city": "Anacortes",
   "ein": "200704049",
-  "status": "done",
+  "status": "existing",
   "q": 3,
-  "saw": [
-   "petfinder.com",
-   "adoptapet.com",
-   "wagives.org"
-  ]
+  "note": "The Cat's Meow (Anacortes), already in data/sweep/WA.json"
  },
  {
   "name": "Hope 4 La Pawz",
@@ -2360,13 +2356,9 @@
   "name": "Orcas Animal Protection Society",
   "city": "Eastsound",
   "ein": "911717046",
-  "status": "done",
+  "status": "existing",
   "q": 2,
-  "saw": [
-   "adoptapet.com",
-   "petfinder.com",
-   "bestfriends.org"
-  ]
+  "note": "Orcas Animal Protection Society (OAPS), already in data/sweep/WA.json"
  },
  {
   "name": "Eatonville Kitten Mission",
@@ -2544,7 +2536,9 @@
   "name": "Benton-Franklin Co Humane Society Incorporated",
   "city": "Kennewick",
   "ein": "910819423",
-  "status": "todo"
+  "status": "existing",
+  "note": "Benton-Franklin Humane Society (Kennewick), already in data/sweep/WA.json",
+  "q": 1
  },
  {
   "name": "Little Lives Small Animal Rescue",
