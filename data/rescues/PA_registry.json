@@ -2817,8 +2817,15 @@
   "name": "A TAIL TO TELL INC",
   "city": "Lebanon",
   "ein": "204665013",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ],
+  "note": "pre-read site atailtotell.com is a hijacked spam page"
  },
  {
   "name": "ANGELS AMONG US ANIMAL SANCTUARY INC",
@@ -5633,8 +5640,15 @@
   "name": "NO DOG LEFT BEHIND INC",
   "city": "West Mifflin",
   "ein": "455576740",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "cbsnews.com",
+   "idealist.org",
+   "benevity.org"
+  ],
+  "note": "also known as Pittsburgh Aviation Animal Rescue Team; pre-read site pittrescue.org is a hijacked spam page"
  },
  {
   "name": "HOBBES FERRET HOLLOW INC",
@@ -7561,8 +7575,10 @@
   "name": "CROSS YOUR PAWS RESCUE INC",
   "city": "Smithton",
   "ein": "824223963",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "THE FAYETTE SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
@@ -7593,8 +7609,10 @@
   "name": "HELPING HANDS FOR ANIMALS",
   "city": "Strasburg",
   "ein": "232726885",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "not_rescue",
+  "recheck": "2026-12-06",
+  "note": "spay/neuter clinic, TNR and humane enforcement (Lancaster); not an adoption rescue",
+  "from_guess": true
  },
  {
   "name": "CLARION PUPS",
@@ -7652,8 +7670,10 @@
   "name": "PANAMA PAWS DOG RESCUE",
   "city": "Thornton",
   "ein": "392853667",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "SECOND CHANCE ANIMAL SANCTUARIES INC",
@@ -7741,15 +7761,23 @@
   "name": "EVER AFTER ACRES",
   "city": "Ulysses",
   "ein": "394088238",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "ITS RUFF WITHOUT A ROOF INC",
   "city": "Union Dale",
   "ein": "812126577",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ],
+  "note": "pre-read site itsruffwithoutaroof.com is now a roofing lead page"
  },
  {
   "name": "FAYETTE FRIENDS OF ANIMALS INC",
@@ -7903,8 +7931,10 @@
   "name": "HEAL ANIMAL RESCUE",
   "city": "Youngwood",
   "ein": "205240184",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "COURTNEY CARES DOG RESCUE",
