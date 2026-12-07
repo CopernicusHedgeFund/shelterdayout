@@ -146,5 +146,22 @@
   "skipped": 0,
   "todo_left": 164,
   "note": "CT only (SC has 0 todo; VT 60 todo untouched). 3 WebSearch calls per group (Red Leash Rescue 4); q and saw recorded on every row. Kitten Associates shows its own site kittenassociates.org in a result; page-reader dispatch was denied by the permission classifier, so it was saved with url and reread: true (not worked around). Search tool returned HTTP 429 rate limit (retried once after 60s, still refused) so the run stopped; Tails of Joy, Sadie Mae Foundation and Our Companions Domestic Animal Sanctuary had partial searches only and stay todo."
+ },
+ {
+  "date": "2026-12-07",
+  "lane": 14,
+  "state": "CT",
+  "step": "search method 3b",
+  "groups_checked": 57,
+  "searches_run": 174,
+  "records_saved": 56,
+  "with_page": 2,
+  "name_only": 53,
+  "reread": 1,
+  "not_rescue": 1,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 107,
+  "note": "SC has 0 todo; VT 60 todo untouched (CT is first in lane order). 3 WebSearch calls per group (4 for a few weak result sets); q and saw on every row. Own sites found and read with the page reader: Halfway Home Rescue (full record, city North Haven per site), OPIN Outreach to Pets in Need (full record, site on a squarespace host). New England Airedale Rescue has a Google Sites page the reader could not load twice (ok false), saved with url and reread true. Tails of Joy is a therapy-animal group (own site read) so marked not_rescue. MEOW Cat Rescue (Kirkland WA) turned up for MEOW Inc Litchfield; reader showed it is a different group so MEOW Inc was saved name-only. Stopped near the ~200 search limit; remaining groups left todo."
  }
 ]
