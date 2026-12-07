@@ -178,7 +178,9 @@
   "name": "LIPIZZAN RESCUE FOUNDATION",
   "city": "Las Vegas",
   "ein": "270461322",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "Lipizzan horses (name)"
  },
  {
   "name": "HUMANE NETWORK",
@@ -196,7 +198,13 @@
   "name": "DOBERMAN RESCUE OF NEVADA INC",
   "city": "Las Vegas",
   "ein": "270898933",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "COMMUNITY CAT COALITION OF CLARK COUNTY",
@@ -601,7 +609,13 @@
   "name": "DOODLE RESCUE USA",
   "city": "Las Vegas",
   "ein": "421975727",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "jotform.com",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "FILOS FOUNDATION",
@@ -613,7 +627,13 @@
   "name": "DUSTY PAWZ COMMUNITY CATS",
   "city": "Las Vegas",
   "ein": "422317475",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "clarkcountynv.gov",
+   "chewy.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "NUTTER BUTTER RESCUE PUPPER PROJECT INC",
@@ -708,7 +728,9 @@
   "name": "BILL GILCREASE EXOTIC ANIMAL HABITA T INC",
   "city": "Las Vegas",
   "ein": "424917889",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "exotic animal habitat (name)"
  },
  {
   "name": "SMALL DOG WITH BIG HEART",
@@ -1070,7 +1092,13 @@
   "name": "DESERT DREAMS ANIMAL SANCTUARY INC",
   "city": "Las Vegas",
   "ein": "815334079",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "reviewjournal.com",
+   "onlyinyourstate.com",
+   "give-freely.netlify.app"
+  ]
  },
  {
   "name": "RENO RESCUE INC",
@@ -1323,7 +1351,13 @@
   "name": "COMMUNITY CAT ANGELS",
   "city": "Las Vegas",
   "ein": "844309208",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "chewy.com",
+   "gofundme.com",
+   "jotform.com"
+  ]
  },
  {
   "name": "SAMPSON AND BUTTERS RESCUE AND REHAB INC",
@@ -1761,7 +1795,9 @@
   "name": "CUSCO CANINE RESCUE",
   "city": "Las Vegas",
   "ein": "923752165",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "works with street dogs in Cusco, Peru (sanctuary project); not a US adoption rescue"
  },
  {
   "name": "LOST AND FOUND ANIMAL FOUNDATION",
@@ -1809,7 +1845,13 @@
   "name": "DOGGIE TASK FORCE",
   "city": "Las Vegas",
   "ein": "932560903",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "chewy.com",
+   "adoptapet.com",
+   "fox5vegas.com"
+  ]
  },
  {
   "name": "RAINBOW BRIDGE ANIMAL SANCTUARY INC",
@@ -2069,7 +2111,13 @@
   "name": "COMPASSION CIRCLE FOUNDATION",
   "city": "Las Vegas",
   "ein": "994608117",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "guidestar.org",
+   "grantedai.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "BETTER LIFE 4 ANIMALS",
