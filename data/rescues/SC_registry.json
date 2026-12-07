@@ -4549,7 +4549,9 @@
   "name": "PAISLEY S BUNNY RESCUE INC",
   "city": "Bishopville",
   "ein": "923511305",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "Rabbit rescue, not dogs or cats; judged from the name"
  },
  {
   "name": "SP RESCUE",
@@ -4567,31 +4569,57 @@
   "name": "KJ FARMS ANIMAL RESCUE",
   "city": "Aynor",
   "ein": "931799937",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "bbb.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "FRIENDS OF EDGEFIELD ANIMAL SHELTER INC",
   "city": "Edgefield",
   "ein": "931970668",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "Friends group of a public shelter; judged from the name"
  },
  {
   "name": "FREE THEM FOUNDATION",
   "city": "Greer",
   "ein": "932134722",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "guidestar.org",
+   "intellispect.co"
+  ]
  },
  {
   "name": "BLUE MOON ECLIPSE AFTERCARE INC",
   "city": "North Augusta",
   "ein": "932451999",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "psychologytoday.com",
+   "adoptapet.com",
+   "bluemoonseniorcounseling.com"
+  ]
  },
  {
   "name": "GOLD STANDARD RESCUE",
   "city": "Easley",
   "ein": "932500295",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "bbb.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SAVE ME NOW INC",
@@ -4603,19 +4631,33 @@
   "name": "CRAZY4CHICKENS",
   "city": "Mountville",
   "ein": "932793215",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "Chickens (farm animals), not a dog or cat rescue; judged from the name"
  },
  {
   "name": "REDS HOUSE RESCUE NETWORK",
   "city": "Simpsonville",
   "ein": "933297396",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gofundme.com",
+   "jotform.com"
+  ]
  },
  {
   "name": "CAMP WINNIE INC",
   "city": "Clover",
   "ein": "933318593",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "hipcamp.com",
+   "bbb.org",
+   "petrescue.com.au"
+  ]
  },
  {
   "name": "BACK STEP STRAYS",
@@ -4639,7 +4681,13 @@
   "name": "REJECTS CAT RESCUE & SANCTUARY",
   "city": "Spartanburg",
   "ein": "933937659",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "MEOWDOG ANIMAL RESCUE INC",
@@ -4669,7 +4717,13 @@
   "name": "VILLAGE MEWS",
   "city": "Enoree",
   "ein": "934313978",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "werescue.pet",
+   "alphapaw.com"
+  ]
  },
  {
   "name": "SIMPLY AMAZING TRANSPORT INCORPORATED",
@@ -4687,7 +4741,13 @@
   "name": "GRACE FARM SANCTUARY LLC",
   "city": "Pelzer",
   "ein": "934464129",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "TROTTING HOME EQUINE RESCUE INC",
@@ -4699,7 +4759,13 @@
   "name": "MUTTY MISFITS LIMITED",
   "city": "Hartsville",
   "ein": "934534386",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "CHUCKTOWN BOUND ANIMAL RESCUE RESOURCE",
@@ -4717,13 +4783,25 @@
   "name": "TURNING POINT ACRES SANCTUARY",
   "city": "Heath Springs",
   "ein": "934783194",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "gudsy.org",
+   "equinenow.com"
+  ]
  },
  {
   "name": "CALLIES KENNELS",
   "city": "Olar",
   "ein": "991013401",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "dogtecwks.com",
+   "deviantart.com"
+  ]
  },
  {
   "name": "PAWS TO LAWS WILDLIFE RESCUE AND REHABILITATION CENTER",
