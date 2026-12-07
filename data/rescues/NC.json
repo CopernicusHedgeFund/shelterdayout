@@ -4022,15 +4022,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "NC",
-  "org": "Sunflower Tails Rescue",
-  "city": "Charlotte",
-  "ein": "392392335",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
   "ein": "272814434",
   "org": "Angels Dog Rescue and Adoption Inc",
   "city": "Monroe",
@@ -4041,22 +4032,77 @@
   "animals": "Dogs"
  },
  {
-  "ein": "883613084",
   "org": "Paws and Reset Animal Rescue",
   "city": "Monroe",
+  "foster_based": true,
+  "url": "https://www.pawsandresetanimalrescue.org/",
+  "adopt_url": "https://www.pawsandresetanimalrescue.org/adopt",
+  "foster_url": "https://www.pawsandresetanimalrescue.org/foster",
+  "donate_url": "https://www.pawsandresetanimalrescue.org/donate",
+  "animals": "Cats",
+  "serves": "Greater Charlotte area",
+  "nonprofit": "501(c)(3)",
+  "founded": 2022,
+  "fees": "Cat adoption fee $125 as listed on the adopt page",
+  "included": [
+   "spay surgery",
+   "rabies vaccine, certificate and tag",
+   "FVRCP vaccine",
+   "dewormer",
+   "negative SNAP feline triple test"
+  ],
+  "meet": "Cats live in foster homes; browse the adopt page and submit an application for the cat you like.",
+  "about": "Paws and Reset Animal Rescue is a volunteer-run, foster-based cat rescue in Monroe, North Carolina, started in 2022. It takes in abandoned, neglected and homeless cats and kittens, covers their medical care and places them with a foster family until they are matched with adopters across the greater Charlotte area. People looking to adopt a rescue cat in Monroe can browse the cats on its adopt page and apply, and the group also recruits new foster homes through its foster network.",
+  "process": [
+   "Browse the cats on the adopt page",
+   "Submit an adoption application for the cat you want",
+   "Be matched with the cat in its foster home",
+   "Pay the adoption fee, which covers spay, vaccines and testing"
+  ],
+  "email_main": "contact@pawsandresetanimalrescue.org",
   "state": "NC",
+  "ein": "883613084",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
-  "ein": "454339691",
   "org": "Rottweiler Hearts Rescue",
   "city": "Chapel Hill",
+  "foster_based": true,
+  "url": "https://rottweilerheartsrescue.org",
+  "adopt_url": "https://rottweilerheartsrescue.org/?page_id=31",
+  "apply_url": "https://rottweilerheartsrescue.org/?page_id=33",
+  "donate_url": "https://rottweilerheartsrescue.org/?page_id=35",
+  "animals": "Dogs",
+  "focus": "Rottweilers",
+  "serves": "Central North Carolina",
+  "nonprofit": "501(c)(3)",
+  "zip": "27516",
+  "breeds": [
+   "Rottweiler"
+  ],
+  "about": "Rottweiler Hearts Rescue is an all-volunteer Rottweiler rescue in Chapel Hill, North Carolina, working in the central part of the state. It takes in neglected, lost and surrendered Rottweilers and places each one in an experienced foster home, or sometimes a boarding facility, until a foster is free. Dogs are cleared by a veterinarian and given basic crate and obedience training while in care. People who want to adopt a Rottweiler fill in one application used for both adopting and fostering.",
+  "process": [
+   "Look at the available dogs page",
+   "Complete and return the adoption/foster application",
+   "Wait for a reply, usually within a few days",
+   "Meet the dog in its foster home and finalize the match"
+  ],
+  "requirements": [
+   "volunteers must be 18 or older"
+  ],
+  "email_main": "info@rottweilerheartsrescue.org",
+  "volunteer_roles": [
+   "foster",
+   "volunteer"
+  ],
+  "meet": "Dogs live in Rottweiler foster homes rather than a shelter.",
   "state": "NC",
+  "ein": "454339691",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "ein": "273101011",
@@ -4068,40 +4114,93 @@
   "addr_pass": "2026-12-05"
  },
  {
-  "ein": "800122293",
-  "org": "Forgotten Felines of Forsyth",
-  "city": "Winston Salem",
-  "state": "NC",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "ein": "562157276",
-  "org": "Animal Haven of Asheville",
-  "city": "Asheville",
-  "state": "NC",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "ein": "990439709",
   "org": "Pup N Purr Rescue",
   "city": "Asheville",
+  "foster_based": true,
+  "url": "https://www.pupnpurrrescue.com/",
+  "adopt_url": "https://www.pupnpurrrescue.com/adopt",
+  "foster_url": "https://www.pupnpurrrescue.com/foster",
+  "animals": "Dogs, Cats",
+  "focus": "Animals pulled from high-kill North Carolina shelters, bonded pairs, seniors",
+  "nonprofit": "501(c)(3)",
+  "fees": "$150 single pet, $200 bonded pair, $200 puppies, $100 senior pet",
+  "fee_table": [
+   {
+    "who": "Single pet",
+    "fee": "$150"
+   },
+   {
+    "who": "Bonded pair",
+    "fee": "$200"
+   },
+   {
+    "who": "Puppies",
+    "fee": "$200"
+   },
+   {
+    "who": "Senior pet",
+    "fee": "$100"
+   }
+  ],
+  "home_visit": true,
+  "requirements": [
+   "agree to a home check",
+   "personal reference",
+   "landlord contact if renting",
+   "vet reference"
+  ],
+  "about": "Pup N Purr Rescue is an Asheville, North Carolina dog and cat rescue that specializes in pulling animals out of high-kill shelters in the state. Its animals live in foster homes, and the group pays for food and veterinary care while they wait. The adopt page lists dogs and cats, including bonded pairs and seniors, with posted fees. Adopters fill in an interest form that asks about housing, other pets, a fenced yard and references, and a team member phones back.",
+  "process": [
+   "Pick an animal on the adopt page",
+   "Fill in the adoption interest form with household, vet and reference details",
+   "Agree to a home check",
+   "Get a phone call from the team, usually within 24 hours"
+  ],
+  "email_main": "Pupnpurrrescue@gmail.com",
+  "phone": "310-594-2263",
+  "volunteer_roles": [
+   "foster"
+  ],
+  "foster_terms": "Rescue pays all food and veterinary expenses; foster provides housing and care",
   "state": "NC",
+  "ein": "990439709",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
-  "ein": "272678412",
-  "org": "Road Home Rescue Inc",
+  "org": "Road Home Rescue",
   "city": "Cary",
+  "url": "https://roadhomerescue.com",
+  "adopt_url": "https://roadhomerescue.com/adopt",
+  "apply_url": "https://roadhomerescue.com/apply",
+  "donate_url": "https://roadhomerescue.com/donate",
+  "animals": "Dogs",
+  "focus": "Dogs from high-kill Southern shelters",
+  "nonprofit": "501(c)(3)",
+  "founded": 2003,
+  "placed": "over 2,000 dogs in 20+ years",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "deworming",
+   "heartworm test",
+   "temperament test"
+  ],
+  "sources": "High-kill shelters across the southern United States",
+  "transport": "Dogs are brought in by transport from southern shelters",
+  "about": "Road Home Rescue is a dog rescue in Cary, North Carolina that has operated since 2003. It pulls dogs from high-kill shelters across the South and says it has placed more than 2,000 dogs in over twenty years. Every dog is spayed or neutered, vaccinated, dewormed, heartworm tested and temperament tested before adoption. Current dogs are listed on its Petfinder page, and the group says it is selective, matching each dog through a seven-step online adoption application.",
+  "process": [
+   "View the dogs on the rescue's Petfinder page",
+   "Complete the online adoption application, about 15 minutes",
+   "Rescue reviews the application and matches the dog to the home"
+  ],
+  "meet": "Adoptable dogs are listed on Petfinder; the group contacts applicants after reviewing the application.",
   "state": "NC",
+  "ein": "272678412",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "ein": "932289485",
@@ -4113,13 +4212,46 @@
   "addr_pass": "2026-12-05"
  },
  {
-  "ein": "463689436",
   "org": "Adoption First Animal Rescue",
   "city": "Jacksonville",
+  "url": "https://adoptionfirstanimalrescue.com",
+  "adopt_url": "https://adoptionfirstanimalrescue.com/adopt/",
+  "foster_url": "https://adoptionfirstanimalrescue.com/volunteer/",
+  "volunteer_url": "https://adoptionfirstanimalrescue.com/volunteer/",
+  "donate_url": "https://www.zeffy.com/donation-form/donate-to-make-a-difference-13312",
+  "events_url": "https://adoptionfirstanimalrescue.com/events/",
+  "animals": "Dogs, Cats",
+  "founded": 2013,
+  "nonprofit": "501(c)(3)",
+  "placed": "8,480 pets adopted as of August 2026",
+  "home_visit": true,
+  "hours": "11:00am to 5:30pm every day",
+  "address": "114 Enterprise St., Jacksonville, NC 28546",
+  "zip": "28546",
+  "phone": "910-745-6406",
+  "email_main": "info@adoptionfirstanimalrescue.com",
+  "facebook_url": "https://www.facebook.com/adoptionfirstanimalrescue/",
+  "instagram_url": "https://www.instagram.com/adoptionfirst/",
+  "youtube_url": "https://youtube.com/@AdoptionFirstNC",
+  "transport": "Does not offer transport; some pets are located in Kentucky",
+  "services": [
+   "pet food pantry",
+   "vet clinic",
+   "surrender help"
+  ],
+  "about": "Adoption First Animal Rescue is a nonprofit dog and cat rescue in Jacksonville, North Carolina, begun in 2013 to serve a rural area. Its site reports 8,480 pets adopted as of August 2026. The adoption center at 114 Enterprise Street is open daily, and the adopt page lists animals through Shelterluv, with most in North Carolina and some in Kentucky. The group also runs a pet food pantry and a vet clinic, takes owner surrenders, and recruits volunteers and fosters.",
+  "process": [
+   "Submit an adoption application",
+   "Team reviews the application and may call with questions",
+   "Complete a virtual home check, sometimes in person",
+   "Sign the adoption contract, pay the fee and take your pet home"
+  ],
+  "meet": "Visit the Jacksonville adoption center, open daily 11:00am to 5:30pm.",
   "state": "NC",
+  "ein": "463689436",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "org": "Windsor Kittens",
@@ -4148,13 +4280,44 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "933723949",
   "org": "Macon County German Shepherd Rescue Inc",
   "city": "Franklin",
+  "foster_based": true,
+  "url": "https://www.maconcountygermanshepherdrescue.com/",
+  "adopt_url": "https://www.maconcountygermanshepherdrescue.com/forms",
+  "foster_url": "https://www.maconcountygermanshepherdrescue.com/copy-of-adopt",
+  "events_url": "https://www.maconcountygermanshepherdrescue.com/events",
+  "donate_url": "https://www.maconcountygermanshepherdrescue.com/donate",
+  "animals": "Dogs",
+  "focus": "German Shepherds",
+  "breeds": [
+   "German Shepherd"
+  ],
+  "home_visit": true,
+  "nonprofit": "501(c)(3)",
+  "requirements": [
+   "adoption application with references",
+   "landlord, personal and veterinary reference checks",
+   "virtual home visit with all household members and pets"
+  ],
+  "fees": "Adoption donation expected at adoption to cover food, vaccines, medications and spay/neuter",
+  "meet": "Visits by appointment only at a private residence while the rescue works toward a facility; meet-and-greets can happen at the outdoor facility at Macon County Animal Services.",
+  "about": "Macon County German Shepherd Rescue is a breed-specific dog rescue in Franklin, North Carolina. Dogs are placed with foster families, and the group works out of a private residence by appointment only while it plans a facility. It evaluates each dog for sociability and will not accept dogs showing aggression. Adopters apply, are reference checked, complete a virtual home visit, and then meet matched dogs. An adoption donation is expected to cover food, vaccines, medications and spay or neuter.",
+  "process": [
+   "Submit the adoption application",
+   "Volunteers check landlord, personal and vet references",
+   "Complete a virtual home visit",
+   "Meet a matched dog at a neutral meet-and-greet"
+  ],
+  "volunteer_roles": [
+   "foster",
+   "volunteer"
+  ],
   "state": "NC",
+  "ein": "933723949",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "ein": "844844409",
@@ -4253,22 +4416,52 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "NC",
-  "org": "Big Hearts Big Barks Foundation Inc",
-  "city": "Mooresville",
-  "ein": "882073320",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NC",
   "org": "Mia's Mafia",
   "city": "Cary",
+  "foster_based": true,
+  "url": "https://miasmafia.org",
+  "adopt_url": "https://miasmafia.org/adoptable-pets",
+  "apply_url": "https://miasmafia.org/adoption-application",
+  "foster_url": "https://miasmafia.org/fostering",
+  "donate_url": "https://miasmafia.org/donate",
+  "animals": "Cats",
+  "focus": "Trap-neuter-release support and medical cases",
+  "fees": "Adoption fees begin at $50 and cover vet care, deworming and vaccines; all animals are spayed or neutered",
+  "included": [
+   "veterinary care",
+   "deworming",
+   "vaccines",
+   "spay/neuter"
+  ],
+  "home_visit": false,
+  "requirements": [
+   "adopters must be adults of legal age",
+   "landlord permission and contact for renters",
+   "parent permission if single and living with parents",
+   "animals kept as household pets",
+   "veterinary references checked",
+   "no history of losing or injuring animals"
+  ],
+  "mailing": "205 S. Academy St., #3724, Cary, NC 27519-3724",
+  "zip": "27519",
+  "about": "Mia's Mafia is a small volunteer group in Cary, North Carolina that arranges trap-neuter-release and medical care for cats in need and also places rescued cats and kittens through foster homes. It was named for a hospice foster cat with many medical problems. Cats live with volunteer fosters, so a meet and greet happens only after an adoption application is submitted and approved. The group partners with businesses and other rescues, and it checks references and landlord permission before it matches an adopter with a cat.",
+  "process": [
+   "Submit the adoption application with references",
+   "Rescue reviews the application, checks veterinary and landlord references",
+   "Have a counseling session with a rescue volunteer about the cat",
+   "Sign the adoption contract and pay the fee"
+  ],
+  "meet": "Cats are in foster homes, so a meet and greet is arranged only after an application is approved.",
+  "email_main": "MiasMafiaTeam@gmail.com",
+  "services": [
+   "trap-neuter-release",
+   "medical care"
+  ],
+  "state": "NC",
   "ein": "843515077",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "NC",
@@ -4370,28 +4563,50 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "NC",
   "org": "Living Hope Canine Rescue",
   "city": "Hickory",
+  "foster_based": true,
+  "url": "https://www.livinghopecaninerescue.org/",
+  "adopt_url": "https://www.livinghopecaninerescue.org/projects",
+  "apply_url": "https://www.livinghopecaninerescue.org/applications",
+  "volunteer_url": "https://www.livinghopecaninerescue.org/how-to-help-1",
+  "donate_url": "https://www.livinghopecaninerescue.org/donate",
+  "animals": "Dogs",
+  "focus": "Dogs from high-risk shelters; keeping dogs out of shelters",
+  "nonprofit": "501(c)(3)",
+  "fees": "No set adoption fee; donations asked",
+  "home_visit": true,
+  "transport": "Adopters who cannot pick up pay transport and the rescue helps arrange it through a partner rescue",
+  "requirements": [
+   "online application",
+   "references including a veterinary reference",
+   "home visit may be required"
+  ],
+  "surrender": "No open foster slots for the public; will review surrender situations and may offer a courtesy listing",
+  "about": "Living Hope Canine Rescue is a volunteer, canine-only rescue in Hickory, North Carolina. Its aim is to keep dogs out of shelters, though it also pulls dogs from high-risk shelters. It has no physical shelter, so dogs live with fosters. It lists adoptable dogs online, and adopters submit an application, which is followed by reference and vet checks and sometimes a home visit. There is no set adoption fee; the group asks for a tax-deductible donation instead.",
+  "process": [
+   "Submit the online adoption application",
+   "Rescue contacts references including your veterinarian",
+   "A home visit may be required depending on the dog",
+   "Rescue selects the best match and arranges pickup or transport"
+  ],
+  "email_main": "livinghoperescue@gmail.com",
+  "volunteer_roles": [
+   "foster",
+   "sponsor a dog"
+  ],
+  "meet": "No public location; dogs are in foster homes.",
+  "state": "NC",
   "ein": "994724314",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "NC",
   "org": "Blue Ridge Humane Society Inc",
   "city": "Hendersonvlle",
   "ein": "566048726",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NC",
-  "org": "Mitchell Mill Animal Hospital Rescue Inc",
-  "city": "Raleigh",
-  "ein": "208332138",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -4455,15 +4670,6 @@
   "org": "Purrfect Smiles",
   "city": "Apex",
   "ein": "811822608",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NC",
-  "org": "Beyond Fences",
-  "city": "Durham",
-  "ein": "262584285",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -4589,15 +4795,6 @@
  },
  {
   "state": "NC",
-  "org": "Ardmore Ahimsa Initiative Inc",
-  "city": "Durham",
-  "ein": "841801559",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NC",
   "org": "Schnauzer Savers Rescue Of West Tennessee Inc",
   "city": "Durham",
   "ein": "453782462",
@@ -4642,22 +4839,28 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "NC",
   "org": "Nova Vita Rescue",
   "city": "Salisbury",
+  "foster_based": true,
+  "url": "https://www.novavitarescue.com/",
+  "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/?shelter_id%5B0%5D=NC1164&sort%5B0%5D=recently_added",
+  "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdrNKHf4tv9xY8oX-idB3daHdYoQ2ywOTAREsH6WolLuDZC6A/viewform",
+  "animals": "Cats",
+  "serves": "Rowan County, NC",
+  "about": "Nova Vita Rescue is a foster-based cat rescue in Rowan County, North Carolina, based in Salisbury. It finds homes for cats in need, and it also promotes spaying and neutering with educational resources and information on low-cost options to cut the number of cats in shelters. Adoptable cats are listed through its Petfinder profile and adopters complete an online adoption application. The group relies on volunteers to help care for the cats.",
+  "process": [
+   "View the adoptable cats listed on the rescue's Petfinder page",
+   "Complete the online adoption application"
+  ],
+  "email_main": "novavitarescue@gmail.com",
+  "volunteer_roles": [
+   "cat care"
+  ],
+  "state": "NC",
   "ein": "824443444",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NC",
-  "org": "Shelter Guardians Inc",
-  "city": "Salisbury",
-  "ein": "471470186",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "NC",
@@ -5037,15 +5240,6 @@
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
- },
- {
-  "state": "NC",
-  "org": "Cherub Ranch Corporation",
-  "city": "Franklin",
-  "ein": "392723457",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
  },
  {
   "state": "NC",

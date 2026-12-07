@@ -271,7 +271,8 @@
   "name": "SUNFLOWER TAILS RESCUE",
   "city": "Charlotte",
   "ein": "392392335",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site shows not a dog/cat adoption rescue"
  },
  {
   "name": "SUNKISSED ACRES NC",
@@ -613,7 +614,8 @@
   "name": "MITCHELL MILL ANIMAL HOSPITAL RESCUE INC",
   "city": "Raleigh",
   "ein": "208332138",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site shows not a dog/cat adoption rescue"
  },
  {
   "name": "MOJOS SAFE HAVEN RESCUE & SANCTUARY INC",
@@ -742,7 +744,9 @@
   "name": "FALLEN ANGEL FUND",
   "city": "Winston Salem",
   "ein": "273101011",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guessed page is an IRS-data stub, not the group's own adoption site"
  },
  {
   "name": "FOREVER FREE SANCTUARY",
@@ -755,7 +759,8 @@
   "name": "FORGOTTEN FELINES OF FORSYTH",
   "city": "Winston Salem",
   "ein": "800122293",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site shows not a dog/cat adoption rescue"
  },
  {
   "name": "FORSYTH HUMANE SOCIETY",
@@ -850,12 +855,13 @@
   "name": "ARDMORE AHIMSA INITIATIVE INC",
   "city": "Durham",
   "ein": "841801559",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "every.org",
    "idealist.org"
-  ]
+  ],
+  "note": "guessed site shows not a dog/cat adoption rescue"
  },
  {
   "name": "AWAREGUATEMALA INC",
@@ -875,7 +881,8 @@
   "name": "BEYOND FENCES INC",
   "city": "Durham",
   "ein": "262584285",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site shows not a dog/cat adoption rescue"
  },
  {
   "name": "BLIND SPOT ANIMAL SANCTUARY INC",
@@ -974,7 +981,8 @@
   "name": "BIG HEARTS BIG BARKS FOUNDATION INC",
   "city": "Mooresville",
   "ein": "882073320",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site shows not a dog/cat adoption rescue"
  },
  {
   "name": "CAROLINA BIG HEARTS BIG BARKS RESCUE",
@@ -1067,7 +1075,9 @@
   "name": "ANGELS DOG RESCUE AND ADOPTION INC",
   "city": "Monroe",
   "ein": "272814434",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guessed page is an IRS-data stub, not the group's own adoption site"
  },
  {
   "name": "CAMS RESCUE & TRANSPORT",
@@ -1125,7 +1135,8 @@
   "name": "PAWS AND RESET ANIMAL RESCUE",
   "city": "Monroe",
   "ein": "883613084",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SPCA OF THE CAROLINAS",
@@ -1282,7 +1293,8 @@
   "name": "ANIMAL HAVEN OF ASHEVILLE",
   "city": "Asheville",
   "ein": "562157276",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site shows not a dog/cat adoption rescue"
  },
  {
   "name": "ASHEVILLE CAT WEIRDOS EMERGENCY FUND",
@@ -1361,7 +1373,8 @@
   "name": "PUP N PURR RESCUE",
   "city": "Asheville",
   "ein": "990439709",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SHARE-A-PET ORG INC",
@@ -1458,7 +1471,8 @@
   "name": "ROTTWEILER HEARTS RESCUE",
   "city": "Chapel Hill",
   "ein": "454339691",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "TRIANGLE CHICKEN ADVOCATES INC",
@@ -1553,19 +1567,21 @@
    "propublica.org",
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SHELTER GUARDIANS INC",
   "city": "Salisbury",
   "ein": "471470186",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "charitynavigator.org",
    "salisburypost.com"
-  ]
+  ],
+  "note": "supports Rowan County shelter, not an adopting rescue"
  },
  {
   "name": "THREE BROTHERS ANIMAL RESCUE INC",
@@ -1633,7 +1649,8 @@
   "name": "MIAS MAFIA",
   "city": "Cary",
   "ein": "843515077",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "NCASI FOUNDATION",
@@ -1652,7 +1669,8 @@
   "name": "ROAD HOME RESCUE INC",
   "city": "Cary",
   "ein": "272678412",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SARHO",
@@ -1913,7 +1931,9 @@
   "name": "UNDERDOGS TO ALLSTARS INC",
   "city": "Fayetteville",
   "ein": "932289485",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guessed page is an IRS-data stub"
  },
  {
   "name": "BARK N RIDE RESCUE & RELOCATION TEAM",
@@ -1973,7 +1993,8 @@
   "name": "LIVING HOPE CANINE RESCUE",
   "city": "Hickory",
   "ein": "994724314",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "NC PAWS RESCUE",
@@ -1997,7 +2018,8 @@
   "name": "ADOPTION FIRST ANIMAL RESCUE",
   "city": "Jacksonville",
   "ein": "463689436",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CAROLINA ANIMAL PROTECTION SOCIETY OF ONSLOW COUNTY INC",
@@ -2137,13 +2159,14 @@
   "name": "CHERUB RANCH CORPORATION",
   "city": "Franklin",
   "ein": "392723457",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "bbb.org",
    "petfinder.com"
-  ]
+  ],
+  "note": "farm sanctuary"
  },
  {
   "name": "HOT MESS HORSE AND ANIMAL RESCUE",
@@ -2156,7 +2179,8 @@
   "name": "MACON COUNTY GERMAN SHEPHERD RESCUE INC",
   "city": "Franklin",
   "ein": "933723949",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MACON COUNTY HUMANE SOCIETY",
