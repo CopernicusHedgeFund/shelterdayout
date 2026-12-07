@@ -646,7 +646,13 @@
   "name": "A NEW LEASH ON LIFE",
   "city": "Eugene",
   "ein": "471838633",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "sniffspot.com",
+   "welovedoodles.com"
+  ]
  },
  {
   "name": "AITUTAKI COMMUNITY CAT PROGRAM",
@@ -670,7 +676,12 @@
   "name": "CANINE MIRACLE RESCUE",
   "city": "Eugene",
   "ein": "455003476",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "CASCADE COLLIE RESCUE",
@@ -688,7 +699,12 @@
   "name": "CRUX PET ADOPTIONS",
   "city": "Eugene",
   "ein": "332193996",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "DIVINE BOVINE FARM SANCTUARY",
@@ -713,7 +729,13 @@
   "name": "LIFE 9 RESCUE",
   "city": "Eugene",
   "ein": "453326559",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "211info.org",
+   "mapquest.com"
+  ]
  },
  {
   "name": "LITTLE CRITTER CREW",
@@ -725,7 +747,9 @@
   "name": "LOVE LEO RESCUE",
   "city": "Eugene",
   "ein": "474175366",
-  "status": "todo"
+  "status": "out_of_state",
+  "note": "results show Love Leo Rescue based in Los Angeles/Santa Monica CA (petfinder, adoptapet)",
+  "q": 3
  },
  {
   "name": "LUV-A-BULL PIT BULL RESCUE",
