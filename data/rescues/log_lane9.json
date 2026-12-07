@@ -86,14 +86,15 @@
  {
   "date": "2026-12-07",
   "state": "NJ",
-  "step": "run 7, lane 9 (in progress)",
-  "groups_checked": 12,
-  "searches": 33,
-  "records_saved": 11,
+  "step": "run 7, lane 9 (search method, 3 searches per group)",
+  "groups_checked": 16,
+  "searches": 51,
+  "records_saved": 14,
   "with_page": 0,
-  "name_only": 11,
+  "name_only": 14,
   "existing": 0,
   "skipped": 1,
-  "todo_left": 330
+  "todo_left": 327,
+  "note": "15 groups finished by 3 WebSearch calls each, all name-only (only Petfinder, Adopt a Pet, GoFundMe, Chewy, GuideStar and similar directories in results). 1 not_rescue by name (The Dog Health Fund, a vet fund). Stopped at 51 searches because accumulated search-result text filled working context, not because the search tool stopped; rest of NJ and all of MT left todo."
  }
 ]
