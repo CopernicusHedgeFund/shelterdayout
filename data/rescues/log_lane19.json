@@ -41,5 +41,19 @@
   "todo_left": 179,
   "searches": 104,
   "note": "Page reader dispatch denied by permission check, not retried. Juliana's Animal Sanctuary and Montgomery County Humane Society saved with url + reread true (mchumane.org seen in search results, unverified). Every name-only group got 3 searches (q=3) with saw. No pre-read parts or guesses for MD."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "MD",
+  "step": "search method (lane 19, run 2)",
+  "groups_checked": 44,
+  "records_saved": 42,
+  "with_page": 0,
+  "name_only": 41,
+  "existing": 0,
+  "skipped": "2 not_rescue by name (horse rehab, friends-of public shelter)",
+  "todo_left": 137,
+  "searches": 126,
+  "note": "Page reader dispatch worked this run. Every searched group got 3 searches (q=3) with saw. Meow Dyer Cat Rescue saved with url (Google Sites page seen in results) and reread true because the reader returned ok:false. No other group showed its own website; search results gave titles and URLs only."
  }
 ]
