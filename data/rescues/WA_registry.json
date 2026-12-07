@@ -1550,7 +1550,9 @@
   "name": "Pet Savers",
   "city": "Spokane Vly",
   "ein": "911741239",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "Search results list Pet Savers (Spokane Valley) as an animal hospital/veterinary clinic, not an adopting rescue"
  },
  {
   "name": "Washington Basset Rescue",
@@ -1780,37 +1782,72 @@
   "name": "One Animal World Foundation",
   "city": "La Center",
   "ein": "822940308",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "benevity.org",
+   "petfinder.com",
+   "ifaw.org"
+  ]
  },
  {
   "name": "Pacific Animal Society",
   "city": "La Center",
   "ein": "471021261",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "benevity.org",
+   "sniffspot.com"
+  ]
  },
  {
   "name": "Sacred Pawz Rescue",
   "city": "La Center",
   "ein": "923035163",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "Collar Of Hope",
   "city": "Olalla",
   "ein": "383790658",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "kitsapgreatgive.org",
+   "werescue.pet"
+  ]
  },
  {
   "name": "Gundogz Rescue",
   "city": "Olalla",
   "ein": "843102640",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "quailforever.org",
+   "pheasantsforever.org"
+  ]
  },
  {
   "name": "National English Shepherd Rescue",
   "city": "Olalla",
   "ein": "205269638",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "sniffspot.com"
+  ]
  },
  {
   "name": "Pony Up Rescue For Equines",
@@ -1846,13 +1883,25 @@
   "name": "Lilly S Safe Haven",
   "city": "Sequim",
   "ein": "861197546",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "sequimgazette.com",
+   "peninsuladailynews.com",
+   "bonfire.com"
+  ]
  },
  {
   "name": "Rise Rescue Alliance",
   "city": "Sequim",
   "ein": "862782475",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "greatnonprofits.org",
+   "givebutter.com"
+  ]
  },
  {
   "name": "Tidbits Rooster Rescue",
@@ -1864,13 +1913,25 @@
   "name": "Welfare For Animals Guild",
   "city": "Sequim",
   "ein": "912132797",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "A Home For Homeless Animals",
   "city": "Shelton",
   "ein": "413309307",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Adopt A Pet",
@@ -1882,13 +1943,25 @@
   "name": "Strayandferalestates On Harstine Is Land",
   "city": "Shelton",
   "ein": "414586267",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "land.com",
+   "wikipedia.com",
+   "pasadosafehaven.org"
+  ]
  },
  {
   "name": "The Pawty Park Connection",
   "city": "Shelton",
   "ein": "414225609",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "sniffspot.com",
+   "explorehoodcanal.com",
+   "koreank9rescue.org"
+  ]
  },
  {
   "name": "Autumn Leaves Animal Rescue",
