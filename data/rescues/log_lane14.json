@@ -132,5 +132,19 @@
   "searches": 165,
   "todo_left": 0,
   "note": "Second SC run today. 3 WebSearch calls per group (55 groups); 3 groups (Crazy4Chickens, Paisley's Bunny Rescue, Friends of Edgefield Animal Shelter) marked not_rescue from the name with no search. Love 4 Paws Rescue has a Google Sites page; the page-reader dispatch was blocked by the permission classifier, so it was saved with url and reread: true (not retried or worked around). All others showed directories only: name-only with q and saw. CT and VT untouched."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "CT",
+  "step": "3b search method, lane 14",
+  "groups_checked": 18,
+  "searches": 55,
+  "records_saved": 18,
+  "with_page": 0,
+  "name_only": 17,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 164,
+  "note": "CT only (SC has 0 todo; VT 60 todo untouched). 3 WebSearch calls per group (Red Leash Rescue 4); q and saw recorded on every row. Kitten Associates shows its own site kittenassociates.org in a result; page-reader dispatch was denied by the permission classifier, so it was saved with url and reread: true (not worked around). Search tool returned HTTP 429 rate limit (retried once after 60s, still refused) so the run stopped; Tails of Joy, Sadie Mae Foundation and Our Companions Domestic Animal Sanctuary had partial searches only and stay todo."
  }
 ]
