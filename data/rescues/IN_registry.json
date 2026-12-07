@@ -318,7 +318,13 @@
   "name": "NEW CASTLE-HENRY COUNTY ANIMAL SHELTER",
   "city": "New Castle",
   "ein": "237070762",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "cityofnewcastle.net"
+  ]
  },
  {
   "name": "MORGAN COUNTY HUMANE SOCIETY INC",
@@ -360,37 +366,73 @@
   "name": "HUMANE SOCIETY OF CLINTON COUNTY INC",
   "city": "Frankfort",
   "ein": "237270159",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "sites.google.com",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "BROWN COUNTY HUMANE SOCIETY INC",
   "city": "Nashville",
   "ein": "237276105",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "BARTHOLOMEW COUNTY HUMANE SOCIETY INC",
   "city": "Columbus",
   "ein": "237282731",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "columbus.in.gov"
+  ]
  },
  {
   "name": "MADISON COUNTY S P C A HUMANE SOCIETY INC",
   "city": "Anderson",
   "ein": "237310715",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "DUBOIS COUNTY HUMANE SOCIETY INC",
   "city": "Jasper",
   "ein": "237403863",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "JAY COUNTY HUMANE SOCIETY INC",
   "city": "Portland",
   "ein": "237455895",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "LOLIN INC",
@@ -409,7 +451,13 @@
   "name": "HUMANE SOCIETY OF SULLIVAN COUNTY",
   "city": "Sullivan",
   "ein": "260490753",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "yahoo.com"
+  ]
  },
  {
   "name": "ROSCOES RESCUE INC",
@@ -439,7 +487,13 @@
   "name": "ANIMAL OUTREACH OF SHELBY COUNTY",
   "city": "Shelbyville",
   "ein": "261536704",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "adoptapet.com",
+   "shelbyville.in.gov"
+  ]
  },
  {
   "name": "OUT OF THE SHADOW PET SANCTUARY INC",
@@ -451,7 +505,13 @@
   "name": "STOP PET OVERPOPULATION TODAY INC",
   "city": "Spencer",
   "ein": "261630302",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "propublica.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "LUCKY LAB RESCUE INC",
@@ -483,25 +543,49 @@
   "name": "ANIMAL RESCUE SQUAD INC",
   "city": "Dyer",
   "ein": "263595584",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bbb.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "SOUTHERN INDIANA ANIMAL RESCUE SIR INCORPORATED",
   "city": "New Washingtn",
   "ein": "263751831",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "JOEYS HOME SENIOR DOG RESCUE",
   "city": "Terre Haute",
   "ein": "263999360",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "getholdings.com",
+   "adoptapet.com",
+   "yahoo.com"
+  ]
  },
  {
   "name": "ANIMAL ADOPTION NETWORK INC",
   "city": "Laconia",
   "ein": "264020112",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "SOUTH CENTRAL NEWFOUNDLAND RESCUE",
@@ -519,7 +603,13 @@
   "name": "MERCY RESCUE & ADOPTION OF JENNINGS COUNTY INC",
   "city": "Vernon",
   "ein": "264810029",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "gudsy.org"
+  ]
  },
  {
   "name": "INTERNATIONAL ASSOCIATION FOR ANIMAL HOSPICE AND PALLIATIVE CARE",
@@ -531,7 +621,9 @@
   "name": "FRIENDS OF FERDINAND INDIANA INC",
   "city": "Mooresville",
   "ein": "270131224",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "Thoroughbred ex-racehorse aftercare (own site read)"
  },
  {
   "name": "ELKHART COUNTY FERAL CAT COALITION INCORPORATED",
@@ -549,7 +641,8 @@
   "name": "OMNIHORSE",
   "city": "Martinsville",
   "ein": "271778855",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horse by name"
  },
  {
   "name": "FOREVER FRIENDS GREAT DANE RESCUE INC",
