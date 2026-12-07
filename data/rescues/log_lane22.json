@@ -118,5 +118,19 @@
   "todo_left": 422,
   "searches": 0,
   "note": "VA: all 50 guessed-site groups written (39 full records, 8 not_rescue, 3 guess_rejected); MO: 32 pre-read/guessed groups written as full records, 8 not_rescue; ID: 2 guesses rejected (CA group, spam page), rows left todo. Left todo: VA 4 pre-read groups whose pages came back empty, MO Cuddle Cat Rescue (site is a spam page) and the remaining no-website groups. AR has no todo left. Search method not started this run."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "VA, MO, ID",
+  "step": "3b search method",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 422,
+  "searches": 0,
+  "note": "WebSearch returned HTTP 429 (rate limited) on 3 tries spread over ~4 minutes; stopped per rules, all groups left todo. AR has none left."
  }
 ]
