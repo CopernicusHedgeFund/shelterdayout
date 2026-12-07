@@ -794,5 +794,19 @@
   "todo_left": 150,
   "note": "lane 6: no pre-read parts left in AZ/WA/SC/NV/NE/AK; searched OH (search_lanes OH/MD/HI=6), 3 searches per group, all directory-only results",
   "_run": "lane6-s54"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "AZ/WA/SC/NV/NE/AK",
+  "step": "3a",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "lane 6: no pre-read parts left in any lane-6 state (all pre-read groups finished). Address pass: 3 SC records (Google Sites) could not be read by the page reader (ok:false), left without addr_pass. No search run this firing (fast path only).",
+  "_run": "lane6-s55"
  }
 ]
