@@ -268,5 +268,19 @@
   "skipped": 0,
   "todo_left": 133,
   "note": "3 searches per group (New Orleans, Shreveport, Baton Rouge rows). WA has no todo left. Page reader dispatch denied by permission classifier, so Louisiana SPCA saved with url + reread:true (la-spca.org seen in results); all other groups only showed directories. Stopped for context budget; remaining LA, then NM, MS, ME left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "NM, MS, LA, ME",
+  "step": "3a pre-read parts, then 3b search",
+  "groups_checked": 17,
+  "records_saved": 14,
+  "with_page": null,
+  "name_only": 3,
+  "existing": 0,
+  "skipped": 3,
+  "searches_run": 0,
+  "todo_left": 338,
+  "note": "17 pre-read groups finished from rescue-pages parts (NM 5, MS 10, LA 1, ME 1); 3 marked not_rescue (sanctuaries). WebSearch returned HTTP 429 rate limit on every call (5 tries over ~5 minutes), so no search-method groups were done; all remaining groups left todo. Page reader not used."
  }
 ]
