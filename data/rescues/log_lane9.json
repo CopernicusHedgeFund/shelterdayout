@@ -110,5 +110,19 @@
   "skipped": 0,
   "todo_left": 317,
   "note": "Stopped early because search-result text filled working context, not because the search tool stopped. Liberty Humane Society: own site found in results (libertyhumane.nationbuilder.com) but page reader returned HTTP 403 twice; saved with url and reread:true. Other 9 are name-only (directories only in results). Registry rows carry q and saw."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "NJ",
+  "step": "run 9, lane 9 (search method)",
+  "groups_checked": 9,
+  "searches": 28,
+  "records_saved": 8,
+  "with_page": 0,
+  "name_only": 8,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 308,
+  "note": "in progress"
  }
 ]
