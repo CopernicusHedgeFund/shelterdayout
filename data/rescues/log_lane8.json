@@ -893,5 +893,23 @@
    "KS": 138,
    "NH": 74
   }
+ },
+ {
+  "date": "2026-12-07",
+  "state": "VA, PA",
+  "step": "3b search (pre-read parts and address pass already finished in lane-8 states; search_lanes for lane 8: VA, PA, AL, WI, ND); 3 WebSearch calls per group (~153 calls), directory results only, no group's own website found; 1 group (Luck of the Irish Animal Rescue, VA) marked gone: Loudoun County news of leaders sentenced for animal cruelty, no site found",
+  "groups_checked": 47,
+  "records_saved": 46,
+  "with_page": 0,
+  "name_only": 46,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": {
+   "VA": 0,
+   "PA": 178,
+   "AL": 290,
+   "WI": 0,
+   "ND": 34
+  }
  }
 ]
