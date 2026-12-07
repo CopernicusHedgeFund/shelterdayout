@@ -422,5 +422,19 @@
   "note": "MI finished (last 6 todo, all name-only; SafeHaven Humane Society site found was Oregon, not Ionia MI, so rejected). PA: 20 groups name-only (q=3 each, directories only). Skipped the guessed-site upgrade (12 PA/54 MI guessed-site name-only records) per prompt. Stopped on context budget, rest of PA todo.",
   "mi_todo_left": 0,
   "pa_todo_left": 187
+ },
+ {
+  "date": "2026-12-07",
+  "state": "PA",
+  "step": "3a-0 guessed sites + 3b search",
+  "batch": "run5",
+  "groups_checked": 24,
+  "searches": 31,
+  "records_saved": 22,
+  "name_only": 12,
+  "existing": 0,
+  "note": "10 full records from guessed-site parts 19/20, 2 not_rescue. 12 searched groups: 5 own websites found but unread (reread:true) because page-reader dispatch was denied by the auto-mode classifier (not retried, no workaround); rest name-only. Stopped on context budget.",
+  "pa_todo_left": 175,
+  "mi_todo_left": 0
  }
 ]
