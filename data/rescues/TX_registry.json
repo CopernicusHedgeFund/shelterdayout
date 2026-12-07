@@ -27,7 +27,8 @@
   "name": "LUCYS LOST LOVED ONES",
   "city": "Fort Worth",
   "ein": "010951898",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "TIBETAN MASTIFF RESCUE INC",
@@ -355,7 +356,8 @@
   "name": "FURRY FRIENDZY",
   "city": "Kaufman",
   "ein": "201502600",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FRIENDS OF RESCUE ANIMALS",
@@ -519,7 +521,9 @@
   "name": "MANS BEST FRIEND ANIMAL SHELTER",
   "city": "Beaumont",
   "ein": "203856753",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "CASTROVILLE NIP & TUCK",
@@ -709,7 +713,8 @@
   "name": "SMALL CHANCE RESCUE",
   "city": "Austin",
   "ein": "208267990",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MARS RESCUE INC",
@@ -1474,7 +1479,8 @@
   "name": "ALWAYS RESCUE INC",
   "city": "Wills Point",
   "ein": "271347946",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "GOLDEN RETRIEVER RESCUE ALLIANCE",
@@ -2031,7 +2037,8 @@
    "petfinder.com",
    "adoptapet.com",
    "northtexasgivingday.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FRIENDS OF TRI-CITY ANIMAL SHELTER",
@@ -2147,7 +2154,7 @@
   "name": "ANIMALS RIGHT TO LIFE",
   "city": "Woodway",
   "ein": "331344099",
-  "status": "done",
+  "status": "not_rescue",
   "recheck": "2026-12-06",
   "q": 3,
   "saw": [
@@ -2630,7 +2637,7 @@
   "name": "SAFE LAMPASAS",
   "city": "Lampasas",
   "ein": "333464979",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "THAT CRAZY DOG LADY",
@@ -2756,7 +2763,7 @@
   "name": "ANIMAL RELIEF NETWORK",
   "city": "Austin",
   "ein": "333924217",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "MERCY FOUR PAWS AND CLAWS",
@@ -2861,7 +2868,8 @@
   "name": "LOTTA DOGS RESCUE INC",
   "city": "Cleveland",
   "ein": "334265537",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CASA SEGURA HOUSE OF HOPE INC",
@@ -3084,7 +3092,8 @@
   "name": "CANINE CARE PROJECT INC",
   "city": "Frisco",
   "ein": "335010385",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MY LITTLE WORLD OF RESCUE INC",
@@ -3176,7 +3185,8 @@
   "name": "ANGIES FRIENDS",
   "city": "Dallas",
   "ein": "352326207",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LEAGUE OF ANIMAL PROTECTORS",
@@ -3283,14 +3293,15 @@
   "name": "TRUE HEART ALLIANCE INC",
   "city": "Austin",
   "ein": "365146687",
-  "status": "done",
+  "status": "not_rescue",
   "recheck": "2026-12-06",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "humaneheroes.org",
    "idealist.org"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "SHIH TZU ADOPTION AND RESCUE SOCIETY OF TEXAS",
@@ -3577,7 +3588,7 @@
   "name": "PAWS 4 CHRIST FOUNDATION",
   "city": "Spring",
   "ein": "392873843",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "pawsforchrist.com",
@@ -3914,7 +3925,8 @@
   "q": 3,
   "saw": [
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PAWS OF KINDNESS RESCUE",
@@ -4334,7 +4346,8 @@
   "name": "PINEYWOODS PAWS ANIMAL RESCUE",
   "city": "Hemphill",
   "ein": "413111920",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CHASETAIL FOUNDATION",
@@ -4346,7 +4359,7 @@
   "name": "NEW BEGINNINGS FERAL FELINE SANCTUARY",
   "city": "Jacksonville",
   "ein": "413161852",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "getholdings.com",
@@ -4364,7 +4377,7 @@
   "name": "GRACE FOR PAWS",
   "city": "El Paso",
   "ein": "413171190",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "LITTLE BLESSINGS KITTEN SANCTUARY",
@@ -4525,7 +4538,8 @@
   "name": "BORDER KITTY RESCUE",
   "city": "League City",
   "ein": "413819138",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "WONDERS & WHISKERS",
@@ -4560,7 +4574,8 @@
   "name": "ALLEY CATS RESCUE ODESSA",
   "city": "Austin",
   "ein": "413952866",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "THE@CASPER FOUNDATION",
@@ -4616,7 +4631,8 @@
   "name": "SAINTS LEGACY BALTOS MISSION",
   "city": "Austin",
   "ein": "414134090",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "POOKIES PLACE CAT RESCUE AND SANCTU ARY",
@@ -4806,7 +4822,7 @@
   "name": "SPIRIT WALKER RANCH",
   "city": "Argyle",
   "ein": "414978771",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "CHIHUAHUAN DESERT ANIMAL SHELTER AN D SANCTUARY",
@@ -4943,7 +4959,8 @@
   "name": "AUSTIN BOXER RESCUE",
   "city": "Austin",
   "ein": "421688441",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PUG HEARTS HOUSTON PUG RESCUE",
@@ -5094,7 +5111,7 @@
   "name": "SILVER PAWS AND PATRIOTS",
   "city": "San Antonio",
   "ein": "422277857",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "mightycause.com",
@@ -5152,7 +5169,8 @@
    "chewy.com",
    "adoptapet.com",
    "tnrtexas.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BAILEYS HELPING PAWS",
@@ -5183,7 +5201,8 @@
   "city": "Houston",
   "ein": "422561431",
   "status": "done",
-  "note": "no website of its own found"
+  "note": "no website of its own found",
+  "from_guess": true
  },
  {
   "name": "PAWFECT DOG DEN RESCUE",
@@ -5200,7 +5219,8 @@
   "saw": [
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "EQUINE SHIELD FOUNDATION",
@@ -5270,7 +5290,8 @@
   "name": "ROCKYS RESCUE RANCH FOUNDATION",
   "city": "Dallas",
   "ein": "423041982",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "RUSSOS RAINBOW ANIMAL RESCUE",
@@ -5287,7 +5308,8 @@
   "name": "TEXAS HUMANE SOCIETY",
   "city": "Austin",
   "ein": "423192754",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SCENIC RIVERS RESCUE RANCH",
@@ -5529,7 +5551,8 @@
    "adoptapet.com",
    "gofundme.com",
    "causeiq.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FRIENDS OF ANTONIO GARCIA INC",
@@ -6054,7 +6077,8 @@
   "name": "SAVE TEXAS K9S INC",
   "city": "Collinsville",
   "ein": "454717794",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FRIENDS OF ANIMAL RESCUE",
@@ -6691,7 +6715,8 @@
   "name": "AUSTIN BULLDOG RESCUE",
   "city": "Austin",
   "ein": "463292327",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FURRY FRIENDS ANIMAL RESCUE",
@@ -6915,7 +6940,8 @@
    "petfinder.com",
    "adoptapet.com",
    "levellandtexas.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "365 PET CONNECTION",
@@ -7246,7 +7272,7 @@
   "name": "RAGTAG RESCUE INCORPORATED",
   "city": "Ben Wheeler",
   "ein": "471841527",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "TAILS 2 WHISKERS INC",
@@ -7535,7 +7561,7 @@
   "name": "ROWDY GIRL SANCTUARY INC",
   "city": "Waelder",
   "ein": "473375043",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "BAV - BRAVEHEART ANIMAL VOLUNTEERS",
@@ -7804,7 +7830,8 @@
    "petfinder.com",
    "propublica.org",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ONE BY ONE PET RESCUE INC",
@@ -8253,7 +8280,8 @@
   "name": "HUMANE SOCIETY OF KERRVILLE",
   "city": "Kerrville",
   "ein": "742388500",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HILL COUNTRY ANIMAL LEAGUE SPCA INC",
@@ -8478,7 +8506,8 @@
   "name": "GOLD RIBBON RESCUE",
   "city": "Austin",
   "ein": "742897409",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LAB PACK RESCUE",
@@ -8813,7 +8842,8 @@
   "name": "ALPINE HUMANE SOCIETY",
   "city": "Alpine",
   "ein": "752070318",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HAPPY DAYS HUMANE SOCIETY",
@@ -8926,7 +8956,8 @@
    "adoptapet.com",
    "uta.edu",
    "getholdings.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "NORTH TEXAS RABBIT SANCTUARY CORP",
