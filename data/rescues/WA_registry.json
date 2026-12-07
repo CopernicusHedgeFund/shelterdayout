@@ -837,7 +837,9 @@
   "name": "Humane Society For Seattle-King Co",
   "city": "Bellevue",
   "ein": "910282060",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "Seattle Humane (Bellevue), already in data/sweep/WA.json"
  },
  {
   "name": "Pawsitive Alliance",
@@ -1093,7 +1095,13 @@
   "name": "Their Voice",
   "city": "Bremerton",
   "ein": "821878018",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "adoptapet.com",
+   "kitsap.gov"
+  ]
  },
  {
   "name": "Binky Bunny Tales Rescue",
@@ -1135,7 +1143,13 @@
   "name": "Paws & Claws Animal Rescue",
   "city": "Puyallup",
   "ein": "911536333",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "causeiq.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Puget Sound Rescue",
@@ -1312,13 +1326,25 @@
   "name": "Lucky Paws Animal Advocates",
   "city": "Kent",
   "ein": "880653106",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Neko Node Foundation",
   "city": "Kent",
   "ein": "394943758",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "guidestar.org",
+   "getholdings.com"
+  ]
  },
  {
   "name": "Scottish Terrier Rescue Northwest A Nonprofit Corporation",
@@ -1336,7 +1362,9 @@
   "name": "South Sound Critter Care",
   "city": "Kent",
   "ein": "800514486",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "wildlife care (Puget Sound WildCare / South Sound Critter Care)"
  },
  {
   "name": "Mercer Island-Eastside Orphans And Waifs",
@@ -1508,13 +1536,25 @@
   "name": "Paws And Claws Pet Rescue",
   "city": "Pasco",
   "ein": "922212866",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gudsy.org",
+   "getholdings.com"
+  ]
  },
  {
   "name": "Pet Over Population Prevention",
   "city": "Pasco",
   "ein": "911846733",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "Tri City Kitty Rescue",
@@ -1526,7 +1566,12 @@
   "name": "Watsons Paws For The Cause",
   "city": "Pasco",
   "ein": "831405851",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "give-freely.netlify.app",
+   "visittri-cities.com"
+  ]
  },
  {
   "name": "Humane Evacuation Animal Rescue Team - Heart",
@@ -1677,7 +1722,11 @@
   "name": "Traizen Haven",
   "city": "Woodinville",
   "ein": "852756862",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "hipcamp.com"
+  ]
  },
  {
   "name": "All Mutts Great And Small",
@@ -1782,13 +1831,22 @@
   "name": "Baysmoke Animal Rescue",
   "city": "Deer Park",
   "ein": "872346979",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Heaven Witha D Rescue",
   "city": "Deer Park",
   "ein": "842011518",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "news.dpgazette.com"
+  ]
  },
  {
   "name": "Northwest Great Dane Rescue",
