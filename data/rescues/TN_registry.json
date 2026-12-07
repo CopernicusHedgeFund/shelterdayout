@@ -565,7 +565,8 @@
   "name": "ANIMAL CARE AND CONTROL ASSOCIATION OF TN INC",
   "city": "Knoxville",
   "ein": "473472487",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Animal Care and Control Association of TN: professional/advocacy association by name, not an adopting rescue"
  },
  {
   "name": "CHAINFREE USA",
@@ -577,7 +578,13 @@
   "name": "EAST TENNESSEE BORDER COLLIE RESCUE INC",
   "city": "Knoxville",
   "ein": "300142568",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "EXOTIC PET WONDERLAND",
@@ -595,19 +602,37 @@
   "name": "GALE LOVES DOGS INC",
   "city": "Knoxville",
   "ein": "334566501",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "rover.com",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "GREYHOUND RETIREMENT FOUNDATION OF TENNESSEE INC",
   "city": "Knoxville",
   "ein": "621865409",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "HAPPY PAWS KITTEN RESCUE",
   "city": "Knoxville",
   "ein": "473636271",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "werescue.pet"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF THE TENNESSEE VALLEY INC",
@@ -626,13 +651,25 @@
   "name": "MILES TO GO RESCUE AND RE-PURPOSE",
   "city": "Knoxville",
   "ein": "332054932",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "runsignup.com",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "MILLIES PLACE - FUREVER HOME & RESCUE INC",
   "city": "Knoxville",
   "ein": "872307304",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "OPERATION BUN BUN RESCUE INC",
@@ -723,7 +760,9 @@
   "name": "ANIMAL CARE TR",
   "city": "Chattanooga",
   "ein": "010824858",
-  "status": "todo"
+  "status": "existing",
+  "q": 2,
+  "note": "Animal Care Trust dba McKamey Animal Center, Chattanooga (our shelter listing McKamey Animal Center)"
  },
  {
   "name": "CATS ARE TOTALLY SPECIAL INC",
@@ -754,7 +793,13 @@
   "name": "DRAGONFLY AFFECT",
   "city": "Chattanooga",
   "ein": "850664055",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "zeffy.com",
+   "guidestar.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "FOR THE LOVE OF DOGS",
@@ -822,7 +867,13 @@
   "name": "SHIVA FOUNDATION",
   "city": "Chattanooga",
   "ein": "333830696",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "newschannel9.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "SOUTHERN COMFORT MALTESE RESCUE",
@@ -865,13 +916,25 @@
   "name": "TROOPERS TREASURES",
   "city": "Chattanooga",
   "ein": "274422651",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "YOUR LOCAL FUR MAMA",
   "city": "Chattanooga",
   "ein": "993043889",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "ALMOST HOME ANIMAL RESCUE OF RUTHERFORD COUNTY",
