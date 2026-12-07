@@ -221,5 +221,33 @@
   "skipped": 4,
   "todo_left": 149,
   "note": "run 2 (Dec 7): IN groups worked in city order Fort Wayne..Dyer; WV not reached. Search tool rate-limited at start (429), recovered. 2 full records (Lazy Cat Lounge, My New Cat Rescue); rest name-only with q=3 or existing/not_rescue."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WV",
+  "step": "3a pre-read part 5",
+  "groups_checked": 10,
+  "searches": 0,
+  "records_saved": 5,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 4,
+  "todo_left": 17,
+  "note": "run 3 (Dec 7): WV pre-read part 5 only (4 guessed-site groups + 6 earlier). 5 records (Cause for Paws, Cuter Cat, Appalachian Peace Paws, Riverside Kitten, WV Meowtainears), 3 not_rescue (Race 2 Roam horses, Proveniq tech foundation, Radha feral sanctuary), 1 gone (Freedom Hearts closed adoptions), 1 guess rejected (Huntington Humane Society guess was Huntington County, Indiana). WV search groups not reached."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IN",
+  "step": "3b search",
+  "groups_checked": 59,
+  "searches": 135,
+  "records_saved": 32,
+  "with_page": 0,
+  "name_only": 32,
+  "existing": 21,
+  "skipped": 6,
+  "todo_left": 90,
+  "note": "run 3 (Dec 7): 45 IN groups searched (q=3 each, 135 searches), 32 name-only, 12 existing (matched our sweep listings by name/EIN), 1 not_rescue (endowment fund); plus 9 existing and 5 not_rescue by name/sweep match with no search. No group showed its own site in results. Lesson: check data/sweep/IN.json before searching."
  }
 ]

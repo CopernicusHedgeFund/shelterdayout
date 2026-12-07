@@ -2401,25 +2401,50 @@
   "name": "NEW HOPE PET RESCUE",
   "city": "Syracuse",
   "ein": "450538657",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "townepost.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "FRENZY ANIMAL RESCUE INC",
   "city": "New Palestine",
   "ein": "450543084",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "SECOND CHANCE FARMS INC",
   "city": "Ridgeville",
   "ein": "451589402",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "propublica.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "FULTON COUNTY ANIMAL ADOPTION AND EDUCATION CENTER INC",
   "city": "Rochester",
   "ein": "451601406",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "note": "our listing: Fulton County Animal Center (Rochester); adoptapet profile for this EIN is titled Fulton County Animal Center",
+  "saw": [
+   "adoptapet.com",
+   "mapquest.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "LAKESHORE PAWS INC",
@@ -2481,7 +2506,13 @@
   "name": "PAWS N CLAWS ANIMAL SHELTER INC",
   "city": "Attica",
   "ein": "452885893",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "FRISKY FELINES FOUNDATION",
