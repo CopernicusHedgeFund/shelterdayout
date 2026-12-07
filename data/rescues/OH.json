@@ -3903,15 +3903,6 @@
  },
  {
   "state": "OH",
-  "org": "Ohio Pug Rescue",
-  "city": "Columbus",
-  "ein": "311748269",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "OH",
   "org": "Adopt A Husky Ohio Inc",
   "city": "Cleveland",
   "ein": "275127152",
@@ -4239,15 +4230,6 @@
   "org": "Amigos Animal Rescue Inc",
   "city": "Dayton",
   "ein": "393650257",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "OH",
-  "org": "Badass Bulldog Rescue Inc",
-  "city": "Dayton",
-  "ein": "873010285",
   "source": "irs",
   "checked_on": "2026-12-05",
   "addr_pass": "2026-12-05"
@@ -4919,15 +4901,6 @@
  },
  {
   "state": "OH",
-  "org": "Purrgatory Cat Rescue",
-  "city": "Delaware",
-  "ein": "990798599",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
   "org": "Friends for Paws",
   "city": "Cortland",
   "ein": "113725395",
@@ -5225,15 +5198,6 @@
  },
  {
   "state": "OH",
-  "org": "Animal Pawtectors",
-  "city": "Cortland",
-  "ein": "453675297",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
   "org": "Lilly's Helping Paws",
   "city": "Cuyahoga Fls",
   "ein": "934869005",
@@ -5246,15 +5210,6 @@
   "org": "Fischer's Feline Rescue LLC",
   "city": "Defiance",
   "ein": "874528391",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
-  "org": "Fort Defiance Humane Society Inc",
-  "city": "Defiance",
-  "ein": "341008989",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -6296,27 +6251,9 @@
  },
  {
   "state": "OH",
-  "org": "Pet Guards Inc",
-  "city": "Cuyahoga Fls",
-  "ein": "341635682",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
   "org": "Shelter Pet Studio",
   "city": "Cuyahoga Fls",
   "ein": "834589616",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
-  "org": "Ohio Pet Charities",
-  "city": "Dublin",
-  "ein": "474374667",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -7301,15 +7238,6 @@
  },
  {
   "state": "OH",
-  "org": "Voices of the Trumbull Pound Dogs",
-  "city": "Cortland",
-  "ein": "821133189",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "OH",
   "org": "Tabby Tails Cat Rescue",
   "city": "Custar",
   "ein": "851033917",
@@ -7319,27 +7247,9 @@
  },
  {
   "state": "OH",
-  "org": "Paws and Prayers Inc",
-  "city": "Cuyahoga Falls",
-  "ein": "341962067",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "OH",
   "org": "Society for the Improvement of Conditions for Stray Animals",
   "city": "Dayton",
   "ein": "237367199",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "OH",
-  "org": "Animal Health Organization",
-  "city": "Delaware",
-  "ein": "821260951",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -8631,6 +8541,325 @@
   "foster_terms": "Rescue covers vet expenses and supplies such as food, crates and toys",
   "state": "OH",
   "ein": "311648642",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Ohio Pug Rescue, Inc.",
+  "city": "Columbus",
+  "foster_based": true,
+  "url": "https://ohiopugrescue.org",
+  "adopt_url": "https://ohiopugrescue.org/onlineapp/",
+  "apply_url": "https://ohiopugrescue.org/onlineapp/",
+  "events_url": "https://ohiopugrescue.org/events.php",
+  "animals": "Dogs",
+  "focus": "Pugs of any age, condition or health, including seniors",
+  "breeds": [
+   "Pug"
+  ],
+  "serves": "Ohio only",
+  "adopt_area_rule": "Does not adopt outside Ohio, no exceptions",
+  "nonprofit": "501(c)(3)",
+  "included": [
+   "veterinary exam",
+   "spay/neuter",
+   "vaccines including rabies",
+   "heartworm test",
+   "microchip"
+  ],
+  "requirements": [
+   "Age 18 or older",
+   "Telephone interview",
+   "Home visit",
+   "Ohio residents only"
+  ],
+  "home_visit": true,
+  "meet": "After matching, the rescue arranges a home visit; pugs live in foster homes.",
+  "about": "Ohio Pug Rescue is an all-volunteer group that has run surrender, foster and placement services for needy pugs in Ohio for more than twenty years, taking dogs of any age or condition as funds and space allow. Each pug is examined by a vet, spayed or neutered, vaccinated, heartworm tested and microchipped before adoption. Adopters in Ohio apply online, complete a phone interview, and are matched to a pug by an adoption committee before a home visit is arranged.",
+  "process": [
+   "Submit the online adoption application",
+   "A volunteer holds a telephone interview",
+   "The adoption committee matches you with a pug",
+   "A coordinator shares details and photos by email",
+   "A home visit is set up before the adoption"
+  ],
+  "surrender": "Runs a surrender program for pugs in Ohio",
+  "volunteer_roles": [
+   "foster"
+  ],
+  "state": "OH",
+  "ein": "311748269",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Animal Pawtectors",
+  "city": "Cortland",
+  "foster_based": true,
+  "url": "https://www.animalpawtectors.org/",
+  "adopt_url": "https://www.animalpawtectors.org/adopt-a-dog/",
+  "apply_url": "https://www.animalpawtectors.org/adopt-a-dog/",
+  "foster_url": "https://www.animalpawtectors.org/fostering/",
+  "volunteer_url": "https://www.animalpawtectors.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Foster-based rescue with a low-cost spay and neuter mission",
+  "serves": "Trumbull County area, Ohio",
+  "meet": "After approval, you meet the foster; there is no shelter building.",
+  "home_visit": true,
+  "return_policy": "Will always welcome a returned pet back",
+  "about": "Animal Pawtectors is a foster-based dog and cat rescue in Cortland, Ohio whose mission is low-cost, high-volume spay and neuter as a way to reduce pet overpopulation. It has no building, so it takes in an animal only when a foster home is available, then provides veterinary care, rehabilitation and spay or neuter before placing the pet. Animals go to the most qualified applicant rather than first come, first served, and the adoption contract is signed at a meeting in the adopter's home.",
+  "process": [
+   "Submit the adoption application",
+   "Once approved, the rescue calls to discuss whether the animal is a good fit",
+   "Meet the dog or cat with its foster",
+   "Meet again in your home to sign the adoption contract and pay the fee"
+  ],
+  "requirements": [
+   "Approved application before meeting the animal"
+  ],
+  "volunteer_roles": [
+   "foster",
+   "volunteer"
+  ],
+  "services": [
+   "low-cost spay/neuter"
+  ],
+  "state": "OH",
+  "ein": "453675297",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Paws and Prayers",
+  "city": "Cuyahoga Falls",
+  "foster_based": true,
+  "url": "https://pawsandprayers.org",
+  "adopt_url": "https://pawsandprayers.org/adoption-application/adoptable-dogs/",
+  "apply_url": "https://pawsandprayers.org/adoption-application/",
+  "foster_url": "https://pawsandprayers.org",
+  "volunteer_url": "https://pawsandprayers.org",
+  "events_url": "https://pawsandprayers.org",
+  "animals": "Dogs, Cats",
+  "focus": "Dogs and cats from local animal control facilities and other rescue situations",
+  "serves": "Northeast Ohio and beyond",
+  "meet": "There are no public visiting hours; an approved applicant arranges a meet and greet with the pet's foster, and pets also attend weekend adoption events at local pet stores.",
+  "partner_locations": [
+   {
+    "name": "Tractor Supply",
+    "city": "Chapel Hill",
+    "when": "Saturday adoption events"
+   },
+   {
+    "name": "PetSmart",
+    "city": "Montrose",
+    "when": "Saturday adoption events"
+   },
+   {
+    "name": "PetSmart",
+    "city": "Medina",
+    "when": "Saturday adoption events"
+   },
+   {
+    "name": "Hollywood Feed",
+    "city": "Canton",
+    "when": "Saturday adoption events"
+   }
+  ],
+  "requirements": [
+   "Pre-approved application on file before meeting a pet",
+   "Permission for the group to contact current and former vets and your landlord",
+   "Applications stay on file for 6 months"
+  ],
+  "about": "Paws and Prayers is a foster-based rescue in Cuyahoga Falls, Ohio that pulls dogs and cats from local animal control facilities and other rescue situations and serves northeast Ohio and beyond. Many dogs and some cats live in foster homes, and the group does not run a public adoption center for dogs. Adoptable pets also appear at weekend adoption events at pet stores around the region. Adopters must have an approved application on file before scheduling a meet and greet.",
+  "process": [
+   "Fill out the adoption application and give vet and landlord permission",
+   "Application is reviewed and approved",
+   "The foster arranges a one-on-one meet and greet",
+   "Finalize the adoption"
+  ],
+  "surrender": "Has a Surrender a Pet page and rehoming resources",
+  "email_main": "info@pawsandprayers.org",
+  "state": "OH",
+  "ein": "341962067",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Badass Bulldog Rescue",
+  "city": "Dayton",
+  "foster_based": true,
+  "url": "https://www.badassbulldog.org/",
+  "adopt_url": "https://www.badassbulldog.org/adoptable-dogs",
+  "apply_url": "https://www.badassbulldog.org/adoption-process",
+  "foster_url": "https://www.badassbulldog.org/general-9",
+  "founded": 2021,
+  "animals": "Dogs",
+  "focus": "Bulldogs and bully breeds, including dogs with medical needs",
+  "breeds": [
+   "Bulldogs",
+   "bully breeds"
+  ],
+  "placed": "239 adoptions in 2024",
+  "requirements": [
+   "All resident dogs and cats vaccinated, spayed or neutered, and on flea, tick and heartworm prevention",
+   "All family members and pets present at the meet and greet",
+   "Separate application for each dog"
+  ],
+  "home_visit": true,
+  "meet": "After a phone screen, a home visit and/or meet and greet is arranged; all family members and pets must attend.",
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "heartworm test",
+   "microchip",
+   "general physical"
+  ],
+  "trial_adoption": "No trial periods",
+  "about": "Badass Bulldog Rescue is a Dayton, Ohio rescue for bulldogs and bully breeds, formed in 2021. Every dog lives in a foster home until adopted. In 2024 it reported 206 intakes and 239 adoptions. Dogs are spayed or neutered, vaccinated, heartworm tested, microchipped and examined before placement, and sick or recovering dogs are not placed until they are well. People who want to adopt a bulldog in Dayton apply for each dog they like.",
+  "process": [
+   "Fill out the application for the specific dog",
+   "The board reviews applications and checks with vets",
+   "Top applicants have a phone screen with the foster or a board member",
+   "Home visit and/or meet and greet with the whole family and pets"
+  ],
+  "services": [
+   "surrender form",
+   "advocacy and education"
+  ],
+  "foster_terms": "Rescue covers vetting and most supplies; fosters need vaccinated resident pets, landlord approval if renting, and space to separate dogs",
+  "state": "OH",
+  "ein": "873010285",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Fort Defiance Humane Society",
+  "city": "Defiance",
+  "foster_based": false,
+  "url": "https://fortdefiancehumanesociety.org",
+  "adopt_url": "https://fortdefiancehumanesociety.org/adopt/",
+  "donate_url": "https://fortdefiancehumanesociety.org",
+  "animals": "Dogs, Cats",
+  "focus": "Shelter for homeless, sick, injured and abused animals in Defiance County",
+  "serves": "Defiance County, Ohio",
+  "fees": "Dogs $250 (some $290); cats $90 to $170",
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "testing",
+   "vaccinations"
+  ],
+  "hours": "Monday-Friday 11 a.m.-4 p.m.; Saturday and Sunday by appointment for meet and greets with an approved application",
+  "meet": "An approved adoption application is required to schedule a meet and greet appointment.",
+  "address": "7169 State Route 15, Defiance, OH 43512",
+  "mailing": "PO Box 2, Defiance, OH 43512",
+  "zip": "43512",
+  "phone": "419-658-2298",
+  "email_main": "newbestfriend@fortdefiancehumanesociety.org",
+  "about": "Fort Defiance Humane Society is an animal shelter in Defiance, Ohio whose mission is to rescue, heal, adopt out and advocate for homeless, sick, injured and abused animals. It lists adoptable dogs, cats and other animals online with fees, and spay or neuter, microchip, testing and vaccination are included in the price. An approved adoption application is required before a meet and greet appointment, and a capital campaign is under way to build a new facility.",
+  "process": [
+   "Submit an adoption application",
+   "Once approved, schedule a meet and greet",
+   "Pay the adoption fee for the dog or cat"
+  ],
+  "requirements": [
+   "Approved adoption application before meeting animals"
+  ],
+  "volunteer_roles": [
+   "volunteers"
+  ],
+  "state": "OH",
+  "ein": "341008989",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "The Animal Health Organization",
+  "city": "Delaware",
+  "foster_based": true,
+  "url": "https://animalhealth.org",
+  "adopt_url": "https://animalhealth.org/animal-rescue-%26-adoption",
+  "animals": "Dogs, Cats",
+  "focus": "Veterinary hospital group with a rescue and adoption program",
+  "serves": "Central Ohio",
+  "phone": "740-549-1950",
+  "email_main": "Contact@AnimalHealth.org",
+  "surrender": "Accepts owner surrenders only after a talk with its Shelter Diversion department",
+  "services": [
+   "veterinary hospital",
+   "shelter diversion",
+   "community outreach",
+   "TAHO pharmacy"
+  ],
+  "about": "The Animal Health Organization is a central Ohio animal welfare corporation based in Delaware with a veterinary hospital, a shelter diversion program and a rescue and adoption program. The rescue program takes unwanted animals from the streets and from shelters, gives them medical care, rehabilitation and training, and places them in homes. Owner surrenders are accepted only after the person speaks with the Shelter Diversion team about alternatives, and foster parents are recruited for animals in the program.",
+  "foster_terms": "Fostering is offered through the rescue program",
+  "state": "OH",
+  "ein": "821260951",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Purrgatory Cat Rescue",
+  "city": "Delaware",
+  "foster_based": true,
+  "url": "https://www.purrgatorycatrescue.com/",
+  "adopt_url": "https://www.purrgatorycatrescue.com/adopt",
+  "apply_url": "https://www.purrgatorycatrescue.com/adopt",
+  "foster_url": "https://www.purrgatorycatrescue.com/become-a-foster",
+  "volunteer_url": "https://www.purrgatorycatrescue.com/become-a-volunteer",
+  "founded": 2024,
+  "nonprofit": "501(c)(3)",
+  "animals": "Cats",
+  "focus": "Cat rescue, education and trap-neuter-return in central Ohio",
+  "serves": "Central Ohio",
+  "fees": "$160 for one cat, $290 for a pair",
+  "fee_table": [
+   {
+    "who": "One cat",
+    "fee": "$160"
+   },
+   {
+    "who": "Pair of cats",
+    "fee": "$290"
+   }
+  ],
+  "included": [
+   "vet visits",
+   "microchip",
+   "necessary care"
+  ],
+  "requirements": [
+   "Applicants must be 21 or older"
+  ],
+  "meet": "Selected applicants meet the cats at their foster homes.",
+  "about": "Purrgatory Cat Rescue is a women-led, foster-based, volunteer-powered cat rescue in central Ohio, founded in February 2024. It rescues cats, runs trap-neuter-return efforts and offers education and surrender help. Anyone 21 or older can apply to adopt a cat, and adoption fees of $160 for one cat or $290 for two cover vet visits and microchips. Applicants are interviewed, and chosen adopters meet the cats at their foster homes.",
+  "process": [
+   "Apply to adopt if you are 21 or older",
+   "A leader schedules an adoption interview",
+   "Meet the cats at their foster home",
+   "Pay the adoption fee and take the cat home"
+  ],
+  "services": [
+   "trap-neuter-return",
+   "surrender help",
+   "education"
+  ],
+  "surrender": "Has a Surrender a Cat page",
+  "email_main": "purrgatorycatrescue@gmail.com",
+  "volunteer_roles": [
+   "TNR",
+   "tabling events",
+   "foster"
+  ],
+  "state": "OH",
+  "ein": "990798599",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"

@@ -1859,7 +1859,8 @@
   "name": "OHIO PUG RESCUE",
   "city": "Columbus",
   "ein": "311748269",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "OHIO QUARTER HORSE FOUNDATION",
@@ -2038,7 +2039,8 @@
   "name": "ANIMAL PAWTECTORS",
   "city": "Cortland",
   "ein": "453675297",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ANIMAL RESOURCE CENTER",
@@ -2069,7 +2071,7 @@
   "name": "VOICES OF THE TRUMBULL POUND DOGS",
   "city": "Cortland",
   "ein": "821133189",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
@@ -2117,7 +2119,8 @@
    "petfinder.com",
    "adoptapet.com",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "LILLYS HELPING PAWS",
@@ -2141,7 +2144,7 @@
   "name": "PET GUARDS INC",
   "city": "Cuyahoga Fls",
   "ein": "341635682",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
@@ -2176,7 +2179,8 @@
   "name": "BADASS BULLDOG RESCUE INC",
   "city": "Dayton",
   "ein": "873010285",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "BEAN TOE BUDDIES",
@@ -2260,7 +2264,8 @@
   "name": "FORT DEFIANCE HUMANE SOCIETY INC",
   "city": "Defiance",
   "ein": "341008989",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PUPPY LOVE RESCUE AND REHOMING",
@@ -2284,7 +2289,8 @@
    "adoptapet.com",
    "mapquest.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CANINE COLLECTIVE",
@@ -2302,7 +2308,8 @@
   "name": "PURRGATORY CAT RESCUE",
   "city": "Delaware",
   "ein": "990798599",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LIL BEAN KITTEN RESCUE",
@@ -2399,7 +2406,7 @@
   "name": "OHIO PET CHARITIES",
   "city": "Dublin",
   "ein": "474374667",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "dublinchamber.org",
