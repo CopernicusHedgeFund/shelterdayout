@@ -264,5 +264,19 @@
   "todo_left": 142,
   "note": "lane 13 run 18. GA has no todo left. OR: 43 pre-read groups (parts 11-16, mostly guessed sites) written from part text: 29 full records, 11 not_rescue, 3 guesses rejected (Lucky Pawz is an Iowa daycare, Whiskers Tails and Scales a Georgia pet transporter, Furever Feline a Hoboken cat sitter) and left todo. Then 36 groups searched by name with 71 WebSearch calls (q=2 each, q=1 for WAG clinic): 33 name-only (directories only in results), Aitutaki Community Cat Program (Cook Islands), Pro-Bone-O (vet help for homeless pets) and Willamette Animal Guild (spay/neuter clinic) marked not_rescue from results; Freedom for Great Apes, Hedgehog Welfare Society and National Finch and Softbill Society marked not_rescue by name only. No new own sites found by search. Page reader dispatch was refused by the permission classifier again (not worked around); Silverton/GA reread:true records remain unread. Pet Disease Alerts, Fidos Emergency Team, JDD Claussen Foundation (Salem) and Medford onward are still todo.",
   "_run": "lane13-s18"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OR",
+  "step": "3b search method (lane 13); GA has no todo left",
+  "groups_checked": 69,
+  "records_saved": 55,
+  "with_page": 0,
+  "name_only": 53,
+  "existing": 2,
+  "skipped": 12,
+  "todo_left": 73,
+  "note": "lane 13 run 19. 173 WebSearch calls (q=3 each unless noted). 53 name-only records (directories only in results); 2 with an own-site candidate saved url + reread:true because the page reader dispatch was refused by the permission classifier (not worked around): Pawsitive Souls (pawsitivesouls.squarespace.com) and Lucky Pawz Rescue (sites.google.com/view/luckypawzrescue, url_unverified). 2 existing (Klamath Humane Society = Klamath Animal Shelter, ARACEO = Blue Mountain Humane Association). 12 not_rescue: 7 by IRS name (horse, axolotl, bunny, spay/neuter, arts), Equamore and On Golden Rescue (farm/horse sanctuaries, from results), S Nipped (spay/neuter, from results), Diva Dogs (farm and wildlife) and All Gods Creatures Pet Food Program (by name). Next todo: Hunting Dog Protection Project, Vets Beyond the Wall, Whiskers Tails and Scales, Medford (Savannah Cat Care Fund) onward.",
+  "_run": "lane13-s19"
  }
 ]
