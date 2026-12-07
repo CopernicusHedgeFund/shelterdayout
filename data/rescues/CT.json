@@ -1750,15 +1750,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "061045973",
-  "state": "CT",
-  "org": "Adopt A Dog Inc.",
-  "city": "Greenwich",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "061132973",
   "state": "CT",
   "org": "Animal Friends Of Connecticut Inc.",
@@ -1822,28 +1813,10 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "061461251",
-  "state": "CT",
-  "org": "Animals For Life Inc.",
-  "city": "Naugatuck",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "061486514",
   "state": "CT",
   "org": "Rose Hope Animal Rescue And Refuge Inc.",
   "city": "Meriden",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "061506652",
-  "state": "CT",
-  "org": "Tara Farm Rescue",
-  "city": "Coventry",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -2002,15 +1975,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "205985062",
-  "state": "CT",
-  "org": "American Lab Rescue Inc.",
-  "city": "Tolland",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "222961804",
   "state": "CT",
   "org": "Abandoned Animals",
@@ -2108,15 +2072,6 @@
   "state": "CT",
   "org": "Valley Shore Animal Welfare Lea Gue Inc.",
   "city": "Westbrook",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "261169679",
-  "state": "CT",
-  "org": "Bikers Against Animal Cruelty Inc.",
-  "city": "North Haven",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -3052,5 +3007,198 @@
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CT",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "ein": "813666984",
+  "org": "East Coast Canine Rescue",
+  "city": "North Franklin",
+  "url": "https://www.eastcoastcaninerescue.org/",
+  "adopt_url": "https://www.eastcoastcaninerescue.org/adopt",
+  "apply_url": "https://www.eastcoastcaninerescue.org/adoption-application",
+  "foster_url": "https://www.eastcoastcaninerescue.org/foster",
+  "volunteer_url": "https://www.eastcoastcaninerescue.org/volunteer-application",
+  "events_url": "https://www.eastcoastcaninerescue.org/events",
+  "animals": "Dogs",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "home_visit": true,
+  "serves": "Northeast and Southeastern United States; adoption events in Connecticut and New Jersey",
+  "fees": "Dogs 8 weeks to 5 years $625; 5 to 10 years $500; seniors 10+ $350 (including tax)",
+  "fee_table": [
+   {
+    "who": "Dogs 8 weeks to 5 years",
+    "fee": "$625"
+   },
+   {
+    "who": "Dogs 5 to 10 years",
+    "fee": "$500"
+   },
+   {
+    "who": "Seniors 10+ years",
+    "fee": "$350"
+   }
+  ],
+  "requirements": [
+   "adopter at least 23 years old",
+   "virtual home visit by video covering every area of the home (within 7 days for event adoptions, with the dog present)",
+   "lease copy may be requested",
+   "alteration contract if the dog is not yet spayed or neutered"
+  ],
+  "adopt_area_rule": "Out-of-state adopters pick up dogs in one of the event states and follow their home state import laws; cannot adopt to Rhode Island residents (not licensed there); Massachusetts adopters quarantine the dog 2 days",
+  "about": "East Coast Canine Rescue is a 100% foster-based, volunteer 501(c)(3) dog rescue in North Franklin, Connecticut, serving the Northeast and Southeast. Dogs go straight into foster homes and are shown at adoption events in Connecticut and New Jersey. Adopters must be 23 or older, complete an application and a virtual home visit, and are then matched with a dog by a matching team. Fees run from $350 for seniors to $625 for young dogs.",
+  "process": [
+   "Submit the adoption application",
+   "Initial review, then a virtual home visit by video with a volunteer",
+   "Matching team talks through breed, size and temperament with approved adopters",
+   "Adopt at an event or by arrangement and pay the adoption fee"
+  ]
+ },
+ {
+  "state": "CT",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "ein": "843396166",
+  "org": "Fetching Hearts Rescue",
+  "city": "Enfield",
+  "url": "https://www.fetchingheartsrescue.org/",
+  "adopt_url": "https://www.fetchingheartsrescue.org/adoptable-dogs",
+  "apply_url": "https://www.fetchingheartsrescue.org/adoption-form-online",
+  "foster_url": "https://www.fetchingheartsrescue.org/foster",
+  "events_url": "https://www.fetchingheartsrescue.org/events",
+  "volunteer_url": "https://www.fetchingheartsrescue.org/volunteer",
+  "donate_url": "https://givebutter.com/BKCNoq",
+  "animals": "Dogs",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "serves": "Connecticut and New England",
+  "sources": "Connecticut animal control services and high-kill shelters across the South",
+  "about": "Fetching Hearts Rescue is a Connecticut-based, volunteer 501(c)(3) dog rescue in Enfield that rescues, rehabilitates and rehomes dogs that have been abused, neglected or abandoned. It partners with Connecticut animal control services and high-kill shelters in the South to take dogs of all ages, breeds and sizes, and places them through foster homes and adoption. It promotes responsible pet ownership and posts adoptable dogs and events on its site."
+ },
+ {
+  "state": "CT",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "ein": "844462672",
+  "org": "OakTree Crew",
+  "city": "Norwich",
+  "url": "https://www.oaktreecrew.org/",
+  "apply_url": "https://form.jotform.com/oaktreecrew/otc-cat-adoption-application",
+  "foster_url": "https://form.jotform.com/oaktreecrew/otc-foster-application",
+  "events_url": "https://www.oaktreecrew.org/upcoming-events",
+  "animals": "Cats, Dogs",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "requirements": [
+   "all adoptive applicants are screened",
+   "permanent indoor home"
+  ],
+  "about": "OakTree Crew, Inc. is an all-volunteer 501(c)(3) animal rescue in Norwich, Connecticut. It takes in abandoned and abused cats and dogs, nurses them back to health in a foster-based network, and aims to find each one a permanent indoor home. It also educates the public on spay/neuter, vaccinations, preventatives and training, and screens every adoption applicant to match animals with suitable families. A cat adoption application and foster application are on its site."
+ },
+ {
+  "state": "CT",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "ein": "844561546",
+  "org": "Sophia L'Orange Kitten Rescue",
+  "city": "Warren",
+  "url": "https://sophialorangekittenrescue.com",
+  "adopt_url": "https://sophialorangekittenrescue.com/adoptables",
+  "foster_url": "https://sophialorangekittenrescue.com/foster",
+  "email_main": "sophialorangekittenrescue@gmail.com",
+  "animals": "Cats",
+  "focus": "pregnant cats, nursing cats with kittens and orphan kittens",
+  "founded": 2013,
+  "foster_based": true,
+  "included": [
+   "age-appropriate vaccinations",
+   "spay/neuter",
+   "FeLV/FIV test"
+  ],
+  "about": "Sophia L'Orange Kitten Rescue is a foster-based rescue in Connecticut that takes in pregnant cats, nursing mothers with kittens and orphan kittens, keeps them in foster homes, provides veterinary care, and adopts them out to families. It has no shelter. Every adoptable animal is up to date on age-appropriate vaccinations, spayed or neutered and tested for FeLV and FIV. The rescue began in 2013 and relies on fosters, volunteers, donations and adoption fees.",
+  "fees": "$200 per kitten, paid at adoption by cash or check",
+  "home_visit": true,
+  "serves": "Connecticut (also operates in North Carolina)",
+  "process": [
+   "Complete the adoption application (a few days to process and verify)",
+   "Virtual home visit over video call (Zoom or Messenger)",
+   "Receive adoption preparation information, then pay the $200 fee per kitten at adoption by cash or check"
+  ]
+ },
+ {
+  "state": "CT",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "ein": "061461251",
+  "org": "Animals for Life",
+  "city": "Naugatuck",
+  "url": "https://animalsforlife.org",
+  "adopt_url": "https://animalsforlife.org/adopt/",
+  "events_url": "https://animalsforlife.org/upcoming-events/",
+  "volunteer_url": "https://animalsforlife.org/volunteer/",
+  "donate_url": "https://animalsforlife.org/donate/",
+  "phone": "(203) 267-6777",
+  "mailing": "PO Box 1481, Naugatuck, CT 06770",
+  "zip": "06770",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "founded": 1996,
+  "serves": "Connecticut",
+  "meet": "Shelter visiting hours are by appointment only.",
+  "about": "Animals for Life is a 501(c)(3) animal rescue in Naugatuck, Connecticut serving Connecticut communities since 1996. Its mission is the rescue, placement and care of animals in need through adoptive placements, advocacy and educational resources. Visits to the shelter are by appointment only, and adoptable animals, volunteer openings, events and its sponsor-a-cage program are listed on its website."
+ },
+ {
+  "state": "CT",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "ein": "061506652",
+  "org": "Tara Farm Rescue",
+  "city": "Coventry",
+  "url": "https://tarafarmrescue.org",
+  "adopt_url": "https://tarafarmrescue.org/animals-for-adoption",
+  "events_url": "https://tarafarmrescue.org/events",
+  "email_main": "Tarafarmrescue@gmail.com",
+  "phone": "860-729-4317",
+  "animals": "Farm animals, Dogs, Cats",
+  "founded": 1982,
+  "about": "Tara Farm Rescue is a volunteer-run nonprofit animal sanctuary in Coventry, Connecticut, started in 1982 as a home for unwanted horses. It now takes in neglected and abused cows, pigs, rabbits, chickens, goats, dogs and cats, rehabilitates them, and places them in adoptive homes when possible. It is funded by private donations, and new arrivals usually need costly veterinary care. Animals for adoption are listed on its website."
+ },
+ {
+  "state": "CT",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "ein": "205985062",
+  "org": "American Lab Rescue",
+  "city": "Tolland",
+  "url": "https://americanlabrescue.com",
+  "adopt_url": "https://americanlabrescue.com/adoption-resources/",
+  "apply_url": "https://americanlabrescue.com/adoption-application/",
+  "foster_url": "https://americanlabrescue.com/foster-application/",
+  "volunteer_url": "https://americanlabrescue.com/volunteer-application/",
+  "email_main": "info@americanlabrescue.com",
+  "animals": "Dogs",
+  "focus": "Labrador Retrievers",
+  "home_visit": true,
+  "foster_based": true,
+  "requirements": [
+   "completed adoption application",
+   "home inspection",
+   "vet check"
+  ],
+  "about": "American Lab Rescue in Tolland, Connecticut rescues and rehomes Labrador Retrievers and provides food, shelter and medical care to homeless dogs in its care. Every adoption requires a completed application, a home inspection and a vet check. The group also takes foster and volunteer applications and funds its work partly through an online shop whose profits go back into rescuing more dogs.",
+  "process": [
+   "Submit the adoption application",
+   "Home inspection and vet reference check",
+   "Adopt a Lab and pay the adoption fee listed on the fees page"
+  ]
  }
 ]

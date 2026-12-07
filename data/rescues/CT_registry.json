@@ -79,13 +79,15 @@
   "name": "ADOPT A DOG INC",
   "city": "Greenwich",
   "ein": "061045973",
-  "status": "done",
+  "status": "out_of_state",
   "q": 3,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "greenwichfreepress.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "guessed site shows the shelter is at 23 Cox Avenue, Armonk, NY (mailing PO Box in Greenwich CT)"
  },
  {
   "name": "ANIMAL FRIENDS OF CONNECTICUT INC",
@@ -223,7 +225,8 @@
    "adoptapet.com",
    "petfinder.com",
    "alleycat.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GREATER NEW HAVEN CAT PROJECT INC",
@@ -259,7 +262,8 @@
    "adoptapet.com",
    "guidestar.org",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "TAILS OF JOY INC",
@@ -591,7 +595,8 @@
    "petfinder.com",
    "adoptapet.com",
    "every.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HORSE OF CONNECTICUT INC",
@@ -665,13 +670,15 @@
   "name": "BIKERS AGAINST ANIMAL CRUELTY INC",
   "city": "North Haven",
   "ein": "261169679",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "pressreader.com",
    "zip06.com",
    "501c3lookup.org"
-  ]
+  ],
+  "from_guess": true,
+  "note": "motorcycle club advocating against cruelty, no adoptions"
  },
  {
   "name": "DOUBLE DOG RESCUE",
@@ -2190,7 +2197,8 @@
   "name": "EAST COAST CANINE RESCUE INC",
   "city": "N Franklin",
   "ein": "813666984",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "TAIL TO PAW ANIMAL SUPPORT",
@@ -2425,7 +2433,8 @@
   "name": "FETCHING HEARTS RESCUE CORP",
   "city": "Enfield",
   "ein": "843396166",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CHANGE A LIFE DOG RESCUE INCORPORATED",
@@ -2455,13 +2464,15 @@
   "name": "OAKTREE CREW",
   "city": "Norwich",
   "ein": "844462672",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SOPHIA L ORANGE KITTEN RESCUE",
   "city": "Warren",
   "ein": "844561546",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ON THE LAMB SANCTUARY FOUNDATION",
@@ -2646,7 +2657,9 @@
   "name": "PIEPER FOUNDATION INC",
   "city": "Middletown",
   "ein": "873419133",
-  "status": "todo"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "veterinary financial assistance foundation"
  },
  {
   "name": "LILI TO THE RESCUE",
@@ -2779,7 +2792,9 @@
   "name": "OUTRIDER DOGS RESCUE INC",
   "city": "Simsbury",
   "ein": "921248406",
-  "status": "todo"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "dog training business, no adoption program seen"
  },
  {
   "name": "TRAILS END EQUINE RETIREMENT INC",

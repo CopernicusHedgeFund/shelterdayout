@@ -600,15 +600,6 @@
   "addr_pass": "2026-12-04"
  },
  {
-  "ein": "010442853",
-  "org": "Another Chance Animal Rescue",
-  "city": "North Berwick",
-  "state": "ME",
-  "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
- },
- {
   "ein": "465518159",
   "org": "Long Journey to a New Beginning Animal Rescue",
   "city": "Stow",
@@ -1318,5 +1309,28 @@
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "ME",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "ein": "010442853",
+  "org": "Another Chance Animal Rescue",
+  "city": "North Berwick",
+  "url": "https://www.anotherchanceanimalrescue.org/",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "founded": 2004,
+  "serves": "Maine, New Hampshire and the Southern United States",
+  "volunteer_roles": [
+   "intake paperwork",
+   "cleaning litter boxes",
+   "basic medical treatment",
+   "adoption events",
+   "fundraisers"
+  ],
+  "about": "Another Chance Animal Rescue in North Berwick, Southern Maine, is a 501(c)(3) no-kill, foster-based rescue run entirely by volunteers. Since 2004 it has helped dogs and cats in Maine, New Hampshire and the southern United States find homes. Its volunteers handle everything from intake paperwork to cleaning and basic medical care, and help at adoption events and fundraisers. A thrift shop supports the animals, though it has no animals for adoption."
  }
 ]
