@@ -878,5 +878,19 @@
   "todo_left": 355,
   "note": "lane 6: OH pre-read parts 3, 24, 25, 26 (only 22 pre-read groups were left; all pre-read groups now finished); 5 not_rescue, 1 out_of_state (CARES site is Florida); search method not run this session",
   "_run": "lane6-s60"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OH",
+  "step": "3b",
+  "groups_checked": 41,
+  "records_saved": 40,
+  "with_page": 0,
+  "name_only": 39,
+  "existing": 1,
+  "skipped": 0,
+  "todo_left": 314,
+  "note": "lane 6: no pre-read OH parts left (all 26 done; guessed-site groups already handled); search method, 3 searches per group, Cincinnati then Columbus; no own sites found except Cat Welfare Association (saved with url + reread, page reader run was queued on GitHub and had not started); Hamilton County SPCA = SPCA Cincinnati marked existing",
+  "_run": "lane6-s61"
  }
 ]
