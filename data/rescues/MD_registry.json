@@ -312,7 +312,8 @@
   "name": "ALL SHEPHERD RESCUE OF THE UNITED STATES INC",
   "city": "Baltimore",
   "ein": "272879838",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "LOVE A CAT ENTERPRISES",
@@ -698,7 +699,9 @@
   "name": "BALTIMORE CRITTER SOCIETY INC",
   "city": "Baltimore",
   "ein": "413672431",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "own site: rescues reptiles, amphibians and small mammals only, no dogs or cats"
  },
  {
   "name": "FETCH LOST DOG RECOVERY",
@@ -1426,7 +1429,8 @@
   "name": "CAT RESCUE OF MARYLAND INC",
   "city": "Baltimore",
   "ein": "521807935",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "CALVERT ANIMAL WELFARE LEAGUE INC",
@@ -1470,7 +1474,8 @@
   "name": "GREYHOUND PET ADOPTION MARYLAND INC",
   "city": "Baltimore",
   "ein": "521951860",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "THE HELENE K MILLER FAMILY FOUNDATION INC",
@@ -1526,7 +1531,8 @@
   "name": "SAFE AT LAST INC",
   "city": "Baltimore",
   "ein": "522089818",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "MARYLAND HORSE RESCUE INC",
@@ -1826,7 +1832,8 @@
   "name": "ADOPT A HOMELESS ANIMAL RESCUE INC",
   "city": "Baltimore",
   "ein": "800076559",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "PAWS FOR A CAUSE INC",
@@ -1913,7 +1920,8 @@
   "name": "PASSPORT ANIMAL RESCUE INCORPORATED",
   "city": "Baltimore",
   "ein": "814899190",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "WINDY PINES RESCUE INC",
@@ -2333,7 +2341,9 @@
   "name": "COMPANIONS AND ANIMALS FOR REFORM AND EQUITY INC",
   "city": "Baltimore",
   "ein": "850557068",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "national advocacy and research organization (careawo.org), does not adopt out animals"
  },
  {
   "name": "MAIN STREET CATS",
@@ -2620,7 +2630,13 @@
   "name": "ANIMAL MIRACLES INC",
   "city": "Baltimore",
   "ein": "922378774",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ngobase.org",
+   "causeiq.com",
+   "yelp.com"
+  ]
  },
  {
   "name": "JENNS UNCOMMON CRITTERS INC",
