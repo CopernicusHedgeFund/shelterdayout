@@ -2533,7 +2533,13 @@
   "name": "OLAR ANIMAL SHELTER INC",
   "city": "Olar",
   "ein": "570996486",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "getholdings.com",
+   "bestfriends.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "FELINE REFUGE",
@@ -2545,7 +2551,13 @@
   "name": "DARLINGTON COUNTY HUMANE SOCIETY INC",
   "city": "Hartsville",
   "ein": "571050670",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "darcosc.com"
+  ]
  },
  {
   "name": "A SECOND CHANCE ANIMAL SHELTER",
@@ -2557,7 +2569,14 @@
   "name": "PAWS AND CLAWS",
   "city": "Chesterfield",
   "ein": "571077951",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chesterfieldcountysc.com",
+   "idealist.org"
+  ],
+  "note": "No matching Chesterfield SC group found in results"
  },
  {
   "name": "RECYCLED PETS INC",
@@ -2575,25 +2594,41 @@
   "name": "SOUTH CAROLINA AWARENESS AND RESCUE FOR EQUINES INC",
   "city": "Latta",
   "ein": "571094963",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "Equine rescue by name"
  },
  {
   "name": "HUMANE SOCIETY OF CHEROKEE COUNTY",
   "city": "Gaffney",
   "ein": "571096911",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "cherokeecountysc.gov",
+   "gaffneyledger.com"
+  ],
+  "note": "A Gaffney Ledger headline says the society disbanded; not confirmed from a group page"
  },
  {
   "name": "ANIMAL ALLIES",
   "city": "Spartanburg",
   "ein": "571098821",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "alleycat.org"
+  ]
  },
  {
   "name": "THE HUMANE SOCIETY OF MCCORMICK COUNTY",
   "city": "Mc Cormick",
   "ein": "571099596",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "CATNIP CATS AND KITTENS",
