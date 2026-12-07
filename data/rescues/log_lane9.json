@@ -219,5 +219,16 @@
   "name_only": 12,
   "searches": 36,
   "note": "Run 2 lane 9: IA search phase, 12 groups, q=3 each, all directory-only (petfinder, adoptapet, guidestar, bbb etc.) so name-only. Stopped: search-result text fills working context. Remaining IA todo left as todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IA",
+  "step": "search",
+  "groups_checked": 6,
+  "records_saved": 6,
+  "with_page": 0,
+  "name_only": 6,
+  "searches": 18,
+  "note": "Run 3 lane 9: IA search phase, 6 groups (Jackson County HS, Noahs Ark Foundation, Green Belt HS, People for Animal Welfare Society, Cause for Paws, Mama Spice Rescue), q=3 each, all directory-only (adoptapet, petfinder, guidestar, zeffy) so name-only. Stopped for working-context size; remaining IA todo left as todo."
  }
 ]
