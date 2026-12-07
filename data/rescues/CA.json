@@ -12740,28 +12740,6 @@
  },
  {
   "state": "CA",
-  "org": "Whiskers Without Borders",
-  "city": "San Diego",
-  "source": "irs",
-  "ein": "843738045",
-  "irs_since": "2020-07",
-  "zip": "92154",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
-  "org": "Woofs And Wags Dog Rescue",
-  "city": "San Diego",
-  "source": "irs",
-  "ein": "843453329",
-  "irs_since": "2020-02",
-  "zip": "92116",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
   "org": "Vanderpump Dog Foundation",
   "city": "Los Angeles",
   "ein": "811263828",
@@ -17669,15 +17647,6 @@
  },
  {
   "state": "CA",
-  "org": "Mutts And Runts Rescue",
-  "city": "Bakersfield",
-  "ein": "815033792",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
   "org": "Toe Bean Foundation",
   "city": "Los Angeles",
   "ein": "422366253",
@@ -17687,36 +17656,9 @@
  },
  {
   "state": "CA",
-  "org": "Good Snoots Dog Rescue",
-  "city": "Sacramento",
-  "ein": "414699566",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
   "org": "Happy Camper Dog Rescue",
   "city": "Sacramento",
   "ein": "333392206",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
-  "org": "Haven Dog Rescue",
-  "city": "Citrus Heights",
-  "ein": "464506260",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
-  "org": "Cats About Town Society",
-  "city": "Sacramento",
-  "ein": "680407757",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -18063,15 +18005,6 @@
  },
  {
   "state": "CA",
-  "org": "Grateful Dogs Rescue",
-  "city": "San Francisco",
-  "ein": "943251570",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
   "org": "International Paw Angels",
   "city": "San Francisco",
   "ein": "844565253",
@@ -18180,15 +18113,6 @@
   "org": "Tiki's Legacy",
   "city": "San Francisco",
   "ein": "333609554",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
-  "org": "Toni's Kitty Rescue",
-  "city": "San Francisco",
-  "ein": "412086692",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -25002,6 +24926,210 @@
    "View the available dogs",
    "Complete the adoption application",
    "The rescue reviews your lifestyle and matches the dog",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "843738045",
+  "org": "Whiskers Without Borders",
+  "city": "San Diego",
+  "url": "https://whiskerswithoutborders.org",
+  "animals": "Cats",
+  "foster_based": true,
+  "about": "Whiskers Without Borders is a San Diego cat rescue. Adopters submit an application, and the adoption coordinator emails within 48 hours to set up a meet and greet with the cats they are interested in; after choosing, the adoption fee is paid through secure online payments. The site lists adoptable cats and takes foster applications and wishlist donations.",
+  "process": [
+   "View adoptable cats",
+   "Submit an adoption application",
+   "Adoption coordinator emails within 48 hours to arrange a meet and greet",
+   "Pay the adoption fee online and complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "843453329",
+  "org": "Woofs and Wags Dog Rescue",
+  "city": "San Diego",
+  "url": "https://woofsandwagsdogrescue.org",
+  "adopt_url": "https://woofsandwagsdogrescue.org/adopt/",
+  "foster_url": "https://woofsandwagsdogrescue.org/foster/",
+  "events_url": "https://woofsandwagsdogrescue.org/events/",
+  "volunteer_url": "https://woofsandwagsdogrescue.org/volunteer/",
+  "animals": "Dogs",
+  "foster_based": true,
+  "placed": "1,200+ dogs rescued over 7+ years",
+  "sources": "San Diego area and Baja, Mexico",
+  "email_main": "woofsandwagsdogrescue@gmail.com",
+  "about": "Woofs and Wags Dog Rescue is a 100% volunteer-run dog rescue in San Diego that rescues, rehabilitates and rehomes homeless dogs from the area and from Baja, Mexico. It takes all breeds, sizes and ages, provides necessary medical care and says it has rescued more than 1,200 dogs in over seven years. The site lists adoptable dogs, events and foster and volunteer pages.",
+  "process": [
+   "Browse adoptable dogs",
+   "Apply to adopt",
+   "Meet the dog",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "680407757",
+  "org": "Cats About Town Society",
+  "city": "Sacramento",
+  "url": "https://catsabouttown.org/category/featured/",
+  "foster_url": "https://catsabouttown.org/foster/",
+  "donate_url": "https://catsabouttown.org/donate/",
+  "animals": "Cats",
+  "foster_based": true,
+  "email_main": "suna@catsabouttown.org",
+  "surrender": "Surrender to Foster Program page",
+  "services": [
+   "low-cost dental surgery and cleaning",
+   "medical assistance requests"
+  ],
+  "about": "Cats About Town Society is a no-kill, all-volunteer cat rescue in Sacramento. Cats live in foster homes, and the group runs a surrender-to-foster program, a fostering FAQ and a request for medical assistance form. It also offers low-cost dental surgery and cleaning for cats and publishes success stories and newsletters.",
+  "process": [
+   "Look through the Adopt Us page",
+   "Contact the rescue by email",
+   "Meet the cat with its foster",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "414699566",
+  "org": "Good Snoots Dog Rescue",
+  "city": "Sacramento",
+  "url": "https://www.goodsnootsdogrescue.com/",
+  "adopt_url": "https://www.goodsnootsdogrescue.com/our-dogs",
+  "foster_url": "https://www.goodsnootsdogrescue.com/foster-adopt-volunteer",
+  "donate_url": "https://www.goodsnootsdogrescue.com/donate",
+  "animals": "Dogs",
+  "email_main": "info@goodsnootsdogrescue.com",
+  "sources": "Shelters throughout California",
+  "services": [
+   "community resources for spay/neuter, vaccines and vet care"
+  ],
+  "about": "Good Snoots Dog Rescue rescues at-risk dogs from shelters across California, rehabilitates them and finds homes. It promotes responsible pet ownership with a network of accessible spay/neuter, vaccine and vet resources, and is 100% donation-based. The site lists adoptable dogs and has a combined foster, adopt and volunteer page.",
+  "process": [
+   "Meet the dogs on Our Dogs",
+   "Use the Foster, Adopt, Volunteer page to apply",
+   "Meet the dog",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "464506260",
+  "org": "Haven Dog Rescue",
+  "city": "Sacramento",
+  "url": "https://www.havendogrescue.org/",
+  "adopt_url": "https://www.havendogrescue.org/adopt-1",
+  "apply_url": "https://www.havendogrescue.org/adoption-application",
+  "foster_url": "https://www.havendogrescue.org/foster",
+  "volunteer_url": "https://www.havendogrescue.org/volunteer-1",
+  "animals": "Dogs",
+  "foster_based": true,
+  "email_main": "havendogrescue@gmail.com",
+  "about": "Haven Dog Rescue is a Sacramento dog rescue that works with area shelters to place dogs that might otherwise not be adoptable. Its adoption page lists dogs, adopters fill out an application, and a volunteer follows up. The site also has foster and volunteer pages.",
+  "process": [
+   "View adoptable dogs",
+   "Fill out the adoption application",
+   "A volunteer contacts you",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "815033792",
+  "org": "Mutts and Runts Rescue",
+  "city": "Bakersfield",
+  "url": "https://muttsandrunts.org",
+  "adopt_url": "https://muttsandrunts.org/adoption/",
+  "animals": "Dogs",
+  "founded": 2017,
+  "phone": "(661) 213-9022",
+  "email_main": "saveadog@muttsandrunts.org",
+  "services": [
+   "spay/neuter",
+   "education"
+  ],
+  "about": "Mutts and Runts Rescue is a Bakersfield nonprofit founded in 2017 after seeing many strayed, neglected and abused animals. It says it runs the largest sanctuary for homeless dogs in Bakersfield and provides adoption, spay/neuter and education. The site lists adoptable pets, an application, events and pet tips.",
+  "process": [
+   "View adoptable pets",
+   "Complete the application",
+   "Meet the dog",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "943251570",
+  "org": "Grateful Dogs Rescue",
+  "city": "San Francisco",
+  "url": "https://www.gratefuldogsrescue.org/",
+  "animals": "Dogs",
+  "foster_based": true,
+  "founded": 1990,
+  "mailing": "PO Box 411013, San Francisco, CA 94141",
+  "zip": "94141",
+  "phone": "(415) 587-1121",
+  "sources": "San Francisco Animal Care and Control",
+  "about": "Grateful Dogs Rescue is a San Francisco dog rescue that since 1990 has saved local dogs, mainly from San Francisco Animal Care and Control, who are at risk of euthanasia. Dogs stay in foster homes where they learn to feel safe. The site offers fostering information, training tips and adopter stories, and the group uses a PO Box.",
+  "process": [
+   "Contact the rescue",
+   "Meet the dog with its foster",
+   "Apply to adopt",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "412086692",
+  "org": "Toni's Kitty Rescue",
+  "city": "San Francisco",
+  "url": "https://toniskittyrescue.org",
+  "adopt_url": "https://toniskittyrescue.org/adopt/",
+  "foster_url": "https://toniskittyrescue.org/foster-a-kitty/",
+  "animals": "Cats",
+  "focus": "abandoned kittens",
+  "foster_based": true,
+  "phone": "(415) 828-4153",
+  "email_main": "tkr@toniskittyrescue.org",
+  "about": "Toni's Kitty Rescue is a San Francisco cat rescue that rescues abandoned kittens and places them in homes. Kittens are cared for by fosters, and the site has a list of adoptable kitties, an adoption process page, a gallery of adopted 'grads' and stories from adopters and fosters.",
+  "process": [
+   "See Our Adoptable Kitties",
+   "Read the adoption process page",
+   "Apply",
    "Complete the adoption"
   ],
   "from_guess": true,
