@@ -476,7 +476,12 @@
   "name": "BITSYS HEART OF HOPE",
   "city": "Las Vegas",
   "ein": "393670704",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petsmartcharities.org",
+   "idealist.org"
+  ]
  },
  {
   "name": "KOHALA FERAL CAT CARE",
@@ -559,7 +564,13 @@
   "name": "AWESOME OODLE RESCUE",
   "city": "Las Vegas",
   "ein": "414582115",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "DOODLE RESCUE USA",
@@ -595,7 +606,12 @@
   "name": "BELLOS LEGACY RESCUE",
   "city": "Las Vegas",
   "ein": "422845311",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "FEEDING OFELIAS FERAL FRIENDS",
@@ -619,7 +635,13 @@
   "name": "BRUNOS PAWSIBILITIES",
   "city": "Las Vegas",
   "ein": "423475926",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "NORAHS ARK INC",
@@ -979,7 +1001,9 @@
   "name": "BARN BUDDIES RESCUE",
   "city": "Las Vegas",
   "ein": "800926827",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "farm animal rescue (news and directory results); not a dog or cat adoption rescue"
  },
  {
   "name": "PETS ARE WORTH SAVING INC",
