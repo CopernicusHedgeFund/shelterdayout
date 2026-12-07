@@ -68,5 +68,19 @@
   "todo_left": 269,
   "note": "lane 13 run 5: 3 WebSearch calls per group (159 searches, q recorded on each row); 52 saved (51 name-only, directories/fundraisers only; Bainbridge-Decatur County Humane Society has its own site bainbridgehumanesociety.com saved with reread:true because the page-reader dispatch was denied by the permission classifier, not retried); 6 not_rescue (Equine Advocates, Ellies Potbellies, Peterson Pines Farm Sanctuary, Amrine Phillips Exotic Rescue by name; Shalom Yall pig sanctuary and Zorros Crossing horse sanctuary by search); reader refused; stopped at search budget; rest left todo (GA from Collins onward); MS not started",
   "_run": "lane13-s5"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "GA",
+  "step": "3b search method",
+  "groups_checked": 63,
+  "records_saved": 63,
+  "with_page": 0,
+  "name_only": 62,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 206,
+  "note": "lane 13 run 6: 187 WebSearch calls (3 per group, 1 for Heart 2 Heart which showed its own Google Sites page); q/saw recorded on every row; 62 name-only (directories/fundraisers only); Heart 2 Heart Humane Society saved with url + reread:true because the page-reader dispatch was denied by the permission classifier (not retried or worked around); HERD USA not marked not_rescue since results did not confirm it; stopped near search budget; rest left todo (GA from Gainesville/Georgetown onward after Grantville); MS not started",
+  "_run": "lane13-s6"
  }
 ]
