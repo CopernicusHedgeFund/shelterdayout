@@ -289,5 +289,20 @@
   "todo_left": 44,
   "note": "lane 12 run (partial, stopped on context budget, search tool still answering): 17 IL groups each with 3 WebSearch calls (q=3); none had an own website; purrfectcatrescue.com rejected as a different Crystal Lake org; Lost Dogs Illinois marked not_rescue after search (lost-pet reunification only). UT and WY untouched.",
   "_run": "lane12-s18"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IL",
+  "step": "3a-0 guessed pre-read pages + 3b search method",
+  "groups_checked": 25,
+  "records_saved": 23,
+  "with_page": 16,
+  "name_only": 7,
+  "existing": 0,
+  "skipped": 2,
+  "searches": 21,
+  "todo_left": 32,
+  "note": "lane 12: 16 full records written from guessed/pre-read parts (2nd Hand Ranch, Dachsies to Danes, Kava Kitty Lounge, Whimsical Whiskers, Chicago Cat Rescue, ALIVE, Trio, Find A Home, Boxer Rebound, Secondhand Shelties, Foster Pet Outreach, For Good, Woof, Whiskers & Hopes, Cozy Critter, Buddies and Pals); Haflinger Haven not_rescue (horses); Help Save Pets guess_rejected (lorem ipsum template); 7 groups searched q=3 each, all name-only. About 20 more IL guessed-site groups (parts 17-21 still name-only) not yet rewritten; UT and WY untouched; run stopped on context budget, search tool still answering.",
+  "_run": "lane12-s19"
  }
 ]
