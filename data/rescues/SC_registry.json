@@ -412,13 +412,21 @@
   "name": "LAST CHANCE ANIMAL RESCUE FUND",
   "city": "Carlisle",
   "ein": "264301077",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "givebutter.com"
+  ]
  },
  {
   "name": "FRIENDS OF THE ANIMAL SHELTER INC",
   "city": "Aiken",
   "ein": "270609272",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "friends-of group supporting the Aiken County shelter (FOTAS)"
  },
  {
   "name": "WESCOTT ACRES PET RESCUE",
@@ -430,43 +438,80 @@
   "name": "WHISKERS ANIMAL RESCUE AND SANCTUARY",
   "city": "Loris",
   "ein": "270959807",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "BASSET RESCUE CREW SOUTHEAST INC",
   "city": "Little Mtn",
   "ein": "271204787",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "midlandsgives.org"
+  ]
  },
  {
   "name": "PARTNERS FOR PETS OF ALLENDALE COUNTY",
   "city": "Allendale",
   "ein": "271505314",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "bestfriends.org",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "PAWS IN THE PANHANDLE RESCUE AND ADOPTION",
   "city": "Lancaster",
   "ein": "271757126",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "DATAW ISLAND FELINE FOUNDATION INC",
   "city": "St Helena Is",
   "ein": "271860096",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "dataw.com",
+   "gofundme.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "SAFEHAVEN SMALL BREED RESCUE INC",
   "city": "Norway",
   "ein": "272053787",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "adoptapet.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "ANIMAL GUARDIANS OF SOUTH CAROLINA",
   "city": "Little River",
   "ein": "272151023",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "causeiq.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "ANIMAL RESCUE CAROLINA",
