@@ -40,5 +40,19 @@
   "skipped": 0,
   "todo_left": 179,
   "note": "Two WebSearch calls per group (name+state, then official-website query); every result list was directories (petfinder, adoptapet, chewy, bestfriends, guidestar, charitynavigator) or unrelated; no own-site address or own-site mention seen in any result. Stopped for context room, not because search failed. Remaining groups left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OK",
+  "step": "3a-0 guessed parts + 3b search method, lane 20 (fourth run)",
+  "groups_checked": 36,
+  "searches_run": 34,
+  "records_saved": 29,
+  "with_page": null,
+  "name_only": 10,
+  "existing": 0,
+  "skipped": 4,
+  "todo_left": 143,
+  "note": "Pre-read: 25 guessed-site groups written from parts 6-9 (22 full records, 3 not_rescue: TNR charity, spay/neuter clinic, pet food distributor). Search: 11 groups searched (Norman, Blanchard, Claremore); two WebSearch calls each (name+city, then official-website query) except Elis Ark (ferret rescue, 1 search, not_rescue); all results were directories (adoptapet, petfinder, chewy, halepetdoor, mapquest, idealist) with no own-site address or own-site mention. Third search not run per group; stopped because result lists fill context, not because search failed. Remaining groups left todo."
  }
 ]
