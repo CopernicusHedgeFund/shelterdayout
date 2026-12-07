@@ -116,14 +116,15 @@
   "date": "2026-12-07",
   "state": "MD",
   "step": "3b",
-  "groups_checked": 15,
-  "records_saved": 14,
+  "groups_checked": 32,
+  "records_saved": 31,
   "with_page": 0,
-  "name_only": 14,
+  "name_only": 30,
+  "with_url_reread": 1,
   "existing": 1,
   "skipped": 0,
-  "todo_left": 22,
-  "searches": 42,
-  "note": "run in progress; every group q=3 (BARCS q=2, marked existing: already in sweep)"
+  "todo_left": 0,
+  "searches": 95,
+  "note": "MD finished: all 32 remaining groups searched (q=3 each, BARCS q=2 marked existing). No own sites found; Whisker Wranglers IRS-listed site was Domain Not Valid, saved with url + reread. Pre-read leftovers NH 3, AK 1 still empty."
  }
 ]
