@@ -3863,12 +3863,13 @@
   "name": "CHANGING HEARTS FARM",
   "city": "Shelby",
   "ein": "832507378",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "plantspack.com",
    "appalachiangrown.org"
-  ]
+  ],
+  "note": "farmed animal sanctuary"
  },
  {
   "name": "HOPES CHEST INC",
@@ -3940,7 +3941,8 @@
   "name": "CARING HEARTS FOR CANINES",
   "city": "Southern Pnes",
   "ein": "471553886",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "COMPANION ANIMAL CLINIC OF THE SANDHILLS FOUNDATION",
@@ -3976,7 +3978,8 @@
    "adoptapet.com",
    "petfinder.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BELLA VITA ANIMAL RESCUE INC",
@@ -3999,13 +4002,14 @@
   "name": "RESCUE RANCH INC",
   "city": "Statesville",
   "ein": "454345179",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "idealist.org",
    "networkforgood.com"
-  ]
+  ],
+  "note": "guessed site: sanctuary/education or TNVR only"
  },
  {
   "name": "RUSTYS RESCUE RANCH INC",
@@ -4018,7 +4022,9 @@
   "name": "TROUTMAN CANINE RESCUE INC",
   "city": "Statesville",
   "ein": "463727615",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guessed page is an IRS-data stub"
  },
  {
   "name": "BLAZIN TRAILS BOTTLE BABIES INC",
@@ -4030,7 +4036,8 @@
    "adoptapet.com",
    "givebutter.com",
    "bonfire.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FRIENDS OF WAKE COUNTY ANIMAL CENTER INC",
@@ -4217,7 +4224,8 @@
   "name": "BLUE RIDGE HUMANE SOCIETY INC",
   "city": "Hendersonvlle",
   "ein": "566048726",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "KINDNESS EMPIRE",
@@ -4292,7 +4300,8 @@
   "name": "FOOTHILLS CANINE RESCUE INC",
   "city": "Lenoir",
   "ein": "263328699",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HARTS HAVEN INC",
@@ -4316,7 +4325,8 @@
    "adoptapet.com",
    "petfinder.com",
    "benevity.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BARNYARD RESCUES AT WINDMILL MEADOWS INC",
@@ -4392,13 +4402,14 @@
   "name": "CAROLINA STREET CATS INC",
   "city": "Marshville",
   "ein": "994105254",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "gudsy.org",
    "adoptapet.com",
    "gofundme.com"
-  ]
+  ],
+  "note": "guessed site: sanctuary/education or TNVR only"
  },
  {
   "name": "CAROLINAS GREAT PYRENEES RESCUE INC",
@@ -4477,7 +4488,8 @@
   "name": "LOGANS RUN RESCUE",
   "city": "Murphy",
   "ein": "264607262",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "NO PAWS LEFT BEHIND ANIMAL RESCUE",
