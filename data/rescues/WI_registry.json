@@ -10,8 +10,12 @@
   "name": "DOOR COUNTY SCOTTIE RALLY INC",
   "city": "Baileys Hbr",
   "ein": "020728296",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "recheck": "2026-12-07",
+  "q": 1,
+  "saw": [
+   "doorcountypulse.com"
+  ]
  },
  {
   "name": "THE LOST COMPANION INC",
@@ -1534,8 +1538,9 @@
   "name": "RIVERS AND BLUFFS ANIMAL SHELTER",
   "city": "Pr Du Chien",
   "ein": "450559366",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 1
  },
  {
   "name": "DOBERMAN RESCUE ALLIANCE OF WISCONSIN INC",
@@ -2050,8 +2055,12 @@
   "name": "TILLYS PIT CREW",
   "city": "Sheboygan",
   "ein": "811643233",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com"
+  ]
  },
  {
   "name": "LAKELAND AREA DOG PARK CORPORATION",
@@ -2102,8 +2111,13 @@
   "name": "ROCKY & RUSTYS REDEMPTION",
   "city": "Mauston",
   "ein": "813034314",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "CROSSROADS K9 RESCUE INC",
@@ -2831,15 +2845,22 @@
   "name": "COLTS REHAB RESCUE",
   "city": "Muskego",
   "ein": "931979681",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "ANICARE SYSTEMS INC",
   "city": "Eau Claire",
   "ein": "932130078",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "SAVING STRAYZ ANIMAL RESCUE",

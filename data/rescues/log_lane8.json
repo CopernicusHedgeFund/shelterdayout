@@ -1025,5 +1025,21 @@
   "existing": 0,
   "skipped": 8,
   "todo_left": 69
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WI/NE/HI",
+  "step": "3a pre-read lane 8 (parts WI 5,6,10-14; NE 2,3; HI 5) + searches for 8 empty pages",
+  "groups_checked": 45,
+  "records_saved": 27,
+  "with_page": null,
+  "name_only": 9,
+  "existing": 0,
+  "skipped": 9,
+  "todo_left": {
+   "WI": 174,
+   "NE": 57,
+   "HI": 80
+  }
  }
 ]
