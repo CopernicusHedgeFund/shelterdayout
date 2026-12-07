@@ -3417,13 +3417,20 @@
   "name": "STONE SOUP ANIMAL RESCUE INC",
   "city": "Woodruff",
   "ein": "833594679",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "MARION SC SHELTER FRIENDS",
   "city": "Mullins",
   "ein": "833722691",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "zeffy.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "WESTIE RESCUE SOUTHEAST",
@@ -3453,13 +3460,25 @@
   "name": "MY TWO TZUS RESCUE INC",
   "city": "Greer",
   "ein": "833998907",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "propublica.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "DESTINATION HOME PUPPY RESCUE",
   "city": "Fort Mill",
   "ein": "834325097",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "OPERATION KEEP PIGGIES SAFE SANCTUARY INC",
@@ -3471,7 +3490,13 @@
   "name": "LIBBY AND MACES PLACE ANIMAL RESCUE",
   "city": "Mcclellanvle",
   "ein": "834582483",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "M A D RESCUE TRANSPORT",
