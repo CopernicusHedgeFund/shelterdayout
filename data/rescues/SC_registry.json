@@ -926,13 +926,17 @@
   "name": "TWO GIRLS AND A CAT TRAP INC",
   "city": "Spartanburg",
   "ein": "392717888",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "GYPSYS GAIT",
   "city": "Clover",
   "ein": "392717961",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "MICHELANGELO GES PAWPRINTS FOUNDATION",
@@ -950,13 +954,21 @@
   "name": "KITS KRITTERS",
   "city": "Hemingway",
   "ein": "393163292",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "COUNTRY ACRES RESCUE",
   "city": "Chester",
   "ein": "393392168",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "zeffy.com",
+   "bonfire.com"
+  ]
  },
  {
   "name": "LARRY LARRY CARLTON ANIMAL RESCUE REHABILITATION AND YOU",
@@ -992,19 +1004,30 @@
   "name": "FIXING THE FERALS",
   "city": "Simpsonville",
   "ein": "394061378",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "feral cat TNR group by name"
  },
  {
   "name": "MUVA RUFFERZ RESCUE INC",
   "city": "Marion",
   "ein": "394328433",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "getbuddy.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "KITTYS KITTEN RESCUE INC",
   "city": "West Union",
   "ein": "394593706",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com"
+  ]
  },
  {
   "name": "WOLF ETHICS",
@@ -1022,7 +1045,11 @@
   "name": "CRITTER CAT RESCUE",
   "city": "Aiken",
   "ein": "395140764",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com"
+  ]
  },
  {
   "name": "REDEEMED REPTILES AND EXOTICS INC",
@@ -1034,13 +1061,21 @@
   "name": "SALTY PAWS OF THE LOWCOUNTRY",
   "city": "Hilton Head",
   "ein": "412457278",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "THE PAINTED NOSE TRIBE SANCTUARY",
   "city": "Turbeville",
   "ein": "412479226",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "YOGIES MISSION",
