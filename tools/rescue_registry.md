@@ -67,9 +67,9 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
    it licenses or registers rescue groups (foster-based ones included) and publishes the list. A list more than two years
    old does not count unless the state has a current lookup tool. Fill in the entry and set the status. If it is
    `public list`, carry on with step 2 for it.
-**Lanes (twenty-four research tasks run at the same time: eight since Dec 4, 2026, lanes 9 to 16 added Dec 6 and lanes 17 to 24 added Dec 7, at Ward's request for a faster sweep at the same or better quality).** Your prompt names your lane, 1 to 24; with no lane named
+**Lanes (twenty research tasks run at the same time: lanes 1 to 8 since Dec 4, 2026, lanes 9 to 16 added Dec 6 and lanes 19 to 22 added Dec 7, at Ward's request for a faster sweep at the same or better quality; there are no lanes 17, 18, 23 or 24).** Your prompt names your lane; with no lane named
    you are lane 1. Lane 1 alone does steps 1 to 3 for the `public list` states, and steps 4 to 6. Lanes 2 to 8 skip straight to
-   step 3a (then 3a-2, then 3b) and do nothing else. Lanes 9 to 24 have no pre-read parts and no address pass: they go straight to the
+   step 3a (then 3a-2, then 3b) and do nothing else. Lanes 9 to 16 and 19 to 22 have no pre-read parts and no address pass: they go straight to the
    search method in step 3b for the states marked with their number in `search_lanes`, and do nothing else. In step 3b every lane works only the states whose number in `data/rescues/irs_order.json` `lanes`
    equals its own lane, in the `order` given. To keep the lanes from colliding:
    - touch only your own states' files (`<ST>.json`, `<ST>_registry.json`) and your own log, `data/rescues/log_lane<N>.json`
@@ -109,7 +109,7 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
    it is plainly wrong, and set `"addr_pass": "<today>"` on every record you looked at, whether or not anything was added.
    60 or more records a run. New records written from now on get `"addr_pass"` set when they are first saved.
 **Who does the search method (changed Dec 5 2026, 7:20am).** Ward will not launch the rescue site until the sweep is
-   totally done ("i dont ant to launch until our rescue sweep is totally done"), so ALL lanes (1 to 24) now do the search method in
+   totally done ("i dont ant to launch until our rescue sweep is totally done"), so ALL lanes now do the search method in
    3b. Each lane works only the states marked with its number in `irs_order.json` `search_lanes` (this can differ from the
    `lanes` list, which was for the pre-read parts; a state has exactly one search lane, so two lanes never write the same
    files). Start it as soon as your own pre-read parts (3a) and address pass (3a-2) are finished. No lane goes idle while any
