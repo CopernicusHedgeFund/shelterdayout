@@ -278,5 +278,19 @@
   "todo_left": 73,
   "note": "lane 13 run 19. 173 WebSearch calls (q=3 each unless noted). 53 name-only records (directories only in results); 2 with an own-site candidate saved url + reread:true because the page reader dispatch was refused by the permission classifier (not worked around): Pawsitive Souls (pawsitivesouls.squarespace.com) and Lucky Pawz Rescue (sites.google.com/view/luckypawzrescue, url_unverified). 2 existing (Klamath Humane Society = Klamath Animal Shelter, ARACEO = Blue Mountain Humane Association). 12 not_rescue: 7 by IRS name (horse, axolotl, bunny, spay/neuter, arts), Equamore and On Golden Rescue (farm/horse sanctuaries, from results), S Nipped (spay/neuter, from results), Diva Dogs (farm and wildlife) and All Gods Creatures Pet Food Program (by name). Next todo: Hunting Dog Protection Project, Vets Beyond the Wall, Whiskers Tails and Scales, Medford (Savannah Cat Care Fund) onward.",
   "_run": "lane13-s19"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OR",
+  "step": "3b search method",
+  "groups_checked": 29,
+  "records_saved": 27,
+  "with_page": 3,
+  "name_only": 24,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": 49,
+  "note": "3 full records from guessed sites (Wiggly Tails, Cat's Meow, Stumptown Strays), guess rejected for Flower Feline (WA sanctuary). 24 groups searched at 3 searches each (68 searches), all name-only with saw. Newberg Animal Shelter Friends (friends group) and Hoofprints in the Sand (horse) marked not_rescue. GA has no todo left. Next todo: Barky Bunch Rescue, Oregon City onward. Stopped for run size.",
+  "_run": "lane13-s20"
  }
 ]
