@@ -1489,25 +1489,44 @@
   "name": "COMPANION ANIMAL NUTRITION AND WELLNESS INSTITUTE INC",
   "city": "Hillsborough",
   "ein": "471515429",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "nutrition institute; no rescue or adoption activity found in 3 searches"
  },
  {
   "name": "FELINES FIRST INC",
   "city": "Hillsborough",
   "ein": "462910897",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "causeiq.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "MAMA RHEA ANIMAL RESCUE INC",
   "city": "Hillsborough",
   "ein": "393980522",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "jotform.com"
+  ]
  },
  {
   "name": "SHELTER SURVIVORS",
   "city": "Hillsborough",
   "ein": "261575705",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "ANIMAL ALLIANCE INC",
@@ -1663,31 +1682,61 @@
   "name": "7 HICKORIES FARM INC",
   "city": "Oxford",
   "ein": "465689481",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "localharvest.org",
+   "landandfarm.com"
+  ]
  },
  {
   "name": "BUDDYS BEANS CAT AND KITTEN RESCUE INC",
   "city": "Oxford",
   "ein": "994840503",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "COLLIE AND IBIZAN RESCUE OF CENTRAL NEW JERSEY INC",
   "city": "Oxford",
   "ein": "141978060",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "FOR THE LOVE OF DOG RESCUE A NJ NONPROFIT CORPORATION",
   "city": "Oxford",
   "ein": "923808589",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "HEAVEN SENT PVG FARM",
   "city": "Oxford",
   "ein": "394914259",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "idealist.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ARF OF MERCER",
@@ -1807,25 +1856,50 @@
   "name": "4 PAWS DOG RESCUE",
   "city": "Berlin",
   "ein": "471644465",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "ALL MUTTS MATTER RESCUE",
   "city": "Berlin",
   "ein": "332335097",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "trackabeast.com"
+  ]
  },
  {
   "name": "KNIGHTSFURY RIDERS",
   "city": "Berlin",
   "ein": "823306238",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "motorsportreg.com",
+   "meetup.com",
+   "nzherald.co.nz"
+  ],
+  "note": "no rescue site found; appears to be a riders club"
  },
  {
   "name": "STELLAS RESCUE RANCH",
   "city": "Berlin",
   "ein": "422852477",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "givebutter.com"
+  ]
  },
  {
   "name": "A PURRFECT WORLD INC",
