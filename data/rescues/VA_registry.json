@@ -80,13 +80,15 @@
   "name": "HOPE FOR LIFE RESCUE INC",
   "city": "Virginia Bch",
   "ein": "030394737",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ISLAND DOG RESCUE ADOPTION NETWORK",
   "city": "Virginia Bch",
   "ein": "394200297",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "JOHNSTON GIVING INITIATIVE",
@@ -160,7 +162,8 @@
   "name": "SAVER OF SOULS PET RESCUE",
   "city": "Virginia Bch",
   "ein": "471501391",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SAVING GRACE RESCUE",
@@ -389,7 +392,8 @@
   "name": "ANIMAL ALLIES INC",
   "city": "Alexandria",
   "ein": "521356518",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ANIMAL WELFARE LEAGUE OF ALEXANDRIA VIRGINIA INCORPORATED",
@@ -502,7 +506,8 @@
   "name": "TRAINING RESCUE DOGS INC",
   "city": "Alexandria",
   "ein": "471100639",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "UNIQUE FOUNDATION INC",
@@ -903,7 +908,9 @@
   "name": "CHESAPEAKE HUMANE SOCIETY INC",
   "city": "Chesapeake",
   "ein": "237202196",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "note": "adoptions paused Nov 2026"
  },
  {
   "name": "CLIFFS COONHOUND RESCUE AND TRAPPING",
@@ -1537,7 +1544,8 @@
   "name": "CLEVER CATS RESCUE SERVICES",
   "city": "Hampton",
   "ein": "412388757",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "DOGS OF DESTINY-LAKE CHARLES PIT BULL RESCUE VA CHAPTER INC",
@@ -1657,7 +1665,8 @@
   "name": "PROJECT PERRY",
   "city": "Louisa",
   "ein": "200755481",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "parrot sanctuary (birds only)"
  },
  {
   "name": "A PETS TALE EXOTICS RESCUE",
@@ -1677,7 +1686,8 @@
   "name": "PUGS U GOTTA SAVE INC",
   "city": "N Chesterfld",
   "ein": "453570841",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "RICHMOND ANIMAL LEAGUE INC",
@@ -1742,7 +1752,8 @@
   "name": "NO MORE CHASIN TAILS",
   "city": "Newport News",
   "ein": "451806861",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "OLD DOMINION RETRIEVER CLUB INC",
@@ -1824,7 +1835,8 @@
   "name": "CANINE LIFESAVERS INC",
   "city": "Stafford",
   "ein": "204031437",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HABITAT AND ANIMAL HEALTH CONCERN INC",
@@ -1874,7 +1886,8 @@
   "name": "HOMES FUR HOUNDS INC",
   "city": "Williamsburg",
   "ein": "461453013",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LIFE WITH PIGS",
@@ -2036,7 +2049,8 @@
   "name": "CARING HEARTS RESCUE",
   "city": "Springfield",
   "ein": "261203522",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "COBYCARE INC",
@@ -2336,7 +2350,8 @@
   "name": "LOST DOG RESCUE FOUNDATION",
   "city": "Falls Church",
   "ein": "311789600",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PEOPLE & PETS TOGETHER INCORPORATED",
@@ -2354,7 +2369,8 @@
   "name": "PURR KUP RESCUE FOUNDATION",
   "city": "Falls Church",
   "ein": "415026162",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "new foundation, not yet adopting or taking applications (site says plans only)"
  },
  {
   "name": "A CATS FRIEND INC",
@@ -2540,7 +2556,8 @@
   "name": "RICHARDSONS RESCUE",
   "city": "Mechanicsvlle",
   "ein": "475320818",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SAVE ANIMALS FROM EUTHANASIA",
@@ -2781,7 +2798,9 @@
   "name": "PETS IN PERIL",
   "city": "Wytheville",
   "ein": "460812625",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guessed site is a Flint, Michigan group"
  },
  {
   "name": "RESCUE & REMEMBER INC",
@@ -2967,7 +2986,9 @@
   "name": "FLOYD COUNTY HUMANE SOCIETY INC",
   "city": "Floyd",
   "ein": "521266614",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guessed site is Floyd County Humane Society of Indiana"
  },
  {
   "name": "STAY HOME",
@@ -3468,7 +3489,8 @@
   "name": "COMPASSION UNLEASHED",
   "city": "Fairfield",
   "ein": "394615509",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "veterinary and service programs; no adoption program seen"
  },
  {
   "name": "GENTLE ACRES ANIMAL HAVEN INC",
@@ -3974,13 +3996,14 @@
   "name": "BIG HEART ANIMAL FOUNDATION INC",
   "city": "Yorktown",
   "ein": "394536341",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
    "adoptapet.com",
    "bestfriends.org"
-  ]
+  ],
+  "note": "therapy dog visits and animal transport only; no adoptions"
  },
  {
   "name": "SOUTHEASTERN VIRGINIA GOLDEN RETRIEVER RESCUE EDUCTN & TRNG INC",
@@ -4488,7 +4511,8 @@
    "petfinder.com",
    "bestfriends.org",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HOMELESS ANIMALS RESCUE TEAM INC",
@@ -4512,7 +4536,8 @@
    "adoptapet.com",
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GREYT LOVE RETIREMENT",
@@ -4848,7 +4873,8 @@
    "adoptapet.com",
    "zeffy.com",
    "vdacs.virginia.gov"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "NORTHERN ACCOMACK COMMUNITY CATS",
@@ -5173,13 +5199,14 @@
   "name": "PIEDMONT DOGS",
   "city": "Vint Hill Frm",
   "ein": "264766141",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "mapquest.com",
    "rover.com",
    "rescueme.org"
-  ]
+  ],
+  "note": "dog park, not a rescue"
  },
  {
   "name": "SOUTHERN AREA KITTY ASSISTANCE LLC",
