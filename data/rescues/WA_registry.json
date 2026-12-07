@@ -1864,19 +1864,26 @@
   "name": "Beignets Barn",
   "city": "Kingston",
   "ein": "414474657",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "gentlebarn.org"
+  ]
  },
  {
   "name": "Rescue Every Dog",
   "city": "Kingston",
   "ein": "912117424",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "Tonis Ponies",
   "city": "Kingston",
   "ein": "842508914",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "ponies (equine), by name"
  },
  {
   "name": "World Animal Guardians",
@@ -1970,13 +1977,15 @@
   "name": "Pony Up Rescue For Equines",
   "city": "Olalla",
   "ein": "264237505",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "equine rescue, by name"
  },
  {
   "name": "Cattitude Tvnr",
   "city": "Richland",
   "ein": "332852136",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "TNR group, by name"
  },
  {
   "name": "Columbia Basin Canine Training Association",
@@ -1988,7 +1997,13 @@
   "name": "Forgotten Dogs Rescue",
   "city": "Richland",
   "ein": "901020668",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "wagives.org"
+  ]
  },
  {
   "name": "Tri-City Dog Park Society",
@@ -2024,7 +2039,8 @@
   "name": "Tidbits Rooster Rescue",
   "city": "Sequim",
   "ein": "332711499",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "rooster rescue (poultry), by name"
  },
  {
   "name": "Welfare For Animals Guild",
@@ -2090,7 +2106,12 @@
   "name": "Autumn Leaves Animal Rescue",
   "city": "Silverdale",
   "ein": "993403739",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Filberts Foundation For Furry Friends",
@@ -2108,7 +2129,12 @@
   "name": "Purr Herd Santcuary",
   "city": "Silverdale",
   "ein": "453690282",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Chloe Cares Rescues",
@@ -2126,13 +2152,19 @@
   "name": "Rescue Me Thrift Store",
   "city": "Snohomish",
   "ein": "421882500",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wa211.org",
+   "heraldnet.com"
+  ]
  },
  {
   "name": "Snake Haus",
   "city": "Snohomish",
   "ein": "833387266",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "reptiles (Snake Haus), by name"
  },
  {
   "name": "Baahaus Animal Rescue Group",
@@ -2150,7 +2182,8 @@
   "name": "Best Little Henhouse On Vashon",
   "city": "Vashon",
   "ein": "993651573",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "chickens (henhouse), by name"
  },
  {
   "name": "Haven",
@@ -2168,7 +2201,8 @@
   "name": "Old Goats Home And Rescue",
   "city": "Vashon",
   "ein": "844130385",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "goats, by name"
  },
  {
   "name": "Gurrs And Purrs Animal Rescue",
