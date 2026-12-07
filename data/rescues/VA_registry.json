@@ -26,7 +26,8 @@
   "name": "BILLY THE KIDDEN RESCUE",
   "city": "Virginia Bch",
   "ein": "813580296",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CARE-A-LOT CHARITABLE FOUNDATION INC",
@@ -56,13 +57,15 @@
   "name": "COASTAL PURRS CAT RESCUE",
   "city": "Virginia Bch",
   "ein": "991816375",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "COASTAL SHELTIE RESCUE",
   "city": "Virginia Bch",
   "ein": "824538645",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FRANKIES FRIENDS ANIMAL RESCUE",
@@ -118,7 +121,8 @@
   "name": "LIL ROAR CAT RESCUE",
   "city": "Virginia Bch",
   "ein": "823372804",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MAYA FOUNDATION",
@@ -144,7 +148,8 @@
   "name": "PAWS WIDE OPEN RESCUE",
   "city": "Virginia Bch",
   "ein": "833425928",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "RAINBOWS AND REAWAKENINGS FOR THOROUGHBREDS",
@@ -435,7 +440,8 @@
   "name": "MOUNT VERNON ANIMAL RESCUE INC",
   "city": "Alexandria",
   "ein": "813547700",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PET RESCUE ALLIANCE INC",
@@ -553,13 +559,15 @@
   "name": "COMPASSION SANS BORDERS",
   "city": "Arlington",
   "ein": "824082827",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "funds rescues abroad; does not adopt out locally"
  },
  {
   "name": "DAISYS LEGACY",
   "city": "Arlington",
   "ein": "994278146",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "DOBERMAN ASSISTANCE RESCUE AND",
@@ -710,7 +718,8 @@
   "name": "FANCY CATS RESCUE TEAM",
   "city": "Fairfax",
   "ein": "541859914",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FELINE ARK",
@@ -962,7 +971,9 @@
   "name": "COMMUNITY CATS RESCUE NETWORK",
   "city": "Fredericksbrg",
   "ein": "811084536",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guessed site is a Wytheville TNR group, not this Fredericksburg group; no adoption program seen"
  },
  {
   "name": "COUNTRY CATS RESCUE",
@@ -1204,7 +1215,8 @@
   "name": "CAT ACTION TEAM",
   "city": "Charlottesvle",
   "ein": "831970767",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CHARLOTTESVILLE-ALBEMARLE EXTRA MILE DOG RESCUE",
@@ -1713,7 +1725,8 @@
   "name": "TINY PAWS RVA",
   "city": "N Chesterfld",
   "ein": "612126278",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "COLLIE AND SHELTIE RESCUE ASSOCIATION OF SOUTHEAST VIRGINIA",
@@ -2260,7 +2273,8 @@
   "name": "PEARLS PIECE ANIMAL RESCUE",
   "city": "Christiansbrg",
   "ein": "851167579",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "RIDE A RESCUE INC",
@@ -2305,13 +2319,14 @@
   "name": "WOUNDED PAW PROJECT",
   "city": "Clifton",
   "ein": "811272489",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "benevity.org",
    "greatnonprofits.org",
    "charitynavigator.org"
-  ]
+  ],
+  "note": "dog advocacy group, no adoption program seen"
  },
  {
   "name": "CAT TALES OF PRINCE WILLIAM",
@@ -2596,7 +2611,8 @@
   "name": "PORTSMOUTH HUMANE SOCIETY INC",
   "city": "Portsmouth",
   "ein": "540560059",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "RUFF ROAD PET RESCUE",
@@ -2863,7 +2879,8 @@
   "name": "HANOVER HUMANE SOCIETY INC",
   "city": "Ashland",
   "ein": "541383931",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "TNRVA INC",
@@ -2906,7 +2923,8 @@
   "saw": [
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "COLLIE RESCUE INCORPORATED",
@@ -3040,7 +3058,8 @@
    "adoptapet.com",
    "bestfriends.org",
    "wset.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PURA PRIDE PRESERVE INC",
@@ -3858,7 +3877,8 @@
   "name": "FIERCE LOVE RESCUE",
   "city": "Stephens City",
   "ein": "831574520",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SHENANDOAH SHEPHERD RESCUE",
@@ -3920,7 +3940,8 @@
    "adoptapet.com",
    "guidestar.org",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ANIMAL WELFARE LEAGUE INC OF THE NORTHERN NECK",
@@ -4126,13 +4147,14 @@
   "name": "BRISTOL HUMANE SOCIETY",
   "city": "Bristol",
   "ein": "540927975",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
    "bristolva.gov",
    "501c3lookup.org"
-  ]
+  ],
+  "note": "low-cost veterinary clinic; no adoptions seen"
  },
  {
   "name": "SCOOBY DEW RESCUE",
@@ -4460,7 +4482,8 @@
    "petfinder.com",
    "chewy.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BROOK HILL RETIREMENT CENTER FOR HORSES INC",
@@ -4478,7 +4501,8 @@
    "petfinder.com",
    "adoptapet.com",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PARTNERS AMONG CATS AND CANINES",
@@ -4555,7 +4579,8 @@
    "petfinder.com",
    "charitynavigator.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "NO MORE SAD EYES RESCUE",
@@ -4632,7 +4657,8 @@
    "adoptapet.com",
    "petfinder.com",
    "werescue.pet"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "JOAN S WISH",
@@ -4940,7 +4966,8 @@
    "adoptapet.com",
    "chewy.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SOUTHERN WELFARE ANIMAL GROUP INC",
