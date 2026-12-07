@@ -1749,7 +1749,13 @@
   "name": "4 PAWS HAVEN",
   "city": "Portland",
   "ein": "262424563",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "kidsthatdogood.com",
+   "adoptapet.com",
+   "aimac.pages.dev"
+  ]
  },
  {
   "name": "ANIMAL ADVOCATES INTERNATIONAL",
@@ -1761,7 +1767,8 @@
   "name": "ANIMAL AID INC",
   "city": "Portland",
   "ein": "237448353",
-  "status": "todo"
+  "status": "existing",
+  "note": "Animal Aid"
  },
  {
   "name": "ANIMAL ALLIES LEGAL NETWORK",
@@ -1779,13 +1786,24 @@
   "name": "ARRAY ANIMAL RESCUE",
   "city": "Portland",
   "ein": "991437461",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "BAMM RESCUE",
   "city": "Portland",
   "ein": "994733975",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "BIODIVERSITY CIRCLE",
@@ -1809,7 +1827,13 @@
   "name": "CATS MEOW CAT RESCUE",
   "city": "Portland",
   "ein": "832426815",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bottledrop.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "CHARITY HQ",
@@ -1833,7 +1857,13 @@
   "name": "COZZE PAWS RESCUE",
   "city": "Portland",
   "ein": "825100090",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "benevity.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "DEFEND THEM ALL FOUNDATION",
@@ -1960,7 +1990,13 @@
   "name": "OREGON DACHSHUND RESCUE INC",
   "city": "Portland",
   "ein": "261529986",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "OREGON DOG RESCUE",
@@ -1973,7 +2009,8 @@
   "name": "OREGON HUMANE SOCIETY",
   "city": "Portland",
   "ein": "930386880",
-  "status": "todo"
+  "status": "existing",
+  "note": "Oregon Humane - Portland Campus"
  },
  {
   "name": "OREGON WEIMARANER RESCUE",
