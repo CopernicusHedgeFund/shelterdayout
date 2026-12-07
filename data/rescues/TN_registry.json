@@ -613,7 +613,8 @@
   "name": "HUMANE SOCIETY OF THE TENNESSEE VALLEY INC",
   "city": "Knoxville",
   "ein": "620596930",
-  "status": "todo"
+  "status": "existing",
+  "note": "Humane Society of the Tennessee Valley, Knoxville (our shelter listing)"
  },
  {
   "name": "KNOX VINTAGE PET PROJECT INC",
@@ -783,25 +784,39 @@
   "name": "HELPING PAWS HEALING HEARTS INC",
   "city": "Chattanooga",
   "ein": "262495424",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "cityscopemag.com"
+  ]
  },
  {
   "name": "HUMANE EDUCATIONAL SOCIETY OF CHATTANOOGA TENN",
   "city": "Chattanooga",
   "ein": "620478240",
-  "status": "todo"
+  "status": "existing",
+  "note": "Humane Educational Society Chattanooga (our shelter listing)"
  },
  {
   "name": "LILYS SECOND CHANCE INC",
   "city": "Chattanooga",
   "ein": "423599446",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "iheartdogs.com"
+  ]
  },
  {
   "name": "PETCARE FOR UNHOUSED PEOPLE",
   "city": "Chattanooga",
   "ein": "993597546",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "PetCare for Unhoused People: care/vet help for pets of unhoused people by name, not an adopting rescue"
  },
  {
   "name": "SHIVA FOUNDATION",
@@ -813,19 +828,32 @@
   "name": "SOUTHERN COMFORT MALTESE RESCUE",
   "city": "Chattanooga",
   "ein": "861123998",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "ngobase.org"
+  ]
  },
  {
   "name": "STREET KITTYS RESCUE & FOUNDATION",
   "city": "Chattanooga",
   "ein": "413614565",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "newschannel9.com",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "TENNESSEE HUMANE ANIMAL LEAGUE",
   "city": "Chattanooga",
   "ein": "581576912",
-  "status": "todo"
+  "status": "existing",
+  "note": "Pet Placement Center (Tennessee Humane Animal League), Chattanooga (our shelter listing)"
  },
  {
   "name": "TIGGERTOWN INC",
