@@ -837,19 +837,87 @@
  },
  {
   "state": "KY",
-  "org": "Alley Cat Advocates Inc",
+  "org": "Animal Care Society",
   "city": "Louisville",
-  "ein": "611343210",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "KY",
-  "org": "Animal Care Society Inc",
-  "city": "Louisville",
+  "zip": "40245",
   "ein": "611053516",
+  "irs_since": "1985-05",
   "source": "irs",
+  "nonprofit": "501(c)(3)",
+  "founded": 1984,
+  "url": "https://animalcaresociety.org",
+  "adopt_url": "https://animalcaresociety.org/adopt/adoptable-dogs/",
+  "apply_url": "https://animalcaresociety.org/adoption-process/",
+  "foster_url": "https://animalcaresociety.org/become-a-foster-parent/",
+  "volunteer_url": "https://animalcaresociety.org/volunteer/become-a-volunteer/",
+  "donate_url": "https://animalcaresociety.org/donate/donate-to-the-cause/",
+  "events_url": "https://animalcaresociety.org/events/",
+  "animals": "Dogs, Cats",
+  "focus": "No-kill shelter",
+  "foster_based": false,
+  "serves": "Louisville, Kentucky area",
+  "fees": "Dogs 5 months and under $275, 6 months to 7 years $170, 8 years and older $100; cats 5 months and under $140, 6 months to 7 years $75, 8 years and older $45 (tax included)",
+  "fee_table": [
+   {
+    "who": "Dogs 5 months and under",
+    "fee": "$275"
+   },
+   {
+    "who": "Dogs 6 months to 7 years",
+    "fee": "$170"
+   },
+   {
+    "who": "Dogs 8 years and older",
+    "fee": "$100"
+   },
+   {
+    "who": "Cats 5 months and under",
+    "fee": "$140"
+   },
+   {
+    "who": "Cats 6 months to 7 years",
+    "fee": "$75"
+   },
+   {
+    "who": "Cats 8 years and older",
+    "fee": "$45"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "heartworm test or combo test",
+   "age-appropriate vaccines",
+   "transition bag of food",
+   "one month of parasite preventative",
+   "discounted training and behavior classes (dogs)"
+  ],
+  "requirements": [
+   "all household members must meet the animal",
+   "current dogs must meet a dog before adoption",
+   "current veterinary reference for any pets owned now or before"
+  ],
+  "hold_deposit": "24-hour hold for $40 after meeting the animal",
+  "trial_adoption": "3-week foster-to-adopt for animals in care longer than 30 days",
+  "meet": "The shelter is at 12207 Westport Road in Louisville; adoptable dogs and cats are listed on its website through Shelterluv.",
+  "placed": "over 17,000 animals since 1984",
+  "about": "Animal Care Society is a publicly supported no-kill animal shelter on Westport Road in Louisville, Kentucky. A group of nine founders started it in 1984 and it opened what it calls Kentucky's first no-kill shelter in 1988. It finds homes for dogs and cats, says it has placed well over 17,000 animals, and also offers fostering, a vaccine clinic, microchipping, owner surrender and a thrift shop. Adopt a dog or cat in Louisville.",
+  "process": [
+   "Browse adoptable dogs and cats on the website",
+   "Submit an adoption application",
+   "Meet the animal with all household members, and any resident dog",
+   "Pay the adoption fee; the pet leaves spayed or neutered, microchipped and vaccinated",
+   "Optional: a 24-hour hold for $40 or a 3-week foster-to-adopt"
+  ],
+  "services": [
+   "vaccine clinic",
+   "microchipping",
+   "owner surrender",
+   "thrift shop",
+   "youth education"
+  ],
+  "address": "12207 Westport Road, Louisville, KY 40245",
+  "phone": "(502) 426-6303",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },
@@ -884,8 +952,39 @@
   "state": "KY",
   "org": "Ariel Bully Rescue",
   "city": "Louisville",
+  "zip": "40203",
   "ein": "824704525",
+  "irs_since": "2018-10",
   "source": "irs",
+  "nonprofit": "501(c)(3)",
+  "url": "https://www.arielbullyrescue.com/",
+  "adopt_url": "https://www.arielbullyrescue.com/available-dogs/",
+  "foster_url": "https://www.arielbullyrescue.com/fostervolunteer/",
+  "volunteer_url": "https://www.arielbullyrescue.com/fostervolunteer/",
+  "donate_url": "https://www.arielbullyrescue.com/donate/",
+  "animals": "Dogs",
+  "focus": "Bully breeds",
+  "breeds": [
+   "pit bull",
+   "bully breeds"
+  ],
+  "foster_based": true,
+  "serves": "Louisville (Jefferson County), Kentucky and surrounding area",
+  "paused": "Not taking in new dogs; working on placing dogs already in care (site, Dec 2026)",
+  "surrender": "Does not accept owner surrenders",
+  "services": [
+   "spay/neuter assistance",
+   "pet retention support",
+   "multi-dog household guidance"
+  ],
+  "foster_terms": "The rescue covers food and vet care for foster dogs and gives instruction; foster homes must be in or near Jefferson County.",
+  "about": "Ariel Bully Rescue is a volunteer-run, foster-based rescue for homeless bully breeds in Louisville, Kentucky. It decompresses dogs in foster homes, gives vet care, a real-food diet and training before placement, and also offers spay/neuter help and pet retention support for owners. The site says it spends at least $1,700 on each dog and is not taking in new dogs right now. Bully breed adoption in Louisville.",
+  "process": [
+   "Meet the available dogs on the Available Dogs page",
+   "Contact the rescue about the dog you want",
+   "Foster-to-adopt is offered for some dogs"
+  ],
+  "email_main": "info@arielbullyrescue.com",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },
@@ -900,10 +999,41 @@
  },
  {
   "state": "KY",
-  "org": "Catheads Kitty Rescue Inc",
+  "org": "CatHeads Kitty Rescue",
   "city": "Louisville",
+  "zip": "40257",
   "ein": "814160901",
+  "irs_since": "2016-11",
   "source": "irs",
+  "nonprofit": "501(c)(3)",
+  "url": "https://catheadskittyrescue.org/index.html",
+  "adopt_url": "https://catheadskittyrescue.org/adoptions.html",
+  "apply_url": "https://catheadskittyrescue.org/application-form.html",
+  "animals": "Cats",
+  "focus": "Cats and kittens",
+  "foster_based": true,
+  "serves": "Louisville, Kentucky area",
+  "requirements": [
+   "adopters must be over 21",
+   "adoption application reviewed by a committee"
+  ],
+  "meet": "Some adoptable cats wait at Feeders Pet Supply on St. Matthews; others are in foster homes.",
+  "partner_locations": [
+   {
+    "name": "Feeders Pet Supply St. Matthews",
+    "city": "Louisville",
+    "when": "Cats in residence, per the adoptions page"
+   }
+  ],
+  "about": "CatHeads Kitty Rescue is an all-volunteer cat rescue in Louisville, Kentucky. It fosters and places abandoned, surrendered and stray cats and kittens, takes some from high-kill shelters and works with other local rescues. Some cats wait for homes at Feeders Pet Supply in St. Matthews. Applications are reviewed by an adoption committee, which can decline any application. Cat adoption in Louisville.",
+  "process": [
+   "See the cats and kittens on the adoptions page",
+   "Fill in the online or printable application",
+   "The adoption committee reviews it, usually within 48 hours",
+   "The group contacts you about the match"
+  ],
+  "mailing": "PO Box 7472, Louisville, KY 40257",
+  "email_main": "catheadskittyrescue@gmail.com",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },
@@ -1017,10 +1147,50 @@
  },
  {
   "state": "KY",
-  "org": "Woodstock Animal Foundation Inc",
+  "org": "Woodstock Animal Foundation",
   "city": "Lexington",
+  "zip": "40504",
   "ein": "363857844",
+  "irs_since": "2014-10",
   "source": "irs",
+  "nonprofit": "501(c)(3)",
+  "founded": 1997,
+  "url": "https://www.woodstockanimalfoundation.org/",
+  "adopt_url": "https://www.woodstockanimalfoundation.org/adoptions/",
+  "apply_url": "https://www.woodstockanimalfoundation.org/adoptions/adoptable-pets/",
+  "foster_url": "https://www.woodstockanimalfoundation.org/foster-application/",
+  "volunteer_url": "https://www.woodstockanimalfoundation.org/volunteer-application/",
+  "donate_url": "https://www.woodstockanimalfoundation.org/donations/",
+  "animals": "Dogs, Cats",
+  "focus": "Rescues from rural Kentucky shelters; injured and ill animals",
+  "foster_based": true,
+  "serves": "Lexington and Louisville, Kentucky areas",
+  "meet": "Louisville adoptions are held Saturdays 12:00-5:00 PM at the PetSmart on Westport Road (dates and times can change); a meet and greet can be set up any time after you send in an application.",
+  "hours": "Saturdays 12:00-5:00 PM at PetSmart Westport Road, Louisville",
+  "partner_locations": [
+   {
+    "name": "PetSmart Westport Road",
+    "city": "Louisville",
+    "when": "Saturdays 12:00-5:00 PM"
+   }
+  ],
+  "about": "Woodstock Animal Foundation runs a spay and neuter clinic in Lexington, Kentucky and also operates a dog and cat rescue program. It pulls animals from rural Kentucky shelters that struggle with overcrowding, gives them vet care including spay/neuter, vaccines and a microchip, and places them through foster homes and adoption events. It takes in many injured and sick animals and has done so since 1997. Adopt a rescue dog or cat in Lexington or Louisville.",
+  "process": [
+   "Fill out the dog or cat adoption application",
+   "A representative replies within about two business days",
+   "Meet the animal at a meet and greet, or at the Saturday PetSmart event in Louisville",
+   "Complete the adoption"
+  ],
+  "sources": "Rural Kentucky shelters with crowded or high-kill intake",
+  "special": "Injured and ill animals needing extra medical care",
+  "services": [
+   "low-cost spay/neuter clinic",
+   "vaccination clinics",
+   "mobile spay/neuter programs",
+   "owner surrender information"
+  ],
+  "foster_terms": "Fosters are supported around the clock and the group's clinic handles medical needs; overnight and weekend fosters are also wanted.",
+  "email_main": "woodstockanimalfoundation@gmail.com",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },
@@ -1035,10 +1205,66 @@
  },
  {
   "state": "KY",
-  "org": "Mispits And Friends Rescue Inc",
+  "org": "MisPits and Friends Rescue",
   "city": "Louisville",
+  "zip": "40268",
   "ein": "823898557",
+  "irs_since": "2018-02",
   "source": "irs",
+  "nonprofit": "501(c)(3)",
+  "founded": 2018,
+  "url": "https://www.mispitsandfriends.org/",
+  "adopt_url": "https://www.mispitsandfriends.org/meet-our-adoptables",
+  "apply_url": "https://www.mispitsandfriends.org/meet-our-adoptables",
+  "foster_url": "https://www.mispitsandfriends.org/foster",
+  "volunteer_url": "https://www.mispitsandfriends.org/volunteer",
+  "donate_url": "https://www.mispitsandfriends.org/copy-of-donate",
+  "events_url": "https://www.mispitsandfriends.org/events",
+  "animals": "Dogs",
+  "focus": "All breeds, ages and abilities",
+  "foster_based": true,
+  "serves": "Louisville, Kentucky area",
+  "fees": "$225",
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "fecal exam",
+   "applicable vaccinations"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "application with vet and personal references",
+   "home visit",
+   "meet and greet only for approved adopters",
+   "current cats and dogs spayed or neutered unless vet-verified",
+   "dogs in the home up to date on parvo, distemper and rabies (vet-given)",
+   "dogs in the home on heartworm prevention with yearly testing",
+   "landlord pet policies are not broken",
+   "no adoptions as gifts for someone else",
+   "some dogs need a fenced yard"
+  ],
+  "meet": "Meet and greets are held after approval, at the applicant's home or on neutral ground depending on other pets in the home.",
+  "placed": "over 1,750 dogs since 2018",
+  "about": "MisPits and Friends Rescue is a 100 percent foster-based dog rescue in Louisville, Kentucky, formed by five women in 2018. It takes dogs of all breeds, sizes and ages, including differently-abled dogs, and says it has rescued over 1,750 since 2018. Adopters go through an application, reference checks, a home visit and a meet and greet before a dog goes home. Dog rescue and adoption in Louisville.",
+  "process": [
+   "Complete the adoption application with vet and personal references",
+   "The rescue checks references and vetting",
+   "Once approved, schedule a meet and greet, at your home or on neutral ground",
+   "A home check confirms the home is safe",
+   "Pay the $225 fee and take the dog home"
+  ],
+  "volunteer_roles": [
+   "transport",
+   "application processing",
+   "supply pick-ups",
+   "event help",
+   "home visits",
+   "foster sitting",
+   "grant writing"
+  ],
+  "foster_terms": "The rescue is entirely foster-based.",
+  "mailing": "PO Box 581652, Louisville, KY 40268",
+  "email_main": "mispitsandfriends@gmail.com",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },
@@ -1047,15 +1273,6 @@
   "org": "No Kill Louisville",
   "city": "Louisville",
   "ein": "272368180",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "KY",
-  "org": "Paws And Claws Crew Inc",
-  "city": "Louisville",
-  "ein": "394416017",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -1089,10 +1306,29 @@
  },
  {
   "state": "KY",
-  "org": "Ramsey Rescue House Inc",
-  "city": "Louisville",
+  "org": "Ramsey Rescue House",
+  "city": "Lexington",
+  "zip": "40207",
   "ein": "932418149",
+  "irs_since": "2023-09",
   "source": "irs",
+  "nonprofit": "501(c)(3)",
+  "url": "https://www.ramseyrescuehouse.org/",
+  "adopt_url": "https://www.ramseyrescuehouse.org/adoptable-pets/",
+  "animals": "Cats",
+  "focus": "Cats and kittens",
+  "hold_deposit": "Pets may be reserved for a non-refundable $50 that counts toward the adoption fee",
+  "included": [
+   "spay/neuter",
+   "feline leukemia/FIV combo test",
+   "microchip",
+   "FVRCP and rabies vaccines",
+   "deworming",
+   "other vet care needed"
+  ],
+  "fees": "Vary by cat; contact the rescue",
+  "about": "Ramsey Rescue House is a 501(c)(3) animal rescue based in Lexington, Kentucky. Its listed adoptable pets are cats and kittens, which are spayed or neutered, tested, microchipped and vaccinated before adoption, with proof of vet care at pickup. Fees vary by cat and a cat can be reserved for $50. The site also has recent adoptions and an application link.",
+  "email_main": "ladale.ramsey@ramseyrescuehouse.org",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },
@@ -1217,14 +1453,68 @@
  },
  {
   "state": "KY",
-  "org": "KY Hopeful Paws Rescue Inc",
+  "org": "KY Hopeful Paws Rescue",
   "city": "Richmond",
+  "zip": "40475",
   "ein": "851073454",
+  "irs_since": "2020-07",
   "source": "irs",
+  "nonprofit": "501(c)(3)",
+  "url": "https://www.kyhopefulpaws.com/",
+  "adopt_url": "https://www.kyhopefulpaws.com/adopt",
+  "apply_url": "https://www.kyhopefulpaws.com/adopt",
+  "foster_url": "https://www.kyhopefulpaws.com/foster",
+  "volunteer_url": "https://www.kyhopefulpaws.com/volunteer",
+  "donate_url": "https://www.kyhopefulpaws.com/donate",
+  "events_url": "https://www.kyhopefulpaws.com/events",
+  "animals": "Dogs, Cats",
+  "focus": "Dogs and cats from across Kentucky, including puppy mill and hoarding cases",
+  "foster_based": true,
+  "serves": "Kentucky and beyond",
+  "fees": "Puppies under 1 year $400, adults 1-9 years $350, seniors over 9 years $250",
+  "fee_table": [
+   {
+    "who": "Puppies under 1 year",
+    "fee": "$400"
+   },
+   {
+    "who": "Adults 1-9 years",
+    "fee": "$350"
+   },
+   {
+    "who": "Seniors over 9 years",
+    "fee": "$250"
+   }
+  ],
+  "included": [
+   "vaccinations",
+   "microchip",
+   "spay or neuter"
+  ],
+  "requirements": [
+   "fully completed application",
+   "current pets up to date on vaccines and flea, tick and heartworm preventative",
+   "current pets spayed or neutered",
+   "vet and reference details with phone numbers",
+   "photos of the home where the dog will spend most of its time"
+  ],
+  "meet": "No public location or hours; all pets are in private foster homes and meetings are set only with approved adopters.",
+  "surrender": "Occasional owner surrenders depending on circumstance and space, via a form on the site",
+  "about": "KY Hopeful Paws Rescue is a volunteer-based 501(c)(3) rescue in Richmond, Kentucky that places dogs and cats across Kentucky and beyond. All animals live in private foster homes, so there is no shelter to visit; adopters apply online and only approved applicants meet a pet. It takes dogs from places like puppy mill busts, hoarding cases and abandonment, and charges tiered fees by age. Dog and cat rescue in Richmond, KY.",
+  "process": [
+   "Fill in the full adoption application",
+   "Volunteers review it and may ask for photos of your home",
+   "Approved applicants are told when their home is chosen",
+   "Meet the pet, then adopt and pay the fee"
+  ],
+  "volunteer_roles": [
+   "transport",
+   "reference checking",
+   "adoption events"
+  ],
+  "email_main": "kyhpaws@gmail.com",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "animals": "Dogs",
-  "paused": "News report says intake halted because of high vet costs (seen 2026-12-07)"
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "KY",
@@ -1477,8 +1767,59 @@
   "state": "KY",
   "org": "Tyson's Chance Animal Foundation",
   "city": "Shelbyville",
+  "zip": "40065",
   "ein": "274973867",
+  "irs_since": "2014-08",
   "source": "irs",
+  "nonprofit": "501(c)(3)",
+  "url": "https://www.tysonschance.org/",
+  "adopt_url": "https://www.tysonschance.org/adoptions-and-fostering",
+  "apply_url": "https://www.tysonschance.org/adoptions-and-fostering",
+  "foster_url": "https://www.tysonschance.org/adoptions-and-fostering",
+  "donate_url": "https://www.tysonschance.org/donate",
+  "animals": "Dogs, Cats",
+  "focus": "Special needs, senior and hospice animals; FIV-positive cats",
+  "foster_based": true,
+  "serves": "Shelbyville, Kentucky area (applications by email or mail)",
+  "fees": "Dogs $200, cats $100",
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$200"
+   },
+   {
+    "who": "Cats",
+    "fee": "$100"
+   }
+  ],
+  "included": [
+   "rabies, distemper/parvo and bordetella vaccines",
+   "feline leukemia test (cats)",
+   "negative heartworm test",
+   "microchip",
+   "spay or neuter",
+   "monthly heartworm and flea prevention"
+  ],
+  "meet": "Photos and details of adoptable animals are posted on the group's Facebook page, Petfinder and Adopt-a-Pet; applicants send in a dog or cat application first.",
+  "about": "Tyson's Chance Animal Foundation is a nonprofit animal rescue in Shelbyville, Kentucky that focuses on special needs animals. Most of the dogs and cats it places are seniors, medical cases or animals with behavior issues, and it also gives hospice care to terminally ill pets surrendered to shelters. It takes in all breeds, sizes and ages, including FIV-positive cats, and also runs low-cost spay/neuter and public education. A good fit if you want to adopt a senior or special needs dog or cat in Kentucky.",
+  "process": [
+   "Browse adoptable dogs and cats on the group's Facebook, Petfinder or Adopt-a-Pet pages",
+   "Download and fill in the dog or cat adoption application",
+   "Email the application to the group or mail it to its Shelbyville address",
+   "Pay the adoption fee when approved; the pet goes home vaccinated, microchipped and fixed"
+  ],
+  "special": "Hospice care for terminally ill animals; seniors and medical cases",
+  "services": [
+   "low-cost spay/neuter",
+   "public education"
+  ],
+  "foster_terms": "Fostering is free; the group provides food and vet care, and fosters may donate supplies as a tax-deductible gift.",
+  "requirements": [
+   "adoption application required (separate dog and cat forms)"
+  ],
+  "email_main": "tysonschance@gmail.com",
+  "mailing": "PO Box 1347, Shelbyville, KY 40066",
+  "address": "353 Kentucky Street, Shelbyville, KY 40065",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },

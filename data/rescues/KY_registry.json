@@ -436,7 +436,8 @@
    "petfinder.com",
    "bestfriends.org",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BROADBENT WILDLIFE SANCTUARY INC",
@@ -692,7 +693,8 @@
    "adoptapet.com",
    "guidestar.org",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "COMMUNICATION ALLIANCE TO NETWORK THOROUGHBRED EX-RACEHORSES",
@@ -796,13 +798,15 @@
   "name": "PAWS AND CLAWS CREW INC",
   "city": "Louisville",
   "ein": "394416017",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "bestfriends.org",
    "adoptapet.com",
    "sos.ky.gov"
-  ]
+  ],
+  "note": "software platform for rescue coordination, no animals adopted out",
+  "from_guess": true
  },
  {
   "name": "TURTLE UTOPIA INC",
@@ -1436,7 +1440,8 @@
    "adoptapet.com",
    "petfinder.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "DEWEY DAM DOG AND CAT PROTECTION SOCIETY INC",
@@ -1572,13 +1577,15 @@
   "name": "ALLEY CAT ADVOCATES INC",
   "city": "Louisville",
   "ein": "611343210",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "bestfriends.org",
    "charitynavigator.org",
    "idealist.org"
-  ]
+  ],
+  "note": "trap-neuter-return for community cats, does not adopt out",
+  "from_guess": true
  },
  {
   "name": "PETS IN NEED SOCIETY",
@@ -1864,7 +1871,8 @@
    "petfinder.com",
    "bestfriends.org",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "RUFFLED FEATHERS PARROT SANCTUARY INC",
@@ -2042,7 +2050,8 @@
    "petfinder.com",
    "charitynavigator.org",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SPECIAL PAWS INC",
@@ -2096,7 +2105,8 @@
    "adoptapet.com",
    "petfinder.com",
    "sniffspot.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "RAINHILL EQUINE FACILITY",
@@ -2283,7 +2293,8 @@
    "petfinder.com",
    "chewy.com",
    "aol.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WORKING CAT PROJECT",
@@ -2649,7 +2660,8 @@
    "petfinder.com",
    "chewy.com",
    "grantwatch.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ANGELS AND WARRIORS FOR HORSE WELFARE",
