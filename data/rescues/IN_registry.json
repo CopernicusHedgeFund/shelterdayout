@@ -1092,7 +1092,13 @@
   "name": "CATSBAH GLOBAL INITIATIVE FOUNDATION",
   "city": "Munster",
   "ein": "334580274",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "propublica.org",
+   "gofundme.com"
+  ]
  },
  {
   "name": "DOGS 4 U INC",
@@ -1104,7 +1110,13 @@
   "name": "DASH DOGS AND SECOND HOMES",
   "city": "Valparaiso",
   "ein": "334726319",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "sniffspot.com"
+  ]
  },
  {
   "name": "EQUINE OPPORTUNITIES INC",
@@ -1147,7 +1159,14 @@
   "name": "HUMANE INDIANA INC",
   "city": "Highland",
   "ein": "350895837",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ],
+  "note": "our listing: Humane Indiana (Munster)"
  },
  {
   "name": "ALMOST HOME HUMANE SOCIETY INC",
@@ -1192,7 +1211,13 @@
   "name": "HOME FOR FRIENDLESS ANIMALS INC",
   "city": "Waynetown",
   "ein": "351052066",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "MARION-GRANT CO HUMANE SOCIETY INC",
@@ -1217,25 +1242,52 @@
   "name": "CLAY COUNTY HUMANE SOCIETY INC",
   "city": "Brazil",
   "ein": "351161013",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ],
+  "note": "our listing: Clay County Humane Society (Brazil)"
  },
  {
   "name": "ANIMAL WELFARE LEAGUE OF MONTGOMERY COUNTY INC",
   "city": "Crawfordsvlle",
   "ein": "351163165",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "charitynavigator.org",
+   "nokillnetwork.org"
+  ],
+  "note": "our listing: Animal Welfare League of Montgomery County (Crawfordsville)"
  },
  {
   "name": "DEKALB HUMANE SOCIETY INC",
   "city": "Auburn",
   "ein": "351362542",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "501c3lookup.org"
+  ],
+  "note": "our listing: DeKalb Humane Society (Auburn)"
  },
  {
   "name": "HENDRICKS COUNTY HUMANE SOCIETY ARK INC",
   "city": "Danville",
   "ein": "351384739",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "HANCOCK COUNTY HUMANE SOCIETY INCORPORATED",
@@ -1259,7 +1311,14 @@
   "name": "STARKE COUNTY HUMANE SOCIETY INC",
   "city": "North Judson",
   "ein": "351504717",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "townepost.com"
+  ],
+  "note": "our listing: Starke County Humane Society (North Judson)"
  },
  {
   "name": "ACTION FOR ANIMALS INC",
@@ -1283,7 +1342,14 @@
   "name": "MARSHALL COUNTY HUMANE SOCIETY INCORPORATED",
   "city": "Plymouth",
   "ein": "351549385",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "zeffy.com"
+  ],
+  "note": "our listing: Marshall County Humane Society (Plymouth)"
  },
  {
   "name": "WARRICK HUMANE SOCIETY INC",
@@ -1296,43 +1362,59 @@
   "name": "HUMANE SOCIETY OF PERRY COUNTY",
   "city": "Tell City",
   "ein": "351585097",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "grantedai.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "HUMANE SOCIETY FOR HAMILTON COUNTY INC",
   "city": "Fishers",
   "ein": "351610723",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Humane Society for Hamilton County (Fishers)",
+  "q": 3
  },
  {
   "name": "HUMANE SOCIETY OF NOBLE COUNTY INC",
   "city": "Kendallville",
   "ein": "351632161",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Humane Society of Noble County (Kendallville)",
+  "q": 3
  },
  {
   "name": "GREENE COUNTY HUMANE SOCIETY INC",
   "city": "Linton",
   "ein": "351691956",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Greene County Humane Society (Linton)",
+  "q": 3
  },
  {
   "name": "BLACKFORD COUNTY ANIMAL SHELTER INC",
   "city": "Hartford City",
   "ein": "351712186",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Blackford County Animal Shelter (Hartford City)",
+  "q": 3
  },
  {
   "name": "RIPLEY COUNTY HUMANE SOCIETY INC",
   "city": "Osgood",
   "ein": "351772193",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Ripley County Humane Society (Osgood)"
  },
  {
   "name": "HUMANE SOCIETY OF PUTNAM COUNTY INC",
   "city": "Greencastle",
   "ein": "351772608",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Humane Society of Putnam County (Greencastle)"
  },
  {
   "name": "HELP THE ANIMALS INC",
@@ -1350,7 +1432,8 @@
   "name": "OWEN COUNTY HUMANE SOCIETY INC",
   "city": "Spencer",
   "ein": "351835119",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Owen County Humane Society (Spencer)"
  },
  {
   "name": "JEFFERSON COUNTY ANIMAL WELFARE FUND INC",
@@ -1562,7 +1645,8 @@
   "name": "PARTNERS FOR ANIMAL WELFARE SOCIETY OF DEARBORN COUNTY INC",
   "city": "Lawrenceburg",
   "ein": "352128256",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: PAWS of Dearborn County Humane Center (Lawrenceburg)"
  },
  {
   "name": "KENTUCKIANA PUG RESCUE",
@@ -1624,7 +1708,8 @@
   "name": "ARK ANIMAL RESCUE & ADOPTION INC",
   "city": "Lagrange",
   "ein": "352260120",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Ark Animal Rescue & Adoption (Lagrange)"
  },
  {
   "name": "ROCK RUN RESCUE",
@@ -1636,7 +1721,8 @@
   "name": "MICHIANA HUMANE SOCIETY INC",
   "city": "Michigan City",
   "ein": "356031959",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Michiana Humane Society (Michigan City)"
  },
  {
   "name": "CALVERT ROD & GUN CLUB INC",
@@ -2182,7 +2268,8 @@
   "name": "LAKESHORE PAWS INC",
   "city": "Valparaiso",
   "ein": "451658156",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Lakeshore PAWS (Valparaiso)"
  },
  {
   "name": "FELINE COMMUNITY NETWORK INC",
@@ -2376,7 +2463,8 @@
   "name": "WABASH COUNTY ANIMAL SHELTER INC",
   "city": "Wabash",
   "ein": "461120939",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Wabash County Animal Shelter (Wabash)"
  },
  {
   "name": "LENNOXS LEGACY RESCUE INC",
@@ -3874,7 +3962,8 @@
   "name": "PIKE ANIMAL WELFARE SHELTER INC",
   "city": "Petersburg",
   "ein": "933669280",
-  "status": "todo"
+  "status": "existing",
+  "note": "our listing: Pike Animal Welfare Shelter (Pike County PAWS) (Petersburg)"
  },
  {
   "name": "HAGRIDS HOPE",
