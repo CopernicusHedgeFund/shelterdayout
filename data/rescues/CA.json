@@ -16908,21 +16908,73 @@
  },
  {
   "ein": "463665141",
-  "org": "Norcal Bully Breed Rescue",
-  "city": "Citrus Heights",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "org": "NorCal Bully Breed Rescue",
+  "city": "Sacramento area",
+  "url": "https://www.norcalbullybreedrescue.org/",
+  "adopt_url": "https://www.norcalbullybreedrescue.org/adoptables",
+  "apply_url": "https://www.norcalbullybreedrescue.org/adopt",
+  "foster_url": "https://www.norcalbullybreedrescue.org/foster",
+  "donate_url": "https://www.norcalbullybreedrescue.org/donate",
+  "animals": "Dogs",
+  "focus": "Bully breeds, seniors, puppies and special-needs dogs",
+  "serves": "Sacramento County and immediate surrounding areas (parts of Placer and El Dorado counties)",
+  "about": "NorCal Bully Breed Rescue is a foster-based dog rescue in the Sacramento, California area with no shelter facility. It pulls dogs from local shelters that are considered unadoptable, such as dogs with major injuries, pregnant mothers and fearful dogs, and keeps them in foster homes. Its adoptable dogs include puppies, adults, seniors and special-needs dogs, and adopters must live in Sacramento or the immediate surrounding area. A secured yard check is part of the process.",
+  "process": [
+   "Fill out an adoption application",
+   "Pay the $25 application fee",
+   "Yard check once the application is approved",
+   "Meet and greet with the dog",
+   "Guided introduction with a trainer if you have other pets",
+   "Adopt"
+  ],
+  "app_fee": "$25",
+  "requirements": [
+   "secure yard verified by a physical yard check",
+   "live in Sacramento area"
+  ],
+  "adopt_area_rule": "Sacramento and immediately surrounding areas only (Sacramento County, parts of Placer and El Dorado counties)",
+  "sources": "Local California shelters, including medical-injury and pregnant dogs",
+  "email_main": "norcalbullybreedrescue@gmail.com",
+  "foster_based": true
  },
  {
   "ein": "424628955",
-  "org": "Lily and Kin Animal Rescue",
-  "city": "Manhattan Beach",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "org": "Lily & Kin Animal Rescue",
+  "city": "Manhattan Beach",
+  "url": "https://lilyandkin.org",
+  "adopt_url": "https://lilyandkin.org/adopt/",
+  "apply_url": "https://lilyandkin.org/adopt/inquire/",
+  "foster_url": "https://lilyandkin.org/volunteer?t=foster",
+  "volunteer_url": "https://lilyandkin.org/volunteer",
+  "donate_url": "https://donate.stripe.com/7sY4gy2TR3Nt3YWgxxawo00",
+  "animals": "Dogs",
+  "focus": "Rescued dogs and puppies placed through foster homes",
+  "nonprofit": "501(c)(3)",
+  "about": "Lily & Kin Animal Rescue is a 501(c)(3) dog rescue in Manhattan Beach, California, that places rescued dogs and puppies through a growing network of foster homes and volunteers. A dog stays in the program until the right family is found. Interested adopters send an adoption inquiry with basic details such as housing, whether a landlord allows dogs, children and other pets. The group also runs a Puppy Ambassadors program in which volunteers take puppies out for a few hours.",
+  "process": [
+   "Look at the dogs listed on the adopt page",
+   "Send the short adoption inquiry form",
+   "Talk with the rescue about the dog and your home",
+   "Complete the adoption"
+  ],
+  "volunteer_roles": [
+   "fostering",
+   "fundraising",
+   "animal transport",
+   "photography",
+   "adoption events",
+   "puppy ambassador"
+  ],
+  "email_main": "info@lilyandkin.org",
+  "foster_based": true
  },
  {
   "ein": "334376108",
@@ -17105,13 +17157,43 @@
   "addr_pass": "2026-12-06"
  },
  {
+  "ein": "202913652",
   "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
   "org": "Pound Puppy Rescue",
   "city": "Redwood City",
-  "ein": "202913652",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "url": "https://poundpuppyrescue.org",
+  "apply_url": "https://poundpuppyrescue.org/adoptapp.html",
+  "volunteer_url": "https://poundpuppyrescue.org/volunteer.html",
+  "donate_url": "https://poundpuppyrescue.org/donate.html",
+  "animals": "Dogs",
+  "focus": "Puppies and pregnant dogs from shelters",
+  "serves": "San Francisco Bay Area",
+  "about": "Pound Puppy Rescue is a volunteer-run puppy rescue in the San Francisco Bay Area that moves puppies and pregnant dogs out of crowded shelters into foster homes, where litters stay together and are socialized until about 8 weeks old, then placed in permanent homes. It rescues hundreds of puppies each year. It adopts to local Bay Area families and does not adopt to families with children under 6. Adopters apply online and meet puppies at adoption events.",
+  "process": [
+   "Fill out the online adoption application",
+   "Interview at an adoption event",
+   "Meet the puppies",
+   "Approved families adopt"
+  ],
+  "requirements": [
+   "live in the San Francisco Bay Area",
+   "no children under 6 in the household"
+  ],
+  "adopt_area_rule": "Local to the San Francisco Bay Area",
+  "ages": "Puppies",
+  "volunteer_roles": [
+   "fostering",
+   "transport",
+   "adoption counselors",
+   "marketing",
+   "events",
+   "fundraising"
+  ],
+  "email_main": "info@poundpuppyrescue.org",
+  "foster_based": true
  },
  {
   "state": "CA",
@@ -17132,13 +17214,60 @@
   "addr_pass": "2026-12-06"
  },
  {
+  "ein": "471921056",
   "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
   "org": "True Love Rescue",
   "city": "Lodi",
-  "ein": "471921056",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "url": "https://trueloverescue.org",
+  "adopt_url": "https://trueloverescue.org/so-you-want-to-adopt/",
+  "apply_url": "https://trueloverescue.org/dog-adoption/",
+  "volunteer_url": "https://trueloverescue.org/volunteer-with-us/",
+  "donate_url": "https://trueloverescue.org/donate/",
+  "animals": "Dogs",
+  "focus": "Golden Retrievers brought from Taiwan, including hospice (fospice) dogs",
+  "serves": "Mostly Northern California; also West Coast, Nevada and Arizona if the adopter can drive the dog home",
+  "about": "True Love Rescue is an all-volunteer Golden Retriever rescue near Lodi, California, that brings golden retrievers from Taiwan to northern California. Dogs travel over 20 hours and are not flown again, so most adopters are in Northern California, with some in other West Coast states, Nevada and Arizona; out-of-state adopters must be able to drive the dog home. It also runs a fospice program for dogs needing hospice care. Adoption fees depend on age.",
+  "process": [
+   "Read the So You Want To Adopt page",
+   "Submit the dog adoption application",
+   "Match with a dog based on its background and your home",
+   "Pay the age-based adoption fee"
+  ],
+  "fees": "$900 for ages 0-6 months, $850 for 7 months to 1 year, $800 for 1-5 years, $750 for 5-8 years, $550 for 8+ years",
+  "fee_table": [
+   {
+    "who": "Babies 0-6 months",
+    "fee": "$900"
+   },
+   {
+    "who": "Puppies 7 months-1 year",
+    "fee": "$850"
+   },
+   {
+    "who": "Dogs 1-5 years",
+    "fee": "$800"
+   },
+   {
+    "who": "Dogs 5-8 years",
+    "fee": "$750"
+   },
+   {
+    "who": "Dogs 8+ years",
+    "fee": "$550"
+   }
+  ],
+  "adopt_area_rule": "Mostly Northern California; out-of-state adopters must be able to drive the dog home",
+  "transport": "Dogs are flown in from Taiwan, about 20+ hours and 6,700 miles",
+  "sources": "Rescued golden retrievers from Taiwan",
+  "special": "Fospice (foster hospice) dogs",
+  "breeds": [
+   "Golden Retriever"
+  ],
+  "phone": "209.334.3558",
+  "foster_based": true
  },
  {
   "state": "CA",
@@ -17150,13 +17279,38 @@
   "addr_pass": "2026-12-06"
  },
  {
+  "ein": "874024488",
   "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
   "org": "Healing Hounds Rescue",
   "city": "Claremont",
-  "ein": "874024488",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "zip": "91711",
+  "url": "https://healinghoundsrescue.org",
+  "adopt_url": "https://healinghoundsrescue.org/available-dogs/",
+  "foster_url": "https://healinghoundsrescue.org/foster-adopt/",
+  "donate_url": "https://www.paypal.com/paypalme/healinghoundsrescue?locale.x=en_US",
+  "animals": "Dogs",
+  "focus": "Pit bulls, rottweilers and other large breeds",
+  "nonprofit": "501(c)(3)",
+  "about": "Healing Hounds Rescue is a foster-based 501(c)(3) dog rescue in Claremont, California that specializes in pit bulls, rottweilers and other large breeds pulled from high-kill shelters. Dogs are healed and trained in foster homes to build confidence before they move to permanent homes. The available-dogs page lists many pit bull and large-breed mixes. Fosters must agree to mandatory home checks, and a welfare check is also done on adoption day.",
+  "process": [
+   "View the dogs on the available dogs page",
+   "Contact the rescue about a dog",
+   "Home check",
+   "Adoption ceremony with a welfare check on the day"
+  ],
+  "requirements": [
+   "home check is mandatory"
+  ],
+  "home_visit": true,
+  "breeds": [
+   "pit bull",
+   "rottweiler",
+   "large breeds"
+  ],
+  "foster_based": true
  },
  {
   "state": "CA",
@@ -18733,13 +18887,52 @@
   "foster_based": true
  },
  {
-  "state": "CA",
-  "org": "GreenDog Foundation",
-  "city": "Lake Elsinore",
   "ein": "450905447",
+  "state": "CA",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "org": "GreenDog Foundation",
+  "city": "Lake Elsinore",
+  "zip": "92624",
+  "mailing": "P.O. Box 2473, Capistrano Beach, CA 92624",
+  "url": "https://greendogfoundation.org",
+  "adopt_url": "https://greendogfoundation.org/our-dogs/",
+  "apply_url": "https://greendogfoundation.org/application-for-adoption/",
+  "foster_url": "https://greendogfoundation.org/foster-application/",
+  "volunteer_url": "https://greendogfoundation.org/volunteer-application/",
+  "donate_url": "https://greendogfoundation.org/donate/",
+  "events_url": "https://greendogfoundation.org/upcoming-events/",
+  "animals": "Dogs",
+  "focus": "All-breed, no-kill dog rescue including owner surrenders",
+  "nonprofit": "501(c)(3)",
+  "fees": "Adult dogs $450",
+  "about": "GreenDog Foundation is an all-breed, no-kill dog rescue in Southern California that pulls dogs at risk of euthanasia from shelters, along with abandoned, abused, stray and owner-surrendered dogs. Dogs are rehabilitated in foster homes, spayed or neutered, microchipped and vaccinated, and extra medical needs such as dental work or tumor removal are handled before adoption when possible. Adopters start with an application and have a home inspection before approval, which checks safety rather than screening people out.",
+  "process": [
+   "Complete the application for adoption",
+   "Home inspection to check the home is safe for the dog",
+   "Approval and adoption of the dog",
+   "Pay the adoption fee"
+  ],
+  "requirements": [
+   "home inspection before approval"
+  ],
+  "home_visit": true,
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "age-appropriate vaccinations including rabies",
+   "additional medical care where possible"
+  ],
+  "fee_table": [
+   {
+    "who": "Adult dogs",
+    "fee": "$450"
+   }
+  ],
+  "surrender": "Takes owner-surrendered dogs and offers a rehoming help link",
+  "phone": "949-456-7032",
+  "foster_based": true
  },
  {
   "ein": "851069254",
