@@ -459,7 +459,8 @@
   "name": "START OVER ROVER INC",
   "city": "Hastings",
   "ein": "452097197",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HANDS HEARTS AND PAWS",
@@ -477,13 +478,15 @@
   "name": "12 HILLS DOG RESCUE",
   "city": "Walthill",
   "ein": "453368698",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "VOICE FOR COMPANION ANIMALS",
   "city": "Grand Island",
   "ein": "454578562",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "REACHING OUT TO FUREVER FRIENDS RESCUE INC",
@@ -561,7 +564,8 @@
   "name": "CAPITAL HUMANE SOCIETY",
   "city": "Lincoln",
   "ein": "470376622",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "NEBRASKA HUMANE SOCIETY",
@@ -573,13 +577,15 @@
   "name": "CENTRAL NEBRASKA HUMANE SOCIETY INCORPORATED",
   "city": "Grand Island",
   "ein": "470493705",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PANHANDLE HUMANE SOCIETY",
   "city": "Scottsbluff",
   "ein": "470596512",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "TOWN AND COUNTRY HUMANE SOCIETY",
@@ -633,7 +639,8 @@
   "name": "BEATRICE HUMANE SOCIETY INC",
   "city": "Beatrice",
   "ein": "470820810",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CAT HOUSE",
@@ -651,7 +658,8 @@
    "adoptapet.com",
    "petfinder.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "YORK ADOPT-A-PET",
@@ -687,13 +695,15 @@
   "name": "DOLLYS LEGACY ANIMAL RESCUE",
   "city": "Lincoln",
   "ein": "471262338",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SHELTERME NEBRASKA",
   "city": "Lincoln",
   "ein": "471670713",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "domestic-violence pet safekeeping program, not public adoptions"
  },
  {
   "name": "CARAS ANIMAL HOUSE",
