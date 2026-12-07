@@ -266,5 +266,24 @@
    "ND": 28,
    "SC": 0
   }
+ },
+ {
+  "date": "2026-12-07",
+  "state": "AL/CT/SC",
+  "step": "3a-0 pre-read parts + 3b search",
+  "groups_checked": 57,
+  "records_saved": 47,
+  "with_page": null,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 14,
+  "searches_run": 18,
+  "todo_left": {
+   "SC": 0,
+   "AL": 254,
+   "CT": 17,
+   "VT": 49
+  },
+  "note": "reader refused (page_reader dispatch denied by permission classifier); Pawmetto Lifeline saved with url + reread; AL American Lurcher guess rejected"
  }
 ]
