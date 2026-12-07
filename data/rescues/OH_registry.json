@@ -3983,7 +3983,8 @@
   "name": "HANNAHS HOPEFUL PAWS",
   "city": "Mansfield",
   "ein": "422618289",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "RICHLAND COUNTY OHIO DOG RESCUE",
@@ -4181,7 +4182,8 @@
    "petfinder.com",
    "adoptapet.com",
    "facebook.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WHISPERING GRACE HORSES",
@@ -4235,7 +4237,8 @@
    "petfinder.com",
    "guidestar.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "RESCUE ME PAWSOME STYLE INC",
@@ -4271,7 +4274,8 @@
   "name": "LAKE HUMANE SOCIETY",
   "city": "Mentor",
   "ein": "341246277",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LITTLE MOUNTAIN ANIMAL SANCTUARY INC",
@@ -4441,7 +4445,7 @@
   "name": "THE HEALING BARN",
   "city": "Millbury",
   "ein": "300456096",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "HOLMES COUNTY HUMANE SOCIETY INC",
@@ -4652,13 +4656,14 @@
   "name": "STAY-A-WHILE CAT SHELTER INC",
   "city": "N Royalton",
   "ein": "341350098",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "THE HELPFUL HERMIT",
   "city": "N Royalton",
   "ein": "422416311",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
@@ -4730,7 +4735,7 @@
   "name": "SAVE OHIO PETS",
   "city": "New Albany",
   "ein": "465170599",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "RESCUE ME INC",
@@ -4770,7 +4775,8 @@
   "saw": [
    "propublica.org",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "NORTHEAST OHIO HUMANE ASSOCIATION",
@@ -4921,7 +4927,7 @@
   "name": "RESCUE ANIMAL MP3 PROJECT INC",
   "city": "North Canton",
   "ein": "300699068",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "SNAP NEUTER ASSISTANCE PROGRAM-SNAP OF NE OHIO",

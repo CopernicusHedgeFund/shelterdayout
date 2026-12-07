@@ -4641,15 +4641,6 @@
  },
  {
   "state": "OH",
-  "org": "Hannahs Hopeful Paws",
-  "city": "Mansfield",
-  "ein": "422618289",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "OH",
   "org": "Richland County Ohio Dog Rescue",
   "city": "Mansfield",
   "ein": "270244823",
@@ -4973,27 +4964,9 @@
  },
  {
   "state": "OH",
-  "org": "Lake Humane Society",
-  "city": "Mentor",
-  "ein": "341246277",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
   "org": "Paw It Forward 4D Foundation",
   "city": "N Royalton",
   "ein": "822834554",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
-  "org": "Stay-A-While Cat Shelter Inc",
-  "city": "N Royalton",
-  "ein": "341350098",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -5543,15 +5516,6 @@
   "org": "Rural Ohio Cats & Kittens",
   "city": "New Albany",
   "ein": "872240581",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
-  "org": "Save Ohio Pets",
-  "city": "New Albany",
-  "ein": "465170599",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -6398,15 +6362,6 @@
  },
  {
   "state": "OH",
-  "org": "The Humane Bean Pet Rescue",
-  "city": "Massillon",
-  "ein": "852064596",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
   "org": "Second Chance for Animals",
   "city": "Massillon",
   "ein": "311519875",
@@ -6474,15 +6429,6 @@
   "org": "Helping Everyones Loving Pets",
   "city": "Medina",
   "ein": "814344175",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
-  "org": "Medina Meow Fix",
-  "city": "Medina",
-  "ein": "872146640",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -6561,27 +6507,9 @@
  },
  {
   "state": "OH",
-  "org": "The Helpful Hermit",
-  "city": "N Royalton",
-  "ein": "422416311",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
   "org": "Ohio Barn Cat Placement",
   "city": "New Lexington",
   "ein": "871106378",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
-  "org": "Perry Animal Welfare Society",
-  "city": "New Lexington",
-  "ein": "823521233",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -9069,6 +8997,281 @@
   "email_main": "Save-me@hopebridgeRTA.org",
   "state": "OH",
   "ein": "934058419",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Hannah's Hopeful Paws",
+  "city": "Mansfield",
+  "foster_based": true,
+  "url": "https://www.hannahshopefulpaws.com/",
+  "adopt_url": "https://www.hannahshopefulpaws.com/",
+  "apply_url": "https://www.hannahshopefulpaws.com/",
+  "foster_url": "https://www.hannahshopefulpaws.com/",
+  "donate_url": "https://www.hannahshopefulpaws.com/",
+  "animals": "Cats",
+  "focus": "Cats and kittens, foster-based cat sanctuary and rescue",
+  "nonprofit": "501(c)(3)",
+  "serves": "Ohio",
+  "meet": "Cats live in foster homes; kittens currently in care are not yet ready and applications are open to be considered when they are.",
+  "about": "Hannah's Hopeful Paws is a 501(c)(3) foster-based cat sanctuary and rescue in Ohio. It works through fostering, rehabilitation and what it calls thoughtful adoption, giving cats a safe place to heal and grow. At the time its site was read, it had kittens in care that were not yet ready for adoption, and anyone hoping to adopt a rescue kitten could apply in advance. Donations are tiered for food, litter and supplies, vet care and spay or neuter.",
+  "process": [
+   "Submit the adoption application, even before kittens are ready",
+   "The rescue shares updates as kittens grow",
+   "Applicants are considered when the cats are ready for adoption"
+  ],
+  "volunteer_roles": [
+   "foster"
+  ],
+  "email_main": "hannahshopefulpaws@gmail.com",
+  "state": "OH",
+  "ein": "422618289",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "The Humane Bean Pet Rescue",
+  "city": "Massillon",
+  "foster_based": true,
+  "url": "https://humanebeanorg.wordpress.com/",
+  "adopt_url": "https://humanebeanorg.wordpress.com/adoptable-cats/",
+  "apply_url": "https://humanebeanorg.wordpress.com/ata/",
+  "foster_url": "https://humanebeanorg.wordpress.com/atv/",
+  "volunteer_url": "https://humanebeanorg.wordpress.com/atv/",
+  "animals": "Cats",
+  "focus": "Cats and kittens, trap-neuter-return for community cats, in Stark and Wayne counties",
+  "serves": "Stark County and Wayne County, Ohio",
+  "nonprofit": "501(c)(3)",
+  "founded": 2018,
+  "fees": "$50 per cat",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip"
+  ],
+  "requirements": [
+   "Background check",
+   "Per-pet adoption fee due on adoption day"
+  ],
+  "meet": "Cats live in foster homes with experienced volunteers; applications are processed in 2 to 14 business days.",
+  "paused": "Intake paused at capacity when the site was read (Dec 2026)",
+  "about": "The Humane Bean is a volunteer-run, foster-based cat rescue in Northeast Ohio, started in 2018 and recognized as an Ohio nonprofit in 2021, serving Stark and Wayne counties. It offers trap-neuter-return for outdoor cats at $60 per cat, rehabilitates cats in danger when space allows, and adopts out healthy, vetted cats. Adoptable cats are spayed or neutered, vaccinated and microchipped, with a $50 fee. At the time its site was read it was at capacity for intakes.",
+  "process": [
+   "Submit the online adoption application",
+   "Wait 2 to 14 business days while volunteers process it and run a background check",
+   "Meet the cat and pay the adoption fee on adoption day"
+  ],
+  "services": [
+   "TNR at $60 per cat",
+   "rehabilitation",
+   "owner surrender requests"
+  ],
+  "surrender": "Has an Surrender An Animal form; intake paused at capacity",
+  "email_main": "kennedypetrescue@gmail.com",
+  "volunteer_roles": [
+   "foster",
+   "TNR"
+  ],
+  "state": "OH",
+  "ein": "852064596",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Medina Meow Fix",
+  "city": "Medina",
+  "foster_based": true,
+  "url": "https://medinameowfix.org",
+  "adopt_url": "https://medinameowfix.org/adoption-form/",
+  "apply_url": "https://medinameowfix.org/adoption-form/",
+  "foster_url": "https://medinameowfix.org/fostering/",
+  "volunteer_url": "https://medinameowfix.org/volunteer/",
+  "animals": "Cats",
+  "focus": "TNR for feral and free-roaming cats, kitten rehabilitation and barn cats",
+  "serves": "Medina County, Ohio",
+  "nonprofit": "501(c)(3)",
+  "founded": 2021,
+  "special": "Feral kittens socialized and adopted; barn cat program",
+  "about": "Medina Meow Fix is a 501(c)(3) trap-neuter-return program in Medina County, Ohio that began helping cats in September 2021 and works with local government on feral, free-roaming and abandoned cats. It also rehabilitates feral kittens trapped young enough to be socialized, which are vaccinated, spayed or neutered, microchipped and adopted into homes, with volunteer rescue partners fostering them. It runs a barn cat program and takes cat adoption applications online.",
+  "process": [
+   "Complete the cat adoption application form",
+   "The group reviews it and matches you with a socialized cat or kitten",
+   "Finalize the adoption"
+  ],
+  "included": [
+   "vaccination",
+   "spay/neuter",
+   "microchip"
+  ],
+  "services": [
+   "TNR",
+   "barn cat program",
+   "TNR education",
+   "trapping help"
+  ],
+  "volunteer_roles": [
+   "trapping",
+   "transport",
+   "fundraising",
+   "foster"
+  ],
+  "state": "OH",
+  "ein": "872146640",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Lake Humane Society",
+  "city": "Mentor",
+  "foster_based": false,
+  "url": "https://lakehumane.org",
+  "adopt_url": "https://lakehumane.org/what-we-do/adopt/",
+  "apply_url": "https://lakehumane.org/what-we-do/adopt/",
+  "animals": "Dogs, Cats",
+  "focus": "Open shelter with humane investigations and medical services; also small animals",
+  "serves": "Lake County, Ohio",
+  "address": "7564 Tyler Boulevard, Bldg. E, Mentor, OH 44060",
+  "zip": "44060",
+  "phone": "440-951-6122",
+  "meet": "After approval, adopters visit by appointment (walk-ins when time allows) and may meet up to three animals in private Friendship Rooms.",
+  "requirements": [
+   "Age 18 or older",
+   "Valid photo ID",
+   "Landlord contact if renting",
+   "Pre-approval before meeting pets"
+  ],
+  "return_policy": "",
+  "about": "Lake Humane Society is an animal shelter in Mentor, Ohio that adopts out dogs, cats and small animals and also runs a humane investigations department, medical services, lost and found pet help and pet surrender intake. It does not hold animals for any reason and follows a first-come, best-fit policy. People wanting to adopt a shelter dog or cat in Lake County apply online, are pre-approved, speak with an adoption counselor, then meet animals in private rooms by appointment.",
+  "process": [
+   "Submit an adoption application online",
+   "Chat with an adoption counselor who reviews it with you",
+   "Meet your match in a private Friendship Room after approval",
+   "Finalize paperwork, sign the adoption agreement and pay the non-refundable fee"
+  ],
+  "services": [
+   "humane investigations",
+   "medical services",
+   "lost and found pets",
+   "pet surrender intake"
+  ],
+  "surrender": "Has a Pet Surrender (Intake) page",
+  "state": "OH",
+  "ein": "341246277",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Stay-A-While Cat Shelter",
+  "city": "North Royalton",
+  "foster_based": false,
+  "url": "https://stayawhilecatshelter.org",
+  "adopt_url": "https://stayawhilecatshelter.org/adoption-information/",
+  "apply_url": "https://stayawhilecatshelter.org/adoption-information/",
+  "volunteer_url": "https://stayawhilecatshelter.org/volunteer/",
+  "donate_url": "https://stayawhilecatshelter.org",
+  "events_url": "https://stayawhilecatshelter.org/news/",
+  "animals": "Cats",
+  "focus": "Cage-less, no-kill cat shelter",
+  "nonprofit": "501(c)(3)",
+  "fees": "Kittens under 1 year $125 (2 for $175); adult cats 1-6 years $100 (2 for $140); seniors 7+ $75",
+  "fee_table": [
+   {
+    "who": "Kitten under 1 year",
+    "fee": "$125 (2 kittens $175)"
+   },
+   {
+    "who": "Adult cat 1-6 years",
+    "fee": "$100 (2 adults $140)"
+   },
+   {
+    "who": "Senior 7+ years",
+    "fee": "$75"
+   }
+  ],
+  "included": [
+   "FeLV/FIV test",
+   "FVRCP vaccination",
+   "deworming",
+   "flea treatment",
+   "spay/neuter",
+   "free nail trims for the life of the cat"
+  ],
+  "requirements": [
+   "Covered carrier to take the cat home",
+   "Proper care and veterinary visits",
+   "Pre-adoption interview; shelter may refuse an adoption",
+   "Return the cat only to Stay-A-While"
+  ],
+  "address": "12662 York-Delta Drive, North Royalton, OH 44133",
+  "zip": "44133",
+  "meet": "Visit the shelter to meet cats; check the news page or call ahead because the shelter may close for weather or holidays.",
+  "about": "Stay-A-While Cat Shelter in North Royalton, Ohio is a cage-less, no-kill 501(c)(3) shelter that cares for cats and kittens until they are placed in lifelong homes. Fees run $75 to $125 and cover the FeLV and FIV test, vaccines, deworming, flea treatment and spay or neuter, and adopters get free nail trims for the life of the cat. Adopters are interviewed before adoption and sign a contract that includes humane care and returning the cat only to the shelter.",
+  "process": [
+   "Look at adoptable cats on the shelter site or Petfinder",
+   "Pre-adoption interview with the shelter",
+   "Sign the adoption contract and pay the fee",
+   "Take the cat home in a covered carrier"
+  ],
+  "volunteer_roles": [
+   "volunteers 18 and older"
+  ],
+  "state": "OH",
+  "ein": "341350098",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Perry Animal Welfare Society",
+  "city": "New Lexington",
+  "foster_based": true,
+  "url": "https://perryanimalwelfaresociety.com",
+  "adopt_url": "https://perryanimalwelfaresociety.com/applications/",
+  "apply_url": "https://perryanimalwelfaresociety.com/paws-adoption-app/",
+  "foster_url": "https://perryanimalwelfaresociety.com/paws-foster-app-agreement/",
+  "volunteer_url": "https://perryanimalwelfaresociety.com/applications/",
+  "animals": "Dogs, Cats",
+  "focus": "Dogs and cats in Perry County, Ohio; no shelter building",
+  "serves": "Perry County, Ohio",
+  "nonprofit": "501(c)(3)",
+  "founded": 2018,
+  "fees": "Dogs $250; cats $50",
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$250"
+   },
+   {
+    "who": "Cats",
+    "fee": "$50"
+   }
+  ],
+  "requirements": [
+   "All current pets spayed or neutered and up to date on vaccines",
+   "Commitment to care for the pet for life",
+   "Adoption contract after approval"
+  ],
+  "meet": "Pets live in foster homes and are shown on the group's Facebook page.",
+  "about": "Perry Animal Welfare Society, called PAWS, is a 501(c)(3) in Perry County, Ohio, established in 2018 after local citizens met with county officials about unmet needs. It re-homes dogs and cats through volunteers and foster families and does not own or run a shelter. Adoption fees are $250 for dogs and $50 for cats, and every current pet in an adopter's home must be spayed or neutered and up to date on vaccines. An adoption contract is completed after the application is approved.",
+  "process": [
+   "Browse adoptable pets on the group's Facebook page",
+   "Complete the adoption application",
+   "Complete the adoption contract after approval",
+   "Pay the adoption fee and take the pet home"
+  ],
+  "surrender": "Has a surrender form",
+  "volunteer_roles": [
+   "foster",
+   "fundraising",
+   "events"
+  ],
+  "state": "OH",
+  "ein": "823521233",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
