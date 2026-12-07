@@ -5305,7 +5305,9 @@
   "name": "CANTER MID ATLANTIC INC",
   "city": "Vass",
   "ein": "475590249",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "Canter horse racehorse rehoming; not dog or cat"
  },
  {
   "name": "CHINA RESCUE DOGS INC",
@@ -6437,7 +6439,12 @@
   "name": "LAST CHANCE AT THE A & RB RANCH INC",
   "city": "Weaverville",
   "ein": "862995316",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ranchflip.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "PINUPS FOR PITBULLS",
@@ -6467,13 +6474,19 @@
   "name": "BARKLEIGHS",
   "city": "Wendell",
   "ein": "424180242",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "no relevant results"
+  ]
  },
  {
   "name": "SCALES & TAILS RESCUE NC",
   "city": "Wendell",
   "ein": "415172351",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "scales and reptile rescue; not dog or cat"
  },
  {
   "name": "COLUMBUS HUMANE SOCIETY INC",
@@ -6530,13 +6543,25 @@
   "name": "PET WHISKER",
   "city": "Windsor",
   "ein": "272431449",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "bringfido.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ROANOKE CHOWAN HUMANE SOCIETY",
   "city": "Windsor",
   "ein": "562265955",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "ncagr.gov",
+   "roanoke-chowannewsherald.com"
+  ]
  },
  {
   "name": "CAPE FEAR CRITTERS ANIMAL RESCUE & SANCTUARY INC",
