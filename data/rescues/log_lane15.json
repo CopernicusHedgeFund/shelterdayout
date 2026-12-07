@@ -175,5 +175,18 @@
   "skipped": 0,
   "todo_left": 231,
   "note": "No pre-read or guessed groups pending in WA/MS/DE. WebSearch returned HTTP 429 (rate limit) on every call, including after waits of 65s and 120s; no group was searched, so none was marked. All WA/MS/DE todo rows left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WA",
+  "step": "3b search",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 231,
+  "note": "No pre-read or guessed groups pending in WA/MS/DE. 10 WebSearch calls answered (first and some second searches for 6 WA groups: No Paws Left Behind, Rescue Collective, Rainbow Kitty, Olympic Mountain Pet Pals, Whitman County HS, Center Valley); only directories seen, but no group had its full three searches, so none was marked. Then WebSearch returned HTTP 429 on every call, including after 65s and 120s waits; stopped per rule. All WA/MS/DE todo rows left todo."
  }
 ]
