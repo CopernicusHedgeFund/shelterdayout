@@ -159,7 +159,11 @@
   "name": "WOLF CREEK HABITAT & RESCUE",
   "city": "Brookville",
   "ein": "201159793",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "wolf sanctuary tourism"
+  ]
  },
  {
   "name": "FRIENDS OF PHOENIX INCORPORATED",
@@ -195,7 +199,7 @@
   "name": "A PLACE TO CALL HOME PARROTS RESCUE NFP",
   "city": "Connersville",
   "ein": "203012371",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "COLLIE RESCUE FOUNDATION",
@@ -213,7 +217,13 @@
   "name": "CHERISHED LIFE",
   "city": "Pendleton",
   "ein": "203767586",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "PERFECT PAWS RESCUE INC",
@@ -237,13 +247,24 @@
   "name": "EARPS INC",
   "city": "Carmel",
   "ein": "205906264",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "SPOILED ACRES RESCUE INC",
   "city": "Aurora",
   "ein": "208001994",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "mapquest.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "FRANTZ L DANTZLER FRIENDS FOR LIFEFUND INC",
@@ -261,7 +282,13 @@
   "name": "OUR LIL BIT OF HEAVEN ANIMAL RESCUE AND SANCTUARY INC",
   "city": "Poland",
   "ein": "208553432",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "TIPPECANOE & RALLY TOO INC",
@@ -273,13 +300,19 @@
   "name": "LOVING HEART ANIMAL SHELTER",
   "city": "Lafayette",
   "ein": "211278275",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "THE LEATHERBACK TRUST INC",
   "city": "Fort Wayne",
   "ein": "223741033",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "NEW CASTLE-HENRY COUNTY ANIMAL SHELTER",
@@ -291,19 +324,37 @@
   "name": "MORGAN COUNTY HUMANE SOCIETY INC",
   "city": "Martinsville",
   "ein": "237092698",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "STEUBEN COUNTY HUMANE SOCIETY INC",
   "city": "Angola",
   "ein": "237208051",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "steubenfoundation.org"
+  ]
  },
  {
   "name": "HUNTINGTON COUNTY HUMANE SOCIETY INC",
   "city": "Huntington",
   "ein": "237248941",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF CLINTON COUNTY INC",
