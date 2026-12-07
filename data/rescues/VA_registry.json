@@ -3,15 +3,24 @@
   "name": "81 BEACHSIDE",
   "city": "Virginia Bch",
   "ein": "874370310",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "zillow.com",
+   "petfinder.com (other VA Beach groups)"
+  ]
  },
  {
   "name": "ANIMAL HOUSE PET RESCUE",
   "city": "Virginia Bch",
   "ein": "813706404",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "BILLY THE KIDDEN RESCUE",
@@ -23,15 +32,25 @@
   "name": "CARE-A-LOT CHARITABLE FOUNDATION INC",
   "city": "Virginia Bch",
   "ein": "822430386",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "grantwatch.com",
+   "greatnonprofits.org",
+   "guidestar.org"
+  ]
  },
  {
   "name": "CCM CHARITIES",
   "city": "Virginia Bch",
   "ein": "874117007",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "bbb.org",
+   "causeiq.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "COASTAL PURRS CAT RESCUE",
@@ -49,8 +68,13 @@
   "name": "FRANKIES FRIENDS ANIMAL RESCUE",
   "city": "Virginia Bch",
   "ein": "423547761",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "benevity.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "HOPE FOR LIFE RESCUE INC",
@@ -74,8 +98,13 @@
   "name": "KATIE CATS RESCUE",
   "city": "Virginia Bch",
   "ein": "993524558",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "chewy.com",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "KITTEN CHAOS PLUS CAT RESCUE",
@@ -168,8 +197,12 @@
   "name": "WILTED WINGS INC",
   "city": "Virginia Bch",
   "ein": "333133814",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "wildlife results only",
+   "mapquest.com"
+  ]
  },
  {
   "name": "ADOPT RESCUE CATS INC",
@@ -187,29 +220,49 @@
   "name": "F E T C H INC",
   "city": "Richmond",
   "ein": "261132559",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "FOR THE LOVE OF POODLES RESCUE OF RICHMOND VIRGINIA",
   "city": "Richmond",
   "ein": "463325873",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "FRIENDS UNITED WITH THE RICHMOND SHELTER INC",
   "city": "Richmond",
   "ein": "542056010",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "adoptapet.com",
+   "naiaonline.org"
+  ],
+  "note": "FURS: friends-of group for the Richmond city shelter (adoptapet FURS listing); not a rescue adopting out its own animals"
  },
  {
   "name": "HAPPE INC",
   "city": "Richmond",
   "ein": "202326892",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "HENRICO HUMANE SOCIETY INC",
@@ -227,8 +280,13 @@
   "name": "LOST DOG FOUNDATION",
   "city": "Richmond",
   "ein": "320340564",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "chewy.com",
+   "benevity.org",
+   "lostdogrescue.org (different group: Lost Dog and Cat Rescue Foundation, not matched)"
+  ]
  },
  {
   "name": "POTOMAC VALLEY PEKINGESE CLUB INC",
@@ -266,8 +324,13 @@
   "name": "SOS CATS RVA",
   "city": "Richmond",
   "ein": "921506345",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "STEPHEN & BEVERLY BURNETT FOUNDATIO N",
@@ -279,8 +342,12 @@
   "name": "STREETBORN CAT RESCUE INC",
   "city": "Richmond",
   "ein": "424170854",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "givebutter.com (donation page)",
+   "chewy.com"
+  ]
  },
  {
   "name": "SWANSBORO CATS RVA",
