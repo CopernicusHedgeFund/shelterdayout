@@ -6824,15 +6824,6 @@
  },
  {
   "state": "OH",
-  "org": "Cozy Cat Cottage",
-  "city": "Powell",
-  "ein": "311622554",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "OH",
   "org": "Powell Animal Welfare Society",
   "city": "Powell",
   "ein": "263518961",
@@ -6854,15 +6845,6 @@
   "org": "Roses Rescue Company",
   "city": "Rootstown",
   "ein": "201732751",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "OH",
-  "org": "Kind Paws Rescue",
-  "city": "Seville",
-  "ein": "392228298",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -9224,7 +9206,8 @@
   "ein": "341350098",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "phone": "440-582-4990"
  },
  {
   "org": "Perry Animal Welfare Society",
@@ -9272,6 +9255,385 @@
   ],
   "state": "OH",
   "ein": "823521233",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Forever Friends Foundation",
+  "city": "Northfield",
+  "foster_based": true,
+  "url": "https://www.foreverfriendsfoundation.org/",
+  "adopt_url": "https://www.foreverfriendsfoundation.org/adoption-info",
+  "apply_url": "https://www.foreverfriendsfoundation.org/fff-pre-adoption-application",
+  "volunteer_url": "https://www.foreverfriendsfoundation.org/fff-volunteer-application",
+  "foster_url": "https://www.foreverfriendsfoundation.org/fff-volunteer-application",
+  "animals": "Cats",
+  "focus": "Cats and kittens in Northeast Ohio; some dogs, rabbits and guinea pigs when foster homes allow",
+  "serves": "Northeast Ohio",
+  "nonprofit": "501(c)(3)",
+  "founded": 2003,
+  "placed": "More than 8,500 animals placed since 2003",
+  "included": [
+   "FIV/FeLV test",
+   "FVRCP vaccine",
+   "deworming and flea treatment if needed",
+   "spay/neuter",
+   "health exam",
+   "copies of medical records"
+  ],
+  "partner_locations": [
+   {
+    "name": "PetSmart",
+    "city": "Macedonia",
+    "when": "store hours"
+   },
+   {
+    "name": "Petco",
+    "city": "Macedonia",
+    "when": "store hours"
+   },
+   {
+    "name": "Petco Steelyard Commons",
+    "city": "Cleveland",
+    "when": "store hours"
+   }
+  ],
+  "meet": "Adoptions happen from foster homes or at adoption centers inside PetSmart and Petco stores in Macedonia and Cleveland during store hours; call to schedule an appointment.",
+  "requirements": [
+   "Pre-adoption application",
+   "Vet check, home check or landlord contact when requested"
+  ],
+  "mailing": "P.O. Box 670903, Northfield, OH 44067",
+  "zip": "44067",
+  "phone": "216-453-2670",
+  "about": "Forever Friends Foundation is a 100 percent volunteer, foster-based rescue in Northfield, Ohio, established in 2003. It cares for 100 or more animals at a time, mostly cats and kittens, with some dogs, rabbits and guinea pigs when foster homes are available. It reports more than 8,500 animals placed in Northeast Ohio. Adoption fees include testing, vaccines, spay or neuter and a health exam, and cats can be met at pet store adoption centers in Macedonia and Cleveland.",
+  "process": [
+   "Browse the pet portal for adoptable cats and kittens",
+   "Submit the online pre-adoption application",
+   "Contact the rescue to schedule an appointment or visit an adoption center",
+   "Complete the adoption; a vet check, home check or landlord check may be requested"
+  ],
+  "volunteer_roles": [
+   "foster",
+   "volunteer"
+  ],
+  "services": [
+   "spay/neuter programs"
+  ],
+  "state": "OH",
+  "ein": "043769578",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Furever Companions Animal Rescue",
+  "city": "Olmsted Falls",
+  "foster_based": true,
+  "url": "https://www.furevercompanionsanimalrescue.com/",
+  "adopt_url": "https://www.furevercompanionsanimalrescue.com/adoptions",
+  "volunteer_url": "https://www.furevercompanionsanimalrescue.com/volunteer",
+  "foster_url": "https://www.furevercompanionsanimalrescue.com/volunteer",
+  "animals": "Cats",
+  "focus": "Cats and kittens in foster homes, bonded pairs",
+  "serves": "Northeast Ohio",
+  "nonprofit": "501(c)(3)",
+  "founded": 2019,
+  "meet": "All pets live in foster homes and meet and greets can be scheduled.",
+  "about": "Furever Companions Animal Rescue was founded in April 2019 and is based in Olmsted Falls, Ohio, serving Northeast Ohio. It currently focuses on cats and kittens and plans to add other animals as it grows. Every pet lives in a foster home until adoption, and meet and greets can be scheduled. The adoptions page describes each cat's background, personality and medical status, and includes bonded pairs that must be adopted together. Volunteers also help screen applications by calling vets and references.",
+  "process": [
+   "Read the cat profiles on the Adoptions page",
+   "Contact the rescue to apply",
+   "Volunteers check vet and personal references",
+   "Schedule a meet and greet with the foster"
+  ],
+  "special": "Bonded pairs adopted together",
+  "volunteer_roles": [
+   "foster",
+   "fundraising",
+   "promoting adoptions",
+   "application screening"
+  ],
+  "email_main": "furever.companions.animal.rescue@gmail.com",
+  "state": "OH",
+  "ein": "834553085",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Cozy Cat Cottage Adoption Center",
+  "city": "Powell",
+  "foster_based": true,
+  "url": "https://www.cozycatcottage.org/",
+  "adopt_url": "https://www.cozycatcottage.org/blank-6",
+  "apply_url": "https://www.cozycatcottage.org/blank-9",
+  "foster_url": "https://www.cozycatcottage.org/blank-3-1",
+  "volunteer_url": "https://www.cozycatcottage.org/blank-3",
+  "animals": "Cats",
+  "focus": "Abandoned, injured, abused or lost cats in Central Ohio; no-kill",
+  "serves": "Central Ohio",
+  "nonprofit": "501(c)(3)",
+  "founded": 1998,
+  "fees": "Kittens and teenagers up to 1 year $120; cats over 1 year $90",
+  "fee_table": [
+   {
+    "who": "Kittens and teenagers up to 1 year",
+    "fee": "$120"
+   },
+   {
+    "who": "Cats over 1 year",
+    "fee": "$90"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "two vet physicals",
+   "FeLV/FIV tests",
+   "age-appropriate vaccines including FVRCP, FeLV and rabies",
+   "flea and worm treatment if needed",
+   "microchip registration"
+  ],
+  "hours": "Weekdays 10 a.m.-2 p.m. and 5:30-7:30 p.m. (Tuesday evening reserved for Book Buddies); Saturday 11 a.m.-3 p.m.; closed Sunday",
+  "address": "10344 Sawmill Road, Powell, OH 43065",
+  "mailing": "P.O. Box 283, Powell, OH 43065-0283",
+  "zip": "43065",
+  "phone": "614-336-8510",
+  "email_main": "information@cozycatcottage.org",
+  "paused": "At full capacity (seen Dec 2026)",
+  "requirements": [
+   "Age 21 or older",
+   "Application filled out in person at the shelter",
+   "Driver's license or government ID",
+   "Cash or check for payment",
+   "Carrier for the cat",
+   "All household members present for the interview"
+  ],
+  "meet": "Visit the adoption center during open hours; applications are completed in person and reviewed same day or within 72 hours.",
+  "about": "Cozy Cat Cottage Adoption Center is a no-kill 501(c)(3) cat adoption center in Powell, Ohio that has found homes for abandoned, injured, abused and lost cats in Central Ohio since 1998. Visitors fill out an application in person, interview with an adoption counselor with all household members present, and may leave a half-fee deposit to gather supplies. Fees of $90 to $120 cover spay or neuter, two vet physicals, tests, vaccines and microchip registration. At the time its site was read it was at full capacity.",
+  "process": [
+   "Fill out the application in person at the shelter (adopters must be 21 or older)",
+   "Interview with an adoption counselor with everyone in the household present",
+   "Director sign-off when needed; option to leave a deposit of half the fee",
+   "Pay the adoption fee and take the cat home in a carrier"
+  ],
+  "services": [
+   "kids' programs",
+   "Book Buddies reading program",
+   "foster for mama cats and kittens"
+  ],
+  "volunteer_roles": [
+   "adoption center caretakers",
+   "volunteers age 13 and older"
+  ],
+  "foster_terms": "Foster families care for mama cats and kittens for 8 to 10 weeks with a single room",
+  "state": "OH",
+  "ein": "311622554",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Atlas Animal Allies",
+  "city": "Ray",
+  "foster_based": false,
+  "url": "https://www.atlasanimalallies.com/",
+  "adopt_url": "https://www.atlasanimalallies.com/ready-for-adoption",
+  "apply_url": "https://www.atlasanimalallies.com/adoption-applicaton",
+  "animals": "Dogs",
+  "focus": "Abused and abandoned dogs and other animals, rehabilitated and rehomed; non-adoptable animals stay for life",
+  "serves": "Southern Ohio",
+  "nonprofit": "nonprofit charity",
+  "phone": "740-466-2894",
+  "email_main": "atlasanimalallies@gmail.com",
+  "requirements": [
+   "Application covering rent or own, dwelling type, fenced yard, household members, other pets and hours alone"
+  ],
+  "meet": "Fully vetted animals are listed as ready for adoption; the group learns each animal's personality to match it with a family.",
+  "about": "Atlas Animal Allies is a small nonprofit in Ray, Ohio, created in memory of a puppy named Atlas who did not survive. It rescues, rehabilitates and rehomes abused and abandoned animals of all kinds, mostly dogs, and animals too damaged to be adopted stay with the group for life. Adoptable animals are fully vetted. Adopters complete an application asking about housing, fenced yard, household members, other animals and time alone.",
+  "process": [
+   "Read about the animals ready for adoption",
+   "Fill out the adoption application",
+   "The group matches personality to family",
+   "Finalize the adoption"
+  ],
+  "special": "Animals from abuse cases; some stay for life",
+  "state": "OH",
+  "ein": "334101933",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Cat Roundup Rescue",
+  "city": "Richmond Dale",
+  "foster_based": true,
+  "url": "http://catroundup.com/",
+  "adopt_url": "http://catroundup.com/",
+  "apply_url": "http://catroundup.com/adoption.html",
+  "animals": "Cats",
+  "focus": "Cats and kittens in Southern Ohio, run from volunteers' homes",
+  "serves": "Southern Ohio (Chillicothe and Gallipolis area)",
+  "placed": "Averaging 600 cats a year, 371 in 2021",
+  "included": [
+   "FeLV/FIV negative",
+   "spay/neuter",
+   "FVRCP vaccine",
+   "deworming",
+   "flea treatment"
+  ],
+  "partner_locations": [
+   {
+    "name": "Petland",
+    "city": "Chillicothe",
+    "when": ""
+   },
+   {
+    "name": "Petland",
+    "city": "Gallipolis",
+    "when": ""
+   }
+  ],
+  "meet": "Adoption-eligible cats and kittens are listed on the group's Facebook page.",
+  "mailing": "PO Box 813, Chillicothe, OH 45601",
+  "zip": "45601",
+  "about": "Cat Roundup Rescue is a 100 percent volunteer cat rescue run from volunteers' homes in Southern Ohio. It reports helping thousands of cats since 2020, with 371 in 2021 and now about 600 a year, and most kittens stay in its care for 12 to 14 weeks before adoption. Cats are tested for FeLV and FIV, spayed or neutered, vaccinated, dewormed and flea treated, and the group works with local vets and Petland stores in Chillicothe and Gallipolis.",
+  "process": [
+   "Check the group's Facebook page for adoption-eligible cats and kittens",
+   "Fill out the adoption application",
+   "Meet and adopt the cat"
+  ],
+  "volunteer_roles": [
+   "foster"
+  ],
+  "state": "OH",
+  "ein": "853262944",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Pet Project Animal Rescue",
+  "city": "Sandusky",
+  "foster_based": false,
+  "url": "https://www.petproject.org/",
+  "adopt_url": "https://www.petproject.org/adopt",
+  "animals": "Cats",
+  "focus": "Cats and kittens in Erie County, Ohio, and help for pet owners in need",
+  "serves": "Erie County, Ohio",
+  "fees": "Kittens 0-6 months $125; young cats 6 months-1 year $100; adults 1-6 years $80; seniors 6+ $50; special needs cats $50; $50 off a second adoption",
+  "fee_table": [
+   {
+    "who": "Kittens 0-6 months",
+    "fee": "$125"
+   },
+   {
+    "who": "Young cats 6 months-1 year",
+    "fee": "$100"
+   },
+   {
+    "who": "Adult cats 1-6 years",
+    "fee": "$80"
+   },
+   {
+    "who": "Senior cats 6+ years",
+    "fee": "$50"
+   },
+   {
+    "who": "Special needs cats",
+    "fee": "$50"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccines including FVRCP and rabies",
+   "FIV/FeLV test"
+  ],
+  "special": "Special needs cats needing ongoing medication or a special diet",
+  "email_main": "info@petproject.org",
+  "meet": "Adoptable cats are listed on the group's adopt page.",
+  "about": "Pet Project is an animal welfare group in Erie County, Ohio whose mission is to prevent animal suffering and reduce the homeless pet population through support, education and resources for pet owners. Its adoptable cats and kittens are spayed or neutered, vaccinated and tested for FIV and FeLV. Fees range from $125 for kittens to $50 for seniors and special needs cats, with $50 off a second cat adopted together. Each adoption makes room to help another animal.",
+  "process": [
+   "Browse adoptable cats on the Adopt page",
+   "Contact the rescue or submit the application shown with the cat listing",
+   "Pay the adoption fee and take the cat home"
+  ],
+  "services": [
+   "help for owners in need",
+   "community resources"
+  ],
+  "state": "OH",
+  "ein": "413903208",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Kind Paws Rescue",
+  "city": "Seville",
+  "foster_based": true,
+  "url": "https://kindpawsrescue.org",
+  "adopt_url": "https://kindpawsrescue.org",
+  "foster_url": "https://kindpawsrescue.org/foster/",
+  "events_url": "https://kindpawsrescue.org/events/",
+  "animals": "Dogs",
+  "focus": "Dogs from rural and high-risk shelters",
+  "serves": "Ohio and Texas",
+  "meet": "Dogs live in foster homes, not kennels; there is no facility.",
+  "about": "Kind Paws Rescue is a volunteer-run, foster-based dog rescue in Seville, Ohio that saves dogs from rural and high-risk shelters. It has no paid staff and no facility, so every dog lives in a foster home where it can heal and learn to trust. The site has separate adoption pages for dogs in Ohio and Texas, a foster-to-adopt option and a foster application, and invites questions about adopting through its contact form.",
+  "process": [
+   "Browse the Adopt pages for Ohio and Texas dogs",
+   "Contact the rescue about a dog",
+   "Apply and finish the adoption through the foster home"
+  ],
+  "foster_terms": "Foster to adopt option available",
+  "volunteer_roles": [
+   "foster",
+   "fundraising",
+   "events"
+  ],
+  "state": "OH",
+  "ein": "392228298",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Valley Save-A-Pet",
+  "city": "Solon",
+  "foster_based": true,
+  "url": "https://valleysaveapet.org",
+  "adopt_url": "https://valleysaveapet.org/pet-adoptions/",
+  "volunteer_url": "https://valleysaveapet.org/volunteer-form/",
+  "nonprofit": "501(c)(3)",
+  "animals": "Cats",
+  "focus": "Cats and kittens, with spay/neuter and emergency vet-care assistance",
+  "serves": "Solon and Northeast Ohio",
+  "meet": "Current cats and kittens are posted on Petfinder and on the group's Facebook page.",
+  "mailing": "PO Box 39221, Solon, OH 44139",
+  "zip": "44139",
+  "phone": "440-232-9124",
+  "email_main": "vsapcats4u@yahoo.com",
+  "about": "Valley Save-A-Pet is a nonprofit humane society in Solon, Ohio, with a history of about 50 years, formed to relieve the suffering of animals. It rescues and adopts out cats and kittens, offers spay and neuter assistance, and helps owners who cannot afford emergency veterinary care. A resale store called The Purr-fect Place raises money for its programs, and volunteers staff the store and help at adoption days. Adoptable cats are listed on Petfinder and Facebook.",
+  "process": [
+   "Look at current cats and kittens on Petfinder or the group's Facebook page",
+   "Contact the group by phone or email",
+   "Meet the cat and complete the adoption"
+  ],
+  "services": [
+   "spay/neuter assistance",
+   "veterinary care assistance",
+   "resale shop"
+  ],
+  "volunteer_roles": [
+   "resale store",
+   "spay/neuter program",
+   "fundraising events",
+   "adoption days"
+  ],
+  "state": "OH",
+  "ein": "341197881",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
