@@ -2587,13 +2587,25 @@
   "name": "FLOWBACK",
   "city": "S Barrington",
   "ein": "394097988",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "HARLEYS HEROES",
   "city": "Cairo",
   "ein": "394113291",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "zeffy.com",
+   "petfinder.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "CLAWS & PAWS RESCUE AND PET SERVICE S",
@@ -2610,31 +2622,56 @@
   "name": "RRR SANCTUARY",
   "city": "O Fallon",
   "ein": "394162198",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "MEERKATZ ANIMAL HAVEN",
   "city": "Dekalb",
   "ein": "394231134",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "MAPLE & MANNA RESCUE",
   "city": "Serena",
   "ein": "394279398",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "HOGZ 4 PAWZ NFP",
   "city": "Round Lake",
   "ein": "394293792",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "saw": [
+   "shawlocal.com",
+   "somo.social",
+   "yahoo.com"
+  ]
  },
  {
   "name": "COMEDY TO THE RESCUE NFP",
   "city": "Saint Joseph",
   "ein": "394377587",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "causeiq.com",
+   "networkforgood.com",
+   "visitoverlandpark.com"
+  ]
  },
  {
   "name": "COMMUNITY PAW PRINTS CORP",
@@ -2652,7 +2689,13 @@
   "name": "MMM TRAP FIX & RESCUE CATS",
   "city": "Greenfield",
   "ein": "394683745",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "adoptapet.com",
+   "stlpr.org"
+  ]
  },
  {
   "name": "FOR GOOD RESCUE NFP",
