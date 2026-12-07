@@ -12,5 +12,19 @@
   "skipped": 2,
   "todo_left": 328,
   "note": "IN Indianapolis; 10 name-only after 3 searches each, 1 not_rescue by search, 1 not_rescue by name; run ended early on context budget"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IN",
+  "step": "search method 3b, lane 16",
+  "groups_checked": 16,
+  "searches": 46,
+  "records_saved": 12,
+  "with_page": 0,
+  "name_only": 11,
+  "existing": 2,
+  "skipped": 2,
+  "todo_left": 314,
+  "note": "IN Indianapolis finished (all 16). 11 name-only after 3 searches each, 1 own site (Kentuckiana Pug Rescue) saved with reread:true because the page_reader dispatch was denied by the permission classifier; FACE and Operation Indy Animals marked not_rescue by search (spay/neuter); IndyHumane + its endowment marked existing. Two early search calls were rate limited (429). Stopped on context budget; South Bend started (3 searches on 3 groups, none finished, all left todo)."
  }
 ]

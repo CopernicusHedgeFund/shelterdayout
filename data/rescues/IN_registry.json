@@ -2474,7 +2474,14 @@
   "name": "PEACEFUL SOULS ANIMAL RESCUE AND RECOVERY",
   "city": "Indianapolis",
   "ein": "843530031",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "ngobase.org",
+   "adoptapet.com"
+  ],
+  "note": "no own site in results"
  },
  {
   "name": "LDOFW LOST DOGS OF FT WAYNE",
@@ -2630,7 +2637,9 @@
   "name": "INDYHUMANE ENDOWMENT INC",
   "city": "Indianapolis",
   "ein": "863248025",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "endowment fund of IndyHumane (our listing)"
  },
  {
   "name": "INDY ADOPTS INC",
@@ -2816,7 +2825,14 @@
   "name": "SILVER SNOUT SENIOR DOG RESCUE",
   "city": "Indianapolis",
   "ein": "882080818",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "wthr.com",
+   "pages.dev"
+  ],
+  "note": "no verifiable own site; a pages.dev mirror appeared, not used"
  },
  {
   "name": "PAW STREET INC",
