@@ -324,5 +324,19 @@
   "searches_run": 0,
   "todo_left": 124,
   "note": "WebSearch returned HTTP 429 (rate limit) on 3 attempts over ~4 minutes; stopped without searching. All groups left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "NM/MS (guessed-site records), LA",
+  "step": "3a-0 guessed sites, then 3b search",
+  "groups_checked": 21,
+  "records_saved": 13,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 8,
+  "searches_run": 0,
+  "todo_left": 330,
+  "note": "WebSearch returned HTTP 429 on 6 attempts over ~10 minutes (third run in a row), so no group was searched and none marked from search. Did the 3a-0 guessed-site work from pre-read pages: NM 15 groups (9 full records, 2 guess_rejected as parked/spam pages, 4 not_rescue), MS 6 full records. Remaining todo: {\"LA\": 124, \"NM\": 19, \"MS\": 118, \"ME\": 69, \"WA\": 0}"
  }
 ]
