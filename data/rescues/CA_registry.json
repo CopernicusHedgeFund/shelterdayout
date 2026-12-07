@@ -10,22 +10,27 @@
   "name": "A DOGS LIFE RESCUE",
   "city": "Los Angeles",
   "ein": "562507467",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "A PURPOSEFUL RESCUE INC",
   "city": "Los Angeles",
   "ein": "463646857",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "ADOPT-A-POOCH",
   "city": "Los Angeles",
   "ein": "954290206",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "adoptapet.com",
+   "getholdings.com"
+  ]
  },
  {
   "name": "ADVANCING THE INTERESTS OF ANIMALS",
@@ -82,8 +87,13 @@
   "name": "ANGELS BARK DOG RESCUE",
   "city": "Los Angeles",
   "ein": "471039349",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "yelp.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "ANIMAL DEFENDERS INTERNATIONAL US",
