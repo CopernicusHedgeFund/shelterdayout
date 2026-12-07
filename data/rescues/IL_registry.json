@@ -5720,14 +5720,24 @@
   "name": "LITTLE PAWS OF MT VERNON INC",
   "city": "Mount Vernon",
   "ein": "853159923",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "littlepaws.pages.dev (own site, read with page reader)"
+  ]
  },
  {
   "name": "STRAWBERRY FIELDS ANIMAL RESCUE ILLINOIS",
   "city": "Winthrop Hbr",
   "ein": "853502370",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "idealist.org",
+   "doobert.com"
+  ]
  },
  {
   "name": "PROUD PONIES EQUINE RESCUE",
@@ -5782,19 +5792,37 @@
   "name": "RUBY WHISKERS ANIMAL RESCUE NFP",
   "city": "Lemont",
   "ein": "861594949",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "GENTLE GIANTS FOR GENTLE SOULS NFP",
   "city": "Harwood Hts",
   "ein": "861628009",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "dscc.uic.edu"
+  ]
  },
  {
   "name": "MINI SNOUTS RUN-A-MUK FARM RESCUE",
   "city": "Alhambra",
   "ein": "862366726",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "yahoo.com",
+   "patreon.com"
+  ]
  },
  {
   "name": "MYSTERY MEADOWS NFP",
@@ -5812,20 +5840,38 @@
   "name": "MONA & FRIENDS",
   "city": "Woodridge",
   "ein": "862790099",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "patch.com"
+  ]
  },
  {
   "name": "PEANUT FUND INCORPORATED",
   "city": "Plainfield",
   "ein": "863693095",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "gofundme.com",
+   "501c3lookup.org"
+  ]
  },
  {
   "name": "PAUL WARNER FOUNDATION INC",
   "city": "Paris",
   "ein": "870786143",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "501c3lookup.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "CLAWS AND PAWS ANIMAL RESCUE CENTER",
@@ -5842,13 +5888,24 @@
   "name": "HELLO GORDO FOUNDATION INC",
   "city": "Machesney Pk",
   "ein": "871142772",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "mytownview.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "PICCOLI AMICI NFP",
   "city": "West Dundee",
   "ein": "871360967",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "own-site: sites.google.com/view/piccoliamicirescue (reader blocked source)"
+  ],
+  "note": "Google Sites page from search; reader refused (blocked source); saved url with reread:true, city not verified from page"
  },
  {
   "name": "CARING ANIMAL RESCUE INC",
