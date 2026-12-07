@@ -57,7 +57,7 @@
   "name": "MOLLYS WHEELS OF HOPE",
   "city": "Akron",
   "ein": "823511311",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "ONE OF A KIND PET RESCUE INC",
@@ -69,7 +69,7 @@
   "name": "PAY IT FORWARD FOR PETS INC",
   "city": "Akron",
   "ein": "463222930",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "RUNNINGDOG",
@@ -170,7 +170,8 @@
   "name": "FIDOS COMPANION RESCUE INC",
   "city": "Amherst",
   "ein": "203191609",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "GROWLS AND HOWLS ANIMAL RESCUE INC",
@@ -226,7 +227,7 @@
   "name": "FRIENDS OF ASHLAND COUNTY DOGS",
   "city": "Ashland",
   "ein": "412293206",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "HOMEWARD BOUND DOG SHELTER OF ASHLAND COUNTY",
@@ -267,7 +268,8 @@
   "saw": [
    "gofundme.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HELPING HANDS FARM ANIMAL RESCUE",
@@ -385,7 +387,8 @@
   "saw": [
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SIMPLE ACTS OF KINDNESS INC",
@@ -566,7 +569,8 @@
   "saw": [
    "nokillnetwork.org",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SONNYWOOD ANIMAL RESCUE INC",
@@ -613,7 +617,8 @@
   "name": "I HAVE A DREAM RESCUE ORGANIZATION",
   "city": "Blacklick",
   "ein": "462389697",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "BLANCHESTER COMMUNITY FOOD PANTRY INC",
@@ -643,7 +648,8 @@
   "name": "ANIMAL CHARITY OF OHIO INC",
   "city": "Boardman",
   "ein": "346557657",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "WOOD COUNTY HUMANE SOCIETY INC",
@@ -697,7 +703,8 @@
   "name": "HAPPY STRIPES",
   "city": "Brook Park",
   "ein": "873648876",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HUNTERS HOPE DOG RESCUE INC",

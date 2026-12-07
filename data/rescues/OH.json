@@ -4236,15 +4236,6 @@
  },
  {
   "state": "OH",
-  "org": "Pay It Forward For Pets Inc",
-  "city": "Akron",
-  "ein": "463222930",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "OH",
   "org": "Pet Lovers Inc",
   "city": "Cincinnati",
   "ein": "743239146",
@@ -4874,15 +4865,6 @@
  },
  {
   "state": "OH",
-  "org": "Friends Of Ashland County Dogs",
-  "city": "Ashland",
-  "ein": "412293206",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
   "org": "Blue Rose Rescue",
   "city": "Bethel",
   "ein": "992400596",
@@ -4949,15 +4931,6 @@
   "org": "Memories Live On Animal Foundation",
   "city": "Akron",
   "ein": "593767418",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
-  "org": "Molly's Wheels Of Hope",
-  "city": "Akron",
-  "ein": "823511311",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -5531,15 +5504,6 @@
  },
  {
   "state": "OH",
-  "org": "Fidos Companion Rescue Inc",
-  "city": "Amherst",
-  "ein": "203191609",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
   "org": "Kitten Care And Rescue",
   "city": "Andover",
   "ein": "562312554",
@@ -6044,27 +6008,9 @@
  },
  {
   "state": "OH",
-  "org": "I Have A Dream Rescue Organization",
-  "city": "Blacklick",
-  "ein": "462389697",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
   "org": "All Paws Are Perfect Rescue",
   "city": "Boardman",
   "ein": "462592080",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
-  "org": "Animal Charity Of Ohio Inc",
-  "city": "Boardman",
-  "ein": "346557657",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -6083,15 +6029,6 @@
   "org": "Hope Fur-Ever",
   "city": "Brecksville",
   "ein": "320407080",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
-  "org": "Happy Stripes",
-  "city": "Brook Park",
-  "ein": "873648876",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -6831,15 +6768,6 @@
  },
  {
   "state": "OH",
-  "org": "Harbor Cat Rescue",
-  "city": "Ashtabula",
-  "ein": "352535505",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
   "org": "Danielles Animal Safe Haven",
   "city": "Ashville",
   "ein": "274847586",
@@ -6852,15 +6780,6 @@
   "org": "Fur-Get Me Not Animal Rescue",
   "city": "Atwater",
   "ein": "475477623",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
-  "org": "Love A Stray",
-  "city": "Avon",
-  "ein": "341867965",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -6942,15 +6861,6 @@
   "org": "Rebel Rescue Ohio",
   "city": "Berlin Center",
   "ein": "832198413",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
-  "org": "Back Street Cat Rescue Inc",
-  "city": "Bethesda",
-  "ein": "464321309",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -8017,6 +7927,374 @@
   "org": "Misfit Paws Rescue",
   "city": "Kitts Hill",
   "ein": "384105963",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Fido's Companion Rescue, Inc.",
+  "city": "Amherst",
+  "foster_based": true,
+  "url": "https://www.fidoscompanion.com/",
+  "adopt_url": "https://www.fidoscompanion.com/adopt",
+  "volunteer_url": "https://www.fidoscompanion.com/volunteer",
+  "foster_url": "https://www.fidoscompanion.com/volunteer",
+  "donate_url": "https://www.fidoscompanion.com/donate",
+  "animals": "Dogs",
+  "focus": "Dogs pulled from high-kill shelters and pounds; palliative care senior dog program",
+  "serves": "Northeast Ohio",
+  "nonprofit": "501(c)(3)",
+  "founded": 2003,
+  "fees": "Typical adoption fees run $100 to $150",
+  "included": [
+   "veterinary exam",
+   "vaccines",
+   "spay/neuter",
+   "fecal test",
+   "heartworm test"
+  ],
+  "meet": "There is no physical shelter; adoptable dogs live in foster homes across northeast Ohio, and meet-and-greets are set up after an application is approved.",
+  "about": "Fido's Companion Rescue is a foster-based dog rescue in northeast Ohio that has pulled dogs out of high-kill shelters and pounds since 2003. It has no building, so every adoptable dog lives in a foster home. Each dog sees a vet, is brought up to date on vaccines, is spayed or neutered and is tested for heartworm before adoption. A palliative care program for senior dogs with ongoing medical needs is a particular focus. The group does not take owner surrenders or cats.",
+  "process": [
+   "Email the rescue or use the online application to apply for a dog",
+   "The rescue checks your vet and personal references",
+   "A phone interview follows",
+   "If it looks like a good match, you set up a meet and greet",
+   "A home visit is completed before the adoption is finalized"
+  ],
+  "requirements": [
+   "Vet and personal references",
+   "Phone interview",
+   "Home visit before adoption"
+  ],
+  "home_visit": true,
+  "surrender": "Does not accept owner surrenders",
+  "special": "Palliative care senior dogs managed medically in foster homes",
+  "volunteer_roles": [
+   "foster homes",
+   "transport from shelters",
+   "events",
+   "fundraising"
+  ],
+  "mailing": "PO Box 518, Avon, OH 44011",
+  "zip": "44011",
+  "email_main": "fidoscompanion@gmail.com",
+  "state": "OH",
+  "ein": "203191609",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Harbor Cat Rescue",
+  "city": "Ashtabula",
+  "foster_based": false,
+  "url": "https://harborcatrescue.org",
+  "adopt_url": "https://harborcatrescue.org/blog/",
+  "donate_url": "https://harborcatrescue.org/donations/",
+  "animals": "Cats",
+  "focus": "Stray, injured, sick, abused and abandoned cats in Ashtabula County; no-kill",
+  "serves": "Ashtabula County",
+  "nonprofit": "501(c)(3)",
+  "fees": "$125 adoption fee",
+  "included": [
+   "spay/neuter",
+   "rabies and distemper vaccines",
+   "flea and roundworm treatment",
+   "FeLV and FIV testing"
+  ],
+  "meet": "Visits are by appointment only; contact the rescue by email or through its Facebook page.",
+  "about": "Harbor Cat Rescue is a no-kill cat rescue in Ashtabula County, Ohio, that takes in stray, injured, sick, abused and abandoned cats. Cats are treated for any health problems, spayed or neutered, vaccinated and given flea and worm treatment, and are kept in the rescue until homes are found. Some arrive shy after being abandoned more than once, so the rescue looks for patient adopters who can offer a secure home. Anyone who wants to adopt a rescue cat in Ashtabula can see current cats on its Adoptable page.",
+  "process": [
+   "Look through the cats listed on the Available for Adoption page",
+   "Contact the rescue by email or Facebook message",
+   "Arrange an appointment to meet the cat",
+   "Pay the $125 adoption fee"
+  ],
+  "requirements": [
+   "Secure home and income",
+   "Peaceful, non-violent household",
+   "Patience with cats who need time to trust"
+  ],
+  "mailing": "P.O. Box 3083, Ashtabula, OH 44004",
+  "zip": "44004",
+  "email_main": "HarborCatRescue@Gmail.com",
+  "facebook_url": "",
+  "surrender": "Has a Rehoming page for people who must give up a cat",
+  "state": "OH",
+  "ein": "352535505",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Love A Stray",
+  "city": "Avon",
+  "foster_based": true,
+  "url": "http://www.loveastraycat.com/",
+  "adopt_url": "http://www.loveastraycat.com/adoption-info.html",
+  "apply_url": "http://www.loveastraycat.com/pre-adoption-application.html",
+  "foster_url": "http://www.loveastraycat.com/foster-application.html",
+  "volunteer_url": "http://www.loveastraycat.com/volunteer-application.html",
+  "donate_url": "http://www.loveastraycat.com/donate.html",
+  "events_url": "http://www.loveastraycat.com/events.html",
+  "animals": "Cats",
+  "focus": "Cats and kittens, low-cost spay/neuter and TNR support",
+  "serves": "Avon and Northeast Ohio; does not ship cats out of state",
+  "adopt_area_rule": "Does not ship cats out of state",
+  "nonprofit": "501(c)(3)",
+  "fees": "Kittens under 1 year $80; cats 1 year and older $50",
+  "fee_table": [
+   {
+    "who": "Kittens (under 1 year)",
+    "fee": "$80"
+   },
+   {
+    "who": "Cats (1 year and older)",
+    "fee": "$50"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "initial vaccinations",
+   "deworming",
+   "FeLV/FIV test"
+  ],
+  "meet": "Cats can be met at the Avon cat shelter by appointment only, which starts with the pre-adoption application.",
+  "placed": "Over 400 cats and kittens a year",
+  "requirements": [
+   "Complete the pre-adoption application and sign the adoption contract",
+   "Interview with an adoption counselor",
+   "Provide veterinary care and vaccinations",
+   "Covered carrier to transport the cat",
+   "Give the cat at least 30 days to adjust",
+   "Return the cat only to Love A Stray if it cannot be kept"
+  ],
+  "about": "Love A Stray's cat division is an all-volunteer, no-kill group in Avon, Ohio that places more than 400 cats and kittens a year. It cares for them in foster homes and at its Avon cat shelter, and it also supports low-cost spay/neuter and trap-neuter-return for feral cats. Cats are spayed or neutered, vaccinated, dewormed and tested for FeLV and FIV before adoption. Adopters apply first and are interviewed so each cat is matched to the right home.",
+  "process": [
+   "Complete the pre-adoption application",
+   "A volunteer contacts you to schedule an appointment",
+   "Interview with an adoption counselor and meet the cats at the Avon shelter",
+   "Agree to the adoption contract and pay the fee"
+  ],
+  "home_visit": false,
+  "services": [
+   "low-cost spay/neuter",
+   "trap-neuter-return support"
+  ],
+  "volunteer_roles": [
+   "foster",
+   "adoption events",
+   "volunteer gear"
+  ],
+  "transport": "Volunteers move adoptable cats from the shelter and foster homes to a PetSmart each weekend",
+  "state": "OH",
+  "ein": "341867965",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Back Street Cat Rescue",
+  "city": "Bethesda",
+  "foster_based": true,
+  "url": "https://www.backstreetcatrescue.com/",
+  "adopt_url": "https://www.backstreetcatrescue.com/our-cats",
+  "apply_url": "https://www.backstreetcatrescue.com/online-adoption",
+  "donate_url": "https://www.backstreetcatrescue.com/donate",
+  "animals": "Cats",
+  "focus": "Homeless cats and kittens in the Upper Ohio Valley",
+  "serves": "Ohio and West Virginia (Upper Ohio Valley)",
+  "nonprofit": "501(c)(3)",
+  "included": [
+   "veterinary care",
+   "spay/neuter",
+   "FeLV/FIV tests",
+   "vaccinations"
+  ],
+  "meet": "Cats are shown at Saturday adoption days at a Petco in Triadelphia, West Virginia; dates change, so check its Facebook page.",
+  "about": "Back Street Cat Rescue is an all-volunteer, no-kill cat rescue serving homeless cats and kittens in Ohio and West Virginia. It runs no shelter building; cats live in the homes of its volunteers and foster families until adopted. Many are strays that might be put down elsewhere. Cats receive medical care, spay or neuter surgery, feline leukemia and FIV testing and vaccinations. Adoption days are held on Saturdays at a Petco in Triadelphia, and the online adoption form asks about housing, pets and allergies.",
+  "process": [
+   "Browse the cats on the Our Cats page",
+   "Submit the online adoption form",
+   "Meet cats at a Saturday adoption day or by arrangement"
+  ],
+  "requirements": [
+   "Keep the cat indoors",
+   "No declawing",
+   "Disclose household details such as housing, landlord permission, allergies and current pets",
+   "Current pets on flea prevention and vaccinated"
+  ],
+  "partner_locations": [
+   {
+    "name": "Petco, The Highlands",
+    "city": "Triadelphia, WV",
+    "when": "Saturdays"
+   }
+  ],
+  "mailing": "214 Maple Ave, Bethesda, OH 43719",
+  "zip": "43719",
+  "phone": "740-238-8525",
+  "state": "OH",
+  "ein": "464321309",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "I Have A Dream Rescue Organization",
+  "city": "Blacklick",
+  "foster_based": true,
+  "url": "https://www.ihaveadreamrescue.org/",
+  "adopt_url": "https://www.ihaveadreamrescue.org/adopt",
+  "foster_url": "https://www.ihaveadreamrescue.org/volunteer-foster",
+  "volunteer_url": "https://www.ihaveadreamrescue.org/volunteer-foster",
+  "donate_url": "https://www.ihaveadreamrescue.org/donate",
+  "animals": "Dogs",
+  "focus": "Pit bulls and bully breeds pulled from shelters",
+  "serves": "Central Ohio, near Columbus",
+  "nonprofit": "501(c)(3)",
+  "founded": 2013,
+  "fees": "Puppies under 6 months $300; adults $175; seniors over 6 years $99",
+  "fee_table": [
+   {
+    "who": "Puppies under 6 months",
+    "fee": "$300"
+   },
+   {
+    "who": "Adults",
+    "fee": "$175"
+   },
+   {
+    "who": "Seniors over 6",
+    "fee": "$99"
+   }
+  ],
+  "meet": "Foster families set up a meet and greet; some dogs may need more than one visit.",
+  "placed": "Over 600 dogs since 2013",
+  "breeds": [
+   "Pit bulls",
+   "bully breeds"
+  ],
+  "home_visit": true,
+  "about": "I Have A Dream Rescue Organization is a volunteer-run, foster-based dog rescue near Columbus, Ohio, started in 2013 to pull pit bulls and other dogs at risk of euthanasia out of shelters. It says it has placed over 600 dogs. Every dog lives in a foster home that gets food, vetting, medication, supplies and training help from the rescue. The group also does breed education and speaks against breed-specific laws. Fees depend on age, and adopters complete an application, reference checks and a home visit.",
+  "process": [
+   "Fill out the adoption application and name the dogs you like",
+   "Vet and reference checks are done",
+   "A volunteer schedules a home visit",
+   "Meet and greet with the foster family"
+  ],
+  "requirements": [
+   "Vet and personal references",
+   "Home visit",
+   "Meet and greet"
+  ],
+  "foster_terms": "Provides food, vetting, medications, supplies, support and training help; fosters provide a home and love",
+  "volunteer_roles": [
+   "fundraising",
+   "adoption application checks",
+   "foster"
+  ],
+  "mailing": "P.O. Box 525, Blacklick, OH 43004",
+  "zip": "43004",
+  "email_main": "ihaveadreamrescue@gmail.com",
+  "services": [
+   "dog sponsorship program"
+  ],
+  "state": "OH",
+  "ein": "462389697",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Animal Charity of Ohio",
+  "city": "Boardman",
+  "foster_based": false,
+  "url": "https://www.animalcharityofohio.org/",
+  "adopt_url": "https://www.animalcharityofohio.org/adopt",
+  "volunteer_url": "https://www.animalcharityofohio.org/volunteer",
+  "donate_url": "https://www.animalcharityofohio.org/donate",
+  "events_url": "https://www.animalcharityofohio.org/copy-of-events",
+  "animals": "Dogs, Cats",
+  "focus": "Mahoning County humane agency and shelter, with a veterinary clinic",
+  "serves": "Mahoning County, Ohio",
+  "nonprofit": "501(c)(3)",
+  "founded": 1963,
+  "fees": "Puppies under 6 months $275; adult dogs $200; small breed dogs $250; senior dogs $150; long-term resident dogs $175; cats and kittens $100 normally; senior cats $75; barn cats $50",
+  "included": [
+   "vaccinations",
+   "microchip",
+   "spay/neuter"
+  ],
+  "hours": "Adoptions Tuesday to Friday 12 PM to 6 PM, Saturday 12 PM to 7 PM; closed Sunday and Monday",
+  "meet": "Approved adopters are contacted by an adoption coordinator to arrange meeting the animal; there are no same-day adoptions.",
+  "address": "8469 Southern Blvd., Building 3, Boardman, OH 44512",
+  "zip": "44512",
+  "phone": "330-788-1064",
+  "email_main": "ACOofohio@gmail.com",
+  "about": "Animal Charity of Ohio has served Mahoning County since 1963 as a humane agency, adoption shelter and low-cost veterinary clinic. It places dogs, cats and small farm and exotic animals. Pets are vaccinated, microchipped and spayed or neutered before adoption, and its Senior-to-Senior program lowers fees for adopters over 60. People wanting to adopt a shelter dog or cat in Boardman apply online and are reviewed within 48 hours, with no same-day adoptions.",
+  "process": [
+   "Fill out the online dog and cat application",
+   "The adoption team reviews it within about 48 hours",
+   "Vet history or landlord approval may be needed",
+   "An adoption coordinator contacts you within one business day to arrange meeting the pet"
+  ],
+  "requirements": [
+   "Current pets spayed or neutered and up to date on vaccines",
+   "Vet history or landlord approval when requested",
+   "No shock collars or extreme corrections"
+  ],
+  "services": [
+   "veterinary clinic",
+   "grooming",
+   "Senior-to-Senior adoption program",
+   "humane investigations"
+  ],
+  "app_fee": "",
+  "trial_adoption": "",
+  "state": "OH",
+  "ein": "346557657",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Happy Stripes",
+  "city": "Brook Park",
+  "foster_based": true,
+  "url": "https://www.happystripes.org/",
+  "adopt_url": "https://www.happystripes.org/adoptablecats",
+  "apply_url": "https://www.happystripes.org/adopt",
+  "volunteer_url": "https://www.happystripes.org/volunteer",
+  "foster_url": "https://www.happystripes.org/volunteer",
+  "donate_url": "https://www.happystripes.org/donate",
+  "animals": "Cats",
+  "focus": "Cats and kittens in the Cleveland area, with TNR for community cats",
+  "serves": "Cleveland, Ohio area",
+  "nonprofit": "501(c)(3)",
+  "founded": 2022,
+  "meet": "Cats live in foster homes; adoption begins with the online application.",
+  "about": "Happy Stripes is a cat rescue in the Cleveland, Ohio area, started in 2022 by a mother and daughter who saw cat rescues turning cats away. It rescues cats from dangerous situations, places them in foster homes with medical care, and finds permanent homes. It also offers trap-neuter-return for community cats that cannot be adopted. Funding comes only from donations and adoption fees. Those wanting to adopt a cat in Cleveland start with an online application.",
+  "process": [
+   "Complete the adoption application",
+   "The rescue matches cats and kittens to families that fit their needs",
+   "Adoption follows once matched"
+  ],
+  "volunteer_roles": [
+   "socializing cats",
+   "trapping",
+   "transport",
+   "adopter follow-up calls",
+   "fundraising",
+   "foster"
+  ],
+  "services": [
+   "TNR for community cats"
+  ],
+  "email_main": "happystripescleveland@gmail.com",
+  "state": "OH",
+  "ein": "873648876",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
