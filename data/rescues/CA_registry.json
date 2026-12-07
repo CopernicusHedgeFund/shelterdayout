@@ -12002,8 +12002,13 @@
   "name": "CARING FRIENDS CAT RESCUE",
   "city": "Apple Valley",
   "ein": "271090364",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "KEITH AND JAMIE DAN FOUNDATION",
@@ -12015,15 +12020,25 @@
   "name": "PATCH RESCUE INC",
   "city": "Apple Valley",
   "ein": "475548656",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "gudsy.org",
+   "servpro.com"
+  ]
  },
  {
   "name": "PETS FOREVER FOUND",
   "city": "Apple Valley",
   "ein": "272338359",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "sniffspot.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "VICTOR VALLEY ANIMAL PROTECTIVE LEAGUE",
@@ -15367,7 +15382,8 @@
   "name": "OAKMONT FOUNDATION INC",
   "city": "Agua Dulce",
   "ein": "874818834",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Oakmont horse rescue (aka Oakmont Foundation), per search result"
  },
  {
   "name": "ALL WAYS HOME ANIMAL REFUGE",
@@ -15385,7 +15401,13 @@
   "name": "BOOBOOS BUDDIES INC",
   "city": "Anza",
   "ein": "423201594",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "getbuddy.com",
+   "wikipedia.org"
+  ]
  },
  {
   "name": "NEWFIELD RECOVERY RANCH",
@@ -15403,19 +15425,36 @@
   "name": "HOMELESS TO FOREVER FOUNDATION",
   "city": "Arcadia",
   "ein": "364726511",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "STRAY FERAL FOUNDATION",
   "city": "Arcadia",
   "ein": "995144010",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "strayferal.pages.dev",
+   "guidestar.org"
+  ]
  },
  {
   "name": "HANDS HELPING PAWS A RESCUE ALLIANCE INC",
   "city": "Big Bear City",
   "ein": "993756332",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "every.org",
+   "zeffy.com"
+  ]
  },
  {
   "name": "OAKTREE FOUNDATION INC",
@@ -15427,7 +15466,13 @@
   "name": "PAUSE 4 PAWS INC",
   "city": "Big Bear City",
   "ein": "273653904",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "givebutter.com",
+   "petfinder.com",
+   "sbcounty.gov"
+  ]
  },
  {
   "name": "A WAY HOME FOR DOGS INC",
@@ -15523,7 +15568,13 @@
   "name": "HOMELESS ANIMAL RESCUE TEAM",
   "city": "Cambria",
   "ein": "770018508",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "INYO COUNTY ANIMAL RESOURCES & EDUCATION INC",
