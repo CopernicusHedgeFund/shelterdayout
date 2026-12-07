@@ -306,5 +306,19 @@
   "skipped": 0,
   "todo_left": 78,
   "note": "all directory-only results; run cut short by context budget, rest left todo"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "NE/HI/SD",
+  "step": "3a-0 guessed-site pre-read + 3b search",
+  "groups_checked": "4 searched; 26 written from pre-read pages",
+  "searches_run": 12,
+  "records_saved": 30,
+  "with_page": "not counted (rescues.py check does not report IRS states)",
+  "name_only": 4,
+  "existing": 0,
+  "skipped": "NE: Hidden Jewel Acres, ShelterMe Nebraska, Platte River NAVHDA not_rescue; SD: Little Prairie Collective not_rescue, Babinski Foundation out_of_state (Pequot Lakes MN)",
+  "todo_left": "NE 57, HI 85, SD 21 (HI KAT Charities, Kitty Charm Farm, Lanai Cat Sanctuary, Hibiscus Haven, Yumi Foundation have pre-read pages not yet written)",
+  "note": "Stopped early: the pre-read guessed-site records used most of the run's budget. Searches were still answering. Page reader not used."
  }
 ]
