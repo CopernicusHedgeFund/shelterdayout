@@ -6255,7 +6255,13 @@
   "name": "DETERMINED TO RISE ANIMAL FOUNDATION INC",
   "city": "Mokena",
   "ein": "884298118",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "AS GOOD AS GOLD-GOLDEN RETRIEVER RESCUE OF ILLINOIS",
@@ -6267,8 +6273,13 @@
   "name": "WAIFS & STRAYS ANIMAL RESCUE",
   "city": "Naperville",
   "ein": "900421180",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "patch.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "ROMEOVILLE HUMANE SOCIETY",
@@ -6280,7 +6291,8 @@
   "name": "LOST DOGS ILLINOIS NFP",
   "city": "Spring Valley",
   "ein": "900656064",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3
  },
  {
   "name": "2ND HAND RANCH AND RESCUE",

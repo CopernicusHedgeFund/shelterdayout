@@ -279,15 +279,15 @@
   "date": "2026-12-07",
   "state": "IL",
   "step": "3b search method",
-  "groups_checked": 14,
-  "records_saved": 14,
+  "groups_checked": 17,
+  "records_saved": 16,
   "with_page": 0,
-  "name_only": 14,
+  "name_only": 16,
   "existing": 0,
-  "skipped": 0,
-  "searches": 42,
-  "todo_left": 47,
-  "note": "lane 12 run (partial, stopped on context budget not on search tool): 14 IL groups each with 3 WebSearch calls (q=3); none had an own website; purrfectcatrescue.com rejected as a different Crystal Lake org. UT and WY untouched.",
+  "skipped": 1,
+  "searches": 51,
+  "todo_left": 44,
+  "note": "lane 12 run (partial, stopped on context budget, search tool still answering): 17 IL groups each with 3 WebSearch calls (q=3); none had an own website; purrfectcatrescue.com rejected as a different Crystal Lake org; Lost Dogs Illinois marked not_rescue after search (lost-pet reunification only). UT and WY untouched.",
   "_run": "lane12-s18"
  }
 ]
