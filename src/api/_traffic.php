@@ -34,8 +34,64 @@ function sdo_traffic_summary(): array {
     $out['impact'] = sdo_impact_summary();
     $of = dirname(__DIR__) . '/forms/_outreach.php';
     if (is_file($of)) { try { require_once $of; $out['outreach'] = outreach_summary(); } catch (Throwable $e) {} }
-    foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com'] as $k => $h) { $out['sites'][$h]['people_sources'] = sdo_sources($k); $out['sites'][$h]['diag'] = sdo_diag($k); }
+    foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com'] as $k => $h) { $out['sites'][$h]['people_sources'] = sdo_sources($k); $out['sites'][$h]['scraper_probe'] = sdo_scraper_probe($h); $out['sites'][$h]['diag'] = sdo_diag($k); }
     return $out;
+}
+
+// Who is the scraper? (added Dec 7 2026, Ward: "can we block this?") Our own counter keeps no addresses, so this reads the web
+// host's standard access log (kept for security, as the privacy page says) and reports ONLY totals: for page requests that look
+// like the scraper (desktop Chrome on Linux, no referring page), how many requests and how many different addresses came from
+// each network, named by the network's owner (its reverse-DNS domain). No address is ever returned or stored. Cached 6 hours.
+function sdo_scraper_probe(string $host): array {
+    $cache = sdo_private() . "/scraper_probe_$host.json";
+    $c = json_decode((string)@file_get_contents($cache), true);
+    if (is_array($c) && ($c['t'] ?? 0) > time() - 21600) return $c['d'];
+    $d = ['log_found' => false];
+    try {
+        $home = dirname(sdo_private());
+        $cands = [];
+        for ($i = 0, $dir = $home; $i < 4; $i++, $dir = dirname($dir)) {
+            foreach (["$dir/access-logs/$host-ssl_log", "$dir/access-logs/$host", "$dir/logs/$host-ssl_log", "$dir/logs/$host"] as $f) if (@is_readable($f)) $cands[] = $f;
+        }
+        if ($cands) {
+            $d['log_found'] = true;
+            $f = $cands[0]; $size = filesize($f); $fh = fopen($f, 'r');
+            if ($size > 12000000) { fseek($fh, $size - 12000000); fgets($fh); }   // the newest 12 MB is plenty for a day
+            $cut = time() - 86400; $per = []; $total = 0; $pages = 0; $uas = [];
+            while (($line = fgets($fh)) !== false) {
+                if (!preg_match('/^(\S+) \S+ \S+ \[([^\]]+)\] "GET (\S+) [^"]*" (\d{3}) \S+ "([^"]*)" "([^"]*)"/', $line, $m)) continue;
+                $ts = strtotime(str_replace('/', ' ', preg_replace('/:/', ' ', $m[2], 1)));
+                if ($ts === false || $ts < $cut) continue;
+                $path = strtok($m[3], '?');
+                if ($m[4] !== '200' || substr($path, -1) !== '/') continue;          // web pages only
+                $pages++;
+                $ua = $m[6];
+                if ($m[5] !== '-' && $m[5] !== '') continue;                          // came from another page: not the pattern
+                if (!preg_match('/X11; Linux/', $ua) || !preg_match('/Chrome\//', $ua) || preg_match('/bot|crawl|spider|headless/i', $ua)) continue;
+                $total++;
+                $ip = $m[1];
+                $net = strpos($ip, ':') !== false ? implode(':', array_slice(explode(':', $ip), 0, 3)) : implode('.', array_slice(explode('.', $ip), 0, 2));
+                if (!isset($per[$net])) $per[$net] = ['n' => 0, 'ips' => [], 'one' => $ip];
+                $per[$net]['n']++; $per[$net]['ips'][$ip] = 1;
+                $v = preg_match('/Chrome\/(\d+)/', $ua, $mm) ? 'Chrome ' . $mm[1] : 'Chrome'; $uas[$v] = ($uas[$v] ?? 0) + 1;
+            }
+            fclose($fh);
+            uasort($per, fn($a, $b) => $b['n'] <=> $a['n']);
+            $addr = 0; foreach ($per as $x) $addr += count($x['ips']);
+            $top = []; $i = 0;
+            foreach ($per as $x) {
+                if ($i++ >= 10) break;
+                $name = @gethostbyaddr($x['one']);
+                $owner = ($name && $name !== $x['one']) ? implode('.', array_slice(explode('.', strtolower($name)), -2)) : 'no name on record';
+                $top[] = ['requests' => $x['n'], 'addresses' => count($x['ips']), 'owner' => $owner];
+            }
+            arsort($uas);
+            $d += ['window_hours' => 24, 'all_page_requests' => $pages, 'pattern_requests' => $total, 'pattern_addresses' => $addr, 'pattern_networks' => count($per),
+                   'top_networks' => $top, 'browser_versions' => array_slice($uas, 0, 5, true)];
+        }
+    } catch (Throwable $e) { $d['error'] = substr($e->getMessage(), 0, 120); }
+    @file_put_contents($cache, json_encode(['t' => time(), 'd' => $d]), LOCK_EX);
+    return $d;
 }
 
 // Click-throughs from the rescue directory (its own site) to rescue groups: website, adoptable-animal list, application,
