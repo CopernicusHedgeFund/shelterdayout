@@ -2503,7 +2503,12 @@
   "name": "DOG RESCUE",
   "city": "Tempe",
   "ein": "860982973",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "LOST OUR HOME PET FOUNDATION INC",
@@ -2656,7 +2661,8 @@
   "name": "FALLEN FEATHERS RESCUE REHABILITATION & EDUCATION CORP",
   "city": "Peoria",
   "ein": "010749446",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name shows not a dog/cat adoption rescue (wildlife/wolves/large animal/canine sports)"
  },
  {
   "name": "FORGOTTEN ANIMALS FOUNDATION",
@@ -2982,19 +2988,31 @@
   "name": "SUNSHINE ANIMAL SANCTUARY",
   "city": "Surprise",
   "ein": "922689887",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "gofundme.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "US RESCUE CENTER",
   "city": "Surprise",
   "ein": "881698177",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "211arizona.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "WHERE WOLVES RESCUE",
   "city": "Surprise",
   "ein": "860748687",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name shows not a dog/cat adoption rescue (wildlife/wolves/large animal/canine sports)"
  },
  {
   "name": "BEAUTIES OF THE BEASTS",
@@ -3167,7 +3185,12 @@
   "name": "LIVE FREE RANCH",
   "city": "Flagstaff",
   "ein": "333757820",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "MOUNTAIN GIRL RESCUE INC",
@@ -3537,7 +3560,8 @@
   "name": "LARGE ANIMAL SHELTERS AND EMERGENCY READINESS LASER",
   "city": "Prescott",
   "ein": "833711549",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name shows not a dog/cat adoption rescue (wildlife/wolves/large animal/canine sports)"
  },
  {
   "name": "SUNRISE SANCTUARY & RESCUE LLC",
@@ -3604,7 +3628,8 @@
   "name": "COPPER STATE CANINE SPORTS COMPLEX",
   "city": "Prescott Vly",
   "ein": "393223933",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name shows not a dog/cat adoption rescue (wildlife/wolves/large animal/canine sports)"
  },
  {
   "name": "DANE HAVEN INC",
