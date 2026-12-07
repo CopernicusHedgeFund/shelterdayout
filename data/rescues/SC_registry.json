@@ -2141,19 +2141,38 @@
   "name": "ACTUALLY RESCUING CATS",
   "city": "Campobello",
   "ein": "474677763",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "CATOPIA RETIREMENT FARM AND HAVEN FOR CATS",
   "city": "Newberry",
   "ein": "474815623",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "gudsy.org",
+   "aarp.org"
+  ],
+  "note": "News coverage describes a cat retirement farm in Newberry; no own site seen"
  },
  {
   "name": "SAFE HAVEN 4 CATS SC",
   "city": "Conway",
   "ein": "474878408",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "LUCKY PUP RESCUE",
@@ -2171,43 +2190,88 @@
   "name": "CAT AROUND TOWN PROJECT",
   "city": "Camden",
   "ein": "475031808",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "midlandsgives.org"
+  ]
  },
  {
   "name": "SOUTHERN PAW PARTNERS",
   "city": "West Columbia",
   "ein": "475046856",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "idealist.org",
+   "midlandsgives.org",
+   "thenewirmonews.com"
+  ],
+  "note": "Operates as Thrifty Paws Boutique, a charity thrift store that donates proceeds to animal rescues; does not adopt out animals"
  },
  {
   "name": "RAINTREE JACKS INC",
   "city": "Cassatt",
   "ein": "475063992",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "jotform.com",
+   "chewy.com",
+   "petfinder.com"
+  ],
+  "note": "Only an adoption form on Jotform seen; no own site"
  },
  {
   "name": "LOVABLE PAWS RESCUE",
   "city": "Ridgeland",
   "ein": "475132620",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "SAVING HUEY FOUNDATION",
   "city": "Edgefield",
   "ein": "475459684",
-  "status": "todo"
+  "status": "out_of_state",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "gofundme.com",
+   "501c3lookup.org"
+  ],
+  "note": "Charity Navigator lists this charity in Fallbrook, California"
  },
  {
   "name": "SHELTER ANIMALS ADVOCATES",
   "city": "Graniteville",
   "ein": "475592668",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "greatnonprofits.org",
+   "give-freely.netlify.app"
+  ]
  },
  {
   "name": "FOR THE LOVE OF A PAW",
   "city": "Elloree",
   "ein": "475661631",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "midlandsgives.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "INTERNATIONAL PRIMATE PROTECTION LEAGUE",
