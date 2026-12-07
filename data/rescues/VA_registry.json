@@ -395,8 +395,12 @@
   "name": "ANIMAL WELFARE LEAGUE OF ALEXANDRIA VIRGINIA INCORPORATED",
   "city": "Alexandria",
   "ein": "540796610",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2,
+  "saw": [
+   "own-site-mentioned: alexandriaanimals.org (in results)"
+  ]
  },
  {
   "name": "KINGSTREET CATS INC",
@@ -504,8 +508,14 @@
   "name": "UNIQUE FOUNDATION INC",
   "city": "Alexandria",
   "ein": "541954842",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2,
+  "saw": [
+   "causeiq.com",
+   "mapquest.com",
+   "ngobase.org"
+  ]
  },
  {
   "name": "VINDICATED PIT BULL RESCUE",
@@ -517,15 +527,22 @@
   "name": "ANIMAL WELFARE LEAGUE OF ARLINGTON VA INCORPORATED",
   "city": "Arlington",
   "ein": "540603502",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "existing",
+  "recheck": "2026-12-07",
+  "q": 2,
+  "note": "Animal Welfare League of Arlington (already in data/sweep/VA.json)"
  },
  {
   "name": "ARLINGTONDOGS RELIEF FUND",
   "city": "Arlington",
   "ein": "452869023",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "arlingtontx.gov"
+  ]
  },
  {
   "name": "COMPASSION SANS BORDERS",
@@ -543,15 +560,26 @@
   "name": "DOBERMAN ASSISTANCE RESCUE AND",
   "city": "Arlington",
   "ein": "522181909",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "petcurious.com"
+  ]
  },
  {
   "name": "FRIDAS RESCUE",
   "city": "Arlington",
   "ein": "871428194",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2,
+  "saw": [
+   "rescueme.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "IFATREE RESCUE FOUNDATION",
@@ -569,8 +597,14 @@
   "name": "MEOW TOWN INC",
   "city": "Arlington",
   "ein": "333404417",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2,
+  "saw": [
+   "arlingtonmagazine.com",
+   "northernvirginiamag.com",
+   "thelocalgirl.com"
+  ]
  },
  {
   "name": "METRO FERALS INC",
@@ -588,29 +622,52 @@
   "name": "SIGHTHOUND UNDERGROUND INCORPORATED",
   "city": "Arlington",
   "ein": "461640763",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2,
+  "saw": [
+   "ngobase.org",
+   "charitynavigator.org",
+   "rescueme.org"
+  ]
  },
  {
   "name": "SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS OF NORTHERN VA",
   "city": "Arlington",
   "ein": "541627788",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "STRAYS INC",
   "city": "Arlington",
   "ein": "331293353",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "AFGHAN STRAY ANIMAL LEAGUE",
   "city": "Fairfax",
   "ein": "202119782",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "zeffy.com",
+   "savearescue.org"
+  ]
  },
  {
   "name": "BAND FOR ANIMALS INC",
