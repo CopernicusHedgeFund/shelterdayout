@@ -106,5 +106,21 @@
    "MN": 170
   },
   "note": "Pre-read: 7 groups checked (OK Shanwee/Akita, MN Paws and Claws/Marshall/Kimberlys already guess_rejected: wrong sites; Tiny Paws and Home for Now pages empty). Search: 19 OK groups, 1-2 WebSearch calls each (second call on all but Tiny Paws); all results directory-only (petfinder, adoptapet, chewy, bbb, gudsy, gofundme); no own-site mentioned. Tiny Paws saved with IRS url tinypawsok.org + reread:true. Stopped because result lists fill context; rest left todo. MN not worked."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OK",
+  "step": "3b search",
+  "groups_checked": 15,
+  "records_saved": 13,
+  "with_page": 0,
+  "name_only": 12,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": {
+   "OK": 73,
+   "MN": 170
+  },
+  "note": "13 groups, 3 WebSearch calls each (39 searches). 2 not_rescue by name (spay-only, TNR-only). Shanwee = Animal Rescue Center of Shawnee: own site arcshawnee-a746.pages.dev found, reader failed twice (ok:false), saved url+reread:true. Others directory-only. Stopped: search result lists fill context; rest left todo."
  }
 ]
