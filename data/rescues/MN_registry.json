@@ -737,13 +737,14 @@
   "name": "PENNINGTON COUNTY HUMANE SOCIETY",
   "city": "Thief Rvr Fls",
   "ein": "411907418",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "RAINBOW ANIMAL RESCUE",
   "city": "Prior Lake",
   "ein": "411909365",
-  "status": "todo"
+  "status": "gone"
  },
  {
   "name": "NORTHERN LIGHTS GREYHOUND ADOPTION",
@@ -755,13 +756,15 @@
   "name": "HEART OF MINNESOTA ANIMAL SHELTER",
   "city": "Hutchinson",
   "ein": "411933351",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "DOBERMAN RESCUE MINNESOTA",
   "city": "Princeton",
   "ein": "411933592",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LOVE EM OR LEAVE EM CAT SHELTER",
@@ -884,7 +887,8 @@
   "name": "TWILIGHT WHISKERS CORPORATION",
   "city": "Minneapolis",
   "ein": "414792902",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LITTLE GREEN ACRES SANCTUARY",
@@ -896,7 +900,8 @@
   "name": "NORSE FLORA RESCUE",
   "city": "Mora",
   "ein": "414977806",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ARCO SPORTSMENS CLUB",
@@ -939,7 +944,8 @@
   "name": "FRESH START RESCUE",
   "city": "Burnsville",
   "ein": "423239942",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "YO AMO ANIMALITOS SMA",
@@ -969,7 +975,8 @@
   "name": "ARROWHEAD ANIMAL RESCUE",
   "city": "Grand Marais",
   "ein": "451743121",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SIBLEY EQUINE CONSERVANCY INC",
@@ -982,13 +989,15 @@
   "name": "MARSHALL PET RESCUE INC",
   "city": "Marshall",
   "ein": "452508446",
-  "status": "todo"
+  "status": "todo",
+  "guess_rejected": true
  },
  {
   "name": "TRACY AREA ANIMAL RESCUE",
   "city": "Marshall",
   "ein": "452668947",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PAUSE 4 PAWS",
