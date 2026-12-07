@@ -217,7 +217,8 @@
   "city": "Mcloud",
   "ein": "263958474",
   "status": "todo",
-  "recheck": "2026-12-07"
+  "recheck": "2026-12-07",
+  "guess_rejected": true
  },
  {
   "name": "DOGS AS FAMILY INC",
@@ -229,7 +230,8 @@
    "petfinder.com",
    "adoptapet.com",
    "zeffy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PAWS FOR LIFE INC",
@@ -402,13 +404,15 @@
   "name": "OK SAVE A LIFE ANIMAL RESCUE INC",
   "city": "Tulsa",
   "ein": "331472368",
-  "status": "done",
+  "status": "not_rescue",
   "q": 2,
   "saw": [
    "bestfriends.org",
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "note": "low-cost spay/neuter clinic",
+  "from_guess": true
  },
  {
   "name": "BAL ANIMAL RESCUE INC",
@@ -683,7 +687,7 @@
   "ein": "394153755",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "TNR and planned cat cafe; no adoptions seen"
+  "note": "TNR charity; cat cafe only planned"
  },
  {
   "name": "KIAMICHI VALLEY ANIMAL OUTREACH INC",
@@ -890,13 +894,15 @@
   "name": "BETHE1 FOUNDATION",
   "city": "Tulsa",
   "ein": "422410697",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "guidestar.org",
    "causeiq.com",
    "none-relevant"
-  ]
+  ],
+  "note": "dog transport network, no adoptions",
+  "from_guess": true
  },
  {
   "name": "HOPPERS HAVEN KITTY RESCUE",
@@ -1020,7 +1026,8 @@
   "saw": [
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PURR-A-LOT CAT SHELTER CORP",
@@ -1107,7 +1114,7 @@
   "ein": "461436871",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "low-cost spay/neuter vet clinic charity"
+  "note": "spay/neuter clinic charity"
  },
  {
   "name": "HONEY BEE RESCUE FOUNDATION",
@@ -1580,7 +1587,8 @@
    "adoptapet.com",
    "petfinder.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HEARTLAND RABBIT RESCUE FUND",
@@ -1804,7 +1812,8 @@
    "petfinder.com",
    "idealist.org",
    "newson6.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FETCH FIDO A FLIGHT INC",
@@ -1907,7 +1916,8 @@
   "city": "Moore",
   "ein": "822741121",
   "status": "todo",
-  "recheck": "2026-12-07"
+  "recheck": "2026-12-07",
+  "guess_rejected": true
  },
  {
   "name": "OLD PAWS RESCUE RANCH INC",
@@ -1974,7 +1984,8 @@
    "petfinder.com",
    "adoptapet.com",
    "millerscause.rescueme.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "LUNA MARS ANIMAL PROJECT INC",
@@ -2131,7 +2142,8 @@
    "petfinder.com",
    "adoptapet.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "TWO LEGS FOUR PAWS INC",
@@ -2139,7 +2151,7 @@
   "ein": "842345729",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "pet food and supply distributor for rescues"
+  "note": "pet food supply charity for rescues, no adoptions"
  },
  {
   "name": "BRISTOW BARNYARD FARM AND DOMESTIC ANIMAL RESCUE",

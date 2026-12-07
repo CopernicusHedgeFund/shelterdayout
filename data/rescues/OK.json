@@ -930,15 +930,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "264297812",
-  "org": "Dogs As Family Inc",
-  "city": "Oklahoma City",
-  "state": "OK",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "731412850",
   "org": "Ellas Place, Inc.",
   "city": "Oklahoma City",
@@ -1004,15 +995,6 @@
  {
   "ein": "850843500",
   "org": "Kitten And Company Organization",
-  "city": "Oklahoma City",
-  "state": "OK",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "830992933",
-  "org": "Millers Cause Animal Rescue, Inc.",
   "city": "Oklahoma City",
   "state": "OK",
   "source": "irs",
@@ -1119,15 +1101,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "422410697",
-  "org": "Bethe1 Foundation",
-  "city": "Tulsa",
-  "state": "OK",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "821806283",
   "org": "Bixby Animal Rescue Network Inc",
   "city": "Tulsa",
@@ -1191,15 +1164,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "842167544",
-  "org": "Helpless Hounds Dog Rescue",
-  "city": "Tulsa",
-  "state": "OK",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "461916790",
   "org": "Honey Bee Rescue Foundation",
   "city": "Tulsa",
@@ -1211,15 +1175,6 @@
  {
   "ein": "851852075",
   "org": "A Lab for Life",
-  "city": "Edmond",
-  "state": "OK",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "453233149",
-  "org": "All 4 One Rescue",
   "city": "Edmond",
   "state": "OK",
   "source": "irs",
@@ -1335,15 +1290,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "331472368",
-  "org": "OK Save A Life Animal Rescue",
-  "city": "Tulsa",
-  "state": "OK",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "412967362",
   "org": "Hope Redeemed",
   "city": "Tulsa",
@@ -1400,24 +1346,6 @@
  {
   "ein": "731537112",
   "org": "Pet Adoption League",
-  "city": "Tulsa",
-  "state": "OK",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "731576021",
-  "org": "Small Paws Rescue",
-  "city": "Tulsa",
-  "state": "OK",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "814749950",
-  "org": "Puppy Haven Rescue",
   "city": "Tulsa",
   "state": "OK",
   "source": "irs",
@@ -2446,6 +2374,253 @@
   "city": "Claremore",
   "ein": "812808837",
   "state": "OK",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Dogs As Family Inc",
+  "city": "Oklahoma City",
+  "url": "https://www.dogsasfamily.org/",
+  "adopt_url": "https://www.dogsasfamily.org/animals/browse",
+  "apply_url": "https://www.dogsasfamily.org/forms",
+  "foster_url": "https://www.dogsasfamily.org/info/display?PageID=14435",
+  "volunteer_url": "https://www.dogsasfamily.org/info/volunteers_only",
+  "donate_url": "https://www.dogsasfamily.org/info/donate",
+  "events_url": "https://www.dogsasfamily.org/info/events",
+  "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Oklahoma City; some out-of-state adopters accepted, but every adoption is completed in person in Oklahoma City",
+  "about": "Dogs As Family is an all-volunteer dog rescue in Oklahoma City that takes in neglected, stray, abused and unwanted dogs of any age or health. Every dog lives in a foster home, not a kennel. Before adoption each dog gets medical care, spay or neuter, vaccinations, a fecal test, heartworm, Lyme and Ehrlichia tests and a microchip, plus a temperament evaluation so it can be matched to a family. Dogs are placed only as indoor family pets, never outdoor-only. Adopters apply online, and dogs shown on the site are updated within 12 hours.",
+  "process": [
+   "Browse the available dogs on the group's website",
+   "Complete the online adoption application (dogs with a pending adoption are not listed)",
+   "Wait 2 to 4 days while the volunteers review the application and contact you",
+   "Meet the dog and finish the adoption in person in Oklahoma City"
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "fecal test",
+   "heartworm, Lyme and Ehrlichia tests",
+   "microchip"
+  ],
+  "adopt_area_rule": "Some out-of-state adoptions allowed, but completed in person in Oklahoma City; no shipping or transport",
+  "requirements": [
+   "indoor home only; no outdoor-only pets"
+  ],
+  "transport": "Does not ship or transport dogs",
+  "email_main": "dogsasfamily@hotmail.com",
+  "phone": "(405) 771-4742",
+  "mailing": "P.O. Box 13457, Oklahoma City, OK 73113",
+  "zip": "73113",
+  "events": [],
+  "state": "OK",
+  "ein": "264297812",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "All 4 One Rescue",
+  "city": "Edmond",
+  "url": "https://www.all4onerescue.org/",
+  "adopt_url": "https://www.all4onerescue.org/adopt.html",
+  "apply_url": "https://www.all4onerescue.org/adoption-process.html",
+  "foster_url": "https://www.all4onerescue.org/volunteerfoster.html",
+  "volunteer_url": "https://www.all4onerescue.org/volunteerfoster.html",
+  "donate_url": "https://www.all4onerescue.org/donate.html",
+  "animals": "Dogs, Cats",
+  "focus": "Pomeranians, senior breeds and cats",
+  "foster_based": true,
+  "fees": "$150-$375 per pet",
+  "included": [
+   "vaccinations (if age appropriate)",
+   "heartworm test",
+   "FeLV test",
+   "monthly preventatives",
+   "spay/neuter",
+   "microchip"
+  ],
+  "requirements": [
+   "no adoption into homes with unaltered pets unless elderly or medically unable (verified through vet reference)",
+   "vet reference",
+   "some pets not placed with small children"
+  ],
+  "surrender": "Currently full; asks for a surrender form with details of the animal",
+  "about": "All 4 One Rescue is a nonprofit animal rescue in Edmond, Oklahoma, for Pomeranians, senior dogs and cats. Animals are seen by a veterinarian, vaccinated, heartworm tested, put on monthly preventatives and spayed or neutered before placement. The group does not place on a first come, first served basis and adopts only where it sees a good match. It relies on foster homes, supplying crates and medical care, and lists its adoptable pets on Petfinder and Adopt a Pet.",
+  "process": [
+   "Download and complete the adoption application",
+   "Provide a vet reference so spay/neuter status of current pets can be verified",
+   "The group reviews applicants and matches pets to homes rather than first come, first served",
+   "Pay the adoption fee and take your pet home"
+  ],
+  "email_main": "",
+  "events": [],
+  "state": "OK",
+  "ein": "453233149",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Small Paws Rescue Inc",
+  "city": "Tulsa",
+  "url": "https://smallpawsrescue.org",
+  "adopt_url": "https://smallpawsrescue.org/adopt-a-bichon/",
+  "apply_url": "https://smallpawsrescue.org/pre-adoption-application/",
+  "foster_url": "https://smallpawsrescue.org/volunteer-application",
+  "volunteer_url": "https://smallpawsrescue.org/volunteer-application/",
+  "donate_url": "https://donate.smallpawsrescue.org/",
+  "animals": "Dogs",
+  "focus": "Bichon Frise rescue, nationwide",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "serves": "Nationwide",
+  "placed": "over 18,000 Bichons rescued",
+  "about": "Small Paws Rescue is a national Bichon Frise rescue run from Tulsa, Oklahoma, and describes itself as the largest breed rescue in the country, with more than 18,000 Bichons rescued over about 26 years. It takes in non-aggressive Bichons and provides shelter, food, companionship and medical care until each is placed in a pre-screened home. Adopters choose a specific dog by name from the group's Petfinder and Adopt-a-Pet listings, then submit an online application. Foster homes and volunteers are recruited through an online application, and owners can submit a surrender form.",
+  "process": [
+   "Choose a specific Bichon by name from the group's Petfinder or Adopt-a-Pet listings",
+   "Read the dog's bio and confirm you meet its requirements",
+   "Submit the online adoption application",
+   "The rescue screens the application and matches the dog to an approved home"
+  ],
+  "requirements": [
+   "must apply for a specific dog by name",
+   "pre-screened home"
+  ],
+  "surrender": "Owner surrender form on the website",
+  "events": [],
+  "state": "OK",
+  "ein": "731576021",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Puppy Haven Rescue Inc",
+  "city": "Tulsa",
+  "url": "https://puppyhavenrescue.com",
+  "adopt_url": "https://puppyhavenrescue.com/adopt/",
+  "foster_url": "https://puppyhavenrescue.com/foster/",
+  "volunteer_url": "https://puppyhavenrescue.com/volunteer/",
+  "events_url": "https://puppyhavenrescue.com/events/",
+  "animals": "Dogs",
+  "focus": "puppies and dogs of all breeds, sizes and ages",
+  "foster_based": true,
+  "adopt_area_rule": "Puppies under 12 weeks only within 150 miles of Tulsa; dogs 12 weeks and older may go out of state but adopters must pick up in person; no transport",
+  "about": "Puppy Haven Rescue is a Tulsa, Oklahoma dog rescue, active since April 2017, that welcomes all breeds, sizes and ages. Dogs are cared for, socialized and placed only with approved homes, and applications are reviewed carefully. Approved adopters can sometimes take a dog home within a week. Puppies are adopted rather than introduced at meet-and-greets, while dogs five months and older may get a sleepover trial. The group holds regular adoption events around the Tulsa area and takes foster and volunteer applications online.",
+  "process": [
+   "Browse the available pups on the website",
+   "Submit an adoption application (meet-and-greets are not offered before applying)",
+   "Wait for the rescue to review and approve your home",
+   "Pick up your dog in person and finalize; older pups may first have a sleepover"
+  ],
+  "trial_adoption": "Sleepover considered for pups five months or older",
+  "requirements": [
+   "approved home",
+   "out-of-state adopters pick up in person"
+  ],
+  "transport": "Does not provide transport",
+  "included": [
+   "puppy vaccinations at the group's local vet"
+  ],
+  "events": [],
+  "state": "OK",
+  "ein": "814749950",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Miller's Cause Animal Rescue",
+  "city": "Oklahoma City",
+  "url": "https://www.millerscause.org/",
+  "adopt_url": "https://www.millerscause.org/requirements",
+  "foster_url": "https://www.millerscause.org/how-to-foster-millers-cause",
+  "donate_url": "https://www.millerscause.org/donate-support-millers-cause",
+  "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2018,
+  "serves": "Oklahoma and the Texas Panhandle",
+  "requirements": [
+   "adopters must be 21 or older",
+   "vet history for current and past pets (most recent 3 years) is checked",
+   "personal references may be contacted",
+   "long application"
+  ],
+  "about": "Miller's Cause Animal Rescue is an Oklahoma City dog rescue founded in 2018 by a mother and daughter. It takes in rescued, abused, abandoned, stray and surrendered dogs, and works to promote spay and neuter and owner education. Dogs live in foster homes, with a minimum of about three weeks in foster care so they can settle before a placement is recommended. Adopters complete a long application, and the group calls their veterinarian and references. Current dogs are shown on its Rescue Me page and Facebook page.",
+  "process": [
+   "Read the adoption requirements",
+   "Complete the long adoption application",
+   "The group checks your vet history and references",
+   "Meet the dog and finalize the adoption"
+  ],
+  "foster_terms": "Prefers at least three weeks in foster care",
+  "email_main": "millerscause@gmail.com",
+  "phone": "405.697.1224",
+  "mailing": "P.O. Box 12754, Oklahoma City, OK 73157",
+  "zip": "73157",
+  "events": [],
+  "state": "OK",
+  "ein": "830992933",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Helpless Hounds Dog Rescue",
+  "city": "Tulsa",
+  "url": "https://www.helplesshounds.com/",
+  "adopt_url": "https://www.helplesshounds.com/dogs.html",
+  "apply_url": "https://www.helplesshounds.com/adoption-application.html",
+  "foster_url": "https://www.helplesshounds.com/foster-application.html",
+  "events_url": "https://www.helplesshounds.com/events.html",
+  "donate_url": "https://www.helplesshounds.com/donate.html",
+  "animals": "Dogs",
+  "focus": "hound dogs: Basset Hounds, Beagles, Bloodhounds, Coonhounds, Foxhounds, Plotts",
+  "foster_based": true,
+  "serves": "Tulsa area intake; hounds placed nationwide (44 states and Canada)",
+  "fees": "Dogs over a year old $350; puppies under a year $395 plus a $100 refundable spay/neuter deposit; a transport fee may apply",
+  "fee_table": [
+   {
+    "who": "Dogs over a year old",
+    "fee": "$350"
+   },
+   {
+    "who": "Puppies under a year",
+    "fee": "$395 plus $100 refundable deposit"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "rabies, distemper/parvo and Bordetella vaccines",
+   "heartworm test and treatment if positive",
+   "flea, tick and heartworm prevention",
+   "parasite testing and treatment",
+   "microchip with lifetime registration"
+  ],
+  "requirements": [
+   "adopters at least 18",
+   "own home or landlord approval",
+   "vet reference with all current pets spayed/neutered, vaccinated and on prevention",
+   "two references from non-immediate family"
+  ],
+  "surrender": "Owner surrenders and strays handled through an intake request form",
+  "about": "Helpless Hounds Dog Rescue in Tulsa, Oklahoma, is a 100% foster-based hound dog rescue with no shelter building. It pulls hounds from Tulsa-area shelters, strays, rural areas and owner surrenders, covers all vet care and supplies for fosters, and places dogs with families in 44 states and Canada. Adopters apply online, and the group checks vet records, references and landlords. It never adopts first come, first served and picks the best match for each dog. Meet and greets happen only after pre-approval.",
+  "process": [
+   "Browse the adoptable hounds",
+   "Complete the online adoption application",
+   "The rescue checks vet records, references and landlords",
+   "Meet and greet after pre-approval",
+   "Pay the adoption fee and take your hound home"
+  ],
+  "email_main": "helplesshounds@gmail.com",
+  "events": [],
+  "state": "OK",
+  "ein": "842167544",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
