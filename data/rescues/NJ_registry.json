@@ -2315,25 +2315,51 @@
   "name": "GERMAN SHEPHERD SEARCH AND RESCUE DOG ASSOCIATION - RAMAPO UNIT",
   "city": "Ramsey",
   "ein": "237164474",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "greatnonprofits.org",
+   "cbsnews.com",
+   "squarespace.com"
+  ],
+  "note": "search and rescue working-dog association (not a dog adoption rescue)"
  },
  {
   "name": "PAW BVI FOUNDATION - USA INC",
   "city": "Ramsey",
   "ein": "873471900",
-  "status": "todo"
+  "status": "out_of_state",
+  "q": 1,
+  "saw": [
+   "gofundme.com",
+   "virginislandsnewsonline.com"
+  ],
+  "note": "based in the British Virgin Islands; spay/neuter and animal welfare there"
  },
  {
   "name": "RAMAPO RESCUE DOG FOUNDATION",
   "city": "Ramsey",
   "ein": "461152363",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "greatnonprofits.org",
+   "cbsnews.com",
+   "propublica.org"
+  ],
+  "note": "search and rescue dog foundation (working dogs), not an adoption rescue"
  },
  {
   "name": "SAMMYS SENIOR SANCTUARY A NJ NONPROFIT CORPORATION",
   "city": "Ramsey",
   "ein": "874578651",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "bestfriends.org",
+   "nj1015.com"
+  ]
  },
  {
   "name": "42 FRIENDS ANIMAL FOUNDATION",
@@ -2363,13 +2389,25 @@
   "name": "ANNIE JACK AND LUCYS SPECIAL DOG RESCUE",
   "city": "Sewell",
   "ein": "844196752",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "petrescue.com.au",
+   "justgiving.com"
+  ]
  },
  {
   "name": "PAWS ON DEATH ROW INC",
   "city": "Sewell",
   "ein": "931993461",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "marketspread.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "RESCUE KITTY INC",
