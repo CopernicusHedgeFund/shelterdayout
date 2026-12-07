@@ -936,7 +936,8 @@
   "name": "SNICKERDOODLES RABBIT RESCUE & PET LOSS SUPPORT",
   "city": "Canal Fulton",
   "ein": "873726835",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0
  },
  {
   "name": "NINE LIVES THRIFT AND RESCUE",
@@ -2290,7 +2291,12 @@
   "name": "LIL BEAN KITTEN RESCUE",
   "city": "Delphos",
   "ein": "414345977",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "BLUE RIVER RESCUE",
@@ -2308,19 +2314,34 @@
   "name": "STRAY CAT SANCTUARY",
   "city": "Delta",
   "ein": "993487534",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "wtol.com"
+  ]
  },
  {
   "name": "FERALS TO FRIENDLIES INC",
   "city": "Deshler",
   "ein": "873748281",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "eventbrite.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "HOUNDS HAVEN INC",
   "city": "Dillonvale",
   "ein": "311505991",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "nokillnetwork.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "TUSCARAWAS COUNTY TNR PROJECT INC",
@@ -6223,13 +6244,23 @@
   "name": "DOGGY PAWS RESCUE FOUNDATION",
   "city": "Williamsburg",
   "ein": "331557745",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "IRON PITS RESCUE",
   "city": "Williamsburg",
   "ein": "884234099",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "COMING BACK HOME RESCUE",
@@ -6259,7 +6290,12 @@
   "name": "PAWS HUMANE SOCIETY INC",
   "city": "Wilmington",
   "ein": "844005152",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "WILLOW HILL DONKEY HAVEN",
@@ -6271,7 +6307,12 @@
   "name": "WILMINGTON AREA HUMANE SOCIETY INC",
   "city": "Wilmington",
   "ein": "320029316",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "ONE HEALTH ORGANIZATION",
@@ -6283,13 +6324,25 @@
   "name": "CROSSED PAWS ANIMAL SHELTER",
   "city": "Woodsfield",
   "ein": "341964232",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "MYOFB RESCUE INC",
   "city": "Woodsfield",
   "ein": "273158273",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "BE THE VOYCE",
@@ -6367,7 +6420,12 @@
   "name": "FRANCIS KENNELS RESCUE",
   "city": "Xenia",
   "ein": "465679145",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF GREENE COUNTY",
@@ -6385,7 +6443,12 @@
   "name": "WOOL & WINGS",
   "city": "Xenia",
   "ein": "412549598",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "woolandcompany.com"
+  ]
  },
  {
   "name": "ALL ABOUT THE PAWZ",
