@@ -3018,33 +3018,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Chesapeake Cats & Dogs Incorporated",
-  "state": "MD",
-  "city": "Queenstown",
-  "ein": "205858673",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "org": "Lunas House Inc",
-  "state": "MD",
-  "city": "Abingdon",
-  "ein": "208184278",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "org": "Second Hope Rescue Inc",
-  "state": "MD",
-  "city": "Leonardtown",
-  "ein": "208217642",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "org": "Greyt Expectations Greyhound Rescue",
   "state": "MD",
   "city": "Lusby",
@@ -3056,15 +3029,6 @@
   "reread": true,
   "animals": "Dogs",
   "focus": "Greyhound adoption"
- },
- {
-  "org": "Greyhound Welfare Inc",
-  "state": "MD",
-  "city": "Montgomry Vlg",
-  "ein": "260024183",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
  },
  {
   "org": "Feline Rescue Association Inc",
@@ -3343,14 +3307,6 @@
  },
  {
   "state": "MD",
-  "org": "Frogtown Fosters Inc",
-  "city": "Bel Air",
-  "ein": "883458720",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "MD",
   "org": "Animal Rehab Support",
   "city": "Ellicott City",
   "ein": "413702739",
@@ -3375,14 +3331,6 @@
  },
  {
   "state": "MD",
-  "org": "Kitten Kaboodle Society Inc",
-  "city": "Ellicott City",
-  "ein": "931707304",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "MD",
   "org": "Pets in Need in Southern Maryland Inc",
   "city": "Mechanicsvlle",
   "ein": "813587071",
@@ -3394,14 +3342,6 @@
   "org": "Labor of Love Animal Sanctuary Inc",
   "city": "Abingdon",
   "ein": "814719365",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "MD",
-  "org": "Humphrey House for Homeless Animals Corp",
-  "city": "Abingdon",
-  "ein": "824135683",
   "source": "irs",
   "checked_on": "2026-12-07"
  },
@@ -3506,14 +3446,6 @@
   "org": "Eskie Rescuers United American Eskimo DOG Rescue",
   "city": "Randallstown",
   "ein": "331077303",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "MD",
-  "org": "Pets With Disabilities",
-  "city": "Prnc Frederck",
-  "ein": "331099883",
   "source": "irs",
   "checked_on": "2026-12-07"
  },
@@ -3695,16 +3627,6 @@
  },
  {
   "state": "MD",
-  "org": "Meow Dyer CAT Rescue",
-  "city": "Leonardtown",
-  "ein": "414141956",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "url": "https://sites.google.com/view/meowdyerrescueboard/home",
-  "reread": true
- },
- {
-  "state": "MD",
   "org": "Happy GO Lucky DOG Rescue",
   "city": "Flintstone",
   "ein": "414175789",
@@ -3758,5 +3680,738 @@
   "ein": "422883401",
   "source": "irs",
   "checked_on": "2026-12-07"
+ },
+ {
+  "org": "Pitties & Purrs Rescue, Inc.",
+  "city": "Dundalk",
+  "url": "https://pittiesandpurrs.org",
+  "adopt_url": "https://pittiesandpurrs.org/adoptable-animals/",
+  "apply_url": "https://pittiesandpurrs.org/adoption-application/",
+  "foster_url": "https://pittiesandpurrs.org/foster-application/",
+  "donate_url": "https://pittiesandpurrs.org/donate/",
+  "events_url": "https://pittiesandpurrs.org/events/",
+  "animals": "Dogs, Cats",
+  "focus": "Pit bulls and cats, placed from foster homes",
+  "foster_based": true,
+  "serves": "Within about 1.5 to 2 hours of the Baltimore area",
+  "adopt_area_rule": "Adoptions limited to about a 1.5 to 2 hour drive from Baltimore",
+  "fees": "Puppies under 6 months $400 and up; puppies 6 months to 1 year $350; adults 1 to 7 years $300; seniors or medical 7+ years $250; cats and kittens $125",
+  "fee_table": [
+   {
+    "who": "Puppies under 6 months",
+    "fee": "$400 and up"
+   },
+   {
+    "who": "Puppies 6 months to 1 year",
+    "fee": "$350"
+   },
+   {
+    "who": "Adult dogs 1 to 7 years",
+    "fee": "$300"
+   },
+   {
+    "who": "Seniors or medical, 7+ years",
+    "fee": "$250"
+   },
+   {
+    "who": "Cats and kittens",
+    "fee": "$125"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccinations",
+   "microchip",
+   "preventative medications",
+   "medical needs before adoption"
+  ],
+  "requirements": [
+   "adopter must be at least 21",
+   "background check including criminal, property and vet checks",
+   "home visit",
+   "no puppies under 6 months to homes with children under 3",
+   "current pets spayed or neutered and vaccinated",
+   "refundable $100 training deposit for dogs with proof of training within 6 months"
+  ],
+  "home_visit": true,
+  "app_fee": "",
+  "return_policy": "Dogs are to be returned to the rescue if the adoption does not work out",
+  "meet": "Animals live in foster homes; applicants are contacted after approval and a home visit is arranged.",
+  "about": "Pitties & Purrs Rescue is a Baltimore-area pit bull and cat rescue based in Dundalk, Maryland. Its dogs and cats live in foster homes until they are matched with an adopter, and the group says it saves over 500 pets a year. Adopters apply online for a dog or a cat, pass background and home-visit checks, and live within about two hours of Baltimore. The adoption fee covers spay or neuter, vaccines, a microchip and preventatives. The page notes the group is currently closed for intake.",
+  "process": [
+   "Complete the dog or cat adoption application online",
+   "Pre-adoption application is reviewed with background and vet checks",
+   "A home visit is arranged to check the home and see how the pet fits your family",
+   "Sign the adoption contract and pay the fee; dog adopters leave a refundable $100 training deposit"
+  ],
+  "paused": "Adoptable animals page says closed for intake (seen 2026-12-07)",
+  "placed": "Over 500 pets saved per year, as the site states",
+  "state": "MD",
+  "ein": "463037483",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Hatton Animal Rescue Foundation",
+  "city": "Glenelg",
+  "url": "https://www.hattonanimalrescue.org/",
+  "adopt_url": "https://www.hattonanimalrescue.org/adopt",
+  "foster_url": "https://www.hattonanimalrescue.org/foster",
+  "volunteer_url": "https://www.hattonanimalrescue.org/volunteer",
+  "donate_url": "https://donorbox.org/donate-to-hatton-animal-rescue",
+  "animals": "Dogs, Cats",
+  "focus": "Seniors and special needs animals; forever foster program",
+  "foster_based": true,
+  "phone": "301-748-3701",
+  "zip": "21737",
+  "meet": "A member of the adoption team contacts applicants after the application and arranges a meeting with the animal.",
+  "return_policy": "Adoption fee is not refunded if an animal is returned after 30 days",
+  "about": "Hatton Animal Rescue Foundation in Glenelg, Maryland was started by Gary and Annette Hatton to help special needs animals and seniors that shelters often treat as unadoptable because of medical conditions or age. The group fosters dogs and cats with disabilities, runs a Forever Foster program for older, special needs or palliative care pets, and lists available dogs and cats on its site. People who want a dog or cat from this rescue fill in a dog or cat application first.",
+  "process": [
+   "Complete the dog or cat adoption application",
+   "A member of the adoption team contacts you after you apply",
+   "Meet the animal at a meeting the team arranges",
+   "Finalize the adoption; the fee is not returned if the animal comes back after 30 days"
+  ],
+  "foster_terms": "Forever Foster program places older, special needs or palliative care pets in loving homes for life",
+  "special": "Seniors, special needs, disabled and palliative care animals",
+  "state": "MD",
+  "ein": "463672909",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Laurel Cats, Inc.",
+  "city": "Laurel",
+  "url": "https://laurelcats.org",
+  "adopt_url": "https://laurelcats.org/fostering-and-adoption/",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/LCI/Cat",
+  "foster_url": "https://laurelcats.org/fostering-and-adoption/",
+  "donate_url": "https://laurelcats.org/donate/",
+  "events_url": "https://laurelcats.org/adoption-events/",
+  "animals": "Cats",
+  "focus": "Community cats, kittens, TNR and free spay/neuter",
+  "foster_based": true,
+  "phone": "301-886-0161",
+  "fees": "Kitten adoption fees are on the Adoption Rates page; kittens under 6 months April 15 to October 31 $175, a pair $300",
+  "meet": "Cats live in volunteer foster homes and are shown at adoption events at the Laurel and Columbia PetSmart stores and Whole Health Veterinary Care.",
+  "partner_locations": [
+   {
+    "name": "PetSmart Columbia",
+    "city": "Columbia",
+    "when": "Adoption event Sunday Dec 13, 2-4 PM"
+   }
+  ],
+  "events": [
+   {
+    "date": "2026-12-13",
+    "title": "Adoption event",
+    "place": "PetSmart Columbia, 9041 Snowden Square Dr, Columbia, MD 21046",
+    "url": "https://laurelcats.org/adoption-events/"
+   }
+  ],
+  "services": [
+   "trap-neuter-return",
+   "free spay/neuter for community cats",
+   "cat carrier recycling",
+   "food bank"
+  ],
+  "about": "Laurel Cats is a community cat rescue in Laurel, Maryland. Volunteers foster cats and kittens at home, then place them through social media and adoption events at the Laurel and Columbia PetSmart stores and Whole Health Veterinary Care. Beyond adoptions the group runs a trap-neuter-return program, free spay and neuter help, cat carrier recycling and a food bank. Adopters apply online, and cats over six months are tested for feline leukemia and feline AIDS before placement.",
+  "process": [
+   "Submit the online cat adoption application, ideally before an adoption event",
+   "The adoption team reviews it and contacts you",
+   "Meet the cat at an adoption event or foster home",
+   "Pay the adoption fee and take your cat home with the first-weeks guidance from the team"
+  ],
+  "included": [
+   "feline leukemia/FIV testing for cats over 6 months"
+  ],
+  "state": "MD",
+  "ein": "470989931",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "February Star Sanctuary, Inc.",
+  "city": "Knoxville",
+  "url": "https://www.februarystarsanctuary.com/",
+  "adopt_url": "https://www.februarystarsanctuary.com/indoor-cat-adoption-interest-form",
+  "apply_url": "https://www.februarystarsanctuary.com/indoor-cat-adoption-interest-form",
+  "volunteer_url": "https://www.februarystarsanctuary.com/how-you-can-help",
+  "events_url": "https://www.februarystarsanctuary.com/event-list",
+  "donate_url": "https://www.februarystarsanctuary.com/how-you-can-help",
+  "animals": "Cats, Horses",
+  "focus": "Indoor and barn cats and kittens, plus horses; TNR and feline sanctuary",
+  "nonprofit": "501(c)(3)",
+  "address": "3810 Ausherman Road, Knoxville, MD 21758",
+  "zip": "21758",
+  "requirements": [
+   "adopter must be 18 or older",
+   "photo ID showing current address",
+   "landlord consent if renting",
+   "willing to cover training, medical treatment and care"
+  ],
+  "home_visit": true,
+  "services": [
+   "TNR program",
+   "feline sanctuary",
+   "horse rehab and retraining",
+   "programs for youth, seniors and people with disabilities"
+  ],
+  "surrender": "Takes cat and horse surrenders by application; see How to Surrender a Cat page",
+  "meet": "Cats and horses are at the sanctuary in Frederick County; adopters submit an interest form first.",
+  "about": "February Star Sanctuary is a family-run nonprofit sanctuary in Knoxville, Frederick County, Maryland that rescues, rehabilitates and rehomes cats and horses. For cats it offers indoor cat and kitten adoption, barn cat placement for people with a barn, a feline sanctuary, a trap-neuter-return program and a how-to-surrender process. Cat adopters must be 18 or older, show photo ID with a current address and have landlord consent if they rent, and the sanctuary may do home checks.",
+  "process": [
+   "Fill out the indoor cat and kitten or barn cat adoption interest form",
+   "The sanctuary reviews it and may do a home check",
+   "Meet the cat at the sanctuary",
+   "Complete the adoption with photo ID showing your current address"
+  ],
+  "state": "MD",
+  "ein": "453941793",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Paws for Life, Inc.",
+  "city": "Chesapeake City",
+  "url": "https://pawsforlife.org",
+  "adopt_url": "https://pawsforlife.org/adopt-a-dog/",
+  "donate_url": "https://pawsforlife.org/how-to-help/",
+  "animals": "Dogs",
+  "focus": "Pet-quality dogs rescued from shelters where they were scheduled for euthanasia",
+  "mailing": "PO Box 407, Chesapeake City, MD 21915",
+  "zip": "21915",
+  "phone": "(302) 376-PAWS",
+  "sources": "Dogs pulled from area animal shelters that were scheduled for euthanasia because of lack of space",
+  "about": "Paws for Life is a dog rescue in Chesapeake City, Maryland that takes pet-quality dogs from area shelters where they are scheduled for euthanasia because of lack of space. The group provides medical care and a home environment and keeps each dog as long as it takes to find a family. Its adopt-a-dog page lists current dogs with age, weight and how they get along with other dogs, cats and children. Contact is by phone or the site form.",
+  "process": [
+   "Look through the available dogs on the adopt page",
+   "Contact the rescue by phone or the contact form about the dog you like",
+   "Meet the dog and complete the adoption"
+  ],
+  "state": "MD",
+  "ein": "522042769",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "The Emerald City Ranch Rescue, Inc.",
+  "city": "Pittsville",
+  "url": "https://www.emeraldcityranch.org/",
+  "adopt_url": "https://www.emeraldcityranch.org/adoptions",
+  "animals": "Cats",
+  "focus": "Disabled, special needs and elderly animals; hospice care",
+  "nonprofit": "501(c)(3)",
+  "serves": "Wicomico and Worcester Counties, Maryland",
+  "surrender": "Surrenders are approved only by the Board of Directors; cats must be up to date on immunizations and a surrender fee applies",
+  "facebook_url": "",
+  "about": "The Emerald City Ranch Rescue is a small volunteer group in Pittsville, Maryland serving Wicomico and Worcester Counties. It runs a cage-free sanctuary for disabled, abandoned, special needs and elderly animals, including hospice care, and shows adoptable cats on its adoptions page and a weekly cat feature. It also helps seniors who can no longer keep a pet; every surrender needs board approval and a fee.",
+  "process": [
+   "See the adoptable cats on the adoptions page",
+   "Contact the ranch rescue through its contact form",
+   "Meet the cat and complete the adoption"
+  ],
+  "state": "MD",
+  "ein": "471608802",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Roxie's Fund, Inc.",
+  "city": "Wheaton",
+  "url": "https://roxiesfund.org",
+  "adopt_url": "https://roxiesfund.org/adopt/",
+  "volunteer_url": "https://roxiesfund.org/support/volunteer/",
+  "donate_url": "https://roxiesfund.org/support/donate-now/",
+  "animals": "Dogs",
+  "focus": "Abused and homeless dogs overlooked in shelters; low-cost spay/neuter",
+  "foster_based": true,
+  "mailing": "11160 Veirs Mill Rd, Suite LLH-18 #272, Wheaton, MD 20902",
+  "zip": "20902",
+  "services": [
+   "low cost spay/neuter program"
+  ],
+  "placed": "More than 10,000 dogs helped since 2000, as the site states",
+  "serves": "DC metro area and beyond",
+  "founded": 2000,
+  "foster_terms": "Foster homes provide food and treat dogs as their own",
+  "volunteer_roles": [
+   "foster homes",
+   "adoption follow-ups",
+   "fundraising events"
+  ],
+  "about": "Roxie's Fund is a Wheaton, Maryland dog rescue that has worked since 2000 to help abused and homeless dogs in the DC metro area and beyond, with a count of more than 10,000 dogs helped on its donate page. Dogs overlooked in shelters go to foster homes and are placed through adoption and rehabilitation programs. Adopters download an adoption application from the adopt page, and volunteers keep in touch with adopters afterward. The group also sponsors a low cost spay and neuter program for the public.",
+  "process": [
+   "Look at the featured adoptable dogs on the adopt page",
+   "Download and complete the adoption application",
+   "The rescue reviews it and arranges to meet the dog",
+   "Complete the adoption; volunteers follow up with adopters afterward"
+  ],
+  "state": "MD",
+  "ein": "522275755",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "HART for Animals, Inc.",
+  "city": "McHenry",
+  "url": "https://hartforanimals.org",
+  "adopt_url": "https://hartforanimals.org/adopt",
+  "apply_url": "https://hartforanimals.org/how-to-adopt",
+  "volunteer_url": "https://hartforanimals.org/volunteer",
+  "donate_url": "https://hartforanimals.org/donate-today",
+  "events_url": "https://hartforanimals.org/all-events",
+  "animals": "Dogs, Cats",
+  "focus": "Western Maryland rescue and transport, adoption center, low-cost vet and spay/neuter services",
+  "nonprofit": "501(c)(3)",
+  "phone": "(301) 387-7729",
+  "serves": "Western Maryland and surrounding regions",
+  "fees": "Puppies up to 6 months $250; dogs 6 to 8 months $225; senior dogs 8+ $112.50; cats $85; senior cats 8+ $42.50",
+  "fee_table": [
+   {
+    "who": "Puppies up to 6 months",
+    "fee": "$250"
+   },
+   {
+    "who": "Dogs 6 to 8 months",
+    "fee": "$225"
+   },
+   {
+    "who": "Senior dogs 8+",
+    "fee": "$112.50"
+   },
+   {
+    "who": "Cats",
+    "fee": "$85"
+   },
+   {
+    "who": "Senior cats 8+",
+    "fee": "$42.50"
+   }
+  ],
+  "included": [
+   "first round of vaccinations",
+   "spay/neuter",
+   "microchip",
+   "vet check after the first ten days (at the HART Center only)"
+  ],
+  "placed": "Over 1,300 dogs and cats rescued each year on average, as the site states",
+  "services": [
+   "vet clinic",
+   "accessible spay/neuter",
+   "boarding",
+   "arthroscopic surgery"
+  ],
+  "meet": "Visit the HART adoption wing to meet animals in person; the site says COVID-era visit rules were changed, so call first.",
+  "volunteer_roles": [
+   "dog walking",
+   "socializing animals",
+   "events"
+  ],
+  "about": "HART for Animals is a nonprofit rescue and adoption center in McHenry, Maryland that serves Western Maryland and surrounding regions. Its adoption wing can house 60 dogs, 40 cats and several litters of kittens, and the site says it rescues over 1,300 dogs and cats in an average year. Revenue from its vet clinic, boarding and surgery services supports the animals. Adopters apply, meet the pet in the adoption wing with staff help, and can take the animal home once approved.",
+  "process": [
+   "Browse the dogs and cats on the adopt page and submit an application",
+   "Call or visit the HART adoption wing to meet pets that seem a good fit",
+   "Staff review your application and answer questions",
+   "Pay the adoption fee and take your new pet home"
+  ],
+  "state": "MD",
+  "ein": "820584608",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Humphrey House for Homeless Animals",
+  "city": "Abingdon",
+  "url": "https://www.hh4ha.com/",
+  "adopt_url": "https://hhha.rescueme.org/",
+  "donate_url": "",
+  "animals": "Dogs, Cats",
+  "focus": "Animals pulled from euthanasia lists and high-kill shelters",
+  "phone": "1-667-967-2700",
+  "email_main": "HumphreyHouse4HomelessAnimals@gmail.com",
+  "foster_based": false,
+  "fees": "Adoption donations range from $100 to $300 depending on age, posted with each animal",
+  "return_policy": "Adopters who can no longer care for an animal are asked to call or email so the rescue can find a solution",
+  "surrender": "Takes surrenders only as space allows; first tries to help owners keep the pet",
+  "sources": "Animals pulled from euthanasia lists and high-kill shelters",
+  "about": "Humphrey House for Homeless Animals is a rescue in Abingdon, Maryland that takes in dogs and other animals, many pulled from euthanasia lists and high-kill shelters. Current animals are listed on its Rescue Me page and Facebook photo albums. Adoption donations run from $100 to $300 by age and go toward vet care, food, transport and life enrichment. The group will take back an adopted animal that no longer fits, and handles surrender requests case by case because space is limited.",
+  "process": [
+   "Look at the adoptable animals on the Rescue Me page",
+   "Message the rescue through Rescue Me or email to apply",
+   "Meet the animal and complete the adoption donation",
+   "Call the rescue if you ever cannot keep the pet"
+  ],
+  "state": "MD",
+  "ein": "824135683",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Frogtown Fosters, Inc.",
+  "city": "Bel Air",
+  "url": "https://www.frogtownfosters.com/",
+  "adopt_url": "https://www.frogtownfosters.com/adopt",
+  "apply_url": "https://www.frogtownfosters.com/adopt",
+  "donate_url": "https://www.frogtownfosters.com/donate",
+  "animals": "Cats",
+  "focus": "Neonatal and under-aged kittens raised in foster homes",
+  "foster_based": true,
+  "email_main": "adoptfrogtown@gmail.com",
+  "fees": "Kittens under 6 months $150; older kittens and adults $125; discount for pairs",
+  "fee_table": [
+   {
+    "who": "Kittens under 6 months",
+    "fee": "$150"
+   },
+   {
+    "who": "Older kittens and adults",
+    "fee": "$125"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "FIV and FeLV combo test",
+   "up-to-date vaccinations",
+   "deworming",
+   "flea treatments",
+   "microchip with lifetime registration"
+  ],
+  "requirements": [
+   "household pets seen by a vet and vaccinated",
+   "household pets spayed or neutered unless medical reason",
+   "renters need lease pet policy or landlord letter",
+   "no declawing",
+   "indoor only",
+   "vet reference check"
+  ],
+  "meet": "Adoption Center: To Wag For, N Main Street, Bel Air",
+  "about": "Frogtown Fosters is a nonprofit in Bel Air, Maryland that fosters orphaned and underaged kittens, including newborn neonatal kittens, in volunteer homes and works with local organizations to place them. Adopters apply, and the group gives preference to people adopting kittens in pairs or into a home with another young cat. The adoption fee covers spay or neuter, FIV and FeLV testing, vaccines, deworming, flea treatment and a microchip. Cats must stay indoors and may not be declawed.",
+  "process": [
+   "Review the adoption policies and submit an application",
+   "Vet reference check and a lease or landlord letter if you rent",
+   "Match with a kitten or pair; meet at the adoption center",
+   "Pay the fee and sign a contract that includes no declawing and indoor only"
+  ],
+  "state": "MD",
+  "ein": "883458720",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Lonely Hearts Animal Rescue, Inc.",
+  "city": "Jefferson",
+  "url": "https://lonelyheartsanimalrescue.org",
+  "adopt_url": "https://lonelyheartsanimalrescue.org/available-dogs/",
+  "apply_url": "https://lonelyheartsanimalrescue.org/adopt-me/",
+  "foster_url": "https://lonelyheartsanimalrescue.org/become-a-foster/",
+  "animals": "Dogs",
+  "focus": "Dogs and pups pulled from shelters and pounds that were out of time",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "email_main": "lharinfo@gmail.com",
+  "sources": "Rural shelters and dog pounds, plus rescue partners in West Virginia and Kentucky",
+  "partner_locations": [
+   {
+    "name": "Wagsmore Adopt & Shop",
+    "city": "Frederick",
+    "when": "Meet-the-dog appointments after application approval"
+   }
+  ],
+  "meet": "Approved applicants get an appointment to meet the dog at Wagsmore Adopt and Shop in Frederick.",
+  "surrender": "Does not take dogs or cats from private homes; works only with animal shelters and dog pounds",
+  "about": "Lonely Hearts Animal Rescue is a small dog-only rescue run through a network of foster homes in the Frederick, Maryland area. It pulls dogs and puppies from rural shelters and pounds, including ones scheduled for euthanasia, and works with rescue groups in West Virginia and Kentucky. There is no walk-in shelter: adopters apply for a specific dog, and if approved they book an appointment to meet the dog at Wagsmore Adopt and Shop in Frederick.",
+  "process": [
+   "Apply online for a specific dog listed on the available dogs page",
+   "Volunteers review the application and email you with the decision",
+   "If approved, book an appointment to meet the dog at Wagsmore Adopt and Shop in Frederick",
+   "Pick the dog up on the adoption date given on the dog listing"
+  ],
+  "state": "MD",
+  "ein": "900431191",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Poolesville Cats, Inc.",
+  "city": "Poolesville",
+  "url": "https://poolesvillecats.org",
+  "adopt_url": "https://poolesvillecats.org/adopt/",
+  "apply_url": "https://poolesvillecats.org/adopt/",
+  "donate_url": "https://poolesvillecats.org/donate/",
+  "animals": "Cats",
+  "focus": "Poolesville-area cats and kittens in foster homes; TNR roots",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "phone": "(301) 919-6363",
+  "mailing": "PO Box 72, Poolesville, MD 20837",
+  "zip": "20837",
+  "founded": 2022,
+  "sources": "Cats found or surrendered in the Poolesville area, pulled from Montgomery County Animal Services",
+  "placed": "Medical and homing aid to over 30 cats in 2023 and over 50 in 2024",
+  "meet": "All cats and kittens are fostered in homes; you may be asked to contact the foster directly to set up a visit.",
+  "about": "Poolesville Cats, Inc. is a cat rescue in Poolesville, Maryland that grew out of one volunteer trapping, spaying and neutering local cats at his own cost. Volunteers registered it as a 501(c)(3) in 2022 and it is a registered rescue with Montgomery County Animal Services, pulling Poolesville-area cats from the county facility for rehabilitation and rehoming. It gave medical and homing help to over 30 cats in 2023 and over 50 in 2024. All cats live in foster homes.",
+  "process": [
+   "Fill out the online adoption application",
+   "A representative reviews it and emails you the status",
+   "Pick a cat on the website and arrange a meet and greet with it",
+   "Tell your rep so the cat is marked pending, then sign the adoption agreement"
+  ],
+  "state": "MD",
+  "ein": "920844803",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Kitten Kaboodle Society, Inc.",
+  "city": "Ellicott City",
+  "url": "https://kittenkaboodlesociety.org",
+  "animals": "Cats",
+  "focus": "Stray, homeless, abandoned and feral cats; sanctuary for special needs cats",
+  "nonprofit": "501(c)(3)",
+  "phone": "443-253-7768",
+  "about": "Kitten Kaboodle Society is a nonprofit cat rescue in Ellicott City, Maryland. Its mission is to ease the suffering of stray, homeless, abandoned and feral cats by providing veterinary care and finding them forever homes. The founder's home is also a sanctuary for special needs cats that are not adopted because of medical, behavioral or physical reasons. The site invites people to adopt, foster or donate and has a Meet the Cats page.",
+  "state": "MD",
+  "ein": "931707304",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Chesapeake Cats and Dogs, Inc.",
+  "city": "Queenstown",
+  "url": "https://www.chesapeakecatsanddogs.org/",
+  "adopt_url": "https://www.chesapeakecatsanddogs.org/adoption",
+  "apply_url": "https://www.chesapeakecatsanddogs.org/cat-application",
+  "foster_url": "https://www.chesapeakecatsanddogs.org/foster",
+  "volunteer_url": "https://www.chesapeakecatsanddogs.org/volunteers",
+  "donate_url": "https://www.chesapeakecatsanddogs.org/donate",
+  "animals": "Dogs, Cats",
+  "focus": "No-kill rescue with a cat sanctuary; animals from over-full shelters",
+  "foster_based": true,
+  "email_main": "chesapeakecatsanddogs@gmail.com",
+  "hours": "Sanctuary hours: Sun 1-3pm, Mon 2-5pm, Tue 1-3pm, Wed 12-2pm, Thu 11am-2pm, Fri 1-3pm, Sat 11am-2pm; may close for holidays",
+  "sources": "Many animals come from over-full shelters",
+  "volunteer_roles": [
+   "foster families",
+   "fundraising events",
+   "sanctuary cat caretakers"
+  ],
+  "meet": "Visit the Tree of Life Sanctuary in Queenstown during posted hours after signing the visitor waiver; young kittens and dogs live in foster homes.",
+  "about": "Chesapeake Cats and Dogs runs the Tree of Life Sanctuary in Queenstown, Maryland, a no-kill rescue that keeps animals as long as they need to find the right home. Dogs and most kittens live in foster homes, many animals come from over-full shelters, and current pets are listed on its Facebook page and Petfinder. People can visit the sanctuary during posted weekly hours. Separate cat and dog adoption and foster applications are on its forms page.",
+  "process": [
+   "Look at available dogs and cats on the group's Facebook page or Petfinder",
+   "Fill out the cat or dog adoption application",
+   "The rescue reviews it and contacts you",
+   "Visit the sanctuary or foster home to meet the animal and finish the adoption"
+  ],
+  "state": "MD",
+  "ein": "205858673",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Luna's House, Inc.",
+  "city": "Abingdon",
+  "url": "https://lunashouse.org",
+  "adopt_url": "https://lunashouse.org/adopt/",
+  "apply_url": "https://lunashouse.org/adopt/dogs/",
+  "foster_url": "https://lunashouse.org/fostering/",
+  "volunteer_url": "https://lunashouse.org/volunteering/",
+  "events_url": "https://lunashouse.org/events/",
+  "animals": "Dogs, Cats, Rabbits, Small Mammals, Birds, Reptiles",
+  "focus": "Companion animals of many kinds; adoption center and humane education",
+  "founded": 2006,
+  "phone": "410-671-2954",
+  "email_main": "info@lunashouse.org",
+  "fees": "Dogs $250 single, $400 bonded pair; cats $125 single, $200 bonded pair; small animals vary by type",
+  "fee_table": [
+   {
+    "who": "Dog",
+    "fee": "$250"
+   },
+   {
+    "who": "Bonded pair of dogs",
+    "fee": "$400"
+   },
+   {
+    "who": "Cat",
+    "fee": "$125"
+   },
+   {
+    "who": "Bonded pair of cats",
+    "fee": "$200"
+   }
+  ],
+  "included": [
+   "vaccines",
+   "flea prevention",
+   "spay/neuter",
+   "microchip",
+   "FeLV/FIV test for cats",
+   "dewormer"
+  ],
+  "about": "Luna's House is an Abingdon, Maryland animal rescue incorporated in November 2006 and founded by Nevin and Lisa Randle. It has an adoption center for dogs, cats, rabbits, small mammals, birds and reptiles, plus foster care, volunteering and humane education programs. Dog adoption costs $250 for one or $400 for a bonded pair; cats are $125 or $200 for a pair, covering vaccines, spay or neuter, a microchip and flea prevention. Adopters apply online on each animal page.",
+  "process": [
+   "Browse available animals by type on the adoption center page",
+   "Fill out the online application linked on that animal type page",
+   "The rescue contacts you with next steps",
+   "Pay the adoption fee and take your pet home"
+  ],
+  "state": "MD",
+  "ein": "208184278",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Second Hope Rescue, Inc.",
+  "city": "Leonardtown",
+  "url": "https://secondhoperescue.org",
+  "adopt_url": "https://secondhoperescue.org",
+  "apply_url": "http://www.secondhoperescue.org/applications",
+  "donate_url": "https://secondhoperescue.org/donations/",
+  "animals": "Dogs, Cats",
+  "focus": "All-breed rescue in Southern Maryland",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2007,
+  "phone": "+1 240-925-0628",
+  "mailing": "P.O. Box 137, Leonardtown, MD 20650",
+  "zip": "20650",
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccinations",
+   "heartworm tests",
+   "flea and tick treatments",
+   "microchips"
+  ],
+  "serves": "Adoptions usually limited to areas near Southern Maryland",
+  "about": "Second Hope Rescue is a small all-volunteer, all-breed animal rescue founded in 2007 and based in Leonardtown in Southern Maryland. Every animal lives in a foster situation, and available dogs and cats are listed on Petfinder. Each animal receives spay or neuter, age-appropriate vaccines, a heartworm test, flea and tick treatment and a microchip before adoption. Adopters use separate online dog and cat adoption applications, and adoptions are usually limited to nearby areas.",
+  "process": [
+   "Check the dog and cat listings on Petfinder",
+   "Submit the online dog or cat adoption application",
+   "Volunteers review it and contact you; adoptions are usually limited to nearby areas",
+   "Meet the animal in its foster home and complete the adoption"
+  ],
+  "state": "MD",
+  "ein": "208217642",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Greyhound Welfare, Inc.",
+  "city": "Montgomery Village",
+  "url": "https://greyhoundwelfare.org",
+  "adopt_url": "https://greyhoundwelfare.org/category/adoptable-dogs/",
+  "apply_url": "https://greyhoundwelfare.org/adoption-application/",
+  "volunteer_url": "https://greyhoundwelfare.org/volunteer/",
+  "donate_url": "https://greyhoundwelfare.org/donate/",
+  "events_url": "https://greyhoundwelfare.org/calendar-3/",
+  "animals": "Dogs",
+  "focus": "Retired racing greyhounds",
+  "breeds": [
+   "Greyhound"
+  ],
+  "foster_based": true,
+  "phone": "301-949-0615",
+  "serves": "Washington DC, Northern Virginia and Maryland; out-of-area applications considered case by case",
+  "adopt_area_rule": "Considers applicants outside its service area case by case",
+  "home_visit": true,
+  "requirements": [
+   "no households with cats",
+   "virtual home visit for each adoption or foster placement"
+  ],
+  "about": "Greyhound Welfare is a 100 percent foster-home group in Montgomery Village, Maryland that rehomes retired racing greyhounds in Washington DC, Northern Virginia and Maryland. All of its greyhounds live in real homes until placed. Applicants complete an online adoption application and a virtual home visit, and the group does not adopt to households with cats. It will consider applications from outside its service area case by case.",
+  "process": [
+   "Read about greyhounds and see the adoptable dogs",
+   "Submit the online adoption application",
+   "Complete a virtual home visit with the group",
+   "Finish the adoption; households with cats are not eligible"
+  ],
+  "state": "MD",
+  "ein": "260024183",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Pets With Disabilities",
+  "city": "Prince Frederick",
+  "url": "https://www.petswithdisabilities.org/",
+  "adopt_url": "https://www.petswithdisabilities.org/meet/adoptions",
+  "apply_url": "https://www.petswithdisabilities.org/adoption-application",
+  "donate_url": "https://www.petswithdisabilities.org/donate",
+  "events_url": "https://www.petswithdisabilities.org/events",
+  "animals": "Dogs",
+  "focus": "Dogs with disabilities and special medical needs; sanctuary and rescue",
+  "email_main": "petswithdisabilities@comcast.net",
+  "requirements": [
+   "photos of the interior and exterior of your home and driveway",
+   "proof of fencing (dogs typically need a fenced area)"
+  ],
+  "special": "Every dog needs specialty vet care beyond vaccinations and spay/neuter",
+  "about": "Pets With Disabilities is a sanctuary and rescue in Prince Frederick, Maryland for dogs with disabilities and medical needs. Every dog that comes in needs specialty veterinary care, not just vaccinations and altering. Adoption starts with a written application plus photos of your home, driveway, nearest road and yard, because most of its dogs need a fenced area. Current dogs are on the available-for-adoption page, and it works with approved rescue and shelter partners.",
+  "process": [
+   "Choose a dog on the available for adoption page",
+   "Submit the adoption application",
+   "Email photos of your home inside and out and proof of fencing",
+   "The rescue reviews the match and completes the adoption"
+  ],
+  "state": "MD",
+  "ein": "331099883",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Meow Dyer Cat Rescue, Inc.",
+  "city": "Leonardtown",
+  "url": "https://www.meowdyercatrescue.org/",
+  "adopt_url": "https://www.meowdyercatrescue.org/team",
+  "apply_url": "https://www.meowdyercatrescue.org/adoption-application",
+  "foster_url": "https://www.meowdyercatrescue.org/foster-application",
+  "donate_url": "https://www.meowdyercatrescue.org/donate-1-1",
+  "volunteer_url": "https://new.shelterluv.com/form/volunteer/MDCC/204356-volunteer",
+  "animals": "Cats",
+  "focus": "Seniors, medical, hospice and sanctuary cats, FIV+ cats; works with sister Meow Dyer Cat Cafe in Leonardtown",
+  "foster_based": true,
+  "email_main": "meowdyercatrescue@gmail.com",
+  "mailing": "PO Box 2408, Leonardtown, MD 20650",
+  "zip": "20650",
+  "partner_locations": [
+   {
+    "name": "Meow Dyer Cat Cafe",
+    "city": "Leonardtown",
+    "when": "Cats ready for adoption are socialized at the cafe"
+   }
+  ],
+  "about": "Meow Dyer Cat Rescue is a Leonardtown, Maryland cat rescue that works with its sister organization, Meow Dyer Cat Cafe. The rescue handles intake, medical care, foster support and sanctuary, while the cafe socializes cats and helps with adoptions. Its Roman Strong Fund aims to add rescue space and rooms for senior, medical, hospice and FIV+ cats. Adopters fill in an online application about their home, other pets and the kind of cat they want.",
+  "process": [
+   "Meet the cats on the Meet Our Cats page",
+   "Submit the online adoption application about your household, pets and cat preferences",
+   "The rescue reviews it and contacts you",
+   "Complete the adoption of your cat"
+  ],
+  "state": "MD",
+  "ein": "414141956",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  }
 ]

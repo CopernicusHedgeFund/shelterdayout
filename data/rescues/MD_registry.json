@@ -176,7 +176,9 @@
    "petfinder.com",
    "bestfriends.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true,
+  "from_preread": true
  },
  {
   "name": "LUNAS HOUSE INC",
@@ -188,7 +190,9 @@
    "adoptapet.com",
    "petfinder.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true,
+  "from_preread": true
  },
  {
   "name": "ENCHANTED HAVEN HORSE RESCUE",
@@ -207,7 +211,9 @@
    "petfinder.com",
    "gofundme.com",
    "somd.com"
-  ]
+  ],
+  "from_guess": true,
+  "from_preread": true
  },
  {
   "name": "FRIENDS FOR LIFE CAT RESCUE INC",
@@ -266,7 +272,9 @@
    "idealist.org",
    "benevity.org",
    "wtop.com"
-  ]
+  ],
+  "from_guess": true,
+  "from_preread": true
  },
  {
   "name": "FELINE RESCUE ASSOCIATION INC",
@@ -439,13 +447,14 @@
   "name": "HALOS HAVEN RESCUE INC",
   "city": "St Michaels",
   "ein": "272488811",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "note": "horse rescue farm"
  },
  {
   "name": "SALISBURY MARYLAND KENNEL",
@@ -653,7 +662,9 @@
    "adoptapet.com",
    "guidestar.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true,
+  "from_preread": true
  },
  {
   "name": "KITTENS IN BLOOM INC",
@@ -936,13 +947,14 @@
   "name": "GOLDEN GRAZERS SANCTUARY INC",
   "city": "Manchester",
   "ein": "394150852",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "marylandsbest.maryland.gov",
    "veganparadise.org",
    "farmsanctuary.org (different org)"
-  ]
+  ],
+  "note": "farm animal sanctuary"
  },
  {
   "name": "RUNWAYS & RESCUES",
@@ -960,13 +972,14 @@
   "name": "SOFT PAWS SANCTUARY",
   "city": "Lusby",
   "ein": "394371688",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "bbb.org",
    "chewy.com"
-  ]
+  ],
+  "note": "senior/special needs cat sanctuary with permanent residents; no adoption program on site"
  },
  {
   "name": "TIPLINGS COMPANY",
@@ -1052,13 +1065,14 @@
   "name": "BEARS LEGACY PET FOUNDATION",
   "city": "Boyds",
   "ein": "413442352",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petsmartcharities.org",
    "zeffy.com (different org)",
    "none-own-site"
-  ]
+  ],
+  "note": "end-of-life pet care financial assistance"
  },
  {
   "name": "KELLYNS WAYWARD WAGGERS",
@@ -1083,13 +1097,14 @@
   "name": "TINY BUT MIGHTY INC",
   "city": "Dickerson",
   "ein": "413656173",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "intellispect.co",
    "adoptapet.com",
    "none-own-site"
-  ]
+  ],
+  "note": "chicken sanctuary"
  },
  {
   "name": "BALTIMORE CRITTER SOCIETY INC",
@@ -1143,7 +1158,8 @@
    "own-site-mentioned: https://sites.google.com/view/meowdyerrescueboard/home",
    "visitstmarysmd.com",
    "smnewsnet.com"
-  ]
+  ],
+  "from_preread": true
  },
  {
   "name": "NO HORSE HUNTRY LTD",
@@ -1414,7 +1430,8 @@
   "name": "FEBRUARY STAR SANCTUARY INC",
   "city": "Knoxville",
   "ein": "453941793",
-  "status": "todo"
+  "status": "done",
+  "from_preread": true
  },
  {
   "name": "HOME AT LAST SANCTUARY INC",
@@ -1538,7 +1555,8 @@
   "name": "PITTIES & PURRS RESCUE INC",
   "city": "Dundalk",
   "ein": "463037483",
-  "status": "todo"
+  "status": "done",
+  "from_preread": true
  },
  {
   "name": "IVY WOODS FELINE SANCTUARY INC",
@@ -1557,7 +1575,8 @@
   "name": "HATTON ANIMAL RESCUE FOUNDATION",
   "city": "Glenelg",
   "ein": "463672909",
-  "status": "todo"
+  "status": "done",
+  "from_preread": true
  },
  {
   "name": "SUNSHINES FRIENDS CAT RESCUE AND SANCTUARY",
@@ -1650,7 +1669,8 @@
   "name": "LAUREL CATS INC",
   "city": "Laurel",
   "ein": "470989931",
-  "status": "todo"
+  "status": "done",
+  "from_preread": true
  },
  {
   "name": "OWL MOON RAPTOR CENTER INC",
@@ -1663,7 +1683,8 @@
   "name": "EMERALD CITY RANCH RESCUE INC",
   "city": "Pittsville",
   "ein": "471608802",
-  "status": "todo"
+  "status": "done",
+  "from_preread": true
  },
  {
   "name": "PUPPIES ARE WORTH SAVING INC",
@@ -2013,7 +2034,8 @@
   "name": "PAWS FOR LIFE INC",
   "city": "Chesapeake Cy",
   "ein": "522042769",
-  "status": "todo"
+  "status": "done",
+  "from_preread": true
  },
  {
   "name": "MID-ATLANTIC CHINESE SHAR-PEI RESCUE OPERATION INC",
@@ -2112,7 +2134,8 @@
   "name": "ROXIES FUND INC",
   "city": "Wheaton",
   "ein": "522275755",
-  "status": "todo"
+  "status": "done",
+  "from_preread": true
  },
  {
   "name": "ALLEY CAT RESCUE INC",
@@ -2137,7 +2160,8 @@
   "name": "RUDE RANCH ANIMAL RESCUE INC",
   "city": "Millersville",
   "ein": "522312763",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "site says foster and adoption programs currently inactive; sanctuary and spay/neuter clinic"
  },
  {
   "name": "ANIMAL WELFARE LEAGUE OF FREDERICK COUNTY",
@@ -2264,7 +2288,8 @@
   "name": "SMALL ANGELS RESCUE INC",
   "city": "Monrovia",
   "ein": "562393323",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "small animals only (gerbils, guinea pigs, hamsters, mice, rats)"
  },
  {
   "name": "ALL CREATURES ANIMAL SANCUTARY AND FELLOWSHIP CHURCH",
@@ -2492,7 +2517,8 @@
   "name": "HART FOR ANIMALS INC",
   "city": "Mchenry",
   "ein": "820584608",
-  "status": "todo"
+  "status": "done",
+  "from_preread": true
  },
  {
   "name": "GABYSGATE CANINE EQUINE RESCUE AND SANCTUARY INC",
@@ -2505,7 +2531,8 @@
   "name": "GENTLE FRIENDS INC",
   "city": "Mount Airy",
   "ein": "820720036",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "wildlife rehabilitation and sanctuary"
  },
  {
   "name": "AFGHAN HOUND CLUB OF AMERICA RESCUE",
@@ -2635,7 +2662,9 @@
    "adoptapet.com",
    "rescueme.org",
    "chewy.com"
-  ]
+  ],
+  "from_preread": true,
+  "from_guess": true
  },
  {
   "name": "THIS AND THAT SENIOR ANIMAL SANCTUARY",
@@ -3119,7 +3148,8 @@
   "name": "SAVAGE RIVER FARMS INC",
   "city": "Oakland",
   "ein": "881771857",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "equines, livestock and farm animals"
  },
  {
   "name": "PARASDHAM USA INC",
@@ -3162,7 +3192,9 @@
    "petfinder.com",
    "wmar2news.com",
    "chewy.com"
-  ]
+  ],
+  "from_preread": true,
+  "from_guess": true
  },
  {
   "name": "REEDS RESCUE INC",
@@ -3193,19 +3225,22 @@
   "name": "PEACEFUL PROMISE FARM LLC",
   "city": "Tracys Lndg",
   "ein": "884289826",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm and domestic animal retreat/sanctuary, visit-based"
  },
  {
   "name": "LONELY HEARTS ANIMAL RESCUE INC",
   "city": "Jefferson",
   "ein": "900431191",
-  "status": "todo"
+  "status": "done",
+  "from_preread": true
  },
  {
   "name": "POOLESVILLE CATS INC",
   "city": "Poolesville",
   "ein": "920844803",
-  "status": "todo"
+  "status": "done",
+  "from_preread": true
  },
  {
   "name": "BREAKFASTWITHBOXERS INCORPORATED",
@@ -3277,7 +3312,8 @@
   "name": "INDIA STREET PAWS INCORPORATED",
   "city": "Bethesda",
   "ein": "923173560",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "funds street dog rescue in India; no US adoptions"
  },
  {
   "name": "CHESAPEAKE MARINE AQUARIA SOCIETY MARYLAND INC",
@@ -3334,7 +3370,9 @@
    "adoptapet.com",
    "bestfriends.org",
    "petfinder.com"
-  ]
+  ],
+  "from_preread": true,
+  "from_guess": true
  },
  {
   "name": "LAZY DAYS RESCUE",
