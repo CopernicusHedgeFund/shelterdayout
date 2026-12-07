@@ -798,5 +798,24 @@
   "skipped": 0,
   "todo_left": 58,
   "note": "No pre-read parts left in lane 8 states; address pass found 2 records (Barn Cat Buddies, Razors Edge) that the page reader could not load twice, left reread:true. Search results (3 calls per group) heavy; stopped."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "VA",
+  "step": "3a (no pre-read todo left in VA/NJ/MD/MS/KS/NH); 3a-2 nothing due; 3b search blocked by WebSearch 429",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "VA": 58,
+   "NJ": 460,
+   "MD": 272,
+   "MS": 157,
+   "KS": 138,
+   "NH": 74
+  }
  }
 ]
