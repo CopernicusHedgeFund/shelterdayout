@@ -514,7 +514,7 @@
   "name": "HOUSE OF PIGGLES",
   "city": "Saint Albans",
   "ein": "412952605",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "PROVENIQ FOUNDATION",
@@ -549,7 +549,7 @@
   "name": "BALES AND MOO FOUNDATION INC",
   "city": "Martinsburg",
   "ein": "422602661",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "BONNIES HAVEN FOR FORGOTTEN ANIMALS",
@@ -756,7 +756,7 @@
   "name": "APPALACHIAN MOUNTAIN MANTRAILING AND RESCUE INC",
   "city": "Dunmore",
   "ein": "464133761",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "OPERATION FANCY FREE INC",
@@ -851,7 +851,7 @@
   "name": "PETICAID FOUNDATION",
   "city": "Poca",
   "ein": "473413664",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "CLAWS & WHISKERS RESCUE FOUNDATION",
@@ -881,19 +881,37 @@
   "name": "WELFARE OF ANIMAL GROUP",
   "city": "Grantsville",
   "ein": "475397252",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "bbb.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "CAUSE FOR PAWS INC",
   "city": "Harpers Ferry",
   "ein": "521882810",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "causeiq.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "GREYHOUND RESCUE INC",
   "city": "Gerrardstown",
   "ein": "521946748",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "savearescue.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "NATIONAL HUMANE EDUCATION SOCIETY",
@@ -911,7 +929,13 @@
   "name": "HUMANE SOCIETY OF PARKERSBURG W VA",
   "city": "Parkersburg",
   "ein": "550404377",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "KANAWHA-CHARLESTON HUMANE ASSOCIATION INC",
@@ -929,7 +953,13 @@
   "name": "HUMANE SOCIETY OF HARRISON COUNTY INC OF WEST VIRGINIA",
   "city": "Shinnston",
   "ein": "550451132",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "BERKELEY COUNTY HUMANE SOCIETY",
@@ -941,19 +971,37 @@
   "name": "MERCER COUNTY HUMANE SOCIETY",
   "city": "Princeton",
   "ein": "550548650",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "NEW HOPE ANIMAL RESCUE INC",
   "city": "Scott Depot",
   "ein": "550588968",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "charitynavigator.org",
+   "mapquest.com"
+  ]
  },
  {
   "name": "MCDOWELL CO HUMANE SOCIETY",
   "city": "Welch",
   "ein": "550591805",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "nokillnetwork.org",
+   "charitynavigator.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF MORGAN COUNTY INC",

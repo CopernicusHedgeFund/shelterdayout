@@ -834,5 +834,18 @@
   "skipped": 0,
   "todo_left": 64,
   "note": "stopped after 20 groups (limited run); WV/ID still have todo; public-list states MA/NY/RI have no todo"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WV",
+  "step": "3b search (lane 1, no lane named): 8 groups searched 3x each, all directory-only so name-only; 4 not_rescue by name (pig, farm, mantrailing, vet fund); NY addr_pass attempted: page reader returned 403/502 for all 10 NY sites (retry with 3 also failed), nothing changed; HOLD present so no build",
+  "groups_checked": 12,
+  "records_saved": 8,
+  "with_page": 0,
+  "name_only": 8,
+  "existing": 0,
+  "skipped": 4,
+  "todo_left": 52,
+  "note": "reader failing; Proveniq Foundation left todo; NY still 10 records without addr_pass"
  }
 ]
