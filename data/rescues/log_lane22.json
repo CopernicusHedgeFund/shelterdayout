@@ -104,5 +104,19 @@
   "todo_left": 183,
   "searches": 28,
   "note": "7 Fairfax groups, 3 WebSearch each (Whiskers Paws and Love: own site read via page reader, education nonprofit -> not_rescue). Then WebSearch returned HTTP 429 on every call incl. after 65s and 100s waits; stopped, rest left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "VA, MO, ID",
+  "step": "3a-0 pre-read and guessed-site parts (no WebSearch this run)",
+  "groups_checked": 92,
+  "records_saved": 71,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 21,
+  "todo_left": 422,
+  "searches": 0,
+  "note": "VA: all 50 guessed-site groups written (39 full records, 8 not_rescue, 3 guess_rejected); MO: 32 pre-read/guessed groups written as full records, 8 not_rescue; ID: 2 guesses rejected (CA group, spam page), rows left todo. Left todo: VA 4 pre-read groups whose pages came back empty, MO Cuddle Cat Rescue (site is a spam page) and the remaining no-website groups. AR has no todo left. Search method not started this run."
  }
 ]

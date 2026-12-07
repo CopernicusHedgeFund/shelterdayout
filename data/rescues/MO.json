@@ -1845,15 +1845,6 @@
  },
  {
   "state": "MO",
-  "org": "Five Acres Animal Shelter",
-  "city": "Saint Charles",
-  "ein": "010756138",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MO",
   "org": "Coalition for Animal Rescue and Education",
   "city": "Cadet",
   "ein": "020727541",
@@ -1875,24 +1866,6 @@
   "org": "Webster County Animal Rescue Inc",
   "city": "Marshfield",
   "ein": "141881670",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MO",
-  "org": "Missouri German Shepherd Rescue",
-  "city": "Kansas City",
-  "ein": "262521068",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MO",
-  "org": "Stray Haven Rescue Inc",
-  "city": "Saint Louis",
-  "ein": "271619369",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -1946,15 +1919,6 @@
  },
  {
   "state": "MO",
-  "org": "Kitty Cat Connection",
-  "city": "Smithville",
-  "ein": "208008870",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MO",
   "org": "Northland Animal Welfare Society",
   "city": "Gladstone",
   "ein": "208152508",
@@ -1985,15 +1949,6 @@
   "org": "Missouri Alliance For Animals",
   "city": "Saint Louis",
   "ein": "463093449",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MO",
-  "org": "Needy Paws Rescue",
-  "city": "Saint Louis",
-  "ein": "465424557",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -2328,15 +2283,6 @@
  },
  {
   "state": "MO",
-  "org": "Havaheart Rescue",
-  "city": "Springfield",
-  "ein": "813762824",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MO",
   "org": "Little Lamplight Animal Rescue",
   "city": "Springfield",
   "ein": "882720516",
@@ -2493,24 +2439,6 @@
   "org": "S & A Rescue",
   "city": "Saint Louis",
   "ein": "270715643",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MO",
-  "org": "4 Paws 4 Rescue",
-  "city": "Fenton",
-  "ein": "271719616",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MO",
-  "org": "Chain Of Hope Kc",
-  "city": "Raytown",
-  "ein": "271886993",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -3249,6 +3177,219 @@
   "about": "Lily's Rescue Rehab in Belton, Missouri says it is not a shelter but a nonprofit facility with a care team for the hardest-to-adopt rescue dogs. It serves local shelters, humane societies and other rescues by giving dogs extra space and individual help with training, socialization and confidence building. Dogs on its adoptables page have had behavioral training and holistic veterinary treatments before going to forever homes, and people can also sponsor a dog, volunteer or donate.",
   "state": "MO",
   "ein": "994652552",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Five Acres Animal Shelter",
+  "city": "St. Charles",
+  "foster_based": false,
+  "url": "https://fiveacresanimalshelter.org",
+  "adopt_url": "https://fiveacresanimalshelter.org/adoptable-pets-st-charles-mo/pet-adoption-process/",
+  "foster_url": "https://fiveacresanimalshelter.org/foster",
+  "animals": "Dogs, Cats",
+  "focus": "homeless cats and dogs; Barn Buddies program for outdoor cats",
+  "serves": "St. Charles area, Missouri",
+  "services": [
+   "vet services",
+   "Barn Buddies program for outdoor cats",
+   "adopter resource library"
+  ],
+  "meet": "Dogs are in the Canine House and cats in Kitty Cottage; all adoptions are first-come, first-served.",
+  "about": "Five Acres Animal Shelter in St. Charles, Missouri welcomes more than 1,600 homeless cats and dogs a year with a team of about 25 staff. Adoptable dogs are shown at its Canine House and cats at Kitty Cottage, with listings updated daily and adoptions on a first-come, first-served basis. It runs a Barn Buddies program for cats who want an outdoor life, vet services, foster and volunteer programs, and an adopter resource library for people who have just adopted.",
+  "process": [
+   "Browse the adoptable dogs at the Canine House or cats at Kitty Cottage",
+   "Read the pet adoption process page and complete the adoption, first-come first-served",
+   "Use the adopter resource library after you take your pet home"
+  ],
+  "state": "MO",
+  "ein": "010756138",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Kitty Cat Connection",
+  "city": "Smithville",
+  "foster_based": true,
+  "url": "https://www.kittycatconnection.org/",
+  "adopt_url": "https://www.kittycatconnection.org/adopt.html",
+  "volunteer_url": "https://www.kittycatconnection.org/volunteer.html",
+  "donate_url": "https://www.kittycatconnection.org/donate.html",
+  "animals": "Cats",
+  "focus": "feral and abandoned cats; spay/neuter and adoption",
+  "serves": "Kansas City area",
+  "phone": "816-999-1198",
+  "mailing": "P.O. Box 902085, Kansas City, MO 64190-2085",
+  "zip": "64190",
+  "partner_locations": [
+   {
+    "name": "PetSmart Tiffany Springs Market, 8970 NW Skyview Ave., Kansas City",
+    "city": "Kansas City",
+    "when": "Saturday 1-4pm, Sunday 12:30-3:30pm"
+   }
+  ],
+  "about": "Kitty Cat Connection is a non-profit, all-volunteer cat rescue in the Kansas City area that works to reduce suffering and overpopulation among feral and abandoned cats, foster rescued cats and find them caring homes, and promote spay/neuter and adoption. Adoptions are held every Saturday 1 to 4pm and Sunday 12:30 to 3:30pm at the PetSmart at Tiffany Springs Market. Most of its funding goes to vet bills and to food and litter for foster homes.",
+  "state": "MO",
+  "ein": "208008870",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Missouri German Shepherd Rescue",
+  "city": "Kansas City",
+  "foster_based": true,
+  "url": "https://mogsrescue.rescuegroups.org/",
+  "animals": "Dogs",
+  "breeds": [
+   "German Shepherd"
+  ],
+  "mailing": "PO Box 34676, Kansas City, MO 64116",
+  "zip": "64116",
+  "email_main": "mogsrescue@gmail.com",
+  "surrender": "has an owner surrender application and a rehoming guide",
+  "volunteer_roles": [
+   "volunteer positions",
+   "fostering"
+  ],
+  "about": "Missouri German Shepherd Rescue is a Kansas City-based rescue for German Shepherd dogs. Its site explains whether a German Shepherd is right for you, the adoption process, available dogs and an adoption application, and it also has a foster program with an application, volunteer positions, sponsorship, a health articles section and success stories. Owners who need to give up a dog can use its owner surrender information and rehoming guide.",
+  "state": "MO",
+  "ein": "262521068",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Stray Haven Rescue",
+  "city": "St. Louis",
+  "foster_based": true,
+  "url": "https://strayhavenrescue.org",
+  "adopt_url": "https://strayhavenrescue.org/adopt-a-cat/available-for-adoption/",
+  "apply_url": "https://strayhavenrescue.org/adopt-a-cat/adoption-application/",
+  "events_url": "https://strayhavenrescue.org/adopt-a-cat/adoption-events/",
+  "animals": "Cats",
+  "special": "FIV-positive cats adopted",
+  "serves": "St. Louis area",
+  "mailing": "P.O. Box 190586, St. Louis, MO",
+  "partner_locations": [
+   {
+    "name": "Petco Mackenzie Pointe, 7279 Watson Road",
+    "city": "St. Louis",
+    "when": "daily"
+   },
+   {
+    "name": "PetSmart Lemay Ferry, 4451 Lemay Ferry Rd",
+    "city": "St. Louis",
+    "when": "daily"
+   },
+   {
+    "name": "Mauhaus Cat Cafe, 3101 Sutton Blvd.",
+    "city": "Maplewood",
+    "when": "Wednesday-Sunday 9am-6pm"
+   }
+  ],
+  "about": "Stray Haven Rescue is a small volunteer-run, foster-based, cat-only rescue in the St. Louis area with no physical shelter and no employees. It promotes the health and welfare of domestic, stray, abandoned and feral cats and shows adoptable cats at Petco Mackenzie Pointe, PetSmart Lemay Ferry and the Mauhaus Cat Cafe in Maplewood. Adopters fill out the adoption application and email it to the address in the cat's listing, and the group also places FIV-positive cats.",
+  "process": [
+   "Browse available cats online or visit them at the partner locations",
+   "Fill out the adoption application and email it to the address in the cat's listing",
+   "Meet the cat and complete the adoption"
+  ],
+  "state": "MO",
+  "ein": "271619369",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "4 Paws 4 Rescue",
+  "city": "Fenton",
+  "foster_based": true,
+  "url": "https://www.4paws4rescue.com/",
+  "apply_url": "https://www.4paws4rescue.com/dog-adoption-application",
+  "foster_url": "https://www.4paws4rescue.com/foster-application",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "founded": 2009,
+  "sources": "high-kill shelters, strays, abandoned animals and owner surrenders",
+  "services": [
+   "spay and neuter programs"
+  ],
+  "about": "4 Paws 4 Rescue is an all-foster-home 501(c)(3) rescue in the Fenton, Missouri area that has saved animals since 2009 from high-kill shelters, strays, abandoned animals and owner surrenders. It has no shelter or boarding facility, so every dog and cat lives in a foster home until adopted. Adopters are advised to fill out the dog or cat application online before meeting an animal, and the group also works to reduce overpopulation through spay and neuter programs.",
+  "process": [
+   "See a dog or cat you like and fill out the online dog or cat adoption application",
+   "The group reviews your information",
+   "Meet the animal and complete the adoption"
+  ],
+  "state": "MO",
+  "ein": "271719616",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Chain of Hope KC",
+  "city": "Raytown",
+  "foster_based": true,
+  "url": "https://www.chainofhopekc.org/",
+  "adopt_url": "https://www.chainofhopekc.org/adopt",
+  "mailing": "PO Box 16926, Kansas City, MO 64133",
+  "zip": "64133",
+  "animals": "Dogs, Cats",
+  "focus": "neglected and abused animals; community education on spay/neuter",
+  "about": "Chain of Hope is an animal rescue serving the Kansas City area from Raytown, Missouri, committed to giving forgotten and neglected animals a second chance through rescue, medical care and rehabilitation. It also educates the community on responsible pet ownership, spay and neuter, and recognizing abuse. Adoptable animals are listed on its adopt page, and donations can be mailed to its Kansas City PO Box or dropped off at collection points.",
+  "state": "MO",
+  "ein": "271886993",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Needy Paws Rescue",
+  "city": "St. Louis",
+  "foster_based": true,
+  "url": "https://www.needypaws.org/",
+  "events_url": "https://www.needypaws.org/info/events",
+  "animals": "Dogs",
+  "partner_locations": [
+   {
+    "name": "PetSmart Sunset Hills, 10900 Sunset Hills Plaza",
+    "city": "St. Louis",
+    "when": "adoption event Saturday Dec 12, 2026, 10am-1pm"
+   }
+  ],
+  "about": "Needy Paws Rescue is a St. Louis dog rescue that saves dogs and puppies every day, some of whom are not yet listed on its site because they are awaiting vetting. People who do not see a fitting dog can submit a non-committal online application describing the kind of dog they want. The group holds adoption events, such as a December 2026 event at the Sunset Hills PetSmart.",
+  "process": [
+   "Search available dogs and puppies on the site",
+   "Submit an online application, or a non-committal application describing the dog you want",
+   "Meet the dog at an adoption event or with its foster and complete the adoption"
+  ],
+  "state": "MO",
+  "ein": "465424557",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "HavaHeart Rescue",
+  "city": "Springfield",
+  "foster_based": true,
+  "url": "https://www.havaheartrescue.org/",
+  "adopt_url": "https://www.havaheartrescue.org/adopt-with-us",
+  "foster_url": "https://www.havaheartrescue.org/foster-with-us",
+  "volunteer_url": "https://www.havaheartrescue.org/volunteer-with-us",
+  "events_url": "https://www.havaheartrescue.org/events",
+  "animals": "Dogs",
+  "focus": "unwanted, neglected or abused dogs, especially from the commercial breeding industry",
+  "about": "HavaHeart Rescue in Springfield, Missouri is dedicated to unwanted, neglected and abused dogs, especially those from the commercial breeding industry, and promises to heal their bodies and spirits and find them loving homes. Dogs live with foster families. Adopters are asked to read the adopt page fully before applying because incomplete applications are not considered, and the site also has foster, volunteer and events pages and an FAQ.",
+  "process": [
+   "Read the adoption page completely",
+   "Submit a complete adoption application for a dog from the adoptable library",
+   "Meet the dog and finish the adoption"
+  ],
+  "state": "MO",
+  "ein": "813762824",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
