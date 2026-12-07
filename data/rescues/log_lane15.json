@@ -188,5 +188,18 @@
   "skipped": 0,
   "todo_left": 231,
   "note": "No pre-read or guessed groups pending in WA/MS/DE. 10 WebSearch calls answered (first and some second searches for 6 WA groups: No Paws Left Behind, Rescue Collective, Rainbow Kitty, Olympic Mountain Pet Pals, Whitman County HS, Center Valley); only directories seen, but no group had its full three searches, so none was marked. Then WebSearch returned HTTP 429 on every call, including after 65s and 120s waits; stopped per rule. All WA/MS/DE todo rows left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WA",
+  "step": "3b search method",
+  "groups_checked": 23,
+  "records_saved": 23,
+  "with_page": 3,
+  "name_only": 20,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 0,
+  "note": "WA finished (23 searched, 3 searches each, 69 calls). Full records: Whitman County HS, Pasado's Safe Haven, Wenatchee Valley HS. Olympic Mountain Pet Pals marked not_rescue (therapy-dog group). Reader batches via lane15."
  }
 ]
