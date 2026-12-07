@@ -250,5 +250,19 @@
   "todo_left": 221,
   "note": "lane 13 run 17: 104 WebSearch calls, 3 per searched group (34 groups). 3 groups already ours (Oregon Humane, Animal Aid, Pixie Project) marked existing without search. 14 marked not_rescue by name alone (legal/advocacy, plants, great apes, TNR, therapy, training, rabbits, Bolivia); PGPR marked not_rescue (Portland Guinea Pig Rescue seen in causeiq result), Love Leo Rescue out_of_state (results show Los Angeles/Santa Monica CA). Own sites named in results: gpanorthwest.squarespace.com (Greyhound Pets of America Northwest) and pawteam.squarespace.com (Portland Animal Welfare Team), both saved with url and reread:true because the page reader dispatch was refused. Stopped at about 170 searches in total.",
   "_run": "lane13-s17"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OR",
+  "step": "3a-0 pre-read parts 11-16 + 3b search method (lane 13)",
+  "groups_checked": 82,
+  "records_saved": 62,
+  "with_page": 0,
+  "name_only": 33,
+  "existing": 0,
+  "skipped": 17,
+  "todo_left": 142,
+  "note": "lane 13 run 18. GA has no todo left. OR: 43 pre-read groups (parts 11-16, mostly guessed sites) written from part text: 29 full records, 11 not_rescue, 3 guesses rejected (Lucky Pawz is an Iowa daycare, Whiskers Tails and Scales a Georgia pet transporter, Furever Feline a Hoboken cat sitter) and left todo. Then 36 groups searched by name with 71 WebSearch calls (q=2 each, q=1 for WAG clinic): 33 name-only (directories only in results), Aitutaki Community Cat Program (Cook Islands), Pro-Bone-O (vet help for homeless pets) and Willamette Animal Guild (spay/neuter clinic) marked not_rescue from results; Freedom for Great Apes, Hedgehog Welfare Society and National Finch and Softbill Society marked not_rescue by name only. No new own sites found by search. Page reader dispatch was refused by the permission classifier again (not worked around); Silverton/GA reread:true records remain unread. Pet Disease Alerts, Fidos Emergency Team, JDD Claussen Foundation (Salem) and Medford onward are still todo.",
+  "_run": "lane13-s18"
  }
 ]
