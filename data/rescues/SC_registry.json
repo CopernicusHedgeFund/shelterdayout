@@ -3502,19 +3502,33 @@
   "name": "M A D RESCUE TRANSPORT",
   "city": "Hollywood",
   "ein": "842327701",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petstablished.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "ALL ABOUT ANIMALS RESCUE & TRANSPORT INC",
   "city": "Conway",
   "ein": "842417119",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "GORDON JONES",
   "city": "North Augusta",
   "ein": "842786784",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "wrdw.com"
+  ],
+  "note": "IRS name is an individual's name; three searches found no rescue group of this name"
  },
  {
   "name": "LITTLE FEET HAVEN",
@@ -3538,13 +3552,20 @@
   "name": "MALS PALZ",
   "city": "Ridgeland",
   "ein": "843171891",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "cocosheartdogrescue.org"
+  ]
  },
  {
   "name": "KITTY CLAWS RESCUE GROUP SC",
   "city": "N Myrtle Bch",
   "ein": "843204969",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "RESCUED IN SC",
