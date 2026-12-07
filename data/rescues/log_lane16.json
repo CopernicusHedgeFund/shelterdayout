@@ -207,5 +207,19 @@
   "skipped": 0,
   "todo_left": 198,
   "note": "WebSearch returned HTTP 429 (rate limited) on 4 attempts, including after a 65s wait. No pre-read parts for IN/WV todo groups. Nothing marked; IN 198 and WV 21 left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IN",
+  "step": "3b search",
+  "groups_checked": 10,
+  "searches": 30,
+  "records_saved": 9,
+  "with_page": 0,
+  "name_only": 9,
+  "existing": 1,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "interim, run 2"
  }
 ]
