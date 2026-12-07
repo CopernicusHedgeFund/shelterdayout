@@ -633,7 +633,12 @@
   "name": "S NIPPED",
   "city": "Coquille",
   "ein": "800554538",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "saw": [
+   "alleycat.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "ROSELYNN RANCH PET ACCOMMODATIONS",
@@ -1505,13 +1510,25 @@
   "name": "OREGON BASSET HOUND RESCUE INC",
   "city": "Keizer",
   "ein": "931312285",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "SALEM FRIENDS OF FELINES",
   "city": "Keizer",
   "ein": "680577560",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "SILENT WAVE HORSE RESCUE",
@@ -1523,13 +1540,24 @@
   "name": "FRIENDS OF PETS OF KLAMATH BASIN INC",
   "city": "Klamath Falls",
   "ein": "931310653",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "KLAMATH HUMANE SOCIETY INC",
   "city": "Klamath Falls",
   "ein": "237131015",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "saw": [
+   "bottledrop.com: aka Klamath Animal Shelter"
+  ],
+  "note": "Klamath Animal Shelter (our sweep listing)"
  },
  {
   "name": "MERCIFUL MAIDEN CRITTER HAVEN A NON PROFIT ORGANIZATION",
@@ -1547,19 +1575,36 @@
   "name": "SHASTA DOG RESCUE OREGON",
   "city": "Klamath Falls",
   "ein": "392200732",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "oregonhumane.org"
+  ]
  },
  {
   "name": "SOUTHERN OREGON BULLDOG RESCUE",
   "city": "Klamath Falls",
   "ein": "471685592",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "ANIMAL RESCUE AND ADOPTION CENTER OF EASTERN OREGON",
   "city": "La Grande",
   "ein": "931142642",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "saw": [
+   "adoptapet.com: aka Blue Mountain Humane Association"
+  ],
+  "note": "Blue Mountain Humane Association (our sweep listing)"
  },
  {
   "name": "BELLAS HOUSE OF BLUES",
@@ -1571,7 +1616,11 @@
   "name": "GRAY MATTERS RESCUE AND RECOVERY",
   "city": "La Grande",
   "ein": "332418434",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "none relevant"
+  ]
  },
  {
   "name": "THE SQUEAKEASY SMALL ANIMAL SANCTUARY AND RESCUE",
@@ -1583,25 +1632,48 @@
   "name": "FELINES FIRST RESCUE",
   "city": "Lafayette",
   "ein": "464397804",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "chewy.com",
+   "bottledrop.com"
+  ]
  },
  {
   "name": "BURTONS PRIDE INC",
   "city": "Lake Oswego",
   "ein": "814991172",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "FOR PUGS SAKE RESCUE",
   "city": "Lake Oswego",
   "ein": "393675380",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "patreon.com"
+  ]
  },
  {
   "name": "GREAT NORTHWEST GERMAN SHEPHERD RESCUE OF OREGON",
   "city": "Lake Oswego",
   "ein": "471560470",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "doobert.com"
+  ]
  },
  {
   "name": "HUNTING DOG PROTECTION PROJECT",
@@ -1619,7 +1691,11 @@
   "name": "WILLOW AND PAW ANIMAL RESCUE",
   "city": "Lake Oswego",
   "ein": "423008659",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "none relevant"
+  ]
  },
  {
   "name": "ALL GODS CREATURES PET FOOD PROGRAM",
