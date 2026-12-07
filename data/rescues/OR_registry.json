@@ -9,7 +9,13 @@
   "name": "HAPPY CAT CLUB",
   "city": "Albany",
   "ein": "473200504",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "bottledrop.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "PUPLANDIA DOG RESCUE",
@@ -27,19 +33,36 @@
   "name": "GENEROUS FRIENDS RESCUE & REHAB",
   "city": "Amity",
   "ein": "825517180",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "petfinder.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "GIVING HOPE RESCUE AND REHAB",
   "city": "Amity",
   "ein": "393028014",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "EQUAMORE FOUNDATION",
   "city": "Ashland",
   "ein": "462853049",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "sanctuaryfederation.org",
+   "ijpr.org"
+  ]
  },
  {
   "name": "SPAY AND NEUTER HUMANE ASSOCIATION",
@@ -63,7 +86,13 @@
   "name": "ANIMAL SHELTER AIDE",
   "city": "Bandon",
   "ein": "264271373",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "bbb.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ZEN HEN SANCTUARY",
@@ -393,37 +422,67 @@
   "name": "ON GOLDEN RESCUE",
   "city": "Birkenfeld",
   "ein": "880536178",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "opb.org",
+   "columbiacountyor.gov"
+  ]
  },
  {
   "name": "COW CLUB INCORPORATED",
   "city": "Bonanza",
   "ein": "994406858",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "oregonstate.edu",
+   "propublica.org"
+  ]
  },
  {
   "name": "ARABIAN HORSE RESCUE EDUCATION",
   "city": "Boring",
   "ein": "465637009",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "not_rescue by IRS name (no search needed)"
  },
  {
   "name": "OREGON ANIMAL RESCUE",
   "city": "Boring",
   "ein": "020712956",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "charitynavigator.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "FRIENDS FOR ANIMALS",
   "city": "Brookings",
   "ein": "931091269",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "211info.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "WEST COAST MINIS INC",
   "city": "Brookings",
   "ein": "834471316",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "naicslist.com",
+   "issuu.com"
+  ]
  },
  {
   "name": "EQUINE CRISIS RESPONSE AGENCY INC",
@@ -441,7 +500,13 @@
   "name": "R AND K SANCTUARY FOR DOGS",
   "city": "Canby",
   "ein": "384020130",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bbb.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "WILLAMETTE VALLEY FERRET SHELTER",
@@ -472,13 +537,25 @@
   "name": "PETALS-4-PAWS NURSERY & RESCUE",
   "city": "Central Point",
   "ein": "833075879",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bottledrop.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SAVING HEARTS ANIMAL RESCUE",
   "city": "Central Point",
   "ein": "412453650",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "katu.com",
+   "oregonhumane.org"
+  ]
  },
  {
   "name": "SHANGRI-LA SANCTUARY INC",
@@ -508,7 +585,13 @@
   "name": "FERAL CAT PROJECT",
   "city": "Clatskanie",
   "ein": "833602641",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "MAHINA S OHANA RESCUE",
@@ -526,13 +609,25 @@
   "name": "KARLAS KITTY RESCUE",
   "city": "Coos Bay",
   "ein": "274441555",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "KOHL KITTY CARE",
   "city": "Coos Bay",
   "ein": "010888477",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "S NIPPED",
@@ -563,7 +658,8 @@
   "name": "ETHICAL AXOLOTLS",
   "city": "Corvallis",
   "ein": "414873953",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "not_rescue by IRS name (no search needed)"
  },
  {
   "name": "HEARTLAND HUMANE SOCIETY",
@@ -1626,7 +1722,8 @@
   "name": "CANNON BEACH BUNNY RESCUE",
   "city": "Milwaukie",
   "ein": "832729645",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "not_rescue by IRS name (no search needed)"
  },
  {
   "name": "CRITTER FOLKS RESCUING CRITTERS",
@@ -2538,7 +2635,8 @@
   "name": "RIVERSONG HORSE SANCTUARY EDUCATION AND THERAPY CENTER",
   "city": "Prineville",
   "ein": "393491798",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "not_rescue by IRS name (no search needed)"
  },
  {
   "name": "IRON SIDES ANIMAL RESCUE",
@@ -2880,7 +2978,8 @@
   "name": "TRI-CITY SPRAY & NEUTERING ASSN",
   "city": "Seaside",
   "ein": "510137543",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "not_rescue by IRS name (no search needed)"
  },
  {
   "name": "VEGANVILLE",
@@ -2947,7 +3046,8 @@
   "name": "THE OLD STONE THEATER ACADEMY OF ARTS",
   "city": "Silver Lake",
   "ein": "460968034",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "not_rescue by IRS name (no search needed)"
  },
  {
   "name": "GREEN ACRES FARM SANCTUARY",
@@ -3065,7 +3165,8 @@
   "name": "SPAY-NEUTER YOUR PET",
   "city": "Talent",
   "ein": "911804542",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "not_rescue by IRS name (no search needed)"
  },
  {
   "name": "SAFEHAVEN HUMANE SOCIETY",
