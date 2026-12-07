@@ -1684,7 +1684,8 @@
   "name": "FLOOD CITY ANIMAL PROJECT INC",
   "city": "Johnstown",
   "ein": "424962268",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF CAMBRIA COUNTY INC",
@@ -2315,7 +2316,8 @@
   "name": "ONE BY ONE RESCUE INC",
   "city": "Irwin",
   "ein": "990541816",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PATRICKS FRIENDS",
@@ -2408,7 +2410,9 @@
   "name": "WORLD S GREATEST RESCUE",
   "city": "Levittown",
   "ein": "332132011",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "guessed site: service/therapy animal training"
  },
  {
   "name": "ARCADIA ANIMAL RESCUE",
@@ -2944,7 +2948,8 @@
   "name": "LOVING CARE CAT RESCUE",
   "city": "Lewistown",
   "ein": "812470802",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ONE DOG AT A TIME ODAAT",
@@ -3089,7 +3094,8 @@
   "name": "NIRVANA ANIMAL RESCUE",
   "city": "Shermans Dale",
   "ein": "883466483",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SHORT & CURLIES ANIMAL RESCUE & SANCTUARY",
@@ -4195,12 +4201,12 @@
   "city": "Acme",
   "ein": "251819526",
   "status": "done",
-  "recheck": "2026-12-06",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "bbb.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WINDY RIDGE WILDLIFE REFUGE INC",
@@ -4272,7 +4278,8 @@
   "name": "HOPE FOR HANNAH RESCUE",
   "city": "Bartonsville",
   "ein": "272979942",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "POCONO ANIMAL RESCUE INC",
@@ -4713,7 +4720,8 @@
   "name": "ANIMAL CARE AND WELFARE INC",
   "city": "Georgetown",
   "ein": "237074447",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "DISTINGUISHED DOBERMANS RESCUE INC",
@@ -4783,7 +4791,8 @@
   "name": "TAILS OF HOPE ANIMAL RESCUE",
   "city": "Harrison City",
   "ein": "992176414",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "C ALLEY CATS OF LAKE WALLENPAUPACK",
@@ -5235,7 +5244,8 @@
    "petfinder.com",
    "gofundme.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GUNNERS CRUSADE",
@@ -5822,12 +5832,14 @@
   "name": "HABITAT FOR HOOD CATS LLC",
   "city": "Ardmore",
   "ein": "822304498",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "patch.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "guessed site: community cat feeding/TNR, no adoptions"
  },
  {
   "name": "NEGRIL PUP RESCUE",
@@ -6310,7 +6322,8 @@
    "guidestar.org",
    "adoptapet.com",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SOUTHWEST PA PUGS WITH SPECIAL NEEDS",

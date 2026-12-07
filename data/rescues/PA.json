@@ -1522,14 +1522,6 @@
   "addr_pass": "2026-12-04"
  },
  {
-  "org": "Flood City Animal Project Inc",
-  "city": "Johnstown",
-  "ein": "424962268",
-  "state": "PA",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
   "ein": "203840638",
   "org": "Harnessed to Hope Northern Breed Rescue",
   "city": "Northampton",
@@ -3136,15 +3128,6 @@
  },
  {
   "state": "PA",
-  "org": "One By One Rescue Inc",
-  "city": "Irwin",
-  "ein": "990541816",
-  "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
- },
- {
-  "state": "PA",
   "org": "EnVi Dog Rescue and Animal Sanctuary",
   "city": "Lansdale",
   "ein": "843746003",
@@ -4618,24 +4601,6 @@
  },
  {
   "state": "PA",
-  "org": "Loving Care Cat Rescue",
-  "city": "Lewistown",
-  "ein": "812470802",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "PA",
-  "org": "Nirvana Animal Rescue",
-  "city": "Shermans Dale",
-  "ein": "883466483",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "PA",
   "org": "PAWS of PA (Preservation of Animal Welfare & Safety)",
   "city": "Camp Hill",
   "ein": "232099002",
@@ -5151,33 +5116,6 @@
   "source": "irs",
   "checked_on": "2026-12-05",
   "addr_pass": "2026-12-05"
- },
- {
-  "state": "PA",
-  "city": "Harrison City",
-  "ein": "992176414",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "org": "Tails Of Hope Animal Rescue"
- },
- {
-  "state": "PA",
-  "city": "Bartonsville",
-  "ein": "272979942",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "org": "Hope For Hannah Rescue"
- },
- {
-  "state": "PA",
-  "city": "Georgetown",
-  "ein": "237074447",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "org": "Animal Care And Welfare Inc"
  },
  {
   "ein": "882175325",
@@ -6955,15 +6893,6 @@
  },
  {
   "state": "PA",
-  "org": "Animal Keepers Rescue Inc",
-  "city": "Acme",
-  "ein": "251819526",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "PA",
   "org": "Loosen The Leash Project",
   "city": "Auburn",
   "ein": "333103981",
@@ -7250,15 +7179,6 @@
  },
  {
   "state": "PA",
-  "org": "Eliannie Animal Rescue",
-  "city": "Palmyra",
-  "ein": "371981668",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "PA",
   "org": "Gunners Crusade",
   "city": "Palmyra",
   "ein": "921622187",
@@ -7505,15 +7425,6 @@
   "org": "Pet Adoption & Lifecare Society",
   "city": "Devon",
   "ein": "232989313",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "PA",
-  "org": "Adopt A Boxer Rescue",
-  "city": "Dickson City",
-  "ein": "201921004",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -9134,5 +9045,330 @@
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "PA",
+  "org": "Flood City Animal Project",
+  "city": "Johnstown",
+  "ein": "424962268",
+  "source": "irs",
+  "url": "https://floodcityanimalproject.org",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true,
+  "animals": "Dogs",
+  "foster_based": true,
+  "email_main": "social@floodcityanimalproject.org",
+  "serves": "Johnstown area",
+  "focus": "new dog rescue recruiting foster homes",
+  "about": "Flood City Animal Project is a new nonprofit dog rescue in Johnstown, Pennsylvania. Its site says it is still forming programs and recruiting foster homes. It plans to take in homeless and abandoned dogs, help them get veterinary care and place them in foster and adoptive homes."
+ },
+ {
+  "state": "PA",
+  "org": "One By One Rescue",
+  "city": "Irwin",
+  "ein": "990541816",
+  "source": "irs",
+  "url": "https://www.onebyonerescue.org/",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true,
+  "animals": "Dogs",
+  "foster_based": true,
+  "adopt_url": "https://www.onebyonerescue.org/adoptablepets",
+  "foster_url": "https://petstablished.com/foster_form/59192/generic",
+  "volunteer_url": "https://petstablished.com/petlover/general_form/59193",
+  "donate_url": "https://www.onebyonerescue.org/donations",
+  "email_main": "admin@onebyonerescue.org",
+  "phone": "724-201-9198",
+  "focus": "quality placements, neglected dogs",
+  "about": "One By One Rescue is a volunteer-run dog rescue based in Irwin, Pennsylvania, that places dogs through foster homes; no dogs are kept on site. It says it chooses quality placements over quantity and asks adopters for a commitment of a decade or more for the dog. Volunteers must first complete a free online shelter and rescue training course. Use its adoptable pets page to see current dogs.",
+  "process": [
+   "Read the adoption guidelines and the long-term commitment expected",
+   "Complete the adoption application",
+   "Meet the foster dog once approved"
+  ],
+  "requirements": [
+   "commit to the dog for the rest of its life (10+ years)"
+  ]
+ },
+ {
+  "state": "PA",
+  "org": "Loving Care Cat Rescue",
+  "city": "Lewistown",
+  "ein": "812470802",
+  "source": "irs",
+  "url": "https://lovingcarecatrescue.org",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true,
+  "animals": "Cats",
+  "foster_based": true,
+  "founded": 2016,
+  "adopt_url": "https://lovingcarecatrescue.org/adopt/adoptable-cats/",
+  "apply_url": "https://lovingcarecatrescue.org/adopt/adoption-application/",
+  "foster_url": "https://lovingcarecatrescue.org/get-involved/foster/foster-application/",
+  "volunteer_url": "https://lovingcarecatrescue.org/get-involved/volunteer/volunteer-application/",
+  "events_url": "https://lovingcarecatrescue.org/events/",
+  "email_main": "lovingcarecatrescue@gmail.com",
+  "mailing": "PO Box 153, Lemoyne, PA 17043",
+  "zip": "17043",
+  "nonprofit": "501(c)(3)",
+  "fees": "Adult cats (1-5 years) from $115 for one and $165 for two; seniors over 5 from $75; special-needs cats $25 less",
+  "included": [
+   "age-appropriate vaccines",
+   "dewormer",
+   "flea treatment",
+   "FeLV/FIV testing",
+   "microchip",
+   "spay/neuter"
+  ],
+  "requirements": [
+   "adopter must be 18 or older",
+   "landlord or owner confirmation that pets are allowed",
+   "one non-family personal reference",
+   "no pets as gifts"
+  ],
+  "about": "Loving Care Cat Rescue is a foster-based cat rescue serving central Pennsylvania, working since 2016. Cats live in volunteer foster homes and are shown at adoption events. It aims to give care to every cat that comes in, including those with medical problems, and does not euthanize unless a serious illness requires it. Adoption fees cover vaccines, testing, a microchip and spay/neuter.",
+  "process": [
+   "Read the adoption guidelines",
+   "Submit the online adoption application yourself",
+   "Rescue checks your housing and reference",
+   "Meet the cat with its foster",
+   "Pay the adoption fee and take the cat home"
+  ],
+  "meet": "Cats are met through their foster homes and at adoption events."
+ },
+ {
+  "state": "PA",
+  "org": "Nirvana Animal Rescue",
+  "city": "Shermans Dale",
+  "ein": "883466483",
+  "source": "irs",
+  "url": "https://www.nirvanaanimalrescue.org/",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true,
+  "animals": "Dogs",
+  "foster_based": true,
+  "adopt_url": "https://www.nirvanaanimalrescue.org/adopt-1",
+  "apply_url": "https://www.nirvanaanimalrescue.org/adoption-application",
+  "foster_url": "https://www.nirvanaanimalrescue.org/foster-application",
+  "volunteer_url": "https://www.nirvanaanimalrescue.org/volunteer",
+  "events_url": "https://www.nirvanaanimalrescue.org/events",
+  "email_main": "info@nirvanaanimalrescue.org",
+  "nonprofit": "501(c)(3)",
+  "fees": "Puppies under 6 months $450; adults under 7 years $350; seniors 8+ $200",
+  "focus": "seniors and dogs with medical or behavior needs",
+  "serves": "Pennsylvania; out-of-state adopters who can travel with the whole family (not southern states it lists)",
+  "requirements": [
+   "adopters 21 or older",
+   "indoor pets only",
+   "vet visit within three weeks",
+   "all family members and resident dogs meet the dog",
+   "background check on adults",
+   "landlord approval if renting"
+  ],
+  "home_visit": true,
+  "about": "Nirvana Animal Rescue is a foster-based dog rescue headquartered in Perry County, Pennsylvania, with foster homes across central PA. It focuses on dogs that are often left behind: seniors and dogs with medical or behavioral needs. Dogs are behavior-assessed and often trained before placement. It prefers fewer, lasting adoptions and accepts out-of-state adopters from outside a list of states it names.",
+  "process": [
+   "Submit the online application",
+   "Volunteers check references, landlord and vet and run background checks",
+   "Phone interview",
+   "Virtual home visit",
+   "Whole family and resident dogs meet the dog"
+  ],
+  "meet": "Approved applicants meet the dog, all family members included, with the rescue."
+ },
+ {
+  "state": "PA",
+  "org": "Animal Keepers Rescue",
+  "city": "Acme",
+  "ein": "251819526",
+  "source": "irs",
+  "url": "https://animalkeepersrescue.com",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true,
+  "animals": "Cats",
+  "foster_based": true,
+  "adopt_url": "https://animalkeepersrescue.com/adopt",
+  "volunteer_url": "https://animalkeepersrescue.com/volunteer",
+  "donate_url": "https://animalkeepersrescue.com/donate",
+  "phone": "(724) 423-5571",
+  "serves": "Greensburg area, southwestern Pennsylvania",
+  "partner_locations": [
+   {
+    "name": "Petco Greensburg",
+    "city": "Greensburg"
+   }
+  ],
+  "about": "Animal Keepers Rescue is a no-kill cat and kitten rescue that began as a shelter in the mountains of Acme, Pennsylvania about 35 years ago. It now takes in cats through foster homes and holds adoptions out of adoption condos at Petco in Greensburg. Its site lists adult cats and a separate kitten corner. Animals cannot be reserved and go first come, first served.",
+  "process": [
+   "Look at the adoptable cats and Kitten Corner pages",
+   "Visit the adoption condos at Petco Greensburg",
+   "Adoption is first come, first served; animals cannot be reserved"
+  ]
+ },
+ {
+  "state": "PA",
+  "org": "Hope For Hannah Rescue",
+  "city": "Bartonsville",
+  "ein": "272979942",
+  "source": "irs",
+  "url": "https://www.hopeforhannahrescue.org/",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true,
+  "animals": "Dogs",
+  "apply_url": "https://www.hopeforhannahrescue.org/application",
+  "events_url": "https://www.hopeforhannahrescue.org/event",
+  "donate_url": "https://www.hopeforhannahrescue.org/",
+  "email_main": "hopeforhannahrescue@gmail.com",
+  "phone": "(717) 466-5968",
+  "mailing": "PO Box 663, Bartonsville, PA 18321",
+  "zip": "18321",
+  "nonprofit": "501(c)(3)",
+  "founded": 2016,
+  "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/us/pa/eaststroudsburg/?shelterRescue=de0d2ddd-2a8f-4efb-8181-730bfb1db003",
+  "about": "Hope For Hannah Rescue is a nonprofit dog rescue in Bartonsville, Pennsylvania, formed in 2016. It rescues and rehomes dogs and runs adoption events through the year. Because of high inquiry volume it only replies to people who submit its online application, which also serves for fostering and volunteering. Its dogs are listed on Petfinder, Facebook and Adopt-a-Pet.",
+  "process": [
+   "Submit the online adoption application",
+   "Rescue replies to applicants about the dog",
+   "Meet dogs at adoption events or by arrangement"
+  ]
+ },
+ {
+  "state": "PA",
+  "org": "Animal Care and Welfare Inc.",
+  "city": "Georgetown",
+  "ein": "237074447",
+  "source": "irs",
+  "url": "https://animalcareandwelfare.org",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true,
+  "animals": "Dogs, Cats",
+  "adopt_url": "https://animalcareandwelfare.org/adoptable-pets",
+  "donate_url": "https://animalcareandwelfare.org/donate",
+  "email_main": "animalcareandwelfare@yahoo.com",
+  "mailing": "PO Box 8257, Pittsburgh, PA 15218",
+  "zip": "15218",
+  "founded": 1998,
+  "fees": "Cats $100 and dogs $550",
+  "included": [
+   "vaccinations",
+   "spay/neuter",
+   "microchip",
+   "flea treatment",
+   "deworming",
+   "grooming",
+   "FeLV/FIV test (cats)",
+   "heartworm test (dogs)"
+  ],
+  "services": [
+   "low-cost spay/neuter assistance"
+  ],
+  "sources": "pets selected from partner shelters after temperament testing",
+  "about": "Animal Care and Welfare Inc. in Pittsburgh has placed homeless pets since 1998. Staff and volunteers spend hours at shelters testing dogs and cats for temperament and select submissive, people-oriented animals that get along with other pets and children. It also helps pay for low-cost spay and neuter. Fees include vaccinations, spay or neuter, microchip and grooming.",
+  "process": [
+   "See the adoptable pets page",
+   "Email to make an appointment",
+   "Meet the pet and pay the adoption fee"
+  ],
+  "meet": "By appointment."
+ },
+ {
+  "state": "PA",
+  "org": "Tails of Hope Animal Rescue",
+  "city": "Harrison City",
+  "ein": "992176414",
+  "source": "irs",
+  "url": "https://www.tailsofhopeanimalrescue.com/",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true,
+  "animals": "Dogs",
+  "foster_based": true,
+  "adopt_url": "https://www.tailsofhopeanimalrescue.com/our-animals",
+  "foster_url": "https://www.tailsofhopeanimalrescue.com/volunteer-foster",
+  "volunteer_url": "https://www.tailsofhopeanimalrescue.com/volunteer-foster",
+  "events_url": "https://www.tailsofhopeanimalrescue.com/event-list",
+  "donate_url": "https://www.tailsofhopeanimalrescue.com/donate",
+  "email_main": "tailsofhopeanimalrescue@gmail.com",
+  "nonprofit": "501(c)(3)",
+  "fees": "Adoption fee $375, with some exceptions",
+  "home_visit": true,
+  "focus": "puppy mill and cruelty cases, mother dogs and puppies",
+  "about": "Tails of Hope Animal Rescue is a volunteer-run 501(c)(3) dog rescue in Harrison City, Pennsylvania with no paid staff. It takes in dogs from puppy mill and cruelty or neglect cases and mother dogs with puppies, and places them through foster homes. Volunteers foster, transport, help at events and write grants. Adoption requires an application and a home visit.",
+  "process": [
+   "Apply for a dog from the Our Animals page",
+   "Rescue checks vaccination records of your pets",
+   "Home visit",
+   "Meet the dog once approved",
+   "Pay the $375 fee"
+  ]
+ },
+ {
+  "state": "PA",
+  "org": "Eliannie Animal Rescue",
+  "city": "Palmyra",
+  "ein": "371981668",
+  "source": "irs",
+  "url": "https://www.eliannieanimalrescue.com/",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true,
+  "animals": "Cats",
+  "foster_based": true,
+  "adopt_url": "https://www.eliannieanimalrescue.com/adoptable-animals",
+  "foster_url": "https://www.eliannieanimalrescue.com/fostering-info",
+  "volunteer_url": "https://www.eliannieanimalrescue.com/support",
+  "donate_url": "https://checkout.shelterluv.com/donate/EAR",
+  "surrender": "$30 fee for surrenders; takes cats only when a foster is available",
+  "about": "Eliannie Animal Rescue is a foster-based cat and kitten rescue with no physical location. It can take in strays, surrenders and kittens only when a foster home is free, from newborns to seniors. Fosters get food, litter, medication, monthly preventatives and vaccines. Adopters apply online and get a follow-up email within 48 hours.",
+  "process": [
+   "Submit the adoption application",
+   "Reply to the follow-up email within about 48 hours",
+   "Meet and greet with the cat"
+  ],
+  "foster_terms": "Rescue supplies food, litter, medication, preventatives and vaccines"
+ },
+ {
+  "state": "PA",
+  "org": "Adopt A Boxer Rescue",
+  "city": "Dickson City",
+  "ein": "201921004",
+  "source": "irs",
+  "url": "https://adoptaboxerrescue.com",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true,
+  "animals": "Dogs",
+  "foster_based": true,
+  "founded": 2004,
+  "adopt_url": "https://adoptaboxerrescue.com/available-dogs/",
+  "apply_url": "https://adoptaboxerrescue.com/adopt-foster/",
+  "volunteer_url": "https://adoptaboxerrescue.com/volunteer",
+  "donate_url": "https://adoptaboxerrescue.com/donate",
+  "nonprofit": "501(c)(3)",
+  "home_visit": true,
+  "breeds": [
+   "Boxer"
+  ],
+  "focus": "Boxers",
+  "serves": "CT, DE, MD, MA, NJ, NY, PA, northern VA, DC, parts of NH and RI",
+  "requirements": [
+   "home visit",
+   "vet and three personal references",
+   "landlord contact for renters"
+  ],
+  "about": "Adopt A Boxer Rescue is an all-volunteer Boxer rescue founded in 2004. It rescues, rehabilitates and rehomes unwanted and abandoned Boxers in foster homes across the Mid-Atlantic and Northeast. Applicants should live in its listed states, and applications depend on volunteers being available nearby. A home visit is central to the review.",
+  "process": [
+   "Complete the combined adopt or foster application",
+   "Provide vet and three personal reference contacts",
+   "Home visit by a volunteer",
+   "Meet the Boxer and finalize adoption"
+  ]
  }
 ]
