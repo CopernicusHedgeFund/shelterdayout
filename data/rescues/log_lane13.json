@@ -82,5 +82,19 @@
   "todo_left": 206,
   "note": "lane 13 run 6: 187 WebSearch calls (3 per group, 1 for Heart 2 Heart which showed its own Google Sites page); q/saw recorded on every row; 62 name-only (directories/fundraisers only); Heart 2 Heart Humane Society saved with url + reread:true because the page-reader dispatch was denied by the permission classifier (not retried or worked around); HERD USA not marked not_rescue since results did not confirm it; stopped near search budget; rest left todo (GA from Gainesville/Georgetown onward after Grantville); MS not started",
   "_run": "lane13-s6"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "GA",
+  "step": "3b search method",
+  "groups_checked": 21,
+  "records_saved": 19,
+  "with_page": 0,
+  "name_only": 19,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": 185,
+  "note": "lane 13 run 7: 60 WebSearch calls (3 per group for 20 groups; Tortoise Defenders marked not_rescue by name without search). Begin Again Farms not_rescue after 3 searches (farm sanctuary listings). 19 name-only (directories/fundraisers only); q/saw on every searched row. A Google Sites page (sites.google.com/view/nopawleftbehind) appeared for No Pawz Left Behind but could not be confirmed as the Hahira group; page-reader dispatch was denied by the permission classifier (not retried or worked around), so row left name-only. Pasture Wildest Dreams left name-only (results suggested pasture/horses but did not confirm). Stopped early at the context limit, not the search limit; rest left todo (GA from Voices 4 The Voiceless, Hinesville onward); MS not started.",
+  "_run": "lane13-s7"
  }
 ]
