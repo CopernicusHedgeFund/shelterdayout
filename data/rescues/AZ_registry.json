@@ -1985,7 +1985,7 @@
   "name": "ROWELL RANCH",
   "city": "Chandler",
   "ein": "872578800",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
@@ -1997,7 +1997,7 @@
   "name": "SAVE A STRAY FOUNDATION",
   "city": "Chandler",
   "ein": "275010928",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "SAVING ONE LIFE",
@@ -2009,7 +2009,8 @@
    "adoptapet.com",
    "petfinder.com",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SURABHI GOSHALA",
@@ -2021,7 +2022,8 @@
   "name": "TUBBY TABBY RESCUE",
   "city": "Chandler",
   "ein": "333310340",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "UNDERDOG RESCUE OF AZ",
@@ -2087,7 +2089,8 @@
   "name": "LOVE CONNECTION DOG RESCUE",
   "city": "Gilbert",
   "ein": "843608852",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MOSELEYS MUTT OASIS",
@@ -2122,7 +2125,7 @@
   "name": "PETRICHOR RANCH ANIMAL SANCTUARY",
   "city": "Gilbert",
   "ein": "921777724",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
@@ -2200,7 +2203,8 @@
   "name": "ARIZONA GOLDEN RESCUE",
   "city": "Glendale",
   "ein": "264433734",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ARIZONA WEIMARANER RESCUE",
@@ -2331,7 +2335,8 @@
   "name": "SAVING ORPHAN SOULS RESCUE",
   "city": "Glendale",
   "ein": "810797233",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SUN VALLEY ANIMAL SHELTER INC",
@@ -2402,7 +2407,8 @@
   "name": "DESERT PAWS RESCUE",
   "city": "Queen Creek",
   "ein": "061721946",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "DIAMOND JOES ANIMAL SANCTUARY",
@@ -2703,7 +2709,7 @@
   "name": "HUGS & KISSES ANIMAL FUND",
   "city": "Peoria",
   "ein": "954549031",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",

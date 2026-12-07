@@ -5787,22 +5787,38 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "AZ",
-  "org": "Save A Stray Foundation",
-  "city": "Chandler",
-  "ein": "275010928",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "AZ",
+  "ein": "333310340",
   "org": "Tubby Tabby Rescue",
   "city": "Chandler",
-  "ein": "333310340",
+  "zip": "85225",
+  "url": "https://www.tubbytabbyrescue.org/",
+  "adopt_url": "https://www.tubbytabbyrescue.org/adoptable-pets",
+  "apply_url": "https://www.tubbytabbyrescue.org/adoptable-pets",
+  "foster_url": "https://www.tubbytabbyrescue.org/foster",
+  "volunteer_url": "https://www.tubbytabbyrescue.org/about-3",
+  "donate_url": "https://www.zeffy.com/donation-form/donate-to-make-a-difference-for-cats-in-need",
+  "animals": "Cats",
+  "email_main": "adoptions@tubbytabbyrescue.org",
+  "included": [
+   "vaccinated",
+   "microchipped",
+   "dewormed",
+   "fixed",
+   "tested for FeLV/FIV"
+  ],
+  "foster_terms": "Rescue provides food, veterinary care, litter, toys and carriers; foster needs a space separate from other pets",
+  "special": "FeLV-positive cats",
+  "focus": "Cats, including those with FeLV and medical needs",
+  "about": "Tubby Tabby Rescue is a cat rescue in Chandler, Arizona started in memory of a one-eyed FeLV-positive kitten named Trout. All its cats are fully vetted: vaccinated, microchipped, dewormed, fixed and tested for FeLV and FIV. It runs an adoption center where volunteer cat cuddlers help socialize the cats, and it recruits fosters, to whom it supplies food, veterinary care, litter, toys and carriers. Adopters submit an adoption application for a listed cat.",
+  "process": [
+   "View the adoptable cats",
+   "Submit the adoption application",
+   "Meet the cat at the adoption center"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -5814,13 +5830,44 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "AZ",
+  "ein": "264433734",
   "org": "Arizona Golden Rescue",
   "city": "Glendale",
-  "ein": "264433734",
+  "zip": "85308",
+  "mailing": "5350 West Bell Road Suite C122-158, Glendale, AZ 85308",
+  "url": "https://www.arizonagoldenrescue.org/",
+  "adopt_url": "https://www.arizonagoldenrescue.org/info/adoption",
+  "apply_url": "https://www.arizonagoldenrescue.org/forms/form?formid=6301",
+  "foster_url": "https://www.arizonagoldenrescue.org/info/display?PageID=21823",
+  "donate_url": "https://www.arizonagoldenrescue.org/info/donate",
+  "events_url": "https://www.arizonagoldenrescue.org/info/events",
+  "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "email_main": "info@arizonagoldenrescue.org",
+  "phone": "623-566-9247",
+  "breeds": [
+   "Golden Retriever",
+   "Golden Retriever mix"
+  ],
+  "focus": "Displaced Golden Retrievers and mostly-Golden mixes",
+  "trial_adoption": "Foster-With-Intent-To-Adopt (FWITA); the dog returns to available status if not compatible",
+  "requirements": [
+   "Application and renewal form",
+   "Adopters outside the Phoenix area with resident dogs must bring them to Phoenix to meet the dog"
+  ],
+  "about": "Arizona Golden Rescue is an all-volunteer 501(c)(3) that rescues displaced Golden Retrievers and mostly-Golden mixes that may have been abused, abandoned or neglected. Not every dog appears on its website because some are placed very quickly. Adopters outside the Phoenix area who have resident dogs must bring them to Phoenix for a meet-and-greet before being offered a dog. The rescue uses a foster-with-intent-to-adopt stage, and the dog returns to available status if the match is not compatible.",
+  "process": [
+   "Complete the application",
+   "Review and approval by the rescue",
+   "Meet-and-greet, with resident dogs where applicable",
+   "Foster-with-intent-to-adopt period",
+   "Finalize the adoption"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -6018,13 +6065,23 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "AZ",
+  "ein": "843608852",
   "org": "Love Connection Dog Rescue",
   "city": "Gilbert",
-  "ein": "843608852",
+  "url": "https://loveconnectiondogrescue.com",
+  "adopt_url": "https://loveconnectiondogrescue.com/available-dogs-2",
+  "foster_url": "https://loveconnectiondogrescue.com/fostering",
+  "events_url": "https://loveconnectiondogrescue.com/events",
+  "donate_url": "https://loveconnectiondogrescue.com/donate",
+  "animals": "Dogs",
+  "foster_based": true,
+  "foster_terms": "Rescue supplies all basic necessities; fosters provide home and love and get first choice to adopt their foster dog",
+  "focus": "Dog adoption in the Chandler and Gilbert area",
+  "about": "Love Connection Dog Rescue is a foster-based dog rescue serving the Chandler and Gilbert area of Arizona. Its site lists available dogs and dogs currently needing a foster home. It supplies all the basic necessities for foster dogs, and fosters get first choice if they want to adopt the dog they have cared for. The group also posts events and takes donations online.",
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -6108,13 +6165,39 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "AZ",
+  "ein": "061721946",
   "org": "Desert Paws Rescue",
   "city": "Queen Creek",
-  "ein": "061721946",
+  "zip": "85212",
+  "url": "https://desertpawsrescue.org",
+  "adopt_url": "https://desertpawsrescue.org/adopt",
+  "apply_url": "https://desertpawsrescue.org/adoption-policies",
+  "foster_url": "https://desertpawsrescue.org/foster",
+  "volunteer_url": "https://desertpawsrescue.org/volunteer",
+  "donate_url": "https://desertpawsrescue.org/donate",
+  "animals": "Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "email_main": "info@desertpawsrescue.org",
+  "phone": "480-380-5214",
+  "focus": "Cats and kittens in volunteer foster homes",
+  "meet": "Weekly Saturday adoption event at the PetSmart on Power and Ray; meet-and-greets do not happen in foster homes.",
+  "requirements": [
+   "Cat adoption consultation form",
+   "Interview with a rescue representative",
+   "No waiting lists for cats not yet altered"
+  ],
+  "about": "Desert Paws Rescue is a volunteer-driven 501(c)(3) in Queen Creek, Arizona that places cats and kittens from foster homes; it has no animal care facility. Adopters complete a cat adoption consultation form and an interview, and completing them does not guarantee a particular cat. The main chance to meet cats is its weekly Saturday adoption event at the PetSmart at Power and Ray, where all adoptable cats are brought together, and meet-and-greets are not held in foster homes.",
+  "process": [
+   "Complete the cat adoption consultation form",
+   "Interview with a Desert Paws representative",
+   "Meet cats at the Saturday PetSmart adoption event",
+   "Adoption approval and completion"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -6468,13 +6551,18 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "AZ",
-  "org": "Saving Orphan Souls Rescue",
-  "city": "Glendale",
   "ein": "810797233",
+  "org": "Saving Orphan Souls Rescue (PAWS-PHX)",
+  "city": "Glendale",
+  "url": "https://savingorphansouls.org",
+  "adopt_url": "https://savingorphansouls.org/new-page-2",
+  "animals": "Dogs",
+  "focus": "Dog rescue with pet-care education pages",
+  "about": "Saving Orphan Souls Rescue, also known as PAWS-PHX, is a Glendale, Arizona dog rescue. Its website has a Should I Adopt guide, adoption photos, an FAQ and rescue partner listings, plus pet-care pages on topics such as fireworks safety, bite inhibition, heat stroke and dog body language.",
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -6774,13 +6862,37 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "AZ",
+  "ein": "271173539",
   "org": "Saving One Life",
   "city": "Chandler",
-  "ein": "271173539",
+  "url": "https://www.savingonelife.org/",
+  "adopt_url": "https://www.savingonelife.org/adopt/available/",
+  "apply_url": "https://www.savingonelife.org/adopt/apply/",
+  "foster_url": "https://www.savingonelife.org/volunteer/apply-to-foster/",
+  "volunteer_url": "https://www.savingonelife.org/volunteer/apply-to-volunteer/",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "email_main": "info@savingonelife.org",
+  "included": [
+   "vaccines",
+   "microchip",
+   "deworming",
+   "spay/neuter",
+   "FeLV/FIV test for cats as age requires"
+  ],
+  "meet": "An adoption coordinator arranges for approved applicants to meet the animal, either at a foster home or at an adoption center in Mesa, AZ.",
+  "focus": "Foster-based, never-kill, volunteer-run dog and cat rescue",
+  "about": "Saving One Life is a foster-based, volunteer-run, never-kill rescue for dogs and cats in the Chandler and Mesa area of Arizona. Each animal lives in a foster home while it is vetted: at minimum vaccines, microchip, deworming and spay or neuter, plus FeLV and FIV tests for cats. Applicants hear back within 48 hours for a cat and five days for a dog. Fees vary by species, breed and age, and animals can be met at fosters' homes or an adoption center in Mesa.",
+  "process": [
+   "Complete the online adoption application",
+   "Wait for a reply: 48 hours for cats, five days for dogs",
+   "Be scheduled to meet the animal with an adoption coordinator",
+   "Complete the adoption; in most cases the animal goes home that day"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -6964,15 +7076,6 @@
   "org": "AZK9 Rescue",
   "city": "Peoria",
   "ein": "462309322",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "AZ",
-  "org": "Hugs & Kisses Animal Fund",
-  "city": "Peoria",
-  "ein": "954549031",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -7562,15 +7665,6 @@
  },
  {
   "state": "AZ",
-  "org": "Rowell Ranch",
-  "city": "Chandler",
-  "ein": "872578800",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "AZ",
   "org": "Bates Barn",
   "city": "Glendale",
   "ein": "934442239",
@@ -7592,15 +7686,6 @@
   "org": "Peacemakers Charity Foundation Inc",
   "city": "Glendale",
   "ein": "412876002",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "AZ",
-  "org": "Petrichor Ranch Animal Sanctuary",
-  "city": "Gilbert",
-  "ein": "921777724",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
