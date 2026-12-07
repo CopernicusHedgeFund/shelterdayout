@@ -274,5 +274,20 @@
   "todo_left": 61,
   "note": "lane 12 run: every searched group got its own WebSearch calls (q=3 unless an own site turned up at q=1). 1 full own-site record (Little Paws of Mt. Vernon, read via page reader, 7 pages). Piccoli Amici saved with url and reread:true (Google Sites, reader blocked source). 3 apparent own-site hits rejected as other orgs (luckydoganimalrescue.org DC, pawsforlifek9.org CA, patriotpaws.org TX). 7 not_rescue (3 by name: horse, 2 friends-of-pound; 4 after search: farm sanctuaries, trust, husbandry assoc.). UT and WY untouched. Stopped near the ~165-search budget.",
   "_run": "lane12-s17"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IL",
+  "step": "3b search method",
+  "groups_checked": 14,
+  "records_saved": 14,
+  "with_page": 0,
+  "name_only": 14,
+  "existing": 0,
+  "skipped": 0,
+  "searches": 42,
+  "todo_left": 47,
+  "note": "lane 12 run (partial, stopped on context budget not on search tool): 14 IL groups each with 3 WebSearch calls (q=3); none had an own website; purrfectcatrescue.com rejected as a different Crystal Lake org. UT and WY untouched.",
+  "_run": "lane12-s18"
  }
 ]
