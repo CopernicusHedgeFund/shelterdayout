@@ -5078,8 +5078,14 @@
   "name": "HAPPY SNOUT RANCH LLC",
   "city": "Rockford",
   "ein": "825007030",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "localharvest.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "HEART & SOUL EQUINE FOUNDATION INC",
@@ -5110,7 +5116,13 @@
   "name": "CLAWS AND PAWS RESALE CORPORATION",
   "city": "Centralia",
   "ein": "825264573",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "gudsy.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "FUNDACION BENJAMIN MEHNERT AMERICA",
@@ -5122,25 +5134,45 @@
   "name": "KAMINS FARM SANCTUARY",
   "city": "Grayslake",
   "ein": "825422744",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "fox32chicago.com",
+   "charitynavigator.org",
+   "mapquest.com"
+  ],
+  "note": "farm animal sanctuary (searched 3x), not a dog/cat adoption rescue"
  },
  {
   "name": "ECHO DOGS WHITE SHEPHERD RESCUE INC",
   "city": "Hoffman Est",
   "ein": "830370726",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "QUINCY HUMANE SOCIETY ENDOWMENT CHARITABLE TRUST",
   "city": "Quincy",
   "ein": "830693743",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "guidestar.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "FRIENDS OF CHRISTIAN COUNTY ANIMAL CONTROL",
   "city": "Taylorville",
   "ein": "830904632",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "friends-of group for a county animal control (public pound), by name"
  },
  {
   "name": "MUTTS OF THE MIDWAY NFP",
@@ -5154,7 +5186,13 @@
   "name": "ANGUILLA FREEDOM FLYER DOG RESCUE",
   "city": "Saint Charles",
   "ein": "830980380",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "501c3lookup.org",
+   "intellispect.co"
+  ]
  },
  {
   "name": "MEDIK9USA NFP INC",
@@ -5172,7 +5210,13 @@
   "name": "HOPE RESCUE AND REHABILITATION INC",
   "city": "Fairfield",
   "ein": "832228433",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "FOREVER HOME DOG RESCUE",
@@ -5220,14 +5264,26 @@
   "name": "LITTLE GIANTS DOG RESCUE",
   "city": "Downers Grove",
   "ein": "833576645",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "naiaonline.org",
+   "gofundme.com"
+  ]
  },
  {
   "name": "TRAVELING TAILS DOG RESCUE",
   "city": "Palos Heights",
   "ein": "833577094",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "HEALING HEARTS HOOVES & PAWS RESCUE",
