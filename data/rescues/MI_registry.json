@@ -669,7 +669,9 @@
   "name": "DETROIT DOG RESCUE",
   "city": "St Clr Shores",
   "ein": "275299891",
-  "status": "todo"
+  "status": "existing",
+  "q": 0,
+  "note": "Detroit Dog Rescue"
  },
  {
   "name": "LOS GATOS FOSTER ANIMALS",
@@ -843,7 +845,13 @@
   "name": "PALS OF PAWS IN SAGINAW COUNTY",
   "city": "Saginaw",
   "ein": "332671438",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "saginawcountymi.gov"
+  ]
  },
  {
   "name": "HIGH FLYING FILLIES INC",
@@ -1679,7 +1687,13 @@
   "name": "HUMANE SOCIETY OF SAGINAW COUNTY INCORPORATED",
   "city": "Saginaw",
   "ein": "386090160",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "MACOMB COUNTY HUMANE SOCIETY",
@@ -2394,7 +2408,13 @@
   "name": "ENCHANTED WINGS OF MERCY INC",
   "city": "Saginaw",
   "ein": "461979744",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "gudsy.org",
+   "wingsofrescue.org"
+  ]
  },
  {
   "name": "WEST MICHIGAN FERRET CONNECTION INC",
@@ -2695,7 +2715,13 @@
   "name": "PROJECT UNDERDOG",
   "city": "Saginaw",
   "ein": "473908872",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "DETROIT ANIMAL RESCUE PROJECT",
@@ -2917,7 +2943,13 @@
   "name": "UNDERCOVER ANGELS ANIMAL RESCUE OF SAGINAW",
   "city": "Saginaw",
   "ein": "812272129",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "REDEMPTION ROAD RESCUE OF MICHIGAN",
@@ -3644,7 +3676,13 @@
   "name": "ALLISSAS RESCUES",
   "city": "Saginaw",
   "ein": "861691394",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "causeiq.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "MYSTERY S HAVEN INC",
@@ -3938,7 +3976,9 @@
   "name": "RUSTYS ROOSTER RESCUE COMPANY",
   "city": "Saginaw",
   "ein": "880830770",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "Rusty's Rooster Rescue Company: rooster/poultry rescue, not a dog or cat rescue"
  },
  {
   "name": "KELLYS WESTSHORE ANIMAL FRIENDS INC",
@@ -4607,7 +4647,13 @@
   "name": "CAT ART RESCUE",
   "city": "Saginaw",
   "ein": "994287923",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "aol.com",
+   "smore.com"
+  ]
  },
  {
   "name": "WILD HUNT RESCUE",
