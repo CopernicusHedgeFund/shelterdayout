@@ -809,19 +809,37 @@
   "name": "GOOD SHEPHERD HUMANE SOCIETY",
   "city": "Eureka Spgs",
   "ein": "710458910",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "FUZZY HEARTS RESCUE",
   "city": "Fairfield Bay",
   "ein": "452576929",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "own-site: fuzzyheartsrescue.yolasite.com",
+   "bestfriends.org",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "STRAY CENTRAL",
   "city": "Farmington",
   "ein": "710806036",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "ARKANSAS WEIMARANER RESCUE",
@@ -910,7 +928,13 @@
   "name": "DENOON ANIMAL RESCUE & REHABILITATION CENTER",
   "city": "Foreman",
   "ein": "851809082",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "findpet.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "FORREST CITY AREA HUMANE SOCIETY",
@@ -968,8 +992,13 @@
   "name": "OLIVE BRANCH ACRES INC",
   "city": "Fort Smith",
   "ein": "863683518",
-  "status": "todo",
-  "note": "lane22: 3 searches; candidate olivebranchacres.com unverified (needs page reader), not saved"
+  "status": "done",
+  "note": "lane22: 3 searches; candidate olivebranchacres.com unverified (needs page reader), not saved",
+  "q": 2,
+  "saw": [
+   "landwatch.com",
+   "homes.com"
+  ]
  },
  {
   "name": "PAWS OF LOVE ANIMAL RESCUE AR",
@@ -1037,7 +1066,12 @@
   "name": "AMERICAN CANINES FOR THE ENVIRONMENT",
   "city": "Gentry",
   "ein": "275548684",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "klrc.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "NOVAS REASON PIT RESCUE",
@@ -1086,7 +1120,13 @@
   "name": "FAULKNER COUNTY ANIMAL COALITION INC",
   "city": "Greenbrier",
   "ein": "993158220",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF FAULKNER COUNTY",
@@ -1134,13 +1174,25 @@
   "name": "PUPS ARE WORTH SAVING PAWS FRIENDS OF THE HAMBURG POUND",
   "city": "Hamburg",
   "ein": "995006520",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "friends of the Hamburg pound; search showed only gofundme and Best Friends pages",
+  "q": 1,
+  "saw": [
+   "gofundme.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "C A R E CALHOUN ANIMAL RESCUE EFFORT",
   "city": "Hampton",
   "ein": "200938081",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "causeiq.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "HIGHWAY 7 SPAY AND NEUTER",
@@ -1197,14 +1249,21 @@
   "name": "MEALS ON WHEELS FOR HELENA WEST HELENA DOGS",
   "city": "Helena",
   "ein": "461052604",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "pet food program (Meals on Wheels for dogs), no adoptions seen by name"
  },
  {
   "name": "HOPE FOR PAWS INC",
   "city": "Hope",
   "ein": "464088599",
-  "status": "todo",
-  "guess_rejected": true
+  "status": "done",
+  "guess_rejected": true,
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "swark.today"
+  ]
  },
  {
   "name": "ARKANSAS THOROUGHBRED RETIREMENT AND REHABILITATION FOUNDATION INC",
@@ -1250,7 +1309,12 @@
   "name": "NERAS FIX MY FRIENDS FOUNDATION INC",
   "city": "Hot Springs",
   "ein": "991928908",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "guidestar.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "PAWS AND CLAWS RESCUE HUMANE SOCIETY FOR PREVENTION OF CRUELTY",
@@ -1263,13 +1327,25 @@
   "name": "JUST ME & SOME DOGS INC",
   "city": "Huntington",
   "ein": "383921685",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "MADISON COUNTY PET SHELTER",
   "city": "Huntsville",
   "ein": "710644363",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "RESCUED TO RIDING HORSES",
@@ -1317,7 +1393,13 @@
   "name": "ROSE ANGEL FOUNDATION",
   "city": "Jasper",
   "ein": "874723185",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "ARC ANGELS FOR ANIMALS",
@@ -1377,7 +1459,13 @@
   "name": "SWEET PAWS S&S RESCUE",
   "city": "Judsonia",
   "ein": "332396711",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "nokillnetwork.org",
+   "alphapaw.com"
+  ]
  },
  {
   "name": "WILD AT HEART ARKANSAS INC",
@@ -1402,19 +1490,36 @@
   "name": "FIELDS OF DREAMS FOUNDATION",
   "city": "Leslie",
   "ein": "415057689",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "LINCOLN POUND PALS",
   "city": "Lincoln",
   "ein": "812150327",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "greatnonprofits.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "CRYSTAL CREEK ANIMAL RESCUE LEAGUE",
   "city": "Little Flock",
   "ein": "814370836",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "ABBEY ROAD CANINE RESCUE INC",
@@ -1738,13 +1843,20 @@
   "name": "FRIENDS OF THE MARIANNA DOG POUND",
   "city": "Marianna",
   "ein": "993115164",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "friends of a public pound, by name"
  },
  {
   "name": "OPERATION KINDNESS SEARCY COUNTY HUMANE SOCIETY",
   "city": "Marshall",
   "ein": "113718591",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "MAUMELLE FRIENDS OF THE ANIMALS",
@@ -1763,31 +1875,61 @@
   "name": "MY ZOUY RESCUE",
   "city": "Maynard",
   "ein": "872981676",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "werescue.pet"
+  ]
  },
  {
   "name": "MCCRORY HEART OF WOODRUFF COUNTY ANIMAL RESCUE",
   "city": "Mccrory",
   "ein": "874529472",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "cityofmccrory.com"
+  ]
  },
  {
   "name": "PAWS & CLAWS HUMANE SOCIETY",
   "city": "Mcgehee",
   "ein": "710758618",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "bestfriends.org",
+   "guidestar.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "IZARD COUNTY ANIMAL RESCUE EFFORT",
   "city": "Melbourne",
   "ein": "550841708",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "alleycat.org"
+  ]
  },
  {
   "name": "FOR THE SAKE OF ANIMALS INC",
   "city": "Mena",
   "ein": "742671362",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF THE OUACHITAS",
@@ -2235,7 +2377,8 @@
   "name": "STEPHENSSPAYANDNEUTER",
   "city": "Stephens",
   "ein": "423481251",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "spay/neuter group, by name"
  },
  {
   "name": "PURRING PAWS RESCUE & ADOPTION",
@@ -2290,7 +2433,8 @@
   "name": "FELINE FIX THEM",
   "city": "Tumbling Shls",
   "ein": "934150874",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "spay/neuter group, by name"
  },
  {
   "name": "ALMOST HOME SHELTER AND RESCUE INC",
