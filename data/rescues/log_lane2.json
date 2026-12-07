@@ -1063,5 +1063,19 @@
   "skipped": 0,
   "todo_left": 126,
   "note": "page reader crashed on 3 address-pass sites (invalid IPv6 link) - happyeverafterrescuetails.org, brittanyrescueintexas.org, ninjapawsrescue.org not re-read; 3 others address-pass done; 3 searches per group, directories only"
+ },
+ {
+  "run": "fg",
+  "date": "2026-12-07",
+  "state": "TX/NH/IA",
+  "step": "3a-0 pre-read parts and guessed-site records (lane 2), seventh run of the day",
+  "groups_checked": 109,
+  "records_saved": 86,
+  "with_page": null,
+  "name_only": null,
+  "existing": 0,
+  "skipped": 23,
+  "todo_left": 173,
+  "note": "TX 10 pre-read + 81 guessed groups, NH 17 pre-read/guessed, IA 1 guessed; 22 marked not_rescue/rejected from site text. Search method not started: 8 TX groups got 1 search each only (nothing found), left todo. TX todo 116, NH todo 57, IA 0."
  }
 ]
