@@ -41,5 +41,19 @@
   "skipped": 5,
   "todo_left": 268,
   "note": "No group had its own website in the results (directories, Petfinder, Adopt a Pet, Chewy, donation pages only), so all are name-only with q=3 and saw lists. 4 marked not_rescue from name alone (wildlife preserve, riding center, exotic animals, Rotary foundation); Binky Bunny Tales marked not_rescue after 2 searches (rabbits). Humane Society for Tacoma & Pierce County has its own site (thehumanesociety.org) and is still todo for a full read. Four groups (Their Voice, Paws & Claws Animal Rescue, Carries Feline Rescue, Home Again Doggies) had one search each and stay todo. Stopped to keep quality; LA and NH not started."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WA",
+  "step": "search method 3b (third run today)",
+  "groups_checked": 66,
+  "searches_run": 180,
+  "records_saved": 57,
+  "with_page": 0,
+  "name_only": 56,
+  "existing": 1,
+  "skipped": 8,
+  "todo_left": 202,
+  "note": "Every group had its own WebSearch calls (q=3 on each name-only row, saw lists saved); 3 groups (elk, miniature equines, pigs) marked not_rescue from the name alone, 5 more not_rescue after search (rabbits, vet-aid charity, grant foundation, reptiles, vet clinic). Tacoma-Pierce County Humane Society marked existing (already in data/sweep/WA.json). MEOW Cat Rescue (meowcatrescue.org) has its own site: saved with url and reread=true because the page-reader dispatch was refused in this run (not retried, no WebFetch). Squarespace template addresses that showed up for Sacred Pawz and Partners For Pets could not be tied to those groups, so both stay name-only. Stopped at about 180 searches; Tacoma/Gig Harbor/Kirkland through Woodinville done, next up is Traizen Haven (Woodinville), then Yelm. LA and NH not started."
  }
 ]
