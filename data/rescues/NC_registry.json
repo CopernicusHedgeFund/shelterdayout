@@ -3273,7 +3273,8 @@
   "name": "STRAY DOG RANCH INC",
   "city": "Bolivia",
   "ein": "463532760",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FRIENDS OF THE ANIMAL SHELTER INC",
@@ -3441,7 +3442,8 @@
   "name": "HAYWOOD HUMANE SOCIETY INC",
   "city": "Clyde",
   "ein": "201458808",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site: sanctuary / no adoption program / fence program"
  },
  {
   "name": "LEND US YOUR EAR INCORPORATED",
@@ -3473,7 +3475,8 @@
   "name": "CHAMPIONS OF RESCUE",
   "city": "Elizabeth Cty",
   "ein": "331547750",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PUG RESCUE OF NORTH CAROLINA INC",
@@ -3609,12 +3612,13 @@
   "name": "TOUCH OF GREY ANIMAL SANCTUARY",
   "city": "High Point",
   "ein": "932825739",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
    "adoptapet.com"
-  ]
+  ],
+  "note": "guessed site: sanctuary / no adoption program / fence program"
  },
  {
   "name": "WAGS OF WELLNESS",
@@ -3645,7 +3649,8 @@
   "name": "FRANNYS FRIENDS",
   "city": "Lumberton",
   "ein": "270784637",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FUR-EVER HOME ANIMAL RESCUE OF NORTH CAROLINA INC",
@@ -3658,7 +3663,8 @@
   "name": "ROBESON COUNTY HUMANE SOCIETY INC",
   "city": "Lumberton",
   "ein": "561724733",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "NO-KILL CAT COLLECTIVE",
@@ -3714,7 +3720,8 @@
   "name": "ANIMAL RESOURCE FRIENDS",
   "city": "Mebane",
   "ein": "900954989",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site: sanctuary / no adoption program / fence program"
  },
  {
   "name": "MAGNOLIA MEADOWS RESCUE AND SANCTUA RY INC",
@@ -3770,7 +3777,8 @@
   "name": "GODBEY CREEK CANINE RESCUE INC",
   "city": "Mocksville",
   "ein": "461930818",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF DAVIE COUNTY",
