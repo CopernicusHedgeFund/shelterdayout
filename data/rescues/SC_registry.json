@@ -3805,7 +3805,8 @@
    "adoptapet.com",
    "guidestar.org",
    "rescueme.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SAVING ANIMALS SOUTHERN STYLE",
@@ -4099,13 +4100,15 @@
   "name": "SOULS OF SERVICE RESCUE",
   "city": "Aynor",
   "ein": "874118797",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "charitynavigator.org",
    "bbb.org",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "horse rescue / decal fundraiser, not open yet"
  },
  {
   "name": "DUSTY TAILS ANIMAL RESCUE",
@@ -4117,7 +4120,8 @@
    "adoptapet.com",
    "petfinder.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "IMPYREAN ANIMAL RESCUE AND SANCTUARY INC",
@@ -4225,7 +4229,8 @@
    "adoptapet.com",
    "petfinder.com",
    "zeffy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "RESCUE PAWS INTERNATIONAL INC",
@@ -4339,7 +4344,8 @@
    "adoptapet.com",
    "petfinder.com",
    "causeiq.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SAFE NOW CAT RESCUE CORPORATION",
@@ -4375,7 +4381,8 @@
    "adoptapet.com",
    "midlandsgives.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "EUDORA FARMS HOOVES FOR EDUCATION FOUNDATION",
@@ -4459,7 +4466,8 @@
    "guidestar.org",
    "chewy.com",
    "gudsy.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MICHELLES RESCUE TAILS",
@@ -4501,13 +4509,16 @@
   "name": "GOLDEN YEARS SANCTUARY",
   "city": "Cottageville",
   "ein": "921809546",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "walterborolive.com",
    "chewy.com",
    "adoptapet.com"
-  ]
+  ],
+  "guess_rejected": false,
+  "from_guess": true,
+  "note": "senior/hospice cat sanctuary, no adoption program seen"
  },
  {
   "name": "PAWS 4 ADOPTION",
@@ -4531,7 +4542,9 @@
    "petfinder.com",
    "adoptapet.com",
    "jotform.com"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "guessed page is a generic template built from IRS data (no animals, no adoption info); not used"
  },
  {
   "name": "PERCYS ANGELIC CAT RESCUE",
@@ -4573,7 +4586,8 @@
   "name": "BECAUSE OF ROSCOE",
   "city": "Columbia",
   "ein": "922539708",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LOWCOUNTRY FARM & RESCUE",
@@ -4591,7 +4605,8 @@
    "adoptapet.com",
    "zeffy.com",
    "greatnonprofits.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SUNSHINE RESCUE OF SOUTH CAROLINA",
@@ -4759,7 +4774,8 @@
    "petfinder.com",
    "charitynavigator.org",
    "mountpleasantmagazine.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "TURBEVILLE IMPACT",
@@ -4933,7 +4949,8 @@
    "bestfriends.org",
    "charitynavigator.org",
    "thedanielislandnews.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "OUTLAW ANIMAL RESCUE INCORPORATED",
@@ -4951,13 +4968,15 @@
   "name": "PURREVER FRIENDS RESCUE INC",
   "city": "Mauldin",
   "ein": "991673289",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "idealist.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "TNVR group that says it is primarily a resource"
  },
  {
   "name": "ROYAL TUXEDO CAT RESCUE LIMITED",
@@ -5011,7 +5030,9 @@
   "name": "DEANS DOGS",
   "city": "Columbia",
   "ein": "992790018",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "grant-making group that funds rescues"
  },
  {
   "name": "FOR PITS SAKE SOUTH CAROLINA",
@@ -5095,7 +5116,8 @@
    "petfinder.com",
    "chewy.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SICK AS A DOG RESCUE SC",
@@ -5216,6 +5238,7 @@
    "chewy.com",
    "gofundme.com",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  }
 ]
