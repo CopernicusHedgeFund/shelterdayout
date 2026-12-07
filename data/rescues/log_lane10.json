@@ -248,5 +248,36 @@
   "not_rescue": 5,
   "todo_left": 62,
   "note": "Every searched group got 3 WebSearch calls (name+state, rescue adopt, official website). Brook Trout Coalition and Crazy 4 Birds marked not_rescue by name (no search). Barn Sanctuary (farm animals), Frankenmuth Dog Bowl (annual dog festival) and Clare County Junior Small Animal Association (4-H club) marked not_rescue from result lists. No group showed its own website in results except a possible Fauna Animal Sanctuary page (faunasanctuaryorg.presencehost.net) that could not be confirmed as the Battle Creek group; saved name-only. Page reader dispatch was refused by the permission classifier, not retried. NE untouched."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "MI",
+  "step": "search method (lane 10), Dec 7 run 5",
+  "groups_checked": 62,
+  "searches": 174,
+  "records_saved": 55,
+  "with_page": 0,
+  "name_only": 54,
+  "url_reread": 1,
+  "existing": 0,
+  "skipped": 0,
+  "not_rescue": 7,
+  "todo_left": 0,
+  "note": "Every searched group got 3 WebSearch calls (name+state, rescue adopt, official website). Not_rescue by name without search: Sundog Sporthorse Sanctuary, Storm Breaker Stables, Sandy S Secret Sanctuary for Retired Drafts and Donkeys, Northwest Ohio Aquarium Society. Not_rescue from result lists: Hidden Acres Safe Haven (petting farm), Endangered Species Fund (wildlife conservation), Bunnies-R-Us Rescue (rabbits). Happy Feet Pet Rescue saved with url happyfeetrescue.squarespace.com and reread true (a squarespace address in results, page not read). Page reader dispatch was refused by the permission classifier, not retried; no WebFetch used. MI has no todo left."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "NE",
+  "step": "search method (lane 10), Dec 7 run 5",
+  "groups_checked": 6,
+  "searches": 18,
+  "records_saved": 6,
+  "with_page": 0,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 0,
+  "not_rescue": 0,
+  "todo_left": 106,
+  "note": "3 WebSearch calls per group. No group showed its own website in results (directory and registry pages only); all saved name-only. Stopped near the 200-call search budget."
  }
 ]
