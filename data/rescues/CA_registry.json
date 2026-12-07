@@ -2590,7 +2590,8 @@
   "saw": [
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ACE KITTY RESCUE FORCE CORP",
@@ -2658,7 +2659,8 @@
   "name": "CATS AND RESCUES",
   "city": "San Jose",
   "ein": "332473628",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "COFFEE COMPANIONS RESCUE",
@@ -2677,7 +2679,7 @@
   "name": "DIESELS FOOTPRINT INC",
   "city": "San Jose",
   "ein": "993466422",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "GATOS DE LA NOCHES INC",
@@ -2720,13 +2722,15 @@
    "adoptapet.com",
    "guidestar.org",
    "idealist.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "JEANNESSAS FRIENDS",
   "city": "San Jose",
   "ein": "413234544",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LAZY P BAR RANCH AND RESCUE",
@@ -2809,7 +2813,7 @@
   "name": "RANCHO ROBEN RESCUES INC",
   "city": "San Jose",
   "ein": "921389754",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "SILICON VALLEY PET PROJECT",
@@ -2942,7 +2946,7 @@
   "name": "FRESNO FURRY FRIENDS",
   "city": "Fresno",
   "ein": "810890383",
-  "status": "done"
+  "status": "not_rescue"
  },
  {
   "name": "FRESNO H O P E ANIMAL FOUNDATION",
@@ -2988,7 +2992,8 @@
   "name": "RESCUE TAILZ",
   "city": "Fresno",
   "ein": "994725870",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "RIGHT MEOW INC",
@@ -3034,13 +3039,15 @@
   "name": "BOSTON BUDDIES INC",
   "city": "Huntingtn Bch",
   "ein": "830364718",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CALIFORNIA DOODLE RESCUE",
   "city": "Huntingtn Bch",
   "ein": "880967716",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CATNIP AND CARROTS ANIMAL BUNCH INC",

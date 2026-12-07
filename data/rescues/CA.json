@@ -12848,15 +12848,6 @@
  },
  {
   "state": "CA",
-  "org": "California Doodle Rescue",
-  "city": "Huntington Beach",
-  "ein": "880967716",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
   "org": "Dominos Cat House Rescue",
   "city": "Huntington Beach",
   "ein": "393188799",
@@ -12896,15 +12887,6 @@
   "org": "Fresno Furry Friends",
   "city": "Fresno",
   "ein": "810890383",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
-  "org": "Rescue Tailz",
-  "city": "Fresno",
-  "ein": "994725870",
   "source": "irs",
   "checked_on": "2026-12-05",
   "addr_pass": "2026-12-05"
@@ -13096,24 +13078,6 @@
   "org": "Animal Support Network",
   "city": "San Francisco",
   "ein": "333123777",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
-  "org": "Cats and Rescues",
-  "city": "San Jose",
-  "ein": "332473628",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
-  "org": "Jeannessa's Friends",
-  "city": "San Jose",
-  "ein": "413234544",
   "source": "irs",
   "checked_on": "2026-12-05",
   "addr_pass": "2026-12-05"
@@ -15082,15 +15046,6 @@
   "org": "Diesels Footprint Inc",
   "city": "San Jose",
   "ein": "993466422"
- },
- {
-  "state": "CA",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "org": "Boston Buddies Inc",
-  "city": "Huntingtn Bch",
-  "ein": "830364718"
  },
  {
   "state": "CA",
@@ -18119,15 +18074,6 @@
  },
  {
   "state": "CA",
-  "org": "YoYo's Love of Rescue",
-  "city": "San Francisco",
-  "ein": "334135853",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
   "org": "Ace Kitty Rescue Force",
   "city": "San Jose",
   "ein": "873673861",
@@ -18158,15 +18104,6 @@
   "org": "Hope for Tails Rescue",
   "city": "San Jose",
   "ein": "413692772",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
-  "org": "Itty Bitty Orphan Kitty Rescue",
-  "city": "San Jose",
-  "ein": "208315645",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -25132,6 +25069,170 @@
    "Apply",
    "Complete the adoption"
   ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "334135853",
+  "org": "Yoyo's Love of Rescue",
+  "city": "San Francisco",
+  "url": "https://www.yoyosloveofrescue.com/",
+  "donate_url": "https://www.yoyosloveofrescue.com/donate",
+  "animals": "Dogs",
+  "foster_based": true,
+  "serves": "San Francisco Bay Area",
+  "email_main": "yoyosloveofrescue@gmail.com",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip"
+  ],
+  "trial_adoption": "Fostering before adopting is available",
+  "about": "Yoyo's Love of Rescue is a dog rescue in San Francisco serving the Bay Area. All its rescue dogs are spayed or neutered, vaccinated and microchipped, and it offers fostering before adoption so adopters can be sure the dog is the right fit. The site has a photo gallery of dogs, an online adoption application and a donation page.",
+  "process": [
+   "View the photo gallery of dogs",
+   "Submit the adoption application",
+   "Optionally foster the dog first",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "208315645",
+  "org": "Itty Bitty Orphan Kitty Rescue (IBOK)",
+  "city": "San Jose",
+  "url": "https://www.ibokrescue.org/",
+  "adopt_url": "https://www.ibokrescue.org/info/adoption",
+  "events_url": "https://www.ibokrescue.org/info/events",
+  "donate_url": "https://www.ibokrescue.org/info/donate",
+  "animals": "Cats",
+  "focus": "kittens",
+  "foster_based": true,
+  "about": "Itty Bitty Orphan Kitty Rescue is a non-profit, no-kill cat rescue group based in San Jose. It places kittens and cats, posting them on its site once they are old enough for adoption, and runs the Itty Bitty Kitty Cafe. The site has a how-to-adopt page, events, volunteer and foster information and resources.",
+  "process": [
+   "See the kittens on Our Kittens",
+   "Read How to Adopt",
+   "Apply",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "994725870",
+  "org": "Rescue Tailz Foundation",
+  "city": "Fresno",
+  "url": "https://rescuetailzfoundation.org/",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "email_main": "nicoleslade@rescuetailz.org",
+  "serves": "Fresno County",
+  "paused": "Adoption events at Tractor Supply Clovis listed as canceled until permits received (seen 2026-12-07)",
+  "included": [
+   "medical attention",
+   "spay/neuter",
+   "vaccines"
+  ],
+  "about": "Rescue Tailz Foundation is a Fresno 501(c)(3) that rescues animals from the streets of Fresno County, repairs their medical problems and finds homes. Every animal gets medical attention, spay/neuter and vaccines before placement. It holds adoption events at a Clovis Tractor Supply store, which its site listed as canceled until permits are received.",
+  "process": [
+   "Check the site for adoption events and available animals",
+   "Contact the rescue",
+   "Meet the animal",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "830364718",
+  "org": "Boston Buddies Inc",
+  "city": "Huntington Beach",
+  "url": "https://www.bostonbuddies.org/",
+  "adopt_url": "https://www.bostonbuddies.org/adoption-process/",
+  "apply_url": "https://www.bostonbuddies.org/adoption-application/",
+  "events_url": "https://www.bostonbuddies.org/events/adoption-fairs/",
+  "foster_url": "https://www.bostonbuddies.org/foster-application/",
+  "volunteer_url": "https://www.bostonbuddies.org/volunteer-application/",
+  "animals": "Dogs",
+  "focus": "Boston Terriers",
+  "breeds": [
+   "Boston Terrier"
+  ],
+  "serves": "Southern California",
+  "about": "Boston Buddies, Inc. is the Southern California Boston Terrier Rescue, based in Huntington Beach. It rescues and rehomes needy Boston Terriers and works with trainers for dogs who need behavioral assessment. The site has an adoption process page, adoption application, adoption fairs, and foster and volunteer applications.",
+  "process": [
+   "Read the adoption process",
+   "Complete the adoption application",
+   "Meet the dog at an adoption fair or with its foster",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "880967716",
+  "org": "California Doodle Rescue",
+  "city": "Huntington Beach",
+  "url": "https://www.californiadoodlerescue.org/",
+  "adopt_url": "https://www.californiadoodlerescue.org/adoptable",
+  "apply_url": "https://www.californiadoodlerescue.org/adopt",
+  "foster_url": "https://www.californiadoodlerescue.org/foster",
+  "events_url": "https://www.californiadoodlerescue.org/events",
+  "volunteer_url": "https://www.californiadoodlerescue.org/volunteer",
+  "donate_url": "https://www.californiadoodlerescue.org/donate",
+  "animals": "Dogs",
+  "focus": "Doodles and poodle mixes",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "email_main": "californiadoodlerescue@gmail.com",
+  "about": "California Doodle Rescue is a 501(c)(3) dog rescue in Huntington Beach for poodle mixed-breed dogs known as Doodles. It rescues, fosters and places Doodles, promotes spay/neuter and quality medical care, and works to give lost and abandoned poodle mixes humane long-term care. Its site lists adoptable dogs, an adoption page, events, foster and volunteer pages.",
+  "process": [
+   "View adoptable Doodles",
+   "Complete the adoption application",
+   "Meet the dog",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "332473628",
+  "org": "Cats and Rescues",
+  "city": "San Jose",
+  "url": "https://catsandrescues.com",
+  "animals": "Cats",
+  "email_main": "contact@catsandrescues.com",
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "413234544",
+  "org": "Jeannessa's Friends",
+  "city": "San Jose",
+  "url": "https://www.jeannessasfriends.org/",
+  "email_main": "info@jeannessasfriends.org",
   "from_guess": true,
   "state": "CA",
   "source": "irs",
