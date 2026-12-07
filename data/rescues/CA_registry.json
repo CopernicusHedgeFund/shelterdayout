@@ -8358,8 +8358,10 @@
   "name": "BELIEVE RIVERSIDE RANCH",
   "city": "Fullerton",
   "ein": "830637546",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [],
+  "note": "own site believeranchandrescue.org: horse rescue"
  },
  {
   "name": "FURRY CANINES RESCUE",
@@ -8371,8 +8373,13 @@
   "name": "MEOWTOPIA CAT RESCUE",
   "city": "Fullerton",
   "ein": "993068286",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "gofundme.com",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "NOBLE FRIENDS FOUNDATION FOR OC ANIMAL CARE",
@@ -8438,8 +8445,12 @@
   "name": "NTNH INC",
   "city": "Garden Grove",
   "ein": "933218291",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "ON TRACK PET RESCUE INC",
@@ -8469,8 +8480,12 @@
   "name": "AMBASSADORS OF LOVE FROM ABOVE",
   "city": "Hemet",
   "ein": "331475565",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bizfileonline.sos.ca.gov",
+   "cutemple.org"
+  ]
  },
  {
   "name": "BARK & MEOW FOUNDATION",
@@ -8495,8 +8510,12 @@
   "name": "K- THA",
   "city": "Hemet",
   "ein": "453687010",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "501c3lookup.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "MAMAS LOVE RESCUE INC",
@@ -8592,8 +8611,13 @@
   "name": "ANGEL S HEART DOG RESCUE INC",
   "city": "Perris",
   "ein": "272207874",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "DOGS 4 LIFE",
@@ -8605,8 +8629,12 @@
   "name": "JULES ANIMAL RESCUE",
   "city": "Perris",
   "ein": "415084423",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "KATS AND FRIENDS",
@@ -8642,15 +8670,24 @@
   "name": "WAGGIN TAILS RESCUE RANCH",
   "city": "Perris",
   "ein": "934228133",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "YOUR LOVE UNLEASHED DOG RESCUE",
   "city": "Perris",
   "ein": "880972267",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "7PAWS FOUNDATION",
