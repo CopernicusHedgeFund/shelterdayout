@@ -1889,13 +1889,14 @@
   "name": "WITH LOVE FROM LILY INC",
   "city": "Glastonbury",
   "ein": "473816821",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "patch.com",
    "bbb.org",
    "petrescue.com.au"
-  ]
+  ],
+  "note": "pet loss, pantry and vet-fund charity; does not adopt out animals"
  },
  {
   "name": "WEST HARTFORD DOG PARK SUPPORT GROUP INC",
@@ -1914,7 +1915,7 @@
   "city": "Southbury",
   "ein": "474357003",
   "status": "done",
-  "q": 4,
+  "q": 3,
   "saw": [
    "petfinder.com",
    "zeffy.com",
@@ -1931,7 +1932,9 @@
    "petsmartcharities.org",
    "adoptapet.com",
    "idealist.org"
-  ]
+  ],
+  "note": "guessed page is an entity filing page only; name-only kept",
+  "guess_rejected": true
  },
  {
   "name": "SAVING PAWS INC",

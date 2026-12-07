@@ -2288,15 +2288,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "474357003",
-  "state": "CT",
-  "org": "Whiskers Pet Rescue Inc",
-  "city": "Southbury",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "475203706",
   "state": "CT",
   "org": "For The Love Of Jack Inc",
@@ -2319,15 +2310,6 @@
   "state": "CT",
   "org": "Second Hope Sanctuary Inc",
   "city": "Torrington",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "994596932",
-  "state": "CT",
-  "org": "Milos Bravest Friends",
-  "city": "West Haven",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -2685,28 +2667,10 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "550809688",
-  "state": "CT",
-  "org": "Kitty Harbor Inc",
-  "city": "Jewett City",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "562489875",
   "state": "CT",
   "org": "Simon Foundation Incorporated",
   "city": "Bloomfield",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "562529903",
-  "state": "CT",
-  "org": "Paws 4 Rescue Inc",
-  "city": "North Granby",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -2784,15 +2748,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Caribbean Canine Connection Co",
-  "city": "Woodbridge",
-  "state": "CT",
-  "ein": "861720067",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "org": "One Big Dog ARF",
   "city": "Woodbridge",
   "state": "CT",
@@ -2824,15 +2779,6 @@
   "city": "Bethlehem",
   "state": "CT",
   "ein": "843067300",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "org": "Murphy's Paw Rescue Inc",
-  "city": "Branford",
-  "state": "CT",
-  "ein": "820665034",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -3459,6 +3405,170 @@
   ],
   "state": "CT",
   "ein": "473012037",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Whiskers Pet Rescue Inc",
+  "city": "Southbury",
+  "url": "https://whiskerspetrescue.org",
+  "adopt_url": "https://whiskerspetrescue.org/available-cats",
+  "apply_url": "https://whiskerspetrescue.org/cat-adoption-application",
+  "foster_url": "https://whiskerspetrescue.org/foster",
+  "volunteer_url": "https://whiskerspetrescue.org/volunteer",
+  "events_url": "https://whiskerspetrescue.org/whiskers-event-calendar",
+  "donate_url": "https://whiskerspetrescue.org/donate-1",
+  "animals": "Cats",
+  "focus": "Cats and kittens at a cat shelter, with a senior cat program",
+  "nonprofit": "501(c)(3)",
+  "phone": "203-586-1666",
+  "address": "134 Main St South, Southbury, CT 06488",
+  "mailing": "PO Box 367, Southbury, CT 06488",
+  "zip": "06488",
+  "hours": "Wednesday through Sunday 1 to 4pm",
+  "requirements": [
+   "Adopters must be 21 or older (under 21 needs a co-applicant over 21)",
+   "Approved application on file before handling, holding or adopting a cat",
+   "Previous adopters re-apply after 6 months"
+  ],
+  "surrender": "Surrendering a Cat page on the site",
+  "services": [
+   "senior cat program",
+   "foster program"
+  ],
+  "meet": "Visit the shelter Wednesday to Sunday 1 to 4pm; approved adopters with appointments take priority over walk-ins.",
+  "about": "Whiskers Pet Rescue is a 501(c)(3) cat shelter at 134 Main Street South in Southbury, Connecticut, open Wednesday through Sunday from 1 to 4pm. It places cats and kittens, runs a senior cat program, takes surrenders and recruits fosters and volunteers. Visitors can look at the cats, but nobody can handle, hold or adopt a cat without an approved online application. Adopters must be 21 or older, and approved applicants are encouraged to book an appointment.",
+  "process": [
+   "Apply online for pre-approval",
+   "Watch your email for questions or approval status",
+   "Book an appointment once approved",
+   "Meet the available cats during open hours",
+   "Adopt your cat"
+  ],
+  "state": "CT",
+  "ein": "474357003",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Kitty Harbor Inc",
+  "city": "Jewett City",
+  "url": "https://www.kittyharbor.org",
+  "adopt_url": "https://www.kittyharbor.org/adopt/",
+  "apply_url": "https://www.kittyharbor.org/adoption-form-required/",
+  "volunteer_url": "https://www.kittyharbor.org/volunteer/",
+  "donate_url": "https://www.kittyharbor.org/donate/",
+  "events_url": "https://www.kittyharbor.org/events/",
+  "animals": "Cats",
+  "focus": "Abandoned, unwanted and abused cats and kittens; humane education on spay/neuter",
+  "fees": "$150 per cat or kitten",
+  "services": [
+   "lost pet reunification",
+   "humane education on spay/neuter",
+   "cat sponsorship"
+  ],
+  "about": "Kitty Harbor is a cat rescue in Jewett City, Connecticut whose mission is to give abandoned, unwanted or abused cats a loving home and solid adoption opportunities, to educate the community about spay and neuter, and to try to reunite lost animals with owners. The adoption fee is $150 per cat or kitten, and anyone interested in adopting must first submit a completed online application. The site lists cats looking for homes or sponsors, adopted cats and kittens, and has a volunteer page for people 16 and older.",
+  "process": [
+   "Submit the required online adoption application",
+   "Review adoptable cats and kittens on the site",
+   "Rescue reviews the application and contacts you",
+   "Pay the $150 adoption fee and take your cat home"
+  ],
+  "state": "CT",
+  "ein": "550809688",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "PAWS4RESCUE Inc",
+  "city": "North Granby",
+  "url": "https://paws4rescue.org",
+  "adopt_url": "https://paws4rescue.org/",
+  "apply_url": "https://paws4rescue.org/apply-to-adopt/",
+  "mailing": "PO Box 24, North Granby, CT 06060",
+  "zip": "06060",
+  "animals": "Dogs",
+  "focus": "Dogs pulled from crowded shelters, including southern shelters",
+  "about": "PAWS4RESCUE is a dog rescue in North Granby, Connecticut that takes dogs from crowded shelters, some as far away as Louisiana, and places them with adopters. Its site shows featured dogs and links to its Petfinder page, and its apply-to-adopt page explains the behind-the-scenes work that goes into each placement. The rescue says adoption fees often do not cover the full cost of rescuing a dog, so it asks for donations. A PO Box is its published mailing address.",
+  "process": [
+   "Look at featured dogs or the Petfinder page",
+   "Read the note to new adopters on the Apply to Adopt page",
+   "Submit the application",
+   "Rescue reviews it and arranges the adoption"
+  ],
+  "state": "CT",
+  "ein": "562529903",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Murphys Paw Rescue Inc",
+  "city": "Branford",
+  "foster_based": true,
+  "url": "https://www.murphyspaw.org/",
+  "adopt_url": "https://www.murphyspaw.org/adoptable-dogs",
+  "apply_url": "https://www.murphyspaw.org/adoption-form",
+  "foster_url": "https://www.murphyspaw.org/foster",
+  "events_url": "https://www.murphyspaw.org/events",
+  "donate_url": "https://www.murphyspaw.org/donate",
+  "animals": "Dogs",
+  "focus": "Rescue dogs placed in New Haven and Fairfield County homes",
+  "serves": "New Haven County and Fairfield County, Connecticut",
+  "about": "Murphys Paw Rescue is a dog rescue in Branford, Connecticut serving New Haven County and Fairfield County. It lists adoptable dogs, takes online adoption applications and runs a foster program. Applications are reviewed promptly, and if the rescue thinks you may be a good fit it contacts you to set up a meet and greet. The site also hosts memorial funds in memory of supporters and a shop.",
+  "process": [
+   "Browse adoptable dogs",
+   "Submit the adoption application",
+   "Application is reviewed promptly",
+   "Meet and greet if you seem a good fit"
+  ],
+  "state": "CT",
+  "ein": "820665034",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Caribbean Canine Connection Co",
+  "city": "Woodbridge",
+  "foster_based": true,
+  "url": "https://caribbeancanineconnection.org",
+  "foster_url": "https://caribbeancanineconnection.org/ct-fosters",
+  "animals": "Dogs",
+  "focus": "Street dogs rescued from Caribbean islands and placed in Connecticut and New England foster homes",
+  "nonprofit": "501(c)(3)",
+  "founded": 2022,
+  "transport": "Partners with island rescue volunteers; dogs go through vet care and quarantine before coming to Connecticut",
+  "about": "Caribbean Canine Connection Co is a 501(c)(3) dog rescue in Woodbridge, Connecticut, active since March 2022. It works with grassroots island rescue volunteers and Connecticut veterinary clinics to rescue abandoned island street dogs, provide veterinary care and quarantine and place them in screened New England foster homes and then adoptive homes. Its Connecticut foster families give crate training and socialization. The Woodbridge rescue desk takes foster applications.",
+  "state": "CT",
+  "ein": "861720067",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Milo's Bravest Friends",
+  "city": "West Haven",
+  "url": "https://www.milosbravestfriends.org/",
+  "adopt_url": "https://www.milosbravestfriends.org/adopt",
+  "apply_url": "https://www.milosbravestfriends.org/application",
+  "animals": "Cats",
+  "focus": "Special needs cats: paralyzed kittens, wobbly cats, hospice seniors",
+  "nonprofit": "501(c)(3)",
+  "email_main": "hello@milosbravestfriends.org",
+  "special": "Paralyzed kittens, cerebellar hypoplasia (wobbly) cats and hospice seniors",
+  "about": "Milo's Bravest Friends is a 501(c)(3) cat rescue in West Haven, Connecticut dedicated to cats who need the most help: paralyzed kittens, wobbly cats and hospice seniors. Each cat's story is told on its adopt page, and anyone interested fills out the online adoption application with household details. The site also takes donations and has an Amazon wishlist and a community outreach page.",
+  "process": [
+   "Read the cats' profiles on the Adopt page",
+   "Submit the online adoption application",
+   "The rescue reviews it and contacts you",
+   "Finalize the adoption"
+  ],
+  "state": "CT",
+  "ein": "994596932",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
