@@ -194,15 +194,24 @@
   "name": "KILL LIST - PITBULL RESCUE INC",
   "city": "Alpharetta",
   "ein": "921234332",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "ajc.com"
+  ]
  },
  {
   "name": "SAFE HAVEN FUREVER PET RESCUE INC",
   "city": "Alpharetta",
   "ein": "824747016",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "ngobase.org"
+  ]
  },
  {
   "name": "SOUL SHINE FARMS INC",
@@ -214,26 +223,48 @@
   "name": "YOU LUCKY DOG RESCUE AND SANCTUARY INC",
   "city": "Alpharetta",
   "ein": "454038998",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "SUMTER HUMANE SOCIETY INC",
   "city": "Americus",
   "ein": "581627436",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "AATA ALL ABOUT THE ANIMALS RESCUE GROUP INC",
   "city": "Appling",
   "ein": "842354526",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "OPERATION BLACK SWAN INC",
   "city": "Appling",
   "ein": "393388913",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "news sites"
+  ]
  },
  {
   "name": "CINDERELLA EQUINE REFUGE",
@@ -251,7 +282,11 @@
   "name": "SHALOM YALL PEACE PROJECT",
   "city": "Arnoldsville",
   "ein": "873123519",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "gradynewsource.uga.edu"
+  ]
  },
  {
   "name": "ATHENS ALLIANCE OF ALLBREED CANINE RESCUE INC",
@@ -994,7 +1029,12 @@
   "name": "BARROWPETS INC",
   "city": "Auburn",
   "ein": "873960428",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com (other Auburn groups)",
+   "no results"
+  ]
  },
  {
   "name": "LUCKY CAT RESCUE AND SANCTUARY",
@@ -1012,15 +1052,25 @@
   "name": "BINGOS ANIMAL RESCUE AND ADOPTION CENTER INC",
   "city": "Augusta",
   "ein": "474784788",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "BRASS KNUCKLE PIN UPS RESCUE",
   "city": "Augusta",
   "ein": "471733181",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wrdw.com",
+   "ebay.com",
+   "no match"
+  ]
  },
  {
   "name": "COLUMBIA COUNTY HUMANE SOCIETY INC",
@@ -1038,15 +1088,24 @@
   "name": "ROCKETS REST STOP",
   "city": "Augusta",
   "ein": "844153132",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "THATS WHAT FRIENDS ARE FOR INC",
   "city": "Augusta",
   "ein": "262223839",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "mapquest.com"
+  ]
  },
  {
   "name": "THE REESE PROJECT INC",
@@ -1058,7 +1117,13 @@
   "name": "MEOW OR NEVER INC",
   "city": "Avondale Est",
   "ein": "821009067",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "BAINBRIDGE-DECATUR COUNTY HUMANE SOCIETY INC",
@@ -1070,7 +1135,9 @@
   "name": "EQUINE ADVOCATES OF NORTH GEORGIA INC",
   "city": "Ball Ground",
   "ein": "274239781",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "saw": []
  },
  {
   "name": "FAINTING GOAT FARM CORPORATION",
@@ -1088,7 +1155,13 @@
   "name": "ROBERT AND FAMILY FOREVER HOME DOG SANCTUARY",
   "city": "Ball Ground",
   "ein": "412400696",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "zeffy.com",
+   "no match"
+  ]
  },
  {
   "name": "SEMPER FI LEGACY RESCUE INC",
@@ -1124,25 +1197,49 @@
   "name": "ANIMAL RESCUE AID CORPORATION",
   "city": "Big Canoe",
   "ein": "263500676",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "propublica.org",
+   "grantedai.com"
+  ]
  },
  {
   "name": "BIG CANOE ANIMAL RESCUE INC",
   "city": "Big Canoe",
   "ein": "582147881",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "GEMINI FOREVER RESCUE INC",
   "city": "Blackshear",
   "ein": "884413070",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "impala.digital",
+   "petrescue.com.au",
+   "no match"
+  ]
  },
  {
   "name": "HUMANE ANIMAL RESCUE PROGRAM-HARP-INC",
   "city": "Blackshear",
   "ein": "208426239",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "501c3lookup.org",
+   "mapquest.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "CASTOFF PET RESCUE INC",
@@ -1178,13 +1275,20 @@
   "name": "FIGHT LIKE CAPONE INC",
   "city": "Bloomingdale",
   "ein": "422302043",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wtoc.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "PETERSON PINES FARM SANCTUARY INC",
   "city": "Bloomingdale",
   "ein": "992026456",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "saw": []
  },
  {
   "name": "TWO BLACK DOGS FOUNDATION INC",
@@ -1196,7 +1300,13 @@
   "name": "HOMEWARD BOUND PET RESCUE INC",
   "city": "Blue Ridge",
   "ein": "582579052",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF BLUE RIDGE",
@@ -1214,7 +1324,13 @@
   "name": "WET NOSES ANIMAL RESCUE INC",
   "city": "Blue Ridge",
   "ein": "844775675",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bonfire.com"
+  ]
  },
  {
   "name": "PAWSOME SOUTHERN RESCUE INC",
@@ -1226,7 +1342,9 @@
   "name": "ELLIES POTBELLIES",
   "city": "Boston",
   "ein": "843182494",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "saw": []
  },
  {
   "name": "WEST GEORGIA PET RESCUE INC",
