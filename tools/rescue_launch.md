@@ -15,4 +15,4 @@ At launch (Ward's decisions, Dec 6 2026)
 7. No menu links between the sites beyond item 5 (Ward wants the sites to stand on their own). No redirects.
 
 After launch
-8. Structure frozen. Small additions only: 1 to 2 guides a month.
+8. Structure frozen. Upkeep as in tools/rescue_upkeep.md (Ward approved Dec 7: free monthly check plus one guide a month; heavy refresh quarterly). Switch off the 20 sweep lanes and create the upkeep tasks.

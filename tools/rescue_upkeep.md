@@ -1,0 +1,30 @@
+# Rescue site upkeep (approved by Ward Dec 7 2026: "yes ok do it")
+
+Ward's decision: a small free check every month, the heavy refresh once a quarter, to save work and usage. Nothing here may change
+the site's structure (page types, menus, layout are frozen at launch). Only facts on existing pages change, and single rescue
+listings are added or removed. Set these up AT LAUNCH, after the sweep lanes are switched off.
+
+## Monthly (close to no credits)
+1. Site health, by GitHub Actions on the 1st (no model): open each rescue's own website once (robots.txt respected). Keep a
+   count of consecutive failures per rescue on the `rescue-health` branch.
+2. One cloud task on the 3rd (a lesser model is fine; no approvals; no email unless Ward must act):
+   - a rescue whose site failed two months running gets `"site_down": "<date>"` and drops from a full page to the named list;
+     a rescue whose site is back loses the flag;
+   - run the website-guess job (`rescue_prefetch.yml`, guess=true) for groups still without a website, and write full records
+     for confirmed hits;
+   - add ONE guide to `rescue_guides.py` (600+ words, plain and practical, no invented numbers, no new page type);
+   - `python3 rescue_site.py`, run the audit (0 duplicate titles, 0 broken links, every description 70 to 160 characters), push.
+
+## Quarterly (the only part that uses real credits)
+Months 3, 6, 9, 12.
+1. Day 8, GitHub Actions: refresh the IRS list (`irs_rescues.yml`) and re-read every rescue's website (`rescue_prefetch.yml`,
+   all states). New IRS groups become `todo` rows; rescues whose pages were re-read are marked for refresh.
+2. Days 10 to 14: four refresh lanes on a lesser model, every two hours, write updated records from the re-read pages and
+   search for the new groups, under the same rules as `tools/rescue_registry.md` (one real search per group, a record of the
+   searches, website named elsewhere counts). They are scheduled only for that window, so they cost nothing the rest of the
+   quarter and nothing has to be switched on or off.
+3. Day 15: rebuild, audit, push.
+
+## At launch
+- Switch off the 20 sweep lanes (Ward agreed: "switch them off again").
+- Create the monthly task and the quarterly tasks above; tell Ward which approval setting each got.
