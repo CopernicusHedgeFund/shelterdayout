@@ -152,15 +152,15 @@
   "date": "2026-12-07",
   "state": "WA",
   "step": "3b search method",
-  "groups_checked": 29,
-  "searches_run": 98,
-  "records_saved": 22,
+  "groups_checked": 26,
+  "searches_run": 63,
+  "records_saved": 20,
   "with_page": 0,
-  "name_only": 22,
-  "not_rescue": 7,
+  "name_only": 20,
+  "not_rescue": 6,
   "existing": 0,
   "skipped": 0,
   "todo_left": 23,
-  "note": "Each saved group got its own WebSearch calls (3 each; 1 where results showed a bird/rabbit/TNR-only group). No group had its own website in results (directories, donation pages and data sites only), so the page reader was not used. Facebook pages not identified from results, so no facebook_url. Stopped on session size, not search failure; remaining WA stays todo, LA and NH not started."
+  "note": "Each searched group got its own WebSearch calls (3 each; 1 where results showed a chicken, rabbit or TNR-only group); 3 horse groups marked not_rescue from the name alone. No group had its own website in results (directories, donation pages and data sites only), so the page reader was not used. Facebook pages not identified from results, so no facebook_url. Stopped on session size, not search failure; remaining WA stays todo, LA and NH not started."
  }
 ]
