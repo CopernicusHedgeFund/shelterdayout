@@ -9,7 +9,9 @@
   "name": "Animal Aid Unlimited",
   "city": "Seattle",
   "ein": "710884843",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "India-based animal hospital charity (animalaidunlimited.org); US entity only fundraises"
  },
  {
   "name": "Animal Safe Migration Inc",
@@ -27,7 +29,13 @@
   "name": "Beloveds Animal Rescue Relief Foundation",
   "city": "Seattle",
   "ein": "880826813",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "idealist.org",
+   "gofundme.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "Cascadia Pigeon Rescue",
@@ -39,13 +47,20 @@
   "name": "Church Of Pug",
   "city": "Seattle",
   "ein": "832849475",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "Cl Boston Terrier Rescue Foundation",
   "city": "Seattle",
   "ein": "824008906",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "Cortez Rescue",
@@ -57,19 +72,37 @@
   "name": "Dog Gone Seattle",
   "city": "Seattle",
   "ein": "815101166",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "Evergreen Pug Rescue",
   "city": "Seattle",
   "ein": "332617123",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "Ferry Dog Mothers",
   "city": "Seattle",
   "ein": "261310596",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "alphapaw.com",
+   "ngobase.org"
+  ]
  },
  {
   "name": "Furry Tails Of Oaxaca",
@@ -81,7 +114,13 @@
   "name": "Good Witch Rescue",
   "city": "Seattle",
   "ein": "424438039",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "Kotor Kitties",
@@ -93,7 +132,13 @@
   "name": "Ladys Hope Dog Rescue",
   "city": "Seattle",
   "ein": "371607519",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "sniffspot.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "Little Dog Rescue",
@@ -105,37 +150,67 @@
   "name": "Love Is Mighty Rescue",
   "city": "Seattle",
   "ein": "392197171",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "Meowtropolitan Foundation",
   "city": "Seattle",
   "ein": "811847991",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "501c3lookup.org",
+   "ngobase.org",
+   "squarespace.com"
+  ]
  },
  {
   "name": "North American Rescue Dogs",
   "city": "Seattle",
   "ein": "931352383",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com"
+  ]
  },
  {
   "name": "Northwest Samoyed Rescue",
   "city": "Seattle",
   "ein": "205022604",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "halepetdoor.com",
+   "chewy.com",
+   "culturefoundry.com"
+  ]
  },
  {
   "name": "Peace And Beyond Foundation",
   "city": "Seattle",
   "ein": "934934728",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "501c3lookup.org"
+  ]
  },
  {
   "name": "Pet Cross",
   "city": "Seattle",
   "ein": "470863461",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "Pichuberry",
@@ -147,7 +222,13 @@
   "name": "Project Canine",
   "city": "Seattle",
   "ein": "260734413",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wagives.org",
+   "naicslist.com",
+   "ngobase.org"
+  ]
  },
  {
   "name": "Royal Hounds",
