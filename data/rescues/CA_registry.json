@@ -9601,15 +9601,25 @@
   "name": "FRANKIE ON THE BEACH NON PROFIT",
   "city": "Malibu",
   "ein": "994426248",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "tripadvisor.com",
+   "donationmatch.com",
+   "petrescue.com.au"
+  ]
  },
  {
   "name": "FUREVER HOME ANIMAL RESCUE",
   "city": "Malibu",
   "ein": "851453525",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "HAPPY KITTY RESCUE INC",
@@ -9628,8 +9638,13 @@
   "name": "LUCKY TAILS RESCUE INC",
   "city": "Malibu",
   "ein": "393100269",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "ONE TREE FOUNDATION",
@@ -13629,8 +13644,13 @@
   "name": "GREAT DANE RESCUE OF NORTHERN CALIFORNIA",
   "city": "Loomis",
   "ein": "770464407",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "dogtrekker.com",
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "KINDRED SPIRITS FAWN RESCUE",
@@ -13648,15 +13668,25 @@
   "name": "RESCUE FOUNDATION INC",
   "city": "Loomis",
   "ein": "204192202",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "propublica.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "SECOND CHANCE PET RESCUE AND ADOPTION",
   "city": "Loomis",
   "ein": "680496231",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "gofundme.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "BOWES ANIMAL RESCUE",
@@ -16229,19 +16259,37 @@
   "name": "H A P P Y FOUNDATION",
   "city": "Lomita",
   "ein": "134297437",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "zeffy.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "NATIONAL CAT PROTECTION SOCIETY",
   "city": "Lomita",
   "ein": "952641531",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "ROAD DOGS & RESCUE",
   "city": "Lomita",
   "ein": "825017063",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "guidestar.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "CREEPY CRITTERS RESCUE",
@@ -16301,20 +16349,38 @@
   "name": "MALAMUTE RESCUE AND REHABILITATION OF NORTHERN CALIFORNIA",
   "city": "Marysville",
   "ein": "825453247",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "sniffspot.com"
+  ]
  },
  {
   "name": "MEOW CASA",
   "city": "Marysville",
   "ein": "392403425",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "YUBA CNTY ANIMAL CARE SERVICES SHERIFFS TEAM OF ACT RESIDENTS IN",
   "city": "Marysville",
   "ein": "352518279",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "yuba.gov",
+   "petfinder.com",
+   "bestfriends.org"
+  ],
+  "note": "volunteer support group of Yuba County Animal Care Services (public shelter)"
  },
  {
   "name": "NORCAL GERMAN SHORTHAIRED POINTER RESCUE INC",
