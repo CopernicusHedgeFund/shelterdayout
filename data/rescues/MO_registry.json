@@ -99,7 +99,13 @@
   "name": "SERENDIPITY GERMAN SHEPHERD DOG RESCUE",
   "city": "Chesterfield",
   "ein": "201653794",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "zeffy.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "MID-AMERICA BULLY BREED RESCUE INC",
@@ -111,7 +117,14 @@
   "name": "FIX EM KC",
   "city": "Lees Summit",
   "ein": "203192965",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "squarespace.com",
+   "eventbrite.com",
+   "adoptapet.com"
+  ],
+  "note": "spay/neuter service per search results, not a rescue that adopts out"
  },
  {
   "name": "A C T NOW RESCUE ANIMALS COUNT TOO",
@@ -195,13 +208,25 @@
   "name": "KITTY CAT CONNECTION INC",
   "city": "Smithville",
   "ein": "208008870",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "NORTHLAND ANIMAL WELFARE SOCIETY INC",
   "city": "Gladstone",
   "ein": "208152508",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "charitynavigator.org",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "FIELD OF DREAMS RESCUE INC",
