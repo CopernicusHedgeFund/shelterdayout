@@ -208,5 +208,19 @@
   "todo_left": 67,
   "note": "lane 13 run 15: 88 WebSearch calls. GA finished: 4 guess parts (DARE and Misfit full records, Burton Fletcher and Frankie and Andys not_rescue), 18 name-only with q/saw, Lucky Dog Rescue Ranch saved with url and reread (page reader failed twice), Iron Gait not_rescue, Afghan Hound Rescue Central Ohio out_of_state. UT: 24 pre-read guess parts worked (16 full records, 8 not_rescue, Wasatch Animal Rescue guess rejected as a vet clinic and left todo), Second Chance for Homeless Pets full record via search plus reader, 10 name-only with q/saw. Stopped for context; remaining UT, 68 guess-pass GA done rows without url not yet rewritten, WY and DC left todo.",
   "_run": "lane13-s15"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "GA",
+  "step": "3b search method (lane 13)",
+  "groups_checked": 23,
+  "records_saved": 23,
+  "with_page": 0,
+  "name_only": 23,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 22,
+  "note": "lane 13 run 16: 69 WebSearch calls, 3 per group, every group read through the whole result list; none had its own website in results (directories, charity databases only). Dahlonega Animal Rescue Society and Dahlonega-Lumpkin County Humane Society (dba TLC Humane Society): a squarespace address (lettuce-sturgeon-mt5d.squarespace.com/about-us) came up in results; page reader dispatch was refused by the permission classifier, so it was not read and both stay name-only with it noted in saw. Stopped for context; remaining GA todo and all OR todo left as todo.",
+  "_run": "lane13-s16"
  }
 ]
