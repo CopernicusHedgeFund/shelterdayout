@@ -1954,13 +1954,25 @@
   "name": "LUCKY LIVES CAT RESCUE CORP",
   "city": "Allentown",
   "ein": "832800048",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "MARTYS PLACE SENIOR DOG SANCTUARY INC",
   "city": "Allentown",
   "ein": "452405702",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "martysplace.org",
+   "chewy.com",
+   "betterunite.com"
+  ],
+  "note": "own site martysplace.org seen in results; page reader dispatch denied by classifier, so saved with reread"
  },
  {
   "name": "MONMOUTH HOUND WELFARE FOUNDATION",
@@ -1972,7 +1984,9 @@
   "name": "TROT-TROT STANDARDBREDS ADOPTION & RETRAINING PROGRAM INC",
   "city": "Allentown",
   "ein": "922674539",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "horse (Standardbred) retraining program, by name"
  },
  {
   "name": "4 PAWS DOG RESCUE",
@@ -2057,7 +2071,9 @@
   "name": "HOOVES & BOOTS",
   "city": "Cape May Ch",
   "ein": "432225147",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "hooves (horse/farm animals) by name"
  },
  {
   "name": "STARFISH EQUINE RESCUE",
@@ -2425,25 +2441,49 @@
   "name": "ATLANTIC ANIMAL HAVEN A NJ NON PROF IT ORGANIZATION",
   "city": "Shrewsbury",
   "ein": "452216028",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nj.gov",
+   "petfinder.com"
+  ]
  },
  {
   "name": "PICK YOUR PAW ANIMAL RESCUE",
   "city": "Shrewsbury",
   "ein": "452806083",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "PURR N POOCH FOUNDATION FOR ANIMALS INC",
   "city": "Shrewsbury",
   "ein": "271987059",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "patch.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "SAVE U S PETS FOUNDATION INC",
   "city": "Shrewsbury",
   "ein": "061676248",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "causeiq.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "ALONG COMES OWEN A NJ NONPROFIT CORPORATION",
@@ -2497,25 +2537,49 @@
   "name": "HUDSON HAVEN DOG RESCUE",
   "city": "Union City",
   "ein": "462675912",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "findpet.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "LUCKY CAT RESCUE",
   "city": "Union City",
   "ein": "474229021",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "NINE LIVES CONSULTING",
   "city": "Union City",
   "ein": "992474128",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "clutch.co",
+   "petfinder.com"
+  ]
  },
  {
   "name": "PURRFECT CATPANION",
   "city": "Union City",
   "ein": "932265735",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "meowtel.com"
+  ]
  },
  {
   "name": "AHIMSA ACRES SANCTUARY",
@@ -2593,25 +2657,48 @@
   "name": "EAST COAST HERDING-DOG ORGANIZATION RESCUE INC",
   "city": "Bridgeton",
   "ein": "464421811",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nj.gov"
+  ]
  },
  {
   "name": "SARAMA ANIMAL RESCUE INC",
   "city": "Bridgeton",
   "ein": "463312344",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "charitynavigator.org",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "TAILS UP PAWS DOWN RESCUE INC",
   "city": "Bridgeton",
   "ein": "843334680",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "GONE ROGUE GIRLS RESCUE INC",
   "city": "Browns Mills",
   "ein": "992994760",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "ONE LOVE ANIMAL RESCUE GROUP INC",
