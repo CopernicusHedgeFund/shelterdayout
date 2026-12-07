@@ -76,7 +76,9 @@
   "name": "FELINE URBAN RESCUE INC",
   "city": "Washington",
   "ein": "521986309",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "from_guess": true
  },
  {
   "name": "ALLIANCE FOR STRAY ANIMALS AND PEOPLE",
@@ -114,7 +116,9 @@
   "name": "ANIMAL RESCUE CORPS INC",
   "city": "Washington",
   "ein": "900640069",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "Animal Rescue Corps: site says it does not foster or adopt out animals directly; places through partner rescues"
  },
  {
   "name": "LAILAS LEGACY ANIMAL RESCUE INC",
