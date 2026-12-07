@@ -17094,15 +17094,6 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "CA",
-  "org": "California Bully Rescue",
-  "city": "Oakdale",
-  "ein": "882844274",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
   "ein": "202913652",
   "state": "CA",
   "source": "irs",
@@ -17140,24 +17131,6 @@
   ],
   "email_main": "info@poundpuppyrescue.org",
   "foster_based": true
- },
- {
-  "state": "CA",
-  "org": "Pets In Need",
-  "city": "Redwood City",
-  "ein": "946139667",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
-  "org": "CatCafe Lounge",
-  "city": "Marina Dl Rey",
-  "ein": "812679991",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
  },
  {
   "ein": "471921056",
@@ -17214,15 +17187,6 @@
   ],
   "phone": "209.334.3558",
   "foster_based": true
- },
- {
-  "state": "CA",
-  "org": "Humane Society of Del Norte",
-  "city": "Crescent City",
-  "ein": "680038293",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
  },
  {
   "ein": "874024488",
@@ -20568,15 +20532,6 @@
   "org": "Companion Animal Community Center Inc",
   "city": "Pacifica",
   "ein": "862179910",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "CA",
-  "org": "Transform A Street Dog",
-  "city": "Pacifica",
-  "ein": "834626445",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -26686,6 +26641,154 @@
   "volunteer_url": "https://emelsheart.org/about",
   "state": "CA",
   "ein": "932239910",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "CatCafe Lounge",
+  "url": "https://www.catcafelounge.com/",
+  "adopt_url": "https://www.catcafelounge.com/adopt.html",
+  "volunteer_url": "https://www.catcafelounge.com/",
+  "animals": "Cats",
+  "focus": "cats and kittens, Kitten Lounge",
+  "city": "Venice",
+  "serves": "Los Angeles",
+  "nonprofit": "nonprofit",
+  "founded": 2018,
+  "placed": "2,000 adoptions since 2018",
+  "foster_based": false,
+  "about": "CatCafe Lounge is a nonprofit cat cafe in Venice Beach, Los Angeles, where every cat is adoptable. Since 2018 it has worked with Los Angeles rescue groups to give cats and kittens visibility, and says it has made about 2,000 adoptions. Guests visit a lounge of roughly 20 to 30 adoptable cats for 70 minutes with coffee and snacks, and a Kitten Lounge shows kittens during kitten season. Staff match adopters to cats by personality and age.",
+  "meet": "Reserve a visit to the Venice Beach cafe and spend time with the adoptable cats in the lounge",
+  "process": [
+   "Reserve a visit to the cafe and meet the cats",
+   "Share what kind of cat suits you; staff match personality, energy and age",
+   "Choose a cat or kitten and complete the adoption"
+  ],
+  "sources": "partner rescue organizations across Los Angeles",
+  "state": "CA",
+  "ein": "812679991",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "California Bully Rescue",
+  "url": "https://www.cabullyrescue.org/",
+  "adopt_url": "https://www.cabullyrescue.org/our-dogs",
+  "apply_url": "https://www.cabullyrescue.org/apply-here",
+  "animals": "Dogs",
+  "focus": "bully breeds",
+  "city": "Oakdale",
+  "nonprofit": "nonprofit",
+  "about": "California Bully Rescue, based in Oakdale, is a bully breed dog rescue that lists its adoptable dogs through Shelterluv. Its stated mission is intentional rescue, educational resources and advocacy for bully breeds. It describes a deliberately thorough adoption process because many of its dogs come from abuse, neglect or surrender and it wants to prevent returns, though dogs are always welcome back. It also runs foster and volunteer programs.",
+  "process": [
+   "Fill out the online adoption application for a dog",
+   "The adoption coordinator responds within 72 hours if the dog is available",
+   "Provide documents such as landlord approval if you rent, proof of residency and homeowner's insurance check",
+   "Complete the remaining screening and finalize the adoption"
+  ],
+  "requirements": [
+   "proof of landlord approval for renters",
+   "proof of residency",
+   "homeowner's insurance check"
+  ],
+  "return_policy": "Dogs are always welcome back to the rescue",
+  "state": "CA",
+  "ein": "882844274",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Pets In Need",
+  "url": "https://www.petsinneed.org/",
+  "adopt_url": "https://www.petsinneed.org/adoptionprocess/",
+  "animals": "Dogs, Cats",
+  "focus": "no-kill shelter with community vet clinic",
+  "city": "Redwood City",
+  "founded": 1965,
+  "serves": "San Francisco Peninsula",
+  "foster_based": false,
+  "about": "Pets In Need is a no-kill animal organization in Redwood City, California, serving since 1965. It adopts out dogs, puppies, cats, kittens and small animals from its Redwood City and Palo Alto locations and through foster homes. It also runs community veterinary services, a low-cost vaccine and spay and neuter clinic, a pet pantry, pet surrender help and financial grants, and welcomes foster and volunteer help.",
+  "process": [
+   "Browse available pets online or in person",
+   "Meet the animal and apply to adopt",
+   "Complete the adoption through the shelter or foster adoption path"
+  ],
+  "services": [
+   "community vet clinic",
+   "low-cost vaccine clinic",
+   "spay and neuter clinic",
+   "pet pantry",
+   "pet surrender",
+   "lost and found pets"
+  ],
+  "foster_url": "https://www.petsinneed.org/",
+  "state": "CA",
+  "ein": "946139667",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Humane Society of Del Norte",
+  "url": "https://humanesocietyofdelnorte.org",
+  "adopt_url": "https://humanesocietyofdelnorte.org",
+  "animals": "Cats",
+  "focus": "volunteer-run cat shelter",
+  "city": "Crescent City",
+  "nonprofit": "501(c)(3)",
+  "phone": "(707) 464-1686",
+  "mailing": "P.O. Box 1526, Crescent City, CA 95531",
+  "address": "125 New Hope Lane, Crescent City, CA 95531",
+  "zip": "95531",
+  "hours": "By appointment only",
+  "meet": "The shelter is open by appointment only, with no regular hours",
+  "foster_based": false,
+  "services": [
+   "low-cost spay/neuter for owned cats and dogs",
+   "trap-neuter-release for feral strays"
+  ],
+  "about": "The Humane Society of Del Norte is a 501(c)(3) cat shelter in Crescent City, California, run entirely by volunteers. Cats receive veterinary care and attention while they wait for new homes, and visits are by appointment only. Besides cat adoption it offers a low-cost spay and neuter program for owned cats and dogs and a trap-neuter-release program for feral strays. It depends on donations, occasional grants and local fundraising events.",
+  "process": [
+   "Browse the adoptable cats on the Feline adoption page",
+   "Contact the shelter to set up an appointment to visit",
+   "Meet the cat at the shelter and complete the adoption"
+  ],
+  "state": "CA",
+  "ein": "680038293",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "org": "Transform A Street Dog",
+  "url": "https://transformastreetdog.org",
+  "adopt_url": "https://transformastreetdog.org/adopt/for-adoption/",
+  "apply_url": "https://transformastreetdog.org/adopt/",
+  "animals": "Dogs",
+  "focus": "street dogs rescued from Ukraine",
+  "city": "Pacifica",
+  "nonprofit": "501(c)(3)",
+  "founded": 2018,
+  "email_main": "TFASDog@gmail.com",
+  "fees": "Ukrainian dogs: $950 total ($150 titer test + $800 transportation), tax deductible",
+  "included": [
+   "titer test",
+   "transportation from Ukraine"
+  ],
+  "transport": "Dogs are evacuated from Kyiv, Ukraine to the US, EU and UK",
+  "sources": "Street dogs in Ukraine, via independent animal rescuers",
+  "about": "Transform A Street Dog is a registered 501(c)(3) in Pacifica, California, that has supported independent animal rescuers in Kyiv, Ukraine and rescued homeless dogs since 2018. Dogs are prepared with medical care, food, shelter and obedience training, then evacuated for adoption in the USA, EU and UK. The adoption fee for a Ukrainian dog is $950, covering about two thirds of the transport cost, and each adoption helps fund the rescue of another dog.",
+  "process": [
+   "Choose a dog from the available list",
+   "Fill out the adoption application form",
+   "Pay the adoption fee of $950 covering titer test and transport",
+   "Wait for the import timeline while the dog is prepared and transported"
+  ],
+  "state": "CA",
+  "ein": "834626445",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
