@@ -12,5 +12,19 @@
   "todo_left": 405,
   "note": "lane 12: 29 WebSearch calls; 4 full records read via page reader (Almost Home Foundation, Helping Strays, Heartland Animal Shelter, Feral Fixers, Greater Chicago Cavalier Rescue = 5); Fortunate Pooches and Riverbend saved with url and reread:true (reader refused/returned empty); 3 name-only (White Dove Farm, Hollys Place, Happy Hearts Haven); CARE Urbana and QC PAWS searched twice only so left todo; run stopped early because of context budget, not search tool",
   "_run": "lane12-s1"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IL",
+  "step": "3b search method",
+  "groups_checked": 14,
+  "records_saved": 12,
+  "with_page": 0,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": 0,
+  "note": "lane 12 run 2 checkpoint 1",
+  "_run": "lane12-s2"
  }
 ]

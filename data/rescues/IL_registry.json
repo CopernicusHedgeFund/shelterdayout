@@ -119,7 +119,13 @@
   "name": "COMPANION ANIMAL RESOURCE AND EDUCATION CENTER NFP",
   "city": "Urbana",
   "ein": "201850856",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "illinois.edu",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "4 PAWS 4 U 4 EVER",
@@ -158,7 +164,9 @@
   "name": "QUAD CITY PAWS",
   "city": "Moline",
   "ein": "203141797",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "QC Paws (qcpaws.org) is a support group for the Rock Island County Animal Care & Control shelter, not an adopting rescue"
  },
  {
   "name": "PETROPOLIS INC",
@@ -170,7 +178,13 @@
   "name": "HABITAT4HOUNDS NFP",
   "city": "Evanston",
   "ein": "203374056",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "epl.org",
+   "give-freely.netlify.app"
+  ]
  },
  {
   "name": "WAGS 2 WISHES ANIMAL RESCUE INC",
@@ -182,13 +196,20 @@
   "name": "SAFE HARBOR RESCUE",
   "city": "Glendale Hts",
   "ein": "203725673",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "BETTER AWARENESS FOR RESCUE K-9SINC",
   "city": "Palos Hills",
   "ein": "203777094",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "taxexemptworld.com",
+   "yellowpages.com",
+   "animalshelter.net"
+  ]
  },
  {
   "name": "TRIPLE R PETS",
@@ -207,7 +228,13 @@
   "name": "SECOND TIME AROUND ANIMAL RESCUEINC",
   "city": "Schaumburg",
   "ein": "204041030",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "savearescue.org",
+   "igive.com",
+   "petshelters.org"
+  ]
  },
  {
   "name": "REALTORS TO THE RESCUE NFP",
@@ -225,7 +252,9 @@
   "name": "FRIENDS OF THE DUPAGE COUNTY ANIMAL CARE AND CONTROL FOUNDATION",
   "city": "Wheaton",
   "ein": "204578224",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "friends/foundation group of DuPage County Animal Care and Control (public shelter)"
  },
  {
   "name": "HOPE ANIMAL RESCUES",
@@ -237,7 +266,13 @@
   "name": "PUG HUGS NFP INC",
   "city": "Batavia",
   "ein": "205113323",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "instagram.com",
+   "milwaukeepugfest.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "FIXIN FERAL FELINES INC",
@@ -256,7 +291,8 @@
   "name": "HENRY COUNTY HUMANE SOCIETY",
   "city": "Geneseo",
   "ein": "208215320",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "HAVE A HEART DOG RESCUE & ADOPTION",
@@ -268,13 +304,15 @@
   "name": "GUNNERS RUN RESCUE INC",
   "city": "Red Bud",
   "ein": "208902823",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "CATNAP FROM THE HEART INC",
   "city": "La Grange Pk",
   "ein": "223860113",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "ANIMAL PROTECTIVE LEAGUE OF SPRINGFIELD AND SANGAMON COUNTY",
@@ -318,19 +356,22 @@
   "name": "WILL COUNTY HUMANE SOCIETY",
   "city": "Joliet",
   "ein": "237264098",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "LAKE COUNTY ANIMAL PROTECTION ASSOCIATION",
   "city": "Gurnee",
   "ein": "237293319",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "SAVE A PET INC",
   "city": "Grayslake",
   "ein": "237304570",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "WEST SUBURBAN HUMANE SOCIETY",
