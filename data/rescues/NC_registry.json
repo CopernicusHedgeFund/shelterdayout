@@ -2917,7 +2917,9 @@
   "name": "CAROLINA ANIMAL RESCUE MOBILE CLINIC",
   "city": "Smithfield",
   "ein": "414303388",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "mobile clinic (veterinary), no own site found"
  },
  {
   "name": "FRIENDS OF THE JOHNSTON COUNTYANIMAL SHELTER",
@@ -3077,7 +3079,13 @@
   "name": "S O S SAVE OUR STRAYS ASSOCIATION",
   "city": "Brevard",
   "ein": "223483849",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "TRANSYLVANIA ANIMAL ALLIANCE GROUP TAAG INC",
@@ -3162,7 +3170,13 @@
   "name": "GRACIES PLACE CAT SANCTUARY INC",
   "city": "Clayton",
   "ein": "832365770",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "NOAH S HELPERS CORPORATION",
