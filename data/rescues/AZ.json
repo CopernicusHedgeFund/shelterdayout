@@ -6583,13 +6583,37 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "AZ",
-  "org": "Mountain Girl Rescue Inc",
-  "city": "Flagstaff",
   "ein": "821272944",
+  "org": "Mountain Girl Rescue",
+  "city": "Flagstaff",
+  "zip": "86001",
+  "url": "https://mountaingirlrescue.com/",
+  "adopt_url": "https://www.petfinder.com/member/us/az/flagstaff/mountain-girl-rescue-az673/",
+  "apply_url": "https://mountaingirlrescue.com/adopt/",
+  "volunteer_url": "https://mountaingirlrescue.com/volunteer/",
+  "donate_url": "https://mountaingirlrescue.com/donate/",
+  "events_url": "https://mountaingirlrescue.com/events/",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "email_main": "MGRArizona@gmail.com",
+  "phone": "928-606-5095",
+  "volunteer_roles": [
+   "Transport",
+   "Administrative tasks",
+   "Events",
+   "Fostering"
+  ],
+  "about": "Mountain Girl Rescue (MGR) is a 501(c)(3) animal rescue agency based in Flagstaff, Arizona that works with partner agencies, volunteers and veterinarians to place dogs and cats, including litters of puppies. People who want to adopt fill out the dog or cat adoption form and email it to the rescue. It also recruits transport, administrative, event and foster volunteers and shows up at community fundraising events in Flagstaff.",
+  "process": [
+   "Fill out the dog adoption form or the cat adoption form",
+   "Email the completed form to the rescue",
+   "The rescue follows up about the animal"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -6664,22 +6688,55 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "AZ",
-  "org": "Sunshine Dog Rescue Inc",
-  "city": "Cave Creek",
   "ein": "473831860",
+  "org": "Sunshine Dog Rescue",
+  "city": "Phoenix",
+  "url": "https://www.sunshinedogrescue.com/",
+  "adopt_url": "https://www.sunshinedogrescue.com/adopt",
+  "apply_url": "https://www.sunshinedogrescue.com/application",
+  "volunteer_url": "https://www.sunshinedogrescue.com/volunteer",
+  "donate_url": "https://www.sunshinedogrescue.com/donate",
+  "animals": "Dogs",
+  "nonprofit": "501(c)(3)",
+  "requirements": [
+   "No adoption to outdoor-only homes",
+   "Adoption application"
+  ],
+  "focus": "Abused, abandoned and neglected dogs of all ages",
+  "about": "Sunshine Dog Rescue is a 501(c)(3) in the Phoenix, Arizona area that cares for and finds homes for abused, abandoned and neglected dogs of all ages. Its site lists adoptable dogs and puppies, an application, and adoption tips on preparing a home, crate training and settling a new dog in. It does not adopt dogs to outdoor-only homes, and it warns that rescued dogs may be reserved or scared at first and need time to learn a home's rules.",
+  "process": [
+   "Review the adoptable dogs and adoption information",
+   "Submit the adoption application",
+   "The rescue answers questions and matches the dog to the home"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
-  "state": "AZ",
+  "ein": "474909520",
   "org": "Chance Shelter",
   "city": "Surprise",
-  "ein": "474909520",
+  "url": "https://chanceshelter.org",
+  "adopt_url": "https://chanceshelter.org/category/rehoming-available/",
+  "apply_url": "https://chanceshelter.org/adoption-application/",
+  "foster_url": "https://chanceshelter.org/foster/",
+  "volunteer_url": "https://chanceshelter.org/volunteer/",
+  "events_url": "https://chanceshelter.org/events",
+  "animals": "Dogs, Cats",
+  "phone": "602-394-1595",
+  "focus": "Community-based pet rehoming and adoption",
+  "about": "Chance Shelter is a community-based nonprofit in Surprise, Arizona that gives pets a chance at a better life by rehoming and adopting them out. It posts available animals, mostly dogs, in a Rehoming Available section and shows its adopted pets. Adopters fill out an application covering their housing, other pets, veterinarian and pet history. It also takes foster and volunteer applications and runs community events.",
+  "process": [
+   "View the animals available for rehoming",
+   "Submit the adoption application with housing, pet and vet details",
+   "The shelter follows up with you"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -7427,14 +7484,40 @@
   "zip": "86323"
  },
  {
-  "state": "AZ",
+  "ein": "205883650",
   "org": "Ark Cat Sanctuary",
   "city": "Flagstaff",
-  "ein": "205883650",
+  "zip": "86003",
+  "mailing": "PO Box 30098, Flagstaff, AZ 86003",
+  "address": "1121 S Plaza Way, Flagstaff, AZ 86001 (adoption counter inside PetSmart)",
+  "hours": "Mon-Sat 9-1 and 3-8; Sun 10-1 and 3-7",
+  "url": "https://arkcatsanctuary.org",
+  "adopt_url": "https://arkcatsanctuary.org/adopt.html",
+  "foster_url": "https://arkcatsanctuary.org/foster.html",
+  "donate_url": "https://arkcatsanctuary.org/help.html",
+  "animals": "Cats",
+  "nonprofit": "501(c)(3)",
+  "founded": 2006,
+  "phone": "928-613-2090",
+  "placed": "Over 8,000 Northern Arizona cats rescued",
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "rabies vaccine",
+   "combo vaccines"
+  ],
+  "meet": "Most adoptions happen at the adoption counter inside the Flagstaff PetSmart, which typically has 20 to 30 cats; same-day adoptions are usual.",
+  "special": "Older, shy and disabled cats and cats with dietary restrictions",
+  "about": "Ark Cat Sanctuary is a privately run 501(c)(3) cat rescue serving Northern Arizona since 2006 and reports more than 8,000 cats rescued. Most adoptions take place at its counter inside the PetSmart on Plaza Way in Flagstaff, where 20 to 30 cats are on show and staff are there every day for same-day adoptions. Cats are spayed or neutered, microchipped and current on rabies and combo vaccines, with fees it says are below the cost of getting these done locally.",
+  "process": [
+   "Visit the adoption counter at PetSmart in Flagstaff or call",
+   "Meet the cats and kittens",
+   "Adopt, usually the same day"
+  ],
+  "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "zip": "86003"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "AZ",
@@ -7574,10 +7657,18 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "AZ",
+  "ein": "414813337",
   "org": "Dog Rescue Ranch",
   "city": "Casa Grande",
-  "ein": "414813337",
+  "url": "https://www.dogrescueranch.org/",
+  "adopt_url": "https://www.dogrescueranch.org/meet-our-dogs",
+  "apply_url": "https://www.dogrescueranch.org/support-us",
+  "donate_url": "https://www.dogrescueranch.org/support-us",
+  "animals": "Dogs",
+  "nonprofit": "501(c)(3)",
+  "focus": "Abandoned dogs, many small and older dogs",
+  "about": "Dog Rescue Ranch is a 501(c)(3) animal rescue and sanctuary in Casa Grande, Arizona that provides care and shelter for abandoned dogs. Its site lists dogs to meet and a recently adopted gallery of small mixes, terriers and shepherd mixes with notes on how they get along with other dogs and cats. People can adopt through an adoption contract or open their home to foster.",
+  "state": "AZ",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -7767,15 +7858,6 @@
   "org": "Tanta Vida Perros of San Carlos Mexico",
   "city": "Tempe",
   "ein": "933703952",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "AZ",
-  "org": "Catilac Ranch Inc",
-  "city": "Kingman",
-  "ein": "863564204",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -8023,16 +8105,6 @@
  },
  {
   "state": "AZ",
-  "org": "Fyxx Foundation",
-  "city": "Flagstaff",
-  "ein": "832001645",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "zip": "86001"
- },
- {
-  "state": "AZ",
   "org": "Golden Valley Pet Recovery",
   "city": "Golden Valley",
   "ein": "831552442",
@@ -8130,16 +8202,6 @@
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07",
   "zip": "85374"
- },
- {
-  "state": "AZ",
-  "org": "Live Free Ranch",
-  "city": "Flagstaff",
-  "ein": "333757820",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "zip": "86001"
  },
  {
   "state": "AZ",

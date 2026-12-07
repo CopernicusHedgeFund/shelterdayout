@@ -2769,7 +2769,7 @@
   "name": "CATILAC RANCH INC",
   "city": "Kingman",
   "ein": "863564204",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
@@ -2934,7 +2934,8 @@
   "name": "SUNSHINE DOG RESCUE INC",
   "city": "Cave Creek",
   "ein": "473831860",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ALLIANCE FOR ARIZONA ANIMAL PROTECTION",
@@ -2952,7 +2953,8 @@
   "name": "CHANCE SHELTER",
   "city": "Surprise",
   "ein": "474909520",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "GREATER ARIZONA PET SUPPORT",
@@ -3173,7 +3175,8 @@
    "petfinder.com",
    "doobert.com",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CHRISTINES FUND",
@@ -3197,7 +3200,7 @@
   "name": "FYXX FOUNDATION",
   "city": "Flagstaff",
   "ein": "832001645",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "charitynavigator.org",
@@ -3214,7 +3217,7 @@
   "name": "LIVE FREE RANCH",
   "city": "Flagstaff",
   "ein": "333757820",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
@@ -3225,7 +3228,8 @@
   "name": "MOUNTAIN GIRL RESCUE INC",
   "city": "Flagstaff",
   "ein": "821272944",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MYRICAL RANCH CAT SANCTUARY",
@@ -3383,7 +3387,8 @@
    "petfinder.com",
    "adoptapet.com",
    "mapquest.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GINGERS PARROTS INC",
@@ -3557,7 +3562,7 @@
   "name": "R AND R PET SANCTUARY",
   "city": "Lk Havasu Cty",
   "ein": "832709119",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "3R RESCUE",
@@ -3792,7 +3797,8 @@
    "bullheadcityaz.gov",
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "MISSION PAWSIBLE FOUNDATION",
