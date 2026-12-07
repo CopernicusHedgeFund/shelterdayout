@@ -1045,19 +1045,32 @@
   "name": "NOVAS REASON PIT RESCUE",
   "city": "Glenwood",
   "ein": "992540258",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bonfire.com"
+  ]
  },
  {
   "name": "PAWS OF GLENWOOD",
   "city": "Glenwood",
   "ein": "923954401",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "getbuddy.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "RESCUE & WELFARE TRUST FUND OF THE BULL TERRIER CLUB OF AMERICA",
   "city": "Glenwood",
   "ein": "270912779",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "LONE PINE RANCH ANIMAL SHELTER",
@@ -1135,19 +1148,27 @@
   "name": "NW ARKANSAS RESCUE OF CANINES",
   "city": "Harrison",
   "ein": "475430728",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "OZARK HOMEWARD BOUND",
   "city": "Harrison",
   "ein": "800594266",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "werescue.pet",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "OZARK HUMANE SOCIETY INC",
   "city": "Harrison",
   "ein": "710415699",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "TRACY ACRES EQUINE SANCTUARY",
@@ -1278,19 +1299,30 @@
   "name": "ARC ANGELS FOR ANIMALS",
   "city": "Jonesboro",
   "ein": "811755162",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "animalrescuedirectory.net",
+   "jonesbororightnow.com"
+  ]
  },
  {
   "name": "ARKANSAS PET SAVERS",
   "city": "Jonesboro",
   "ein": "823146422",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "own site in results"
+  ]
  },
  {
   "name": "BIG HEART ANIMAL RESCUE",
   "city": "Jonesboro",
   "ein": "861447719",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "CAT ADVOCATES OF NEA",
@@ -1302,7 +1334,8 @@
   "name": "NORTHEAST ARKANSAS HUMANE ASSOCIATION",
   "city": "Jonesboro",
   "ein": "710621263",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "WYNNE FRIENDS OF ANIMALS",
@@ -1782,25 +1815,44 @@
   "name": "LOUIS ANIMAL FOUNDATION INC",
   "city": "Mountain Home",
   "ein": "611432691",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "gofundme.com",
+   "petshelters.org"
+  ]
  },
  {
   "name": "OZARK DOGS RESCUE ORGANIZATION",
   "city": "Mountain Home",
   "ein": "271198340",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "mydogrescue.com",
+   "nonprofitfacts.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "OZARK MUTTS AND STUFF",
   "city": "Mountain Home",
   "ein": "320220515",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "halepetdoor.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "LOVE FOR WHISKERS AND PAWS",
   "city": "Mountain View",
   "ein": "822547010",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "ROSCO P COAL TRAINS COMMUNITY OUTREACH",
@@ -1812,7 +1864,8 @@
   "name": "STONE COUNTY HUMANE SOCIETY INC",
   "city": "Mountain View",
   "ein": "710825609",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "SHEPHERD MOUNTAIN HORSE RESCUE INC",
@@ -1836,7 +1889,8 @@
   "name": "ARKANSAS CHIHUAHUA RESCUE",
   "city": "N Little Rock",
   "ein": "461182074",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "HAULING TAIL RESCUE",
@@ -1848,19 +1902,28 @@
   "name": "HENDERSON HOME ANIMAL RESCUE CORPORATION",
   "city": "N Little Rock",
   "ein": "333879718",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "LITTLE LOVES RABBIT RESCUE AND EDUCATION",
   "city": "N Little Rock",
   "ein": "934401012",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "rabbit rescue only"
  },
  {
   "name": "SHERWOOD ANIMAL SHELTER HELPERS INC",
   "city": "N Little Rock",
   "ein": "462048212",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "intellispect.co",
+   "sherwoodar.gov",
+   "sheltermanager.com"
+  ]
  },
  {
   "name": "SWA PAWS",
@@ -1890,25 +1953,39 @@
   "name": "870 CAT DADDY",
   "city": "Paragould",
   "ein": "331543427",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "rescuetherescues.com",
+   "catster.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "HELENS HEART FOR PAWS",
   "city": "Paragould",
   "ein": "333683901",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "rescuetherescues.com",
+   "taxexemptworld.com",
+   "yelp.com"
+  ]
  },
  {
   "name": "HENRY WRINKLES FOUNDATION",
   "city": "Paragould",
   "ein": "270629166",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "PARAGOULD ANIMAL WELFARE SOCIETY INC",
   "city": "Paragould",
   "ein": "710820083",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "FURGET ME NOT",
