@@ -4598,7 +4598,8 @@
   "name": "BLIND CAT RESCUE & SANCTUARY INC",
   "city": "Saint Pauls",
   "ein": "203410498",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site: cat sanctuary"
  },
  {
   "name": "NEW BEGININGS ANIMAL SANCTUARY",
@@ -4626,7 +4627,9 @@
   "name": "PAMPERED PETS RESCUE INC",
   "city": "Saint Pauls",
   "ein": "201372097",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guessed page is an IRS-data stub"
  },
  {
   "name": "CAROLINA ANIMAL NETWORK",
@@ -4883,7 +4886,8 @@
    "bbb.org",
    "bringfido.com",
    "thepetbrigade.com (different business)"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CATMAN-2 INC",
@@ -5103,7 +5107,8 @@
   "name": "LENOIR COUNTY SPCA INC",
   "city": "Kinston",
   "ein": "510185521",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PAWSITIVE CHANGES INC",
@@ -5134,13 +5139,14 @@
   "name": "FELINE HOPE ANIMAL SHELTER INC",
   "city": "Kitty Hawk",
   "ein": "562082507",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "regionaldirectory.us",
    "thecoastlandtimes.com",
    "propublica.org"
-  ]
+  ],
+  "note": "guessed site: spay/neuter and TNR"
  },
  {
   "name": "N E S T INC",
@@ -5198,7 +5204,8 @@
   "name": "PITTY RESCUE INC",
   "city": "Leland",
   "ein": "272352996",
-  "status": "done"
+  "status": "out_of_state",
+  "note": "guessed site: operates in NJ"
  },
  {
   "name": "HUNGRY PET FOOD BANK OF WILSON COUNTY",
@@ -5310,13 +5317,14 @@
   "name": "RED PAW FARM RESCUE",
   "city": "Mint Hill",
   "ein": "923788010",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "benevity.org",
    "chewy.com"
-  ]
+  ],
+  "note": "guessed site: breeder"
  },
  {
   "name": "SAMMYS HAVEN PIGEON RESCUE",
@@ -5459,7 +5467,8 @@
    "petfinder.com",
    "adoptapet.com",
    "heartfoothillsrescue.pages.dev (unverified)"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WANDERING HEARTS RESCUE",
@@ -5733,13 +5742,14 @@
   "name": "SCARLET OAK FARMS INC",
   "city": "Ayden",
   "ein": "830671114",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "patreon.com",
    "gofundme.com",
    "aspca.org"
-  ]
+  ],
+  "note": "guessed site: hound sanctuary"
  },
  {
   "name": "AUSTIN VETERINARY OUTREACH & RESCUE INC",
