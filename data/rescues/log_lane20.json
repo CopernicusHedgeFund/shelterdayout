@@ -12,5 +12,19 @@
   "skipped": 0,
   "todo_left": 213,
   "note": "Every result list was directories (adoptapet, petfinder, chewy, causeiq, bestfriends); no group own site or own-site mention seen. Wrong-org matches (Safehaven Humane Society OR, Bubbas Rescue AR) rejected. Stopped for context room, not because search failed."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OK",
+  "step": "3b search method, lane 20 (second run)",
+  "groups_checked": 14,
+  "searches_run": 28,
+  "records_saved": 14,
+  "with_page": 0,
+  "name_only": 14,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 199,
+  "note": "Two searches per group (name+state, then official-website query); every result list was directories (petfinder, adoptapet, chewy, bestfriends, ngobase, news); no own-site mention seen. Short run: stopped because result lists filled context, not because search failed. Pre-read OK parts already all done."
  }
 ]
