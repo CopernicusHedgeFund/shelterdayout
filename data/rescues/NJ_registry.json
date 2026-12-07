@@ -275,7 +275,8 @@
   "name": "MOUNT LAUREL LODGE 191 FOUNDATION INC",
   "city": "Mount Laurel",
   "ein": "843481670",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "fraternal lodge foundation; 1 search, no rescue activity seen (lane 9, 2026-12-07)"
  },
  {
   "name": "PINEY PAWS RESCUE INC",
@@ -298,7 +299,13 @@
   "name": "RANDALLS RESCUES",
   "city": "Mount Laurel",
   "ein": "455189759",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "ALL FUR ONE PET RESCUE & ADOPTIONS",
@@ -346,7 +353,12 @@
   "name": "POINT PAWS",
   "city": "Toms River",
   "ein": "272845355",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "FOWA RESCUE INC",
@@ -370,31 +382,58 @@
   "name": "ONLY KINDNESS INC",
   "city": "Wayne",
   "ein": "202383344",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gofundme.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "PEOPLE FOR ANIMAL WELLNESS",
   "city": "Wayne",
   "ein": "832951017",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PET ADOPTION THRU CARING HANDS INC",
   "city": "Wayne",
   "ein": "223091333",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "propublica.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "ROUGH RAGGIES",
   "city": "Wayne",
   "ein": "414999877",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "none relevant"
+  ]
  },
  {
   "name": "STRAY PAWS FOUNDATION INC",
   "city": "Wayne",
   "ein": "332059994",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "ANIMAL ASSISTANCE",
@@ -406,7 +445,8 @@
   "name": "BARNYARD SANCTUARY A NJ NONPROFIT CORPORATION",
   "city": "Blairstown",
   "ein": "271730954",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm-animal sanctuary (goats etc.), 1 search; not a dog/cat adopter (lane 9, 2026-12-07)"
  },
  {
   "name": "BUDDHA DOG RESCUE & RECOVERY INC",
@@ -418,7 +458,13 @@
   "name": "FORGOTTEN TAILS INC",
   "city": "Blairstown",
   "ein": "462721912",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "MARGO FOR ANIMALS",
@@ -430,25 +476,48 @@
   "name": "SAFE HOUNDS BEAGLE RESCUE INC",
   "city": "Blairstown",
   "ein": "421676022",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gofundme.com",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "WHITSEND ANIMAL RESCUE INC",
   "city": "Blairstown",
   "ein": "394042994",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "jotform.com",
+   "bbb.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "CALLING ALL CATS RESCUES INC",
   "city": "Jackson",
   "ein": "900756121",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "charitynavigator.org",
+   "idealist.org"
+  ]
  },
  {
   "name": "LUV2HOWL ANIMAL RESCUE",
   "city": "Jackson",
   "ein": "203664525",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "PUPPY MILL AWARENESS DAY",
@@ -460,13 +529,24 @@
   "name": "VOLUNTEER AUXILIARY OF ANIMAL SHELTERS INC",
   "city": "Jackson",
   "ein": "223017939",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "WAGS-JACKSON NJ NON-PROFIT CORPORATION",
   "city": "Jackson",
   "ein": "900976957",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "WILD EXOTICS ANIMAL REFUGE",
@@ -478,7 +558,12 @@
   "name": "WILMA S ORPHANS INCORPORATED",
   "city": "Jackson",
   "ein": "205635358",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "ANIMAL LIFELINE INC",
@@ -490,7 +575,12 @@
   "name": "BELLY RUBS SENIOR DOG SANCTUARY INC",
   "city": "Marlton",
   "ein": "332014287",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "70and73.com"
+  ]
  },
  {
   "name": "MATCH DOG RESCUE",
@@ -508,13 +598,24 @@
   "name": "NIRVANA ANIMAL LIBERATION",
   "city": "Marlton",
   "ein": "833065768",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "PURRS IN THE PINES CAT SANCTUARY INC",
   "city": "Marlton",
   "ein": "393570313",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "TRUSTRESCUE ORG INC",
