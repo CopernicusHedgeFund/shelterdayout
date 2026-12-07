@@ -342,5 +342,24 @@
    "SC": 0
   },
   "note": "page reader not used (no own sites found); first 4 groups 3 searches each, next 4 groups 2 combined searches (name+city, then adopt+official website); stopped for context limits, search tool still answering; Willow Farms left todo; American Lurcher pre-read guess already rejected"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "AL",
+  "step": "3b search (lane 14, late run)",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "searches_run": 0,
+  "todo_left": {
+   "AL": 158,
+   "CT": 17,
+   "VT": 49,
+   "SC": 0
+  },
+  "note": "WebSearch returned HTTP 429 rate limit on every call (4 parallel, then single retries after 65s and 150s waits); stopped per rules, no group marked, all left todo"
  }
 ]
