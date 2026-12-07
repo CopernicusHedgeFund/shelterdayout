@@ -780,5 +780,19 @@
   "todo_left": 0,
   "note": "lane 6: re-verified by EIN against rescue-pages indexes: 0 pre-read groups todo in all six states; no parts left. Remaining todo groups in these states have no pre-read and belong to other lanes' search_lanes (AZ=7, WA=15, SC=14, NV=2, NE=10, AK=5); this firing was limited to the fast path.",
   "_run": "lane6-s53"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OH",
+  "step": "3b search",
+  "groups_checked": 10,
+  "records_saved": 10,
+  "with_page": 0,
+  "name_only": 10,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 150,
+  "note": "lane 6: no pre-read parts left in AZ/WA/SC/NV/NE/AK; searched OH (search_lanes OH/MD/HI=6), 3 searches per group, all directory-only results",
+  "_run": "lane6-s54"
  }
 ]
