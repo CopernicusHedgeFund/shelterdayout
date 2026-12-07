@@ -5257,15 +5257,6 @@
  },
  {
   "state": "NC",
-  "org": "Help Meowt Catawba",
-  "city": "Newton",
-  "ein": "393653923",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NC",
   "org": "Reverie Rescue and Retirement",
   "city": "Newton",
   "ein": "415154962",
@@ -6252,15 +6243,6 @@
  },
  {
   "state": "NC",
-  "org": "Freedom German Shepherd Rescue",
-  "city": "La Grange",
-  "ein": "831380352",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NC",
   "org": "Angels Needed Inc",
   "city": "La Grange",
   "ein": "831655889",
@@ -6461,15 +6443,6 @@
  },
  {
   "state": "NC",
-  "org": "Mt. Pleasant Animal Rescue",
-  "city": "Mount Pleasant",
-  "ein": "320511734",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NC",
   "org": "Avery County NC Humane Society",
   "city": "Newland",
   "ein": "561321762",
@@ -6509,15 +6482,6 @@
   "org": "Carteret County Humane Society Inc",
   "city": "Newport",
   "ein": "561198808",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NC",
-  "org": "Misplaced Mutts",
-  "city": "Newport",
-  "ein": "815232799",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -7046,15 +7010,6 @@
  },
  {
   "state": "NC",
-  "org": "Mitchell County Animal Rescue Inc",
-  "city": "Spruce Pine",
-  "ein": "561432402",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NC",
   "org": "Symphony Animal Foundation",
   "city": "Swansboro",
   "ein": "208967065",
@@ -7121,15 +7076,6 @@
   "org": "Home & Heart Senior Pet Rescue & Fo Undation",
   "city": "Tryon",
   "ein": "475026501",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NC",
-  "org": "Paws Prayers & Promises",
-  "city": "Tryon",
-  "ein": "474613589",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -7619,6 +7565,253 @@
   ],
   "state": "NC",
   "ein": "561983115",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "NC",
+  "org": "Help Meowt Catawba",
+  "city": "Newton",
+  "foster_based": true,
+  "url": "https://helpmeowtcatawba.org",
+  "adopt_url": "https://helpmeowtcatawba.org/adoption-process-and-fees/",
+  "apply_url": "https://helpmeowtcatawba.org/cat-adoption/",
+  "foster_url": "https://helpmeowtcatawba.org/foster-with-us/",
+  "volunteer_url": "https://helpmeowtcatawba.org/volunteer-with-us/",
+  "donate_url": "https://helpmeowtcatawba.org/donate",
+  "events_url": "https://helpmeowtcatawba.org/paw-ty-schedule/",
+  "animals": "Cats",
+  "focus": "cats and kittens in a cat cafe and lounge",
+  "serves": "Newton and the Catawba County area, North Carolina",
+  "fees": "Adoption fee $175 per cat",
+  "included": [
+   "spay/neuter",
+   "distemper vaccine",
+   "rabies vaccine",
+   "microchip",
+   "FIV/FeLV test",
+   "dewormer",
+   "flea treatment"
+  ],
+  "meet": "Visitors meet adoptable cats in two cat lounges at the Newton cat cafe; a lounge pass buys time with the cats, and a cat-free coffee shop has viewing windows.",
+  "about": "Help Meowt Catawba is a cat rescue in Newton, NC that runs a cat cafe where people can meet and adopt cats. The cafe has a cat-free coffee shop and two cat lounges, and its sales help pay for food, medical care and enrichment for the adoptable cats. Beyond adoptions the group does trap-neuter-return and feeds feral colonies in its community, and it takes foster homes and volunteers. Every cat gets a spay or neuter, vaccines, a microchip and testing before going home.",
+  "process": [
+   "Browse the adoptable cats on the website or visit the cat lounge",
+   "Submit the online cat adoption application",
+   "Meet the cat you are matched with",
+   "Pay the $175 adoption fee and take your cat home"
+  ],
+  "services": [
+   "cat cafe and lounge",
+   "TNR",
+   "feral colony feeding",
+   "cat boarding",
+   "private events"
+  ],
+  "address": "4025 W NC 10 Hwy, Newton, NC",
+  "phone": "828-215-0261",
+  "volunteer_roles": [
+   "volunteer",
+   "foster"
+  ],
+  "ein": "393653923",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "NC",
+  "org": "Freedom German Shepherd Rescue",
+  "city": "La Grange",
+  "foster_based": true,
+  "url": "https://freedomgermanshepherdrescue.org",
+  "adopt_url": "https://freedomgermanshepherdrescue.org/howtoadopt.html",
+  "foster_url": "https://freedomgermanshepherdrescue.org/foster.html",
+  "animals": "Dogs",
+  "focus": "German Shepherds and German Shepherd mixes",
+  "serves": "North Carolina and South Carolina residents",
+  "adopt_area_rule": "adopts only to residents of North Carolina and South Carolina",
+  "nonprofit": "501(c)(3)",
+  "meet": "The foster parent invites approved adopters to a meet and greet; adopters must bring their entire family including all pets.",
+  "about": "Freedom German Shepherd Rescue is a volunteer-run German Shepherd rescue in La Grange, NC. It takes in neglected, abused and abandoned German Shepherds and mixes from shelters, owners who can no longer keep them and partner rescues. Dogs live with foster families who provide medical care, food and basic training until adoption. The group adopts only to people in North Carolina and South Carolina, and its application process is thorough, including vet checks, a phone interview and a home visit.",
+  "process": [
+   "Submit the application acknowledgement, application fee and application",
+   "A volunteer checks vet records for your current and past pets",
+   "Pass a phone interview with an adoption coordinator",
+   "Pass the home visit",
+   "Meet the dog with your whole family, then start a two-week trial"
+  ],
+  "requirements": [
+   "adopter must be 18 or older",
+   "current and past pets vetted, altered and up to date on rabies and DHPP",
+   "dogs on heartworm prevention",
+   "bring entire household including pets to the meet and greet",
+   "electronic fences not counted as fencing",
+   "NC or SC residents only"
+  ],
+  "home_visit": true,
+  "trial_adoption": "Two-week trial period with the dog unless otherwise noted",
+  "email_main": "info@freedomgsrescue.org",
+  "ein": "831380352",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "NC",
+  "org": "Mt. Pleasant Animal Rescue",
+  "city": "Mt Pleasant",
+  "url": "https://www.mtpleasantanimalrescue.org/",
+  "adopt_url": "https://www.mtpleasantanimalrescue.org/adoption-process",
+  "apply_url": "https://form.jotform.com/213633516976160",
+  "foster_url": "https://www.mtpleasantanimalrescue.org/foster",
+  "volunteer_url": "https://www.mtpleasantanimalrescue.org/volunteer",
+  "donate_url": "https://www.mtpleasantanimalrescue.org/donate",
+  "events_url": "https://www.mtpleasantanimalrescue.org/events",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "focus": "cats, kittens, dogs and puppies",
+  "fees": "Dogs and puppies $195; cats and kittens $110",
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "microchip",
+   "other medical care"
+  ],
+  "meet": "A meet and greet is arranged by the rescue once the application is approved, at the adoption center.",
+  "about": "Mt. Pleasant Animal Rescue is a nonprofit cat and dog rescue in Mt. Pleasant, NC with its own adoption center. It lists adoptable dogs, puppies, cats and kittens on its website, and also runs a pet food bank and a shelter supplies drive. Adopters apply online before meeting any animal, and references are checked. The rescue does not adopt to outside-only homes and may match some dogs to homes with fences.",
+  "process": [
+   "Read the adoption requirements",
+   "Submit the online adoption application",
+   "Meet and greet once approved",
+   "Sign the adoption contract and pay the fee"
+  ],
+  "requirements": [
+   "application completed before meeting a pet",
+   "vet and personal references checked",
+   "adopters at least 21",
+   "no outside-only homes",
+   "landlord approval verified for renters",
+   "some dogs need a fenced yard"
+  ],
+  "services": [
+   "pet food bank"
+  ],
+  "address": "8750 East Franklin Street, Mt Pleasant, NC 28124",
+  "zip": "28124",
+  "email_main": "mtpleasantanimalrescue@aol.com",
+  "ein": "320511734",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "NC",
+  "org": "Misplaced Mutts",
+  "city": "Newport",
+  "foster_based": true,
+  "url": "https://www.misplacedmutts.com/",
+  "adopt_url": "https://www.misplacedmutts.com/adoptablemutts",
+  "apply_url": "https://www.misplacedmutts.com/application",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "focus": "dogs and cats from shelters and the streets",
+  "serves": "Carteret County, North Carolina",
+  "meet": "Dogs live in foster homes; approved applicants are matched and start with a trial run.",
+  "about": "Misplaced Mutts is a volunteer-powered 501(c)(3) animal rescue based in Carteret County, NC, near Newport and Beaufort. It saves dogs and cats from shelters, the streets and poor situations across North Carolina and keeps them in foster homes, working on house training, crate training and basic manners before adoption. The group also sponsors a veterinary clinic partnership and takes drop-off donations at local businesses around the county.",
+  "process": [
+   "Fill out the dog application",
+   "The board reviews applications",
+   "Accepted applicants are notified for a trial run",
+   "Sign the adoption contract and email it back"
+  ],
+  "trial_adoption": "accepted applicants are notified for a trial run",
+  "email_main": "misplacedmutts@gmail.com",
+  "mailing": "PO Box 58, Beaufort, NC 28516",
+  "zip": "28516",
+  "ein": "815232799",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "NC",
+  "org": "Mitchell County Animal Rescue",
+  "city": "Spruce Pine",
+  "url": "https://www.mitchellcountyanimalrescue.org/",
+  "adopt_url": "https://www.mitchellcountyanimalrescue.org/adopt",
+  "foster_url": "https://www.mitchellcountyanimalrescue.org/fostering",
+  "volunteer_url": "https://www.mitchellcountyanimalrescue.org/volunteer",
+  "events_url": "https://www.mitchellcountyanimalrescue.org/events",
+  "animals": "Dogs, Cats, small animals",
+  "serves": "Mitchell County, NC; adopts out of area but does not ship animals",
+  "adopt_area_rule": "adopts out of area, but adopters must travel to meet the pet; no shipping",
+  "fees": "Adult dogs $100 (adult hounds $25); puppies $250; kittens $50 each or 2 for $75; adult cats $30",
+  "included": [
+   "spay/neuter",
+   "deworming",
+   "vaccinations including rabies",
+   "microchip"
+  ],
+  "meet": "Meet pets at the Spruce Pine shelter; call ahead to confirm a pet is still available.",
+  "about": "Mitchell County Animal Rescue is a nonprofit animal shelter and rescue in Spruce Pine, NC, contracted by Mitchell County to run the county shelter. It takes in animals of all breeds, ages and conditions, and its 2024 results include 428 adoptions, 454 transfers to other rescues and 141 pets placed in foster care. It also offers low-cost spay/neuter, rabies clinics, a pet food bank and a lost and found service.",
+  "process": [
+   "Fill out the dog, cat and small animal application online or at the shelter",
+   "A staff member contacts you to discuss the adoption and authorize payment",
+   "Pay the adoption fee",
+   "Take your spayed or neutered, vaccinated, microchipped pet home"
+  ],
+  "services": [
+   "low-cost spay/neuter",
+   "rabies vaccine clinics",
+   "pet food bank",
+   "lost and found",
+   "animal cruelty investigation"
+  ],
+  "placed": "428 adopted in 2024",
+  "address": "2492 US Highway 19E, Spruce Pine, NC 28777",
+  "mailing": "PO Box 308, Spruce Pine, NC 28777",
+  "zip": "28777",
+  "phone": "828-765-6952",
+  "email_main": "info@mitchellcountyanimalrescue.org",
+  "ein": "561432402",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "NC",
+  "org": "Paws, Prayers & Promises",
+  "city": "Tryon",
+  "url": "https://www.pawsprayersandpromises.org/",
+  "adopt_url": "https://www.pawsprayersandpromises.org/adopt",
+  "foster_url": "https://www.pawsprayersandpromises.org/foster",
+  "volunteer_url": "https://www.pawsprayersandpromises.org/volunteer",
+  "donate_url": "https://www.pawsprayersandpromises.org/donate",
+  "animals": "Cats",
+  "focus": "cats, barn cats and community cats",
+  "fees": "Adoption fee is a donation of your choice",
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "up-to-date vet care"
+  ],
+  "meet": "Contact the rescue to arrange a meeting; some cats are shown at its P3 retail shop in Landrum.",
+  "about": "Paws, Prayers & Promises is a cat rescue in Tryon, NC. It places spayed, neutered and microchipped cats that are up to date on vet care, and asks for a donation of the adopter's choice as the adoption fee. The group also runs trap-neuter-return programs for community cats, places barn cats, runs a retail shop that supports the rescue, and offers pet sponsorship, foster and volunteer options.",
+  "process": [
+   "Look at the adoptable cats on the website",
+   "Contact the rescue to arrange a meeting",
+   "Meet the cat",
+   "Give an adoption donation and take the cat home"
+  ],
+  "services": [
+   "TNR",
+   "barn cat placement",
+   "lost and found pets"
+  ],
+  "email_main": "pawsprayersandpromises@gmail.com",
+  "ein": "474613589",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
