@@ -682,5 +682,19 @@
   "todo_left": 160,
   "note": "lane 6: pre-read parts and address pass for AZ WA SC NV NE AK already finished (no parts left); 3 searches per group; 1 own-site group (Cause for Canines) read with page reader; 4 not_rescue (rabbit, goat, bee, fiber/no dog-cat presence)",
   "_run": "lane6-s46"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "AZ WA SC NV NE AK",
+  "step": "3a fast path",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "lane 6: every pre-read group in all six lane-6 states is already done and no record lacks addr_pass; no parts left. Search method (OH, MD, HI) not run: this firing's prompt limited it to the pre-read fast path",
+  "_run": "lane6-s47"
  }
 ]
