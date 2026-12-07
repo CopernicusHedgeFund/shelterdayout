@@ -807,7 +807,13 @@
   "name": "ANIMAL WELFARE LEAGUE INC",
   "city": "Richmond",
   "ein": "351007732",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "HOME FOR FRIENDLESS ANIMALS INC",
@@ -951,7 +957,13 @@
   "name": "HELP THE ANIMALS INC",
   "city": "Richmond",
   "ein": "351772951",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "OWEN COUNTY HUMANE SOCIETY INC",
@@ -1331,7 +1343,13 @@
   "name": "KOAS LEGACY PROJECT INC",
   "city": "Richmond",
   "ein": "393962635",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "THE BLIND EYE RESCUE",
@@ -2982,7 +3000,9 @@
   "name": "INDEPENDENT SOCAL FRENCH BULLDOG RESCUE INC",
   "city": "South Bend",
   "ein": "883037011",
-  "status": "todo"
+  "status": "out_of_state",
+  "q": 1,
+  "note": "Search results show it operates in Southern California (Lake Matthews / Los Angeles on adoptapet, chewy); IRS city South Bend only"
  },
  {
   "name": "WOLFPACK RESCUE INC",
