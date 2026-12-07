@@ -1241,7 +1241,6 @@
   "city": "Grand Island",
   "url": "https://cnhs-gi.com/",
   "adopt_url": "https://cnhs-gi.com/Adopt/Dogs-at-CNHS",
-  "foster_url": "https://cnhs-gi.com/Get-Involved/Foster",
   "animals": "Dogs, Cats",
   "focus": "open-admission shelter with foster care and animal control services",
   "phone": "308.385.5305",
@@ -1273,7 +1272,6 @@
   "city": "Scottsbluff",
   "url": "https://panhandlehumanesociety.org",
   "adopt_url": "https://panhandlehumanesociety.org/adopt/adoptable-dogs",
-  "foster_url": "https://panhandlehumanesociety.org/",
   "animals": "Dogs, Cats",
   "focus": "open-intake shelter using the Five Freedoms and fear-free handling",
   "phone": "308-635-0922",
@@ -1372,7 +1370,6 @@
   "animals": "Dogs, Cats",
   "focus": "foster-based dog and cat rescue",
   "foster_based": true,
-  "home_visit": false,
   "requirements": [
    "online adoption application first",
    "all household members and dogs attend the adoption appointment"
@@ -1393,6 +1390,65 @@
    "Wait for approval",
    "Attend a Saturday appointment with the whole household and dogs",
    "Finalize the adoption"
+  ],
+  "state": "NE",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "843359098",
+  "org": "Happy Dogz Rescue",
+  "city": "Beatrice",
+  "url": "https://happydogzrescue.org",
+  "apply_url": "https://form.jotform.com/213203343719146",
+  "animals": "Dogs",
+  "focus": "abandoned dogs",
+  "email_main": "happydogzrescue@gmail.com",
+  "about": "Happy Dogz Rescue in Beatrice, Nebraska says its mission is saving and rehoming abandoned dogs by providing shelter, care and love. Its website offers an online adoption application and a donation page, and invites visitors to get in touch or visit in person. The site gives few further details about its process, fees or animals.",
+  "process": [
+   "Complete the online adoption application",
+   "Contact the rescue by email"
+  ],
+  "state": "NE",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "881424170",
+  "org": "Guardians For Felines",
+  "city": "Lincoln",
+  "url": "https://guardiansforfelines.org",
+  "adopt_url": "https://guardiansforfelines.org/adoptable-cats",
+  "apply_url": "https://guardiansforfelines.org/application-to-adopt",
+  "volunteer_url": "https://guardiansforfelines.org/volunteer",
+  "donate_url": "https://guardiansforfelines.org/donate",
+  "animals": "Cats",
+  "focus": "cats and kittens, foster-based, with trap-neuter-return volunteering",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "fees": "Adoption fee $100",
+  "included": [
+   "veterinary exam",
+   "deworming",
+   "flea, tick and mite treatment if needed",
+   "spay/neuter before adoption",
+   "FeLV/FIV test",
+   "rabies and distemper vaccines",
+   "microchip"
+  ],
+  "foster_terms": "Fosters receive food, supplies and medical care from the rescue.",
+  "volunteer_roles": [
+   "foster home",
+   "trap-neuter-return"
+  ],
+  "about": "Guardians For Felines is a Lincoln, Nebraska cat rescue started by a small group of friends who have rescued cats for more than 13 years. Cats and kittens live in foster homes supplied with food, supplies and medical care. The adoption fee is $100 and covers a vet exam, spay or neuter, FeLV and FIV testing, vaccines and a microchip, and cats are not adopted out until they are altered. Volunteers can also help with trap-neuter-return.",
+  "process": [
+   "Browse the adoptable cats",
+   "Submit the application to adopt",
+   "Pay the $100 adoption fee after the cat is spayed or neutered",
+   "Take your cat home"
   ],
   "state": "NE",
   "source": "irs",
