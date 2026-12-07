@@ -8278,12 +8278,13 @@
   "name": "ANIMAL PARTY RESCUE INC",
   "city": "Tehachapi",
   "ein": "320600462",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "gofundme.com",
    "adoptapet.com"
-  ]
+  ],
+  "note": "placeholder page, no rescue activity"
  },
  {
   "name": "BIG SKY ANIMAL RESCUE",
@@ -9230,7 +9231,8 @@
   "name": "CASA DE LOVE ANIMAL RESCUE",
   "city": "Redding",
   "ein": "823463227",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HEROIC HEARTS ANIMAL RESCUE",
@@ -9668,7 +9670,8 @@
   "name": "NCO RESCUE",
   "city": "Anaheim",
   "ein": "424143096",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "OC COMMUNITY CATS",
@@ -10229,7 +10232,8 @@
   "name": "DOGGIE BONEZ INC",
   "city": "San Juan Capo",
   "ein": "813709325",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "OTRA-MAS",
@@ -11225,7 +11229,8 @@
   "saw": [
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GREEN DOG FOUNDATION",
@@ -11249,7 +11254,8 @@
    "petfinder.com",
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PURRFECT FIT CAT RESCUE",
@@ -12345,12 +12351,13 @@
   "name": "RILEYS DOG RESCUE",
   "city": "Spring Valley",
   "ein": "423959206",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "note": "dog food support, not an adopting rescue"
  },
  {
   "name": "SOUTHWESTERN ROTTWEILER CLUB OF SAN DIEGO",
