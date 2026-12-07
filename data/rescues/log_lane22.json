@@ -132,5 +132,19 @@
   "todo_left": 422,
   "searches": 0,
   "note": "WebSearch returned HTTP 429 (rate limited) on 3 tries spread over ~4 minutes; stopped per rules, all groups left todo. AR has none left."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "VA",
+  "step": "3b search method",
+  "groups_checked": 26,
+  "records_saved": 26,
+  "with_page": null,
+  "name_only": 24,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 398,
+  "searches": 78,
+  "note": "26 Manassas/Chesapeake/Fredericksburg/Henrico groups, 3 searches each (Blue Ridge Greyhound 1). Full record: CARE (care-cats.org). Blue Ridge Greyhound (brga.squarespace.com) saved with url + reread:true (reader failed twice). Squeaky Clean Fresh Start, Ring Dog Rescue and VietPAWS had 2 searches and stay todo. WebSearch returned HTTP 429 repeatedly over ~10 minutes; stopped per rules, rest left todo."
  }
 ]
