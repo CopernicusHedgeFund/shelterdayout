@@ -77,6 +77,17 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
    - never edit `registries.json` or `irs_order.json` for an IRS state (their entries are already written);
    - never run `build.py`, `rescue_site.py` or commit anything under `dist*`; commit data files only;
    - push with `git pull -q --rebase origin main && git push -q origin HEAD:main`, and on a rejected push just pull and push again.
+3a-0. **Pre-read pages keep arriving, and EVERY lane uses them (changed Dec 7 2026).** Two jobs now add new parts to the
+   `rescue-pages` branch while the sweep runs: a re-read of websites that failed to load, and a "website guess" job that tries
+   the web address a group's name suggests (ANIMAL LOVERS OF EDISTO -> animalloversofedisto.com) and keeps it only when the page
+   names the group, its city or state, and pets. So at the START of every run, EVERY lane (1 to 22, whatever its prompt says about
+   having no pre-read parts) does step 3a for the states marked with its number in `search_lanes` (NOT the old `lanes` list, so
+   two lanes never write the same state's files), and only then searches. Two extra rules for these new parts:
+   - `index.json` has `guessed` (EIN -> the guessed address). A guessed group whose record has no `url` is to be written as a
+     full record from its part EVEN IF its registry row already says `done` (it was saved name-only before the site was found):
+     replace the name-only record, keep the row `done`, and add `"from_guess": true` to the row.
+   - A guess can be wrong. Before using a guessed part, check its page text is really this group (same name, same city or state).
+     If it is another organisation, write nothing from it and put `"guess_rejected": true` on the registry row.
 3a. **FAST PATH, do this before anything else in step 3b (added Dec 4 2026, 9:15am).** About a quarter of the IRS groups gave the
    IRS their own website address, and those sites have ALREADY been read for you. No searching, no page reader, no WebFetch:
    - `git fetch -q origin rescue-pages && git show origin/rescue-pages:<ST>/index.json` gives `parts` (how many part files) and

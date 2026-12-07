@@ -11,6 +11,10 @@ on:
         description: "true = only retry sites that did not load before, adding new parts"
         required: false
         default: "false"
+      guess:
+        description: "true = for groups with no website on record, try the web address their name suggests and read it when it is really theirs"
+        required: false
+        default: "false"
 permissions:
   contents: write
 jobs:
@@ -26,6 +30,7 @@ jobs:
         env:
           STATES: ${{ inputs.states }}
           RETRY: ${{ inputs.retry }}
+          GUESS: ${{ inputs.guess }}
         run: python3 -I tools/rescue_prefetch.py
       - name: Save
         if: always()
@@ -35,7 +40,7 @@ jobs:
           for try in 1 2 3 4 5; do
             rm -rf /tmp/rp
             git clone -q --depth 1 -b rescue-pages "$R" /tmp/rp 2>/dev/null || (mkdir /tmp/rp && cd /tmp/rp && git init -q -b rescue-pages && git remote add origin "$R")
-            cd /tmp/rp && for d in "$GITHUB_WORKSPACE"/out/*/; do s=$(basename "$d"); if [ "${{ inputs.retry }}" != "true" ]; then rm -rf "$s"; fi; mkdir -p "$s"; cp -r "$d". "$s"/; done
+            cd /tmp/rp && for d in "$GITHUB_WORKSPACE"/out/*/; do s=$(basename "$d"); if [ "${{ inputs.retry }}" != "true" ] && [ "${{ inputs.guess }}" != "true" ]; then rm -rf "$s"; fi; mkdir -p "$s"; cp -r "$d". "$s"/; done
             git add -A && git commit -qm "Pre-read pages: ${{ inputs.states }}" && git push -q origin rescue-pages && break
             sleep $((RANDOM % 20 + 5))
           done

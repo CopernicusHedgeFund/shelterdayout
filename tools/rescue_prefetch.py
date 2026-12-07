@@ -52,10 +52,90 @@ def read_group(g):
     return out
 
 
+STATE_NAMES = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia",
+    "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho", "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana", "ME": "Maine", "MD": "Maryland",
+    "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi", "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada", "NH": "New Hampshire", "NJ": "New Jersey",
+    "NM": "New Mexico", "NY": "New York", "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma", "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina",
+    "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming"}
+LEGAL = {"INC", "INCORPORATED", "CORP", "CORPORATION", "CO", "LLC", "LTD", "NFP", "COMPANY", "NONPROFIT", "A", "THE"}
+TAIL = {"RESCUE", "RESCUES", "CANINE", "FELINE", "ANIMAL", "ANIMALS", "PET", "PETS", "DOG", "DOGS", "CAT", "CATS", "SOCIETY", "ASSOCIATION", "FOUNDATION", "ORGANIZATION", "GROUP", "NETWORK",
+        "SANCTUARY", "ADOPTION", "ADOPTIONS", "PROJECT", "LEAGUE", "ALLIANCE", "CENTER", "SHELTER", "FUND", "TRUST", "SERVICES", "PROGRAM", "TEAM", "CLUB", "FRIENDS", "OF", "AND", "FOR", "IN"}
+PETWORD = re.compile(r"\b(rescue|rescued|adopt|adoption|adoptable|foster|dogs?|cats?|kittens?|pupp(y|ies)|animals?|pets?|spay|neuter)\b", re.I)
+
+
+def guess_candidates(name):
+    """Likely web addresses built from a group's registered name, e.g. ANIMAL LOVERS OF EDISTO CANINE RESCUE -> animalloversofedisto.org."""
+    toks = [t for t in re.sub(r"[^A-Z0-9 ]", "", name.upper().replace("&", " AND ")).split()]
+    while toks and toks[-1] in LEGAL: toks.pop()
+    while toks and toks[0] in ("THE", "A"): toks.pop(0)
+    stems, cur = [], list(toks)
+    for _ in range(3):
+        j = "".join(cur).lower()
+        if len(j) >= 9 and len(cur) >= 2 and j not in stems: stems.append(j)
+        if len(cur) > 2 and cur[-1] in TAIL: cur = cur[:-1]
+        else: break
+    return [f"{s}.{tld}" for s in stems for tld in ("org", "com")][:6]
+
+
+def guess_ok(g, text):
+    """The page must be this group: most of its distinctive name words, its city or state, and pet words. A parked or unrelated page fails."""
+    t = " " + re.sub(r"\s+", " ", text.lower()) + " "
+    words = [w for w in re.sub(r"[^A-Z0-9 ]", "", g["name"].upper().replace("&", " AND ")).split() if w not in LEGAL and len(w) >= 3]
+    key = [w for w in words if w not in TAIL] or words
+    hit = sum(1 for w in key if re.search(r"\b" + re.escape(w.lower()), t))
+    if not key or hit / len(key) < 0.75: return False
+    place = (g.get("city") or "").lower()
+    sname = STATE_NAMES.get(g["state"], "").lower()
+    if not ((place and re.search(r"\b" + re.escape(place) + r"\b", t)) or (sname and sname in t) or re.search(r",\s*" + g["state"].lower() + r"\b", t)): return False
+    if len(PETWORD.findall(t)) < 3: return False
+    if re.search(r"domain (is )?for sale|buy this domain|parked free|this domain may be for sale|godaddy\.com/domainsearch", t): return False
+    return True
+
+
+def guess_group(g):
+    for dom in guess_candidates(g["name"]):
+        r = pf.get("https://" + dom) or pf.get("https://www." + dom)
+        if not r: continue
+        if guess_ok(g, text_of(r[1])[:20000]):
+            out = read_group(dict(g, web=dom))
+            if out["pages"]:
+                out["guessed"] = True
+                return out
+    return None
+
+
+def guess_state(st, d):
+    """Groups with no website on record (saved name-only, or still to do): try the address their name suggests. Hits are added as new
+    parts, and listed in index.json `guessed` so research runs can write the full record from them."""
+    recs = json.load(open(f"data/rescues/{st}.json")) if os.path.exists(f"data/rescues/{st}.json") else []
+    has_url = {re.sub(r"\D", "", str(r.get("ein") or "")) for r in recs if r.get("url")}
+    rows = json.load(open(f"data/rescues/{st}_registry.json"))
+    want = [{"ein": re.sub(r"\D", "", str(r["ein"])), "name": r["name"], "city": r.get("city") or "", "state": st} for r in rows
+            if r.get("ein") and r.get("status") in ("todo", "done") and re.sub(r"\D", "", str(r["ein"])) not in has_url and not NOT.search(r["name"].upper())]
+    try: old = json.load(urllib.request.urlopen(PAGES.format(st), timeout=120))
+    except Exception: old = {"state": st, "read": 0, "parts": 0, "not_loaded": [], "part_of": {}}
+    want = [g for g in want if g["ein"] not in old["part_of"] and g["ein"] not in old.get("guess_tried", [])]
+    with cf.ThreadPoolExecutor(16) as ex:
+        res = list(ex.map(guess_group, want))
+    good = [r for r in res if r]
+    parts = [good[i:i + 10] for i in range(0, len(good), 10)]
+    for i, p in enumerate(parts, old["parts"] + 1):
+        (d / f"part-{i:03d}.json").write_text(json.dumps(p, ensure_ascii=False))
+        for r in p: old["part_of"][r["ein"]] = i
+    old["guessed"] = dict(old.get("guessed", {}), **{r["ein"]: r["web"] for r in good})
+    old["guess_tried"] = sorted(set(old.get("guess_tried", [])) | {g["ein"] for g in want})
+    old["read"] = old.get("read", 0) + len(good); old["parts"] += len(parts)
+    (d / "index.json").write_text(json.dumps(old, ensure_ascii=False))
+    print(st, "guess tried", len(want), "found", len(good), "new parts", len(parts))
+
+
 def main():
     states = (sys.argv[1:] or os.environ.get("STATES", "").split())
     for st in states:
         st = st.upper()
+        if os.environ.get("GUESS") == "true":
+            d = Path("out") / st; d.mkdir(parents=True, exist_ok=True)
+            guess_state(st, d); continue
         groups = json.load(urllib.request.urlopen(RAW.format(st), timeout=120))
         todo = [g for g in groups if g.get("web") and not NOT.search(g["name"].upper())]
         d = Path("out") / st; d.mkdir(parents=True, exist_ok=True)
