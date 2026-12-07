@@ -1047,5 +1047,18 @@
   "skipped": "12 not_rescue, 2 guess_rejected",
   "todo_left": 180,
   "note": "1 search per name-only group (q=1, directory results only); 6 pre-read sites unreadable by reader, saved url+reread; stopped for context limits, FL untouched this run"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "CO",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 1,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 180,
+  "note": "web search rate limited (HTTP 429) after ~16 queries; no group had its full searches so none marked; Big Dogs Huge Paws guessed site saved with url + reread (site is JS-rendered, page text thin)"
  }
 ]
