@@ -2424,7 +2424,7 @@
   "name": "SEDONA GRACE FOUNDATION",
   "city": "Dublin",
   "ein": "452048776",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
@@ -2789,7 +2789,8 @@
    "petfinder.com",
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WHITE DOG FARM RESCUE",
@@ -3034,7 +3035,7 @@
   "name": "CATALYST COUNCIL INC",
   "city": "Green",
   "ein": "262829648",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "guidestar.org",
@@ -3147,7 +3148,8 @@
    "petfinder.com",
    "adoptapet.com",
    "greatnonprofits.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "STONE MEADOW FARM",
@@ -3351,7 +3353,8 @@
    "getholdings.com",
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "KIRILA KITTY RANCH",
@@ -3501,7 +3504,8 @@
   "name": "FOR U 2 LOVE CANINE RESCUE",
   "city": "Kenton",
   "ein": "993478566",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HARDIN COUNTY HUMANE SOCIETY",
@@ -3573,7 +3577,8 @@
   "name": "MIRACLE HOUSE ANIMAL RESCUE INC",
   "city": "Lake Waynoka",
   "ein": "831490970",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "AJS SEARCH & RESCUE",
@@ -3682,7 +3687,8 @@
   "name": "RICO PET RECOVERY",
   "city": "Lewis Center",
   "ein": "850794555",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "WILD HEARTS ZOOLOGICAL SOCIETY",
@@ -3844,7 +3850,8 @@
   "name": "HOPEBRIDGE RTA",
   "city": "Louisville",
   "ein": "934058419",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "JJS RUFF ROADS INC",
@@ -3941,7 +3948,7 @@
   "name": "GUARDIANS ARK INC",
   "city": "Maineville",
   "ein": "394885708",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "OHIO AMERICAN ESKIMO RESCUE",
