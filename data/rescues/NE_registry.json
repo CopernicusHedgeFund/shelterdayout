@@ -172,7 +172,8 @@
    "adoptapet.com",
    "petfinder.com",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MIDWEST DOG RESCUE NETWORK",
@@ -184,7 +185,8 @@
    "adoptapet.com",
    "petfinder.com",
    "zeffy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PUG PARTNERS OF NEBRASKA",
@@ -202,7 +204,8 @@
    "nokillnetwork.org",
    "petfinder.com",
    "trustburn.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HAPPY PAWS NONPROFIT",
@@ -244,7 +247,8 @@
   "name": "SECOND CHANCE PUPS INC",
   "city": "Beatrice",
   "ein": "271248687",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "RITAS RESCUE",
@@ -280,7 +284,8 @@
   "name": "BLUE RIVER PET RESCUE",
   "city": "Seward",
   "ein": "274788398",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "NEBRASKA NO KILL CANINE RESCUE",
@@ -316,7 +321,8 @@
   "name": "GUIDED BY GRACE RESCUE INC",
   "city": "Hickman",
   "ein": "333559692",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SAFE HAVEN ANIMAL RESCUE EFFORT",
@@ -334,7 +340,8 @@
   "name": "MCCOOK HUMANE SOCIETY INC",
   "city": "Mccook",
   "ein": "363257066",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MISSOURI VALLEY HUNT CLUB",
@@ -399,13 +406,15 @@
   "saw": [
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HIDDEN JEWEL ACRES",
   "city": "Lincoln",
   "ein": "414680824",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "animal sanctuary with resident animals, not adopting out"
  },
  {
   "name": "K9 HRD SEARCH&RESCUE",
@@ -443,7 +452,8 @@
    "petfinder.com",
    "adoptapet.com",
    "greatnonprofits.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "START OVER ROVER INC",

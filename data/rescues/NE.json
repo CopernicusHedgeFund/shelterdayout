@@ -650,15 +650,6 @@
  },
  {
   "state": "NE",
-  "org": "Bones & Homes",
-  "city": "Omaha",
-  "ein": "414431282",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NE",
   "org": "Bullies-N-Beyond Resq Inc",
   "city": "Omaha",
   "ein": "922302301",
@@ -704,27 +695,9 @@
  },
  {
   "state": "NE",
-  "org": "Homeward Bound In The Heartland",
-  "city": "Omaha",
-  "ein": "450827349",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NE",
   "org": "Jrt Rescue Inc",
   "city": "Omaha",
   "ein": "680511177",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NE",
-  "org": "Midwest Dog Rescue Network",
-  "city": "Omaha",
-  "ein": "262651421",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -830,24 +803,6 @@
  },
  {
   "state": "NE",
-  "org": "Nebraska Dachshund Rescue Inc",
-  "city": "Elkhorn",
-  "ein": "262473969",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NE",
-  "org": "Midwest Wheaten Rescue",
-  "city": "Elkhorn",
-  "ein": "264172369",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NE",
   "org": "Happy Paws Nonprofit",
   "city": "Plattsmouth",
   "ein": "264538271",
@@ -860,6 +815,312 @@
   "org": "Midamerica Boston Terrier Rescue",
   "city": "Elkhorn",
   "ein": "270132384",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "262473969",
+  "org": "Nebraska Dachshund Rescue Inc",
+  "city": "Elkhorn",
+  "url": "https://nebraskadachshundrescue.org",
+  "adopt_url": "https://nebraskadachshundrescue.org/adopt_main.htm",
+  "apply_url": "https://nebraskadachshundrescue.org/adoptapp.htm",
+  "foster_url": "https://nebraskadachshundrescue.org/foster_main.htm",
+  "volunteer_url": "https://nebraskadachshundrescue.org/volunteer.htm",
+  "donate_url": "https://nebraskadachshundrescue.org/donate.htm",
+  "events_url": "https://nebraskadachshundrescue.org/events.htm",
+  "animals": "Dogs",
+  "focus": "dachshunds",
+  "breeds": [
+   "Dachshund"
+  ],
+  "foster_based": true,
+  "fees": "Adoption fee $400; discounts may apply for bonded pairs or special-needs dogs",
+  "included": [
+   "spay/neuter",
+   "current shots",
+   "treatment of known health problems"
+  ],
+  "requirements": [
+   "online adoption application",
+   "reference check",
+   "home visit",
+   "securely fenced yard (invisible fencing not accepted)",
+   "minimum age 21"
+  ],
+  "home_visit": true,
+  "email_main": "noelle1000@mac.com",
+  "surrender": "Takes dachshund surrenders through an online page on its site",
+  "about": "Nebraska Dachshund Rescue is a dachshund-only dog rescue based in Elkhorn. Its dogs live with foster families until they are adopted, and the group says its biggest need is more foster homes because each open home lets it take in another dog. Adopted dogs are spayed or neutered, vaccinated and treated for known health problems first. The site also offers dachshund back-problem and travel guides, a foster application and a way to surrender a dachshund.",
+  "process": [
+   "Read the dachshund facts and adoption requirements",
+   "Fill out the online adoption application (pre-approval is possible)",
+   "The rescue checks references and makes a home visit",
+   "Pay the adoption fee and take your dachshund home"
+  ],
+  "state": "NE",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "271248687",
+  "org": "Second Chance Pups Inc",
+  "city": "Beatrice",
+  "url": "https://secondchancepups.com",
+  "adopt_url": "https://secondchancepups.com/adoption/",
+  "donate_url": "https://secondchancepups.com/get-involved/",
+  "events_url": "https://secondchancepups.com/events/",
+  "animals": "Dogs",
+  "focus": "prison-trained shelter dogs",
+  "nonprofit": "501(c)(3)",
+  "founded": 2004,
+  "foster_based": false,
+  "mailing": "PO Box 6092, Lincoln, NE 68506",
+  "zip": "68506",
+  "phone": "(402) 882-3647",
+  "fees": "Adult dogs over 2 years $275; puppies 12 months and younger start at $300; fees non-refundable",
+  "included": [
+   "basic obedience training",
+   "spay/neuter",
+   "microchip",
+   "vaccinations",
+   "heartworm prevention",
+   "grooming"
+  ],
+  "requirements": [
+   "minimum age 21 with ID",
+   "signed adoption contract",
+   "veterinary reference if you own pets",
+   "all household members attend the visit",
+   "agree to adoption follow-up"
+  ],
+  "placed": "349 dogs adopted out to date (per site)",
+  "sources": "dogs selected from local shelters and rescues",
+  "meet": "After approval, a meet and greet is scheduled; the dog goes home at the end of its nine-week training rotation.",
+  "about": "Second Chance Pups is a dog adoption program in Nebraska that partners with the Nebraska State Penitentiary. It picks dogs from local shelters and rescues, and volunteer inmate handlers train them for nine weeks with a professional trainer. Dogs graduate leash trained, housebroken, socialized, spayed or neutered and microchipped. The first rotation began in 2004, and the site reports 349 dogs adopted so far. Adopters can find dog adoption through the application and meet-and-greet steps.",
+  "process": [
+   "Submit an adoption application",
+   "The group replies within 24 to 48 hours and schedules a meet and greet if approved",
+   "Sign the adoption contract and pay the fee",
+   "Take the dog home at the end of the nine-week rotation and join a short training session"
+  ],
+  "state": "NE",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "274788398",
+  "org": "Blue River Pet Rescue",
+  "city": "Seward",
+  "url": "https://www.blueriverpetrescue.org",
+  "adopt_url": "https://www.blueriverpetrescue.org/meet-our-animals",
+  "apply_url": "https://www.blueriverpetrescue.org/adoption-application",
+  "foster_url": "https://www.blueriverpetrescue.org/foster-program",
+  "volunteer_url": "https://www.blueriverpetrescue.org/volunteer",
+  "donate_url": "https://givebutter.com/SupportBRPR",
+  "animals": "Dogs, Cats",
+  "focus": "dogs and cats from the Seward area",
+  "foster_based": true,
+  "address": "1427 Cottonwood Road, Seward, NE 68434",
+  "zip": "68434",
+  "phone": "402-641-2805",
+  "email_main": "blueriverpetrescue@gmail.com",
+  "hours": "Mon 1-5pm, Fri 1-5pm, Sat 1-4pm; other days by appointment",
+  "requirements": [
+   "minimum age 19",
+   "bring family members and any dogs to the meet and greet",
+   "bring a leash (dogs) or carrier (cats)"
+  ],
+  "included": [
+   "spay/neuter for animals over 6 months",
+   "health exam",
+   "vaccinations incl. rabies (dogs) and feline leukemia (cats)",
+   "heartworm test (dogs)",
+   "FeLV/FIV test (cats)",
+   "worming"
+  ],
+  "placed": "140 adoptions in 2025 and 168 in 2026 to date (per site)",
+  "surrender": "Offers a surrender application",
+  "about": "Blue River Pet Rescue is a dog and cat rescue in Seward, Nebraska, funded entirely by donations rather than city or county tax money. It runs an adoption center open three afternoons a week, with other days by appointment, and has a foster program, a volunteer application and a surrender application. The site reports 140 adoptions in 2025 and 168 so far in 2026. Adult animals are spayed or neutered and vetted before they go home.",
+  "process": [
+   "Submit an adoption application online",
+   "Applications are reviewed within 72 hours",
+   "If approved, schedule a meet and greet with the family and any dogs",
+   "Complete the adoption and take the pet home on a leash or in a carrier"
+  ],
+  "state": "NE",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "333559692",
+  "org": "Guided By Grace Rescue Inc",
+  "city": "Hickman",
+  "url": "https://guidedbygracerescue.org",
+  "adopt_url": "https://guidedbygracerescue.org/adoptable",
+  "donate_url": "https://guidedbygracerescue.org/donate",
+  "animals": "Dogs",
+  "focus": "dogs needing behavior work and rehabilitation",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "mailing": "PO Box 95, Hickman, NE 68372",
+  "zip": "68372",
+  "email_main": "gbgrescue@gmail.com",
+  "about": "Guided By Grace Rescue is a Hickman, Nebraska dog rescue that takes in abandoned and abused dogs, including ones considered hard to place, and gives them behavior assessments, rehabilitation, veterinary care and structured training. It is entirely donor funded and receives no government money. Adoptable dogs are listed on its site, which offers a downloadable adoption application and adoption agreement, and it sometimes asks for foster or boarding help for specific dogs.",
+  "process": [
+   "Download and complete the adoption application",
+   "Review the adoption agreement",
+   "Contact the rescue about the dog you want to adopt"
+  ],
+  "state": "NE",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "363257066",
+  "org": "McCook Humane Society Inc",
+  "city": "McCook",
+  "url": "https://www.mccookhumanesociety.com",
+  "adopt_url": "https://www.mccookhumanesociety.com/dogs-for-adoption/",
+  "apply_url": "https://www.mccookhumanesociety.com/dog-adoption-form/",
+  "animals": "Dogs, Cats",
+  "focus": "no-kill shelter for strays and abandoned animals",
+  "foster_based": false,
+  "address": "100 South Street, McCook, NE 69001",
+  "zip": "69001",
+  "phone": "308-345-2372",
+  "hours": "Mon-Fri 2pm-5pm, Sat noon-4pm",
+  "serves": "Southwest Nebraska and Northwest Kansas",
+  "volunteer_url": "https://www.mccookhumanesociety.com/volunteer/",
+  "meet": "Visit the shelter during open hours to meet the dogs and cats in person.",
+  "about": "McCook Humane Society is a no-kill animal shelter at 100 South Street in McCook, serving stray and abandoned animals in southwest Nebraska and northwest Kansas. It lists dogs and cats for adoption online with separate dog and cat adoption forms, and visitors can meet pets in person on weekday afternoons and Saturdays. The shelter also runs an Adopt-a-Kennel sponsorship program, takes volunteers and teaches responsible pet ownership.",
+  "process": [
+   "Browse the dogs or cats for adoption on the site",
+   "Fill out the dog or cat adoption form",
+   "Visit the shelter during open hours to meet the pet"
+  ],
+  "state": "NE",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "450827349",
+  "org": "Homeward Bound In The Heartland",
+  "city": "Omaha",
+  "url": "https://hbith.org/",
+  "apply_url": "https://hbith.org/adoption-application/",
+  "events_url": "https://hbith.org/events-2/",
+  "animals": "Dogs, Cats",
+  "focus": "abused, abandoned and stray animals in the Omaha metro",
+  "email_main": "info@hbith.org",
+  "phone": "402-706-7313",
+  "hours": "Mon-Sat 9am-5pm Central",
+  "foster_based": true,
+  "about": "Homeward Bound In The Heartland is an animal rescue serving the Omaha metro area that takes in abused, abandoned and stray animals, mostly cats and dogs. It uses one adoption and foster application and lists programs such as Safe At Home and pet health resources. The group reports heavy veterinary bills and runs donation drives such as Omaha Gives. Contact is by email or phone Monday through Saturday, 9am to 5pm Central.",
+  "process": [
+   "Complete the adoption or foster application on the site",
+   "The rescue reviews the application and contacts you",
+   "Meet the animal and complete the adoption"
+  ],
+  "state": "NE",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "262651421",
+  "org": "Midwest Dog Rescue Network",
+  "city": "Omaha",
+  "url": "https://www.midwestdogrescuenetwork.com/",
+  "adopt_url": "https://www.midwestdogrescuenetwork.com/adoptions",
+  "volunteer_url": "https://www.midwestdogrescuenetwork.com/volunteer",
+  "donate_url": "https://www.midwestdogrescuenetwork.com/donate",
+  "animals": "Dogs",
+  "focus": "all-breed and mixed-breed dogs",
+  "nonprofit": "501(c)(3)",
+  "founded": 2007,
+  "foster_based": true,
+  "home_visit": true,
+  "serves": "Omaha metro area",
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "vaccinations"
+  ],
+  "requirements": [
+   "adoption questionnaire",
+   "home visit with all household members and pets present",
+   "preference for verified vet history, home ownership, fenced yard, age 21+"
+  ],
+  "surrender": "Has a surrender page",
+  "about": "Midwest Dog Rescue Network is an all-breed dog rescue licensed in Nebraska and based in the Omaha metro area. Four volunteers started it in 2007, and it has no employees or shelter, so every dog lives in a foster home. It works with local shelters and other rescues, and gives fosters full veterinary care and supplies. Dogs are spayed or neutered, microchipped and vaccinated before adoption, and professional training is encouraged.",
+  "process": [
+   "Fill out the adoption questionnaire and email it",
+   "Volunteers review it and decide whether you are a match",
+   "Home visit with everyone in the household and current pets present",
+   "Meet the dog and complete the adoption"
+  ],
+  "state": "NE",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "264172369",
+  "org": "Midwest Wheaten Rescue",
+  "city": "Elkhorn",
+  "url": "https://www.midwestwheatenrescue.org/",
+  "adopt_url": "https://www.midwestwheatenrescue.org/adoption-info",
+  "donate_url": "https://www.midwestwheatenrescue.org/donate",
+  "animals": "Dogs",
+  "focus": "Wheaten Terriers and other dogs in need",
+  "breeds": [
+   "Soft Coated Wheaten Terrier"
+  ],
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "requirements": [
+   "adoption application",
+   "no electric or underground fencing",
+   "homes without fences or apartments considered case by case"
+  ],
+  "sources": "some dogs come from other parts of the country",
+  "about": "Midwest Wheaten Rescue, based in Elkhorn, Nebraska, is a 501(c)(3) rescue that focuses on Wheaten Terriers but takes dogs of all breeds. Many dogs come from other parts of the country and live in foster homes, where the rescue pays for vet care, a crate, leash, collar and food. Its adoption fee does not cover its full costs. It does not adopt to homes using electric or underground fences, and lists its adoptable dogs on Petfinder.",
+  "process": [
+   "Read the adoption information page",
+   "Submit the adoption application with details about your home and experience",
+   "The rescue assesses the match",
+   "Complete the adoption and pay the fee"
+  ],
+  "state": "NE",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "414431282",
+  "org": "Bones & Homes Animal Rescue",
+  "city": "Omaha",
+  "url": "https://bonesandhomes.org",
+  "donate_url": "https://bonesandhomes.org",
+  "animals": "Dogs",
+  "focus": "foster-based dog rescue",
+  "foster_based": true,
+  "email_main": "bonesandhomesrescue@gmail.com",
+  "about": "Bones & Homes Animal Rescue is an Omaha rescue whose stated mission is to save animals in need by placing them in loving foster homes and then finding permanent families. Visits to meet dogs are by appointment because it is foster-based. Its site lists adoptable dogs and describes an application, screening about home and lifestyle, matching, meet-and-greet and finalizing steps. Contact is by email.",
+  "process": [
+   "Complete an adoption application",
+   "Screening about your home and lifestyle",
+   "Match with a dog and schedule a meet and greet",
+   "Finalize the adoption"
+  ],
+  "state": "NE",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
