@@ -994,16 +994,16 @@
   "date": "2026-12-07",
   "state": "KY",
   "step": "3b search",
-  "groups_checked": 27,
-  "records_saved": 21,
+  "groups_checked": 35,
+  "records_saved": 28,
   "with_page": 0,
-  "name_only": 21,
+  "name_only": 28,
   "existing": 0,
-  "skipped": 6,
+  "skipped": 7,
   "todo_left": {
    "FL": 0,
-   "KY": 242
+   "KY": 235
   },
-  "note": "lane 4 run (interim); 6 racehorse/equine groups not_rescue by name; 3 searches per group; Paw and Feather Plan own blog read (HTTP 429 first, ok on retry) - rescue scaled back, saved name-only with url and paused note; HOLD present, no build"
+  "note": "lane 4 run; 3 WebSearch calls per group (about 100 calls); 7 racehorse/equine groups not_rescue by name; Paw and Feather Plan blog read (429 then ok), rescue scaled back, name-only with url and paused note; Finally Home candidate site unreadable (403) and unverified; WebSearch rate limited (HTTP 429) after ~100 calls, 3 retries incl. 2 min wait, stopped; HOLD present, no build"
  }
 ]
