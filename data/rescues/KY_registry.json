@@ -461,8 +461,10 @@
   "name": "ADOPT ME BLUEGRASS PET RESCUE",
   "city": "La Grange",
   "ein": "300845133",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "reread": true,
+  "note": "site is script-rendered; page reader returned no text"
  },
  {
   "name": "FORGOTTEN FELINES OF CORBIN KY",
@@ -516,13 +518,15 @@
   "name": "HUMANE SOCIETY OF MUHLENBERG COUNTY INC",
   "city": "Greenville",
   "ein": "311140767",
-  "status": "todo"
+  "status": "existing",
+  "note": "Muhlenberg County Humane Society"
  },
  {
   "name": "BETTY J MARTIN L I F E HOUSE FOR ANIMALS INC",
   "city": "Frankfort",
   "ein": "311494409",
-  "status": "todo"
+  "status": "existing",
+  "note": "L.i.F.E. House for Animals"
  },
  {
   "name": "HOME AT LAST INC",
@@ -583,7 +587,8 @@
   "name": "RACING TO RESCUE INC",
   "city": "Midway",
   "ein": "331532100",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Horse rescue (Racing to Rescue, Resolute Racing, thoroughbreds)"
  },
  {
   "name": "KENTUCKY ANIMAL TALES INC",
@@ -769,7 +774,7 @@
   "name": "GRATEFUL DOGS INC",
   "city": "Franklin",
   "ein": "392880695",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "CANIS CON INC",
@@ -947,7 +952,7 @@
   "name": "RIVERCITY ANIMAL RESCUE",
   "city": "Silver Grove",
   "ein": "423460469",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "BE THE GOOD CO",
@@ -977,7 +982,8 @@
   "name": "LET THEM LIVE RESCUE INC",
   "city": "Vine Grove",
   "ein": "451508473",
-  "status": "todo"
+  "status": "done",
+  "reread": true
  },
  {
   "name": "PAWS SHELTER FOUNDATION",
@@ -1065,7 +1071,7 @@
   "name": "KENTUCKY GREAT DANE RESCUE INC",
   "city": "Frankfort",
   "ein": "454661785",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "THOROUGHBRED AFTERCARE ALLIANCE FOUNDATION INC",
@@ -1237,7 +1243,7 @@
   "name": "FOREVER HOMES FOR PAWS INC",
   "city": "Radcliff",
   "ein": "473059549",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "LUCKY TALES RESCUE INC",
@@ -1379,13 +1385,15 @@
   "name": "FRANKLIN COUNTY HUMANE SOCIETY INC",
   "city": "Frankfort",
   "ein": "610498423",
-  "status": "todo"
+  "status": "existing",
+  "note": "Franklin County Humane Society"
  },
  {
   "name": "MCCRACKEN CO HUMANE SOCIETY",
   "city": "Paducah",
   "ein": "610542151",
-  "status": "todo"
+  "status": "existing",
+  "note": "McCracken County Humane Society"
  },
  {
   "name": "BOWLING GREEN-WARREN COUNTY HUMANE SOCIETY",
@@ -1446,7 +1454,8 @@
   "name": "LOGAN COUNTY HUMANE SOCIETY INC",
   "city": "Russellville",
   "ein": "611139980",
-  "status": "todo"
+  "status": "existing",
+  "note": "Logan County Humane Society"
  },
  {
   "name": "HARDIN COUNTY PET PROTECTION",
@@ -1464,7 +1473,7 @@
   "name": "ANIMAL REFUGE CENTER INC",
   "city": "Vine Grove",
   "ein": "611180397",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HARLAN COUNTY HUMANE SOCIETY INC",
@@ -1476,7 +1485,8 @@
   "name": "LAWRENCE COUNTY HUMANE SOCIETY INC",
   "city": "Louisa",
   "ein": "611208526",
-  "status": "todo"
+  "status": "existing",
+  "note": "Lawrence County Humane Society"
  },
  {
   "name": "BARREN RIVER ANIMAL WELFARE ASSOCIATION",
@@ -1673,7 +1683,8 @@
   "name": "LIFEBRIDGE FOR ANIMALS INC",
   "city": "Greensburg",
   "ein": "611524626",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Spay/neuter voucher and TNR charity; no adoptions"
  },
  {
   "name": "HORSE LICK CREEK ANIMAL RESCUE INC",
@@ -1693,7 +1704,8 @@
   "name": "HOPKINS COUNTY HUMANE SOCIETY INC",
   "city": "Madisonville",
   "ein": "616038980",
-  "status": "todo"
+  "status": "existing",
+  "note": "Hopkins County Humane Society"
  },
  {
   "name": "HUMANE SOCIETY OF HENDERSON COUNTY",
@@ -1730,7 +1742,7 @@
   "name": "KENTUCKY DACHSHUND RESCUE INC",
   "city": "Georgetown",
   "ein": "760789208",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "TAYLOR COUNTY SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
@@ -2017,7 +2029,8 @@
   "name": "FOR HANKS SAKE",
   "city": "Nicholasville",
   "ein": "823739863",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Horse and burro literacy program (For Hank's Sake)"
  },
  {
   "name": "MISPITS AND FRIENDS RESCUE INC",
@@ -2120,14 +2133,15 @@
   "name": "KY BASSET HOUND RESCUE",
   "city": "Fort Thomas",
   "ein": "833128756",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "note": "Site is a personal blog (Bassethoundtown); no adoption steps"
  },
  {
   "name": "KENTUCKY SAVING THEM TOGETHER INC",
   "city": "Lancaster",
   "ein": "833460541",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ALL ABOUT ANIMALS INC",
@@ -2201,7 +2215,8 @@
   "name": "LILYS RANCH AND RESCUE",
   "city": "Hopkinsville",
   "ein": "843315149",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Farm animal sanctuary; only virtual adoptions offered"
  },
  {
   "name": "HENRY AND CLARK FOUNDATION INC",
@@ -2554,7 +2569,7 @@
   "name": "NO MORE SAD KITTIES",
   "city": "Bardstown",
   "ein": "920298654",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HOMEWARD HOUNDS OF WESTERN KENTUCKY INC",
@@ -2792,7 +2807,7 @@
   "name": "HARDIN COUNTY COMMUNITY CATS",
   "city": "Radcliff",
   "ein": "993268535",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "SOUTHERN PAWS RESCUE INC",
