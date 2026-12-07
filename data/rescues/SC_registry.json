@@ -1096,13 +1096,15 @@
   "name": "YOGIES MISSION",
   "city": "Clover",
   "ein": "412563617",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "bbb.org",
    "yogaalliance.org",
    "patch.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "pet pantry / crisis assistance, no adoptions seen"
  },
  {
   "name": "PAWS AND PROMISE RESCUE",
@@ -1295,7 +1297,8 @@
    "adoptapet.com",
    "jotform.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PALMETTO DOG CLUB INC",
@@ -1319,7 +1322,8 @@
    "ai-analytics.org",
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "LIZARDS SECOND CHANCE",
@@ -1349,7 +1353,8 @@
    "adoptapet.com",
    "petfinder.com",
    "idealist.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MEDUSAS SANCTUARY CO",
@@ -1367,13 +1372,15 @@
   "name": "SANDHILLS STRAY SOLUTIONS",
   "city": "Cheraw",
   "ein": "415364080",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "bbb.org",
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "TNVR only"
  },
  {
   "name": "NINE LIVES FOUNDATION",
@@ -1476,13 +1483,15 @@
   "name": "CATS OF THE BOARDWALK",
   "city": "Myrtle Beach",
   "ein": "424280904",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "alleycat.org",
    "petfinder.com",
    "yahoo.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "TNR group; adoption applications paused, kittens go to Grand Strand Humane Society"
  },
  {
   "name": "CEDAR CREEK CANINE RESCUE & REHAB",
@@ -1743,7 +1752,8 @@
    "petfinder.com",
    "adoptapet.com",
    "edistobeach.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PALMETTO PAWS ANIMAL RESCUE",
@@ -1866,7 +1876,8 @@
    "adoptapet.com",
    "jotform.com"
   ],
-  "note": "Only an adoption application and donation form on Jotform seen; no own site"
+  "note": "Only an adoption application and donation form on Jotform seen; no own site",
+  "from_guess": true
  },
  {
   "name": "OZZIE TO THE RESCUE",
@@ -2048,7 +2059,8 @@
    "midlandsgives.org",
    "chewy.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GRACIES FUND",
@@ -2072,7 +2084,8 @@
    "adoptapet.com",
    "bestfriends.org",
    "alphapaw.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PAVED PAWS ANIMAL LEAGUE",
@@ -2084,7 +2097,8 @@
    "adoptapet.com",
    "ngobase.org",
    "mapquest.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CAROLINA GREYS GREYHOUND ADOPTION INC",
@@ -2132,7 +2146,9 @@
   "name": "FELINE VICTORY RESCUE INC",
   "city": "Columbia",
   "ein": "474505359",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guessed site is a multi-state East Coast group with stale 2019 content, not clearly SC; not used"
  },
  {
   "name": "ROMAN S TRAVEL WITH CARE",
@@ -2237,7 +2253,8 @@
    "chewy.com",
    "petfinder.com"
   ],
-  "note": "Only an adoption form on Jotform seen; no own site"
+  "note": "Only an adoption form on Jotform seen; no own site",
+  "from_guess": true
  },
  {
   "name": "LOVABLE PAWS RESCUE",
@@ -2249,7 +2266,8 @@
    "adoptapet.com",
    "petfinder.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SAVING HUEY FOUNDATION",
@@ -2274,7 +2292,8 @@
    "petfinder.com",
    "greatnonprofits.org",
    "give-freely.netlify.app"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FOR THE LOVE OF A PAW",
@@ -2286,7 +2305,8 @@
    "petfinder.com",
    "midlandsgives.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "INTERNATIONAL PRIMATE PROTECTION LEAGUE",
@@ -2438,7 +2458,8 @@
    "petfinder.com",
    "adoptapet.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "YORK COUNTY HUMANE SOCIETY",
@@ -2530,7 +2551,9 @@
   "name": "ANIMAL MISSION",
   "city": "Columbia",
   "ein": "570921521",
-  "status": "done"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "spay/neuter assistance program"
  },
  {
   "name": "PETS INC OF THE MIDLANDS",
@@ -2812,13 +2835,15 @@
   "name": "SAFE CATS COALITION",
   "city": "West Columbia",
   "ein": "611758081",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
    "scliving.coop",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "TNR only"
  },
  {
   "name": "BOYKIN SPANIEL RESCUE",
@@ -2830,7 +2855,9 @@
    "benevity.org",
    "greatnonprofits.org",
    "adobe.com"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "guessed site is the Boykin Spaniel Society (breed club/breeder program), not this rescue"
  },
  {
   "name": "NEW BEGINNINGS SHEPHERD RESCUE",
