@@ -41,7 +41,8 @@
   "name": "Cascadia Pigeon Rescue",
   "city": "Seattle",
   "ein": "394124595",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "pigeon rescue (name)"
  },
  {
   "name": "Church Of Pug",
@@ -216,7 +217,12 @@
   "name": "Pichuberry",
   "city": "Seattle",
   "ein": "923519520",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "Project Canine",
@@ -246,7 +252,9 @@
   "name": "Seattle Animal Foundation",
   "city": "Seattle",
   "ein": "272834182",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "Seattle Animal Shelter Foundation: supports the city shelter (seattle.gov results)"
  },
  {
   "name": "Tail Lights Rescue Project",
@@ -258,7 +266,9 @@
   "name": "Ukraine War Animals Relief Fund",
   "city": "Seattle",
   "ein": "920430918",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "relief fund for animals in Ukraine; fundraising only (gofundme, wikipedia)"
  },
  {
   "name": "Vet Techs Without Borders",
@@ -276,7 +286,8 @@
   "name": "Washington State Animal Fighting Task Force",
   "city": "Seattle",
   "ein": "992754455",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "fighting task force (name): advocacy"
  },
  {
   "name": "A Just World",
@@ -372,13 +383,19 @@
   "name": "Arlenes Angels Hand In Paw Healing",
   "city": "Vancouver",
   "ein": "873206957",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ngobase.org",
+   "massagebook.com"
+  ]
  },
  {
   "name": "Banfield Foundation",
   "city": "Vancouver",
   "ein": "474183567",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Banfield Foundation: veterinary grants (name)"
  },
  {
   "name": "Bluepearl Cares Inc",
@@ -396,25 +413,42 @@
   "name": "Doberman Pinscher Health Foundation",
   "city": "Vancouver",
   "ein": "812395407",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Doberman Pinscher health foundation: research (name)"
  },
  {
   "name": "Hiraya Animal Shelter",
   "city": "Vancouver",
   "ein": "334356629",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "hawaiianhumane.org"
+  ]
  },
  {
   "name": "Mutts And Misfits",
   "city": "Vancouver",
   "ein": "922362432",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "Panda Paws Rescue",
   "city": "Vancouver",
   "ein": "800716393",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "benevity.org",
+   "philanthropy.org",
+   "sniffspot.com"
+  ]
  },
  {
   "name": "Squirrel Refuge",
@@ -432,19 +466,25 @@
   "name": "Vancouver Humane Society & Society For The Prevention Of Cruelty To A",
   "city": "Vancouver",
   "ein": "910759124",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "Humane Society for Southwest Washington (already in our shelter listings)"
  },
  {
   "name": "Veganfta A Nonprofit Corporation",
   "city": "Vancouver",
   "ein": "842337275",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "Vegan FTA: vegan media/advocacy (patreon, unchainedtv)"
  },
  {
   "name": "West Coast Bloodhound Rescue Inc",
   "city": "Vancouver",
   "ein": "474137913",
-  "status": "todo"
+  "status": "out_of_state",
+  "q": 2,
+  "note": "West Coast Bloodhound Rescue is California-based per adoptapet listings"
  },
  {
   "name": "West Coast Schipperke Rescue",
