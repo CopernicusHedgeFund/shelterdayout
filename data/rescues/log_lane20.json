@@ -139,5 +139,19 @@
    "MN": 170
   },
   "note": "24 OK groups, 2 WebSearch calls each (name search, then official-website search); every result list directory-only (petfinder, adoptapet, bestfriends, gofundme, givebutter, propublica etc.); no own-site address mentioned anywhere, so all saved name-only with q and saw. Stopped at 48 searches because result lists fill context; rest left todo. MN not worked."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OK",
+  "step": "3b search",
+  "run": "lane20 run 3 (in progress)",
+  "groups_checked": 8,
+  "searches_run": 24,
+  "records_saved": 8,
+  "with_page": 0,
+  "name_only": 8,
+  "existing": 0,
+  "skipped": 0,
+  "note": "Pre-read parts for OK/MN: all 5 pending parts were wrong-organisation guesses (ferret company, Rochester MN Paws and Claws, probiotic shop, auto page); written nothing from them. 8 OK groups, 3 searches each, directory-only results."
  }
 ]
