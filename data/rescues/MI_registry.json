@@ -321,7 +321,9 @@
   "name": "PAWS NEW ENGLAND",
   "city": "Ann Arbor",
   "ein": "260283856",
-  "status": "todo"
+  "status": "out_of_state",
+  "q": 1,
+  "note": "PAWS New England: search results (Petfinder, Idealist, GuideStar) place it in Massachusetts, not Michigan"
  },
  {
   "name": "NORTHERN MICHIGAN ANIMAL RESCUENETWORK INC",
@@ -603,7 +605,13 @@
   "name": "TAIL WAGGERS 1990",
   "city": "Livonia",
   "ein": "272932777",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "guidestar.org"
+  ]
  },
  {
   "name": "ANIMAL WELFARE AND PROTECTION COALITION FOR MONROE COUNTY",
@@ -1385,7 +1393,13 @@
   "name": "AIREDALE TERRIER RESCUE AND ADOPTION",
   "city": "Ann Arbor",
   "ein": "383164828",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "halepetdoor.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "FRIENDS FOR ANIMALS OF METRO DETROIT",
@@ -1903,7 +1917,9 @@
   "name": "ALLIANCE FOR CONTRACEPTION IN CATS AND DOGS",
   "city": "Ann Arbor",
   "ein": "412185841",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "Alliance for Contraception in Cats and Dogs: contraception research and advocacy group, not an adopting rescue"
  },
  {
   "name": "SPARKY FUND",
@@ -2041,7 +2057,13 @@
   "name": "END OF THE TRAIL SANCTUARY",
   "city": "Ann Arbor",
   "ein": "414045400",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "bestfriends.org",
+   "mymichiganbeach.com"
+  ]
  },
  {
   "name": "TRANQUILITY TROTTERS EQUINE SANCTUA RY",
@@ -2203,7 +2225,13 @@
   "name": "RONNIES RESCUE INC",
   "city": "Ann Arbor",
   "ein": "422566048",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "adoptapet.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "MJT PRETTY PAWS TNR RESCUE",
@@ -4653,7 +4681,13 @@
   "name": "FORGOTTEN FAUNA",
   "city": "Ann Arbor",
   "ein": "992895947",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "umich.edu",
+   "localwiki.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "BIRMINGHAM DOG RESCUE INC",

@@ -69,5 +69,32 @@
   "name_only": 6,
   "existing": 0,
   "not_rescue": 0
+ },
+ {
+  "date": "2026-12-07",
+  "state": "MI",
+  "step": "search 3b lane 10",
+  "batch": 7,
+  "groups_checked": 6,
+  "searches": 21,
+  "records_saved": 4,
+  "name_only": 4,
+  "existing": 0,
+  "not_rescue": 1,
+  "out_of_state": 1
+ },
+ {
+  "date": "2026-12-07",
+  "state": "MI",
+  "step": "run total, lane 10",
+  "groups_checked": 63,
+  "searches": 180,
+  "records_saved": 54,
+  "with_page": 0,
+  "name_only": 54,
+  "existing": 3,
+  "skipped": 7,
+  "todo_left": 387,
+  "note": "No group had its own site in 180 searches (directories only); Tail Waggers 1990 candidate site read with page reader and rejected (different org, Los Angeles). Stopped near the search-call budget."
  }
 ]
