@@ -267,7 +267,13 @@
   "name": "HORIZON YOUTH RANCH INCORPORATED",
   "city": "Addison",
   "ein": "262606783",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "every.org",
+   "mapquest.com",
+   "other youth ranches"
+  ]
  },
  {
   "name": "SECOND CHANCE SHELTER",
@@ -291,19 +297,37 @@
   "name": "MADISON ARF",
   "city": "Madison",
   "ein": "264378597",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "L D & C RESCUES",
   "city": "Greensboro",
   "ein": "264662871",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "adoptapet.com",
+   "petfinder.com (other groups)"
+  ]
  },
  {
   "name": "EAST ALABAMA HUMANE SOCIETY INC",
   "city": "Phenix City",
   "ein": "264764453",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "SANCTUARY RESCUE TR",
@@ -357,7 +381,9 @@
   "name": "WILD MAMMAL CARE OF ALABAMA",
   "city": "Homewood",
   "ein": "271681404",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "wild mammal care, name"
  },
  {
   "name": "FRIENDS OF RESCUE INC",
