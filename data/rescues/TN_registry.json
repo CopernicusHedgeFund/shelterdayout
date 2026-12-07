@@ -40,7 +40,8 @@
    "adoptapet.com",
    "halepetdoor.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CARL AND LOVIE MAE SMITH EMERGENCYANIMAL RESCUE AND SURVIVAL SVC INC",
@@ -88,7 +89,8 @@
    "petfinder.com",
    "adoptapet.com",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "DOBERMAN DEFENDERS",
@@ -236,7 +238,8 @@
    "adoptapet.com",
    "petfinder.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PITTIE IN PINK",
@@ -290,13 +293,15 @@
   "name": "WILLA B FARMS AND RESCUE",
   "city": "Nashville",
   "ein": "844336156",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "guidestar.org",
    "intellispect.co",
    "propublica.org"
-  ]
+  ],
+  "note": "farm animal sanctuary (Willa B Farms); not a dog/cat adoption group",
+  "from_guess": true
  },
  {
   "name": "ALIVE RESCUE MEMPHIS",
@@ -323,13 +328,15 @@
   "name": "ANIMAL WORLD USA",
   "city": "Memphis",
   "ein": "710941426",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "mapquest.com",
    "gudsy.org"
-  ]
+  ],
+  "note": "humane education organization (Animal World USA); not a rescue",
+  "from_guess": true
  },
  {
   "name": "BARK ALOT BULLIEZ",
@@ -365,7 +372,8 @@
    "petfinder.com",
    "adoptapet.com",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HEARTS OF GOLD PIT RESCUE",
@@ -377,7 +385,8 @@
    "petfinder.com",
    "adoptapet.com",
    "sniffspot.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "LADIES FIRST DOG RESCUE",
@@ -469,7 +478,8 @@
    "adoptapet.com",
    "chewy.com",
    "halepetdoor.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SECOND NATURE",
@@ -614,7 +624,8 @@
    "rover.com",
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GREYHOUND RETIREMENT FOUNDATION OF TENNESSEE INC",
@@ -638,7 +649,8 @@
    "adoptapet.com",
    "petfinder.com",
    "werescue.pet"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF THE TENNESSEE VALLEY INC",
@@ -959,7 +971,8 @@
    "petfinder.com",
    "adoptapet.com",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ALMOST HOME ANIMAL RESCUE OF RUTHERFORD COUNTY",
@@ -1085,7 +1098,8 @@
    "petfinder.com",
    "gofundme.com",
    "boropulse.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "TENNESSEE WHISKERS",
@@ -1097,7 +1111,8 @@
    "petfinder.com",
    "gofundme.com",
    "getbuddy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WOOF DOG RESCUE WE OFFER OTHERS FREEDOM",
@@ -1139,7 +1154,8 @@
    "petfinder.com",
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF CLARKSVILLE MONTGOMERY COUNTY INCORPORATED",
@@ -1175,7 +1191,8 @@
    "petfinder.com",
    "chewy.com",
    "yahoo.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SADDLED SOULS INC",
@@ -1215,7 +1232,8 @@
    "chewy.com",
    "causeiq.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "THE STRAY STANDARD",
@@ -1563,7 +1581,8 @@
    "adoptapet.com",
    "petfinder.com",
    "idealist.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BOSTON TERRIER RESCUE OF EAST TENNESSEE",
@@ -1780,7 +1799,8 @@
    "petfinder.com",
    "bestfriends.org",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ANIMAL SUPPORT AND PLACEMENT RESCUE INC",
@@ -1804,7 +1824,8 @@
    "petfinder.com",
    "adoptapet.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MIDDLE TENNESSEE GOLDEN RETRIEVER RESCUE",
@@ -1906,7 +1927,8 @@
    "petfinder.com",
    "adoptapet.com",
    "citylifestyle.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FRESH START SHELTIE RESCUE INC",
@@ -2111,7 +2133,8 @@
    "adoptapet.com",
    "gooddog.com",
    "hounddogcentral.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "KIDS-N-KRITTERS-OF-THE-NEW-RIVER- VALLEY-INC",
@@ -2208,13 +2231,15 @@
   "name": "COWBOY RANCH RESCUE",
   "city": "Antioch",
   "ein": "883148232",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
    "zeffy.com",
    "501c3lookup.org"
-  ]
+  ],
+  "note": "horse rescue (Cowboy Ranch Rescue)",
+  "from_guess": true
  },
  {
   "name": "PAWS ANGELS DOGS RESCUE",
@@ -2334,7 +2359,8 @@
    "petfinder.com",
    "causeiq.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WHO SAVED WHOM",
@@ -2370,13 +2396,15 @@
   "name": "DOWN AND DIRTY DOGS INC",
   "city": "Clinton",
   "ein": "923655901",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
    "bringfido.com",
    "bbb.org"
-  ]
+  ],
+  "note": "supports shelter dog training; does not adopt out dogs itself",
+  "from_guess": true
  },
  {
   "name": "PARTNERS FOR LIFE DOG RESCUE OF EAST TENNESSEE INC",
@@ -2479,7 +2507,8 @@
    "adoptapet.com",
    "bestfriends.org",
    "causeiq.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "COVINGTON ANIMAL RESCUE EFFORT",
@@ -3097,7 +3126,8 @@
    "adoptapet.com",
    "pikeville-bledsoe.com",
    "newschannel9.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GILES COUNTY HUMANE ASSOCIATION",
@@ -3109,7 +3139,8 @@
    "petfinder.com",
    "adoptapet.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HUNTER ACRES INC",
@@ -3205,7 +3236,8 @@
    "adoptapet.com",
    "petfinder.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "OPERATION ALLEY CAT INC",
@@ -3229,7 +3261,8 @@
    "petfinder.com",
    "guidestar.org",
    "halepetdoor.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WESTIE RESCUE OF TENNESSEE INC",
@@ -3305,7 +3338,8 @@
    "adoptapet.com",
    "gofundme.com",
    "propublica.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PROVERBS 12 10 ANIMAL RESCUE & ADOPTION",
@@ -3341,7 +3375,8 @@
    "adoptapet.com",
    "bestfriends.org",
    "zeffy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WARRIORS FOR ANIMALS",
@@ -3684,7 +3719,8 @@
    "petfinder.com",
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MARSHALL COUNTY ANIMAL ALLIANCE",
@@ -3769,7 +3805,8 @@
    "petfinder.com",
    "adoptapet.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FURRY FEET REFUGE AND RETREAT",
@@ -3918,13 +3955,15 @@
   "name": "SEVIER COUNTY ANIMAL SHELTER",
   "city": "Sevierville",
   "ein": "830857151",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "guidestar.org",
    "petfinder.com"
-  ]
+  ],
+  "note": "county animal shelter (Sevier County Animal Shelter); public shelter, not a rescue group",
+  "from_guess": true
  },
  {
   "name": "A NUTTER CAT RESCUE",
@@ -3942,7 +3981,8 @@
    "petfinder.com",
    "charitynavigator.org",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "OVERHOME ANIMAL RESCUE",
@@ -4148,7 +4188,8 @@
    "adoptapet.com",
    "petfinder.com",
    "squarespace.com (other group, Sacred Pawz)"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "COMPANION PET RESCUE OF MIDDLE TENNESSEE",
@@ -4286,7 +4327,8 @@
    "petfinder.com",
    "adoptapet.com",
    "docs.google.com (adoption form only)"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MELLOW MEADOWS",
@@ -4407,7 +4449,8 @@
    "petfinder.com",
    "adoptapet.com",
    "getbuddy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SAVE OUR SETTERS INC",
@@ -4594,7 +4637,8 @@
    "guidestar.org",
    "bonfire.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HELPING PAWS ANIMAL NETWORK",
@@ -4792,7 +4836,8 @@
    "adoptapet.com",
    "petfinder.com",
    "jotform.com (form only)"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "RAGS TO RICHES",
@@ -4864,7 +4909,8 @@
    "adoptapet.com",
    "gofundme.com",
    "gogophotocontest.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "TRACKS TO TRAILS RACEHORSE RESCUE",
@@ -4985,7 +5031,10 @@
    "adoptapet.com",
    "petfinder.com",
    "idealist.org"
-  ]
+  ],
+  "guess_rejected": true,
+  "from_guess": true,
+  "note": "guessed site is the Nashville Dog Training Club, a different organization"
  },
  {
   "name": "KABUL SMALL ANIMAL RESCUE",
@@ -5063,13 +5112,15 @@
   "name": "RADICAL RANCH",
   "city": "Portland",
   "ein": "991837960",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "ratemyagent.com",
    "adoptapet.com",
    "crunchbase.com"
-  ]
+  ],
+  "note": "sanctuary (Radical Ranch); no adoption program seen",
+  "from_guess": true
  },
  {
   "name": "FAITH N FRIENDS",
@@ -5123,7 +5174,8 @@
    "petfinder.com",
    "adoptapet.com",
    "causeiq.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CAT DISTRIBUTION SYSTEM",
@@ -5279,7 +5331,8 @@
    "petfinder.com",
    "petcurious.com",
    "propublica.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WALNUT RIDGE RESCUE & REHAB",
@@ -5357,7 +5410,8 @@
    "adoptapet.com",
    "petfinder.com",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ABOUNDING GRACE ANIMAL RESCUE",
@@ -5393,7 +5447,8 @@
    "adoptapet.com",
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FRONT PAGE MEWS CAT RESCUE",
@@ -5429,13 +5484,15 @@
   "name": "FOR THE LOVE OF PAWS INC",
   "city": "Winfield",
   "ein": "383879469",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "petfinder.com",
    "charitynavigator.org"
-  ]
+  ],
+  "note": "low-cost spay/neuter organization (For the Love of Paws); no adoptions seen",
+  "from_guess": true
  },
  {
   "name": "FERAL FRIENDS OF GREENE COUNTY INC",
