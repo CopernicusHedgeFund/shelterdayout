@@ -2100,7 +2100,8 @@
   "name": "PIXIE PROJECT INC",
   "city": "Portland",
   "ein": "208430297",
-  "status": "todo"
+  "status": "existing",
+  "note": "The Pixie Project"
  },
  {
   "name": "PONGO FUND",
@@ -2112,13 +2113,26 @@
   "name": "PORTLAND ANIMAL RESCUE CONNECTION",
   "city": "Portland",
   "ein": "392584615",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "petsofthehomeless.org"
+  ]
  },
  {
   "name": "PORTLAND ANIMAL WELFARE TEAM",
   "city": "Portland",
   "ein": "731684628",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "own-site-mentioned: pawteam.squarespace.com",
+   "mapquest.com",
+   "idealist.org"
+  ],
+  "reread": true
  },
  {
   "name": "PORTLAND DACHSHUND RESCUE INC",
@@ -2136,7 +2150,13 @@
   "name": "PROGRESSIVE ANIMAL RESCUE",
   "city": "Portland",
   "ein": "273943338",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "RABBIT ADVOCATES",
@@ -2148,13 +2168,25 @@
   "name": "RUFF RUFF RESCUE",
   "city": "Portland",
   "ein": "992567323",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "mapquest.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "STUMPTOWN STRAYS DOG RESCUE A NONPROFIT CORPORATION",
   "city": "Portland",
   "ein": "861476453",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "giveguide.org"
+  ]
  },
  {
   "name": "SUNBREAK ANIMAL SANCTUARY",
