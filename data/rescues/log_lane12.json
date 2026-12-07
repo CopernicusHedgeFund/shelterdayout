@@ -169,5 +169,20 @@
   "todo_left": 196,
   "note": "IL: 44 groups searched by name (1-3 searches each, 137 WebSearch calls). All name-only except RRR Sanctuary (url from squarespace result, reread:true). Page reader dispatch denied by auto-mode classifier, so no reader was used. not_rescue: Free Again, Wedrose Acres, Vermilion Co Shelter Foundation, Kooiker Club, Hogz 4 Pawz, Comedy to the Rescue, Eclectic Exotics. Stopped at context budget; rest left todo.",
   "_run": "lane12-s12"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IL",
+  "step": "3b search method (lane 12)",
+  "groups_checked": 24,
+  "records_saved": 24,
+  "with_page": 0,
+  "name_only": 24,
+  "existing": 0,
+  "skipped": 0,
+  "searches": 72,
+  "todo_left": 176,
+  "note": "IL: 24 groups, 3 WebSearch calls each (72). All name-only: results were directories only (Petfinder, Adopt a Pet, Chewy, GoFundMe etc), no own site or own-site mention found. Page reader not needed (no sites). Stopped at context budget; rest left todo.",
+  "_run": "lane12-s12-b"
  }
 ]
