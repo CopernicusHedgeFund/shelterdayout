@@ -30,7 +30,13 @@
   "name": "KHLOES SECOND CHANCE",
   "city": "Washington",
   "ein": "333228535",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wikipedia.com",
+   "tvmaze.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "HISA EQUINE RECOVERY FOUNDATION",
@@ -50,13 +56,25 @@
   "name": "GLOBAL DOG RESCUE",
   "city": "Washington",
   "ein": "422860254",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "idealist.org"
+  ]
  },
  {
   "name": "CITY DOGS RESCUE",
   "city": "Washington",
   "ein": "453356528",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "THE WHITE COAT WASTE PROJECT INC",
@@ -90,7 +108,9 @@
   "name": "WASHINGTON HUMANE SOCIETY THE SOCIETY FOR THE PREVENTION OF",
   "city": "Washington",
   "ein": "530219724",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "Humane Rescue Alliance (renamed Washington Humane Society); already in data/sweep/DC.json"
  },
  {
   "name": "WHALE SANCTUARY PROJECT",
@@ -124,12 +144,24 @@
   "name": "LAILAS LEGACY ANIMAL RESCUE INC",
   "city": "Washington",
   "ein": "921665997",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "LIFE LONG PAWS FOUNDATION",
   "city": "Washington",
   "ein": "994116321",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "adoptapet.com",
+   "gofundme.com"
+  ]
  }
 ]
