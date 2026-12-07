@@ -54,5 +54,22 @@
   "skipped": 4,
   "todo_left": 143,
   "note": "Pre-read: 25 guessed-site groups written from parts 6-9 (22 full records, 3 not_rescue: TNR charity, spay/neuter clinic, pet food distributor). Search: 11 groups searched (Norman, Blanchard, Claremore); two WebSearch calls each (name+city, then official-website query) except Elis Ark (ferret rescue, 1 search, not_rescue); all results were directories (adoptapet, petfinder, chewy, halepetdoor, mapquest, idealist) with no own-site address or own-site mention. Third search not run per group; stopped because result lists fill context, not because search failed. Remaining groups left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OK",
+  "step": "3a-0 guessed-site pre-read + 3b search",
+  "groups_checked": 26,
+  "searches_run": 24,
+  "records_saved": 9,
+  "with_page": 9,
+  "name_only": 12,
+  "existing": 0,
+  "skipped": 5,
+  "todo_left": {
+   "OK": 137,
+   "MN": 170
+  },
+  "note": "Pre-read: 14 guessed-site OK groups written (9 full records: Dogs As Family, All 4 One, Small Paws, Puppy Haven, Miller's Cause, Helpless Hounds; 5 not_rescue: spay/neuter clinic x2, TNR, transport network, pet-food charity); 2 guesses rejected (Shanwee, Akita: wrong sites) and MN Marshall (ferret company). MN guessed groups already not_rescue/gone left as is; MN not worked yet. Search: 12 OK groups, 2 WebSearch calls each, all directory-only results (no own-site mention); stopped because result lists fill context, rest left todo."
  }
 ]
