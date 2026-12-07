@@ -1439,25 +1439,51 @@
   "name": "JEFFERSON COUNTY ANIMAL WELFARE FUND INC",
   "city": "Madison",
   "ein": "351836388",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "community foundation endowment fund for the county shelter, not a rescue",
+  "saw": [
+   "cfmjc.org",
+   "getholdings.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "ANIMAL ACRES INC",
   "city": "Cromwell",
   "ein": "351852737",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "greatnonprofits.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "MADISON-JEFFERSON COUNTY HUMANE SOCIETY INC",
   "city": "Madison",
   "ein": "351855559",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "note": "our listing: Jefferson County Animal Shelter (Madison); same IRS name Madison-Jefferson County Humane Society runs it per adoptapet profile title",
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "PARKE-VERMILLION COUNTY HUMANE SOCIETY INC",
   "city": "Newport",
   "ein": "351857062",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "INDIANA HORSE COUNCIL FOUNDATION INC",
@@ -1469,7 +1495,13 @@
   "name": "PET NEUTERING & ADOPTION SERVICES INC",
   "city": "Demotte",
   "ein": "351903815",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "propublica.org",
+   "give-freely.netlify.app"
+  ]
  },
  {
   "name": "ROSIES SOUTHSIDE ANIMAL SHELTER INC",
@@ -1495,13 +1527,20 @@
   "name": "EXOTIC FELINE RESCUE CENTER INC",
   "city": "Centerpoint",
   "ein": "351952727",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "big cat sanctuary (from name)"
  },
  {
   "name": "RUSH COUNTY HUMANE SOCIETY INC",
   "city": "Rushville",
   "ein": "351965311",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "taxexemptworld.com",
+   "getholdings.com",
+   "whitewaterpub.com"
+  ]
  },
  {
   "name": "CENTRAL INDIANA LAB RESCUE AND ADOPTION INC",
@@ -1543,7 +1582,13 @@
   "name": "SPENCER COUNTY HUMANE SOCIETY INC",
   "city": "Dale",
   "ein": "352035586",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "givebutter.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "ANIMALS RESCUE FUND INC",
@@ -1666,7 +1711,13 @@
   "name": "HAPPY ACRES INDIANA",
   "city": "Coal City",
   "ein": "352144769",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "mapquest.com",
+   "thedyrt.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "CATS HAVEN LTD",
@@ -1715,7 +1766,13 @@
   "name": "ROCK RUN RESCUE",
   "city": "Carbon",
   "ein": "352368099",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "propublica.org",
+   "idealist.org",
+   "give-freely.netlify.app"
+  ]
  },
  {
   "name": "MICHIANA HUMANE SOCIETY INC",
@@ -1771,7 +1828,13 @@
   "name": "CATS MEOW SHELTER INC",
   "city": "Zionsville",
   "ein": "364675142",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "alphapaw.com"
+  ]
  },
  {
   "name": "PROVIDENCE WILDLIFE REHABILTATION INC",
@@ -1857,7 +1920,8 @@
   "name": "RACCOON RANCH INC",
   "city": "Hudson",
   "ein": "393491650",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "wildlife (from name)"
  },
  {
   "name": "SOUTH BEND LOST & FOUND PETS",
@@ -2098,7 +2162,8 @@
   "name": "SCALEZ AND TAILZ EXOTICS",
   "city": "Farmland",
   "ein": "415162634",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "reptiles/exotics (from name)"
  },
  {
   "name": "HEARTS FOR CATS RESCUE",
@@ -2146,7 +2211,8 @@
   "name": "WILD MOTHER NATURE ANIMAL RESCUE IN C",
   "city": "Oakville",
   "ein": "422291457",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "wildlife (from name)"
  },
  {
   "name": "FCA SANCTUARY INC",
@@ -2188,7 +2254,8 @@
   "name": "BRIDGE TO CARE VETERINARY FOUNDATIO N INC",
   "city": "Etna Green",
   "ein": "423918837",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "veterinary foundation (from name)"
  },
  {
   "name": "GIBSON COUNTY VOLUNTEER SERVICES TO ANIMALS",
