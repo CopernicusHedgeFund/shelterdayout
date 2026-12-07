@@ -27,7 +27,8 @@
   "name": "CLEAR CREEK CAT RESCUE",
   "city": "Anchorage",
   "ein": "272265973",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "AK CAT",
@@ -39,7 +40,8 @@
   "name": "ALASKA CAT ADOPTION TEAM",
   "city": "Anchorage",
   "ein": "300615784",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MOJOS HOPE",
@@ -111,7 +113,8 @@
   "name": "ALASKAN ANIMAL RESCUE FRIENDS",
   "city": "Anchorage",
   "ein": "454185334",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ALASKA RURAL VETERINARY OUTREACH INC",
@@ -147,7 +150,9 @@
   "name": "NOBLE PAWS INC",
   "city": "Fairbanks",
   "ein": "462685500",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Noble Paws: sled-dog mushing programs for people with disabilities, not an adoption rescue",
+  "from_guess": true
  },
  {
   "name": "AUGUST FOUNDATION FOR ALASKA RACING DOGS",
@@ -232,7 +237,8 @@
   "name": "CAT TREE & BARKERY RESCUE",
   "city": "Kenai",
   "ein": "834051007",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ALASKA POTBELLY PIG RESCUE INC",
@@ -334,7 +340,9 @@
   "name": "HUMANE SOCIETY OF KODIAK",
   "city": "Kodiak",
   "ein": "920148196",
-  "status": "todo"
+  "status": "existing",
+  "note": "Kodiak Animal Shelter (Humane Society of Kodiak)",
+  "from_guess": true
  },
  {
   "name": "RETRIEVER CLUB OF ALASKA INC",
@@ -376,7 +384,8 @@
   "name": "ALASKA BEAGLE RANCH INC",
   "city": "Wasilla",
   "ein": "920777712",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FORGET-ME-NOT ANIMAL RESCUE",
@@ -406,7 +415,8 @@
   "name": "FRIENDS OF PETS",
   "city": "Anchorage",
   "ein": "943095459",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ALASKA UNDERDOGS RESCUE & REHABILITATION INC",
@@ -418,7 +428,9 @@
   "name": "ALASKA ANIMAL SANCTUARY",
   "city": "Palmer",
   "ein": "990847577",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Alaska Animal Sanctuary: sanctuary for rescued animals, no adoption program shown",
+  "from_guess": true
  },
  {
   "name": "HOOLIGANS HAVEN CAT RESCUE",
