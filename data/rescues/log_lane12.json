@@ -124,5 +124,20 @@
   "todo_left": 253,
   "note": "3 WebSearch calls per group for 4 groups (12 searches) plus 4 first-pass searches on groups left todo (SARK, Secondhand Shelties, Recycles Rotts, Just Animals; Just Animals shows petfinder/adoptapet only so far). Kitzmans Farm Sanctuary marked not_rescue by name. Stopped because search results are very large for the context budget, not the search tool; rest left todo.",
   "_run": "lane12-s9"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IL",
+  "step": "3b search",
+  "groups_checked": 11,
+  "records_saved": 7,
+  "with_page": 0,
+  "name_only": 7,
+  "existing": 0,
+  "skipped": 4,
+  "searches": 31,
+  "todo_left": 242,
+  "note": "Every group searched 1-3 times by name; only directories (petfinder, adoptapet, chewy, guidestar) found, no own sites. SHARK and Hirschmann Foundation not_rescue; Winnebago County Animal Services Auxiliary not_rescue by name. Stopped early: search results too large for context budget; remaining groups left todo.",
+  "_run": "lane12-s10"
  }
 ]
