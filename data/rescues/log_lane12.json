@@ -26,5 +26,19 @@
   "todo_left": 375,
   "note": "lane 12 run 2: 71 WebSearch calls (blocked_domains used to surface own sites); 2 full records (Henry County Humane Society, CatNap From the Heart), 12 own-site records saved with url+reread:true (home page only or reader refused/returned empty: Safe Harbor, Gunners Run, Lake County APA, Gateway, etc.), 12 name-only with q and saw; QC PAWS and Friends of DuPage ACC Foundation marked not_rescue (support groups of public shelters); stopped for context budget, not search tool; remaining groups left todo",
   "_run": "lane12-s2"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IL",
+  "step": "3b search method",
+  "groups_checked": 12,
+  "records_saved": 12,
+  "with_page": "not counted",
+  "name_only": 5,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 363,
+  "note": "lane 12 run 3: ~33 WebSearch calls; full records CARA, Animal Education and Rescue, Half-Way Home, SAMS; own-site url+reread (ARSI bot check, Crittergal frontier page, Hope Pet Rescue reader failed); 5 name-only with q=3 and saw; Making a Difference Rescue and Four Paws United searched once only, left todo",
+  "_run": "lane12-s3"
  }
 ]

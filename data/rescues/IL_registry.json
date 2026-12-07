@@ -667,13 +667,20 @@
   "name": "CITIZENS FOR ANIMAL RESCUE AND ADOPTION",
   "city": "Catlin",
   "ein": "264357448",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "MIRACLES SANCTUARY OF HOPE INC",
   "city": "Benton",
   "ein": "264404270",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "charitynavigator.org",
+   "jhm.org"
+  ]
  },
  {
   "name": "FOREVER HOME FELINE RANCH-NFP",
@@ -685,7 +692,8 @@
   "name": "CRITTERGAL RESCUE",
   "city": "Carterville",
   "ein": "264568224",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "GYPSY CATS NFP INC",
@@ -703,13 +711,20 @@
   "name": "SCOTT COUNTY DOG RESCUE",
   "city": "Winchester",
   "ein": "270066264",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "savearescue.org"
+  ]
  },
  {
   "name": "ANIMAL EDUCATION AND RESCUE NFP",
   "city": "Libertyville",
   "ein": "270069812",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "STARFISH ANIMAL RESCUE",
@@ -739,7 +754,8 @@
   "name": "ANIMAL RESCUE OF SOUTHERN ILLINOIS",
   "city": "Hoyleton",
   "ein": "270869853",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "SPAY IT FORWARD NFP",
@@ -752,7 +768,13 @@
   "name": "PET FIX ALLIANCE",
   "city": "Canton",
   "ein": "271088845",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "adoptapet.com",
+   "petcentralhelps.org"
+  ]
  },
  {
   "name": "HEAVENLY ORPHANS PROJECT",
@@ -777,13 +799,25 @@
   "name": "HOOVES PAWS & WINGS REHAB & RESCUE",
   "city": "Grant Park",
   "ein": "271852322",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bbb.org",
+   "bcharitable.org"
+  ]
  },
  {
   "name": "COMMUNITY ANIMAL RESOURCE EDUCATION & SAFETY INC",
   "city": "Saint Jacob",
   "ein": "271871438",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "getholdings.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "BRUNOS PRO BONE O PET PANTRY",
@@ -847,7 +881,8 @@
   "name": "HALF-WAY HOME ANIMAL RESCUE",
   "city": "Orland Park",
   "ein": "273149133",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "A PLACE FOR HOPE",
@@ -865,13 +900,15 @@
   "name": "HOPE PET RESCUE INC",
   "city": "Palatine",
   "ein": "273557972",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "STRAY ANIMAL MIDWAY SHELTER",
   "city": "Hanna City",
   "ein": "273916011",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "TEAM PUREBRED INC",
