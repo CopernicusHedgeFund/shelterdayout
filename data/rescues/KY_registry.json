@@ -783,7 +783,9 @@
   "name": "OFF COURSE RESCUE INC",
   "city": "Munfordville",
   "ein": "332587836",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "racehorse/equine rescue (Off Course Rescue, equine exercise rider application)"
  },
  {
   "name": "WILD THINGS EXOTIC SANCTUARY INC",
@@ -796,7 +798,13 @@
   "name": "FIELDS OF FREEDOM DOG RESCUE INCORPORATED",
   "city": "Danville",
   "ein": "333615500",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "customink.com",
+   "cuddleclones.com"
+  ]
  },
  {
   "name": "REMYS REACH ANIMAL RESCUE",
@@ -808,13 +816,24 @@
   "name": "HOLLS ANIMAL RESCUE INC",
   "city": "Winchester",
   "ein": "334089048",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "THEY JUST BABIES INC",
   "city": "Taylorsville",
   "ein": "334250811",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "sos.ky.gov",
+   "care.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "COMPASSION RESCUE",
