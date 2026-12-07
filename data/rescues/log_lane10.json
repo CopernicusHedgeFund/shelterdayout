@@ -217,5 +217,21 @@
   "not_rescue": 1,
   "todo_left": 183,
   "note": "3 WebSearch calls per name-only group; Animal Placement Bureau showed own site apbdogs.org in 1 search, saved url + reread:true because the page-reader dispatch was denied by the permission classifier (not retried, no workaround). Stopped early; rest stay todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "MI",
+  "step": "search method (lane 10), Dec 7 run 3",
+  "groups_checked": 57,
+  "searches": 171,
+  "records_saved": 56,
+  "with_page": 0,
+  "name_only": 54,
+  "with_own_site_reread": 2,
+  "existing": 0,
+  "skipped": 1,
+  "not_rescue": 1,
+  "todo_left": 126,
+  "note": "Every group got 3 WebSearch calls (name+state, rescue adopt, official website) except Dog Scouts of America (1 search, not_rescue) and Philo Primate Sanctuary (primates, not_rescue by name) and Greythounds of Eastern Michigan (1 search showed own site gemgreyhounds.org; page reader returned nothing twice, saved url + reread:true). SPCA of Southwest Michigan: only the domain spcaswmich.org surfaced in results (brandfetch, galaxydigital subdomain), saved url + reread:true unread. Page reader dispatch worked this run. Stopped near the 200-search limit; rest stay todo. NE untouched."
  }
 ]
