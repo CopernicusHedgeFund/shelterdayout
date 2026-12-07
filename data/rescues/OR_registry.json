@@ -1803,8 +1803,14 @@
   "name": "WHISKERS TAILS AND SCALES INC",
   "city": "Lowell",
   "ein": "332128724",
-  "status": "todo",
-  "guess_rejected": true
+  "status": "done",
+  "guess_rejected": true,
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "WILD CAT RANCH",
@@ -2001,8 +2007,14 @@
   "name": "FUREVER FELINE CAT RESCUE",
   "city": "Milwaukie",
   "ein": "884305814",
-  "status": "todo",
-  "guess_rejected": true
+  "status": "done",
+  "guess_rejected": true,
+  "q": 3,
+  "saw": [
+   "idealist.org",
+   "bestfriends.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "STREET SAVVY DOG RESCUE",
@@ -2330,7 +2342,13 @@
   "name": "BARKY BUNCH RESCUE",
   "city": "Oregon City",
   "ein": "923282490",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "zeffy.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "BILLIES BEAGLE SANCTUARY",
@@ -2348,19 +2366,37 @@
   "name": "FRIENDS INVOLVED IN DOG OUTREACH",
   "city": "Oregon City",
   "ein": "341987249",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "propublica.org",
+   "benevity.org"
+  ]
  },
  {
   "name": "HAPPY PASTURES RETIREMENT",
   "city": "Oregon City",
   "ein": "862092502",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "opb.org",
+   "grantedai.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ON CALL COMMUNITY RESCUE FOR ANIMALS",
   "city": "Oregon City",
   "ein": "861297461",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "clackamas.us",
+   "adoptapet.com",
+   "oregonhumane.org"
+  ]
  },
  {
   "name": "OREGON DONKEY SANCTUARY NORTHWEST",
@@ -2372,7 +2408,13 @@
   "name": "TURBO PET TRANSPORT & RESCUE",
   "city": "Oregon City",
   "ein": "423990535",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petworks.com",
+   "citizenshipper.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "FIGZ DOG RESCUE",
@@ -2384,13 +2426,25 @@
   "name": "POCKET PETS AND PALS RESCUE & SANCTUARY",
   "city": "Otis",
   "ein": "392669708",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bbb.org",
+   "issuu.com"
+  ]
  },
  {
   "name": "PORCH PANTHER PROJECT",
   "city": "Otis",
   "ein": "424094522",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "thecooldown.com"
+  ]
  },
  {
   "name": "CAT UTOPIA",
@@ -2409,7 +2463,9 @@
   "name": "PIONEER HUMANE SOCIETY",
   "city": "Pendleton",
   "ein": "930845104",
-  "status": "todo"
+  "status": "existing",
+  "q": 2,
+  "note": "Pendleton Animal Welfare Shelter (PAWS)"
  },
  {
   "name": "JACKALOPE ACRES",
