@@ -3,8 +3,13 @@
   "name": "ADRIS ANGELS",
   "city": "Phoenix",
   "ein": "414172634",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "AFTER THE HOMESTRETCH-ARIZONA",
@@ -17,8 +22,14 @@
   "name": "ALL ABOUT ANIMALS RESCUE INC",
   "city": "Phoenix",
   "ein": "275410456",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "ALLIANCE FOR COMPANION ANIMALS INC",
@@ -30,15 +41,21 @@
   "name": "ALMOST HOME BULLDOG RESCUE INC",
   "city": "Phoenix",
   "ein": "461151980",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "ALMOST THERE A MOM PUPS RESCUE",
   "city": "Phoenix",
   "ein": "463102120",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2
  },
  {
   "name": "ALTERED TAILS",
@@ -51,15 +68,25 @@
   "name": "ALYARZ PET CLUB ASSOCIATION INC",
   "city": "Phoenix",
   "ein": "922820424",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "idealist.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "ANIMAL ADVOCATES OF ARIZONA",
   "city": "Phoenix",
   "ein": "461479716",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "meetup.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "ANIMAL ADVOCATES RESCUE FUND",
@@ -71,22 +98,33 @@
   "name": "ANIMAL DEFENSE LEAGUE OF ARIZONA",
   "city": "Phoenix",
   "ein": "742493030",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "note": "site adlaz.org: advocacy, spay/neuter hotline and TNR; not an adoption rescue"
  },
  {
   "name": "ANIMALS BENEFIT CLUB OF ARIZONA INC",
   "city": "Phoenix",
   "ein": "942915092",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "ANTHEMLOVESDOGS INC",
   "city": "Phoenix",
   "ein": "460685864",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ARIZONA ANIMAL WELFARE LEAGUE INC",
@@ -99,15 +137,27 @@
   "name": "ARIZONA BASSET HOUND RESCUE INC",
   "city": "Phoenix",
   "ein": "860971854",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "ARIZONA BEAGLE RESCUE",
   "city": "Phoenix",
   "ein": "010646242",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "ARIZONA BERNESE MOUNTAIN DOG RESCUE",
@@ -120,8 +170,13 @@
   "name": "ARIZONA PET PROJECT",
   "city": "Phoenix",
   "ein": "861008549",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "doobert.com"
+  ]
  },
  {
   "name": "ARIZONA POODLE RESCUE INC",
@@ -4011,14 +4066,15 @@
   "name": "LIVE LOVE BARC",
   "city": "Bullhead City",
   "ein": "932952995",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "bullheadcityaz.gov",
    "petfinder.com",
    "adoptapet.com"
   ],
-  "guess_rejected": true
+  "guess_rejected": true,
+  "note": "friends-of group for Bullhead City Animal Resource Center; site is a template page"
  },
  {
   "name": "MISSION PAWSIBLE FOUNDATION",
