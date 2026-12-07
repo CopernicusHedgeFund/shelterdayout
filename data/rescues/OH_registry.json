@@ -1412,8 +1412,8 @@
   "name": "HAMILTON COUNTY SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
   "city": "Cincinnati",
   "ein": "310543284",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "existing",
+  "note": "SPCA Cincinnati (our shelter listing in data/sweep/OH.json)"
  },
  {
   "name": "HOMELESS ANIMAL RESCUE TEAM OF CINCINNATI",
@@ -1515,8 +1515,12 @@
   "name": "PET LOVERS INC",
   "city": "Cincinnati",
   "ein": "743239146",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PETS IN NEED OF GREATER CINCINNATI INC",
@@ -1598,15 +1602,24 @@
   "name": "SCRATCHING POST INC",
   "city": "Cincinnati",
   "ein": "311300500",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 4,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bonfire.com"
+  ]
  },
  {
   "name": "SCRUFF & FLUFF FOUNDATION",
   "city": "Cincinnati",
   "ein": "990403209",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "THE HEARTT ANIMAL REFUGE",
@@ -1871,8 +1884,12 @@
   "name": "ADOPT OHIO",
   "city": "Columbus",
   "ein": "815248525",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "ALL SOULS RETREAT",
@@ -1902,8 +1919,12 @@
   "name": "CAT FAMILY MATTERS OF CENTRAL OHIO INC",
   "city": "Columbus",
   "ein": "461929123",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "abc6onyourside.com"
+  ]
  },
  {
   "name": "CAT WELFARE ASSOCIATION INCORPORATED",
@@ -1948,15 +1969,23 @@
   "name": "FELINES IN NEED",
   "city": "Columbus",
   "ein": "821921934",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "FOR THE LOVE OF JANE",
   "city": "Columbus",
   "ein": "832780116",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "dogdog.org"
+  ]
  },
  {
   "name": "GIANT SCHNAUZERS GSOI",
