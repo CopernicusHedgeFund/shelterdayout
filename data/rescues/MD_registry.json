@@ -146,7 +146,9 @@
   "name": "ANIMALS ANGELS INCORPORATED",
   "city": "Westminster",
   "ein": "208780367",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "farm-animal transport investigation charity (animalsangels.org), does not adopt out dogs or cats"
  },
  {
   "name": "ARK OF HOPE RESCUE",
@@ -388,7 +390,9 @@
   "name": "AFTER THE RACES",
   "city": "Elkton",
   "ein": "300729968",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "own site aftertheraces.org: retired racehorses, not dogs or cats"
  },
  {
   "name": "SHOW YOUR SOFT SIDE INC",
@@ -412,7 +416,13 @@
   "name": "ARDENS ARC INC",
   "city": "Baltimore",
   "ein": "320071421",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "marylandpet.org",
+   "petshelters.org",
+   "nonprofitfacts.com"
+  ]
  },
  {
   "name": "SAFE HARBOR RANCH INC",
@@ -580,7 +590,8 @@
   "name": "MARYLAND ANIMAL RESCUE FOUNDATION",
   "city": "Westminster",
   "ein": "393060232",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "BAYSIDE FELINE FRIENDS",
@@ -896,7 +907,8 @@
   "name": "HOUSE OF HOPE ANIMAL RESCUE INC",
   "city": "Elkton",
   "ein": "451676778",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "DELMARVA POODLE RESCUE INC",
@@ -914,13 +926,16 @@
   "name": "UNITED 2 SAVE ANIMALS INC",
   "city": "Frederick",
   "ein": "453320677",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "KEESTONE KATZ INC",
   "city": "Elkton",
   "ein": "453387259",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "search results show a TICA cat-show club, not an adoption rescue"
  },
  {
   "name": "MARYLAND FUND FOR HORSES",
@@ -1330,7 +1345,8 @@
   "name": "HUMANE SOCIETY OF CARROLL CO INC",
   "city": "Westminster",
   "ein": "520689149",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "HUMANE SOCIETY OF KENT COUNTY INCORPORATED",
@@ -2116,7 +2132,13 @@
   "name": "HOUNDPILOT INC",
   "city": "Westminster",
   "ein": "825327590",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "own-site-mentioned: houndpilot.com (domain now shows an unrelated spam site)",
+   "zoominfo.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "ROBS RESCUE INC",
@@ -2155,7 +2177,13 @@
   "name": "KUDDLES & KISSES K-9 RESCUE",
   "city": "Baltimore",
   "ein": "830789927",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "own-site-mentioned: kuddlesandkissesk9rescue.com (page now shows unrelated spam)",
+   "wbaltv.com",
+   "baltimorenonprofitguide.org"
+  ]
  },
  {
   "name": "WAGS FOR WINNIE ANIMAL ADVOCACY",
@@ -2414,7 +2442,8 @@
   "name": "COCKER SPANIEL ADOPTION CENTER",
   "city": "Westminster",
   "ein": "861080529",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "LITTLE FLOWER RESCUE INC",
