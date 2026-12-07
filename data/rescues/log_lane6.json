@@ -710,5 +710,19 @@
   "todo_left": 0,
   "note": "lane 6: re-verified by EIN: 0 pre-read groups todo in all six states, 0 records lacking addr_pass; no parts left. Search method (OH, MD, HI) not run: this firing's prompt limited it to the pre-read fast path",
   "_run": "lane6-s48"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "AZ WA SC NV NE AK",
+  "step": "3a fast path",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "lane 6: re-verified by EIN against rescue-pages index: 0 pre-read groups todo in all six states; no parts left. Search method not run: this firing's prompt limited it to the pre-read fast path",
+  "_run": "lane6-s49"
  }
 ]
