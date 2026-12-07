@@ -1147,37 +1147,68 @@
   "name": "Carries Feline Rescue",
   "city": "Tacoma",
   "ein": "413955237",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "Home Again Doggies Foundation",
   "city": "Tacoma",
   "ein": "334169604",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "Lars-S Pawsome Rescue",
   "city": "Tacoma",
   "ein": "992557204",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "jotform.com"
+  ]
  },
  {
   "name": "Pierce County Animal Welfare Association",
   "city": "Tacoma",
   "ein": "916054967",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "propublica.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "Tacoma-Pierce County Humane Society & Scty Prevention Cruelty Animals",
   "city": "Tacoma",
   "ein": "910577128",
-  "status": "todo"
+  "status": "existing",
+  "note": "The Humane Society for Tacoma & Pierce County (already in data/sweep/WA.json)",
+  "q": 1
  },
  {
   "name": "Wet Noses Foster Paws",
   "city": "Tacoma",
   "ein": "841813962",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "Animal Angels Refuge Of Central Washington",
@@ -1213,31 +1244,52 @@
   "name": "Harbor Hope Cat Rescue",
   "city": "Gig Harbor",
   "ein": "651223192",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wagives.org",
+   "bonfire.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "Helping Paws And Claws",
   "city": "Gig Harbor",
   "ein": "874466207",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "bigdayofgiving.org"
+  ]
  },
  {
   "name": "People For Animal Care And Kindness",
   "city": "Gig Harbor",
   "ein": "821575597",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "guidestar.org",
+   "wagives.org"
+  ]
  },
  {
   "name": "Rabbitt Haven Inc",
   "city": "Gig Harbor",
   "ein": "912032325",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "Rabbit rescue (rabbits only), per search results"
  },
  {
   "name": "World Vets",
   "city": "Gig Harbor",
   "ein": "204637447",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "International veterinary aid charity (worldvets.org), not a local adoption rescue"
  },
  {
   "name": "Lucky Paws Animal Advocates",
@@ -1273,31 +1325,51 @@
   "name": "Mercer Island-Eastside Orphans And Waifs",
   "city": "Kirkland",
   "ein": "911743911",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "Red Waggin Rescue",
   "city": "Kirkland",
   "ein": "455455943",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Rock On Animal Rescue",
   "city": "Kirkland",
   "ein": "425241211",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "propublica.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "St Helena Foundation",
   "city": "Kirkland",
   "ein": "821092832",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "Grant-making foundation per search results; no animal rescue found"
  },
  {
   "name": "White Paw Rescue",
   "city": "Kirkland",
   "ein": "994554832",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petsmartcharities.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "Horn Creek Rescue",
