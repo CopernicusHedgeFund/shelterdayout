@@ -959,5 +959,18 @@
   "skipped": 1,
   "todo_left": 312,
   "note": "All NC pre-read parts and the address pass were already finished. 7 Greensboro groups searched 3x each (HSP: own site read, spay/neuter clinic -> not_rescue; 6 name-only, directories only). Stopped: search results are very large (~3k tokens each) and exhausted the run's working room; remaining todo untouched."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "NC",
+  "step": "3a (no pre-read groups left; all NC parts and guessed sites already written) then 3b search",
+  "groups_checked": 3,
+  "records_saved": 3,
+  "with_page": 0,
+  "name_only": 3,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 309,
+  "note": "3 Monroe groups searched 3x each; directories only. Stopped early: each search returns ~3k tokens."
  }
 ]
