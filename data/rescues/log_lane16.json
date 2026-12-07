@@ -26,5 +26,19 @@
   "skipped": 2,
   "todo_left": 314,
   "note": "IN Indianapolis finished (all 16). 11 name-only after 3 searches each, 1 own site (Kentuckiana Pug Rescue) saved with reread:true because the page_reader dispatch was denied by the permission classifier; FACE and Operation Indy Animals marked not_rescue by search (spay/neuter); IndyHumane + its endowment marked existing. Two early search calls were rate limited (429). Stopped on context budget; South Bend started (3 searches on 3 groups, none finished, all left todo)."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IN",
+  "step": "search method 3b, lane 16 (second run)",
+  "groups_checked": 4,
+  "searches": 13,
+  "records_saved": 4,
+  "with_page": 0,
+  "name_only": 4,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 310,
+  "note": "Search returned 429 twice at the start of the run, then recovered after waiting. Second Chance Small Dog Rescue (Elkhart), Pet Refuge, Foster Fur Love and Sadie Mays Mutts and Mugshots (South Bend): 3 searches each, no own website seen, saved name-only. Stopped on context budget; remaining South Bend, Richmond and Evansville groups left todo."
  }
 ]
