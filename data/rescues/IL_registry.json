@@ -5289,8 +5289,14 @@
   "name": "HEALING HEARTS HOOVES & PAWS RESCUE",
   "city": "Mchenry",
   "ein": "833581059",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "gofundme.com",
+   "shawlocal.com"
+  ]
  },
  {
   "name": "WEEZERS WARRIORS INC",
@@ -5308,7 +5314,13 @@
   "name": "PROJECT HOPE ANIMAL RESCUE FOUNDATION INC",
   "city": "Gilberts",
   "ein": "833955790",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "SERCE DLA PSA",
@@ -5320,7 +5332,13 @@
   "name": "DAWN CENTER",
   "city": "Oak Brook",
   "ein": "834599478",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "naiaonline.org",
+   "chicago.gov",
+   "oakbrookcenter.com"
+  ]
  },
  {
   "name": "RESCUED RASCALS",
@@ -5332,7 +5350,14 @@
   "name": "TYLER MERIWEATHER PERPETUAL CHARITABLE TR",
   "city": "Champaign",
   "ein": "836056889",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "grantedai.com",
+   "grantable.co"
+  ],
+  "note": "private charitable trust; only grant-database listings found in 3 searches, no rescue presence"
  },
  {
   "name": "MENARD ANIMAL PROTECTION",
@@ -5345,13 +5370,25 @@
   "name": "ISLE OF ENCHANTMENT ANIMAL RESCUE",
   "city": "Genoa",
   "ein": "842014281",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "bbb.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "MANY PAWS GLOBAL RESCUE INC",
   "city": "Rolling Mdws",
   "ein": "842030139",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "ARCAS WILDLIFE RESCUE AND CONSERVATION ASSOCIATION LTD",
@@ -5370,19 +5407,38 @@
   "name": "HARMONY HILL FARM SANCTUARY",
   "city": "Oregon",
   "ein": "842609049",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "charitynavigator.org",
+   "every.org",
+   "shawlocal.com"
+  ],
+  "note": "farmed-animal sanctuary, not a dog/cat adoption rescue"
  },
  {
   "name": "LUCKY 7 FARMS",
   "city": "Grant Park",
   "ein": "842637915",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bbb.org",
+   "yahoo.com"
+  ]
  },
  {
   "name": "WILDFLOWERS FARM SANCTUARY",
   "city": "Winnebago",
   "ein": "843124369",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "bonfire.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "FUREVER TOGETHER CORP",
@@ -5417,7 +5473,8 @@
   "name": "FRIENDS OF FCAC",
   "city": "Christopher",
   "ein": "843520419",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "friends-of group for a county animal control (public pound), by name"
  },
  {
   "name": "VACCINATE ALTER AND LOVE ORPHANED RESCUES NFP",
