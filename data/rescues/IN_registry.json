@@ -1173,7 +1173,8 @@
   "name": "THE HUMANE SOCIETY OF ELKHART COUNTY INCORPORATED",
   "city": "Bristol",
   "ein": "350996134",
-  "status": "todo"
+  "status": "existing",
+  "note": "Humane Society of Elkhart County"
  },
  {
   "name": "ANIMAL WELFARE LEAGUE INC",
@@ -1288,7 +1289,8 @@
   "name": "WARRICK HUMANE SOCIETY INC",
   "city": "Newburgh",
   "ein": "351574531",
-  "status": "todo"
+  "status": "existing",
+  "note": "Warrick Humane Society"
  },
  {
   "name": "HUMANE SOCIETY OF PERRY COUNTY",
@@ -1488,7 +1490,13 @@
   "name": "P A A W S INC",
   "city": "Newburgh",
   "ein": "352080930",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "ANIMALS PROTECTION ASSOCIATION INC",
@@ -1598,7 +1606,13 @@
   "name": "ANIMAL PROTECTION LEAGUE INC",
   "city": "Anderson",
   "ein": "352204674",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "petcurious.com"
+  ]
  },
  {
   "name": "ARK ANIMAL RESCUE & ADOPTION INC",
@@ -2046,7 +2060,13 @@
   "name": "PAWSITIVE RECOVERY PET CARE INC",
   "city": "Muncie",
   "ein": "423487332",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "spcai.org",
+   "chewy.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "BRIDGE TO CARE VETERINARY FOUNDATIO N INC",
@@ -2248,7 +2268,13 @@
   "name": "MY NEW CAT",
   "city": "W Lafayette",
   "ein": "454128485",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "own-site-mentioned: mynewcat.org (named on lazycatloungecafe.com)",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "UNITED STATES WAR DOGS ASSOCIATION - CHAPTER 3",
@@ -2362,7 +2388,8 @@
   "name": "TLC WILD BABY REHAB INC",
   "city": "W Lafayette",
   "ein": "462948618",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "wildlife rehab by name"
  },
  {
   "name": "CHIHUAHUA RESCUE INDIANA INC",
@@ -2992,7 +3019,13 @@
   "name": "PAWS ON MY HEART",
   "city": "Muncie",
   "ein": "831927175",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "BANDITS K9CARE INC",
@@ -3180,7 +3213,13 @@
   "name": "BRIDGES OF TRUST CORPORATION",
   "city": "W Lafayette",
   "ein": "844848574",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "RANCH CAT RESCUE INC",
@@ -3198,7 +3237,13 @@
   "name": "HOMERS HELPERS",
   "city": "Alexandria",
   "ein": "850731863",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "ANIMAL ADVOCATES OF GREATER LAFAYETTE INCORPORATED",
@@ -3629,7 +3674,8 @@
   "name": "GATCHEL PIGGY RESCUE AND SANCTUARY",
   "city": "Alexandria",
   "ein": "884087542",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "pig/farm sanctuary by name"
  },
  {
   "name": "JOEYS CAT-KITTEN RESCUE",
@@ -4001,7 +4047,8 @@
   "name": "EXOTIC WINGS PET RESCUE INC",
   "city": "Anderson",
   "ein": "994456207",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "exotic birds by name"
  },
  {
   "name": "MYSTIQUES RESCUES",
