@@ -340,7 +340,9 @@
   "name": "FELINE FIX",
   "city": "Evansville",
   "ein": "262203590",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "Searches show Feline Fix is a spay/neuter and TNR group (local news), no adoption site"
  },
  {
   "name": "SHADAROBAH HORSE RESCUE INC",
@@ -472,7 +474,13 @@
   "name": "ANOTHER CHANCE FOR ANIMALS INC",
   "city": "Evansville",
   "ein": "273401956",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "give-freely.netlify.app"
+  ]
  },
  {
   "name": "ACHAIUS RANCH INC",
@@ -629,7 +637,13 @@
   "name": "SAVE THE DOGS INC",
   "city": "Evansville",
   "ein": "331425194",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "rescueme.org",
+   "getholdings.com"
+  ]
  },
  {
   "name": "HELEN SVONAVEC MEMORIAL FUND FOR PETS",
@@ -689,7 +703,13 @@
   "name": "BALLISTIC BUDDIES INC",
   "city": "Evansville",
   "ein": "334387538",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ballisticdummylab.com",
+   "officer.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "FLUFFY BUTTS RESCUE",
@@ -799,7 +819,13 @@
   "name": "VANDERBURGH COUNTY HUMANE SOCIETY INC",
   "city": "Evansville",
   "ein": "351068837",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "CLAY COUNTY HUMANE SOCIETY INC",
@@ -1336,7 +1362,13 @@
   "name": "SPAW FOUNDATION INC",
   "city": "Evansville",
   "ein": "412489199",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "impala.digital",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "FOREST WALKER SOCIETY",
@@ -2088,7 +2120,9 @@
   "name": "MY FERALS OF EVANSVILLE INC",
   "city": "Evansville",
   "ein": "810793724",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "Feral cat group (TNR) per name; searches found only directory entries"
  },
  {
   "name": "CREEKSIDE ANIMAL RESCUE INC",
@@ -2286,7 +2320,13 @@
   "name": "A TO Z ANIMAL CARE SPECIALISTS",
   "city": "Evansville",
   "ein": "823212339",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "propublica.org",
+   "ngobase.org"
+  ]
  },
  {
   "name": "REDEMPTION RESCUE INC",
@@ -2896,7 +2936,13 @@
   "name": "OLIVERS HEROS INC",
   "city": "Evansville",
   "ein": "882872405",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ngobase.org",
+   "adoptapet.com",
+   "yahoo.com"
+  ]
  },
  {
   "name": "CUDDLE ME CAT RESCUE INC",
