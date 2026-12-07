@@ -203,5 +203,19 @@
   "not_rescue": 5,
   "todo_left": 194,
   "note": "Every searched group got 3 WebSearch calls; results were directories/news only, no own websites, so no page reader batch. Back 2 the Wild Rehab, High Flying Fillies, Michigan Search and Rescue K9 and Thunder Bay Audubon marked not_rescue from the name (no search); Paws Clinic marked not_rescue after 3 searches showed a vet clinic. Stopped on context size, not the search limit. NE still all todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "MI",
+  "step": "3b search method, lane 10 (run 2)",
+  "groups_checked": 11,
+  "searches": 31,
+  "records_saved": 10,
+  "with_page": 0,
+  "name_only": 9,
+  "reread": 1,
+  "not_rescue": 1,
+  "todo_left": 183,
+  "note": "3 WebSearch calls per name-only group; Animal Placement Bureau showed own site apbdogs.org in 1 search, saved url + reread:true because the page-reader dispatch was denied by the permission classifier (not retried, no workaround). Stopped early; rest stay todo."
  }
 ]

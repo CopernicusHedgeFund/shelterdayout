@@ -957,7 +957,7 @@
   "name": "HELPING OWNERS WITH PET EXPENSES INC",
   "city": "Grawn",
   "ein": "274076418",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "MAKE A DIFFERENCE RESCUE INC",
@@ -1175,7 +1175,13 @@
   "name": "K9 MEDTECH",
   "city": "Dexter",
   "ein": "331961375",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "dogwatch.com",
+   "bbb.org",
+   "govly.com"
+  ]
  },
  {
   "name": "MICHIGAN SEARCH AND RESCUE K9",
@@ -1688,13 +1694,20 @@
   "name": "UPPER PENINSULA ANIMAL WELFARE SHELTER INC",
   "city": "Gwinn",
   "ein": "382228501",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "ANIMAL PLACEMENT BUREAU",
   "city": "Lansing",
   "ein": "382242863",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "HUMANE SOCIETY OF BRANCH COUNTY",
@@ -1718,7 +1731,13 @@
   "name": "ANIMALS BEST FRIEND FUND INC",
   "city": "Oshtemo",
   "ein": "382356433",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "causeiq.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "HURON HUMANE SOCIETY INC",
@@ -1742,13 +1761,25 @@
   "name": "ANIMAL AID OF SOUTHWESTERN MICHIGAN INC",
   "city": "Saint Joseph",
   "ein": "382482008",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "impala.digital",
+   "stjoetoday.com"
+  ]
  },
  {
   "name": "ANIMAL WELFARE LEAGUE OF BENZIE COUNTY INC",
   "city": "Frankfort",
   "ein": "382494825",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "causeiq.com",
+   "business.benzie.org"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF BAY COUNTY INC",
@@ -1785,7 +1816,13 @@
   "name": "IOSCO COUNTY HUMANE SOCIETY",
   "city": "Tawas City",
   "ein": "382736792",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "propublica.org",
+   "naiaonline.org"
+  ]
  },
  {
   "name": "WAG ANIMAL RESCUE",
@@ -1833,7 +1870,13 @@
   "name": "AUSABLE VALLEY ANIMAL SHELTER",
   "city": "Grayling",
   "ein": "383025043",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "LAKESHORE ANIMAL FRIENDS INC",
@@ -1863,13 +1906,25 @@
   "name": "HELP ORPHANED PETS EVERYWHERE",
   "city": "Ironwood",
   "ein": "383097153",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "naiaonline.org",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "TOP DOG ANIMAL RESCUE GROUP",
   "city": "Troy",
   "ein": "383137534",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "superpages.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "MICHIGAN ANIMAL ADOPTION NETWORK",
