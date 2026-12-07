@@ -10928,7 +10928,8 @@
   "name": "PUPTOWN GIRLS PET RESCUE",
   "city": "Tampa",
   "ein": "833606272",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true
  },
  {
   "name": "RESCUE REFUGE INC",
@@ -11036,7 +11037,8 @@
   "name": "BUBBA ROSE FOUNDATION INC",
   "city": "Miami",
   "ein": "834578873",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true
  },
  {
   "name": "HORSEPOWER RANCH SECOND CHANCE FOUNDATION INC",
@@ -11135,19 +11137,23 @@
   "name": "CAT PAWS SANCTUARY",
   "city": "Atlantic Beach",
   "ein": "842095600",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "lifetime-care cat sanctuary",
+  "from_guess": true
  },
  {
   "name": "CUDABEARS LAIR ANIMAL SANCTUARY INC",
   "city": "Sebring",
   "ein": "842140566",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "gofundme.com",
    "chewy.com",
    "guidestar.org"
-  ]
+  ],
+  "note": "farm animal sanctuary, not open to the public; no dog/cat adoption",
+  "from_guess": true
  },
  {
   "name": "MUTTS AND MORE INC",
@@ -11435,13 +11441,17 @@
   "name": "FANDANGO SANCTUARY INC",
   "city": "Englewood",
   "ein": "843425595",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "farm animal sanctuary",
+  "from_guess": true
  },
  {
   "name": "CATS ALIVE INC",
   "city": "Fort White",
   "ein": "843430066",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "TNR and spay/neuter assistance; no adoption program shown",
+  "from_guess": true
  },
  {
   "name": "LOST DOGS FLORIDA INC",
@@ -11460,7 +11470,9 @@
   "name": "ALL ABOUT THE CATS RESCUE INC",
   "city": "Boca Raton",
   "ein": "843522095",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "SADIES HEART ANIMAL RESCUE INC",
@@ -11679,7 +11691,9 @@
   "name": "PICOLINIS ANIMAL RESCUE",
   "city": "Miami",
   "ein": "850543359",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "LOVE4PAWS INC",
@@ -11711,7 +11725,9 @@
   "name": "UNTIL SUCH TIME INC",
   "city": "Lakeland",
   "ein": "850729158",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "canine sanctuary for behaviorally complex dogs; not accepting or adopting to the public as a rescue",
+  "from_guess": true
  },
  {
   "name": "DOG YOYO GLOBAL INITIATIVES INC",
@@ -11879,7 +11895,9 @@
   "name": "SAVING LIVY CAT RESCUE",
   "city": "Deltona",
   "ein": "851622393",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "GAIA ANIMAL SANCTUARY INC",
@@ -12089,7 +12107,8 @@
    "adoptapet.com",
    "petfinder.com",
    "doobert.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "LONGLEAF ANIMAL SANCTUARY",
@@ -12241,7 +12260,8 @@
   "saw": [
    "giveradar.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "LEXIS KITTY CORNER INCORPORATED",
@@ -12541,7 +12561,9 @@
   "name": "GUAYABO ANIMAL RESCUE FOUNDATION INC",
   "city": "Atlantic Beach",
   "ein": "871413654",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "Costa Rica animal sanctuary; not a US adopting rescue",
+  "from_guess": true
  },
  {
   "name": "SAMMYS HOPE RESCUE",
@@ -12620,7 +12642,9 @@
   "name": "TREASURED PETS FOUNDATION INC",
   "city": "Clearwater",
   "ein": "872097644",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "financial assistance to prevent economic euthanasia; not an adopting rescue",
+  "from_guess": true
  },
  {
   "name": "KEEKS BIRDHOUSE INC",
@@ -12719,13 +12743,15 @@
   "name": "BELLOWING ACRES INC",
   "city": "Interlachen",
   "ein": "872921319",
-  "status": "done",
+  "status": "not_rescue",
   "recheck": "2026-12-06",
   "q": 3,
   "saw": [
    "petscare.com",
    "petfinder.com"
-  ]
+  ],
+  "note": "alligator and exotic animal sanctuary",
+  "from_guess": true
  },
  {
   "name": "LOVE N LIGHT FUREVER",
@@ -12787,7 +12813,8 @@
   "name": "NAUTI DAWG RESCUE INC",
   "city": "Jay",
   "ein": "873343157",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true
  },
  {
   "name": "CAT BARN INC",
@@ -12991,7 +13018,9 @@
   "name": "LITTLE DOG RANCH INC",
   "city": "Fruitland Pk",
   "ein": "874804231",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "forever-home sanctuary for senior small dogs",
+  "from_guess": true
  },
  {
   "name": "FUR AND FEATHER PET RESCUE INC",
@@ -13208,7 +13237,9 @@
   "name": "MELS MEOW MISSION INC",
   "city": "Longwood",
   "ein": "882491483",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "funds feeding of stray and feral cats; not an adopting rescue",
+  "from_guess": true
  },
  {
   "name": "DOG GONE HOME RESCUE",
@@ -13353,7 +13384,8 @@
    "petfinder.com",
    "adoptapet.com",
    "getbuddy.com"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "PAWZ AND PURRZ SANCTUARY INC",
@@ -13372,7 +13404,9 @@
   "name": "CALYPSO CAT RESCUE INC",
   "city": "Odessa",
   "ein": "883411194",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "PAINTED PONY PASTURES INC",
@@ -13606,7 +13640,9 @@
   "name": "COVENANT PET TRUST",
   "city": "Lake City",
   "ein": "900903769",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "pet trust planning service; not an adopting rescue",
+  "from_guess": true
  },
  {
   "name": "ANIMAL HERO KIDS INC",
@@ -14825,14 +14861,16 @@
   "name": "PAWS LEE COUNTY INC",
   "city": "Fort Myers",
   "ein": "943467822",
-  "status": "done",
+  "status": "not_rescue",
   "recheck": "2026-12-06",
   "q": 3,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "propublica.org"
-  ]
+  ],
+  "note": "community outreach/low-cost vet coordination; not an adopting rescue",
+  "from_guess": true
  },
  {
   "name": "RESCUE HORSES OF TIMBUKTU INC",
@@ -15276,7 +15314,9 @@
   "name": "KIMS CAT CRUSADE",
   "city": "Clearwater",
   "ein": "992595647",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "cat colony feeding and care; no adoption program shown",
+  "from_guess": true
  },
  {
   "name": "DOCKERYS AMAZING RESCUES INC",
@@ -15603,7 +15643,8 @@
   "saw": [
    "adoptapet.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "JUDAS INC",
@@ -15694,7 +15735,9 @@
   "name": "COOL CATS RESCUE INC",
   "city": "Palm Bch Gdns",
   "ein": "994273070",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "HEART OF A HUDSON INC",
