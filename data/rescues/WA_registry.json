@@ -2372,31 +2372,56 @@
   "name": "Eatonville Kitten Mission",
   "city": "Eatonville",
   "ein": "842716667",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "Jack Russell Rescue Oregon Washington Idaho",
   "city": "Eatonville",
   "ein": "264080201",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "Puyallup Animal Rescue",
   "city": "Eatonville",
   "ein": "911328585",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "gudsy.org"
+  ]
  },
  {
   "name": "Cascade Mountain Rescue Dogs",
   "city": "Enumclaw",
   "ein": "611813973",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "searches only show search-and-rescue / avalanche dog work, no adoption listings"
  },
  {
   "name": "Muddy Meadows Rescue",
   "city": "Enumclaw",
   "ein": "413007080",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Washington State Animal Responseteam",
@@ -2414,7 +2439,12 @@
   "name": "Life Advocates For Pets Of Grant Co Wa",
   "city": "Ephrata",
   "ein": "850566282",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Wags N Whiskers",
