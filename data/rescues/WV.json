@@ -753,15 +753,6 @@
  },
  {
   "state": "WV",
-  "org": "Race 2 Roam Inc",
-  "city": "Shenandoah Junction",
-  "ein": "300923682",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "WV",
   "org": "Mountaineer Humane Society",
   "city": "Davis",
   "ein": "320033298",
@@ -783,15 +774,6 @@
   "org": "Paws and Claws Animal Rescue and Assistance Group",
   "city": "Paden City",
   "ein": "331584102",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "WV",
-  "org": "Cuter Cat Animal Rescue Inc",
-  "city": "Delray",
-  "ein": "333294251",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -1172,15 +1154,6 @@
  },
  {
   "state": "WV",
-  "org": "Cause for Paws Inc",
-  "city": "Harpers Ferry",
-  "ein": "521882810",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "WV",
   "org": "Greyhound Rescue Inc",
   "city": "Gerrardstown",
   "ein": "521946748",
@@ -1475,24 +1448,6 @@
  },
  {
   "state": "WV",
-  "org": "Freedom Hearts Animal Rescue",
-  "city": "Gerrardstown",
-  "ein": "814767249",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "WV",
-  "org": "Appalachian Peace Paws Rescue",
-  "city": "Westover",
-  "ein": "822199539",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "WV",
   "org": "Goddards German Shepherd Rescue",
   "city": "Beckley",
   "ein": "993762825",
@@ -1600,5 +1555,188 @@
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "WV",
+  "org": "Cause for Paws Inc",
+  "city": "Harpers Ferry",
+  "ein": "521882810",
+  "source": "irs",
+  "url": "https://causeforpaws.org",
+  "animals": "Dogs, Cats",
+  "focus": "Injured, severely sick and handicapped cats and dogs",
+  "mailing": "PO Box 271, Harpers Ferry, WV 25425",
+  "zip": "25425",
+  "phone": "304-535-2810",
+  "email_main": "CFPFriend@aol.com",
+  "volunteer_url": "https://causeforpaws.org/volunteer.html",
+  "donate_url": "https://causeforpaws.org/donate.html",
+  "services": [
+   "no-kill sanctuary"
+  ],
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true
+ },
+ {
+  "state": "WV",
+  "org": "Cuter Cat Animal Rescue",
+  "city": "Delray",
+  "ein": "333294251",
+  "source": "irs",
+  "url": "https://cutercatanimalrescue.org",
+  "adopt_url": "https://cutercatanimalrescue.org/adopt.html",
+  "apply_url": "https://cutercatanimalrescue.org/contact.html",
+  "volunteer_url": "https://cutercatanimalrescue.org/volunteer.html",
+  "donate_url": "https://cutercatanimalrescue.org/donate.html",
+  "events_url": "https://cutercatanimalrescue.org/events.html",
+  "animals": "Cats",
+  "focus": "Abandoned, neglected and stray cats and kittens",
+  "serves": "Hampshire County, West Virginia and the surrounding area",
+  "nonprofit": "501(c)(3)",
+  "fees": "Adoption fee $125",
+  "included": [
+   "combo test",
+   "rabies and distemper vaccines",
+   "spay/neuter"
+  ],
+  "about": "Cuter Cat Animal Rescue is a cat rescue in Delray, West Virginia, serving Hampshire County and nearby communities. It takes in abandoned, neglected and stray cats and kittens, gets them medical care and socialization, and places them in adoptive homes. Each cat is combo tested, vaccinated for rabies and distemper, and spayed or neutered before adoption, and the adoption fee is $125. The rescue also runs community events, accepts volunteers for fundraising, adoption events and transport, and promotes education about keeping cats safe.",
+  "process": [
+   "Browse the adoptable cats and kittens on the adopt page",
+   "Fill in the adoption application",
+   "Call or email the rescue with questions",
+   "Meet the cat and finish the adoption and pay the $125 fee"
+  ],
+  "volunteer_roles": [
+   "fundraising",
+   "adoption events",
+   "transport"
+  ],
+  "phone": "540-244-6512",
+  "email_main": "cutercatrescue@gmail.com",
+  "zip": "26714",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true
+ },
+ {
+  "state": "WV",
+  "org": "Appalachian Peace Paws Rescue",
+  "city": "Westover",
+  "ein": "822199539",
+  "source": "irs",
+  "url": "https://www.appalachianpeacepaws.org/",
+  "adopt_url": "https://www.appalachianpeacepaws.org/adopt",
+  "foster_url": "https://www.appalachianpeacepaws.org/foster",
+  "animals": "Dogs, Cats",
+  "focus": "Fostering animals from crowded shelters, TNR for community cats",
+  "about": "Appalachian Peace Paws Rescue is a small volunteer animal rescue serving the Morgantown, West Virginia area. Its foster program takes animals from crowded shelters, and also fosters those that cannot be kept in a shelter, such as orphaned animals, domestic rabbits, reptiles, amphibians and pocket pets. It teaches the public about trap-neuter-return for community cats and about what to do when you find an orphaned animal, and it gives presentations to groups who ask.",
+  "email_main": "about@appalachianpeacepaws.org",
+  "services": [
+   "TNR",
+   "community education"
+  ],
+  "foster_based": true,
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true
+ },
+ {
+  "state": "WV",
+  "org": "Riverside Kitten Rescue Inc",
+  "city": "Talcott",
+  "ein": "991076352",
+  "source": "irs",
+  "url": "https://riversidekittenrescue.org",
+  "foster_url": "https://riversidekittenrescue.org/fosters-1",
+  "volunteer_url": "https://riversidekittenrescue.org/volunteer",
+  "donate_url": "https://riversidekittenrescue.org/donate",
+  "events_url": "https://riversidekittenrescue.org/events",
+  "animals": "Cats",
+  "focus": "Wild-born and orphaned kittens",
+  "serves": "Summers County, West Virginia and surrounding areas (fosters within driving distance of Hinton)",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "worming",
+   "flea treatment",
+   "feline testing"
+  ],
+  "about": "Riverside Kitten Rescue is a foster-based kitten rescue in Talcott, West Virginia, helping Summers County and nearby areas reduce stray and feral cat overpopulation. It takes in newborn and wild-born kittens, gives them vet care and socialization in foster homes, and then adopts them out locally or transports them to partner rescues. It is not a shelter, so kittens are handed over at a designated meeting place. The group also works on trap-neuter-return with partner humane societies and reports 169 cats placed through partner rescues in 2024.",
+  "process": [
+   "Fill in the adoption application",
+   "The adoption coordinator contacts you and checks your references",
+   "Vet reference confirms your pets are current on vaccines and rabies",
+   "Pick up your kitten at a designated meeting area near Hinton"
+  ],
+  "requirements": [
+   "live within driving distance of Hinton, West Virginia",
+   "personal reference (non-relative)",
+   "vet reference showing pets are up to date on vaccinations and rabies"
+  ],
+  "placed": "169 cats through partner rescues and 4 local adoptions in 2024",
+  "active_fosters": "15 to 30 fosters at any time",
+  "services": [
+   "TNR with partner humane societies",
+   "help for found kittens and feral colonies"
+  ],
+  "mailing": "PO Box 93, Talcott, WV 24981",
+  "zip": "24981",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true
+ },
+ {
+  "state": "WV",
+  "org": "WV Meowtainears Cat Rescue",
+  "city": "Hedgesville",
+  "ein": "994481664",
+  "source": "irs",
+  "url": "https://wvmeowtainears.org",
+  "adopt_url": "https://wvmeowtainears.org/available-cats/",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/WVMR/Cat",
+  "foster_url": "https://www.shelterluv.com/matchme/foster/WVMR/Cat",
+  "volunteer_url": "https://new.shelterluv.com/form/volunteer/WVMR/52234-volunteer",
+  "donate_url": "https://wvmeowtainears.org/donate/",
+  "animals": "Cats",
+  "focus": "Cats of the eastern panhandle of West Virginia, TNR, barn cats",
+  "serves": "Eastern panhandle of West Virginia",
+  "nonprofit": "501(c)(3)",
+  "fees": "Cats $90; barn cats $0",
+  "fee_table": [
+   {
+    "who": "Cat adoption",
+    "fee": "$90"
+   },
+   {
+    "who": "Barn cat adoption",
+    "fee": "$0"
+   }
+  ],
+  "about": "WV Meowtainears Cat Rescue is a cat rescue based in Hedgesville, in the eastern panhandle of West Virginia. It rescues and rehomes cats through adoption, foster homes and a trap-neuter-return program. Adoptable cats are listed through Shelterluv with a $90 adoption fee, and a separate barn cat program places working cats for no fee. Volunteers help with transport to vet visits, fundraising, TNR and events.",
+  "process": [
+   "Browse the available cats",
+   "Submit the adoption application through the rescue's Shelterluv page",
+   "The rescue reviews the application",
+   "Complete the adoption and pay the $90 fee"
+  ],
+  "volunteer_roles": [
+   "vet transport",
+   "fundraising",
+   "TNR",
+   "events"
+  ],
+  "services": [
+   "TNR",
+   "barn cat program"
+  ],
+  "mailing": "PO Box 1122, Hedgesville, WV 25427",
+  "zip": "25427",
+  "email_main": "wvmeowtainears@gmail.com",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  }
 ]

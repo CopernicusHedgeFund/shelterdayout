@@ -229,13 +229,15 @@
   "name": "RACE 2 ROAM INC",
   "city": "Shendoah Jct",
   "ein": "300923682",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "runsignup.com",
    "trailforks.com",
    "itch.io"
-  ]
+  ],
+  "note": "thoroughbred horse rescue",
+  "from_guess": true
  },
  {
   "name": "HELP FOR ANIMALS INC",
@@ -326,7 +328,8 @@
    "gudsy.org",
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PAWS AND PURPOSE",
@@ -520,7 +523,9 @@
   "name": "PROVENIQ FOUNDATION",
   "city": "Smoot",
   "ein": "413376472",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "technology/charity foundation, no animal adoptions",
+  "from_guess": true
  },
  {
   "name": "CHAOTIC SERENDIPITY SANCTUARY INC",
@@ -597,7 +602,8 @@
    "causeiq.com",
    "bestfriends.org",
    "petfinder.com"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "MEOW CAT RESCUE WV",
@@ -899,7 +905,8 @@
    "charitynavigator.org",
    "causeiq.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GREYHOUND RESCUE INC",
@@ -1356,13 +1363,15 @@
   "name": "FREEDOM HEARTS ANIMAL RESCUE INC",
   "city": "Gerrardstown",
   "ein": "814767249",
-  "status": "done",
+  "status": "gone",
   "q": 3,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "givebutter.com"
-  ]
+  ],
+  "note": "site: closed all intakes and adoptions, sanctuary cats only",
+  "from_guess": true
  },
  {
   "name": "A REASON TO BELIEVE ANIMAL RESCUE INC",
@@ -1409,7 +1418,8 @@
    "petfinder.com",
    "adoptapet.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "AARONS HOPE FOR PAWS INC",
@@ -1662,7 +1672,9 @@
   "name": "RADHAS WILD AND WONDERFUL CAT AND ANIMAL HAVEN INC",
   "city": "Moundsville",
   "ein": "932216272",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "feral cat sanctuary, no adoptions on site",
+  "from_guess": true
  },
  {
   "name": "SERENITY FOR ME INC",
@@ -1722,7 +1734,8 @@
   "name": "RIVERSIDE KITTEN RESCUE INC",
   "city": "Talcott",
   "ein": "991076352",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "A TAILS WAG INC",
@@ -1758,7 +1771,8 @@
   "name": "WV MEOWTAINEARS CAT RESCUE",
   "city": "Hedgesville",
   "ein": "994481664",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "KRAZIE LADIES ANIMAL RESCUE",
