@@ -54,5 +54,19 @@
   "todo_left": 327,
   "note": "lane 13 run 4: 3 WebSearch calls per group (39 total; Albany Humane Society had 3 searches, none showed its own site); Athens finished, Acworth, Adairsville, Adel, Albany and part of Alpharetta done; all name-only (directories, fundraisers, news only); stopped for context budget, not the search tool; rest left todo (Alpharetta: Kill List - Pitbull Rescue onward); MS not started",
   "_run": "lane13-s4"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "GA",
+  "step": "3b search method (lane 13)",
+  "groups_checked": 58,
+  "records_saved": 52,
+  "with_page": 0,
+  "name_only": 51,
+  "existing": 0,
+  "skipped": 6,
+  "todo_left": 269,
+  "note": "lane 13 run 5: 3 WebSearch calls per group (159 searches, q recorded on each row); 52 saved (51 name-only, directories/fundraisers only; Bainbridge-Decatur County Humane Society has its own site bainbridgehumanesociety.com saved with reread:true because the page-reader dispatch was denied by the permission classifier, not retried); 6 not_rescue (Equine Advocates, Ellies Potbellies, Peterson Pines Farm Sanctuary, Amrine Phillips Exotic Rescue by name; Shalom Yall pig sanctuary and Zorros Crossing horse sanctuary by search); reader refused; stopped at search budget; rest left todo (GA from Collins onward); MS not started",
+  "_run": "lane13-s5"
  }
 ]
