@@ -41,11 +41,12 @@ function sdo_traffic_summary(): array {
 // Who is the scraper? (added Dec 7 2026, Ward: "can we block this?") Our own counter keeps no addresses, so this reads the web
 // host's standard access log (kept for security, as the privacy page says) and reports ONLY totals: for page requests that look
 // like the scraper (desktop Chrome on Linux, no referring page), how many requests and how many different addresses came from
-// each network, named by the network's owner (its reverse-DNS domain). No address is ever returned or stored. Cached 6 hours.
+// each network, named by the network's owner (its reverse-DNS domain). No full address is ever returned or stored; a network
+// prefix (first three numbers) is returned only for heavy automated sources so they can be blocked. Cached 1 hour.
 function sdo_scraper_probe(string $host): array {
     $cache = sdo_private() . "/scraper_probe_$host.json";
     $c = json_decode((string)@file_get_contents($cache), true);
-    if (is_array($c) && ($c['t'] ?? 0) > time() - 21600) return $c['d'];
+    if (is_array($c) && ($c['t'] ?? 0) > time() - 3600 && !empty($c['v2'])) return $c['d'];
     $d = ['log_found' => false];
     try {
         $home = dirname(sdo_private());
@@ -70,7 +71,7 @@ function sdo_scraper_probe(string $host): array {
                 if (!preg_match('/X11; Linux/', $ua) || !preg_match('/Chrome\//', $ua) || preg_match('/bot|crawl|spider|headless/i', $ua)) continue;
                 $total++;
                 $ip = $m[1];
-                $net = strpos($ip, ':') !== false ? implode(':', array_slice(explode(':', $ip), 0, 3)) : implode('.', array_slice(explode('.', $ip), 0, 2));
+                $net = strpos($ip, ':') !== false ? implode(':', array_slice(explode(':', $ip), 0, 3)) : implode('.', array_slice(explode('.', $ip), 0, 3));
                 if (!isset($per[$net])) $per[$net] = ['n' => 0, 'ips' => [], 'one' => $ip];
                 $per[$net]['n']++; $per[$net]['ips'][$ip] = 1;
                 $v = preg_match('/Chrome\/(\d+)/', $ua, $mm) ? 'Chrome ' . $mm[1] : 'Chrome'; $uas[$v] = ($uas[$v] ?? 0) + 1;
@@ -80,17 +81,21 @@ function sdo_scraper_probe(string $host): array {
             $addr = 0; foreach ($per as $x) $addr += count($x['ips']);
             $top = []; $i = 0;
             foreach ($per as $x) {
-                if ($i++ >= 10) break;
+                if ($i++ >= 40) break;
                 $name = @gethostbyaddr($x['one']);
                 $owner = ($name && $name !== $x['one']) ? implode('.', array_slice(explode('.', strtolower($name)), -2)) : 'no name on record';
-                $top[] = ['requests' => $x['n'], 'addresses' => count($x['ips']), 'owner' => $owner];
+                $row = ['requests' => $x['n'], 'addresses' => count($x['ips']), 'owner' => $owner];
+                // Ward, Dec 7 2026: "just get it ... i want it blocked". A network prefix is given only for heavy automated sources
+                // (30+ look-alike page loads in a day, which no single visitor makes), so it can be blocked. Never a full address.
+                if ($x['n'] >= 30) $row['network'] = array_search($x, $per, true);
+                $top[] = $row;
             }
             arsort($uas);
             $d += ['window_hours' => 24, 'all_page_requests' => $pages, 'pattern_requests' => $total, 'pattern_addresses' => $addr, 'pattern_networks' => count($per),
                    'top_networks' => $top, 'browser_versions' => array_slice($uas, 0, 5, true)];
         }
     } catch (Throwable $e) { $d['error'] = substr($e->getMessage(), 0, 120); }
-    @file_put_contents($cache, json_encode(['t' => time(), 'd' => $d]), LOCK_EX);
+    @file_put_contents($cache, json_encode(['t' => time(), 'v2' => 1, 'd' => $d]), LOCK_EX);
     return $d;
 }
 
