@@ -2347,13 +2347,20 @@
   "name": "SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS OF SOUTHWEST MI",
   "city": "Kalamazoo",
   "ein": "383614688",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "BEST OF FRIENDS HUMANE SOCIETY INC",
   "city": "Sault S Marie",
   "ein": "383628328",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "mapquest.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "NORTHWOODS ANIMAL SHELTER INC",
@@ -2371,13 +2378,25 @@
   "name": "NO PLACE LIKE HOME RESCUE OF MICHIGAN",
   "city": "Rochester",
   "ein": "383661484",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "getholdings.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "FEW STEPS FROM HOME ANIMAL RESCUE",
   "city": "Gladwin",
   "ein": "383796814",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "HEARTS FOR CRITTERS INC",
@@ -2449,13 +2468,25 @@
   "name": "KRISTYS HAVEN",
   "city": "Otsego",
   "ein": "392346160",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bbb.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "BAY AREA RESCUE & K9 OUTREACH",
   "city": "Munger",
   "ein": "392387193",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "propublica.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "JESSIE JAMES RANCH AND RESCUE",
@@ -2479,7 +2510,7 @@
   "name": "PHILO PRIMATE SANCTUARY",
   "city": "Clarklake",
   "ein": "393288367",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "1210 K9 RESCUE",
