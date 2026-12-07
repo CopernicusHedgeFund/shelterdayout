@@ -1102,7 +1102,8 @@
    "petfinder.com",
    "adoptapet.com",
    "lookouteugene-springfield.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WILLAMETTE ANIMAL GUILD",
@@ -1679,13 +1680,25 @@
   "name": "HUNTING DOG PROTECTION PROJECT",
   "city": "Lake Oswego",
   "ein": "414501952",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "akc.org"
+  ]
  },
  {
   "name": "VETS BEYOND THE WALL",
   "city": "Lake Oswego",
   "ein": "333522257",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "merkley.senate.gov",
+   "warriorsfund.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "WILLOW AND PAW ANIMAL RESCUE",
@@ -1938,7 +1951,13 @@
   "name": "SAVANNAH CAT CARE FUND INC",
   "city": "Medford",
   "ein": "831454857",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "gofundme.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SOUTHERN OREGON HUMANE SOCIETY",
@@ -1970,7 +1989,13 @@
   "name": "CRITTER FOLKS RESCUING CRITTERS",
   "city": "Milwaukie",
   "ein": "264762981",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "benevity.org",
+   "every.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "FUREVER FELINE CAT RESCUE",
@@ -1983,19 +2008,37 @@
   "name": "STREET SAVVY DOG RESCUE",
   "city": "Milwaukie",
   "ein": "811291495",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "sniffspot.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "UNDERDOG RAILROAD RESCUE",
   "city": "Milwaukie",
   "ein": "461226267",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "guidestar.org"
+  ]
  },
  {
   "name": "DARBY & GRACYS DOG RESCUE",
   "city": "Molalla",
   "ein": "472001553",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "GOOD DOG RETIREMENT HOME",
@@ -2019,19 +2062,37 @@
   "name": "TERESA FARMERS CAT & DOG RESCUE",
   "city": "Moro",
   "ein": "384285777",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "SHELTERING PAWS",
   "city": "Mulino",
   "ein": "823192791",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "sniffspot.com"
+  ]
  },
  {
   "name": "WHISKER WARRIORS",
   "city": "Myrtle Creek",
   "ein": "425179669",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "DONT DELAY NEUTER AND SPAY",
@@ -2068,7 +2129,13 @@
   "name": "HAZELS HOUSE RESCUE",
   "city": "Newberg",
   "ein": "851944328",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "guidestar.org"
+  ]
  },
  {
   "name": "HOOFPRINTS IN THE SAND LLC",
@@ -2080,7 +2147,14 @@
   "name": "NEWBERG ANIMAL SHELTER FRIENDS",
   "city": "Newberg",
   "ein": "900208522",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "benevity.org",
+   "justgiving.com",
+   "adoptapet.com"
+  ],
+  "note": "friends/support group of the Newberg Animal Shelter"
  },
  {
   "name": "OREGON PET PROJECT",
@@ -2397,7 +2471,8 @@
    "petfinder.com",
    "bottledrop.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CHARITY HQ",
@@ -2491,7 +2566,8 @@
    "chewy.com",
    "wagives.org",
    "bestfriends.org"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "FUR LOVE HAVEN",
@@ -2773,7 +2849,8 @@
    "petfinder.com",
    "adoptapet.com",
    "giveguide.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SUNBREAK ANIMAL SANCTUARY",

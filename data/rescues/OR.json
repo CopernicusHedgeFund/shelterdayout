@@ -1445,10 +1445,42 @@
  },
  {
   "state": "OR",
-  "org": "Cat's Meow Cat Rescue",
-  "city": "Portland",
   "ein": "832426815",
   "source": "irs",
+  "org": "Cat's Meow Cat Rescue",
+  "city": "Portland",
+  "foster_based": true,
+  "url": "https://www.catsmeowcatrescue.com/",
+  "adopt_url": "https://www.catsmeowcatrescue.com/available-cats-and-kittens",
+  "foster_url": "https://www.catsmeowcatrescue.com/foster-program",
+  "volunteer_url": "https://www.catsmeowcatrescue.com/contact-us-volunteer",
+  "donate_url": "https://www.catsmeowcatrescue.com/fundraisers",
+  "animals": "Cats",
+  "focus": "stray, abandoned and owner-surrendered cats and kittens; trap-neuter-return",
+  "serves": "Portland metro area",
+  "nonprofit": "501(c)(3)",
+  "meet": "Cats live in foster homes. Available cats are listed on the rescue's Petfinder page, and the rescue matches each cat to a home through an application rather than first come, first served.",
+  "about": "Cat's Meow Cat Rescue is a volunteer-run, foster-based cat rescue serving the Portland metro area. It takes in stray and abandoned cats, owner surrenders and cats from partner groups, and uses trap-neuter-return to manage feral cat colonies. Cats are placed in indoor homes or, for ferals, barn homes. Fosters get food, litter, crates, medical care and supplies from the rescue. Anyone hoping to adopt a rescue cat near Portland applies online and is matched to a cat.",
+  "process": [
+   "Look at available cats on the rescue's Petfinder page",
+   "Fill out the adoption application",
+   "The rescue matches each cat to the best home rather than first come, first served"
+  ],
+  "services": [
+   "trap-neuter-return",
+   "lost cat help"
+  ],
+  "foster_terms": "The rescue provides food, litter, litter box, crate, toys, medicine and medical care; fosters give a quiet room, time with the cat, updates and photos.",
+  "volunteer_roles": [
+   "trapping and feeding community cats",
+   "transport to vet appointments",
+   "fostering",
+   "fundraising events",
+   "outreach"
+  ],
+  "sources": "Strays, abandoned cats, owner surrenders and partner rescues",
+  "surrender": "Takes owner surrenders in some cases",
+  "email_main": "catsmeowcatrescue@gmail.com",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },
@@ -1584,10 +1616,38 @@
  },
  {
   "state": "OR",
-  "org": "Stumptown Strays Dog Rescue",
-  "city": "Portland",
   "ein": "861476453",
   "source": "irs",
+  "org": "Stumptown Strays Dog Rescue",
+  "city": "Portland",
+  "foster_based": true,
+  "url": "https://www.stumptownstrays.org/",
+  "adopt_url": "https://www.stumptownstrays.org/adoptable-dogs",
+  "apply_url": "https://www.stumptownstrays.org/adoption-application",
+  "foster_url": "https://www.stumptownstrays.org/foster",
+  "volunteer_url": "",
+  "animals": "Dogs, Cats",
+  "focus": "shelter dogs with medical needs",
+  "serves": "Portland, Oregon area",
+  "nonprofit": "501(c)(3)",
+  "founded": 2021,
+  "meet": "Animals live in foster homes. After you apply, the foster parent contacts you to set up a meeting; bring all family members who will decide and any other dogs.",
+  "about": "Stumptown Strays is a foster-based dog rescue in Portland, Oregon that focuses on shelter dogs with medical needs. Its team has more than 60 years of combined veterinary experience, and dogs come from shelters and other rescues for surgery, recovery and behavior work before adoption. Dogs, and sometimes cats, live in volunteer foster homes. The site reports 968 animals placed since 2021 and 140 in 2026. People who want to adopt a rescue dog in Portland start with an online application.",
+  "process": [
+   "Fill out the online adoption application",
+   "The foster parent contacts you to set up a meeting",
+   "Bring all family members and other dogs to the meet",
+   "Be ready to take the animal home right away and pay the adoption fee online"
+  ],
+  "fees": "Adoption fee varies by animal; the online payment page offers $150 to $600",
+  "placed": "968 since 2021, 140 in 2026",
+  "sources": "Shelters and other rescues, often dogs with medical or behavioral needs",
+  "foster_terms": "Fosters get food, medication, bedding, a crate, flea and heartworm treatment, collar and ID tag.",
+  "requirements": [
+   "All decision-making family members and other dogs attend the meeting",
+   "Adopter ready to take the animal home immediately"
+  ],
+  "email_main": "info@stumptownstrays.org",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },
@@ -1692,10 +1752,58 @@
  },
  {
   "state": "OR",
-  "org": "Wiggly Tails Dog Rescue",
-  "city": "Eugene",
   "ein": "470991908",
   "source": "irs",
+  "org": "Wiggly Tails Dog Rescue",
+  "city": "Eugene",
+  "foster_based": true,
+  "url": "https://www.wigglytails.org/",
+  "adopt_url": "https://www.wigglytails.org/adopt-a-dog",
+  "apply_url": "https://www.wigglytails.org/adoption-application",
+  "donate_url": "https://www.wigglytails.org/donate",
+  "animals": "Dogs",
+  "focus": "small dogs and puppies pulled from high-kill shelters",
+  "serves": "Eugene and the surrounding area",
+  "nonprofit": "501(c)(3)",
+  "meet": "All dogs live in private foster homes, so there are no dogs to meet at the office. People meet them at a private meet and greet after applying, or at the weekly adoption events at the office and a PetSmart in Eugene.",
+  "about": "Wiggly Tails Dog Rescue is a foster-based dog rescue in Eugene, Oregon. It pulls small dogs and puppies from high-kill shelters and also takes owner surrenders, then places each dog in a volunteer foster home until it is adopted. Adoptable dogs are listed on the website and range from puppies to adults. Applicants are matched by what they are looking for rather than first come, first served, and the group holds adoption events most weeks. Anyone looking to adopt a rescue dog in Eugene starts with the online application.",
+  "process": [
+   "Submit the online adoption application, naming a dog or describing the dog you want",
+   "The rescue reviews applications and contacts the people it selects",
+   "Meet the dog at an adoption event or a private meet and greet, with all people and dogs of the home if possible",
+   "Adopt, then use the 7-day trial period to confirm it is a good fit"
+  ],
+  "trial_adoption": "7-day trial period after adoption",
+  "return_policy": "If it does not work out in the trial period and the adopter tells the rescue, it takes the dog back by appointment and refunds the fee minus an administrative fee or applies it to another dog.",
+  "requirements": [
+   "Adult dog meet and greets: bring all human and canine members of the home if possible"
+  ],
+  "hours": "Office open 11am to 4pm Tuesday to Friday",
+  "address": "1355 River Road, Suite B, Eugene, OR 97404",
+  "mailing": "PO Box 23152, Eugene, OR 97402",
+  "zip": "97404",
+  "phone": "541-654-4259",
+  "email_main": "info@wigglytails.org",
+  "sources": "Dogs pulled from high-kill shelters and owner surrenders",
+  "surrender": "Takes owner surrenders; an online surrender form is on the site",
+  "volunteer_roles": [
+   "fostering",
+   "events"
+  ],
+  "events": [
+   {
+    "date": "2026-12-09",
+    "title": "Walk-in adoption event",
+    "place": "Wiggly Tails office, 1355 River Rd B, Eugene",
+    "url": "https://www.wigglytails.org/adoption-application"
+   },
+   {
+    "date": "2026-12-12",
+    "title": "PetSmart adoption event",
+    "place": "PetSmart, 2847 Chad Dr, Eugene",
+    "url": "https://www.wigglytails.org/adoption-application"
+   }
+  ],
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },
@@ -3599,6 +3707,105 @@
   "org": "Sammys Way Home",
   "city": "Medford",
   "ein": "423591025",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "OR",
+  "org": "Hunting Dog Protection Project",
+  "city": "Lake Oswego",
+  "ein": "414501952",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "OR",
+  "org": "Vets Beyond The Wall",
+  "city": "Lake Oswego",
+  "ein": "333522257",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "OR",
+  "org": "Savannah Cat Care Fund Inc",
+  "city": "Medford",
+  "ein": "831454857",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "OR",
+  "org": "Critter Folks Rescuing Critters",
+  "city": "Milwaukie",
+  "ein": "264762981",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "OR",
+  "org": "Street Savvy Dog Rescue",
+  "city": "Milwaukie",
+  "ein": "811291495",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "OR",
+  "org": "Underdog Railroad Rescue",
+  "city": "Milwaukie",
+  "ein": "461226267",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "OR",
+  "org": "Darby & Gracys Dog Rescue",
+  "city": "Molalla",
+  "ein": "472001553",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "OR",
+  "org": "Teresa Farmers Cat & Dog Rescue",
+  "city": "Moro",
+  "ein": "384285777",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "OR",
+  "org": "Sheltering Paws",
+  "city": "Mulino",
+  "ein": "823192791",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "OR",
+  "org": "Whisker Warriors",
+  "city": "Myrtle Creek",
+  "ein": "425179669",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "OR",
+  "org": "Hazel's House Rescue",
+  "city": "Newberg",
+  "ein": "851944328",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
