@@ -488,7 +488,11 @@
   "name": "GRAY FACE ACRES SENIOR DOG RESCUE AND RETREAT",
   "city": "Idaho Falls",
   "ein": "812325481",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "ZEUS FRIENDS LOST AND FOUND PET NETWORK",
@@ -586,7 +590,13 @@
   "name": "HUMANE SOCIETY OF THE UPPER VALLEY",
   "city": "Idaho Falls",
   "ein": "820488015",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "givegab.com"
+  ]
  },
  {
   "name": "GREYHOUND RESCUE OF IDAHO",
@@ -688,7 +698,13 @@
   "name": "ANNABELLE FOUNDATION INC",
   "city": "Boise",
   "ein": "825280952",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "guidestar.org",
+   "501c3lookup.org"
+  ]
  },
  {
   "name": "GRACIES HOPE PET RESCUE",
@@ -700,7 +716,13 @@
   "name": "BONNEVILLE COUNTY HUMANE SOCIETY INC",
   "city": "Idaho Falls",
   "ein": "826041166",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "zeffy.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "BY HIS GRACE EQUINE RESCUE INC",
@@ -789,7 +811,13 @@
   "name": "FREEDOM BOUND HOUND INC",
   "city": "Boise",
   "ein": "843953054",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "GARDEN CITY COMMUNITY CATS PROJECT",
@@ -878,9 +906,15 @@
   "name": "IDAHO MASTIFF RESCUE",
   "city": "Boise",
   "ein": "873986749",
-  "status": "todo",
+  "status": "done",
   "guess_rejected": true,
-  "note": "guessed address is a complaint site about another group, not the group itself"
+  "note": "guessed address is a complaint site about another group, not the group itself",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "own-site-mentioned: idahomastiffrescue.squarespace.com"
+  ]
  },
  {
   "name": "IDAHOPE FOR ANIMALS INC",
@@ -938,7 +972,12 @@
   "name": "CUDDLY KITTY CITY INCORPORATED",
   "city": "Boise",
   "ein": "922149931",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "RILO S RESCUE INC",
