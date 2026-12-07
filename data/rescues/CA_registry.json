@@ -3547,7 +3547,8 @@
   "name": "WEST COAST LABRADOR RETRIEVER RESCUE",
   "city": "Riverside",
   "ein": "842032130",
-  "status": "done"
+  "status": "gone",
+  "note": "closing announced on site"
  },
  {
   "name": "BUBBLES DOG RESCUE",
@@ -3575,7 +3576,8 @@
   "saw": [
    "chewy.com",
    "givsum.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FOR THE ANIMALS INC",
@@ -3640,7 +3642,8 @@
   "name": "LHASA HAPPY HOMES RESCUE INC",
   "city": "Santa Monica",
   "ein": "010697206",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LILLY S HAVEN INC",
@@ -3660,7 +3663,8 @@
   "name": "PALMS & PAWS FOUNDATION",
   "city": "Santa Monica",
   "ein": "920486336",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "media and veterinary company, not adopting"
  },
  {
   "name": "PAW PROJECT - ANIMAL GENERAL HOSPITAL",
@@ -3679,7 +3683,8 @@
   "name": "SANDY DOG RESCUE",
   "city": "Santa Monica",
   "ein": "933216045",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "TAKE ME HOME",
@@ -3696,7 +3701,8 @@
   "name": "TINY PAWS AND WHISKERS",
   "city": "Santa Monica",
   "ein": "854137301",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "VOICE FOR THE ANIMALS",
@@ -3734,7 +3740,8 @@
   "name": "DOMINO EFFECT ANIMAL RESCUE",
   "city": "Temecula",
   "ein": "460552864",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FREEDOM RESCUE",
@@ -3807,13 +3814,14 @@
   "name": "RANCHO MILAGRO RESCUE",
   "city": "Temecula",
   "ein": "880567912",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "recovery.com",
    "propublica.org",
    "guidestar.org"
-  ]
+  ],
+  "note": "therapy sanctuary; adoption page says coming soon"
  },
  {
   "name": "RESCUED PUPPIES INC",
@@ -3886,7 +3894,8 @@
   "name": "FURBALLS FUREVER RESCUE",
   "city": "Escondido",
   "ein": "863278907",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FUZZY FEET DOG RESCUE",
@@ -3898,7 +3907,8 @@
   "name": "GOLDEN STATE DOG RESCUE",
   "city": "Escondido",
   "ein": "422664882",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HOWE-2 CARE 4 CRITTERS",
@@ -4197,7 +4207,8 @@
   "name": "DOG FOSTER NETWORK",
   "city": "Beverly Hills",
   "ein": "414472524",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HELPING PERSIAN CATS",
@@ -4270,14 +4281,15 @@
   "name": "THE CESAR MILLAN FOUNDATION",
   "city": "Beverly Hills",
   "ein": "208048410",
-  "status": "done",
+  "status": "not_rescue",
   "recheck": "2026-12-06",
   "q": 3,
   "saw": [
    "guidestar.org",
    "looktothestars.org",
    "wikipedia.org"
-  ]
+  ],
+  "note": "training foundation"
  },
  {
   "name": "THE KRIS KELLY FOUNDATION",
@@ -4397,19 +4409,22 @@
   "name": "MY NEW HOPE FOUNDATION",
   "city": "Murrieta",
   "ein": "824800324",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ROVERS RETURN DOG RESCUE",
   "city": "Murrieta",
   "ein": "934980596",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "THE COMEBACK PACK",
   "city": "Murrieta",
   "ein": "423794800",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "THE COUGAR CONNECTION",
@@ -4467,7 +4482,8 @@
    "adoptapet.com",
    "petfinder.com",
    "greatnonprofits.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CAT TOWN",
@@ -4607,7 +4623,8 @@
   "name": "CAMP COCKER RESCUE INC",
   "city": "Sherman Oaks",
   "ein": "208687566",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CAT CONNECTION",
@@ -4620,7 +4637,8 @@
   "name": "DEATH ROW DOGS RESCUE INC",
   "city": "Sherman Oaks",
   "ein": "453080357",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "DOG AT HOME INC",
@@ -4720,13 +4738,14 @@
   "name": "CHIQUITAS FRIENDS",
   "city": "Woodland Hls",
   "ein": "452071542",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "chewy.com",
    "zeffy.com"
-  ]
+  ],
+  "note": "Baja Mexico sanctuary, not adopting to US public"
  },
  {
   "name": "FIXNATION INC",
@@ -4744,7 +4763,8 @@
    "petfinder.com",
    "greatnonprofits.org",
    "calabasasstyle.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FREE LOVE ANIMAL RESCUE",
@@ -4887,7 +4907,8 @@
    "adoptapet.com",
    "petfinder.com",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "EZ HELPING HANDS",
@@ -5002,7 +5023,8 @@
   "name": "CAT NETWORK OF STANISLAUS",
   "city": "Modesto",
   "ein": "364787006",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "TNR and spay/neuter only"
  },
  {
   "name": "CHARITABLE PAWS",
@@ -5135,7 +5157,8 @@
   "name": "CHEWS LIFE DOG RESCUE",
   "city": "Oceanside",
   "ein": "461676668",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CLIFFORD ANIMIAL FOUNDATION",
@@ -5154,7 +5177,8 @@
   "name": "DIRTY LITTLE PAWS RESCUE",
   "city": "Oceanside",
   "ein": "474158445",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FRANKS FAMILY DOG RESCUE & REHAB",
@@ -5303,7 +5327,8 @@
    "adoptapet.com",
    "petfinder.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "S T O P INC",
@@ -5331,12 +5356,13 @@
   "name": "SEASIDE PET CARE FOUNDATION",
   "city": "Chula Vista",
   "ein": "415141008",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "note": "veterinary access service"
  },
  {
   "name": "SO BAY CAT ADOPTIONS",
@@ -5542,7 +5568,8 @@
    "adoptapet.com",
    "petfinder.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "COMPASSIONATE LIVING",
@@ -5652,7 +5679,8 @@
   "name": "CALLIES CANINE RESCUE INC",
   "city": "Thousand Oaks",
   "ein": "331298417",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "COMPANION ANIMAL PROTECTION SOCIETY",
@@ -5767,7 +5795,8 @@
    "adoptapet.com",
    "guidestar.org",
    "idealist.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CLEOS CRITTER CARE INC",
@@ -5792,7 +5821,8 @@
    "bestfriends.org",
    "gofundme.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FELINE LIFELINE",
@@ -5805,7 +5835,8 @@
    "adoptapet.com",
    "petfinder.com",
    "petsmartcharities.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GAMPR PROJECT",
@@ -5850,7 +5881,8 @@
    "idealist.org",
    "laist.com",
    "visitpasadena.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "THE CAT POSSE",
@@ -6035,7 +6067,8 @@
    "petfinder.com",
    "adoptapet.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "EL CAJON ANIMAL SHELTER FOR EDUCATION",
@@ -6227,7 +6260,8 @@
   "name": "WE CARE RESCUE RANCH INC",
   "city": "Newport Beach",
   "ein": "844050030",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "2ND CHANCE DOG RESCUE",
@@ -6297,7 +6331,8 @@
    "petfinder.com",
    "211la.org",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "OLD FRIENDS ANIMAL SHELTER AND EDUCATION CENTER INC",
@@ -6404,7 +6439,8 @@
   "name": "HOLLYWOOD HUSKIES",
   "city": "Studio City",
   "ein": "811543009",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HOPE FOR PAWS",
@@ -6467,7 +6503,8 @@
    "petfinder.com",
    "bestfriends.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "4 PAWS PET RESCUE",
@@ -6499,7 +6536,8 @@
   "name": "BAY AREA PUG PROJECT",
   "city": "Vacaville",
   "ein": "333528004",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CAT TALES RESCUE",
@@ -6537,20 +6575,22 @@
   "name": "HUMANE ANIMAL SERVICES INC",
   "city": "Vacaville",
   "ein": "680107819",
-  "status": "done",
+  "status": "not_rescue",
   "recheck": "2026-12-06",
   "q": 3,
   "saw": [
    "dogtrekker.com",
    "mapquest.com",
    "charitynavigator.org"
-  ]
+  ],
+  "note": "animal control contractor"
  },
  {
   "name": "LUCKY ONES RANCH",
   "city": "Vacaville",
   "ein": "300889961",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "sanctuary, no adoptions"
  },
  {
   "name": "PITTER PATTER RESCUE AND ADOPTION",
@@ -6563,7 +6603,8 @@
    "mapquest.com",
    "chewy.com",
    "gudsy.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SAVING GRACIE",
@@ -6704,7 +6745,8 @@
    "petfinder.com",
    "charitynavigator.org",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PURR AND PURPOSE FELINE FOUNDATION",
@@ -6717,7 +6759,8 @@
    "jotform.com",
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SHELTIE RESCUE ALTERNATIVE",
@@ -6780,7 +6823,8 @@
   "name": "HOPE FOR CHINA DOGS RESCUE",
   "city": "W Hollywood",
   "ein": "923918897",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LIL PAWS & BIG HEARTS RESCUE INCORPORATED",
@@ -6846,7 +6890,8 @@
    "idealist.org",
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HENRYS HOPE FOUNDATION INC",
@@ -6965,13 +7010,15 @@
   "name": "BAY AREA ANIMAL RESCUE CREW",
   "city": "Concord",
   "ein": "474990106",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CC ANIMAL RESCUE",
   "city": "Concord",
   "ein": "422901199",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CONTRA COSTA SOCIETY FOR PREVENTION OF CRUELTY TO ANIMALS",
@@ -7056,12 +7103,13 @@
   "name": "DEZIRE FOUNDATION",
   "city": "Irvine",
   "ein": "422587400",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "givebutter.com",
    "idealist.org"
-  ]
+  ],
+  "note": "media nonprofit"
  },
  {
   "name": "DOG REHOMING PROJECT",
@@ -7133,13 +7181,14 @@
   "name": "UNITED HEALING PAWS FOUNDATION",
   "city": "Irvine",
   "ein": "394868701",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "bestfriends.org",
    "givebutter.com",
    "guidestar.org"
-  ]
+  ],
+  "note": "education nonprofit, no adoptions"
  },
  {
   "name": "VEGAN ANIMAL RESCUE INC",
@@ -7242,7 +7291,8 @@
    "petfinder.com",
    "gofundme.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "VENTURING PACK RESCUE",
