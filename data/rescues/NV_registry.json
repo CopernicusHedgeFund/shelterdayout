@@ -74,7 +74,9 @@
   "name": "BARBARA JEANNE MITCHELL TRUST",
   "city": "Las Vegas",
   "ein": "207464002",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "not a dog/cat rescue (searched: guidestar.org, grantedai.com)"
  },
  {
   "name": "COCKADOODLEMOO FARM ANIMALSANCTUARY INC",
@@ -368,7 +370,12 @@
   "name": "CATOLOGY",
   "city": "Las Vegas",
   "ein": "334698932",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "PAWTISTIC PALS",
@@ -392,7 +399,13 @@
   "name": "CHUPIS CAT TREE",
   "city": "Las Vegas",
   "ein": "335016358",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "linktr.ee",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "HAPPY ACRE SANCTUARY INC",
@@ -404,7 +417,13 @@
   "name": "COCKER SPANIEL RECOVERY FOUNDATION INC",
   "city": "Las Vegas",
   "ein": "371642885",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "halepetdoor.com",
+   "adoptapet.com",
+   "ngobase.org"
+  ]
  },
  {
   "name": "RESQUS FOUNDATION INC",
@@ -547,7 +566,13 @@
   "name": "CECIL AND LENORE PET SUPPORT FOUNDA TION",
   "city": "Las Vegas",
   "ein": "412725313",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinderfoundation.org",
+   "petsmartcharities.org",
+   "gofundme.com"
+  ]
  },
  {
   "name": "ANIMALS INCORPORATED",
@@ -1393,7 +1418,9 @@
   "name": "BUNNIES MATTER RESCUE",
   "city": "Las Vegas",
   "ein": "861424585",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "not a dog/cat rescue (searched: petfinder.com, adoptapet.com)"
  },
  {
   "name": "RUN AROUND RANCH",
@@ -1644,7 +1671,13 @@
   "name": "ATSWAT FOUNDATION",
   "city": "Las Vegas",
   "ein": "920380883",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "siviq.co",
+   "propublica.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "ROGUE ANIMAL RESCUE",
@@ -2022,7 +2055,9 @@
   "name": "BHP EVENTS",
   "city": "Las Vegas",
   "ein": "994184992",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "not a dog/cat rescue (searched: zeffy.com, change.org (horse shows))"
  },
  {
   "name": "HEALING RANCH AT DREAMERS ALMOST HEAVEN",
@@ -2052,6 +2087,12 @@
   "name": "ANDRADE PLEDGE",
   "city": "Las Vegas",
   "ein": "995016576",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "propublica.org",
+   "empowered.org",
+   "guidestar.org"
+  ]
  }
 ]

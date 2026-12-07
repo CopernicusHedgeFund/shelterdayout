@@ -12,5 +12,19 @@
   "todo_left": 207,
   "searches": 51,
   "note": "stopped early: each search returns ~4k tokens of directory results; context budget ended the run. Remaining groups left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "NV",
+  "step": "3b search",
+  "groups_checked": 9,
+  "records_saved": 6,
+  "with_page": 0,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 3,
+  "todo_left": 198,
+  "searches": 27,
+  "note": "3 searches per name-only group; search results ~4k tokens each so context budget ended the run; rest left todo"
  }
 ]
