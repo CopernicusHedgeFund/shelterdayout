@@ -3563,7 +3563,13 @@
   "name": "RIOS REFUGE",
   "city": "Sherwood",
   "ein": "333238576",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "saw": [
+   "unitedhorsecoalition.weblinkconnect.com",
+   "zeffy.com"
+  ],
+  "note": "horse refuge (United Horse Coalition listing)"
  },
  {
   "name": "WILD HORSE MOUNTAIN RANCH- A RESCUE AND LEARNING CENTER",
@@ -3615,7 +3621,13 @@
   "name": "FRIENDS RESCUED ANIMALS NETWORK",
   "city": "Sisters",
   "ein": "205319029",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "501c3lookup.org",
+   "propublica.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "RAGS TO RESCUES",
@@ -3633,19 +3645,37 @@
   "name": "VETS FOR PETS",
   "city": "Sisters",
   "ein": "931321008",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "benevity.org",
+   "greatpetcare.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "HOSPICE PET ADVOCATES",
   "city": "Springfield",
   "ein": "821392119",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "guidestar.org",
+   "chronicle1909.com"
+  ]
  },
  {
   "name": "LUCKY PAWS RESCUE FRIENDS",
   "city": "Springfield",
   "ein": "884214804",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "nokillnetwork.org",
+   "sniffspot.com"
+  ]
  },
  {
   "name": "OREGON SMALL ANIMAL RESOURCES",
