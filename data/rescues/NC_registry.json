@@ -699,15 +699,26 @@
   "name": "FANIMAL INC",
   "city": "Raleigh",
   "ein": "833700415",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "FREEDOM RIDE RESCUE",
   "city": "Raleigh",
   "ein": "823915727",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "FRIENDS OF NCVMA FOUNDATION INC",
@@ -727,8 +738,12 @@
   "name": "LESLIE HUMENIK-DISBROW FOUNDATION INC",
   "city": "Raleigh",
   "ein": "392509918",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "getholdings.com"
+  ]
  },
  {
   "name": "LOVE MUTTS RESCUE INC",
@@ -754,8 +769,13 @@
   "name": "MOJOS SAFE HAVEN RESCUE & SANCTUARY INC",
   "city": "Raleigh",
   "ein": "413445495",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "NESHAMA ANIMAL RESCUE INC",
@@ -773,15 +793,21 @@
   "name": "PAWS OF THE HEART INC",
   "city": "Raleigh",
   "ein": "471526789",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "PERFECTLY IMPERFECT PUPS",
   "city": "Raleigh",
   "ein": "851962394",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 2
  },
  {
   "name": "ROBINSHOOD WILDLIFE RESCUE INC",
@@ -801,8 +827,13 @@
   "name": "SAGAS LEGACY INC",
   "city": "Raleigh",
   "ein": "413603532",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "spcawake.org"
+  ]
  },
  {
   "name": "SECOND CHANCE PET ADOPTIONS INC",
@@ -815,15 +846,26 @@
   "name": "SERVE INSPIRE AND CONNECT FOR ANIMALS",
   "city": "Raleigh",
   "ein": "393588335",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "spcawake.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "SNOWFLAKE ANIMAL RESCUE FOUNDATION",
   "city": "Raleigh",
   "ein": "562015074",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS WAKE COUNTY INC",
@@ -849,8 +891,14 @@
   "name": "ZOE FOUNDATION INC",
   "city": "Raleigh",
   "ein": "522234212",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "greatnonprofits.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "ANIMAL ADOPTION AND RESCUE FOUNDATION OF WINSTON-SALEM INC",
@@ -2009,8 +2057,10 @@
   "name": "BOSSS BARK HOUSE INC",
   "city": "Fayetteville",
   "ein": "334379909",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "recheck": "2026-12-07",
+  "note": "Own site (Skip-built) describes a lifetime no-kill dog sanctuary; no adoption offered",
+  "q": 2
  },
  {
   "name": "CAROLINA CAT CASTLE",
