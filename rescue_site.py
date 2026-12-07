@@ -458,6 +458,18 @@ def neighbors_block(st, good, kind=None, limit=8, within=300):
             f"and many rescues adopt to homes in the next state.</p><ul class=\"grid\">" + "".join(card(r, True) for _, r in cand) + "</ul>")
 
 
+def breed_row(rs, where, anchor=None):
+    """Breeds and specialties among these rescues, each linking to that breed's page (at this state's section when it has one)."""
+    c = {}
+    for r in rs:
+        for k in r.get("_breeds", []):
+            c[k] = c.get(k, 0) + 1
+    if not c:
+        return ""
+    bits = [f'<a href="{breed_path(k)}{("#" + anchor) if anchor else ""}">{esc(BREEDS[k]["name"])}</a> ({n})' for k, n in sorted(c.items(), key=lambda kv: (-kv[1], BREEDS[kv[0]]["name"]))]
+    return f'<p><b>By breed in {where}:</b> ' + " &middot; ".join(bits) + ' &middot; <a href="/breeds/">all breeds</a></p>'
+
+
 def near_links(st, city, kind=None, limit=12):
     """Row of nearby cities with distance and count; a city links to its own page when it has one."""
     bits = []
@@ -748,6 +760,7 @@ def build_states():
         path = f"/{sslug}/"
         body = f"""<div class="crumbs"><a href="/">Home</a> / {sname}</div>
 {banner("pets", f"Animal rescues in {sname}", f"{len(good)} {badge(st)} dog and cat rescue groups in {sname}, each {checked(st)}, with details from the rescue's own website. {dogs} take dogs, {cats} take cats, and {fosterb} keep their animals in foster homes.")}
+{breed_row(good, sname, sslug)}
 <p><a class="btn" href="/dog-rescues/{sslug}/">Dog rescues in {sname}</a> <a class="btn alt" href="/cat-rescues/{sslug}/">Cat rescues in {sname}</a>{(' <a class="btn alt" href="/foster/' + sslug + '/">Foster in ' + sname + '</a>') if st in FOSTER else ''}</p>
 <div class="prose"><h2>{'Are rescues licensed in ' + sname + '?' if irs(st) else 'How rescue licensing works in ' + sname}</h2><p>{esc(reg['law'])}</p>
 <p>{'Official record: ' + ext(reg['registry_url'], 'IRS Tax Exempt Organization Search') + '. We re-check each group against it and remove any that lose their charity status.' if irs(st) else 'Official list: ' + ext(reg['registry_url'], reg['agency']) + ". We compare our list with the state's every month and remove groups that are no longer on it."}</p></div>
@@ -788,6 +801,7 @@ def build_kind(kind):
         fh, fj = faq_block(faqs)
         body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/{kind}-rescues/">{K} rescues</a> / {sname}</div>
 {banner(kind, f"{K} rescues in {sname}", f"{len(good)} {badge(st)} rescue groups in {sname} that take {plural}. {only} work only with {plural}; the rest take other animals too.")}
+{breed_row(good, sname, sslug)}
 <div class="prose"><p>Each group below is {'an IRS-registered charity (' + ext(reg['registry_url'], 'IRS search') + ')' if irs(st) else 'on the ' + ext(reg['registry_url'], reg['agency']) + ' list'} and has a website of its own that we read for its adoption steps, fees and how to meet its {plural}. {len(breed)} describe a focus, such as a breed, seniors or {plural} with medical needs, shown under the name.</p></div>
 <h2>{sname} {kind} rescues by city</h2>{list_by_city(good, st, kind)}
 {neighbors_block(st, good, kind)}
@@ -847,6 +861,7 @@ def build_cities():
         ])
         body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/{sslug}/">{sname}</a> / {esc(city)}</div>
 {banner("pets", f"Animal rescues in {esc(city)}, {sname}", f"{len(rs)} {badge(st)} dog and cat rescue groups based in {esc(city)}. {dogs} take dogs and {cats} take cats.")}
+{breed_row(rs, esc(city), sslug)}
 {('<p>' + ' '.join(f'<a class="btn alt" href="{kind_city_path(k, st, city)}">{n} {k} rescues in {esc(city)}</a>' for k, n in kinds) + '</p>') if kinds else ''}
 <ul class="list">{''.join(detail(r) for r in rs)}</ul>
 {('<h2>Rescues near ' + esc(city) + '</h2><p>The closest rescue groups based in other towns, with the approximate distance from ' + esc(city) + '. Most foster-based rescues adopt to homes well beyond their own town.</p><ul class="grid">' + ''.join(card(r, r["state"] != st, m) for r, m in near) + '</ul>') if near else ''}
@@ -964,6 +979,7 @@ def build_home():
     body = f"""<div class="hero pic"><div><h1>Find a pet rescue near you</h1>
 <p class="lede">{len(GOOD):,} dog and cat rescue groups in {names}, each checked against an official record and the rescue's own website.</p>
 <div class="find" id="find"><select id="st" aria-label="Choose a state"><option value="">Choose a state</option>{opts}</select>
+<select id="br" aria-label="Choose a breed" onchange="if(this.value)location.href=this.value"><option value="">Choose a breed</option>{''.join(f'<option value="{breed_path(k)}">{esc(v["name"])} ({len(v["rs"])})</option>' for k, v in sorted(BREEDS.items(), key=lambda kv: kv[1]["name"]))}</select>
 <input type="search" id="q" placeholder="Or type a city, breed or rescue name" aria-label="Search by city, breed or rescue name"></div>
 </div>{art("hero", 300, "A dog and a cat side by side", eager=True)}</div>
 <ul class="grid" id="hits" style="margin-top:14px"></ul>
