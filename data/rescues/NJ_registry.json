@@ -3315,13 +3315,20 @@
   "name": "TRIBBLES CORPORATION",
   "city": "Lindenwold",
   "ein": "473339771",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3
  },
  {
   "name": "CUDDLY CREATURES INC",
   "city": "Manalapan",
   "ein": "264037941",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "guidestar.org",
+   "patch.com"
+  ]
  },
  {
   "name": "GARDEN STATE ANIMAL RESCUE CENTER INC",
@@ -3333,7 +3340,13 @@
   "name": "HOMELESS ANIMAL LIFELINE",
   "city": "Manalapan",
   "ein": "562464136",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "halrescue.blogspot.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "CAMDEN COMPANIONS ANIMAL RESCUE",
@@ -3357,7 +3370,13 @@
   "name": "AMERICAN ALLIANCE FOR PROTECTION OF ANIMALS AAPA INC",
   "city": "Monroe Twp",
   "ein": "842064597",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "501c3lookup.org",
+   "alexsoldier.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "SALLY SHARES SEASHELLS",
@@ -3375,13 +3394,25 @@
   "name": "ANGELS HELPING ANIMALS",
   "city": "Moorestown",
   "ein": "465710404",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "COALITION FOR ANIMALS INC",
   "city": "Moorestown",
   "ein": "364905788",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "religionlink.com",
+   "propublica.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "DONKEYOTE EQUINE ANIMAL RESCUE",
