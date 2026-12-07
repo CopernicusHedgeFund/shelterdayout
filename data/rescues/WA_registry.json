@@ -1232,7 +1232,8 @@
   "name": "Pigture Perfect Rescue",
   "city": "Ellensburg",
   "ein": "821020237",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Pig rescue (farm animals), from name"
  },
  {
   "name": "Saddle Mountain Dog Rescue",
@@ -1375,61 +1376,111 @@
   "name": "Horn Creek Rescue",
   "city": "Lakewood",
   "ein": "833748893",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "Oakbrook Cat Rescue",
   "city": "Lakewood",
   "ein": "465057230",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "wagives.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "Percy Tails",
   "city": "Lakewood",
   "ein": "991313312",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "petsmart.com",
+   "checkbook.org"
+  ]
  },
  {
   "name": "Purrrsons United For The Rescue Rehab And Relation Of Animals",
   "city": "Lakewood",
   "ein": "911901368",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "Reptable Rescue",
   "city": "Lakewood",
   "ein": "334355589",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "Reptile rescue per name and search results"
  },
  {
   "name": "Northwest Animal Safety And Welfare",
   "city": "North Bend",
   "ein": "993457140",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "propublica.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Northwest Rescue Collective",
   "city": "North Bend",
   "ein": "422695513",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "zeffy.com",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Pethub Gives",
   "city": "North Bend",
   "ein": "932840000",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "greatnonprofits.org",
+   "pethub.com"
+  ]
  },
  {
   "name": "Upper Snoqualmie Valley Elk Management Group",
   "city": "North Bend",
   "ein": "320283607",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Elk management group (wildlife), from name"
  },
  {
   "name": "Valley Animal Partners",
   "city": "North Bend",
   "ein": "453060962",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wagives.org",
+   "valleyrecord.com",
+   "livingsnoqualmie.com"
+  ]
  },
  {
   "name": "Boston Terrier Rescue Of Western Washington",
@@ -1555,31 +1606,59 @@
   "name": "All Mutts Great And Small",
   "city": "Yakima",
   "ein": "474382854",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "Back Home -- Terrace Heights",
   "city": "Yakima",
   "ein": "393980027",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "zeffy.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "Wonder Pets Rescue",
   "city": "Yakima",
   "ein": "270474880",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "wikipedia.com"
+  ]
  },
  {
   "name": "Yakima Blind Cat Rescue",
   "city": "Yakima",
   "ein": "852958374",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Yakima Valley Pet Rescue And Adoption Center",
   "city": "Yakima",
   "ein": "320063168",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "benevity.org",
+   "zeffy.com"
+  ]
  },
  {
   "name": "Cat Rescue Squad",
@@ -1597,7 +1676,8 @@
   "name": "Helping Our Miniature Equines",
   "city": "Arlington",
   "ein": "861657289",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Miniature equines (horses), from name"
  },
  {
   "name": "Rpr Senior Dogs And Friends",
