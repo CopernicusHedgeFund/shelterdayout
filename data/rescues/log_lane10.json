@@ -408,5 +408,19 @@
   "name_only": 3,
   "existing": 0,
   "note": "Wrote 10 full records from pre-read/guessed parts (Mommy & Me, Paw Paw, Scallywags, Ridgway Animal Haven, SOS Pet Rescue, They Deserve Better, Cross Your Paws, Panama Paws, HEAL, Ever After Acres); 3 not_rescue (Refuge Paws, Misfits Coven, Helping Hands); 3 hijacked-site groups searched 3x each, name-only. Stopped with the rest todo: PA todo left ~203, MI 6; 12 PA/54 MI guessed-site name-only records still to upgrade (guessed parts 15-21 not yet written)"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "MI+PA",
+  "step": "3b search method",
+  "batch": "run4",
+  "groups_checked": 26,
+  "searches": 78,
+  "records_saved": 26,
+  "name_only": 26,
+  "existing": 0,
+  "note": "MI finished (last 6 todo, all name-only; SafeHaven Humane Society site found was Oregon, not Ionia MI, so rejected). PA: 20 groups name-only (q=3 each, directories only). Skipped the guessed-site upgrade (12 PA/54 MI guessed-site name-only records) per prompt. Stopped on context budget, rest of PA todo.",
+  "mi_todo_left": 0,
+  "pa_todo_left": 187
  }
 ]
