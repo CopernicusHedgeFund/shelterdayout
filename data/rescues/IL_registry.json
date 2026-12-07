@@ -4424,7 +4424,14 @@
   "name": "ILLINOIS HUSBANDRY AND ANIMAL WELFARE ASSOCIATION NFP",
   "city": "Arthur",
   "ein": "810799282",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "agr.illinois.gov",
+   "bbb.org"
+  ],
+  "note": "searched 3x: farm/husbandry association, no adoption presence found"
  },
  {
   "name": "CARE FOR PETS",
@@ -4655,7 +4662,13 @@
   "name": "DOG TIME RESCUE",
   "city": "Lee",
   "ein": "814825767",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "dogdog.org",
+   "gudsy.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "MASONIC ASSOCIATION OF SERVICE AND THERAPY DOGS",
@@ -4682,7 +4695,13 @@
   "name": "FORGET ME NOT ANIMAL RESCUE",
   "city": "Manhattan",
   "ein": "815228992",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "patch.com"
+  ]
  },
  {
   "name": "GARRIDO STRAY RESCUE FOUNDATION",
@@ -4694,8 +4713,14 @@
   "name": "HEDD MUTT FOUNDATION NFP",
   "city": "Plainfield",
   "ein": "815410137",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "patch.com"
+  ]
  },
  {
   "name": "CATCADE INC",
@@ -4707,20 +4732,38 @@
   "name": "PERFECT PAWS ANIMAL RESCUE",
   "city": "Bourbonnais",
   "ein": "820779826",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "KIND TAILS CORPORATION NFP",
   "city": "Algonquin",
   "ein": "820830638",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "charitynavigator.org",
+   "zeffy.com"
+  ]
  },
  {
   "name": "PAWSITIVE IMPACT PET RESCUE",
   "city": "Joliet",
   "ein": "821261175",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "jotform.com"
+  ]
  },
  {
   "name": "CHAPPY & FRIENDS",
@@ -4733,8 +4776,14 @@
   "name": "NUTTIN BUT PAWS ANIMAL RESCUE INC",
   "city": "Plainfield",
   "ein": "821663543",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "naiaonline.org",
+   "petfinder.com",
+   "getholdings.com"
+  ]
  },
  {
   "name": "AMERICAN WIREHAIRED POINTING GRIFFON FOUNDATION",
@@ -4747,13 +4796,20 @@
   "name": "CENTERPOINT CAVVY THOROUGHBRED RESCUE",
   "city": "Winthrop Hbr",
   "ein": "821722359",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "thoroughbred (horse) rescue by name"
  },
  {
   "name": "LUCKY DOG RESCUE",
   "city": "Willow Spgs",
   "ein": "821786561",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "naiaonline.org",
+   "adoptapet.com",
+   "own-site-rejected: luckydoganimalrescue.org (DC group, not Willow Springs IL)"
+  ]
  },
  {
   "name": "PALS PLACE FOUNDATION",
@@ -4765,19 +4821,37 @@
   "name": "DREAM CATCHER FARMS RESCUE CORP",
   "city": "St Anne",
   "ein": "821916971",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "intellispect.co",
+   "gofundme.com"
+  ]
  },
  {
   "name": "HELPING EVERY ANIMAL RESCUE TEAM",
   "city": "New Lenox",
   "ein": "821933296",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "naiaonline.org",
+   "guidestar.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "MR JAGS HOUSE OF PAWS",
   "city": "Sparta",
   "ein": "821945619",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petsmartcharities.org",
+   "petrescue.com.au"
+  ]
  },
  {
   "name": "MAMA ZOEY & PUPPIES RESCUE",
@@ -4789,7 +4863,13 @@
   "name": "OPERATION PATRIOT PAWS",
   "city": "Manteno",
   "ein": "821970938",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "own-site-rejected: patriotpaws.org (Texas service dogs)"
+  ]
  },
  {
   "name": "REDEMPTION ROAD RESCUE REHAB INC",
@@ -4801,7 +4881,13 @@
   "name": "PAWS FOR LIFE K-9 RESCUE INC",
   "city": "Chatham",
   "ein": "822235563",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "naiaonline.org",
+   "own-site-rejected: pawsforlifek9.org (California group)"
+  ]
  },
  {
   "name": "CATTY SHACK INCORPORATED",
@@ -4888,7 +4974,13 @@
   "name": "SACRED SPACE ANIMAL SANCTUARY AND RESCUE",
   "city": "Burbank",
   "ein": "823586504",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ROCKSTAR COCKER RESCUE",
@@ -4919,7 +5011,13 @@
   "name": "K9 GLOBAL FOUNDATION",
   "city": "Lake Bluff",
   "ein": "824044215",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "501c3lookup.org",
+   "charitynavigator.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "JEFFS CAT STOP",
@@ -4937,7 +5035,13 @@
   "name": "RESCUE TAILS ANIMAL WELFARE",
   "city": "Lincolnwood",
   "ein": "824257229",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "werescue.pet",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "HAPPY TRAILS HORSE RESCUE",
@@ -4956,7 +5060,13 @@
   "name": "HEARTS IN HARMONY FARM INC",
   "city": "Aurora",
   "ein": "824758659",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "mapquest.com",
+   "localharvest.org"
+  ]
  },
  {
   "name": "MIDWEST WORKING DOG RESCUE INC",
