@@ -940,5 +940,18 @@
   "skipped": 0,
   "todo_left": 5,
   "note": "lane 4 fifth run today; 3 WebSearch calls each (63 calls); directories only, no own websites; stopped for session size; HOLD present, no build"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "FL",
+  "step": "3b search",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 5,
+  "note": "lane 4 sixth run today; WebSearch rate limited (HTTP 429) on every call incl. one retry after 65s; no groups marked; KY 284, ME 84, DC 8 also still todo; HOLD present, no build"
  }
 ]
