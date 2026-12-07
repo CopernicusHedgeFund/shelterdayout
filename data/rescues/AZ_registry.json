@@ -4828,7 +4828,8 @@
   "saw": [
    "chewy.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "1 DOG AT A TIME",
@@ -4961,13 +4962,15 @@
    "adoptapet.com",
    "petfinder.com",
    "azgives.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CHIQUITA CHIHUAHUA RESCUE",
   "city": "Anthem",
   "ein": "472195872",
-  "status": "todo"
+  "status": "todo",
+  "guess_rejected": true
  },
  {
   "name": "HIGH DESERT HUMANE SOCIETY",
@@ -5081,7 +5084,8 @@
   "name": "CAVALIER CONNECTION",
   "city": "Sun City",
   "ein": "992153272",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "TITERS FOR PETS",
@@ -5165,13 +5169,14 @@
   "name": "ITTY BITTY BOTTLE BABIES INC",
   "city": "Arizona City",
   "ein": "844562588",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HOME SWEET HOME ANIMAL SANCTUARY",
   "city": "Arlington",
   "ein": "831312283",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "HALFWAY HOME RESCUE",
@@ -5297,7 +5302,7 @@
   "name": "LUCKY A RANCH",
   "city": "Mcneal",
   "ein": "471353688",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "NOAHS ARK ANIMAL RESCUE INC",
@@ -5387,7 +5392,7 @@
   "name": "HOLY GHOST RANCH INC",
   "city": "Taylor",
   "ein": "923480121",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "ANIMAL RESCUE TRANSPORT AND ADOPTION INC",
@@ -5405,13 +5410,15 @@
   "name": "TUBA CITY HUMANE SOCIETY INCORPORATED",
   "city": "Tuba City",
   "ein": "860715785",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "DIRTY PAWZ RANCH",
   "city": "Vernon",
   "ein": "882494514",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "VALLEY OF THE SUN VIZSLA RESCUE HAV EN",
