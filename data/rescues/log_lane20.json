@@ -75,10 +75,18 @@
  {
   "date": "2026-12-07",
   "state": "OK",
-  "step": "3b search (in progress)",
-  "groups_checked": 14,
-  "searches_run": 36,
-  "records_saved": 0,
-  "note": "interim"
+  "step": "3b search",
+  "groups_checked": 30,
+  "searches_run": 84,
+  "records_saved": 27,
+  "with_page": 0,
+  "name_only": 27,
+  "existing": 0,
+  "skipped": 3,
+  "todo_left": {
+   "OK": 107,
+   "MN": 170
+  },
+  "note": "Search only (no pre-read parts). 27 name-only records after 3 WebSearch calls each (Safaris Inc, Fighting Tigers, Thoroughbred Athletes marked not_rescue). All results directory-only (petfinder, adoptapet, chewy, rescueme); no own-site mentioned. Stopped because result lists fill context; rest left todo. MN not worked."
  }
 ]
