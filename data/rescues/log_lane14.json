@@ -361,5 +361,24 @@
    "SC": 0
   },
   "note": "WebSearch returned HTTP 429 rate limit on every call (4 parallel, then single retries after 65s and 150s waits); stopped per rules, no group marked, all left todo"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "AL",
+  "step": "3b search (lane 14)",
+  "groups_checked": 37,
+  "records_saved": 36,
+  "with_page": 0,
+  "name_only": 36,
+  "existing": 0,
+  "skipped": 1,
+  "searches_run": 113,
+  "todo_left": {
+   "AL": 121,
+   "CT": 17,
+   "VT": 49,
+   "SC": 0
+  },
+  "note": "3 searches per group, none had its own website (directories only). Perry County group: news article names only an email domain, no site. Willow Farms (willowfarms.pages.dev) read via page reader: equine rescue, marked not_rescue. WebSearch returned HTTP 429 after 113 calls (retries after 75s and 150s also 429); stopped per rules, remaining groups left todo."
  }
 ]
