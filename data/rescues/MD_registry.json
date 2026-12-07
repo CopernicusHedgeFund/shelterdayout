@@ -1899,7 +1899,11 @@
   "name": "MONTGOMERY COUNTY HUMANE SOCIETY INC",
   "city": "Rockville",
   "ein": "526044968",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "own-site-mentioned: mchumane.org"
+  ]
  },
  {
   "name": "ANIMAL RELIEF INC",
@@ -2243,7 +2247,13 @@
   "name": "HOME FOR FIDO",
   "city": "Potomac",
   "ein": "822376297",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bringfido.com",
+   "rover.com"
+  ]
  },
  {
   "name": "SANCTUARY FOR OLD SOULS",
@@ -2292,7 +2302,13 @@
   "name": "FOREVER CHANGED ANIMAL RESCUE INC",
   "city": "Potomac",
   "ein": "824033389",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "HUMPHREY HOUSE FOR HOMELESS ANIMALS CORP",
@@ -2493,7 +2509,13 @@
   "name": "TAILED TREASURES OF MARYLAND INC",
   "city": "Rockville",
   "ein": "841656291",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "ngobase.org",
+   "wikipedia.org"
+  ]
  },
  {
   "name": "FUREVER HOME INC",
@@ -2663,13 +2685,20 @@
   "name": "ROSIES FARM SANCTUARY INC",
   "city": "Potomac",
   "ein": "862869784",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm sanctuary (name)"
  },
  {
   "name": "CAPITAL ANIMAL RESCUE & ENVIRONMENTAL FOUNDATION",
   "city": "Potomac",
   "ein": "863461540",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "petcurious.com"
+  ]
  },
  {
   "name": "FRIENDS OF KC",
@@ -2693,7 +2722,13 @@
   "name": "MIRIS LEGACY INC",
   "city": "Rockville",
   "ein": "871385899",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bonfire.com"
+  ]
  },
  {
   "name": "QUEEN CITY ANIMAL RESCUE INC",
@@ -2736,7 +2771,13 @@
   "name": "FRIENDS OF ALL CRITTERS AT SHELTERS INC",
   "city": "Potomac",
   "ein": "873935246",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "petcurious.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "BLUE ANGEL RESCUE WILDLIFE REHABILITATION INC",
