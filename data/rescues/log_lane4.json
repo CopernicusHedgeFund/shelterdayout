@@ -1034,5 +1034,18 @@
   "skipped": "about 40 not_rescue/gone/guess_rejected",
   "todo_left": 595,
   "note": "KY moved to lane 16 so not touched; stopped for context limits, remaining FL groups left todo"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "CO",
+  "step": "3a-0 guessed parts 15-20 + preread retry + 3b search",
+  "groups_checked": 83,
+  "records_saved": 47,
+  "with_page": null,
+  "name_only": 24,
+  "existing": 0,
+  "skipped": "12 not_rescue, 2 guess_rejected",
+  "todo_left": 180,
+  "note": "1 search per name-only group (q=1, directory results only); 6 pre-read sites unreadable by reader, saved url+reread; stopped for context limits, FL untouched this run"
  }
 ]
