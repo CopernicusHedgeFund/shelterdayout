@@ -507,13 +507,15 @@
   "name": "BIG DOG RESCUE PROJECT INC",
   "city": "Fayetteville",
   "ein": "465523571",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "BIG PAWS OF THE OZARKS INC",
   "city": "Fayetteville",
   "ein": "464740246",
-  "status": "todo"
+  "status": "todo",
+  "note": "lane22: 1 search; bigpawsozarks.org looks like dog training business, needs page reader to confirm"
  },
  {
   "name": "FRIENDS OF WASHINGTON COUNTY ANIMALS",
@@ -531,31 +533,45 @@
   "name": "NWA COMMUNITY CAT PROJECT",
   "city": "Fayetteville",
   "ein": "473466688",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "OZARK HOLLER MUTTS",
   "city": "Fayetteville",
   "ein": "882559865",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "linktr.ee",
+   "charitynavigator.org",
+   "paypal.com"
+  ]
  },
  {
   "name": "RECYCLED ROVERS RESCUE INC",
   "city": "Fayetteville",
   "ein": "461279862",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petshelters.org",
+   "adoptdont.shop"
+  ]
  },
  {
   "name": "SMITTEN KITTEN NWA",
   "city": "Fayetteville",
   "ein": "992519402",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "SPENSERS LEGACY ANIMAL RESCUE",
   "city": "Fayetteville",
   "ein": "205222067",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "THE HORSE GARDEN RESCUE AND SANCTUA RY INCORPORATED",
@@ -580,61 +596,97 @@
   "name": "CAT HOUSE PALOOZA RESCUE INC",
   "city": "Fort Smith",
   "ein": "920437585",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "FSM ANIMAL TRANSPORT INC",
   "city": "Fort Smith",
   "ein": "874107515",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "rescuetherescues.com",
+   "taxexemptworld.com",
+   "fsmah.org (event listing only)"
+  ]
  },
  {
   "name": "JENS KITTY REHAB INC",
   "city": "Fort Smith",
   "ein": "825412213",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "KITTIES & KANINES SHELTER",
   "city": "Fort Smith",
   "ein": "842004655",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "MERCY WORK FOUNDATION OF ARKANSAS TRUST",
   "city": "Fort Smith",
   "ein": "716164070",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "fconline.foundationcenter.org",
+   "grantmakers.io"
+  ],
+  "note": "grantmaking trust"
  },
  {
   "name": "OLIVE BRANCH ACRES INC",
   "city": "Fort Smith",
   "ein": "863683518",
-  "status": "todo"
+  "status": "todo",
+  "note": "lane22: 3 searches; candidate olivebranchacres.com unverified (needs page reader), not saved"
  },
  {
   "name": "PAWS OF LOVE ANIMAL RESCUE AR",
   "city": "Fort Smith",
   "ein": "994789115",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "findglocal.com",
+   "linkedin.com",
+   "savearescue.org"
+  ],
+  "note": "pawsofloverescue.com in results looks like a Texas group; not used"
  },
  {
   "name": "PETS HAVEN ANIMAL RESCUE",
   "city": "Fort Smith",
   "ein": "202343010",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "nokillnetwork.org",
+   "petshelters.org"
+  ]
  },
  {
   "name": "RIVER VALLEY ANIMAL WELFARE COALITION",
   "city": "Fort Smith",
   "ein": "383746191",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "rescuetherescues.com",
+   "instrumentl.com",
+   "talkbusiness.net"
+  ]
  },
  {
   "name": "SEBASTIAN HUMANE SOCIETY",
   "city": "Fort Smith",
   "ein": "710285192",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "FRIENDS OF HORSESHOE BEND ANIMALS",
@@ -796,31 +848,41 @@
   "name": "ARKANSAS THOROUGHBRED RETIREMENT AND REHABILITATION FOUNDATION INC",
   "city": "Hot Springs",
   "ein": "881748331",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "thoroughbred horse retirement"
  },
  {
   "name": "CRAZY ABOUT CATS",
   "city": "Hot Springs",
   "ein": "830701384",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "puppyfinder.com",
+   "petshelters.org",
+   "petworld-online.com"
+  ]
  },
  {
   "name": "GARLAND COUNTY ANIMAL WELFARE ASSOCIATION INC",
   "city": "Hot Springs",
   "ein": "710481272",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "GUARDIAN ANGELS CAT CLUB",
   "city": "Hot Springs",
   "ein": "710845467",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "HOT SPRINGS VILLAGE ANIMAL WELFARE LEAGUE INC",
   "city": "Hot Springs",
   "ein": "581805215",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "NERAS FIX MY FRIENDS FOUNDATION INC",
@@ -832,7 +894,8 @@
   "name": "PAWS AND CLAWS RESCUE HUMANE SOCIETY FOR PREVENTION OF CRUELTY",
   "city": "Hot Springs",
   "ein": "810613578",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "JUST ME & SOME DOGS INC",

@@ -3,15 +3,13 @@
   "date": "2026-12-07",
   "state": "AR",
   "step": "3b search method, lane 22",
-  "groups_checked": 22,
-  "searches_run": 48,
-  "records_saved": 16,
+  "groups_checked": 58,
+  "searches_run": 97,
+  "records_saved": 37,
   "with_page": 0,
-  "name_only": 9,
-  "with_url_reread": 7,
   "existing": 0,
   "skipped": 0,
-  "todo_left": 197,
-  "note": "page reader dispatch was denied by the permission classifier, so sites found were saved with url + reread:true and not read"
+  "todo_left": 176,
+  "note": "in progress; page_reader dispatch was denied by the permission classifier, so groups with own sites are saved with url + reread:true (not read)"
  }
 ]
