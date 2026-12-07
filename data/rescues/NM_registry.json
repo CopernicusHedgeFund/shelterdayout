@@ -161,7 +161,8 @@
    "rescueme.org",
    "adoptapet.com",
    "sniffspot.com"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "CLAWS AND PAWS RESCUE",
@@ -185,7 +186,8 @@
    "charitynavigator.org",
    "intellispect.co",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CROSS MY PAWS ANIMAL RESCUE",
@@ -411,7 +413,8 @@
    "adoptapet.com",
    "cabq.gov",
    "yahoo.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PITTIES AND KITTIES RESCUE",
@@ -429,7 +432,8 @@
    "peta.org",
    "benevity.org",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "POSITIVE LINKS",
@@ -532,7 +536,8 @@
    "zeffy.com",
    "krqe.com",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ZIA AUSTRALIAN SHEPHERD RESCUE",
@@ -785,7 +790,8 @@
    "newmexico.org",
    "adoptapet.com",
    "wikipedia.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CHAMA VALLEY HUMANE SOCIETY",
@@ -887,19 +893,22 @@
    "petfinder.com",
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HIGH PLAINS HUMANE SOCIETY INC",
   "city": "Clovis",
   "ein": "850891310",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "bestfriends.org",
    "business.clovisnm.org",
    "easternnewmexiconews.com"
-  ]
+  ],
+  "note": "Site: advocacy, spay/neuter and vaccine clinics; keeps no animals and has none for adoption",
+  "from_guess": true
  },
  {
   "name": "K&D 4 PUPPIES",
@@ -1113,13 +1122,15 @@
   "name": "SAFE PET PARTNERS",
   "city": "El Prado",
   "ein": "412783642",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "directory.100nm.org",
    "ktaos.com",
    "bestfriends.org"
-  ]
+  ],
+  "note": "Site: prevention-focused pet-and-people services; not an adoption rescue",
+  "from_guess": true
  },
  {
   "name": "ESPANOLA VALLEY HUMANE SOCIETY",
@@ -1249,13 +1260,15 @@
   "name": "LEA COUNTY HUMANE SOCIETY",
   "city": "Hobbs",
   "ein": "850247341",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "sharenm.org",
    "petfinder.com"
-  ]
+  ],
+  "note": "Site: supports city shelters in Hobbs and Lovington; no animals of its own",
+  "from_guess": true
  },
  {
   "name": "PAWS FOR LIFE ANIMAL RESCUE INC",
@@ -1345,7 +1358,8 @@
    "501c3lookup.org",
    "bestfriends.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CATS MEOW RESOURCE & ADOPTION CENTER",
@@ -1436,13 +1450,15 @@
   "name": "SIERRA COUNTY ANIMAL RESCUE SOCIETY",
   "city": "Las Cruces",
   "ein": "473438073",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "charitynavigator.org",
    "sharenm.org",
    "petfinder.com"
-  ]
+  ],
+  "note": "Site: funds spay/neuter and care for Sierra County animals; does not adopt out",
+  "from_guess": true
  },
  {
   "name": "SPAY & NEUTER ACTION PROGRAM SNAP",
@@ -1503,7 +1519,8 @@
    "adoptapet.com",
    "petfinder.com",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ALL FOR ANIMALS",
@@ -1653,7 +1670,8 @@
    "sharenm.org",
    "petfinder.com",
    "kob.com"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "FUREVER YOURS INC",
@@ -1807,7 +1825,8 @@
    "adoptapet.com",
    "sharenm.org",
    "mapquest.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "KOOPERS LEGACY",

@@ -738,7 +738,21 @@
   "ein": "475165970",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://cottonwoodcats.org",
+  "donate_url": "https://cottonwoodcats.org/donate.aspx",
+  "animals": "Cats",
+  "focus": "permanent homes for senior cats and temporary refuge for cats of domestic violence victims and deployed military",
+  "foster_based": false,
+  "nonprofit": "501(c)(3)",
+  "mailing": "PO Box 11114, Albuquerque, NM 87912",
+  "zip": "87112",
+  "phone": "505-544-7776",
+  "about": "Cottonwood Cats Sanctuary is an all-volunteer cat sanctuary in Albuquerque with no paid staff. It offers permanent homes to cats who have outlived their caretakers and to senior cats aged ten and older that were passed over at local shelters. It also gives temporary refuge to cats owned by domestic violence victims in crisis and to cats whose people are deployed overseas for long duty. The group runs the PAWS Thrift Store to help fund its work.",
+  "special": "senior cats (10+ years); cats of domestic violence victims; cats of deployed military",
+  "volunteer_roles": [
+   "PAWS Thrift Store"
+  ]
  },
  {
   "state": "NM",
@@ -855,7 +869,30 @@
   "ein": "332572410",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://pipersplace.org",
+  "adopt_url": "https://pipersplace.org/adoption/",
+  "foster_url": "https://pipersplace.org/fostering/",
+  "donate_url": "https://pipersplace.org/donation/",
+  "animals": "Dogs",
+  "focus": "senior, end-of-life and medically challenged dogs",
+  "nonprofit": "501(c)(3)",
+  "phone": "505-688-6150",
+  "zip": "87105",
+  "about": "Piper's Place is an Albuquerque dog rescue and sanctuary for senior dogs, end-of-life dogs and dogs with serious medical needs. It offers palliative care and a place to live out their days, and it also helps adoptable dogs from the Bernalillo County shelter find homes, with an inquiry form for meet-and-greets. The group takes foster applications through its website, and says fostering frees space for other animals in critical need.",
+  "process": [
+   "Browse the dogs listed on the adoption page",
+   "Contact the group through the adoption inquiry form or phone",
+   "Arrange a meet and greet with the dog",
+   "Complete the adoption"
+  ],
+  "special": "hospice and palliative care; senior and special-needs dogs",
+  "sources": "Bernalillo County shelter dogs and owner surrenders",
+  "meet": "Meet and greets are arranged through the inquiry form or by phone; some dogs are at the county shelter.",
+  "services": [
+   "palliative care",
+   "sanctuary"
+  ]
  },
  {
   "state": "NM",
@@ -864,7 +901,22 @@
   "ein": "821543434",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://www.plannedpethooddejuarez.org/",
+  "adopt_url": "https://www.plannedpethooddejuarez.org/adopt",
+  "donate_url": "https://www.plannedpethooddejuarez.org/donate",
+  "animals": "Dogs",
+  "focus": "small dogs rescued from Juarez, Mexico; low-cost spay/neuter there",
+  "nonprofit": "501(c)(3)",
+  "mailing": "933 San Mateo Blvd NE, Suite 199, Albuquerque, NM 87108",
+  "zip": "87108",
+  "email_main": "plannedpethooddejuarez@gmail.com",
+  "about": "Planned Pethood de Juarez began after fifteen years of rescuing small street dogs from Juarez, Mexico to Albuquerque. It now puts most effort into very low-cost spay and neuter for people with little access to veterinary care in Juarez, and partner organizations let it place a limited number of mainly small, low-shedding dogs. Each rescued dog is fully vetted and healthy before transport.",
+  "sources": "street dogs from Juarez, Mexico",
+  "transport": "Dogs are transported from Juarez to Albuquerque after veterinary care.",
+  "services": [
+   "low-cost spay/neuter in Juarez"
+  ]
  },
  {
   "state": "NM",
@@ -963,7 +1015,27 @@
   "ein": "413565137",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://www.wigglybuttsfoundation.org/",
+  "donate_url": "https://www.wigglybuttsfoundation.org/donate",
+  "animals": "Dogs",
+  "focus": "shelter dogs from the City of Albuquerque shelter, adopted out at community events",
+  "nonprofit": "501(c)(3)",
+  "founded": 2026,
+  "email_main": "wigglybuttsfoundation@gmail.com",
+  "phone": "(505) 347-9963",
+  "placed": "93 dogs by September 2026",
+  "about": "Wiggly Butts Foundation is a dog rescue in Albuquerque that brings dogs from the City of Albuquerque Animal Welfare Department shelter to adoption events, run clubs and partner venues so they can meet people outside a kennel. It started in January 2026, has no paid staff, and reports 93 dogs placed by September 2026 with most still in their homes. It does not take owner surrenders or private placements.",
+  "sources": "City of Albuquerque Animal Welfare Department shelter",
+  "surrender": "Does not accept surrenders or private placements",
+  "meet": "Dogs meet adopters at community events, run clubs and partner locations.",
+  "included": [
+   "new dog starter kit with bed, food, slow feeder bowl and puppy pads"
+  ],
+  "volunteer_roles": [
+   "events",
+   "run clubs"
+  ]
  },
  {
   "state": "NM",
@@ -1102,12 +1174,18 @@
  },
  {
   "state": "NM",
-  "org": "Munseys Mission",
+  "org": "Munsey's Mission",
   "city": "Cerrillos",
   "ein": "464731384",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://www.munseysmission.com/",
+  "animals": "Dogs, Cats, other",
+  "focus": "sanctuary for animals retired from research labs",
+  "nonprofit": "501(c)(3)",
+  "special": "lab-research survivors; a few healthy ones occasionally adopted",
+  "about": "Munsey's Mission is a New Mexico sanctuary for animals that survived time in research labs in the U.S. and abroad. Most live out their lives cage-free at the sanctuary, and animals judged physically and mentally healthy may occasionally be offered for adoption. It works with labs, universities and schools to encourage them to release animals instead of euthanizing them, and also takes other animals depending on need."
  },
  {
   "state": "NM",
@@ -1176,21 +1254,18 @@
  },
  {
   "state": "NM",
-  "org": "Desert Dog Den Rescue Incorporated",
+  "org": "Desert Dog Den Rescue",
   "city": "Clovis",
   "ein": "333987299",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NM",
-  "org": "High Plains Humane Society Inc",
-  "city": "Clovis",
-  "ein": "850891310",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://desertdogdenrescue.org",
+  "animals": "Dogs",
+  "focus": "abandoned, abused and feral desert dogs",
+  "email_main": "desertdogden@gmail.com",
+  "phone": "575-218-8513",
+  "about": "Desert Dog Den Rescue in Clovis, New Mexico takes in abandoned, suffering and abused dogs from the desert country around it, including feral dogs that must be trapped before they can be handled. Dogs listed on its home page are described with their histories and the kind of home they need, such as a fenced yard. Contact is by phone, text or email."
  },
  {
   "state": "NM",
@@ -1313,15 +1388,6 @@
  },
  {
   "state": "NM",
-  "org": "Safe Pet Partners",
-  "city": "El Prado",
-  "ein": "412783642",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NM",
   "org": "Espanola Valley Humane Society",
   "city": "Espanola",
   "ein": "850406234",
@@ -1394,15 +1460,6 @@
  },
  {
   "state": "NM",
-  "org": "Lea County Humane Society",
-  "city": "Hobbs",
-  "ein": "850247341",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NM",
   "org": "Paws For Life Animal Rescue Inc",
   "city": "Hobbs",
   "ein": "995088941",
@@ -1430,12 +1487,40 @@
  },
  {
   "state": "NM",
-  "org": "Broken Promises Sw",
+  "org": "Broken Promises SW",
   "city": "Las Cruces",
   "ein": "272787503",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://brokenpromisessw.org",
+  "adopt_url": "https://brokenpromisessw.org/adopt/",
+  "foster_url": "https://brokenpromisessw.org/foster/",
+  "volunteer_url": "https://brokenpromisessw.org/volunteer/",
+  "donate_url": "https://brokenpromisessw.org/donate/",
+  "animals": "Cats",
+  "focus": "trap-neuter-return plus adoptable cats from its colonies",
+  "nonprofit": "501(c)(3)",
+  "mailing": "PO Box 13263, Las Cruces, NM 88013",
+  "zip": "88013",
+  "email_main": "brokenpromises@comcast.net",
+  "phone": "575-640-7372",
+  "about": "Broken Promises SW is a Las Cruces nonprofit that addresses community cat overpopulation through trap-neuter-return. It runs a small sanctuary for injured or unreleasable pigeons, doves, hens and a turkey, and makes friendly cats and kittens from its colonies available for adoption after they are spayed or neutered, vaccinated and microchipped. It does not accept cats or kittens from the public.",
+  "process": [
+   "Fill out the adoption application",
+   "Wait for the adoption coordinator to contact you, usually within the week",
+   "Schedule and attend an adoption appointment at the sanctuary",
+   "Take your cat home with the contract and vet list; the group often follows up with a call"
+  ],
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccines",
+   "microchip"
+  ],
+  "surrender": "Does not accept cats or kittens from the public",
+  "services": [
+   "TNR"
+  ]
  },
  {
   "state": "NM",
@@ -1484,15 +1569,6 @@
  },
  {
   "state": "NM",
-  "org": "Sierra County Animal Rescue Society",
-  "city": "Las Cruces",
-  "ein": "473438073",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "NM",
   "org": "Animal Welfare Coalition Of Northeastern New Mexico",
   "city": "Las Vegas",
   "ein": "263140054",
@@ -1511,12 +1587,30 @@
  },
  {
   "state": "NM",
-  "org": "Abq Chihuahua Rescue Inc",
+  "org": "ABQ Chihuahua Rescue",
   "city": "Los Lunas",
   "ein": "923012833",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://www.abqchihuahuarescue.org/",
+  "apply_url": "https://www.abqchihuahuarescue.org/adoption-forms",
+  "adopt_url": "https://www.abqchihuahuarescue.org/",
+  "animals": "Dogs",
+  "focus": "Chihuahuas and small dogs, including seniors and special-needs",
+  "email_main": "abqchihuahuarescue@gmail.com",
+  "phone": "(505) 275-7283",
+  "placed": "190 adoptions in 2026 so far",
+  "special": "senior, blind and disabled small dogs",
+  "fees": "Example listing: senior dog $150",
+  "about": "ABQ Chihuahua Rescue places Chihuahuas and other small dogs in the Albuquerque area, including seniors and dogs with special needs such as blindness or spinal injury. Its site reports 190 adoptions so far in 2026. Adopters fill out an application on the adoption forms page, and the group holds meet and greets and asks for foster homes. Forms are posted for adoption, surrender, volunteering and fostering.",
+  "process": [
+   "Fill out the adoption application on the Adoption Forms page",
+   "Review the adoption contract",
+   "Meet the dog at a meet and greet",
+   "Complete the adoption"
+  ],
+  "surrender": "A surrender form is posted on the site"
  },
  {
   "state": "NM",
@@ -1664,12 +1758,67 @@
  },
  {
   "state": "NM",
-  "org": "Roswell Humane Society Incorporated",
+  "org": "Roswell Humane Society",
   "city": "Roswell",
   "ein": "237100296",
   "source": "irs",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "url": "https://roswellhumane.org",
+  "adopt_url": "https://roswellhumane.org/adoption-info",
+  "animals": "Dogs, Cats",
+  "focus": "no-kill shelter with thrift shop",
+  "nonprofit": "501(c)(3)",
+  "founded": 1970,
+  "address": "703 E. McGaffey Street, Roswell, NM 88203",
+  "zip": "88203",
+  "phone": "575-622-8950",
+  "email_main": "kennels@roswellhumane.org",
+  "foster_based": false,
+  "about": "Roswell Humane Society is a no-kill animal shelter in Roswell, New Mexico, founded in 1970 by volunteers and run from its own building on East McGaffey Street since the early 1980s. It has 56 dog kennels, ten puppy cages and 18 cat cages, and a thrift shop that helps fund it. Adopters need approval, and dog adopters must have a secure fenced yard that staff check with a home visit.",
+  "process": [
+   "Browse the dogs and cats online or visit the shelter",
+   "Provide a veterinary reference",
+   "Meet and greet with the whole family and current dogs",
+   "Home visit to check the fenced yard for dog adoptions",
+   "Get approval and complete the adoption"
+  ],
+  "requirements": [
+   "secure fenced yard attached to residence for dogs (6 ft for medium and large, 4 ft for small)",
+   "veterinary reference",
+   "home visit",
+   "approval required"
+  ],
+  "home_visit": true,
+  "fee_table": [
+   {
+    "who": "Spayed female dog",
+    "fee": "$200"
+   },
+   {
+    "who": "Neutered male dog",
+    "fee": "$175"
+   },
+   {
+    "who": "Spayed female cat",
+    "fee": "$175"
+   },
+   {
+    "who": "Neutered male cat",
+    "fee": "$150"
+   },
+   {
+    "who": "Dog or cat not yet spayed or neutered (base fee)",
+    "fee": "$50"
+   }
+  ],
+  "fees": "Spayed female dog $200, neutered male dog $175, spayed female cat $175, neutered male cat $150; base fee $50 when not yet altered",
+  "included": [
+   "distemper vaccines",
+   "Bordetella vaccines (dogs)",
+   "flea/tick prevention",
+   "worming"
+  ]
  },
  {
   "state": "NM",
