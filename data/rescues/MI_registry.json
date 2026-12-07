@@ -690,7 +690,8 @@
   "name": "BACK 2 THE WILD REHAB",
   "city": "Fort Gratiot",
   "ein": "263971688",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "wildlife rehab, from name"
  },
  {
   "name": "LITTLE MEWS RESCUE",
@@ -798,7 +799,13 @@
   "name": "PEARSONS HOWLING TIMBERS",
   "city": "Muskegon",
   "ein": "271143466",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "idealist.org",
+   "michiganvolunteers.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "DETROIT BULLDOG RESCUE INC",
@@ -888,7 +895,9 @@
   "name": "PAWS CLINIC",
   "city": "Taylor",
   "ein": "273257737",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "results show a veterinary clinic (The Paws Clinic, Taylor)"
  },
  {
   "name": "BESTPALS ANIMAL RESCUE CENTER",
@@ -1172,7 +1181,8 @@
   "name": "MICHIGAN SEARCH AND RESCUE K9",
   "city": "Potterville",
   "ein": "332159152",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "search and rescue K9 team, from name"
  },
  {
   "name": "FAIRYKNOTS EQUINE RESCUE AND SANCTUARY",
@@ -1232,7 +1242,8 @@
   "name": "HIGH FLYING FILLIES INC",
   "city": "Prescott",
   "ein": "332749564",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horses, from name"
  },
  {
   "name": "D&B VERBEEK HORSE RESCUE & SANCTUARY",
@@ -1301,7 +1312,13 @@
   "name": "CLOUDS & COTTON TALES",
   "city": "Trenton",
   "ein": "334723932",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "eventbrite.com",
+   "petrescue.com.au",
+   "itch.io"
+  ]
  },
  {
   "name": "MULBERRY ACRES RESCUE",
@@ -1495,13 +1512,25 @@
   "name": "LITTLE TRAVERSE BAY HUMANE SOCIETY",
   "city": "Harbor Spgs",
   "ein": "381384441",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "ST CLAIR COUNTY HUMANE SOCIETY THE ANIMALS SOCIETY FOR THE PREVENT",
   "city": "Clyde",
   "ein": "381393854",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "MICHIGAN ANTI CRUELTY SOCIETY",
@@ -1527,7 +1556,13 @@
   "name": "KALAMAZOO COUNTY HUMANE SOCIETY",
   "city": "Kalamazoo",
   "ein": "381474932",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "idealist.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "PARTICULAR COUNCIL OF LANSING SOCIETY OF SAINT VINCENT DE PAUL",
@@ -1575,7 +1610,13 @@
   "name": "HUMANE SOCIETY OF SOUTHWESTERN MICHIGAN",
   "city": "Saint Joseph",
   "ein": "381715141",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "berriencommunity.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "CASCADES HUMANE SOCIETY INC",
@@ -1701,7 +1742,8 @@
   "name": "THUNDER BAY AUDUBON SOCIETY INC",
   "city": "Lachine",
   "ein": "382634301",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Audubon bird group, from name"
  },
  {
   "name": "MANISTEE COUNTY HUMANE SOCIETY",
