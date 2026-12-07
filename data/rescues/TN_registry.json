@@ -27,7 +27,8 @@
   "name": "BONAPARTES RETREAT",
   "city": "Nashville",
   "ein": "271180966",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "CAMP CHAOS 37206",
@@ -412,7 +413,8 @@
   "name": "MEXIPETS ANIMAL RESCUE",
   "city": "Memphis",
   "ein": "872984251",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "MID-SOUTH COCKER SPANIEL RESCUE",
@@ -696,13 +698,25 @@
   "name": "A PAW AND A PRAYER D0G RESCUE",
   "city": "Chattanooga",
   "ein": "800917399",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "give-freely.netlify.app"
+  ]
  },
  {
   "name": "A SPECIAL MOMENT IN TIME",
   "city": "Chattanooga",
   "ein": "882543275",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "newschannel9.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "ANIMAL CARE TR",
@@ -714,7 +728,13 @@
   "name": "CATS ARE TOTALLY SPECIAL INC",
   "city": "Chattanooga",
   "ein": "621831305",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "CHAINFREE CHATTANOOGA",
@@ -726,7 +746,8 @@
   "name": "CHATTANEUTER",
   "city": "Chattanooga",
   "ein": "811072918",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Chattaneuter: spay/neuter group by name, no search needed"
  },
  {
   "name": "DRAGONFLY AFFECT",
@@ -738,13 +759,25 @@
   "name": "FOR THE LOVE OF DOGS",
   "city": "Chattanooga",
   "ein": "383752113",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "GODS RESCUE RANCH INC",
   "city": "Chattanooga",
   "ein": "451139341",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "newschannel9.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "HELPING PAWS HEALING HEARTS INC",
