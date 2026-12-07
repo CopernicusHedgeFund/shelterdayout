@@ -2471,7 +2471,13 @@
   "name": "JACKALOPE ACRES",
   "city": "Philomath",
   "ein": "822838670",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "landwatch.com",
+   "zillow.com",
+   "coldwellbanker.com"
+  ]
  },
  {
   "name": "NORTHWEST SPAY & NEUTER",
@@ -2483,7 +2489,13 @@
   "name": "PET ADOPTION NETWORK INC",
   "city": "Philomath",
   "ein": "203522489",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "halepetdoor.com",
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "TIKKUN OLAM FARM SANCTUARY",
@@ -3120,7 +3132,13 @@
   "name": "HAAPAIS HOPE",
   "city": "Redmond",
   "ein": "991160973",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "211info.org",
+   "adoptapet.com",
+   "hopeforhaiti.com"
+  ]
  },
  {
   "name": "HEARTSPACE HORSE SANCTUARY",
@@ -3132,7 +3150,13 @@
   "name": "HERDING DOG RESCUE OF CENTRAL OREGON",
   "city": "Redmond",
   "ein": "923781535",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bendsource.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "REBEL SOULS RESCUE",
@@ -3162,7 +3186,13 @@
   "name": "SAVING KITTIES INC",
   "city": "Riddle",
   "ein": "392125695",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "oregonhumane.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "BENTLEYS SANCTUARY",
@@ -3174,7 +3204,13 @@
   "name": "HOMELESS OREGON PET PROJECT",
   "city": "Rogue River",
   "ein": "451552795",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "adoptapet.com",
+   "petsofthehomeless.org"
+  ]
  },
  {
   "name": "MISS GABRIEL FOUNDATION",
@@ -3193,13 +3229,21 @@
   "name": "NEW BEGINNINGS SPCA",
   "city": "Roseburg",
   "ein": "931058945",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org",
+   "mapquest.com"
+  ]
  },
  {
   "name": "SAVING GRACE INC",
   "city": "Roseburg",
   "ein": "931318052",
-  "status": "todo"
+  "status": "existing",
+  "q": 3,
+  "note": "Saving Grace Humane Society (Saving Grace Pet Adoption Center)"
  },
  {
   "name": "UMPQUA WILDLIFE RESCUE",
@@ -3241,7 +3285,13 @@
   "name": "FIDOS EMERGENCY TEAM FOR CARING HOSPITALS",
   "city": "Salem",
   "ein": "392878836",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "salemhealth.org",
+   "bestfriends.org",
+   "spotmagazine2.squarespace.com"
+  ]
  },
  {
   "name": "FRIENDS OF SNAP",
@@ -3347,7 +3397,14 @@
   "name": "PET DISEASE ALERTS INC",
   "city": "Salem",
   "ein": "832001799",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "face4pets.org",
+   "drjustinelee.com",
+   "avma.org"
+  ],
+  "note": "online pet disease alert service, not a rescue (from results)"
  },
  {
   "name": "PET PEACE OF MIND",
