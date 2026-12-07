@@ -142,7 +142,13 @@
   "name": "MIDWEST DOG RESCUE NETWORK",
   "city": "Omaha",
   "ein": "262651421",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "PUG PARTNERS OF NEBRASKA",
@@ -166,7 +172,13 @@
   "name": "BONAFIDE DOG ACADEMY CHARITABLE FOUNDATION INC",
   "city": "Omaha",
   "ein": "264761514",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "mapquest.com",
+   "care.com",
+   "dogacademy.org"
+  ]
  },
  {
   "name": "MIDAMERICA BOSTON TERRIER RESCUE",
@@ -328,7 +340,12 @@
   "name": "BONES & HOMES",
   "city": "Omaha",
   "ein": "414431282",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "HIDDEN JEWEL ACRES",
@@ -364,7 +381,13 @@
   "name": "HOMEWARD BOUND IN THE HEARTLAND",
   "city": "Omaha",
   "ein": "450827349",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "START OVER ROVER INC",
@@ -376,7 +399,13 @@
   "name": "HANDS HEARTS AND PAWS",
   "city": "Omaha",
   "ein": "453253533",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "nokillnetwork.org",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "12 HILLS DOG RESCUE",
@@ -550,7 +579,13 @@
   "name": "DOBERMAN RESCUE OF NEBRASKA INC",
   "city": "Omaha",
   "ein": "470824571",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "YORK ADOPT-A-PET",
@@ -562,7 +597,13 @@
   "name": "GO DOGS-II INC",
   "city": "Omaha",
   "ein": "470841438",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "grantwatch.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "PREVENT-A-LITTER PAL OF CATS INC",
@@ -628,7 +669,13 @@
   "name": "JRT RESCUE INC",
   "city": "Omaha",
   "ein": "680511177",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "propublica.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "NEBRASKA BOSTON TERRIER - FRENCH BULLDOG RESCUE",
@@ -689,7 +736,13 @@
   "name": "COMMUNITY CATS OF OMAHA",
   "city": "Omaha",
   "ein": "821097302",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "shareomaha.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "GOOD LIFE BULLDOG RESCUE",
@@ -857,7 +910,13 @@
   "name": "BULLIES-N-BEYOND RESQ INC",
   "city": "Omaha",
   "ein": "922302301",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "shareomaha.org"
+  ]
  },
  {
   "name": "DELORES HOUSE CAT SANCTUARY & RESCUE",
@@ -887,7 +946,9 @@
   "name": "DORIS DAY ANIMAL FOUNDATION",
   "city": "Omaha",
   "ein": "953197011",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "grant-making foundation (not an adopting rescue)"
  },
  {
   "name": "ALLEY CAT CAMPUS",
@@ -923,7 +984,9 @@
   "name": "HOPS AND CO SMALL ANIMAL RESCUE",
   "city": "Omaha",
   "ein": "993197214",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "small animals only (rabbits"
  },
  {
   "name": "FOR BIRDS FOUNDATION",
