@@ -2253,7 +2253,8 @@
   "name": "FRIENDLY FIELDS FARM",
   "city": "Waynesville",
   "ein": "871665144",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site: not an adopting dog/cat rescue"
  },
  {
   "name": "S T A R RANCH",
@@ -2404,7 +2405,8 @@
   "name": "SOUTH CHARLOTTE DOG RESCUE",
   "city": "Waxhaw",
   "ein": "474517655",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ALLEY CATS AND ANGELS",
@@ -2423,7 +2425,8 @@
   "name": "HARMONY ANIMAL RESCUE CLINIC INC",
   "city": "Apex",
   "ein": "844844409",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site: not an adopting dog/cat rescue"
  },
  {
   "name": "NEW MOON ANIMAL REFUGE",
@@ -2441,7 +2444,8 @@
   "name": "PURRFECT SMILES",
   "city": "Apex",
   "ein": "811822608",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "guessed site: not an adopting dog/cat rescue"
  },
  {
   "name": "RAYS OF GRATITUDE",
@@ -2466,7 +2470,8 @@
   "name": "ANGELS TO THE ANIMALS",
   "city": "Denver",
   "ein": "921872415",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "DEER TRACK WILDLIFE RESCUE OF DENVER INC",
@@ -2649,7 +2654,9 @@
    "petfinder.com",
    "adoptapet.com",
    "guidestar.org"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "guessed page is a music venue"
  },
  {
   "name": "FRIENDS FOR ANIMALS HUMANE SOCIETY OF BURKE COUNTY INC",
@@ -2682,13 +2689,14 @@
   "name": "COMMUNITY CAT WELFARE NETWORK",
   "city": "Raeford",
   "ein": "423365537",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "bestfriends.org",
    "change.org",
    "adoptapet.com"
-  ]
+  ],
+  "note": "guessed site: not an adopting dog/cat rescue"
  },
  {
   "name": "MAKING A DIFFERENCE RESCUE",
@@ -2794,7 +2802,8 @@
   "name": "FOOTHILLS HUMANE SOCIETY INC",
   "city": "Columbus",
   "ein": "581413121",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FREEDOM HILL RESCUE INC",

@@ -4320,15 +4320,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "844844409",
-  "org": "Harmony Animal Rescue Clinic Inc",
-  "city": "Apex",
-  "state": "NC",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
   "state": "NC",
   "org": "Friends Forever Adoptions",
   "city": "Greensboro",
@@ -4527,13 +4518,48 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "NC",
-  "org": "Foothills Humane Society Inc",
+  "org": "Foothills Humane Society",
   "city": "Columbus",
+  "url": "https://www.foothillshumanesociety.org/",
+  "adopt_url": "https://www.foothillshumanesociety.org/adopt",
+  "apply_url": "https://www.foothillshumanesociety.org/adopt/adoption-application",
+  "foster_url": "https://www.foothillshumanesociety.org/foster",
+  "volunteer_url": "https://www.foothillshumanesociety.org/volunteer",
+  "donate_url": "https://www.foothillshumanesociety.org/donate",
+  "events_url": "https://www.foothillshumanesociety.org/event-list",
+  "animals": "Dogs, Cats",
+  "serves": "Polk County, NC",
+  "founded": 1957,
+  "nonprofit": "501(c)(3)",
+  "fees": "Puppies under 6 months from $175; kittens under 6 months $75 or 2 for $95",
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccinations",
+   "dewormer",
+   "microchip and registration",
+   "heartworm test",
+   "bag of food",
+   "collar and tag"
+  ],
+  "return_policy": "Animals can be returned to the shelter for any reason at any time",
+  "meet": "Visit the shelter; appointments encouraged; meet-and-greets with your current pets can be arranged.",
+  "about": "Foothills Humane Society is a private no-kill animal shelter on 11 acres in Columbus, Polk County, North Carolina, begun in 1957 as a volunteer protection society. It shelters strays brought in by Polk County Animal Control and surrendered pets, and it adopts out dogs and cats. Puppy fees start at $175 and kittens are $75, with spay or neuter, vaccines and microchip included. Adopters apply online, review the match with an adoption coordinator, and can return an animal at any time.",
+  "process": [
+   "Submit the dog or cat adoption application online",
+   "Visit by appointment and meet the animal",
+   "Review the application with the adoption coordinator",
+   "Pay the adoption fee and take your pet home"
+  ],
+  "volunteer_roles": [
+   "foster",
+   "volunteer",
+   "events"
+  ],
+  "state": "NC",
   "ein": "581413121",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "NC",
@@ -4545,13 +4571,55 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "NC",
-  "org": "Angels To The Animals",
+  "org": "Angels to the Animals",
   "city": "Denver",
+  "foster_based": true,
+  "url": "https://www.angelstotheanimals.org/",
+  "adopt_url": "https://www.angelstotheanimals.org/adopt",
+  "foster_url": "https://www.angelstotheanimals.org/foster",
+  "volunteer_url": "https://www.angelstotheanimals.org/volunteer",
+  "donate_url": "https://www.angelstotheanimals.org/donate",
+  "events_url": "https://www.angelstotheanimals.org/events",
+  "animals": "Dogs, Cats",
+  "serves": "Lincoln County, NC area",
+  "founded": 2021,
+  "nonprofit": "501(c)(3)",
+  "fees": "Dogs $350, cats $125",
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$350"
+   },
+   {
+    "who": "Cats",
+    "fee": "$125"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "vaccinations",
+   "vet clearance"
+  ],
+  "placed": "700+ animals rescued",
+  "about": "Angels to the Animals is a 100% volunteer-run dog and cat rescue in Denver, North Carolina, founded in 2021 by a small group of friends who began helping neglected and chained dogs in rural Lincoln County. Its dogs spend time in foster homes before adoption, and each is spayed or neutered, microchipped, vaccinated and cleared by a veterinarian. Adoption fees are $350 for dogs and $125 for cats. The group also provides on-site care for neglected animals and offers post-adoption support.",
+  "process": [
+   "Browse the available pets on the adopt page",
+   "Apply to adopt the animal you like",
+   "Meet the pet in its foster home",
+   "Pay the adoption fee and take your pet home"
+  ],
+  "email_main": "info@angelstotheanimals.org",
+  "volunteer_roles": [
+   "foster",
+   "volunteer",
+   "events"
+  ],
+  "state": "NC",
   "ein": "921872415",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "NC",
@@ -4612,22 +4680,39 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "state": "NC",
-  "org": "Friendly Fields Farm",
-  "city": "Waynesville",
-  "ein": "871665144",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NC",
   "org": "South Charlotte Dog Rescue",
   "city": "Waxhaw",
+  "foster_based": true,
+  "url": "https://www.southcharlottedogrescue.com/",
+  "adopt_url": "https://www.southcharlottedogrescue.com/dog-adoption-process",
+  "foster_url": "https://www.southcharlottedogrescue.com/foster-information",
+  "volunteer_url": "https://www.southcharlottedogrescue.com/volunteer-information",
+  "events_url": "https://www.southcharlottedogrescue.com/events-list",
+  "animals": "Dogs",
+  "founded": 2014,
+  "phone": "877-745-7237",
+  "return_policy": "Always takes back its dogs at any time, whether after 2 weeks or 2 years",
+  "requirements": [
+   "applicant must be 25 or older",
+   "other pets past and present spayed or neutered, vaccinated, on heartworm and flea/tick prevention",
+   "fence required only case by case"
+  ],
+  "about": "South Charlotte Dog Rescue is a volunteer-powered dog rescue based in Waxhaw, North Carolina, active since 2014. It places dogs through foster homes and describes itself as both an adoption and a placement agency, choosing the best applicant for each dog based on personality and needs. Adopters must be 25 or older and have current pets spayed or neutered and on prevention, and a fence is required only for some dogs. The rescue always takes back a dog it placed, and it holds fundraising and adoption events around Waxhaw.",
+  "process": [
+   "Look through the adoptable dogs",
+   "Submit the online adoption application",
+   "Adoption counselors review the application and follow up",
+   "Pay the adoption fee and finalize the match"
+  ],
+  "volunteer_roles": [
+   "foster",
+   "events"
+  ],
+  "state": "NC",
   "ein": "474517655",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "NC",
@@ -4661,15 +4746,6 @@
   "org": "Troutman Canine Rescue Inc",
   "city": "Statesville",
   "ein": "463727615",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NC",
-  "org": "Purrfect Smiles",
-  "city": "Apex",
-  "ein": "811822608",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -5120,15 +5196,6 @@
   "org": "Making a Difference Rescue",
   "city": "Raeford",
   "ein": "364818793",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NC",
-  "org": "Community Cat Welfare Network",
-  "city": "Raeford",
-  "ein": "423365537",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
