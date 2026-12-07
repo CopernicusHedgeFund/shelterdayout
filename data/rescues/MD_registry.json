@@ -70,7 +70,8 @@
   "name": "HOUSE OF PUDDLES INC",
   "city": "Frederick",
   "ein": "202159159",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "ANIMAL WELFARE LEAGUE OF MONTGOMERY COUNTY INC",
@@ -138,7 +139,8 @@
   "name": "FRIENDS FOR LIFE CAT RESCUE INC",
   "city": "Frederick",
   "ein": "208218616",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "ANIMALS ANGELS INCORPORATED",
@@ -392,7 +394,13 @@
   "name": "SHOW YOUR SOFT SIDE INC",
   "city": "Baltimore",
   "ein": "300774382",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "showyoursoftside.org",
+   "barcs.org",
+   "linkedin.com"
+  ]
  },
  {
   "name": "KENT COUNTY BORDER COLLIE RESCUE INC",
@@ -471,7 +479,8 @@
   "name": "WIGGLES WAY RESCUE",
   "city": "Silver Spring",
   "ein": "332819259",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "BEYONDTHEPAWSPETRESCUE CORPORATION",
@@ -720,7 +729,9 @@
   "name": "THE GLAMOUR BARN SANCTUARY",
   "city": "Baltimore",
   "ein": "413915903",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "own site (theglamourbarn.com) is a vegan skincare shop supporting an animal sanctuary, no dog/cat adoption"
  },
  {
   "name": "MOUNTAIN MEOWS FERAL CAT INITIATIVE",
@@ -1396,7 +1407,13 @@
   "name": "CALLIE CAT ADOPTIONS INC",
   "city": "Baltimore",
   "ein": "521702036",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "getbuddy.com",
+   "greatnonprofits.org",
+   "rescueme.org"
+  ]
  },
  {
   "name": "ALLEY CAT ALLIES INCORPORATED",
@@ -1674,7 +1691,9 @@
   "name": "FREDERICK COUNTY HUMANE SOCIETY INC",
   "city": "Frederick",
   "ein": "526013207",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "own site fchs.info: not a shelter, no adoptions; pet food bank and vet-aid programs"
  },
  {
   "name": "ORIOLE DOG TRAINING CLUB INCORPORATED",
@@ -1813,7 +1832,8 @@
   "name": "LIZZYS LODGE INC",
   "city": "Silver Spring",
   "ein": "753224845",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "COMPANION ANIMAL RESCUE ALLIANCE",
@@ -2160,7 +2180,8 @@
   "name": "WAGS TO RICHES RESCUE AND REHAB INC",
   "city": "Frederick",
   "ein": "831585287",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "WELLBEING INTERNATIONAL INC",
@@ -2379,7 +2400,9 @@
   "name": "HUMBLED HEARTS FARM SANCTUARY",
   "city": "Baltimore",
   "ein": "854041362",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "own site (humbledheartsarise.org): farmed animal sanctuary with lifetime care, not dog/cat adoption"
  },
  {
   "name": "ELDORADO FARM INC",
@@ -2777,7 +2800,8 @@
   "name": "A HOME OF THEIR OWN ANIMAL RESCUE",
   "city": "Silver Spring",
   "ein": "990979473",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "MUDDY BOOTS HORSE FARM AND RESCUE",
@@ -2790,7 +2814,8 @@
   "name": "SMITTEN KITTEN ANIMAL RESCUE INC",
   "city": "Baltimore",
   "ein": "992610016",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "COFFEE AND PAWS RESCUE INC",
