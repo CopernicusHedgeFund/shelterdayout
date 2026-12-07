@@ -2605,7 +2605,13 @@
   "name": "PAULS CLINIC INC",
   "city": "Mcminnville",
   "ein": "202898319",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "mapquest.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "TENNESSEE COW RESCUE",
@@ -2653,7 +2659,9 @@
   "name": "KAMADHENU GAUSHALA FOUNDATION",
   "city": "Arlington",
   "ein": "332081648",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "gaushala = cow shelter (name)"
  },
  {
   "name": "STRAY NETWORK ANIMAL RESCUE",
@@ -2665,19 +2673,33 @@
   "name": "TOMS TOWN INC",
   "city": "Arlington",
   "ein": "621644309",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "siviq.co",
+   "charitynavigator.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "BUNNY PUFFS EXOTIC REFUGE",
   "city": "Ashland City",
   "ein": "842057706",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "exotic/rabbit refuge (name)"
  },
  {
   "name": "CRITTERS NEST INC",
   "city": "Ashland City",
   "ein": "465045638",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bbb.org",
+   "sites.google.com"
+  ]
  },
  {
   "name": "MUSIC CITY GREYHOUND ADOPTION",
@@ -2695,13 +2717,25 @@
   "name": "RESCUE RIDERS PET TRANSPORT",
   "city": "Athens",
   "ein": "853307920",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "chewy.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "VANGUARD ANIMAL RESCUE",
   "city": "Athens",
   "ein": "873356558",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gudsy.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "BELLYRUBS BASSET RESCUE",
