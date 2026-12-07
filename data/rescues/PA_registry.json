@@ -22,7 +22,8 @@
   "name": "ALL ABOUT CATS RESCUE INC",
   "city": "Pittsburgh",
   "ein": "882807513",
-  "status": "done"
+  "status": "todo",
+  "guess_rejected": true
  },
  {
   "name": "ANIMAL ADVOCATES INCORPORATED",
@@ -424,7 +425,8 @@
   "name": "BLUE ANIMAL RESCUE INC",
   "city": "Philadelphia",
   "ein": "424447306",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "BRENDAS CAT RESCUE INC",
@@ -722,8 +724,9 @@
   "name": "COMPANION ANIMAL COALITION",
   "city": "Erie",
   "ein": "923015915",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "from_preread": true
  },
  {
   "name": "CRATE ESCAPE CRISIS COMFORT",
@@ -926,7 +929,8 @@
   "name": "RECYCLED TAILS",
   "city": "Pottstown",
   "ein": "453413003",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ANIMEALS OF PA",
@@ -1049,8 +1053,9 @@
   "name": "ROAD TRIP RESCUES INC",
   "city": "Bethlehem",
   "ein": "262382669",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "from_preread": true
  },
  {
   "name": "ZEN PET RESCUE INC",
@@ -1122,7 +1127,8 @@
   "name": "HAIR OF THE DOG RESCUE",
   "city": "Allentown",
   "ein": "812544401",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ITTY BITTY KITTY INC",
@@ -1160,8 +1166,9 @@
   "name": "TAILS OF HOPE CAT RESCUE OF EASTERN PA",
   "city": "Allentown",
   "ein": "413175045",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "from_preread": true
  },
  {
   "name": "ZOES HOME",
@@ -2082,8 +2089,9 @@
   "name": "FRANKIES FRIENDS CATS RESCUE INC",
   "city": "New Kensingtn",
   "ein": "272709226",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "from_preread": true
  },
  {
   "name": "RUFFHAUSERS SAFE HAVEN",
@@ -2885,7 +2893,7 @@
   "name": "HOPE FOR THE ANIMALS",
   "city": "Yardley",
   "ein": "232563566",
-  "status": "todo",
+  "status": "done",
   "recheck": "2026-12-07"
  },
  {
@@ -5225,7 +5233,7 @@
   "name": "MUREILLES PLACE INC",
   "city": "Wapwallopen",
   "ein": "271159266",
-  "status": "todo",
+  "status": "done",
   "recheck": "2026-12-07"
  },
  {
@@ -5644,8 +5652,9 @@
   "name": "BELL RUN RESCUE",
   "city": "Christiana",
   "ein": "811841900",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "recheck": "2026-12-07",
+  "note": "mainly off-track thoroughbred horse rescue"
  },
  {
   "name": "WHO RESCUED WHO HUMANE SOCIETY",
@@ -7358,7 +7367,7 @@
   "name": "LUCYS LEGACY FARMS",
   "city": "Turbotville",
   "ein": "332323177",
-  "status": "todo",
+  "status": "done",
   "recheck": "2026-12-07"
  },
  {

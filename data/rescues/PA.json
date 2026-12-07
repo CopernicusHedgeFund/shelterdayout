@@ -436,14 +436,6 @@
   "addr_pass": "2026-12-05"
  },
  {
-  "org": "Blue Animal Rescue",
-  "city": "Philadelphia",
-  "ein": "424447306",
-  "state": "PA",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
   "org": "Here Kitty Kitty Cat Rescue",
   "foster_based": true,
   "url": "https://www.herekittykitty.org/",
@@ -1301,14 +1293,6 @@
   "addr_pass": "2026-12-04"
  },
  {
-  "org": "Hair Of The Dog Rescue",
-  "city": "Allentown",
-  "ein": "812544401",
-  "state": "PA",
-  "source": "irs",
-  "checked_on": "2026-12-04"
- },
- {
   "org": "Struggles to Snuggles Animal Rescue Inc",
   "city": "Johnstown",
   "ein": "844362720",
@@ -1536,14 +1520,6 @@
   "mailing": "PO Box 752, Ambler, PA",
   "facebook_url": "https://www.facebook.com/pages/Saintly-Bernards-Rescue/10150122669300417",
   "addr_pass": "2026-12-04"
- },
- {
-  "org": "Recycled Tails",
-  "city": "Pottstown",
-  "ein": "453413003",
-  "state": "PA",
-  "source": "irs",
-  "checked_on": "2026-12-04"
  },
  {
   "org": "Flood City Animal Project Inc",
@@ -7764,6 +7740,236 @@
   "city": "Philadelphia",
   "ein": "413819684",
   "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "url": "https://www.frankies-friends.org/",
+  "adopt_url": "https://www.frankies-friends.org/adoptions",
+  "apply_url": "https://www.frankies-friends.org/adoptions",
+  "volunteer_url": "https://www.frankies-friends.org/get-involved",
+  "animals": "Cats",
+  "focus": "Community cats, medical rescue and low-cost spay/neuter",
+  "serves": "Western Pennsylvania, including 12 underserved counties for its mobile clinics",
+  "foster_based": false,
+  "fees": "Adult cats (1 year and up) $100, kittens under 1 year $135",
+  "fee_table": [
+   {
+    "who": "Adult cats (1 year and up)",
+    "fee": "$100"
+   },
+   {
+    "who": "Kittens under 1 year",
+    "fee": "$135"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip",
+   "flea treatment",
+   "deworming",
+   "combo (SNAP) test"
+  ],
+  "meet": "Adoptable cats are shown on the group's Petfinder listing and at the Black Cat Market; contact adoptions@frankies-friends.org for details.",
+  "about": "Frankie's Friends Humane in New Kensington, Pennsylvania grew from a medical rescue for cats saved from a large hoarding case into a veterinary charity. It runs a low-cost spay/neuter clinic and mobile clinics across western Pennsylvania, and its main focus is community cats. It also rehabilitates and rehomes around 500 cats a year, so people looking for a cat rescue near New Kensington can adopt a vetted adult cat or kitten. It says it is not a shelter and does not take in pets that need rehoming.",
+  "process": [
+   "Look at the adoptable cats on Petfinder or at the Black Cat Market",
+   "Fill out the adoption application on the adoptions page",
+   "Wait for the group to get back to you about the cat",
+   "Pay the adoption fee; cats go home spayed or neutered, vaccinated, microchipped and tested"
+  ],
+  "placed": "around 500 cats rehomed each year",
+  "surrender": "Not a shelter; does not take cats that need rehoming",
+  "services": [
+   "low-cost spay/neuter clinic",
+   "mobile spay/neuter",
+   "veterinary forensic services"
+  ],
+  "email_main": "adoptions@frankies-friends.org",
+  "phone": "724-889-7011",
+  "address": "730 5th Ave., New Kensington, PA 15068",
+  "zip": "15068",
+  "state": "PA",
+  "ein": "272709226",
+  "source": "irs",
+  "org": "FRANKIES FRIENDS CATS RESCUE INC",
+  "city": "New Kensingtn",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "url": "https://mureillesplace.org/",
+  "phone": "570-579-8172",
+  "animals": "Dogs",
+  "focus": "Senior dogs",
+  "adopt_url": "http://www.adoptapet.com/shelter80409-pets.html",
+  "state": "PA",
+  "ein": "271159266",
+  "source": "irs",
+  "org": "MUREILLES PLACE INC",
+  "city": "Wapwallopen",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "url": "https://lucyslegacyfarm.com",
+  "animals": "Dogs",
+  "reread": true,
+  "state": "PA",
+  "ein": "332323177",
+  "source": "irs",
+  "org": "LUCYS LEGACY FARMS",
+  "city": "Turbotville",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "url": "https://www.hopefortheanimals.org/",
+  "volunteer_url": "https://www.hopefortheanimals.org/blank",
+  "donate_url": "https://www.hopefortheanimals.org/",
+  "focus": "Medical cases, abandoned animals",
+  "reread": true,
+  "state": "PA",
+  "ein": "232563566",
+  "source": "irs",
+  "org": "HOPE FOR THE ANIMALS",
+  "city": "Yardley",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "url": "https://tailsofhopecatrescue.org",
+  "adopt_url": "https://tailsofhopecatrescue.org/adopt",
+  "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdI-DnbnnlM9T6owsNL2SIN_MHzxAXYD-YISshoRnS1OBJumA/viewform?pli=1",
+  "donate_url": "https://tailsofhopecatrescue.org/donate",
+  "animals": "Cats",
+  "foster_based": true,
+  "city": "Allentown",
+  "email_main": "info@tailsofhopecatrescue.org",
+  "phone": "267-772-8181",
+  "meet": "Regular adoption events are held at Living Things in Orefield and Purr Haus in Emmaus; cats can also be seen on the group's Petfinder and Adopt-a-Pet pages.",
+  "partner_locations": [
+   {
+    "name": "Living Things",
+    "city": "Orefield"
+   },
+   {
+    "name": "Purr Haus",
+    "city": "Emmaus"
+   }
+  ],
+  "about": "Tails of Hope Cat Rescue of Eastern PA is a volunteer cat rescue in Allentown, Pennsylvania, started by people with years of dog and cat rescue experience who saw a gap and decided to fill it. Its cats are listed on Petfinder and Adopt-a-Pet with photos and personality notes, and volunteers also bring cats to regular adoption events in Orefield and Emmaus. Anyone who wants to adopt a rescue cat in the Lehigh Valley applies through a short online form, and a volunteer follows up to check the match.",
+  "process": [
+   "Browse the available cats on Petfinder or Adopt-a-Pet, or meet cats at an adoption event",
+   "Fill out the adoption application (Google form) for the cat you like",
+   "A volunteer contacts you to make sure the cat is a good fit for you and your home"
+  ],
+  "volunteer_roles": [
+   "fostering",
+   "volunteering"
+  ],
+  "state": "PA",
+  "ein": "413175045",
+  "source": "irs",
+  "org": "TAILS OF HOPE CAT RESCUE OF EASTERN PA",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "url": "https://companionanimalcoalition.org",
+  "adopt_url": "https://companionanimalcoalition.org/adopt",
+  "foster_url": "https://companionanimalcoalition.org/foster-application/",
+  "events_url": "https://companionanimalcoalition.org/upcoming-events/",
+  "donate_url": "https://companionanimalcoalition.org/donate/",
+  "animals": "Dogs, Cats",
+  "city": "Erie",
+  "focus": "Veterinary assistance, community cats and foster-based rescue",
+  "return_policy": "Every adoption includes a two-week health guarantee",
+  "special": "Support after adoption; veterinary help for eligible families",
+  "services": [
+   "veterinary assistance (spay/neuter, vaccines, microchips, medications, emergency care for eligible families)",
+   "intake waiting list",
+   "post-adoption support"
+  ],
+  "about": "Companion Animal Coalition in Erie, Pennsylvania rescues companion animals and also helps local pet owners keep their pets. It pays toward spay/neuter, vaccinations, microchips, medications and emergency veterinary care for eligible families, works with community cats, and places animals in temporary foster homes on the way to permanent adoption. Adopters of a rescue dog or cat get a two-week health guarantee and can ask the group for help after adoption day. The group also publishes a guide to the questions to ask any adoption organization.",
+  "process": [
+   "Look at the adoptable animals on the group's adoption listing",
+   "Complete the adoption application",
+   "Adopt the pet; every adoption includes a two-week health guarantee",
+   "Contact the group for help after adoption if you have questions"
+  ],
+  "state": "PA",
+  "ein": "923015915",
+  "source": "irs",
+  "org": "COMPANION ANIMAL COALITION",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "url": "https://roadtriprescues.com/",
+  "adopt_url": "https://roadtriprescues.com/adopt",
+  "donate_url": "https://roadtriprescues.com/donate",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "city": "Bethlehem",
+  "nonprofit": "501(c)(3)",
+  "meet": "Dogs live in foster homes; only approved adopters may visit them there.",
+  "adopt_area_rule": "Priority to pre-approved adopters, first come first served; no reservations",
+  "surrender": "Offers a responsible alternative for owners who can no longer keep a pet",
+  "about": "Road Trip Rescues is a small, home-based 501(c)(3) dog and cat rescue in the Bethlehem, Pennsylvania area that takes in dogs it calls forgotten and places them in loving foster homes until adoption. It also gives owners who can no longer keep a pet a safer alternative to abandoning it. Available dogs are listed on its website and Petfinder, and the group says it does not take reservations, but pre-approved adopters get priority on a first-come, first-served basis.",
+  "process": [
+   "See the available dogs and cats on the adopt page or Petfinder",
+   "Fill out the adoption application",
+   "Get approved; only approved adopters can visit the pets in foster homes",
+   "Priority goes to pre-approved adopters, first come first served (no reservations)"
+  ],
+  "state": "PA",
+  "ein": "262382669",
+  "source": "irs",
+  "org": "ROAD TRIP RESCUES INC",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "url": "https://www.blueanimalrescue.com",
+  "adopt_url": "https://www.blueanimalrescue.com/adopt",
+  "foster_url": "https://www.blueanimalrescue.com/foster",
+  "donate_url": "https://www.blueanimalrescue.com/donate",
+  "city": "Philadelphia",
+  "reread": true,
+  "state": "PA",
+  "ein": "424447306",
+  "source": "irs",
+  "org": "BLUE ANIMAL RESCUE INC",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "url": "https://recycledtails.org",
+  "adopt_url": "https://recycledtails.org/adoptatails/",
+  "apply_url": "https://docs.google.com/forms/d/1DDBQYGWbQLJrCTCole2iZdrWBVC0P4_g7pspB9v00nw/viewform",
+  "events_url": "https://recycledtails.org/events/",
+  "city": "Pottstown",
+  "focus": "All-breed animal rescue",
+  "reread": true,
+  "state": "PA",
+  "ein": "453413003",
+  "source": "irs",
+  "org": "RECYCLED TAILS",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "url": "https://www.hairofthedogrescue.org/",
+  "adopt_url": "https://www.hairofthedogrescue.org/adoptable-dogs/",
+  "city": "Allentown",
+  "animals": "Dogs",
+  "reread": true,
+  "state": "PA",
+  "ein": "812544401",
+  "source": "irs",
+  "org": "HAIR OF THE DOG RESCUE",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  }
