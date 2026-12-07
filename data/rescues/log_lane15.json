@@ -162,5 +162,18 @@
   "skipped": 0,
   "todo_left": 23,
   "note": "Each searched group got its own WebSearch calls (3 each; 1 where results showed a chicken, rabbit or TNR-only group); 3 horse groups marked not_rescue from the name alone. No group had its own website in results (directories, donation pages and data sites only), so the page reader was not used. Facebook pages not identified from results, so no facebook_url. Stopped on session size, not search failure; remaining WA stays todo, LA and NH not started."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WA",
+  "step": "3b search",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 231,
+  "note": "No pre-read or guessed groups pending in WA/MS/DE. WebSearch returned HTTP 429 (rate limit) on every call, including after waits of 65s and 120s; no group was searched, so none was marked. All WA/MS/DE todo rows left todo."
  }
 ]
