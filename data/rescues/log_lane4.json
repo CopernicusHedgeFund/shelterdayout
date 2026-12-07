@@ -1021,5 +1021,18 @@
    "KY": 199
   },
   "note": "lane 4 run; 1 to 2 WebSearch calls per group (q on each row); rescuewarriorscorp.org is a spam page, rejected; HOLD present, no build; run stopped early: results were directory-only and search output volume exhausted context"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "FL",
+  "step": "3a guessed-site parts 38-47 + 3b search",
+  "groups_checked": 101,
+  "records_saved": 72,
+  "with_page": null,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": "about 40 not_rescue/gone/guess_rejected",
+  "todo_left": 595,
+  "note": "KY moved to lane 16 so not touched; stopped for context limits, remaining FL groups left todo"
  }
 ]
