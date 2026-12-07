@@ -546,5 +546,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 07:48Z-10:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly sweeps next 2027-02-06). ShelterDayOut-named runs in the window were only the hourly inbox relay kick (10:36Z, SUCCEEDED), outside watchdog scope. Commits in the last 3 h (50) are Rescue research lanes plus the copycat watch, outside watchdog scope. Data: 0 conflict markers, all data JSON loads; listings 1273, 0 duplicates by state+org+program+city. Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 562 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1. Rebuild changed 0 dist files. Live: build passes, deploy current via the hourly :37 pull; no own-page fetches. Outreach: 200 shelters emailed, 9 press pitches, by_day last entry Fri 2026-12-04; Mon 2026-12-07 sending window opens 14:00Z, so no weekday missed yet. No email."
+ },
+ {
+  "at": "2026-12-07T13:00Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 09:50Z-12:25Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly sweeps next 2027-02-06). ShelterDayOut-named runs in the window: only the hourly inbox relay kick (12:36Z, SUCCEEDED, outside the window and watchdog scope). Commits in the last 3 h (50) are Rescue research lanes, outside watchdog scope; lanes 3, 4 and 14 logged search rate limits at 12:45-12:48Z (their own logs record it; they stop and leave groups todo as their instructions say). Data: 0 conflict markers, all data JSON loads; listings 1273, 0 duplicates by state+org+program+city; sweep files 0 duplicates by name+city. Removed 33 past events (dated before 2026-12-07 ET) from 17 sweep files: CA 5, OH 5, NY 4, IL 3, PA 3, GA 2, CT 1, FL 1, HI 1, IA 1, MD 1, MN 1, NM 1, OR 1, TN 1, TX 1, VA 1; 562 upcoming events remain. Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 562 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1. Rebuild changed 0 dist files (build already hides past events). Live: build passes, deploy current via the hourly :37 pull; no own-page fetches. Outreach: 200 shelters emailed, 9 press pitches, by_day last entry Fri 2026-12-04; Mon 2026-12-07 sending window opens 14:00Z, so no weekday missed yet. No email."
  }
 ]
