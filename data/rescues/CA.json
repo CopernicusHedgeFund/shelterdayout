@@ -13367,8 +13367,11 @@
   "city": "Paso Robles",
   "ein": "851499201",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "url": "https://www.atlasanimalrescue.org/",
+  "animals": "Dogs",
+  "reread": true
  },
  {
   "ein": "823463227",
@@ -21642,7 +21645,26 @@
   "city": "Middletown",
   "ein": "262713627",
   "source": "irs",
-  "checked_on": "2026-12-07"
+  "checked_on": "2026-12-07",
+  "url": "https://allaboardanimalsearchandrescue.com",
+  "zip": "95461",
+  "phone": "(707) 987-3614",
+  "email_main": "mquinn@allaboardanimalsearchandrescue.com",
+  "founded": 2008,
+  "nonprofit": "501(c)(3)",
+  "serves": "Middletown and Lake County, California",
+  "foster_based": true,
+  "services": [
+   "lost pet search and recovery",
+   "wildfire evacuation pet care"
+  ],
+  "about": "All Aboard Animal Search and Rescue is a small group in Middletown, Lake County, that helps families find lost pets and cares for displaced animals during wildfire evacuations. Volunteers set humane traps, trail cameras and scent stations around Cobb Mountain and Hidden Valley Lake. Stray animals it takes in are vaccinated, microchipped and sterilized through regional clinics before they go to screened adopters through its foster program.",
+  "process": [
+   "Contact the group by email or phone about fostering or adopting",
+   "Animals are vaccinated, microchipped and sterilized before placement",
+   "Adopters are screened before an animal is placed"
+  ],
+  "addr_pass": "2026-12-07"
  },
  {
   "state": "CA",
@@ -23039,7 +23061,21 @@
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07",
   "org": "Tender Loving Critters Animal Rescue",
-  "city": "Banning"
+  "city": "Banning",
+  "url": "https://tenderlovingcrittersanimalrescue.com",
+  "animals": "Dogs, Cats",
+  "zip": "92220",
+  "email_main": "admin@tenderlovingcrittersanimalrescue.com",
+  "founded": 1994,
+  "nonprofit": "501(c)(3)",
+  "serves": "Banning, Beaumont and the San Gorgonio Pass, Riverside County",
+  "foster_based": true,
+  "focus": "strays, abandoned and senior dogs and cats",
+  "included": [
+   "spay/neuter",
+   "vaccinations"
+  ],
+  "about": "Tender Loving Critters Animal Rescue is a dog and cat rescue in Banning, California, founded in 1994. It takes in stray, abandoned and senior animals from Banning, Beaumont and the surrounding San Gorgonio Pass area, places them in foster homes and works with local veterinarians for medical care, spay/neuter surgery and vaccinations before matching them with adopters. Its website lists adoptable dogs and cats and asks people to email its office with adoption inquiries."
  },
  {
   "ein": "461718543",
@@ -26975,6 +27011,114 @@
   ],
   "state": "CA",
   "ein": "834626445",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Alliance Legacy League Inc",
+  "city": "Los Angeles",
+  "ein": "422330738",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Aram & Flor Foundation Inc",
+  "city": "Los Angeles",
+  "ein": "843562574",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Ashley & Hobie Animal Welfare Inc",
+  "city": "Los Angeles",
+  "ein": "262072611",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Bichons and Buddies",
+  "city": "Los Angeles",
+  "ein": "201781239",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Big Dog Energy LA",
+  "city": "Los Angeles",
+  "ein": "413075194",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Biju's Buddies Foster and Forever Homes",
+  "city": "Los Angeles",
+  "ein": "991678104",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Bobzilla",
+  "city": "Los Angeles",
+  "ein": "862309856",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Broadway Barks Inc",
+  "city": "Los Angeles",
+  "ein": "474080996",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Bruno's Buddies",
+  "city": "Los Angeles",
+  "ein": "933465669",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Buddy's Angels Inc",
+  "city": "Los Angeles",
+  "ein": "811191702",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Care-Free Rehab Inc",
+  "city": "Los Angeles",
+  "ein": "273024072",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "state": "CA",
+  "org": "Cat Life Rescue Inc",
+  "city": "Los Angeles",
+  "ein": "393069779",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"

@@ -62,8 +62,12 @@
   "name": "ALLIANCE LEGACY LEAGUE INC",
   "city": "Los Angeles",
   "ein": "422330738",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "AMBER AND ADAM TARSHIS FOUNDATION",
@@ -112,15 +116,23 @@
   "name": "ARAM & FLOR FOUNDATION INC",
   "city": "Los Angeles",
   "ein": "843562574",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "ASHLEY & HOBIE ANIMAL WELFARE INC",
   "city": "Los Angeles",
   "ein": "262072611",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "BAJA STREET DOGS",
@@ -140,29 +152,46 @@
   "name": "BICHONS AND BUDDIES",
   "city": "Los Angeles",
   "ein": "201781239",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "BIG DOG ENERGY LA",
   "city": "Los Angeles",
   "ein": "413075194",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "givebutter.com"
+  ]
  },
  {
   "name": "BIJUS BUDDIES FOSTER AND FOREVER HOMES",
   "city": "Los Angeles",
   "ein": "991678104",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 4,
+  "saw": [
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "BOBZILLA",
   "city": "Los Angeles",
   "ein": "862309856",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 4,
+  "saw": [
+   "adoptapet.com",
+   "ngobase.org"
+  ]
  },
  {
   "name": "BOYLE HEIGHTS CATS",
@@ -174,22 +203,35 @@
   "name": "BROADWAY BARKS INC",
   "city": "Los Angeles",
   "ein": "474080996",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 4,
+  "saw": [
+   "adoptapet.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "BRUNOS BUDDIES",
   "city": "Los Angeles",
   "ein": "933465669",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "BUDDY S ANGELS INC",
   "city": "Los Angeles",
   "ein": "811191702",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "ngobase.org"
+  ]
  },
  {
   "name": "BUNNY WORLD FOUNDATION",
@@ -201,8 +243,12 @@
   "name": "CARE-FREE REHAB INC",
   "city": "Los Angeles",
   "ein": "273024072",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "CARNEY R SHEGERIAN FOUNDATION",
@@ -218,8 +264,12 @@
   "name": "CAT LIFE RESCUE INC",
   "city": "Los Angeles",
   "ein": "393069779",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "CAT NOIR RESCUE",
@@ -237,8 +287,13 @@
   "name": "DANCING STAR FOUNDATION",
   "city": "Los Angeles",
   "ein": "770343380",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "wikipedia.org"
+  ],
+  "note": "grant-making foundation, not a rescue"
  },
  {
   "name": "DEL GATO RESCUE INC",
@@ -8091,7 +8146,8 @@
   "name": "ATLAS ANIMAL RESCUE CORP",
   "city": "Paso Robles",
   "ein": "851499201",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "AUSTRALIAN CATTLE DOG RESCUE INC",
@@ -17044,7 +17100,8 @@
    "give-freely.netlify.app",
    "coloradogives.org",
    "causeiq.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HIDDEN VALLEY RESCUE INC",
@@ -17884,7 +17941,8 @@
   "q": 0,
   "saw": [
    "page looks like a directory-style listing, unverified"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "DAWG FOUNDERS FUND INC",
