@@ -855,5 +855,24 @@
    "KS": 138,
    "NH": 74
   }
+ },
+ {
+  "date": "2026-12-07",
+  "state": "VA",
+  "step": "3b search; all pre-read parts and address pass already finished in lane-8 states; WebSearch rate-limited (HTTP 429) repeatedly after 6 groups, stopped per rules",
+  "groups_checked": 6,
+  "records_saved": 6,
+  "with_page": 0,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "VA": 35,
+   "NJ": 385,
+   "MD": 272,
+   "MS": 157,
+   "KS": 138,
+   "NH": 74
+  }
  }
 ]
