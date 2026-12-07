@@ -253,5 +253,22 @@
   "searches": 30,
   "note": "Run 4 lane 9: Humboldt County Animal Shelter, Street Tails, Rescue Rehab Rehome, Healing Furgotten Canines, Agape Fosters, Marge Ullerich Furry Friends Foundation, Ruff Life Dog Rescue of Illowa, A Little Bit of Country Dog Rescue, Animal Relief Coalition of Iowa, All Gods Kreatures; q=3 each, directories only, no own site or own-site mention seen, so name-only. Page reader not used (no site found). Stopped for context size; remaining IA todo (21) left as todo.",
   "todo_left": 21
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IA, NJ",
+  "step": "search",
+  "groups_checked": 27,
+  "records_saved": 27,
+  "with_page": 0,
+  "name_only": 27,
+  "searches": 81,
+  "note": "Run 5 lane 9: IA 20 groups (finished all but All Creatures Considered Foundation, left todo: a possible own site allcreatures-rescue.squarespace.com appeared in results but could not be verified because the page_reader dispatch was denied by the permission classifier this run; not retried or worked around). NJ 7 groups (A Purrfect JC, Claws Paws Rescue, Final Hope, Jersey Cats, Metro Cat Rescue Society, The Guardians Animal Rescue, BFF Dog Rescue NJ). q=3 each, directories only, no own site or own-site mention seen. Stopped for context size.",
+  "todo_left": {
+   "IA": 1,
+   "NJ": 237,
+   "DE": 58,
+   "DC": 6
+  }
  }
 ]
