@@ -163,7 +163,8 @@
   "name": "EQUIHAB FOUNDATION LTD",
   "city": "Rising Sun",
   "ein": "205510027",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Equihab: horse rehab by name"
  },
  {
   "name": "CHESAPEAKE CATS & DOGS INCORPORATED",
@@ -246,7 +247,8 @@
   "name": "FRIENDS OF MONTGOMERY COUNTY ANIMALS INC",
   "city": "Germantown",
   "ein": "237370815",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Friends of a county shelter by name"
  },
  {
   "name": "MONTGOMERY COUNTY SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS I",
@@ -407,7 +409,13 @@
   "name": "CANINE CORPS DOG SANCTUARY INC",
   "city": "Brandywine",
   "ein": "270795390",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "PASSION4PETS",
@@ -431,7 +439,13 @@
   "name": "HALOS HAVEN RESCUE INC",
   "city": "St Michaels",
   "ein": "272488811",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "SALISBURY MARYLAND KENNEL",
@@ -493,31 +507,61 @@
   "name": "PURRHAVEN",
   "city": "Rohrersville",
   "ein": "274700512",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "MIDDLE RIDGE ANIMAL RESCUE INC",
   "city": "Middletown",
   "ein": "275007245",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "chewy.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "ROAD RUNNER RESCUE INC",
   "city": "Damascus",
   "ein": "275476205",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bbb.org",
+   "montgomerycountymd.gov"
+  ]
  },
  {
   "name": "CAT TAILS INC",
   "city": "Crofton",
   "ein": "300137346",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "zeffy.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "COMPANION ANIMALS PROTECTION ALLIANCE CAPA",
   "city": "Greenbelt",
   "ein": "300574470",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "change.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "AFTER THE RACES",
@@ -543,7 +587,13 @@
   "name": "KENT COUNTY BORDER COLLIE RESCUE INC",
   "city": "Chestertown",
   "ein": "311720049",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "zeffy.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "ARDENS ARC INC",
@@ -561,25 +611,49 @@
   "name": "SAFE HARBOR RANCH INC",
   "city": "Columbia",
   "ein": "320343739",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "gudsy.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PET PROGRESS INITIATIVE INC",
   "city": "North Potomac",
   "ein": "320838753",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "yellowpages.com",
+   "adoptapet.com",
+   "aspca.org"
+  ]
  },
  {
   "name": "ESKIE RESCUERS UNITED AMERICAN ESKIMO DOG RESCUE",
   "city": "Randallstown",
   "ein": "331077303",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "petfinder.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "PETS WITH DISABILITIES",
   "city": "Prnc Frederck",
   "ein": "331099883",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "KITTENS IN BLOOM INC",
@@ -597,13 +671,25 @@
   "name": "BIG DOG RUN FOUNDATION INC",
   "city": "Davidsonville",
   "ein": "332235277",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "runsignup.com",
+   "benevity.org",
+   "bdrr.org (different org)"
+  ]
  },
  {
   "name": "BRYCE CREEK SANCTUARY INC",
   "city": "Queenstown",
   "ein": "332414862",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "dnr.maryland.gov",
+   "none-own-site"
+  ]
  },
  {
   "name": "PENINSULA COLONY CATS INC",
@@ -616,7 +702,13 @@
   "name": "PLANTS AND WHISKERS SANCTUARY INC",
   "city": "Darnestown",
   "ein": "332748922",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "WIGGLES WAY RESCUE",
@@ -629,7 +721,13 @@
   "name": "BEYONDTHEPAWSPETRESCUE CORPORATION",
   "city": "Halethorpe",
   "ein": "332981787",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "LILYS WILD HEART INC",
@@ -678,7 +776,13 @@
   "name": "ANIMAL RESCUE & OUTREACH ORGANIZATION",
   "city": "Leonardtown",
   "ein": "334982804",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "zeffy.com",
+   "thebaynet.com"
+  ]
  },
  {
   "name": "OUTLAW KITTIES TRAP NEUTER RETURN & RESCUE CORPORATION",
@@ -691,7 +795,13 @@
   "name": "FLYBUTTER ANIMAL RESCUE INC",
   "city": "Princess Anne",
   "ein": "364789506",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "nokillnetwork.org",
+   "adoptapet.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "WESTSIDE ANIMAL RESCUE",
