@@ -180,5 +180,21 @@
   "skipped": 0,
   "todo_left": 93,
   "note": "SC has 0 todo. Short run: each search result list is very long, so I stopped at 14 groups to stay honest. All 14 have q and saw. All About the Dogs Rescue has its own site (allaboutthedogs2022.rescueme.org, from a directory result) saved with url and reread true because the page-reader dispatch was refused by the permission classifier; I did not work around it. Starelief and Pet Assistance (West Haven) searched twice only, left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "CT",
+  "step": "3b search method (lane 14, SC has 0 todo)",
+  "groups_checked": 52,
+  "searches_run": 157,
+  "records_saved": 52,
+  "with_page": 0,
+  "name_only": 52,
+  "reread": 0,
+  "not_rescue": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 41,
+  "note": "Every group got its own 3 WebSearch calls (Our Companions got 4); q and saw on every row. No group's own website appeared in any result list or result titles, so all saved name-only; no page-reader batches were needed. No facebook_url saved (none confirmed in results). Starelief and Pet Assistance searched in full this run and saved name-only; its results look like a pet-assistance charity, not confirmed either way. Stopped at 49 groups to stay inside the search budget; the remaining groups stay todo."
  }
 ]
