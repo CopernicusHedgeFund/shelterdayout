@@ -2208,31 +2208,59 @@
   "name": "Gurrs And Purrs Animal Rescue",
   "city": "Yelm",
   "ein": "994143462",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gudsy.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "Humane Animal Rescue Partners Of Washington",
   "city": "Yelm",
   "ein": "870926310",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "werescue.pet",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Kodas Legacy Foundation",
   "city": "Yelm",
   "ein": "415120692",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "zeffy.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "Little Angels Pet Rescue",
   "city": "Yelm",
   "ein": "460850107",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Cats Meow",
   "city": "Anacortes",
   "ein": "200704049",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "wagives.org"
+  ]
  },
  {
   "name": "Hope 4 La Pawz",
@@ -2244,7 +2272,9 @@
   "name": "Lucky Bunny Rescue",
   "city": "Anacortes",
   "ein": "863662631",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "rabbit rescue, by name; results showed rabbit groups only"
  },
  {
   "name": "Pit Bull Pen",
@@ -2256,49 +2286,87 @@
   "name": "Prevent Homeless Pets",
   "city": "Benton City",
   "ein": "010919961",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "alleycat.org",
+   "1027kord.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "Washington Boxer Rescue",
   "city": "Benton City",
   "ein": "711008296",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "halepetdoor.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Bunnys Buddies",
   "city": "Camas",
   "ein": "825393201",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "pledgeling.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "Heartsong Pets Rescue And Rehabilitation Center",
   "city": "Camas",
   "ein": "921849138",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "No Kill Acsmm Institute",
   "city": "Camas",
   "ein": "393116363",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "nokilladvocacycenter.org"
+  ]
  },
  {
   "name": "Animal Defense Rescue",
   "city": "Eastsound",
   "ein": "455503972",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "Eastsound Off Leash Dog Park",
   "city": "Eastsound",
   "ein": "760779213",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "off-leash dog park, by name"
  },
  {
   "name": "Orcas Animal Protection Society",
   "city": "Eastsound",
   "ein": "911717046",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Eatonville Kitten Mission",
