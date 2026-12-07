@@ -77,6 +77,13 @@ normal, never delete that file, and skip the "open one new rescue page" read-thr
    - never edit `registries.json` or `irs_order.json` for an IRS state (their entries are already written);
    - never run `build.py`, `rescue_site.py` or commit anything under `dist*`; commit data files only;
    - push with `git pull -q --rebase origin main && git push -q origin HEAD:main`, and on a rejected push just pull and push again.
+**Two lanes on the biggest states (added Dec 7 2026, 11:05am).** `irs_order.json` `also_lanes` names a second lane for a state:
+   California is worked by lane 3 (starts at :30) AND lane 1 (starts at :00); Florida by lane 4 (:45) AND lane 2 (:15). A lane
+   listed in `also_lanes` for a state works that state exactly as if it were marked with its number in `search_lanes` (steps
+   3a-0, 3a and 3b), and has no other states. Because the two lanes start half an hour apart and never run together, they do
+   not collide, PROVIDED each run on a shared state ends within 25 minutes of starting: check the clock (`date`) before each new
+   batch, and once 20 minutes have passed, save, push, log and stop. Always `git pull` right before you start writing, and take
+   the next `todo` rows in file order (the other lane has already finished the earlier ones).
 3a-0. **Pre-read pages keep arriving, and EVERY lane uses them (changed Dec 7 2026).** Two jobs now add new parts to the
    `rescue-pages` branch while the sweep runs: a re-read of websites that failed to load, and a "website guess" job that tries
    the web address a group's name suggests (ANIMAL LOVERS OF EDISTO -> animalloversofedisto.com) and keeps it only when the page
