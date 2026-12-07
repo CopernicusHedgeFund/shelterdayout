@@ -3430,19 +3430,33 @@
   "name": "JOAN BREWENS PURRFECT CAT CATCHERS",
   "city": "Morganville",
   "ein": "271876506",
-  "status": "todo"
+  "status": "todo",
+  "q": 3,
+  "note": "candidate site sites.google.com/site/thepurrfectcatchorg (unverified, page reader returned ok:false); left todo to re-read"
  },
  {
   "name": "SHEPHERDS HOPE RESCUE INC",
   "city": "Morganville",
   "ein": "263132352",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "CHESHIRE CAT RESCUE & SANCTUARY",
   "city": "Mullica Hill",
   "ein": "883173469",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "GYPSY ROSE ANIMAL FOUNDATION",
