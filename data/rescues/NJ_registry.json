@@ -2892,13 +2892,15 @@
   "name": "LONELY GREY RESCUE",
   "city": "Woodbridge",
   "ein": "465098421",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "nj.gov"
-  ]
+  ],
+  "note": "parrot/bird rescue",
+  "from_guess": true
  },
  {
   "name": "LONELY PAWS ADOPTION NETWORK INC",
@@ -2952,7 +2954,8 @@
    "petfinder.com",
    "charitynavigator.org",
    "greatnonprofits.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "TAILS UP PAWS DOWN RESCUE INC",
@@ -2964,7 +2967,8 @@
    "petfinder.com",
    "chewy.com",
    "propublica.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GONE ROGUE GIRLS RESCUE INC",
@@ -2987,7 +2991,8 @@
    "petfinder.com",
    "bestfriends.org",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "STRAY ACRES ANIMAL SANCTUARY A NJ N ONPROFIT CORPORATION",
@@ -3022,7 +3027,8 @@
    "rescueme.org",
    "adoptapet.com",
    "welovedoodles.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FRIENDS OF LAKOTA WOLF PRESERVE INC",
@@ -3499,7 +3505,8 @@
    "petfinder.com",
    "adoptapet.com",
    "causeiq.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GYPSY ROSE ANIMAL FOUNDATION",
@@ -3732,7 +3739,8 @@
   "saw": [
    "chewy.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GERALDINE FOUNDATION FOR STRAYS P A T INC",
@@ -3888,13 +3896,15 @@
   "name": "SECOND CHANCE FOR ANIMALS INC",
   "city": "Somerset",
   "ein": "223620633",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "nj211.org",
    "nokillnetwork.org",
    "idealist.org"
-  ]
+  ],
+  "note": "volunteer group for the Franklin Township municipal shelter",
+  "from_guess": true
  },
  {
   "name": "TNR DOT ORG INCORPORATED",
@@ -3966,7 +3976,8 @@
    "adoptapet.com",
    "petfinder.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ALLIANCE PET CARE INC",
