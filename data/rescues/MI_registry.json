@@ -6928,13 +6928,26 @@
   "name": "PEPPERS HOPE DOG RESCUE",
   "city": "Sturgis",
   "ein": "994845007",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "givebutter.com"
+  ]
  },
  {
   "name": "BUNNIES-R-US RESCUE INC",
   "city": "Wyoming",
   "ein": "994946511",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "wktvjournal.org",
+   "petfinder.com"
+  ],
+  "note": "rabbit rescue per news and fundraiser results"
  },
  {
   "name": "CRITTERS CREEK FARM INC",
@@ -6946,7 +6959,13 @@
   "name": "SOULDOG PET RESCUE",
   "city": "Mount Morris",
   "ein": "995002032",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "MICHIGAN PAWS FOR LIFE",
@@ -6964,6 +6983,12 @@
   "name": "CROSSROADS ANIMAL AID",
   "city": "Lexington",
   "ein": "995111590",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bbb.org",
+   "bestfriends.org"
+  ]
  }
 ]
