@@ -33,7 +33,8 @@
   "name": "CROSSING PATHS ANIMAL RESCUE",
   "city": "Locust Fork",
   "ein": "061803505",
-  "status": "todo"
+  "status": "done",
+  "q": 0
  },
  {
   "name": "ANIMAL AND NATURE GUARDIANS EDUCATIONAL LEGACY",
@@ -87,7 +88,8 @@
   "name": "TWO BY TWO RESCUE",
   "city": "Birmingham",
   "ein": "204219823",
-  "status": "todo"
+  "status": "done",
+  "q": 0
  },
  {
   "name": "SAFE HAVEN ANIMAL SHELTER",
@@ -99,7 +101,9 @@
   "name": "NORTH BALDWIN ANIMAL SHELTER INC",
   "city": "Bay Minette",
   "ein": "205972135",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "WILLOW FARMS ALL BREED CANINEEQUINE RESCUE INC",
@@ -255,7 +259,9 @@
   "name": "MISSING LINK RESCUE",
   "city": "Gardendale",
   "ein": "271833854",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "WIREGRASS SPAY NEUTER ALLIANCE",
@@ -351,7 +357,9 @@
   "name": "ANGEL S CABIN OF CATS",
   "city": "Roanoke",
   "ein": "331692622",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "ANGEL PAWS RESCUES",
@@ -387,7 +395,9 @@
   "name": "PAWS OF PEACE",
   "city": "Guntersville",
   "ein": "332932687",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "end-of-life dog sanctuary and future-care planning; does not adopt out to the public",
+  "from_guess": true
  },
  {
   "name": "MOMENTUM RESCUE FOUNDATION",
@@ -441,7 +451,9 @@
   "name": "SCHNAUZER LOVE RESCUE INC",
   "city": "Hueytown",
   "ein": "364488871",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "FORGOTTEN FELINES INC",
@@ -507,19 +519,25 @@
   "name": "COWBOY UP ANIMAL RESCUE",
   "city": "Pelham",
   "ein": "392695745",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "WE HEART DOGS INC",
   "city": "Huntsville",
   "ein": "393409014",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "canine welfare education and advocacy nonprofit; site shows no adoptable dogs",
+  "from_guess": true
  },
  {
   "name": "GILLEYS PAWS 4 PALS RESCUE",
   "city": "Adamsville",
   "ein": "393695501",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "dog boarding/daycare business; no adoption program found",
+  "from_guess": true
  },
  {
   "name": "JOHNSON MISFIT RESCUE",
@@ -543,7 +561,9 @@
   "name": "HUNTSVILLE HOUSE RABBITS",
   "city": "Huntsville",
   "ein": "394544113",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "rabbit rescue only; no dogs or cats",
+  "from_guess": true
  },
  {
   "name": "THE ANIMAL SANCTUARY AT LOLAS ACRES",
@@ -597,7 +617,9 @@
   "name": "ULTIMUTT RSQ",
   "city": "Decatur",
   "ein": "414196473",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "FERRET FIRM",
@@ -687,7 +709,9 @@
   "name": "NANAS ANGELS KITTEN RESCUE",
   "city": "Oxford",
   "ein": "423892358",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "MAMAS SECOND CHANCE RESCUE FOUNDATI ON",
@@ -777,7 +801,9 @@
   "name": "ADOPT A GOLDEN BIRMINGHAM INC",
   "city": "Birmingham",
   "ein": "452249439",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "ALABAMA SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
@@ -807,7 +833,9 @@
   "name": "SAVE A STRAY",
   "city": "Mobile",
   "ein": "454059586",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "BOOMERANG ANIMAL RESCUE LEAGUE INC",
@@ -837,7 +865,9 @@
   "name": "FRIENDS OF HALE COUNTY ANIMALS",
   "city": "Greensboro",
   "ein": "460892538",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "friends-of group funding the Hale County Animal Shelter; does not adopt out",
+  "from_guess": true
  },
  {
   "name": "4LEGS4JUSTICE ANIMAL ADVOCATE AND RESCUE",
@@ -969,7 +999,8 @@
   "name": "AMERICAN LURCHER PROJECT INC",
   "city": "Gulf Shores",
   "ein": "471938704",
-  "status": "todo"
+  "status": "todo",
+  "guess_rejected": true
  },
  {
   "name": "PETE & BO FOREVER INC",
@@ -987,7 +1018,9 @@
   "name": "PANDY PLEEZ ANIMAL RESCUE INCORPORATED",
   "city": "Pelham",
   "ein": "472284910",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "PETS ARE WORTH SAVING IN ALABAMA",
@@ -1035,7 +1068,9 @@
   "name": "ANIMAL TAILS RESCUE",
   "city": "Luverne",
   "ein": "473763488",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "ANOTHER CHANCE DOG RESCUE",
@@ -1083,7 +1118,9 @@
   "name": "SPROUT AND PENNY CANINE FOUNDATION",
   "city": "Homewood",
   "ein": "475109322",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "medical scent-detection dog foundation; not an adoption rescue",
+  "from_guess": true
  },
  {
   "name": "ALABAMA ANIMAL ADOPTION SOCIETY",
@@ -1155,7 +1192,9 @@
   "name": "CALHOUN COUNTY HUMANE SOCIETY INC",
   "city": "Anniston",
   "ein": "630636192",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY PET RESCUE AND ADOPTION CENTER",
@@ -1167,7 +1206,9 @@
   "name": "WIREGRASS HUMANE SOCIETY",
   "city": "Dothan",
   "ein": "630681235",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "CARE HUMANE SOCIETY",
@@ -1227,7 +1268,9 @@
   "name": "PRATTVILLE AUTAUGA HUMANE SOCIETY INC",
   "city": "Prattville",
   "ein": "630884134",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF ELMORE COUNTY INC",
@@ -1263,7 +1306,9 @@
   "name": "METRO ANIMAL SHELTER",
   "city": "Tuscaloosa",
   "ein": "631120822",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "SPAY-NEUTER ACTION PROJECT",
@@ -1485,7 +1530,9 @@
   "name": "SUPPORT PAWS INC",
   "city": "Sterrett",
   "ein": "813269317",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "support organization funding shelters and rescues; no adoptable animals found",
+  "from_guess": true
  },
  {
   "name": "VIETNAM ANIMAL AID AND RESCUE- US",
@@ -1503,7 +1550,9 @@
   "name": "SWEET HOME DOBERMAN RESCUE",
   "city": "Enterprise",
   "ein": "814144208",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "PRECIOUS PAWS RESCUE INC",
@@ -1593,13 +1642,17 @@
   "name": "DIXIE GIRL DOG RESCUE",
   "city": "Birmingham",
   "ein": "824876411",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "PAWS OF DIXIE ANIMAL RESCUE",
   "city": "Tuscaloosa",
   "ein": "824955359",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "BRINDLEE MOUNTAIN ANIMAL RESCUE",
@@ -1635,7 +1688,9 @@
   "name": "SERENITY WOODS FARM",
   "city": "Gadsden",
   "ein": "831349495",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm animal sanctuary (goats, pigs); not a dog or cat adoption rescue",
+  "from_guess": true
  },
  {
   "name": "PORT CITY HOPE ANIMAL RESCUE INC",
@@ -1707,7 +1762,9 @@
   "name": "WIREGRASS ANIMAL GROUP",
   "city": "Enterprise",
   "ein": "834323766",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "FRIENDS OF LEE COUNTY ANIMAL CONTROL INC",
@@ -1779,7 +1836,9 @@
   "name": "SECOND LIFE ANIMAL RESCUE",
   "city": "Oakman",
   "ein": "844029503",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "ALLIE S HOPE FOR PAWS",
@@ -2115,7 +2174,9 @@
   "name": "MEOWS AND MUTTS RESCUE",
   "city": "Mobile",
   "ein": "920959624",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "CLEBURNE COUNTY ANIMAL SHELTER",
@@ -2163,7 +2224,9 @@
   "name": "ANNAS ANGEL RESCUE",
   "city": "Jacksonville",
   "ein": "922139423",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "PAWZ IT",
@@ -2277,7 +2340,9 @@
   "name": "FEATHERS & FANGS",
   "city": "Atmore",
   "ein": "934185341",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "exotic reptile rescue; no dog or cat adoptions",
+  "from_guess": true
  },
  {
   "name": "GINGER CAT RESCUE",
@@ -2301,7 +2366,9 @@
   "name": "RIVER REGION ANIMAL RESCUE",
   "city": "Grady",
   "ein": "934532525",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "PURRPOSE AND WAGS",
@@ -2421,7 +2488,9 @@
   "name": "DAGGERS REFUGE RESCUE",
   "city": "Ragland",
   "ein": "993787315",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "VINTAGE PAWS SENIOR DOG RESCUE",
@@ -2451,7 +2520,9 @@
   "name": "MUTTLEY CREW",
   "city": "Eufaula",
   "ein": "994872357",
-  "status": "todo"
+  "status": "done",
+  "q": 0,
+  "from_guess": true
  },
  {
   "name": "VENUS S ANIMAL RESCUE INC",
