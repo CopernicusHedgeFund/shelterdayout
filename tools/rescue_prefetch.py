@@ -135,8 +135,11 @@ def main():
         st = st.upper()
         if os.environ.get("GUESS") == "true":
             d = Path("out") / st; d.mkdir(parents=True, exist_ok=True)
-            guess_state(st, d); continue
-        groups = json.load(urllib.request.urlopen(RAW.format(st), timeout=120))
+            try: guess_state(st, d)
+            except Exception as e: print(st, "guess skipped:", repr(e)[:200]); d.rmdir() if not any(d.iterdir()) else None
+            continue
+        try: groups = json.load(urllib.request.urlopen(RAW.format(st), timeout=120))
+        except Exception as e: print(st, "skipped, no IRS list:", repr(e)[:120]); continue
         todo = [g for g in groups if g.get("web") and not NOT.search(g["name"].upper())]
         d = Path("out") / st; d.mkdir(parents=True, exist_ok=True)
         if os.environ.get("RETRY") == "true":
