@@ -55,5 +55,21 @@
   "skipped": 8,
   "todo_left": 202,
   "note": "Every group had its own WebSearch calls (q=3 on each name-only row, saw lists saved); 3 groups (elk, miniature equines, pigs) marked not_rescue from the name alone, 5 more not_rescue after search (rabbits, vet-aid charity, grant foundation, reptiles, vet clinic). Tacoma-Pierce County Humane Society marked existing (already in data/sweep/WA.json). MEOW Cat Rescue (meowcatrescue.org) has its own site: saved with url and reread=true because the page-reader dispatch was refused in this run (not retried, no WebFetch). Squarespace template addresses that showed up for Sacred Pawz and Partners For Pets could not be tied to those groups, so both stay name-only. Stopped at about 180 searches; Tacoma/Gig Harbor/Kirkland through Woodinville done, next up is Traizen Haven (Woodinville), then Yelm. LA and NH not started."
+ },
+ {
+  "date": "2026-12-07",
+  "lane": 15,
+  "run": "second run of the day",
+  "state": "WA",
+  "step": "search method 3b",
+  "groups_checked": 56,
+  "searches_run": 139,
+  "records_saved": 42,
+  "with_page": 0,
+  "name_only": 41,
+  "existing": 4,
+  "skipped": 11,
+  "todo_left": 145,
+  "note": "Page reader dispatch refused by the permission classifier (not retried, no WebFetch). Rescue Every Dog saved with url + reread:true. Caught 3 groups already in data/sweep/WA.json (Cat's Meow, Orcas Animal Protection Society, Benton-Franklin Humane Society) and marked them existing. 11 not_rescue (7 by name only: ponies, equines, TNR, rooster, snake, henhouse, goats; 4 after searching). Stopped at about 140 searches. LA (188 todo) and NH (74 todo) not started."
  }
 ]
