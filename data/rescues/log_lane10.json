@@ -233,5 +233,20 @@
   "not_rescue": 1,
   "todo_left": 126,
   "note": "Every group got 3 WebSearch calls (name+state, rescue adopt, official website) except Dog Scouts of America (1 search, not_rescue) and Philo Primate Sanctuary (primates, not_rescue by name) and Greythounds of Eastern Michigan (1 search showed own site gemgreyhounds.org; page reader returned nothing twice, saved url + reread:true). SPCA of Southwest Michigan: only the domain spcaswmich.org surfaced in results (brandfetch, galaxydigital subdomain), saved url + reread:true unread. Page reader dispatch worked this run. Stopped near the 200-search limit; rest stay todo. NE untouched."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "MI",
+  "step": "search method (lane 10), Dec 7 run 4",
+  "groups_checked": 66,
+  "searches": 186,
+  "records_saved": 59,
+  "with_page": 0,
+  "name_only": 59,
+  "existing": 0,
+  "skipped": 0,
+  "not_rescue": 5,
+  "todo_left": 62,
+  "note": "Every searched group got 3 WebSearch calls (name+state, rescue adopt, official website). Brook Trout Coalition and Crazy 4 Birds marked not_rescue by name (no search). Barn Sanctuary (farm animals), Frankenmuth Dog Bowl (annual dog festival) and Clare County Junior Small Animal Association (4-H club) marked not_rescue from result lists. No group showed its own website in results except a possible Fauna Animal Sanctuary page (faunasanctuaryorg.presencehost.net) that could not be confirmed as the Battle Creek group; saved name-only. Page reader dispatch was refused by the permission classifier, not retried. NE untouched."
  }
 ]
