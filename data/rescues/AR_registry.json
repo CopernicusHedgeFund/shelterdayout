@@ -971,25 +971,45 @@
   "name": "ABBEY ROAD CANINE RESCUE INC",
   "city": "Little Rock",
   "ein": "881293400",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "ALL ABOUT LABS NONPROFIT CORPORATION",
   "city": "Little Rock",
   "ein": "203110361",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "savearescue.org",
+   "sniffspot.com",
+   "givefreely.com"
+  ]
  },
  {
   "name": "ANIMAL RESCUE FUND OF ARKANSAS",
   "city": "Little Rock",
   "ein": "201485819",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "savearescue.org",
+   "hugssociety.org",
+   "petshelters.org"
+  ]
  },
  {
   "name": "ARKANSANS FOR ANIMALS INC",
   "city": "Little Rock",
   "ein": "710663598",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "yelp.com",
+   "petsapp.com",
+   "bbb.org"
+  ],
+  "note": "low-cost veterinary clinic per listings"
  },
  {
   "name": "ARKANSAS ANIMAL ALLIANCE INC",
@@ -1007,67 +1027,99 @@
   "name": "ARKANSAS PET RABBIT NETWORK",
   "city": "Little Rock",
   "ein": "262113285",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "katv.com"
+  ],
+  "note": "rabbit rescue, not dogs or cats"
  },
  {
   "name": "ARKANSAS STATE ANIMAL CONTROL ASSOCIATION",
   "city": "Little Rock",
   "ein": "320566364",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "animal control officers association"
  },
  {
   "name": "BUFORD PROJECT",
   "city": "Little Rock",
   "ein": "994560852",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "CATS LIVES ARE WORTH SAVING",
   "city": "Little Rock",
   "ein": "832104556",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "CENTRAL ARKANSAS RESCUE EFFORT FOR ANIMALS INC",
   "city": "Little Rock",
   "ein": "710814741",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "COALITION OF ANIMAL RESCUE TRANSPORTERS",
   "city": "Little Rock",
   "ein": "874064878",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "CRAFT WITH A CAUSE",
   "city": "Little Rock",
   "ein": "922651546",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "southerntailbrewing.com",
+   "christinamariablog.com"
+  ]
  },
  {
   "name": "DOMINANCE SANCTUARIES INCORPORATED",
   "city": "Little Rock",
   "ein": "931854206",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "propublica.org",
+   "rescuetherescues.com",
+   "taxexemptworld.com"
+  ]
  },
  {
   "name": "FELINE RESCUE AND REHOME INC",
   "city": "Little Rock",
   "ein": "680541727",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "HELPING HANDS FOR LITTLE PAWS",
   "city": "Little Rock",
   "ein": "311488622",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "HOPEFUL TAILS INC",
   "city": "Little Rock",
   "ein": "992988432",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wags.com",
+   "sniffspot.com",
+   "petcurious.com"
+  ],
+  "note": "several unrelated Hopeful Tails sites in results; none tied to Little Rock"
  },
  {
   "name": "HUMANE SOCIETY OF PULASKI COUNTY",
@@ -1079,7 +1131,8 @@
   "name": "LAST CHANCE OF ARKANSAS ANIMALS",
   "city": "Little Rock",
   "ein": "270122021",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "LITTLE ROCK POLICE K-9 ASSOCIATION",
@@ -1091,7 +1144,11 @@
   "name": "MISS ANNA S WAY STATION",
   "city": "Little Rock",
   "ein": "413565519",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "github.com"
+  ]
  },
  {
   "name": "OUT OF THE WOODS DOG RESCUE AND REFERRAL INC",
@@ -1103,7 +1160,12 @@
   "name": "OWL GATE FARM FELINE RESCUE",
   "city": "Little Rock",
   "ein": "261567445",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "clustrmaps.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "PINK PAWS ANIMAL RESCUE INCORPORATED",
@@ -1115,7 +1177,13 @@
   "name": "POTTERS HOUSE OF DELIVERANCE MINISTRIES CORPORATION",
   "city": "Little Rock",
   "ein": "844040086",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "kark.com"
+  ],
+  "note": "church ministry"
  },
  {
   "name": "REDFIELD FRIENDS OF THE ANIMALS RESCUE",
@@ -1127,7 +1195,13 @@
   "name": "RESCUE ROAD",
   "city": "Little Rock",
   "ein": "460945046",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "instagram.com",
+   "givelively.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "RESCUE TALES SANCTUARY AND REHOME",
@@ -1139,13 +1213,22 @@
   "name": "STAND WITH STRAYS",
   "city": "Little Rock",
   "ein": "934003003",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "taxexemptworld.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "VILLAGE DOG PROJECT",
   "city": "Little Rock",
   "ein": "393064650",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "rescuetherescues.com"
+  ]
  },
  {
   "name": "FRIENDS OF THE LONOKE ANIMAL SHELTER",
