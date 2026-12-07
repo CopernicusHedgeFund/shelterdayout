@@ -5912,7 +5912,8 @@
   "name": "PETS OF OHIO RESCUE TEAM",
   "city": "Springboro",
   "ein": "993306185",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ANIMAL WELFARE LEAGUE OF CLARK COUNTY",
@@ -5932,7 +5933,8 @@
   "name": "BUCKEYE HUSKY RESCUE AND REHOME INC",
   "city": "Springfield",
   "ein": "394289359",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CLARK COUNTY SPCA INC",
@@ -5944,7 +5946,8 @@
   "name": "CONRAD CANINE RESCUE AND SANCTUARY",
   "city": "Springfield",
   "ein": "414546247",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PET PANTRY SPRINGFIELD",
@@ -5976,13 +5979,15 @@
   "name": "HARRISON COUNTY DOG POUND VOLUNTEERS INC",
   "city": "St Clairsvle",
   "ein": "813012656",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "volunteer group supporting the Harrison County Dog Pound, a public pound"
  },
  {
   "name": "REDEMPTION TAILS RESCUE",
   "city": "St Marys",
   "ein": "392795294",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "JEFFERSON COUNTY HUMANE SOCIETY",
@@ -6019,8 +6024,9 @@
   "name": "COMMUNITY ANIMAL RESCUE & EDUCATIONAL SHELTER",
   "city": "Strongsville",
   "ein": "300445279",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "out_of_state",
+  "recheck": "2026-12-07",
+  "note": "site is a Florida group (Spring Hill FL), not the Strongsville OH charity"
  },
  {
   "name": "FORGET ME NOT ANIMAL RESCUE INC",
@@ -6044,13 +6050,15 @@
   "name": "PUPPY RESCUE OF SUGARCREEK",
   "city": "Sugarcreek",
   "ein": "334181332",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "site sells breeder puppies through a shopping cart, not a rescue adopting to the public"
  },
  {
   "name": "FERAL FELINE REFUGE",
   "city": "Sullivan",
   "ein": "995114863",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "R & R ANIMAL SANCTUARY",
@@ -6080,7 +6088,8 @@
   "name": "OHIO HOUND RESCUE INC",
   "city": "Terrace Park",
   "ein": "455271175",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MY PACK OF WOLVES",
@@ -6217,13 +6226,15 @@
   "name": "OPERATION SAVES LLC",
   "city": "Toledo",
   "ein": "883188948",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PLANNED PETHOOD INC",
   "city": "Toledo",
   "ein": "341312028",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "RUBYCATS INC",
@@ -6291,7 +6302,8 @@
    "chewy.com",
    "zeffy.com",
    "troyohiochamber.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF SUMMIT COUNTY FOUNDATION",
@@ -6340,7 +6352,8 @@
   "name": "OHIO ALLEY CAT RESCUE",
   "city": "Upper Sandsky",
   "ein": "413190956",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "WYANDOT COUNTY EQUINE RESCUE INC",
@@ -6365,7 +6378,8 @@
    "petfinder.com",
    "adoptapet.com",
    "petcurious.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CHAMPAIGN COUNTY ANIMAL WELFARE LEAGUE",
@@ -6466,7 +6480,8 @@
   "name": "SAVE OHIO STRAYS",
   "city": "Wadsworth",
   "ein": "202549010",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SUGAR GLIDER FOUNDATION INC",
@@ -6660,7 +6675,8 @@
   "name": "BRAVE BREED RESCUE INC",
   "city": "West Milton",
   "ein": "830632110",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "3 MIRACLES RESCUE",
@@ -6724,7 +6740,8 @@
   "name": "CABIN CRITTERS RESCUE",
   "city": "Wheelersburg",
   "ein": "833514498",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ANDYS ARMY CANINE CANCER PROJECT INC",
@@ -6736,7 +6753,8 @@
   "name": "FAVORITE OASIS",
   "city": "Whitehouse",
   "ein": "854364249",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm animal sanctuary and therapy programs, not a dog or cat rescue"
  },
  {
   "name": "NORTH COAST GREYHOUND CONNECTION INC",
@@ -6823,7 +6841,8 @@
   "name": "ONE HEALTH ORGANIZATION",
   "city": "Woodmere",
   "ein": "300516947",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "veterinary care voucher charity, not an adoption rescue"
  },
  {
   "name": "CROSSED PAWS ANIMAL SHELTER",
@@ -6931,7 +6950,8 @@
   "saw": [
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF GREENE COUNTY",
@@ -7013,7 +7033,8 @@
   "name": "SAINT FRANCIS PET CARE INC",
   "city": "Youngstown",
   "ein": "843672481",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "wholistic pet care products and articles, no adoptions"
  },
  {
   "name": "PAINTED ACRES ANIMAL RESCUE",
@@ -7025,7 +7046,8 @@
   "name": "ANIMAL SHELTER SOCIETY INC",
   "city": "Zanesville",
   "ein": "316040909",
-  "status": "done"
+  "status": "existing",
+  "note": "already a shelter listing: The Animal Shelter Society, Inc., Zanesville"
  },
  {
   "name": "HOWL AT THE MOON SIBERIAN HUSKY RESCUE INC",
