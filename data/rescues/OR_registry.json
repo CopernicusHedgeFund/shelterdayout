@@ -15,7 +15,7 @@
   "name": "PUPLANDIA DOG RESCUE",
   "city": "Aloha",
   "ein": "812287684",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "SADIES SAFE HOUSE CHIHUAHUA RESCUE",
@@ -57,7 +57,7 @@
   "name": "MEOW VILLAGE",
   "city": "Aurora",
   "ein": "800548430",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ANIMAL SHELTER AIDE",
@@ -111,7 +111,7 @@
   "name": "INDIGO RESCUE",
   "city": "Beaverton",
   "ein": "931253858",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "KADIMA ANIMAL SANCTUARY INC",
@@ -159,7 +159,7 @@
   "name": "STOP ANIMAL SEXUAL ASSAULT",
   "city": "Beaverton",
   "ein": "824092471",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "TANDEM CAT INSTITUTE",
@@ -237,7 +237,7 @@
   "name": "GREAT PYRS & PAWS RESCUE",
   "city": "Bend",
   "ein": "850849757",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HAPPY TRAILS HORSE RESCUE",
@@ -249,7 +249,7 @@
   "name": "HERD U NEEDED A HOME RESCUE",
   "city": "Bend",
   "ein": "473527156",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "HUMANE SOCIETY OF CENTRAL OREGON SPCA",
@@ -261,7 +261,8 @@
   "name": "MUSTANGS TO THE RESCUE",
   "city": "Bend",
   "ein": "461948460",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horse rescue"
  },
  {
   "name": "NUGGETS RESCUE RANCH",
@@ -321,7 +322,7 @@
   "name": "STREET DOG HERO",
   "city": "Bend",
   "ein": "820916174",
-  "status": "todo"
+  "status": "done"
  },
  {
   "name": "ON GOLDEN RESCUE",
@@ -387,7 +388,8 @@
   "name": "CATSCADE LOCKS FELINE RESCUE",
   "city": "Cascade Locks",
   "ein": "394923534",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "TNR only"
  },
  {
   "name": "HEARTBEATS EQUINE SANCTUARY",
@@ -489,7 +491,8 @@
   "name": "COMPASSION UNCHAINED",
   "city": "Corvallis",
   "ein": "933746545",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "dog fencing aid, no adoptions"
  },
  {
   "name": "ETHICAL AXOLOTLS",
@@ -508,7 +511,8 @@
   "name": "KOKUA CATS",
   "city": "Corvallis",
   "ein": "334357024",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SENIOR DOG RESCUE OF OREGON",
@@ -526,13 +530,15 @@
   "name": "CONNECTING WITH K9S RESCUE",
   "city": "Creswell",
   "ein": "651298848",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LUCKY PAWZ RESCUE",
   "city": "Creswell",
   "ein": "394872804",
-  "status": "todo"
+  "status": "todo",
+  "guess_rejected": true
  },
  {
   "name": "WELCOME HOME ANIMAL SANCTUARY INC",
@@ -604,7 +610,8 @@
   "name": "WALLOWA COUNTY HUMANE SOCIETY",
   "city": "Enterprise",
   "ein": "930773842",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "BORING SAFE HAVEN SOCIETY",
@@ -640,7 +647,8 @@
   "name": "4 ALL MUTTKIND",
   "city": "Eugene",
   "ein": "921209044",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "A NEW LEASH ON LIFE",
@@ -1027,7 +1035,8 @@
   "name": "RIVER SONG FOUNDATION",
   "city": "Hammond",
   "ein": "900443414",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "pet food and support services, passes cats to other rescues"
  },
  {
   "name": "JADE RABBIT SMALL ANIMAL RESCUE",
@@ -1052,7 +1061,8 @@
   "name": "CATS CRADLE RESCUE",
   "city": "Hillsboro",
   "ein": "455572893",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "COMMUNITY HORSE SANCTUARY INC",
@@ -1088,7 +1098,8 @@
   "name": "MARIOS PAW",
   "city": "Hillsboro",
   "ein": "884286581",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "NW CRITTER ADVOCATES",
@@ -1106,7 +1117,8 @@
   "name": "PAWSITIVE IMPACT",
   "city": "Hillsboro",
   "ein": "413974494",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "vehicle donation platform"
  },
  {
   "name": "ADOPT A DOG INC",
@@ -1130,7 +1142,8 @@
   "name": "MELLY CAT RESCUE",
   "city": "Jacksonville",
   "ein": "550827414",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SANCTUARY ONE",
@@ -1352,7 +1365,8 @@
   "name": "WHISKERS TAILS AND SCALES INC",
   "city": "Lowell",
   "ein": "332128724",
-  "status": "todo"
+  "status": "todo",
+  "guess_rejected": true
  },
  {
   "name": "WILD CAT RANCH",
@@ -1382,13 +1396,15 @@
   "name": "MASTIFF RESCUE OREGON",
   "city": "Mcminnville",
   "ein": "331182676",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "NORTHWEST BOXER RESCUE",
   "city": "Mcminnville",
   "ein": "453852074",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PACIFIC NORTHWEST BULLDOG RESCUE",
@@ -1491,7 +1507,8 @@
   "name": "FUREVER FELINE CAT RESCUE",
   "city": "Milwaukie",
   "ein": "884305814",
-  "status": "todo"
+  "status": "todo",
+  "guess_rejected": true
  },
  {
   "name": "STREET SAVVY DOG RESCUE",
@@ -1569,7 +1586,8 @@
   "name": "PUMPKIN S PARADISE",
   "city": "Myrtle Point",
   "ein": "853785952",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm animal sanctuary"
  },
  {
   "name": "ANIMAL HAVEN BY THE SEA",
@@ -1605,7 +1623,8 @@
   "name": "CENTRAL COAST HUMANE SOCIETY INC",
   "city": "Newport",
   "ein": "237393221",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "vet assistance and community cat program, no adoptions"
  },
  {
   "name": "FOR THE LOVE OF A CAT",
@@ -1689,7 +1708,8 @@
   "name": "AGAVE DOGS RESCUE",
   "city": "Oregon City",
   "ein": "824358065",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "BARKY BUNCH RESCUE",
@@ -1761,7 +1781,8 @@
   "name": "CAT UTOPIA",
   "city": "Pendleton",
   "ein": "134283533",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "KATZ & K-9 HOMESEEKERS INC",
@@ -1938,7 +1959,8 @@
   "name": "DEFEND THEM ALL FOUNDATION",
   "city": "Portland",
   "ein": "825196560",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "legal advocacy"
  },
  {
   "name": "DELICIOUS MICKEY GRRRL RESCUE",
@@ -2370,7 +2392,8 @@
   "name": "IRON SIDES ANIMAL RESCUE",
   "city": "Rainier",
   "ein": "874082418",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horses and farm animals"
  },
  {
   "name": "RECOVERING OUR AKITAS RESCUE",
@@ -2467,7 +2490,8 @@
   "name": "FERAL CAT AWARENESS TEAM",
   "city": "Roseburg",
   "ein": "474838689",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "NEW BEGINNINGS SPCA",
@@ -2491,7 +2515,8 @@
   "name": "COLUMBIA HUMANE SOCIETY",
   "city": "Saint Helens",
   "ein": "930919021",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ANGELS AND HEROES",
@@ -2726,19 +2751,22 @@
   "name": "SHEPHERDS WITHOUT BORDERS",
   "city": "Silverton",
   "ein": "320507012",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SILVERTON CAT RESCUE",
   "city": "Silverton",
   "ein": "853498927",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "WOODS CREEK RESCUE",
   "city": "Silverton",
   "ein": "820767931",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "FRIENDS RESCUED ANIMALS NETWORK",
@@ -2822,7 +2850,8 @@
   "name": "ROGUE VALLEY STREET DOGS",
   "city": "Talent",
   "ein": "873140872",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "spay/neuter and outreach, no adoptions"
  },
  {
   "name": "SPAY-NEUTER YOUR PET",
@@ -2834,7 +2863,8 @@
   "name": "SAFEHAVEN HUMANE SOCIETY",
   "city": "Tangent",
   "ein": "930676661",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "BETTY BLUE RESCUE INC",
@@ -2930,13 +2960,15 @@
   "name": "FELINES FAIRYGODMOTHER RESCUE INC",
   "city": "Veneta",
   "ein": "991345774",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MANY MILES 2 HOME RESCUE",
   "city": "Veneta",
   "ein": "813862122",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MORNINGSIDE FARM SANCTUARY",
@@ -2948,7 +2980,8 @@
   "name": "DISPLACED PETS RESCUE INC",
   "city": "Vernonia",
   "ein": "271297754",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "VERNONIA CAT RESCUE",
@@ -2984,7 +3017,8 @@
   "name": "SPOTTED DOG RESCUE",
   "city": "Warrenton",
   "ein": "934945855",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "COMMUNITY CAT CARE",
@@ -3032,13 +3066,15 @@
   "name": "UMPQUA VALLEY HUMANE SOCIETY",
   "city": "Winchester",
   "ein": "930563683",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "LOVE A PIT RESCUE",
   "city": "Winston",
   "ein": "472001572",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "OREGON FARM SANCTUARY",
