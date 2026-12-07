@@ -647,7 +647,13 @@
   "name": "ZUZU RESCUE",
   "city": "Annapolis",
   "ein": "333607670",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "patch.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SECOND-HAND SERPENTS REPTILE RESCUE INC",
@@ -1114,7 +1120,13 @@
   "name": "DELMARVA POODLE RESCUE INC",
   "city": "Annapolis",
   "ein": "452686445",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "RURAL DOG RESCUE",
@@ -2131,7 +2143,13 @@
   "name": "PETS IN NEED IN SOUTHERN MARYLAND INC",
   "city": "Mechanicsvlle",
   "ein": "813587071",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "KITTY KAVORKA CAT SANCTUARY INC",
@@ -2174,7 +2192,13 @@
   "name": "LABOR OF LOVE ANIMAL SANCTUARY INC",
   "city": "Abingdon",
   "ein": "814719365",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "dogdog.org",
+   "gudsy.org"
+  ]
  },
  {
   "name": "PASSPORT ANIMAL RESCUE INCORPORATED",
@@ -2350,7 +2374,13 @@
   "name": "HUMPHREY HOUSE FOR HOMELESS ANIMALS CORP",
   "city": "Abingdon",
   "ein": "824135683",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "THIS AND THAT SENIOR ANIMAL SANCTUARY",
@@ -2678,7 +2708,8 @@
   "name": "ELDORADO FARM INC",
   "city": "Mechanicsvlle",
   "ein": "854231946",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm (name)"
  },
  {
   "name": "COCKER SPANIEL ADOPTION CENTER",
