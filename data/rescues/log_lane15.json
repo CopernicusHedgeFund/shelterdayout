@@ -87,5 +87,19 @@
   "skipped": 2,
   "todo_left": 126,
   "note": "Page reader worked this run (2 batches). Old Dog Haven (permanent-foster senior hospice, no adoptions) and Okanogan Regional Humane (spay/neuter clinic) marked not_rescue after reading their sites. Okanogan County Animal Foster Care Association and Seattle Area Feline Rescue saved with url + reread:true. Searches mostly returned directories. Stopped early on tool-output size; rest stays todo. LA and NH not started."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WA",
+  "step": "3b",
+  "groups_checked": 22,
+  "searches_run": 66,
+  "records_saved": 22,
+  "with_page": 0,
+  "name_only": 22,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 99,
+  "note": "Every group got 3 WebSearch calls (name+state, name rescue adopt, name official website); all results were directories/aggregators only, so all saved name-only with q and saw. Page-reader dispatch was blocked by the permission classifier this run, so no site reading was attempted and it was not worked around. Stopped on session size, not on search failure; rest of WA stays todo, LA and NH not started."
  }
 ]
