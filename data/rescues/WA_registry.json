@@ -3115,7 +3115,8 @@
   "name": "Sr3 Sealife Response Rehabilitation And Research",
   "city": "Des Moines",
   "ein": "451491069",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "marine animals, from name"
  },
  {
   "name": "Finding Finnegan",
@@ -3457,7 +3458,12 @@
   "name": "Eagle Skyenet",
   "city": "Point Roberts",
   "ein": "862841543",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wikipedia.org",
+   "pointrobertsnow.com"
+  ]
  },
  {
   "name": "Point Roberts Animal Wellbeing Society",
@@ -3469,7 +3475,12 @@
   "name": "Kitsap Dog Parks",
   "city": "Port Orchard",
   "ein": "770597764",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "kitsap.gov",
+   "sniffspot.com"
+  ]
  },
  {
   "name": "Tikihut Akita Rescue Associationinc Tara",
@@ -3487,19 +3498,36 @@
   "name": "Northwest Working Breed Rescue",
   "city": "Renton",
   "ein": "413333691",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "zeffy.com",
+   "wagives.org"
+  ]
  },
  {
   "name": "Help At Rocking B Farms",
   "city": "Ridgefield",
   "ein": "922540200",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "thereflector.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "Nowruz Animal Rescue Group",
   "city": "Ridgefield",
   "ein": "932619892",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "doobert.com",
+   "docs.google.com"
+  ]
  },
  {
   "name": "Charlies Fund",
