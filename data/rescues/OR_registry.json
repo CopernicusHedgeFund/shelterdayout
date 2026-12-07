@@ -1774,7 +1774,8 @@
   "name": "ANIMAL ALLIES LEGAL NETWORK",
   "city": "Portland",
   "ein": "333258849",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: legal advocacy"
  },
  {
   "name": "ANIMAL RESCUE AND CARE FUND INC",
@@ -1815,7 +1816,8 @@
   "name": "BIODIVERSITY CIRCLE",
   "city": "Portland",
   "ein": "414659656",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: biodiversity"
  },
  {
   "name": "CASCADE CANINE CRISIS RESPONSE",
@@ -1863,7 +1865,8 @@
   "name": "COPYLEFT CULTIVARS",
   "city": "Portland",
   "ein": "873765168",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: plants (Copyleft Cultivars)"
  },
  {
   "name": "COZZE PAWS RESCUE",
@@ -1899,19 +1902,22 @@
   "name": "DOGLAND BOLIVIA",
   "city": "Portland",
   "ein": "824404906",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: Bolivia based"
  },
  {
   "name": "FENCES FOR FIDO",
   "city": "Portland",
   "ein": "300554675",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: fences for chained dogs"
  },
  {
   "name": "FERAL CAT COALITION OF OREGON",
   "city": "Portland",
   "ein": "931168181",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: feral cat TNR/spay-neuter"
  },
  {
   "name": "FINAL HOME FERRET RESCUE",
@@ -1997,19 +2003,27 @@
   "name": "KJSK9S PLUS",
   "city": "Portland",
   "ein": "413538343",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "savingk9livesplus.org (other group)",
+   "chewy.com"
+  ]
  },
  {
   "name": "LATIN AMERICAN ANIMAL LEGAL DEFENSE FUND",
   "city": "Portland",
   "ein": "333259117",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: legal defense fund"
  },
  {
   "name": "LITTLE DOG LAUGHED ANIMAL-ASSISTED THERAPY",
   "city": "Portland",
   "ein": "352431818",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: animal-assisted therapy"
  },
  {
   "name": "MINIATURE SCHNAUZER RESCUE INC",
@@ -2021,7 +2035,13 @@
   "name": "NATIONAL PET ASSISTANCE NETWORK",
   "city": "Portland",
   "ein": "922302998",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petsofthehomeless.org",
+   "bestfriends.org",
+   "211info.org"
+  ]
  },
  {
   "name": "NEW GUINEA SINGING DOG CONSERVATION SOCIETY",
@@ -2076,7 +2096,8 @@
   "name": "PDX CAT TRAPPER",
   "city": "Portland",
   "ein": "881941431",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: cat trapping TNR"
  },
  {
   "name": "PERROS PROJECT",
@@ -2088,13 +2109,21 @@
   "name": "PGPR",
   "city": "Portland",
   "ein": "811883273",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Portland Guinea Pig Rescue (causeiq listing seen in search); guinea pigs only",
+  "q": 3
  },
  {
   "name": "PIERRES PAWS",
   "city": "Portland",
   "ein": "332072577",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bringfido.com"
+  ]
  },
  {
   "name": "PIXIE PROJECT INC",
@@ -2107,7 +2136,8 @@
   "name": "PONGO FUND",
   "city": "Portland",
   "ein": "270646992",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: great apes (Pongo Fund)"
  },
  {
   "name": "PORTLAND ANIMAL RESCUE CONNECTION",
@@ -2162,7 +2192,8 @@
   "name": "RABBIT ADVOCATES",
   "city": "Portland",
   "ein": "043672004",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: rabbits"
  },
  {
   "name": "RUFF RUFF RESCUE",
@@ -2198,7 +2229,13 @@
   "name": "THE@ANIMAL RESCUE NETWORK",
   "city": "Portland",
   "ein": "413413597",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "mapquest.com"
+  ]
  },
  {
   "name": "THREE PEARLS CHARITIES INC",
@@ -2210,13 +2247,15 @@
   "name": "UNLOCKING THE CAGE",
   "city": "Portland",
   "ein": "853081718",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: advocacy (Unlocking the Cage)"
  },
  {
   "name": "WHOLE DOG ACADEMY",
   "city": "Portland",
   "ein": "900905649",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: dog training academy"
  },
  {
   "name": "WILDLINGS FOREST",
@@ -2228,7 +2267,8 @@
   "name": "YOGA AND ANIMAL RIGHTS ALLIANCE",
   "city": "Portland",
   "ein": "822667890",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "name: animal rights advocacy"
  },
  {
   "name": "YOGIS FOREST",
