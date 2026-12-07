@@ -46,14 +46,25 @@ function sdo_traffic_summary(): array {
 function sdo_scraper_probe(string $host): array {
     $cache = sdo_private() . "/scraper_probe_$host.json";
     $c = json_decode((string)@file_get_contents($cache), true);
-    if (is_array($c) && ($c['t'] ?? 0) > time() - 3600 && !empty($c['v2'])) return $c['d'];
+    if (is_array($c) && ($c['t'] ?? 0) > time() - 3600 && !empty($c['v3'])) return $c['d'];
     $d = ['log_found' => false];
     try {
-        $home = dirname(sdo_private());
-        $cands = [];
-        for ($i = 0, $dir = $home; $i < 4; $i++, $dir = dirname($dir)) {
-            foreach (["$dir/access-logs/$host-ssl_log", "$dir/access-logs/$host", "$dir/logs/$host-ssl_log", "$dir/logs/$host"] as $f) if (@is_readable($f)) $cands[] = $f;
+        // Hosts keep the per-site access log in different places and under different names; look in the usual ones.
+        $key = explode('.', $host)[0]; $cands = []; $seen = 0; $dirs = [];
+        $env = getenv('HOME'); if ($env) $dirs[] = $env;
+        for ($i = 0, $dir = dirname(sdo_private()); $i < 6 && $dir !== '/' && $dir !== '.'; $i++, $dir = dirname($dir)) $dirs[] = $dir;
+        foreach (array_unique($dirs) as $dir) {
+            foreach (['access-logs', 'logs', 'access_logs', 'log'] as $sub) {
+                if (!@is_dir("$dir/$sub")) continue;
+                $seen++;
+                foreach (@scandir("$dir/$sub") ?: [] as $f) {
+                    if (stripos($f, $key) === false || preg_match('/\.(gz|bz2|zip)$|ftp|error|bytes/i', $f) || !@is_readable("$dir/$sub/$f") || !@is_file("$dir/$sub/$f")) continue;
+                    $cands["$dir/$sub/$f"] = (stripos($f, 'ssl') !== false ? 2 : 1) * 1e12 + (int)@filemtime("$dir/$sub/$f");
+                }
+            }
         }
+        arsort($cands); $cands = array_keys($cands);
+        $d['log_folders_seen'] = $seen; $d['log_files_matching'] = count($cands);
         if ($cands) {
             $d['log_found'] = true;
             $f = $cands[0]; $size = filesize($f); $fh = fopen($f, 'r');
@@ -95,7 +106,7 @@ function sdo_scraper_probe(string $host): array {
                    'top_networks' => $top, 'browser_versions' => array_slice($uas, 0, 5, true)];
         }
     } catch (Throwable $e) { $d['error'] = substr($e->getMessage(), 0, 120); }
-    @file_put_contents($cache, json_encode(['t' => time(), 'v2' => 1, 'd' => $d]), LOCK_EX);
+    @file_put_contents($cache, json_encode(['t' => time(), 'v3' => 1, 'd' => $d]), LOCK_EX);
     return $d;
 }
 
