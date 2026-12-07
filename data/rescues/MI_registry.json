@@ -1262,7 +1262,8 @@
   "name": "JURASSIC BARK",
   "city": "Mayville",
   "ein": "333588732",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "SNAGGLETOOTH CAT RESCUE INC",
@@ -1312,7 +1313,13 @@
   "name": "WINGS AND THINGS RESCUE AND REHAB INC",
   "city": "Holland",
   "ein": "334925125",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "KOVUS KITTIES",
