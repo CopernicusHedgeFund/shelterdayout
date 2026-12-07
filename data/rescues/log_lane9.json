@@ -230,5 +230,16 @@
   "name_only": 6,
   "searches": 18,
   "note": "Run 3 lane 9: IA search phase, 6 groups (Jackson County HS, Noahs Ark Foundation, Green Belt HS, People for Animal Welfare Society, Cause for Paws, Mama Spice Rescue), q=3 each, all directory-only (adoptapet, petfinder, guidestar, zeffy) so name-only. Stopped for working-context size; remaining IA todo left as todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IA",
+  "step": "search",
+  "groups_checked": 3,
+  "records_saved": 3,
+  "with_page": 0,
+  "name_only": 3,
+  "searches": 10,
+  "note": "Run 3 lane 9 (second batch): Brookside Retreat, Western Iowas Feral and Homeless Cat Program, Jades Mission, q=3 each, name-only. Page-reader dispatch (gh api workflow_dispatch) was DENIED by the auto-mode classifier, so a blogspot page for Western Iowa's was not read and is only noted in saw. Stopped; remaining IA todo left as todo (31)."
  }
 ]
