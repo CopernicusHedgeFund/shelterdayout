@@ -639,13 +639,20 @@
   "name": "ROSELYNN RANCH PET ACCOMMODATIONS",
   "city": "Corbett",
   "ein": "881735622",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "grantwatch.com",
+   "bottledrop.com"
+  ]
  },
  {
   "name": "DIVA DOGS FARM ANIMAL RESCUE AND WI LDLIFE SANCTUARY",
   "city": "Cornelius",
   "ein": "422813789",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0
  },
  {
   "name": "COMPASSION UNCHAINED",
@@ -679,7 +686,13 @@
   "name": "SENIOR DOG RESCUE OF OREGON",
   "city": "Corvallis",
   "ein": "760714055",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF COTTAGE GROVE",
@@ -698,8 +711,13 @@
   "name": "LUCKY PAWZ RESCUE",
   "city": "Creswell",
   "ein": "394872804",
-  "status": "todo",
-  "guess_rejected": true
+  "status": "done",
+  "guess_rejected": true,
+  "q": 3,
+  "saw": [
+   "own-site-mentioned: sites.google.com/view/luckypawzrescue (unverified, reader refused)",
+   "chewy.com"
+  ]
  },
  {
   "name": "WELCOME HOME ANIMAL SANCTUARY INC",
@@ -711,13 +729,23 @@
   "name": "FAMILY DOGS NEW LIFE SHELTER",
   "city": "Dallas",
   "ein": "760752134",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "benevity.org",
+   "petfinder.com",
+   "bottledrop.com"
+  ]
  },
  {
   "name": "MONTANA MUTTS ANIMAL RESCUE LLC",
   "city": "Dallas",
   "ein": "932439631",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com (Billings, Montana listing, a different group)"
+  ]
  },
  {
   "name": "MP3 FARMS PET SANCTUARY",
@@ -1099,13 +1127,24 @@
   "name": "LASSIE PROJECT",
   "city": "Falls City",
   "ein": "332049248",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "fallscityoregon.gov",
+   "imdb.com"
+  ]
  },
  {
   "name": "ANIMAL CARE TEAM INC",
   "city": "Florence",
   "ein": "931304825",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "OREGON COAST HUMANE SOCIETY",
@@ -1124,7 +1163,11 @@
   "name": "MAGPIES PURPLE HALTER",
   "city": "Forest Grove",
   "ein": "393763209",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "none relevant"
+  ]
  },
  {
   "name": "PAWS AND PUMPKINS RESCUE",
@@ -1136,7 +1179,13 @@
   "name": "ANIMAL RESCUE FOUNDATION INC 04-27-92",
   "city": "Fossil",
   "ein": "931103102",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "savearescue.org",
+   "every.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "SAVING ONE PAW AT A TIME RESCUE & TRANSPORT",
@@ -1148,7 +1197,13 @@
   "name": "PAWSITIVE SOULS",
   "city": "Gearhart",
   "ein": "471125441",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "own-site-mentioned: pawsitivesouls.squarespace.com (reader refused)",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "BIG CAT PARADISE",
@@ -1178,7 +1233,13 @@
   "name": "CRITICAL PET RESCUE",
   "city": "Grants Pass",
   "ein": "475398005",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "GREENS ACRES ANIMAL RESCUE AND SANCTUARY",
@@ -1190,7 +1251,12 @@
   "name": "HOODIES 4 HOUNDS FOUNDATION",
   "city": "Grants Pass",
   "ein": "413969775",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "customink.com",
+   "instrumentl.com"
+  ]
  },
  {
   "name": "JO CO SPAY AND NEUTER FUND",
@@ -1215,7 +1281,12 @@
   "name": "THE TOBY FUND OF WOLF CREEK OREGON INC",
   "city": "Grants Pass",
   "ein": "861160857",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "grantspasschamber.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "TNP ALPACA RESCUE",
@@ -1233,7 +1304,13 @@
   "name": "LANCASTER FOUR DOG RESCUE INC",
   "city": "Gresham",
   "ein": "822348482",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "doobert.com"
+  ]
  },
  {
   "name": "R & R NEW OPTIONS EQUINE INC",
@@ -1264,7 +1341,13 @@
   "name": "FUZZ BALL ANIMAL RESCUE",
   "city": "Hermiston",
   "ein": "460965772",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bottledrop.com",
+   "eastoregonian.com"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF EASTERN OREGON PET RESCUE",
@@ -1351,7 +1434,13 @@
   "name": "ADOPT A DOG INC",
   "city": "Hood River",
   "ein": "263687873",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "donorbox.org"
+  ]
  },
  {
   "name": "SALLYS CAT FUND",
@@ -1363,7 +1452,12 @@
   "name": "JAFUTA FOUNDATION INC",
   "city": "Jacksonville",
   "ein": "813902811",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "MELLY CAT RESCUE",
@@ -1394,7 +1488,12 @@
   "name": "THOSE LEFT BEHIND-HOME FOR UNADOPTABLE CATS",
   "city": "Junction City",
   "ein": "931323626",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "WALLFLOWERS SHINE PROJECT",
