@@ -283,13 +283,14 @@
  {
   "date": "2026-12-07",
   "state": "NE",
-  "step": "search method (lane 10), Dec 7 run 6 (checkpoint 1)",
-  "groups_checked": 12,
-  "searches": 32,
-  "records_saved": 10,
-  "name_only": 10,
+  "step": "search method (lane 10), Dec 7 run 6",
+  "groups_checked": 20,
+  "searches": 56,
+  "records_saved": 17,
+  "name_only": 17,
   "not_rescue": 2,
-  "todo_left": null,
-  "note": "3 searches per group; Omaha groups: no own sites found, all directory results"
+  "todo_left": 86,
+  "note": "3 WebSearch calls per group (1 each for the two not_rescue). No group showed its own website in results (Petfinder, Adopt a Pet, GuideStar, ProPublica and similar only); all saved name-only. Doris Day Animal Foundation is a grant maker and Hops and Co is small animals only (not_rescue); The Grumpy Puppy Rescue is in Glenmora, Louisiana (out_of_state). Stopped at 20 groups to keep each search read carefully; searches were still answering. Page reader not used (no websites found).",
+  "skipped": 1
  }
 ]
