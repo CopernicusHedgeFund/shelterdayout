@@ -579,7 +579,8 @@
   "name": "FRIENDS OF INDIANAPOLIS ANIMAL CARE & CONTROL FOUNDATION INC",
   "city": "Indianapolis",
   "ein": "320099654",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "friends of a public shelter (IACC)"
  },
  {
   "name": "THE BB DACHSHUND SANCTUARY INC",
@@ -1857,7 +1858,9 @@
   "name": "ERIC AND JULIE SMITH FOUNDATION INC",
   "city": "Indianapolis",
   "ein": "472609285",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "private family foundation per searches; no rescue presence found"
  },
  {
   "name": "HERE KITTY KITTY RESCUE",
@@ -3099,7 +3102,13 @@
   "name": "INDY DOG ADVOCATES INC",
   "city": "Indianapolis",
   "ein": "993415783",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "zeffy.com",
+   "fidoindy.org"
+  ]
  },
  {
   "name": "A HAPPY DOGS LIFE RESCUE CORP",
