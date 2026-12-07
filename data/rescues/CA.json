@@ -12848,15 +12848,6 @@
  },
  {
   "state": "CA",
-  "org": "Dominos Cat House Rescue",
-  "city": "Huntington Beach",
-  "ein": "393188799",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
   "org": "Lhasa Happy Homes Rescue Inc",
   "city": "Santa Monica",
   "ein": "010697206",
@@ -12893,36 +12884,9 @@
  },
  {
   "state": "CA",
-  "org": "Kitty Devore Rescue Network",
-  "city": "Long Beach",
-  "ein": "455406329",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
-  "org": "Long Beach Felines Inc",
-  "city": "Long Beach",
-  "ein": "262890804",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
   "org": "Rovers Return Dog Rescue",
   "city": "Murrieta",
   "ein": "934980596",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
-  "org": "Apex Shepherd Rescue",
-  "city": "Riverside",
-  "ein": "612183022",
   "source": "irs",
   "checked_on": "2026-12-05",
   "addr_pass": "2026-12-05"
@@ -18197,24 +18161,6 @@
  },
  {
   "state": "CA",
-  "org": "2 Crue Rescue",
-  "city": "Riverside",
-  "ein": "833412575",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
-  "org": "Act 2 Rescue",
-  "city": "Riverside",
-  "ein": "873869521",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
   "org": "Chris John Vaughan Foundation",
   "city": "Riverside",
   "ein": "471168849",
@@ -18236,15 +18182,6 @@
   "org": "Katy Cat Lady Rescue",
   "city": "Riverside",
   "ein": "872280153",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
-  "org": "Tips & Whiskers",
-  "city": "Riverside",
-  "ein": "932514566",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -18722,15 +18659,6 @@
   "org": "So Bay Cat Adoptions",
   "city": "Chula Vista",
   "ein": "465486834",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
-  "org": "Underdog Heroes Inc",
-  "city": "Riverside",
-  "ein": "844188282",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -25233,6 +25161,217 @@
   "city": "San Jose",
   "url": "https://www.jeannessasfriends.org/",
   "email_main": "info@jeannessasfriends.org",
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "393188799",
+  "org": "Domino's Cat House Rescue",
+  "city": "Huntington Beach",
+  "url": "https://www.dominoscathouserescue.org/",
+  "adopt_url": "https://www.dominoscathouserescue.org/adopt",
+  "volunteer_url": "https://www.dominoscathouserescue.org/volunteer",
+  "donate_url": "https://www.dominoscathouserescue.org/donate",
+  "animals": "Cats",
+  "foster_based": true,
+  "serves": "Huntington Beach and surrounding cities",
+  "email_main": "crissy@dominoscathouserescue.org",
+  "about": "Domino's Cat House Rescue is a cat rescue serving Huntington Beach and surrounding cities. Its adopt page lists cats and kittens, and interested people can contact the rescue directly or fill out the adoption application. The group asks for ongoing and short-term foster homes and for volunteers.",
+  "process": [
+   "View the cats on the adopt page",
+   "Contact the rescue or fill out the adoption application",
+   "Meet the cat",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "455406329",
+  "org": "Kitty Devore Rescue Network",
+  "city": "Long Beach",
+  "url": "https://www.kittydevorerescue.org/",
+  "adopt_url": "https://www.kittydevorerescue.org/category/adoptable-cats/",
+  "apply_url": "https://www.kittydevorerescue.org/adoption-process/adoption-application",
+  "foster_url": "https://www.kittydevorerescue.org/foster-process/foster-application",
+  "animals": "Cats",
+  "founded": 2011,
+  "placed": "7,441 kitties saved since 2011",
+  "foster_based": true,
+  "about": "Kitty Devore Rescue Network is a Long Beach cat rescue that reports 7,441 cats saved since 2011. It lists adoptable cats, has an adoption process and application, a foster application, and a membership program for pullers, transporters and rescue partners. Volunteers also staff Petco in-store adoption locations.",
+  "process": [
+   "View adoptable cats",
+   "Read the adoption process",
+   "Submit the adoption application",
+   "Complete the adoption"
+  ],
+  "partner_locations": [
+   {
+    "name": "Petco Montclair"
+   }
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "262890804",
+  "org": "Long Beach Felines",
+  "city": "Long Beach",
+  "url": "https://www.longbeachfelines.org/",
+  "adopt_url": "https://www.longbeachfelines.org/adopt.html",
+  "foster_url": "https://www.longbeachfelines.org/foster.html",
+  "volunteer_url": "https://www.longbeachfelines.org/volunteer.html",
+  "donate_url": "https://www.longbeachfelines.org/donate.html",
+  "animals": "Cats",
+  "nonprofit": "non-profit",
+  "foster_based": true,
+  "about": "Long Beach Felines is a non-profit cat rescue in Long Beach that helps homeless, abandoned, neglected and abused cats and kittens. Its site has an adopt page, foster and volunteer pages, success stories and resources on spaying and neutering and on finding a home for a cat.",
+  "process": [
+   "View cats on the adopt page",
+   "Contact the rescue",
+   "Meet the cat",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "873869521",
+  "org": "Act 2 Rescue",
+  "city": "Riverside",
+  "zip": "92503",
+  "url": "https://www.act2rescue.org/",
+  "adopt_url": "https://www.act2rescue.org/info/adoption",
+  "events_url": "https://www.act2rescue.org/info/events",
+  "donate_url": "https://www.act2rescue.org/info/donate",
+  "animals": "Cats",
+  "mailing": "3410 La Sierra Avenue #F531, Riverside, CA 92503",
+  "phone": "(951) 444-9108",
+  "email_main": "act2rescue@gmail.com",
+  "partner_locations": [
+   {
+    "name": "Petco Corona",
+    "city": "Corona"
+   },
+   {
+    "name": "PetSmart Eastvale",
+    "city": "Eastvale"
+   }
+  ],
+  "about": "Act 2 Rescue is a Riverside cat rescue that lists adoptable cats on its site and holds cat adoption events at Petco in Corona and PetSmart in Eastvale. Its site includes an adoption page, success stories, sponsorship information and forms, and it uses a mailbox address on La Sierra Avenue.",
+  "process": [
+   "View the adoptable cats",
+   "Read the adoption page and forms",
+   "Meet the cat at an adoption event",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "612183022",
+  "org": "Apex Shepherd Rescue",
+  "city": "Riverside",
+  "url": "https://apexshepherdrescue.org",
+  "adopt_url": "https://apexshepherdrescue.org/adoptable-dogs",
+  "apply_url": "https://apexshepherdrescue.org/adopt",
+  "foster_url": "https://apexshepherdrescue.org/foster",
+  "donate_url": "https://apexshepherdrescue.org/donate",
+  "animals": "Dogs",
+  "focus": "German, Belgian and Dutch Shepherds",
+  "breeds": [
+   "German Shepherd",
+   "Belgian Shepherd",
+   "Dutch Shepherd"
+  ],
+  "foster_based": true,
+  "email_main": "rescue@apexshepherdrescue.org",
+  "sources": "Southern California shelters, dogs at risk of euthanasia",
+  "about": "Apex Shepherd Rescue is a Riverside rescue for German Shepherds, Belgian Shepherds and Dutch Shepherds at risk of euthanasia in Southern California shelters. Dogs move into foster homes where they receive care before being placed with adopters prepared for the breed. The site lists adoptable dogs and has adopt, foster and donate pages.",
+  "process": [
+   "View adoptable dogs",
+   "Read the adopt page and apply",
+   "Meet the dog",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "932514566",
+  "org": "Tips & Whiskers",
+  "city": "Riverside",
+  "url": "https://www.tipsandwhiskers.org/",
+  "adopt_url": "https://www.tipsandwhiskers.org/adopt",
+  "events_url": "https://www.tipsandwhiskers.org/events",
+  "donate_url": "https://www.tipsandwhiskers.org/donate",
+  "animals": "Cats",
+  "services": [
+   "TNR",
+   "TNR information"
+  ],
+  "about": "Tips & Whiskers is a small Riverside cat rescue that uses humane, fear-free trapping and trap-neuter-return for community cats, and lists adoptable cats on its site. It publishes information on community cats, spay/neuter and pre- and post-surgery care, and lists events and donation options.",
+  "process": [
+   "See the adoptable cats",
+   "Contact the rescue",
+   "Meet the cat",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "844188282",
+  "org": "Underdog Heroes",
+  "city": "Riverside",
+  "url": "https://www.underdogheroes.org/",
+  "apply_url": "https://www.underdogheroes.org/applytoadopt",
+  "foster_url": "https://www.underdogheroes.org/foster-application",
+  "volunteer_url": "https://www.underdogheroes.org/volunteer",
+  "donate_url": "https://www.underdogheroes.org/donate-today",
+  "animals": "Dogs",
+  "serves": "Riverside County and surrounding counties",
+  "foster_based": true,
+  "about": "Underdog Heroes is a Riverside dog rescue supporting Riverside County and nearby counties. It works with shelters, fosters and volunteers and stays involved with adopters after adoption, offering guidance when needed. The site has an apply-to-adopt form, a foster application and a volunteer page.",
+  "process": [
+   "Fill out the apply-to-adopt form",
+   "The rescue reviews your application",
+   "Meet the dog",
+   "Complete the adoption; the rescue offers guidance afterwards"
+  ],
+  "from_guess": true,
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "833412575",
+  "org": "2 Crue Rescue Inc",
+  "city": "Riverside",
+  "url": "https://2cruerescue.com",
+  "email_main": "admin@2cruerescue.com",
   "from_guess": true,
   "state": "CA",
   "source": "irs",

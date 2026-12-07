@@ -1163,5 +1163,18 @@
   "skipped": 16,
   "todo_left": 658,
   "note": "full records written from guessed-site pre-read pages; 16 marked not_rescue; 1 guess rejected (Jackson Galaxy Project vs We Care Animal Rescue); search method not started, context ran out"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "CA",
+  "step": "3a-0 pre-read parts 73,91-99 and guessed parts 74-79 (lane 3)",
+  "groups_checked": 115,
+  "records_saved": 78,
+  "with_page": null,
+  "name_only": 14,
+  "existing": 0,
+  "skipped": 22,
+  "todo_left": 1059,
+  "note": "search method not started; context limit. Guessed-name-only rows in parts 80-96 still need full records (rows with done status, no url, in index.guessed, no from_guess)"
  }
 ]
