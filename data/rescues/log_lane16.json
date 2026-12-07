@@ -249,5 +249,19 @@
   "skipped": 6,
   "todo_left": 90,
   "note": "run 3 (Dec 7): 45 IN groups searched (q=3 each, 135 searches), 32 name-only, 12 existing (matched our sweep listings by name/EIN), 1 not_rescue (endowment fund); plus 9 existing and 5 not_rescue by name/sweep match with no search. No group showed its own site in results. Lesson: check data/sweep/IN.json before searching."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IN/KY",
+  "step": "3a-0 pre-read + 3b search",
+  "groups_checked": null,
+  "searches": 28,
+  "records_saved": null,
+  "with_page": null,
+  "name_only": 6,
+  "existing": 9,
+  "skipped": null,
+  "todo_left": null,
+  "note": "run 4 (Dec 7): pre-read IN parts 7,8,14-17 and KY 6-9 (about 28 full records; Canine Castaways is a Florida group -> out_of_state; 4 script-rendered sites saved url+reread); 9 KY/ND groups marked existing by exact sweep match; 6 IN groups searched q=3 name-only. 27 IN + 10 KY guessed-site parts (12,13 IN; others) mostly not reached."
  }
 ]

@@ -1678,7 +1678,8 @@
    "petfinder.com",
    "adoptapet.com",
    "idealist.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "INDIANA RAPTOR CENTER INC",
@@ -2150,13 +2151,15 @@
   "name": "FILOMENAS FRIENDS",
   "city": "Mishawaka",
   "ein": "414066240",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "nd.edu",
    "adoptapet.com",
    "petsmartcharities.org"
-  ]
+  ],
+  "note": "Filomena's Friends fosters pets for owners in hospital or long-term care; not a public adoption rescue",
+  "from_guess": true
  },
  {
   "name": "BROKEN ROAD EQUINE RESCUE AND SANCTUARY",
@@ -2494,7 +2497,8 @@
    "idealist.org",
    "petfinder.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FORT WAYNE PITBULL COALITION",
@@ -2585,7 +2589,8 @@
   "name": "UNITED STATES WAR DOGS ASSOCIATION - CHAPTER 3",
   "city": "Kokomo",
   "ein": "454288789",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "war dogs veterans association chapter (military K9)"
  },
  {
   "name": "PAW PALS OF CLINTON COUNTY INC",
@@ -2867,7 +2872,8 @@
   "name": "DOWNHOME VETERINARY CLINIC LLC",
   "city": "New Salisbury",
   "ein": "473720685",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "veterinary clinic"
  },
  {
   "name": "SOUL DOG RESCUE & REHAB",
@@ -3033,7 +3039,13 @@
   "name": "GOLDENCE LTD",
   "city": "Noblesville",
   "ein": "812763538",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "panjiva.com"
+  ]
  },
  {
   "name": "BARBARA GRANNAN CARIE FELINE SANCTUARY INC",
@@ -3375,7 +3387,8 @@
   "name": "RAPTORS RISE REHABILITATION CENTER",
   "city": "Bedford",
   "ein": "832243114",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "raptor rehabilitation (wildlife)"
  },
  {
   "name": "SILVER LININGS RESCUE",
@@ -3460,7 +3473,13 @@
   "name": "YOGI S MASTIFF RESCUE INC",
   "city": "Martinsville",
   "ein": "842963814",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "jotform.com (adoption application form)",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PETSCONNECT INCORPORATED",
@@ -3754,7 +3773,8 @@
   "name": "INDIANA HEARTLAND BEEKEEPERS INC",
   "city": "Akron",
   "ein": "871364090",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "beekeepers association"
  },
  {
   "name": "DOWN HOME CARES",
@@ -3796,7 +3816,13 @@
   "name": "MISFITS REHABILITATION INC",
   "city": "Elkhart",
   "ein": "872065885",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "givebutter.com",
+   "gofundme.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "INDIGOS RESCUE RANCH AND SANCTUARY",
@@ -3919,7 +3945,13 @@
   "name": "CATTITUDE INC",
   "city": "Seymour",
   "ein": "882225740",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "getbuddy.com",
+   "justia.com"
+  ]
  },
  {
   "name": "MANGOS MIRACLES INC",
@@ -4207,7 +4239,13 @@
   "name": "TAILS OF ADVENTURE INC",
   "city": "Noblesville",
   "ein": "934707591",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "B A C K FOUNDATION",
@@ -4291,7 +4329,8 @@
   "name": "HOPE 4 ALL HORSES RESCUE CORPORATION",
   "city": "Lake Village",
   "ein": "991983112",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horse rescue"
  },
  {
   "name": "WINDIGER FARMS ANIMAL RESCUE AND REHABILITATION INC",
@@ -4405,7 +4444,13 @@
   "name": "TINGS HOUSE FOR WAYWARD FELINES INC",
   "city": "Terre Haute",
   "ein": "994130522",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "causeiq.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "PERRYSVILLE SPAY & NEUTER PROGRAM INC",
