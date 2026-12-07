@@ -2088,14 +2088,6 @@
  },
  {
   "state": "IN",
-  "org": "Pet Refuge Inc",
-  "city": "South Bend",
-  "ein": "310936469",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "IN",
   "org": "Foster Fur Love Inc",
   "city": "South Bend",
   "ein": "395096404",
@@ -2226,15 +2218,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "351007732",
-  "org": "Animal Welfare League Inc",
-  "city": "Richmond",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "351772951",
   "org": "Help The Animals Inc",
   "city": "Richmond",
@@ -2334,15 +2317,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "030575655",
-  "org": "Mercy Rescue & Adoption Inc",
-  "city": "North Vernon",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "043658989",
   "org": "Natures Way Animal Rescue And Rehabilitation Inc",
   "city": "Ossian",
@@ -2397,15 +2371,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "201015057",
-  "org": "Humane Society Of The Dunes Inc",
-  "city": "Chesterton",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "201453486",
   "org": "Friends Of Phoenix Incorporated",
   "city": "Shirley",
@@ -2445,15 +2410,6 @@
   "ein": "208001994",
   "org": "Spoiled Acres Rescue Inc",
   "city": "Aurora",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "211278275",
-  "org": "Loving Heart Animal Shelter",
-  "city": "Lafayette",
   "state": "IN",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -2543,15 +2499,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "237403863",
-  "org": "Dubois County Humane Society Inc",
-  "city": "Jasper",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "237455895",
   "org": "Jay County Humane Society Inc",
   "city": "Portland",
@@ -2627,15 +2574,6 @@
   "ein": "264810029",
   "org": "Mercy Rescue & Adoption Of Jennings County Inc",
   "city": "Vernon",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "270737457",
-  "org": "Red Sky Rescue",
-  "city": "Seymour",
   "state": "IN",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -2779,15 +2717,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "311186292",
-  "org": "Fried's Cat Shelter",
-  "city": "Michigan City",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "331273971",
   "org": "Big Dogs Don't Cry",
   "city": "Merrillville",
@@ -2818,15 +2747,6 @@
   "ein": "333241080",
   "org": "Rescue Paws Puppy Project",
   "city": "Kokomo",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "334253465",
-  "org": "Sprouts Helping Paws",
-  "city": "Whitestown",
   "state": "IN",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -3434,15 +3354,6 @@
   "org": "DASH Dogs and Second Homes",
   "city": "Valparaiso",
   "ein": "334726319",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "IN",
-  "org": "Home for Friendless Animals Inc",
-  "city": "Waynetown",
-  "ein": "351052066",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -4395,6 +4306,338 @@
   "city": "Aurora",
   "state": "IN",
   "ein": "822250712",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "030575655",
+  "org": "Mercy Rescue & Adoption Inc",
+  "city": "North Vernon",
+  "url": "https://www.mercyrescueandadoption.com/",
+  "adopt_url": "https://www.mercyrescueandadoption.com/adopt-a-pet.html",
+  "volunteer_url": "https://www.mercyrescueandadoption.com/volunteerdonate.html",
+  "donate_url": "https://www.mercyrescueandadoption.com/volunteerdonate.html",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "focus": "Abandoned and abused dogs and cats, plus monthly low-cost spay/neuter transports",
+  "requirements": [
+   "Adopters must be over 18",
+   "Landlord name and phone if renting",
+   "Everyone in the home agrees on adopting",
+   "Two references",
+   "Current pets up to date on shots and spayed or neutered"
+  ],
+  "surrender": "Takes owner-surrender requests through a form on its contact page; placement depends on open foster homes",
+  "services": [
+   "Monthly low-cost spay/neuter transports"
+  ],
+  "about": "Mercy Rescue & Adoption is a volunteer-run dog and cat rescue in North Vernon, Indiana. It shelters abandoned and abused animals until they go to permanent homes, and it also organizes monthly low-cost spay/neuter services for the surrounding community. Care depends on foster families and volunteers, so how many animals it can take at once is limited. Visitors who want to meet a pet start by filling in an online application.",
+  "process": [
+   "Fill in the online adoption application for the animal you like",
+   "A volunteer reads it and contacts you to schedule a visit",
+   "Meet the pet in person",
+   "Complete the adoption once approved"
+  ],
+  "meet": "A volunteer schedules a visit after the application is reviewed.",
+  "address": "6870 W. Co. Rd. 300 N., North Vernon, IN 47265",
+  "mailing": "PO Box 537, North Vernon, IN 47265",
+  "zip": "47265",
+  "phone": "(812) 346-1001",
+  "facebook_url": "https://www.facebook.com/mercyrescue.adoption/",
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "201015057",
+  "org": "Humane Society of the Dunes Inc",
+  "city": "Chesterton",
+  "url": "https://humanesocietyofthedunes.com",
+  "adopt_url": "https://humanesocietyofthedunes.com/adopt/",
+  "donate_url": "https://humanesocietyofthedunes.com/donate/",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "founded": 1995,
+  "focus": "Rescue of abused, abandoned, sick and injured animals, including fearful ones trapped in the field",
+  "serves": "Northwest Indiana; adopters within 50 miles",
+  "adopt_area_rule": "Adopters must live within a 50 mile radius",
+  "requirements": [
+   "Age 21 or older",
+   "Fenced yard for dogs (no invisible fence)",
+   "Existing pets spayed or neutered and current on vaccines, verified with the vet",
+   "Proof that the landlord allows the breed and size",
+   "Government photo ID",
+   "All household members present at the home visit"
+  ],
+  "home_visit": true,
+  "services": [
+   "Monthly spay/neuter program",
+   "Education programs for schools and youth groups"
+  ],
+  "about": "Humane Society of the Dunes is a no-kill animal shelter in Chesterton, Indiana, working since 1995 and available around the clock to rescue animals across Northwest Indiana. Many of its animals are fearful and have to be humanely trapped before they can learn to trust people. Alongside adoptions it runs monthly spay/neuter programs and animal-care talks for schools and youth groups.",
+  "process": [
+   "Check the adopter requirements (age 21, fenced yard for dogs, 50-mile radius)",
+   "Download, complete and mail the PDF application to the PO Box",
+   "Wait 3 to 5 days for review, then have an intro call and a home visit with every household member present",
+   "Choose from the photos of 3 to 5 matched animals and meet them",
+   "Finish the adoption"
+  ],
+  "mailing": "P.O. Box 2481, Chesterton, IN 46304",
+  "zip": "46304",
+  "phone": "(219) 929-1514",
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "211278275",
+  "org": "Loving Heart Animal Shelter",
+  "city": "West Lafayette",
+  "url": "https://www.lovingheartanimalshelter.org/",
+  "adopt_url": "https://www.lovingheartanimalshelter.org/adopt",
+  "foster_url": "https://www.lovingheartanimalshelter.org/foster",
+  "volunteer_url": "https://www.lovingheartanimalshelter.org/volunteer",
+  "donate_url": "https://www.lovingheartanimalshelter.org/donate",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "founded": 2009,
+  "focus": "No-kill all-breed shelter",
+  "placed": "Over 6,000 pets since 2009",
+  "requirements": [
+   "Age 21 or older",
+   "Completed adoption application",
+   "Home visit by an adoption counselor"
+  ],
+  "home_visit": true,
+  "newsletter_url": "https://www.lovingheartanimalshelter.org/about-8",
+  "about": "Loving Heart Animal Shelter is a no-kill, all-breed dog and cat shelter near Lafayette, Indiana, founded in 2009. It has placed more than 6,000 pets and keeps animals with behaviour challenges for as long as they need. A foster program gives pets a break from shelter life. Applications can take one to two weeks to review because staffing is short.",
+  "process": [
+   "Read the adoption guidance and view the adoptable pets",
+   "Submit the cat or dog adoption application",
+   "Wait for review, which can take 1 to 2 weeks",
+   "Agree to a home visit by an adoption counselor",
+   "Complete the adoption"
+  ],
+  "address": "2833 US 52 West, Lafayette, IN 47906",
+  "zip": "47906",
+  "phone": "(765) 413-0521",
+  "email_main": "lovingheartanimalshelter@gmail.com",
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "237403863",
+  "org": "Dubois County Humane Society Inc",
+  "city": "Jasper",
+  "url": "https://www.duboiscountyhumane.org/",
+  "adopt_url": "https://www.duboiscountyhumane.org/adopt-a-dog.html",
+  "foster_url": "https://www.duboiscountyhumane.org/volunteerfoster.html",
+  "volunteer_url": "https://www.duboiscountyhumane.org/volunteerfoster.html",
+  "donate_url": "https://www.duboiscountyhumane.org/donations--events.html",
+  "animals": "Dogs, Cats",
+  "focus": "Community shelter with a spay/neuter clinic",
+  "hours": "Tue, Wed, Fri 12-6 PM; 1st and 3rd Saturdays 9 AM-noon",
+  "included": [
+   "Spay/neuter",
+   "Microchip",
+   "Deworming",
+   "Age-appropriate vaccines",
+   "Heartworm test and prevention for dogs",
+   "Flea and tick prevention"
+  ],
+  "services": [
+   "Spay/neuter clinic",
+   "Pet-friendly services",
+   "Surrender and found-animal help"
+  ],
+  "volunteer_roles": [
+   "Animal care",
+   "Enrichment",
+   "Events and fundraisers",
+   "Book Buddies reading to cats",
+   "Dog Day Out"
+  ],
+  "about": "Dubois County Humane Society runs the animal shelter in Jasper, Indiana for dogs and cats, and a separate spay/neuter clinic. Its stated aims are reducing pet overpopulation, rehoming abused and abandoned animals and preventing neglect through community education. Adopted pets leave vetted, microchipped and vaccinated. People can adopt, foster, volunteer, read to cats or take a dog out for a day.",
+  "process": [
+   "Choose a dog or cat on the shelter's adoptable list",
+   "Click Adopt Me on its profile and fill in the application",
+   "Staff review applications during shelter hours",
+   "Pick up your pet during adoption hours"
+  ],
+  "address": "426 Wernsing Road, Jasper, IN 47546",
+  "zip": "47546",
+  "phone": "812-482-7387",
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "270737457",
+  "org": "Red Sky Rescue",
+  "city": "Seymour",
+  "url": "https://redskyrescue.org",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "nonprofit": "nonprofit",
+  "founded": 2007,
+  "focus": "Abandoned, neglected and surrendered pets; owner rehoming help",
+  "serves": "Jackson County, Indiana",
+  "placed": "Over 6,000 pets helped as of 2022",
+  "services": [
+   "Low-cost spay/neuter information",
+   "Help for owners re-homing pets"
+  ],
+  "about": "Red Sky Rescue is a nonprofit pet foster family network in Jackson County, Indiana, working from Seymour since 2007. It rescues abandoned, neglected and surrendered dogs and cats, provides medical care and spay/neuter, and helps owners re-home their pets. By 2022 it reported more than 6,000 pets helped. Its adoptable animals are listed on its Petfinder profile.",
+  "process": [
+   "Look through the group's adoptable pets on its Petfinder page",
+   "Contact the rescue by email or phone about the pet",
+   "Arrange the adoption with the rescue"
+  ],
+  "address": "241 S County Road 1125 E, Seymour, IN 47274",
+  "zip": "47274",
+  "phone": "(812) 498-0638",
+  "email_main": "redskyresq@gmail.com",
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "310936469",
+  "org": "Pet Refuge Inc",
+  "city": "South Bend",
+  "url": "https://www.petrefuge.com/",
+  "adopt_url": "https://www.petrefuge.com/adopt",
+  "apply_url": "https://www.petrefuge.com/cat-adoption",
+  "foster_url": "https://www.petrefuge.com/dog-foster",
+  "volunteer_url": "https://www.petrefuge.com/about-2",
+  "animals": "Dogs, Cats",
+  "hours": "Adoptions Thursday 6-8 PM and Saturday 10 AM-3 PM",
+  "special": "Special needs dogs; FIV and feline leukemia positive cats",
+  "services": [
+   "Spay/neuter clinic information",
+   "Microchip and vaccine information"
+  ],
+  "about": "Pet Refuge is a shelter for dogs and cats in South Bend, Indiana. It holds adoption hours twice a week and offers cat and dog adoption applications online, special-needs dogs, and cats with feline leukemia or FIV. People can also foster a cat or a dog, volunteer, sponsor a pet or give through its fundraisers. The group matches each pet to the household after an application and a conversation.",
+  "process": [
+   "Visit the animals during adoption hours or browse online",
+   "Fill in the cat or dog adoption application",
+   "Talk with staff so they can match the pet to your household",
+   "Introduce existing pets with the shelter's help and complete the adoption"
+  ],
+  "address": "4626 S Burnett Drive, South Bend, IN",
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "311186292",
+  "org": "Fried's Cat Shelter Inc",
+  "city": "Michigan City",
+  "url": "https://www.friedscatshelter.org/",
+  "adopt_url": "https://www.friedscatshelter.org/adoptions",
+  "volunteer_url": "https://www.friedscatshelter.org/volunteer-opportunities",
+  "donate_url": "https://www.friedscatshelter.org/donate",
+  "animals": "Cats",
+  "founded": 1977,
+  "focus": "No-kill cat shelter with trap-neuter-return and feral cat care",
+  "placed": "Over 250 cats a year",
+  "included": [
+   "Spay/neuter",
+   "Vaccines",
+   "Microchip",
+   "Flea treatment",
+   "Deworming",
+   "FIV and leukemia test"
+  ],
+  "services": [
+   "TNR",
+   "Feral cat care"
+  ],
+  "volunteer_roles": [
+   "Laundry",
+   "Cleaning cat boxes",
+   "Socializing shy cats"
+  ],
+  "about": "Fried's Cat Shelter is a no-kill cat shelter in Michigan City, Indiana, founded in 1977. It says more than 250 homeless and abandoned cats find homes through the shelter each year. Cats offered for adoption are spayed or neutered, vaccinated, microchipped, treated for fleas, wormed and tested for FIV and feline leukemia. The group also runs trap-neuter-return and feral cat care, and volunteers work set weekly shifts.",
+  "process": [
+   "Look through the cats featured on the Adoptions page",
+   "Contact the shelter to meet the cat",
+   "Complete the adoption"
+  ],
+  "address": "509 Indiana Highway 212, Michigan City, IN 46360",
+  "mailing": "PO Box 241, Michigan City, IN 46361",
+  "zip": "46360",
+  "phone": "(219) 874-6932",
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "351007732",
+  "org": "Animal Welfare League Inc",
+  "city": "Richmond",
+  "url": "https://animalwelfareleague.com",
+  "adopt_url": "https://animalwelfareleague.com/adoptable-pets/",
+  "volunteer_url": "https://animalwelfareleague.com/programs-services/volunteers/",
+  "donate_url": "https://animalwelfareleague.com/donate/",
+  "animals": "Dogs, Cats",
+  "services": [
+   "Drive-through clinic",
+   "Adoption clinic",
+   "Humane investigations",
+   "Stray intake",
+   "Owner relinquishment",
+   "Rescue program",
+   "Special needs animals"
+  ],
+  "about": "Animal Welfare League is an animal shelter in Richmond, Indiana that takes in strays and owner-relinquished animals, runs a rescue program for special needs animals and does humane investigations. It also operates an adoption clinic and a drive-through clinic, and has a second facility in Wabash. Its website carries pages for adoptable pets, adoption pricing and requirements, hours and volunteering.",
+  "email_main": "adoptions@animalwelfareleague.com",
+  "reread": true,
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "351052066",
+  "org": "Home for Friendless Animals Inc",
+  "city": "Waynetown",
+  "url": "https://homeforfriendlessanimals.org",
+  "adopt_url": "https://homeforfriendlessanimals.org/adopt",
+  "foster_url": "https://homeforfriendlessanimals.org/foster",
+  "volunteer_url": "https://homeforfriendlessanimals.org/volunteer",
+  "donate_url": "https://homeforfriendlessanimals.org/donate",
+  "animals": "Dogs, Cats",
+  "foster_based": false,
+  "meet": "Meet and greets at its new location by appointment",
+  "special": "Includes senior and FIV-positive cats",
+  "about": "Home for Friendless Animals is a shelter in Waynetown, Indiana. Every animal gets a health evaluation and behaviour assessment before it is matched to a home. The group looks for temporary and on-call foster homes so it never has to turn an animal away, takes volunteers for daily care and events, and arranges meet and greets by appointment at its new location. Adopters begin with an online application.",
+  "process": [
+   "Browse the residents on the Adopt page",
+   "Submit the adoption application",
+   "Contact the shelter to set up a meet and greet",
+   "Complete the adoption"
+  ],
+  "from_guess": true,
+  "state": "IN",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
