@@ -6451,7 +6451,7 @@
   "city": "Thomasville",
   "ein": "271357894",
   "status": "done",
-  "q": 3
+  "q": 2
  },
  {
   "name": "SECOND CHANCE RANCH",
@@ -6464,7 +6464,7 @@
   "city": "Thomasville",
   "ein": "581299962",
   "status": "done",
-  "q": 3
+  "q": 2
  },
  {
   "name": "2 HANDS SAVING 4 PAWS HUMANE SOCIETY INC",
@@ -6548,13 +6548,25 @@
   "name": "DADE ANIMAL RESCUE TEAM OF DADECOUNTY",
   "city": "Trenton",
   "ein": "205380076",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "zeffy.com",
+   "propublica.org",
+   "501c3lookup.org"
+  ]
  },
  {
   "name": "DADE COUNTY PET PROJECT INC",
   "city": "Trenton",
   "ein": "923169966",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "dadecounty-ga.gov",
+   "news coverage"
+  ]
  },
  {
   "name": "MASTERING LOVE RESCUE AND SANCTUARY INC",
@@ -6566,13 +6578,25 @@
   "name": "TINKERTOWN ANIMAL HAVEN INC",
   "city": "Trenton",
   "ein": "270459113",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "gudsy.org",
+   "idealist.org"
+  ]
  },
  {
   "name": "CANINE CARAVAN RESCUE INC",
   "city": "Tucker",
   "ein": "453125653",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "gagives.org",
+   "jotform.com"
+  ]
  },
  {
   "name": "LITTLE LIVES ANIMAL RESCUE",
@@ -6584,25 +6608,48 @@
   "name": "CAT CLUB INC",
   "city": "Tunnel Hill",
   "ein": "882133315",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "ROYAL ANIMAL REFUGE INC",
   "city": "Tyrone",
   "ein": "821049822",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "greatnonprofits.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "FOR THE LOVE OF ANIMALS RESCUE INC",
   "city": "Unadilla",
   "ein": "394650714",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "causeiq.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "COLUMBUS PURRS N PAWS",
   "city": "Upatoi",
   "ein": "474475103",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "LUCKY DOG RESCUE RANCH INC",
