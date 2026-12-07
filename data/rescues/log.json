@@ -847,5 +847,18 @@
   "skipped": 4,
   "todo_left": 52,
   "note": "reader failing; Proveniq Foundation left todo; NY still 10 records without addr_pass"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WV",
+  "step": "3b search (lane 1, no lane named), later run: 6 groups; NHES read via page reader (full record); 5 searched 3x each, directory-only so name-only; HOLD present so no build; NY addr_pass not retried",
+  "groups_checked": 6,
+  "records_saved": 6,
+  "with_page": 1,
+  "name_only": 5,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 46,
+  "note": "short run; WV todo continues; ID still lane 1 afterwards"
  }
 ]
