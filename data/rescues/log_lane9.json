@@ -124,5 +124,19 @@
   "skipped": 1,
   "todo_left": 305,
   "note": "Stopped early because search-result text filled working context, not because the search tool stopped. Blackbird Animal Refuge marked not_rescue (farm animal refuge per news result, q=1). All other groups had directories only in results (name-only, q=3 and saw recorded). Remaining NJ groups left todo; MT untouched."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "NJ",
+  "step": "run 10, lane 9 (search method)",
+  "groups_checked": 10,
+  "searches": 30,
+  "records_saved": 9,
+  "with_page": 0,
+  "name_only": 9,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 295,
+  "note": "Every group got 3 WebSearch calls (q=3, saw recorded). A Helping Wing is a parrot rescue: not_rescue. All others directories only, name-only. Stopped because search-result text is filling working context, not because the search tool stopped."
  }
 ]
