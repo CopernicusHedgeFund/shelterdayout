@@ -51,25 +51,44 @@
   "name": "ALBUQUERQUE GERICATS ESTATE & SANCTUARY",
   "city": "Albuquerque",
   "ein": "883798124",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "causeiq.com",
+   "cabq.gov"
+  ]
  },
  {
   "name": "ANIMAL HUMANE ASSOCIATION OF NEW MEXICO INC",
   "city": "Albuquerque",
   "ein": "850207652",
-  "status": "todo"
+  "status": "done",
+  "q": 4,
+  "saw": [
+   "animalhumanenm.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ANIMAL PROTECTION OF NEW MEXICO INC",
   "city": "Albuquerque",
   "ein": "850283292",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1
  },
  {
   "name": "ARGOS - A SHELTER DOG RESCUE",
   "city": "Albuquerque",
   "ein": "823429181",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "charitynavigator.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "BIRDS OF A FEATHER PARROT RESCUE OF NM",
@@ -81,13 +100,20 @@
   "name": "BLACK BEAR BUREAU",
   "city": "Albuquerque",
   "ein": "260905931",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1
  },
  {
   "name": "BOSQUE BUDDIES ANIMAL RESCUE",
   "city": "Albuquerque",
   "ein": "331441650",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "BOXER RESCUE OF ALBUQUERQUE",
@@ -105,25 +131,49 @@
   "name": "CENTRAL NEW MEXICO BEAGLE RESCUE",
   "city": "Albuquerque",
   "ein": "472878446",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "rescueme.org",
+   "adoptapet.com",
+   "sniffspot.com"
+  ]
  },
  {
   "name": "CLAWS AND PAWS RESCUE",
   "city": "Albuquerque",
   "ein": "462025892",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "cabq.gov",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "COTTONWOOD CATS SANCTUARY",
   "city": "Albuquerque",
   "ein": "475165970",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "intellispect.co",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "CROSS MY PAWS ANIMAL RESCUE",
   "city": "Albuquerque",
   "ein": "852561383",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "kob.com"
+  ]
  },
  {
   "name": "DOBERMAN RESCUE OF NEW MEXICO INC",
@@ -153,7 +203,13 @@
   "name": "FRIENDS OF LUCKY PAWS",
   "city": "Albuquerque",
   "ein": "273136230",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "cabq.gov",
+   "halepetdoor.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "FUNDS FOR FREEDOM",
@@ -165,19 +221,37 @@
   "name": "FUR-GET ME NOT CANINE RESCUE",
   "city": "Albuquerque",
   "ein": "874284202",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "rescueme.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "GERMAN SHEPHERD DOG RESCUE OF CENTRAL NEW MEXICO",
   "city": "Albuquerque",
   "ein": "842910362",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "HELPING HANDS FOR KNEADY PAWS",
   "city": "Albuquerque",
   "ein": "821455664",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "kob.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "HIGH DESERT BIRD CLUB OF NEW MEXICO",
@@ -189,7 +263,13 @@
   "name": "HIGH DESERT CAT RESCUE AND ADOPTION",
   "city": "Albuquerque",
   "ein": "261532170",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "groundworksnm.org",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "ITS A PAWSITIVE LIFE",
