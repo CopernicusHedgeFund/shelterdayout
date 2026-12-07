@@ -132,5 +132,20 @@
   "skipped": 0,
   "todo_left": 49,
   "note": "Third lane-15 run today. Every group got its own WebSearch calls (q and saw recorded on each registry row); none showed an own website, so all are name-only. Page reader not used since no own sites were found. Stopped on session size, not search failure; remaining WA stays todo, LA and NH not started."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WA",
+  "step": "3b search method",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "not_rescue": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 49,
+  "note": "WebSearch returned HTTP 429 rate limit on every call, including one retry after 65s. Stopped per rules; all 49 WA groups left todo, LA and NH not started."
  }
 ]
