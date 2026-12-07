@@ -4411,7 +4411,8 @@
   "name": "RESCUE UR FOREVER FRIEND",
   "city": "Garner",
   "ein": "454013666",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "BRENDA BARKS",
@@ -4423,7 +4424,8 @@
   "name": "GRANDY BEAGLE RESCUE AND ANIMAL SANCTUARY",
   "city": "Grandy",
   "ein": "852925705",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "LDB FARM AND ANIMAL SANCTUARY",
@@ -5251,13 +5253,20 @@
   "name": "PAWSITIVELY PUGS RESCUE",
   "city": "Franklinton",
   "ein": "831145884",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "REFURBISHED CANINE RESCUE",
   "city": "Franklinton",
   "ein": "453086040",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "animalrescuedirectory.net"
+  ]
  },
  {
   "name": "ALMOST A ZOO",
