@@ -88,5 +88,23 @@
    "MN": 170
   },
   "note": "Search only (no pre-read parts). 27 name-only records after 3 WebSearch calls each (Safaris Inc, Fighting Tigers, Thoroughbred Athletes marked not_rescue). All results directory-only (petfinder, adoptapet, chewy, rescueme); no own-site mentioned. Stopped because result lists fill context; rest left todo. MN not worked."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OK",
+  "step": "3b search",
+  "groups_checked": 19,
+  "searches_run": 38,
+  "records_saved": 19,
+  "with_page": 0,
+  "name_only": 18,
+  "url_only_reread": 1,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "OK": 88,
+   "MN": 170
+  },
+  "note": "Pre-read: 7 groups checked (OK Shanwee/Akita, MN Paws and Claws/Marshall/Kimberlys already guess_rejected: wrong sites; Tiny Paws and Home for Now pages empty). Search: 19 OK groups, 1-2 WebSearch calls each (second call on all but Tiny Paws); all results directory-only (petfinder, adoptapet, chewy, bbb, gudsy, gofundme); no own-site mentioned. Tiny Paws saved with IRS url tinypawsok.org + reread:true. Stopped because result lists fill context; rest left todo. MN not worked."
  }
 ]
