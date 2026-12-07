@@ -139,5 +139,20 @@
   "todo_left": 244,
   "note": "Every group searched 1-3 times by name; only directories (petfinder, adoptapet, chewy, guidestar) found, no own sites. SHARK and Hirschmann Foundation not_rescue; Winnebago County Animal Services Auxiliary not_rescue by name. Stopped early: search results too large for context budget; remaining groups left todo.",
   "_run": "lane12-s10"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "IL",
+  "step": "3b search",
+  "groups_checked": 12,
+  "records_saved": 12,
+  "with_page": 3,
+  "name_only": 9,
+  "existing": 0,
+  "skipped": 0,
+  "searches": 32,
+  "todo_left": 232,
+  "note": "Own sites read for IVAR, Animal House Shelter, Orphans of the Storm; rest directory-only (3 searches each). Stopped at context budget; remaining groups left todo.",
+  "_run": "lane12-s11"
  }
 ]
