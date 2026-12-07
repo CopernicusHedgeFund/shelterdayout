@@ -2893,7 +2893,8 @@
    "petfinder.com",
    "adoptapet.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HALLIE HILL ANIMAL SANCTUARY",
@@ -2923,13 +2924,15 @@
   "name": "BIG OAKS RESCUE FARM",
   "city": "Hodges",
   "ein": "800765413",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "guidestar.org",
    "gofundme.com",
    "commitchange.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "equine and farm animal sanctuary"
  },
  {
   "name": "DOCHAS N GRA HOPE AND LOVE RESCUE",
@@ -3080,7 +3083,8 @@
   "name": "EAST COOPER PET RELIEF",
   "city": "Mt Pleasant",
   "ein": "813724900",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MIRACLE ACRES FOSTERS INC",
@@ -3092,7 +3096,8 @@
    "jotform.com",
    "adoptapet.com",
    "miraclehill.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "STARTING OVER ANIMAL RESCUE INC",
@@ -3285,7 +3290,8 @@
    "petfinder.com",
    "adoptapet.com",
    "rescueme.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SALTRICK FARMS",
@@ -3399,13 +3405,15 @@
   "name": "CLEMSON PAW PARTNERS",
   "city": "Central",
   "ein": "830772784",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "mapquest.com",
    "yourpickenscounty.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "low-cost spay/neuter"
  },
  {
   "name": "HAPPYS PORCH",
@@ -3484,7 +3492,8 @@
    "petfinder.com",
    "adoptapet.com",
    "vaia.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "TOO BROKE GIRLS ANIMAL RESCUE",
@@ -3619,7 +3628,8 @@
    "petfinder.com",
    "adoptapet.com",
    "grantwatch.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CREEKSIDE FARM AND EQUINE RESCUE",
@@ -3637,7 +3647,8 @@
    "petfinder.com",
    "bestfriends.org",
    "petcurious.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CAROLINA PIT BULL FARM",
@@ -3691,13 +3702,15 @@
   "name": "HASTYS HAVEN INC",
   "city": "Belton",
   "ein": "844948152",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "sanctuaryfederation.org",
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "horse rescue"
  },
  {
   "name": "COMMUNITY ORGANIZATION RESCUING ANIAMLS",
