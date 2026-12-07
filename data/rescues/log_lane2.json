@@ -1077,5 +1077,18 @@
   "skipped": 23,
   "todo_left": 173,
   "note": "TX 10 pre-read + 81 guessed groups, NH 17 pre-read/guessed, IA 1 guessed; 22 marked not_rescue/rejected from site text. Search method not started: 8 TX groups got 1 search each only (nothing found), left todo. TX todo 116, NH todo 57, IA 0."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "FL",
+  "step": "3a pre-read + 3b search (lane 2, also_lanes)",
+  "groups_checked": 47,
+  "records_saved": 46,
+  "with_page": "not counted",
+  "name_only": 17,
+  "existing": 0,
+  "skipped": "3 not_rescue, 3 gone",
+  "todo_left": 544,
+  "note": "search tool yields directories only for these groups; stopped at time limit"
  }
 ]
