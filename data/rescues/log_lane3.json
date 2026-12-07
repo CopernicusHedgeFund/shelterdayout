@@ -1176,5 +1176,18 @@
   "skipped": 22,
   "todo_left": 1059,
   "note": "search method not started; context limit. Guessed-name-only rows in parts 80-96 still need full records (rows with done status, no url, in index.guessed, no from_guess)"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "CA",
+  "step": "3a-0 guessed parts 80-87 full records (lane 3)",
+  "groups_checked": 78,
+  "records_saved": 57,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 21,
+  "todo_left": 1055,
+  "note": "search method not started; guessed rows in parts 88-97 still need full records; parts 2,9,10,98,99 pre-read pages dead/mismatched, left todo"
  }
 ]

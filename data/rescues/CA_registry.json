@@ -7304,7 +7304,8 @@
    "petfinder.com",
    "jotform.com",
    "zeffy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "AMADON HILLS THOROUGHBRED FOUNDATION",
@@ -7323,7 +7324,8 @@
    "gofundme.com",
    "tailharbor.eu",
    "justgiving.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF NAPA COUNTY",
@@ -7349,7 +7351,8 @@
    "petfinder.com",
    "sthelena.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "NAPA BUNNIES",
@@ -7411,7 +7414,8 @@
    "petfinder.com",
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WOLFE RANCH RESCUE",
@@ -7435,14 +7439,15 @@
   "name": "ALL ANIMAL SEARCH AND RESCUE INC",
   "city": "Santa Clarita",
   "ein": "933373484",
-  "status": "done",
+  "status": "not_rescue",
   "recheck": "2026-12-06",
   "q": 3,
   "saw": [
    "211la.org",
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "note": "lost pet recovery"
  },
  {
   "name": "ANIMAL FOSTER NETWORK",
@@ -7684,7 +7689,8 @@
   "name": "MY DOG IS MY ROCK FOUNDATION",
   "city": "Acton",
   "ein": "842665255",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "dog training business"
  },
  {
   "name": "PILLOWS PET RESCUE",
@@ -7769,7 +7775,8 @@
   "saw": [
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PAWS FUR HOPE",
@@ -7908,13 +7915,15 @@
   "name": "FOREVER AND EVER RESCUE",
   "city": "Norco",
   "ein": "932762855",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "GENTLE GIANTS RESCUE AND ADOPTIONS INC",
   "city": "Norco",
   "ein": "270062109",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "GODS FORGOTTEN CREATURES",
@@ -7987,7 +7996,8 @@
    "adoptapet.com",
    "petfinder.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FOREVERMEOW INC",
@@ -8028,12 +8038,13 @@
   "name": "PAWS & HEARTS",
   "city": "Palm Desert",
   "ein": "912096569",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "mapquest.com"
-  ]
+  ],
+  "note": "therapy dog visits"
  },
  {
   "name": "RESCUE LYFE",
@@ -8045,7 +8056,8 @@
    "petfinder.com",
    "adoptapet.com",
    "getbuddy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SPAYING TO SAVE OUR PETS",
@@ -8110,7 +8122,8 @@
   "name": "PURROLING PAWS",
   "city": "Paso Robles",
   "ein": "933636380",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SECOND WIND RESCUE INC",
@@ -8123,7 +8136,8 @@
   "name": "SOS ANIMAL HELP INC",
   "city": "Paso Robles",
   "ein": "414770760",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "fundraising network"
  },
  {
   "name": "UN ROBLE",
@@ -8140,7 +8154,8 @@
   "name": "VALKYRIE S KINDRED KEEP",
   "city": "Paso Robles",
   "ein": "392201914",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "equine program"
  },
  {
   "name": "WOLF HYBRID ADOPTION & RESCUE",
@@ -8221,7 +8236,8 @@
   "saw": [
    "adoptapet.com",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SENIOR PET CONNECTION",
@@ -8249,7 +8265,8 @@
   "saw": [
    "adoptapet.com",
    "intellispect.co"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ZEN PET TRAINER FOUNDATION INC",
@@ -8301,7 +8318,8 @@
    "petfinder.com",
    "adoptapet.com",
    "mapquest.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "KERN ANIMAL ACCESS CLINIC",
@@ -8330,7 +8348,8 @@
    "petfinder.com",
    "adoptapet.com",
    "givebutter.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PACIFIC WATERFOWL RESCUE",
@@ -8463,7 +8482,8 @@
    "adoptapet.com",
    "petfinder.com",
    "sniffspot.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CALIFORNIA PIT BULL RESCUE",
@@ -8611,7 +8631,8 @@
    "petfinder.com",
    "adoptapet.com",
    "zeffy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FOSTER AMBASSADORS PET RESCUE INCORPORATED",
@@ -8684,7 +8705,8 @@
   "name": "DOGS WITHOUT BORDERS",
   "city": "Encino",
   "ein": "205123869",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PAWSITIVITY NOW INC",
@@ -8713,7 +8735,8 @@
    "petfinder.com",
    "adoptapet.com",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PRYORS PLANET",
@@ -8725,7 +8748,8 @@
    "adoptapet.com",
    "petfinder.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SOULMATE RESCUE",
@@ -8846,7 +8870,8 @@
   "name": "GOLDEN STATE HUMANE SOCIETY",
   "city": "Garden Grove",
   "ein": "237297778",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "low-cost veterinary clinic"
  },
  {
   "name": "M D CATS & FERALS",
@@ -8884,7 +8909,8 @@
   "name": "TONKS FELINE FOSTER",
   "city": "Garden Grove",
   "ein": "833242771",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "URBAN PANTHERS RESCUE",
@@ -8901,7 +8927,8 @@
   "saw": [
    "bizfileonline.sos.ca.gov",
    "cutemple.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BARK & MEOW FOUNDATION",
@@ -8914,7 +8941,8 @@
   "name": "CALIFORNIA CLEFT PUP RESCUE",
   "city": "Hemet",
   "ein": "872999653",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "CANINE HOPE FOR DIABETICS",
