@@ -213,7 +213,9 @@
    "zeffy.com",
    "causeiq.com",
    "philanthropy.org"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "guessed site is Collie Rescue of Greater Illinois, not this group"
  },
  {
   "name": "CHERISHED LIFE",
@@ -1550,7 +1552,8 @@
    "taxexemptworld.com",
    "getholdings.com",
    "whitewaterpub.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CENTRAL INDIANA LAB RESCUE AND ADOPTION INC",
@@ -2023,7 +2026,8 @@
    "petfinder.com",
    "nokillnetwork.org",
    "nwi.life"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SOULSTRIDE SANCTUARY INC",
@@ -2476,7 +2480,8 @@
    "petfinder.com",
    "idealist.org",
    "nokillnetwork.org"
-  ]
+  ],
+  "guess_note": "guessed site is the gift shop (felinecommunitynetworkgiftshop.com); text too thin this run"
  },
  {
   "name": "RUDYS DOG PARK INC",
@@ -2680,7 +2685,8 @@
    "adoptapet.com",
    "petfinder.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GSD RESCUE INDY INC",
@@ -2692,7 +2698,8 @@
    "chewy.com",
    "benevity.org",
    "greatnonprofits.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SAVE A DOG RESCUE",
@@ -2790,7 +2797,8 @@
    "adoptapet.com",
    "gogophotocontest.com"
   ],
-  "note": "no own site in results"
+  "note": "no own site in results",
+  "from_guess": true
  },
  {
   "name": "EMILIE BEARD FOUNDATION FOR FELINES",
@@ -3229,7 +3237,8 @@
    "petfinder.com",
    "justgiving.com",
    "wishtv.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "INKY ANIMAL RESCUE",
@@ -3391,13 +3400,14 @@
   "name": "BANDITS K9CARE INC",
   "city": "Newburgh",
   "ein": "832035864",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "propublica.org",
    "chewy.com",
    "adoptapet.com"
-  ]
+  ],
+  "note": "veterinary financial aid fund, no adoptions"
  },
  {
   "name": "K-911 LOST & FERAL DOG RESCUE INC",
@@ -3753,7 +3763,8 @@
    "chewy.com",
    "givebutter.com",
    "ngobase.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SWEET LIBERTY RANCH AND RESCUE INC",
@@ -3961,7 +3972,8 @@
    "wthr.com",
    "pages.dev"
   ],
-  "note": "no verifiable own site; a pages.dev mirror appeared, not used"
+  "note": "no verifiable own site; a pages.dev mirror appeared, not used",
+  "from_guess": true
  },
  {
   "name": "PAW STREET INC",
@@ -4021,7 +4033,8 @@
    "petfinder.com",
    "chewy.com",
    "idealist.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "INDEPENDENT SOCAL FRENCH BULLDOG RESCUE INC",
@@ -4047,7 +4060,8 @@
    "petfinder.com",
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ANGELS ACRES FARM ANIMAL SANCTUARY COMPANY",
@@ -4527,7 +4541,8 @@
    "chewy.com",
    "adoptapet.com",
    "in.gov"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BEAGLE LOVERS AND RESCUERS INC",

@@ -1958,24 +1958,6 @@
  },
  {
   "state": "IN",
-  "org": "GSD Rescue Indy",
-  "city": "Indianapolis",
-  "source": "irs",
-  "ein": "462049435",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "IN",
-  "org": "Indy Adopts",
-  "city": "Indianapolis",
-  "source": "irs",
-  "ein": "863300125",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "IN",
   "org": "Indy Dog Advocates",
   "city": "Indianapolis",
   "source": "irs",
@@ -2033,14 +2015,6 @@
  },
  {
   "state": "IN",
-  "org": "Tails And Trails Rescue",
-  "city": "Indianapolis",
-  "ein": "471123595",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "IN",
   "org": "Midamerica Border Collie Rescue Inc",
   "city": "Indianapolis",
   "ein": "651232676",
@@ -2067,14 +2041,6 @@
   "org": "Peaceful Souls Animal Rescue And Recovery",
   "city": "Indianapolis",
   "ein": "843530031",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "IN",
-  "org": "Silver Snout Senior Dog Rescue",
-  "city": "Indianapolis",
-  "ein": "882080818",
   "source": "irs",
   "checked_on": "2026-12-07"
  },
@@ -2283,15 +2249,6 @@
  {
   "ein": "352045922",
   "org": "Animals Rescue Fund Inc",
-  "city": "Muncie",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "823032937",
-  "org": "Grateful Rescue Inc",
   "city": "Muncie",
   "state": "IN",
   "source": "irs",
@@ -2864,15 +2821,6 @@
   "city": "Connersville"
  },
  {
-  "org": "Mystiques Rescues",
-  "ein": "994649965",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "city": "Connersville"
- },
- {
   "org": "Hall Foundation",
   "ein": "394327353",
   "state": "IN",
@@ -2981,15 +2929,6 @@
   "city": "Greenwood"
  },
  {
-  "org": "Cuddle Me Cat Rescue",
-  "ein": "882890268",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "city": "Greenwood"
- },
- {
   "org": "Animals Protection Association",
   "ein": "352083660",
   "state": "IN",
@@ -3042,15 +2981,6 @@
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07",
   "city": "Liberty"
- },
- {
-  "org": "DCS Feline Fixers",
-  "ein": "883249336",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "city": "Marion"
  },
  {
   "org": "Lazy Cat Lounge",
@@ -3233,15 +3163,6 @@
   "city": "Bristol"
  },
  {
-  "org": "Bandits K9Care",
-  "ein": "832035864",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "city": "Newburgh"
- },
- {
   "org": "SOS Animal Rescue",
   "ein": "823117562",
   "state": "IN",
@@ -3287,15 +3208,6 @@
   "city": "Columbus"
  },
  {
-  "org": "Lennox's Legacy Rescue",
-  "ein": "461715911",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "city": "Decatur"
- },
- {
   "org": "LLRLA",
   "ein": "414020631",
   "state": "IN",
@@ -3321,15 +3233,6 @@
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07",
   "city": "Delphi"
- },
- {
-  "org": "I Wanna Go Home Rescue",
-  "ein": "412242670",
-  "state": "IN",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "city": "Dyer"
  },
  {
   "org": "Illiana Rescue",
@@ -3399,15 +3302,6 @@
   "org": "Pet Neutering & Adoption Services Inc",
   "city": "Demotte",
   "ein": "351903815",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "IN",
-  "org": "Rush County Humane Society Inc",
-  "city": "Rushville",
-  "ein": "351965311",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -4636,6 +4530,335 @@
    "Contact the shelter to set up a meet and greet",
    "Complete the adoption"
   ],
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "351965311",
+  "org": "Rush County Humane Society Inc",
+  "city": "Rushville",
+  "url": "https://www.rushcountyhumanesociety.com/",
+  "phone": "317-512-0292",
+  "email_main": "rushcountyhumanesociety70@gmail.com",
+  "reread": true,
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "412242670",
+  "org": "I Wanna Go Home Rescue",
+  "city": "Dyer",
+  "url": "https://www.iwannagohomerescue.org/",
+  "adopt_url": "https://www.iwannagohomerescue.org/adopt/",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Indiana",
+  "included": [
+   "Temperament assessment",
+   "Up-to-date shots",
+   "Spay/neuter"
+  ],
+  "events": [],
+  "partner_locations": [
+   {
+    "name": "Petco Highland",
+    "city": "Highland",
+    "when": "Adoption events held frequently"
+   }
+  ],
+  "services": [
+   "Community education on pet care, training and spay/neuter"
+  ],
+  "about": "I Wanna Go Home Rescue is a foster-based, no-kill dog and cat rescue serving Indiana from Dyer. Animals live in foster homes while they get medical, obedience and temperament help before adoption. Every animal is assessed, vaccinated and spayed or neutered before it becomes available. The group posts animals on Facebook and Petfinder, holds frequent adoption events at Petco in Highland, and gives talks on responsible pet care.",
+  "process": [
+   "Check the group's Facebook and Petfinder pages or call to hear which dogs and cats are available",
+   "Contact the rescue and apply for the animal",
+   "Meet the animal, often at an adoption event at Petco in Highland",
+   "Complete the adoption once matched"
+  ],
+  "phone": "(708) 955-8375",
+  "email_main": "admin@iwannagohomerescue.org",
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "461715911",
+  "org": "Lennox's Legacy Rescue Inc",
+  "city": "Decatur",
+  "url": "https://www.lennoxslegacyrescue.org/",
+  "adopt_url": "https://www.lennoxslegacyrescue.org/adoption-process.html",
+  "apply_url": "https://www.lennoxslegacyrescue.org/adoption-application.html",
+  "animals": "Dogs",
+  "app_fee": "$5.00 application fee",
+  "requirements": [
+   "All pets must be current on vaccines, heartworm test and heartworm prevention",
+   "All domestic pets spayed or neutered",
+   "Willingness to attend obedience or training classes",
+   "A separate application for each dog"
+  ],
+  "surrender": "Surrender requests accepted only when space and funds allow; surrender fee $100 for dogs",
+  "about": "Lennox's Legacy Rescue in Decatur, Indiana rescues dogs and also takes in horses. It chooses the best home for each dog from a pool of written applications, so adopters are asked to answer in detail and to reapply for each dog they want. A $5 application fee applies. Because funds are limited, the group cannot take every animal it is asked to and charges a surrender fee when it does.",
+  "process": [
+   "Fill in the dog adoption application and pay the $5 application fee",
+   "Your application joins the pool for that dog",
+   "The rescue picks the home it judges best and contacts the chosen applicant",
+   "If not chosen, reapply for another dog"
+  ],
+  "email_main": "lennoxslegacy@live.com",
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "462049435",
+  "org": "GSD Rescue Indy Inc",
+  "city": "Indianapolis",
+  "url": "https://www.gsdrescueindy.org/",
+  "animals": "Dogs",
+  "focus": "German Shepherds from high-kill shelters",
+  "founded": 2011,
+  "nonprofit": "501(c)(3)",
+  "breeds": [
+   "German Shepherd"
+  ],
+  "surrender": "Does not take owner surrenders",
+  "sources": "Shepherds from high-kill shelters across the United States",
+  "about": "GSD Rescue Indy is a German Shepherd rescue based in Indianapolis, Indiana, founded in 2011. It prioritises dogs currently sitting in high-kill shelters around the country, and it does not help owners who want to surrender a pet. Its website has sections for available dogs, the adoption process, adopter requirements and ways to give.",
+  "reread": true,
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "471123595",
+  "org": "Tails and Trails Rescue",
+  "city": "Indianapolis",
+  "url": "https://tailsandtrails.org",
+  "adopt_url": "https://tailsandtrails.org/adopt",
+  "foster_url": "https://tailsandtrails.org/foster",
+  "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2014,
+  "serves": "Central Indiana",
+  "requirements": [
+   "Age 21 or older",
+   "Own your home or have landlord approval",
+   "Existing pets spayed or neutered",
+   "Dogs current on parvo/distemper, bordetella and rabies vaccines",
+   "Working references"
+  ],
+  "foster_terms": "The rescue provides all medical care and supplies; fosters provide care and affection",
+  "about": "Tails and Trails Rescue is a foster-based dog rescue in Central Indiana, founded in 2014. It is not a shelter, so dogs wait in foster homes while the group provides food, medical care and supplies. Adoptable dogs appear on its Petfinder profile. Applications take 24 to 72 hours to process as long as references answer promptly.",
+  "process": [
+   "View the adoptable dogs on Petfinder",
+   "Fill out the adoption application with complete references",
+   "Wait 24 to 72 hours for processing",
+   "Meet the dog and finish the adoption"
+  ],
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "823032937",
+  "org": "Grateful Rescue Inc",
+  "city": "Muncie",
+  "url": "https://www.gratefulrescue.org/",
+  "adopt_url": "https://www.gratefulrescue.org/adopt",
+  "foster_url": "https://www.gratefulrescue.org/foster",
+  "volunteer_url": "https://www.gratefulrescue.org/volunteering",
+  "events_url": "https://www.gratefulrescue.org/events",
+  "animals": "Dogs, Cats",
+  "focus": "Rescue and sanctuary; animals that cannot be adopted may live out their lives at the sanctuary",
+  "foster_terms": "The rescue covers medical costs; fosters provide a safe, loving home",
+  "services": [
+   "Therapy programs",
+   "Education",
+   "Thrift store"
+  ],
+  "about": "Grateful Rescue & Sanctuary is a dog and cat rescue in Muncie, Indiana. Animals live stress-free until adopted, and those who cannot be adopted may stay at the sanctuary for life. Beyond adoption it runs therapy programs, education and a thrift store. Adopters submit a dog or cat application naming the animal they want, then are contacted by phone to talk it over.",
+  "process": [
+   "Review the available dogs and cats",
+   "Submit the dog or cat adoption application naming the animal",
+   "Staff review it and phone you to discuss",
+   "Complete the adoption"
+  ],
+  "email_main": "GratefulRescue@gmail.com",
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "863300125",
+  "org": "Indy Adopts Inc",
+  "city": "Indianapolis",
+  "url": "https://www.indyadopts.org/",
+  "adopt_url": "https://www.indyadopts.org/adoptable-cats",
+  "apply_url": "https://www.indyadopts.org/application-process",
+  "animals": "Cats",
+  "focus": "Cat adoptions through Nine Lives Cafe & Cat Lounge in Fountain Square",
+  "meet": "All adoptions begin with a visit; reserve a time at Nine Lives Cafe & Cat Lounge",
+  "requirements": [
+   "Applications are completed at the cafe unless staff approve otherwise"
+  ],
+  "services": [
+   "Spay/neuter education"
+  ],
+  "about": "Indy Adopts is a cat rescue in Indianapolis that finds homes for cats through Nine Lives Cafe & Cat Lounge, the city's original cat cafe, in the Fountain Square neighborhood. It acts as a free-roaming foster home for the cats, pushes spay and neuter in the community, and raises money through the cafe. The aim is to take pressure off crowded shelters and other rescues.",
+  "process": [
+   "Reserve a visit at Nine Lives Cafe & Cat Lounge and meet the cats",
+   "Complete the adoption application at the cafe",
+   "Staff review it and match you to a cat",
+   "Take your cat home"
+  ],
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "882080818",
+  "org": "Silver Snout Senior Dog Rescue",
+  "city": "Indianapolis",
+  "url": "https://www.silversnoutrescue.com/",
+  "animals": "Dogs",
+  "focus": "Senior dogs age 8 and older, including hospice care",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Central Indiana and Southwest Florida",
+  "ages": "Seniors, 8+",
+  "sources": "Overcrowded shelters",
+  "about": "Silver Snout Senior Dog Rescue is a senior dog rescue in Indianapolis serving central Indiana and Southwest Florida. It pulls dogs aged 8 and older from overcrowded shelters and places them in foster homes with medical care while they wait for adopters. Its site also covers hospice care and a Silver Snout Center. Adoptable dogs are listed under the Dogs page.",
+  "reread": true,
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "882890268",
+  "org": "Cuddle Me Cat Rescue Inc",
+  "city": "Greenwood",
+  "url": "https://www.cuddlemecatrescue.org/",
+  "adopt_url": "https://www.cuddlemecatrescue.org/adopt",
+  "foster_url": "https://www.cuddlemecatrescue.org/foster",
+  "animals": "Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Indianapolis, Greenwood and nearby communities",
+  "hours": "Open adoption hours Saturdays 1-4 PM at Petco",
+  "partner_locations": [
+   {
+    "name": "Petco, 7565 US 31 S",
+    "city": "Indianapolis",
+    "when": "Saturdays 1-4 PM"
+   },
+   {
+    "name": "Speck's Pet Supplies Plus, 6845 Bluff Rd",
+    "city": "Indianapolis",
+    "when": ""
+   }
+  ],
+  "active_fosters": "25+ foster homes",
+  "placed": "490+ cats adopted in 2026 so far",
+  "foster_terms": "Fosters get a foster kit, food and litter and provide time and space; the rescue takes bottle babies, mothers and kittens, adults and seniors",
+  "about": "Cuddle Me Cat Rescue is a volunteer-run, foster-based cat rescue in the Indianapolis and Greenwood area. It cares for stray, abandoned and unclaimed cats and kittens in more than 25 foster homes and says it has placed over 490 cats in 2026 so far. Adoption volunteers meet adopters at Saturday hours in the Petco on US 31 South and at a Pet Supplies Plus on Bluff Road.",
+  "process": [
+   "Browse the adoptable cats online or visit an adoption center",
+   "Talk with an adoption volunteer who helps you find a match",
+   "Complete the adoption paperwork"
+  ],
+  "email_main": "cuddlemecatrescue2021@gmail.com",
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "883249336",
+  "org": "DCS Feline Fixers Inc",
+  "city": "Marion",
+  "url": "https://dcsfelinefixers.com",
+  "adopt_url": "https://dcsfelinefixers.com/adoptable-cats/",
+  "apply_url": "https://dcsfelinefixers.com/adoption-application/",
+  "animals": "Cats",
+  "nonprofit": "501(c)(3)",
+  "requirements": [
+   "Read the '3-3-3 Rule' article on the site before the application can be approved"
+  ],
+  "special": "Bonded pairs must be adopted together; special-needs cats preferably go to experienced adopters",
+  "services": [
+   "TNR"
+  ],
+  "about": "DCS Feline Fixers is a cat rescue in Marion, Indiana. It takes in cats and kittens to be vetted, fixed and adopted, and its founders also run a trap-neuter-return programme. The adoptable cats page is sorted by age group, from kittens to seniors, plus bonded pairs and special-needs cats. Applicants must read the group's 3-3-3 rule guide, which is checked on the application.",
+  "process": [
+   "Browse the adoptable cats by age group",
+   "Read the 3-3-3 Rule article and note the secret word",
+   "Complete the adoption application including that word",
+   "Staff review and approve the application"
+  ],
+  "from_guess": true,
+  "state": "IN",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "994649965",
+  "org": "Mystique's Rescues Inc",
+  "city": "Connersville",
+  "url": "https://mystiquesrescues.org",
+  "adopt_url": "https://mystiquesrescues.org/adopt.html",
+  "donate_url": "https://mystiquesrescues.org/donate.html",
+  "animals": "Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Fayette and Rush Counties, Indiana",
+  "focus": "Kittens, pregnant cats and trap-neuter-return colony guardians",
+  "fee_table": [
+   {
+    "who": "Kittens",
+    "fee": "$150"
+   },
+   {
+    "who": "Adult cats",
+    "fee": "$125"
+   }
+  ],
+  "trial_adoption": "Foster-to-adopt offered",
+  "services": [
+   "Colony Guardian TNR programme",
+   "Spay/neuter resources"
+  ],
+  "about": "Mystique's Rescues is a one-person, foster-based cat rescue in Connersville, Indiana for kittens and pregnant cats. Cats live in one dedicated cat room until they are ready for homes. It also runs the Colony Guardian TNR programme across Fayette and Rush Counties, with 57 registered guardians caring for over 300 community cats. Kitten adoption is $150 and adult cats $125, with foster-to-adopt available.",
+  "process": [
+   "Browse the adoptable cats on Petfinder or meet kittens at a community event",
+   "Message the rescue via Petfinder or Facebook, or call or text",
+   "Take your cat home, with foster-to-adopt available"
+  ],
+  "phone": "(765) 231-5044",
   "from_guess": true,
   "state": "IN",
   "source": "irs",
