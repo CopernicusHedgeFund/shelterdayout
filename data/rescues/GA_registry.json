@@ -5729,7 +5729,8 @@
   "name": "NOAHS ARC CLINIC INC",
   "city": "Rossville",
   "ein": "394671696",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3
  },
  {
   "name": "SILVER SNUGGLES SANCTUARY INC",
@@ -5741,8 +5742,14 @@
   "name": "BELLA AND BUNNYS INC",
   "city": "Roswell",
   "ein": "392096649",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "givebutter.com",
+   "jotform.com"
+  ]
  },
  {
   "name": "BRAVEHEART BULLIEZ RESCUE INC",
@@ -5760,22 +5767,40 @@
   "name": "GREAT PYRENEES RESCUE OF ATLANTA INC",
   "city": "Roswell",
   "ein": "271178380",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "MY OLD FRIENDS INC",
   "city": "Roswell",
   "ein": "611691441",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "adoptapet.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "ROSWELL ANIMAL WELFARE LEAGUE INCORPORATED",
   "city": "Roswell",
   "ein": "272982370",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "RESCUE RANCH PUPS INC",
@@ -5793,13 +5818,25 @@
   "name": "SANCTUM CATSIDIAN",
   "city": "Saint Marys",
   "ein": "424168623",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "catster.com",
+   "itch.io"
+  ]
  },
  {
   "name": "CATZ 4 LIFE INC",
   "city": "Sandy Springs",
   "ein": "332994030",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "dogdog.org"
+  ]
  },
  {
   "name": "FIXGEORGIAPETS INC",
@@ -5938,7 +5975,13 @@
   "name": "BYWAY REFUGE INC",
   "city": "Shady Dale",
   "ein": "991667559",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "bbb.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "JASPER COUNTY HUMANE SOCIETY INC",
