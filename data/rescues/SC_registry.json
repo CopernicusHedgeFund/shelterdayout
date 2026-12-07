@@ -84,13 +84,15 @@
   "name": "FROM THE HEART",
   "city": "Mt Pleasant",
   "ein": "113828139",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "petfinder.com",
    "grantwatch.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "guessed site is a wholesale jewelry business"
  },
  {
   "name": "ANIMAL SAFE HAVEN",
@@ -132,7 +134,8 @@
    "adoptapet.com",
    "lowcountrydog.com",
    "propublica.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GRATEFUL GOLDENS RESCUE OF THE LOW COUNTRY",
@@ -202,7 +205,8 @@
    "adoptapet.com",
    "guidestar.org",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "DANISH SWEDISH FARMDOG CLUB OF AMERICA INC",
@@ -239,7 +243,9 @@
   "name": "ALMOST HOME FELINE REFUGE INC",
   "city": "Mt Pleasant",
   "ein": "204243656",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guessed page looks like a template/spam page (Utah chapter, personal name); not used"
  },
  {
   "name": "ALMOST HOME AZ RESCUE INC",
@@ -330,7 +336,8 @@
    "adoptapet.com",
    "petfinder.com",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "UPSTATE ANIMAL RESCUE FOUNDATION OF SOUTH CAROLINA",
@@ -360,7 +367,8 @@
    "adoptapet.com",
    "charitynavigator.org",
    "benevity.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "D & E FARM INC",
@@ -432,7 +440,8 @@
   "name": "WESCOTT ACRES PET RESCUE",
   "city": "Columbia",
   "ein": "270842956",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "WHISKERS ANIMAL RESCUE AND SANCTUARY",
@@ -511,7 +520,9 @@
    "adoptapet.com",
    "causeiq.com",
    "bestfriends.org"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "guessed page is an empty builder template; not used"
  },
  {
   "name": "ANIMAL RESCUE CAROLINA",
@@ -619,13 +630,15 @@
   "name": "BIKINI BEACH CAT RESCUE",
   "city": "Murrells Inlet",
   "ein": "320348743",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "bestfriends.org",
    "idealist.org",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "spay/neuter and TNR only, no adoptions"
  },
  {
   "name": "SHELTERED PAWS 4 FRIENDS & NEIGHBORS INC",
@@ -873,11 +886,13 @@
   "name": "RILEYS MOON LIT ACRES INC",
   "city": "Conway",
   "ein": "335030313",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "rabbit sanctuary"
  },
  {
   "name": "KATS SPECIAL KNEADS",
