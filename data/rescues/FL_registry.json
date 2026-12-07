@@ -5913,7 +5913,9 @@
   "name": "RESCUE PETS OF FLORIDA INC",
   "city": "Lakeland",
   "ein": "462336168",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "BEST FRIENDS ANIMAL RESCUE INC",
@@ -6306,7 +6308,8 @@
   "name": "PAWS & CLAWS PET RESCUE INC",
   "city": "Chiefland",
   "ein": "465719814",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true
  },
  {
   "name": "FAWNS FAMILY SMALL DOG RESCUE INC",
@@ -6331,7 +6334,9 @@
   "name": "POOCHES IN PINES INC",
   "city": "Pembroke Pines",
   "ein": "471163823",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "AMBER ANIMAL OUTREACH",
@@ -6492,7 +6497,9 @@
   "name": "GETALONG DACHSHUND RESCUE INC",
   "city": "Greenville",
   "ein": "471907376",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "BARKY PINES ANIMAL RESCUE & SANCTUARY INC",
@@ -6687,7 +6694,8 @@
    "adoptapet.com",
    "petfinder.com",
    "idealist.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MYRAS WAY INC",
@@ -7018,7 +7026,9 @@
   "name": "POLKA DOGZ PET RESCUE",
   "city": "Oakland",
   "ein": "474808100",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "LITTLE TAILS RESCUE INC",
@@ -7031,7 +7041,9 @@
   "name": "RESCUE PAWS 4 FURRY HEARTS INC",
   "city": "Miramar",
   "ein": "474873658",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "SCOTTISH TERRIER RESCUE OF FLORIDA",
@@ -7079,7 +7091,9 @@
   "name": "TEAM MOOSE RESCUE INC",
   "city": "Cape Coral",
   "ein": "475341363",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "MARTHA DECKER MEMORIAL FUND FOR ANIMALS",
@@ -7553,7 +7567,9 @@
   "name": "FRIENDS OF STRAYS INC",
   "city": "St Petersburg",
   "ein": "592156540",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "PET RESCUE INC",
@@ -7583,7 +7599,9 @@
   "name": "CATS EXCLUSIVE INC",
   "city": "Margate",
   "ein": "592212954",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "FLAGLER HUMANE SOCIETY INC",
@@ -7881,7 +7899,9 @@
   "name": "FLORIDA POODLE RESCUE INC",
   "city": "St Petersburg",
   "ein": "593545425",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "FLORIDA COCKER SPANIEL RESCUE INC",
@@ -7908,7 +7928,9 @@
   "name": "SECOND CHANCE FOR STRAYS INC",
   "city": "Clearwater",
   "ein": "593609184",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "SIBERIAN HUSKY RESCUE OF FLORIDA INC",
@@ -7935,7 +7957,9 @@
   "name": "SUNCOAST BASSET RESCUE INC",
   "city": "Auburndale",
   "ein": "593622646",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "NORTH FLORIDA PEOPLE FOR ANIMAL WELFARE SOCIETY INC",
@@ -8161,7 +8185,9 @@
   "name": "KAMP KRITTER RESCUE FOUNDATION INC",
   "city": "Jacksonville",
   "ein": "611467958",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "non-profit dog sanctuary for medically needy, unadoptable dogs",
+  "from_guess": true
  },
  {
   "name": "LAZY PIG ANIMAL SANCTUARY",
@@ -8254,7 +8280,9 @@
   "name": "DOGS AND CATS FOREVER INC",
   "city": "Palm City",
   "ein": "650118134",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "ORCAT INC",
@@ -8501,7 +8529,9 @@
   "name": "ADOPT A CAT FOUNDATION INC",
   "city": "Juno Beach",
   "ein": "651002665",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "FLORIDA GIANT DOG RESCUE INC",
@@ -8679,7 +8709,9 @@
   "city": "Tallahassee",
   "ein": "743155160",
   "status": "done",
-  "note": "no own website found in 1-2 searches (directories only)"
+  "note": "no own website found in 1-2 searches (directories only)",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "HAVE A HEART FOR COMPANION ANIMALS INC",
@@ -9204,7 +9236,8 @@
   "saw": [
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BELLS PROMISE ANIMAL RESCUE",
@@ -9360,7 +9393,9 @@
   "name": "PAWS FUR RECOVERY INC",
   "city": "Indiantown",
   "ein": "813963161",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "KOREYMONDE CAPUCHIN RESCUE INC",
@@ -9444,7 +9479,8 @@
    "petfinder.com",
    "adoptapet.com",
    "charitynavigator.org"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "FRIENDS OF@MIAMI ANIMALS FOUNDATION INC",
@@ -9545,7 +9581,9 @@
   "name": "LEASHES END INC",
   "city": "Perry",
   "ein": "815295214",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "senior pet sanctuary; pets are not available for adoption",
+  "from_guess": true
  },
  {
   "name": "VERIPET RESCUE ASSOCIATION",
@@ -9585,13 +9623,17 @@
   "name": "NOODLES ANIMAL REFUGE",
   "city": "Deltona",
   "ein": "815483762",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "ADOPTABLE GREYTHOUNDS OF FLORIDA",
   "city": "North Port",
   "ein": "820628205",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "DUSTY TRAILS INC",
@@ -9620,7 +9662,9 @@
   "name": "SAVING WITH SOUL PET RESCUE INC",
   "city": "Crestview",
   "ein": "820788803",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "HOUSE OF THE HAPPY CATS AND DOGS INC",
@@ -9843,7 +9887,9 @@
   "name": "DOBIE RANCH RESCUE INC",
   "city": "Crystal River",
   "ein": "822425437",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "COMMUNITY HEALTH COALITION INC",
@@ -10208,7 +10254,8 @@
    "adoptapet.com",
    "petfinder.com",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "LOVE 4 CATS & TRAPPING RESCUE INC",
@@ -10341,7 +10388,9 @@
   "name": "RILEYS RESCUE OF BREVARD INC",
   "city": "Palm Bay",
   "ein": "830672501",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "HOFFMEYER ANIMAL RESCUE INC",
@@ -10516,7 +10565,9 @@
   "name": "BELLAS PROMISE PET RESCUE INC",
   "city": "Boca Raton",
   "ein": "831784256",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "NO DOG FORGOTTEN INC",
@@ -10762,7 +10813,9 @@
   "name": "PAWS FOR PUTNAM",
   "city": "Jacksonville",
   "ein": "833055521",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "DESTINATION FUREVER HOME INC",
@@ -10775,7 +10828,9 @@
   "name": "BARKING ARK FOUNDATION INC",
   "city": "Saint Cloud",
   "ein": "833104961",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "HERMIONE DUNCAN REDDY FOUNDATION INC",
