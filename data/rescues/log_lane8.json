@@ -983,5 +983,23 @@
    "VA": 0,
    "WI": 0
   }
+ },
+ {
+  "date": "2026-12-07",
+  "state": "PA",
+  "step": "3a: no pre-read parts left in VA,PA,WI,LA,MT (guessed=0); 3b: WebSearch rate limited (HTTP 429) on every call over ~5 min, stopped with nothing marked",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "PA": 129,
+   "LA": 188,
+   "MT": 82,
+   "VA": 0,
+   "WI": 0
+  }
  }
 ]
