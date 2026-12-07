@@ -93,7 +93,9 @@
   "name": "CHICAGO CAT RESCUE",
   "city": "Chicago",
   "ein": "161776565",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "HAPPY HEARTS HAVEN",
@@ -580,7 +582,9 @@
   "name": "ALIVE RESCUE",
   "city": "Chicago",
   "ein": "262230952",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "SAVE-A-VET",
@@ -705,7 +709,9 @@
   "name": "TRIO ANIMAL FOUNDATION",
   "city": "Chicago",
   "ein": "263834995",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "SAFE HOUSE ANIMAL RESCUE LEAGUE NFP",
@@ -998,7 +1004,9 @@
   "name": "FIND A HOME PET RESCUE INC",
   "city": "Naperville",
   "ein": "273309459",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "HOPE PET RESCUE INC",
@@ -1710,12 +1718,13 @@
   "city": "Ringwood",
   "ein": "363845139",
   "status": "done",
-  "q": 3,
+  "q": 0,
   "saw": [
    "mapquest.com",
    "halepetdoor.com",
    "greatnonprofits.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MIDWEST GREYHOUND ADOPTION",
@@ -1784,12 +1793,13 @@
   "city": "Addison",
   "ein": "364011572",
   "status": "done",
-  "q": 3,
+  "q": 0,
   "saw": [
    "adoptapet.com",
    "chewy.com",
    "naiaonline.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "RECYCLES ROTTS S INC",
@@ -2065,7 +2075,9 @@
   "name": "HELP SAVE PETS",
   "city": "Plainfield",
   "ein": "364342715",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guessed site is an unfilled template (lorem ipsum), no real content"
  },
  {
   "name": "SAFE HUMANE",
@@ -2334,12 +2346,13 @@
   "city": "Edwards",
   "ein": "371283121",
   "status": "done",
-  "q": 3,
+  "q": 0,
   "saw": [
    "bestfriends.org",
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "LAWRENCE COUNTY HUMANE SOCIETY",
@@ -2878,12 +2891,13 @@
   "city": "Volo",
   "ein": "394700738",
   "status": "done",
-  "q": 3,
+  "q": 0,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "alphapaw.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PURRFECTPAWSRESCUE PURRFECT PAWS RESCUE",
@@ -2962,12 +2976,13 @@
   "city": "Lemont",
   "ein": "413353488",
   "status": "done",
-  "q": 3,
+  "q": 0,
   "saw": [
    "petfinder.com",
    "getbuddy.com",
    "illinoiscomptroller.gov"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "RUFF DRAFT INC DOG RESCUE NFP",
@@ -2979,19 +2994,22 @@
   "name": "WHISKERS & HOPES",
   "city": "Chicago",
   "ein": "414017200",
-  "status": "done"
+  "status": "done",
+  "from_guess": true,
+  "q": 0
  },
  {
   "name": "COZY CRITTER RESCUE",
   "city": "Sleepy Hollow",
   "ein": "414033592",
   "status": "done",
-  "q": 3,
+  "q": 0,
   "saw": [
    "gudsy.org",
    "naiaonline.org",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "THE PAWS AND WELLNESS PROJECT",

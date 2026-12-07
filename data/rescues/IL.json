@@ -2754,31 +2754,152 @@
   "addr_pass": "2026-12-05"
  },
  {
-  "ein": "161776565",
+  "state": "IL",
   "org": "Chicago Cat Rescue",
   "city": "Chicago",
-  "state": "IL",
+  "ein": "161776565",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "foster_based": true,
+  "url": "https://www.chicagocatrescue.org/",
+  "adopt_url": "https://www.chicagocatrescue.org/adopt",
+  "foster_url": "https://www.chicagocatrescue.org/foster",
+  "donate_url": "https://www.chicagocatrescue.org/donate",
+  "events_url": "https://www.chicagocatrescue.org/events",
+  "animals": "Cats",
+  "focus": "Homeless cats and kittens, black cat awareness",
+  "serves": "Chicago and nearby suburbs within 10 miles of its foster homes",
+  "adopt_area_rule": "Adopts within about 10 miles of its Chicago foster families",
+  "nonprofit": "501(c)(3)",
+  "requirements": [
+   "Minimum adoption age 25"
+  ],
+  "meet": "All cats live in private foster homes. After a phone conversation, adopters are put in touch with the foster parents to arrange meet and greets in the foster home.",
+  "about": "Chicago Cat Rescue is an all-volunteer cat rescue in Chicago that places homeless cats and kittens through private foster homes rather than a shelter. Foster parents get veterinary care paid for by the group, and food and supplies are provided. It adopts to homes in Chicago and nearby suburbs within about 10 miles of its foster families, and adopters must be at least 25. Its annual SexyBLACK benefit, held since 2009, highlights black cats, which are often the last adopted.",
+  "process": [
+   "Contact the group about the cat you like",
+   "Have a phone conversation about what you want and your home",
+   "Be put in touch with the foster parent to schedule a meet and greet in their home",
+   "Complete the adoption with the foster"
+  ],
+  "foster_terms": "The group pays all veterinary care and also provides food and supplies; the foster provides a home",
+  "mailing": "PO Box 146338, Chicago, IL 60614",
+  "phone": "773-203-0215",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
-  "ein": "262230952",
-  "org": "Alive Rescue",
+  "state": "IL",
+  "org": "ALIVE Rescue",
   "city": "Chicago",
-  "state": "IL",
+  "ein": "262230952",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "foster_based": true,
+  "url": "https://www.aliverescue.org/",
+  "adopt_url": "https://www.aliverescue.org/adopt",
+  "apply_url": "https://www.aliverescue.org/adoption-application",
+  "foster_url": "https://www.aliverescue.org/foster-application",
+  "donate_url": "https://aliverescue.salsalabs.org/donate",
+  "animals": "Dogs, Cats, rabbits, small mammals",
+  "focus": "Old, sick and unwanted animals; no-kill",
+  "serves": "Chicagoland and southeast Wisconsin",
+  "adopt_area_rule": "Adopters must live in the Chicagoland or southeast Wisconsin area; exceptions case by case",
+  "fees": "Dogs over 6 months $375, dogs under 6 months $450, dogs over 7 years $175, cats $195, rabbits $125, small mammals $40; plus a refundable $75 training deposit for dogs",
+  "fee_table": [
+   {
+    "who": "Dogs over 6 months",
+    "fee": "$375"
+   },
+   {
+    "who": "Dogs under 6 months",
+    "fee": "$450"
+   },
+   {
+    "who": "Dogs over 7 years",
+    "fee": "$175"
+   },
+   {
+    "who": "Cats",
+    "fee": "$195"
+   },
+   {
+    "who": "Rabbits",
+    "fee": "$125"
+   },
+   {
+    "who": "Small mammals",
+    "fee": "$40"
+   }
+  ],
+  "hold_deposit": "$75 training deposit on a dog adoption, refunded after the adopter completes an approved training class within 3 months",
+  "requirements": [
+   "Minimum age 22",
+   "Current pets up to date on vaccinations and spayed or neutered",
+   "Renters must give landlord contact details",
+   "Live in Chicagoland or southeast Wisconsin",
+   "Home visit with all household members present"
+  ],
+  "home_visit": true,
+  "meet": "Most animals live in private foster homes, so adopters complete an application to arrange a meet and greet. Some dogs live at the group's Big Barn shelter.",
+  "about": "ALIVE Rescue is a no-kill animal rescue serving Chicagoland and southeast Wisconsin that focuses on old, sick and unwanted animals. It places dogs, cats, rabbits and small mammals, most from foster homes and some from its Big Barn shelter and sanctuary. It provides medical, behavioral and physical support whatever an animal's age, health or breed. People looking to adopt a rescue dog in Chicago can apply online, and adopters of dogs agree to a training class funded through a refundable deposit.",
+  "process": [
+   "Fill out the adoption application",
+   "Meet the requirements, including landlord contact if you rent",
+   "Arrange a meet and greet with the foster or at the shelter",
+   "Allow a home visit with the whole household present",
+   "Pay the adoption donation and, for a dog, the refundable training deposit"
+  ],
+  "email_main": "info@aliverescue.org",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
-  "ein": "263834995",
+  "state": "IL",
   "org": "Trio Animal Foundation",
   "city": "Chicago",
-  "state": "IL",
+  "ein": "263834995",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "url": "https://www.trioanimalfoundation.org/",
+  "adopt_url": "https://www.trioanimalfoundation.org/programs/adoption",
+  "donate_url": "https://www.trioanimalfoundation.org/donate",
+  "animals": "Dogs",
+  "focus": "Sick and injured shelter dogs treated medically and rehabilitated with therapy dogs",
+  "serves": "Chicagoland; adopts to Illinois, Wisconsin, Indiana and Michigan",
+  "adopt_area_rule": "Local to Chicagoland; homes in Illinois, Wisconsin, Indiana and Michigan",
+  "nonprofit": "501(c)(3)",
+  "requirements": [
+   "Minimum age 21",
+   "Local to the Chicagoland area",
+   "Solid references including current veterinarian",
+   "Own the home or have landlord approval",
+   "Interview by phone or email",
+   "Home visit with the whole family possible",
+   "Introduce the dog to resident animals"
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "heartworm test and treatment",
+   "parasite treatment",
+   "microchip"
+  ],
+  "sources": "Sick and abused pets left behind at open-access shelters",
+  "about": "Trio Animal Foundation is a Chicago charity that pays the medical bills of sick and injured dogs left at open-access shelters, then pairs them with its therapy dogs so they can recover emotionally and become adoptable. It also helps shelters, rescues and individuals cover medical costs and promotes spay and neuter. The group was founded in honor of Trio, a puppy who lost a back leg as dogfight bait. Dogs are adopted out spayed or neutered, vaccinated, microchipped and treated for heartworm and parasites.",
+  "process": [
+   "Fill out an adoption application",
+   "Provide solid references, including your vet",
+   "Be interviewed by a representative by email or phone",
+   "Agree to a home visit and an introduction with your whole family if requested",
+   "Introduce the dog to any resident animals",
+   "Pay the adoption donation and sign the adoption agreement"
+  ],
+  "home_visit": true,
+  "mailing": "516 North Ogden Ave. Suite 199, Chicago, IL 60642",
+  "zip": "60642",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
   "state": "IL",
@@ -2904,15 +3025,41 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "ein": "273309459",
-  "org": "Find A Home Pet Rescue Inc",
-  "city": "Naperville",
   "state": "IL",
+  "org": "Find A Home Pet Rescue",
+  "city": "Naperville",
+  "ein": "273309459",
   "source": "irs",
-  "irs_since": "2011-01",
-  "zip": "60564",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "foster_based": true,
+  "url": "https://findahomepetrescue.org",
+  "adopt_url": "https://findahomepetrescue.org/adopt/available-dogs",
+  "apply_url": "https://findahomepetrescue.org/adopt/adoption-process-for-dogs",
+  "foster_url": "https://findahomepetrescue.org/",
+  "donate_url": "https://findahomepetrescue.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Dogs and cats adopted at weekend events and from foster homes",
+  "serves": "Naperville and surrounding communities",
+  "nonprofit": "501(c)(3)",
+  "founded": 1993,
+  "meet": "Dogs are met at weekend adoption events at local pet stores and community businesses; cats can be met at the Rescue Care Center, a partner adoption center or in the foster home.",
+  "about": "Find A Home Pet Rescue is a volunteer-run dog and cat rescue in Naperville, Illinois, which its site says was established in 1993. Pets live in foster homes and at a Rescue Care Center before adoption. Most dogs are adopted at weekend adoption events held at local pet stores and community businesses, and the group offers same-day adoptions once an applicant is approved. Fosters get food, supplies and veterinary costs covered. One general application, valid for 90 days, works for any dog or any cat.",
+  "process": [
+   "Browse the available dogs or cats online",
+   "Submit the general adoption application, valid for 90 days",
+   "Meet the pet at an adoption event, the care center or a foster home",
+   "Sign the contract, pay the adoption fee and take your pet home with its medical records"
+  ],
+  "foster_terms": "The group covers food, supplies and all veterinary costs while the pet is in the foster home",
+  "volunteer_roles": [
+   "walking dogs",
+   "socializing cats",
+   "transport",
+   "remote and support roles"
+  ],
+  "email_main": "Info@findahomepetrescue.org",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
   "ein": "933982911",
@@ -4057,15 +4204,29 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "ein": "414017200",
+  "state": "IL",
   "org": "Whiskers & Hopes",
   "city": "Chicago",
-  "state": "IL",
+  "ein": "414017200",
   "source": "irs",
-  "irs_since": "2026-02",
-  "zip": "60630",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "foster_based": true,
+  "url": "https://www.whiskersandhopes.com/",
+  "adopt_url": "https://www.whiskersandhopes.com/cats-for-adoption/",
+  "animals": "Cats",
+  "focus": "Stray and abandoned cats and kittens",
+  "founded": 2025,
+  "placed": "13 cats since 2025",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "FIV/FeLV and parasite testing",
+   "treatment for illness or injury"
+  ],
+  "foster_terms": "Full financial support for the cat's care, including food, supplies and all veterinary needs",
+  "about": "Whiskers & Hopes is a volunteer-driven cat rescue in Chicago that finds stray and abandoned cats, places them in temporary foster homes and pays for their medical care. Cats are spayed or neutered, vaccinated, tested for FIV, FeLV and parasites, and treated for illness before being matched with adopters. It is not a shelter, and its site says 13 cats have been adopted since 2025. People looking to adopt a cat in Chicago can register interest on the cats for adoption page.",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
   "state": "IL",
@@ -6485,13 +6646,39 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Boxer Rebound Inc",
   "state": "IL",
+  "org": "Boxer Rebound",
   "city": "Ringwood",
   "ein": "363845139",
   "source": "irs",
+  "url": "https://www.boxerrebound.com/",
+  "adopt_url": "https://www.boxerrebound.com/adopt-a-boxer",
+  "apply_url": "https://www.boxerrebound.com/adopt-a-boxer",
+  "donate_url": "https://www.boxerrebound.com/donate",
+  "animals": "Dogs",
+  "focus": "Boxers",
+  "breeds": [
+   "Boxer"
+  ],
+  "nonprofit": "501(c)(3)",
+  "requirements": [
+   "Securely fenced yard for most Boxers (quality underground fences accepted for most)",
+   "Apartments, condos and townhomes seldom approved",
+   "Same-sex pairs generally not placed together"
+  ],
+  "home_visit": true,
+  "about": "Boxer Rebound is a volunteer-run Boxer rescue in Ringwood, Illinois that rescues, rehabilitates and rehomes Boxers. Each dog gets medical attention, behavioral support and training before placement. The group has a long-standing policy of not placing two dogs of the same sex in one adoptive home. Most Boxers go to homes with a securely fenced yard, and apartments, condos and townhomes are seldom approved. People wanting to adopt a Boxer in Illinois start with its online application.",
+  "process": [
+   "Fill out the adoption application",
+   "Phone interview with a volunteer",
+   "Meet one or more Boxers",
+   "Introduce resident dogs or cats to the Boxer",
+   "Home visit when needed",
+   "Sign the paperwork and bring the Boxer home"
+  ],
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
   "org": "Chicagoland Dog Rescue",
@@ -6611,13 +6798,45 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Secondhand Shelties Ltd",
   "state": "IL",
+  "org": "Secondhand Shelties, Ltd.",
   "city": "Addison",
   "ein": "364011572",
   "source": "irs",
+  "foster_based": true,
+  "url": "https://secondhandshelties.org",
+  "adopt_url": "https://secondhandshelties.org/adopt.htm",
+  "events_url": "https://secondhandshelties.org/events.htm",
+  "animals": "Dogs",
+  "focus": "Shetland Sheepdogs (Shelties) and occasionally other breeds",
+  "breeds": [
+   "Shetland Sheepdog"
+  ],
+  "serves": "Within about 100 miles of Chicago",
+  "adopt_area_rule": "Adopts only within roughly 100 miles of Chicago",
+  "founded": 1995,
+  "requirements": [
+   "Fenced yard (no electric fences, split rail or chicken wire; partial or broken fences not acceptable)",
+   "Signed application and reference checks before discussing available dogs",
+   "Whole family and current dogs attend the meeting"
+  ],
+  "sources": "About half are owner surrenders; the rest come from animal control, shelters or are found as strays",
+  "meet": "Foster homes contact the adopter, then the whole family and current dogs visit the dog in its foster setting. The dog cannot be taken home at the first meeting.",
+  "about": "Secondhand Shelties, Ltd. is a foster-based Shetland Sheepdog rescue in the Chicago area, incorporated in Illinois in 1995 and licensed by the Illinois Department of Agriculture. It has no facility; every dog lives in a volunteer foster home until adopted, however long that takes. About half of its Shelties are given up by owners and the rest come from animal control, shelters or the street. It adopts only within about 100 miles of Chicago and requires a securely fenced yard.",
+  "process": [
+   "Complete the adoption questionnaire and sign the application",
+   "The group checks references",
+   "Foster homes describe the Shelties that might suit your family",
+   "Take the whole family and your dogs to meet the dog in its foster setting",
+   "Go home to discuss it, then confirm the adoption"
+  ],
+  "mailing": "P.O. Box 714, Addison, IL 60101",
+  "zip": "60101",
+  "phone": "(630) 628-8322",
+  "email_main": "secondhandsheltiesltd@netzero.net",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
   "org": "Recycles Rotts S Inc",
@@ -6985,13 +7204,48 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Foster Pet Outreach",
   "state": "IL",
+  "org": "Foster Pet Outreach",
   "city": "Edwards",
   "ein": "371283121",
   "source": "irs",
+  "foster_based": true,
+  "url": "https://fosterpetoutreach.org",
+  "adopt_url": "https://fosterpetoutreach.org/pet-adoption-form/",
+  "apply_url": "https://fosterpetoutreach.org/pet-adoption-form/",
+  "foster_url": "https://fosterpetoutreach.org/foster-application/",
+  "volunteer_url": "https://fosterpetoutreach.org/volunteer-opportunities/",
+  "events_url": "https://fosterpetoutreach.org/events-calender/",
+  "animals": "Dogs, Cats",
+  "focus": "At-risk dogs and cats from high-intake shelters and owner surrenders",
+  "serves": "Peoria area, central Illinois",
+  "nonprofit": "501(c)(3)",
+  "founded": 1995,
+  "sources": "High-intake, low-adoption shelters where animals are at risk of euthanasia, plus owners who can no longer keep their pets",
+  "meet": "There is no shelter; every animal lives in a foster home. The group also attends a PetSmart adoption event in Peoria on the second Saturday of each month, 11am to 1pm.",
+  "placed": "Over 300 animals placed each year",
+  "hours": "Second Saturday of each month 11am-1pm at the Peoria PetSmart (adoption event)",
+  "requirements": [
+   "Application is shared with the pet's foster parent",
+   "Home visit",
+   "Current veterinarian is contacted"
+  ],
+  "home_visit": true,
+  "about": "Foster Pet Outreach is an all-volunteer dog and cat rescue near Peoria, Illinois, formed in 1995 after three coworkers began helping a stray cat in 1990. It has no shelter; animals wait in foster homes. It rescues animals from high-intake shelters where they risk euthanasia and takes pets from owners who can no longer care for them, placing over 300 animals a year. Donations stay local and go to foster pet care. A monthly PetSmart event in Peoria lets people meet fosters and their pets.",
+  "process": [
+   "Submit an adoption application for a specific foster pet",
+   "The pet's foster parent contacts you to talk",
+   "The group contacts your current veterinarian",
+   "A home visit is scheduled",
+   "If it is a good fit, the adoption goes ahead"
+  ],
+  "mailing": "PO Box 4, Edwards, IL 61528",
+  "zip": "61528",
+  "phone": "309-682-1122",
+  "email_main": "fpo_mail@fosterpetoutreach.org",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
   "org": "Pets Are Worth Saving (PAWS)",
@@ -7158,13 +7412,39 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "For Good Rescue",
   "state": "IL",
+  "org": "For Good Rescue",
   "city": "Volo",
   "ein": "394700738",
   "source": "irs",
+  "foster_based": true,
+  "url": "https://forgoodrescue.org",
+  "adopt_url": "https://forgoodrescue.org/adoption-process/",
+  "apply_url": "https://forgoodrescue.org/adoption-process/",
+  "animals": "Dogs",
+  "focus": "Abandoned, neglected and surrendered dogs; seniors and special needs",
+  "serves": "Lake County, Illinois",
+  "nonprofit": "501(c)(3)",
+  "home_visit": true,
+  "requirements": [
+   "Personal references contacted",
+   "Veterinary history reviewed",
+   "Home check"
+  ],
+  "meet": "Dogs live in foster homes. The group meets adopters at events such as pet store meet and greets in Lake County.",
+  "about": "For Good Rescue is a small all-volunteer, foster-based dog rescue in Lake County, Illinois, based around Volo and Lincolnshire. It takes in abandoned, neglected and surrendered companion animals and gives them medical and emotional care in foster homes before adoption. Its site lists adoptable dogs, seniors and special needs dogs, and long-term forever fosters. The group holds pet store meet and greet events, including a December holiday event at Thrive Pet Supply.",
+  "process": [
+   "Apply to adopt online",
+   "Have a conversation with the team",
+   "The group contacts your personal references and reviews your veterinary history",
+   "Complete a home check",
+   "Meet the dog and finalize the adoption"
+  ],
+  "mailing": "PO Box 16, Lincolnshire, IL 60069",
+  "zip": "60069",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
   "org": "Forgotten Paws Animal Rescue",
@@ -7176,22 +7456,98 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "WOOF Animal Rescue",
   "state": "IL",
+  "org": "Woof Animal Rescue",
   "city": "Lemont",
   "ein": "413353488",
   "source": "irs",
+  "foster_based": true,
+  "url": "https://www.woofanimalrescue.org/",
+  "adopt_url": "https://www.woofanimalrescue.org/adopt",
+  "apply_url": "https://www.woofanimalrescue.org/adopt",
+  "foster_url": "https://www.woofanimalrescue.org/foster",
+  "volunteer_url": "https://www.woofanimalrescue.org/volunteer",
+  "events_url": "https://www.woofanimalrescue.org/events",
+  "animals": "Dogs",
+  "focus": "Dogs of all ages in foster homes across Illinois",
+  "serves": "Illinois; adopts out of state too",
+  "adopt_area_rule": "Out-of-state adopters welcome if the whole household and resident dogs attend the Illinois meet and greet and the adopter arranges transport home; dogs not fully vetted need an adopter within 1 hour for partner vet visits",
+  "fees": "Puppies (0-6 months) $500, young dogs (7 months-1 year) $450, adults (1-4 years) $400, mature (5-7 years) $350, seniors (8+) $300; specialty or purebred dogs add $100",
+  "fee_table": [
+   {
+    "who": "Puppies (0-6 months)",
+    "fee": "$500"
+   },
+   {
+    "who": "Young dogs (7 months-1 year)",
+    "fee": "$450"
+   },
+   {
+    "who": "Adult dogs (1-4 years)",
+    "fee": "$400"
+   },
+   {
+    "who": "Mature dogs (5-7 years)",
+    "fee": "$350"
+   },
+   {
+    "who": "Senior dogs (8+ years)",
+    "fee": "$300"
+   }
+  ],
+  "requirements": [
+   "Minimum age 21",
+   "Everyone in the household agrees to adopt",
+   "No livestock guarding or outdoor-only dogs",
+   "Resident dogs spayed or neutered unless a vet letter says otherwise",
+   "Resident dogs current on rabies, DHPP, flea/tick and heartworm prevention with a yearly heartworm test",
+   "Vet and reference checks",
+   "Whole household including dogs at the meet and greet"
+  ],
+  "trial_adoption": "Foster-to-adopt: an approved adopter can take a dog home before all vet care is finished; the dog stays owned by the rescue until vetting is complete",
+  "meet": "Approved adopters meet the dog in Illinois with all household members and dogs present.",
+  "about": "Woof Animal Rescue is a foster-based dog rescue based in Lemont, Illinois, with foster homes across the state. Dogs get training, medical care and individual attention in foster homes until adoption. It adopts to out-of-state homes as well, as long as the household comes to an Illinois meet and greet. It offers a foster-to-adopt program for dogs that are not yet fully vetted. Fees run from $300 for seniors to $500 for puppies, with specialty breeds costing $100 more.",
+  "process": [
+   "Fill out the adoption application",
+   "Phone interview by call, text or email",
+   "Vet call and reference checks",
+   "Receive approval",
+   "Meet and greet with the whole household and resident dogs",
+   "Pay the fee and sign the agreements"
+  ],
+  "email_main": "info@woofanimalrescue.org",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
-  "org": "Cozy Critter Rescue",
   "state": "IL",
-  "city": "Sleepy Hollow",
+  "org": "Cozy Critter Rescue",
+  "city": "South Elgin",
   "ein": "414033592",
   "source": "irs",
+  "url": "https://cozycritterrescue.org",
+  "adopt_url": "https://cozycritterrescue.org/",
+  "volunteer_url": "https://cozycritterrescue.org/",
+  "events_url": "https://cozycritterrescue.org/events/",
+  "animals": "Cats, rabbits, guinea pigs, birds, reptiles",
+  "focus": "Surrendered cats and non-traditional companion animals; community rehome program",
+  "nonprofit": "501(c)(3)",
+  "surrender": "Takes owner surrenders of cats, rabbits, guinea pigs, birds, reptiles and other non-traditional pets; contact the group before bringing an animal in",
+  "services": [
+   "community rehome program",
+   "animal surrender"
+  ],
+  "meet": "Adoption events are held at Critters Pet Shop & Rescue, 582 Randall Rd, South Elgin.",
+  "about": "Cozy Critter Rescue is a 501(c)(3) rescue in South Elgin, Illinois that rescues, rehabilitates and rehomes surrendered cats and non-traditional companion animals such as rabbits, guinea pigs, birds and reptiles. It is one of the few local surrender options for these pets and runs a community rehome program for families going through life changes. Cat and guinea pig adoption events are held at Critters Pet Shop & Rescue. People looking to adopt a rescue cat or small pet in the Fox Valley can browse its adoptable animals page.",
+  "address": "582 Randall Rd, South Elgin, IL 60177",
+  "zip": "60177",
+  "phone": "(224) 856-5780",
+  "email_main": "info@cozycritterrescue.org",
+  "hours": "Response hours 9AM-5PM",
   "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "addr_pass": "2026-12-07",
+  "from_guess": true
  },
  {
   "org": "The Paws and Wellness Project",
