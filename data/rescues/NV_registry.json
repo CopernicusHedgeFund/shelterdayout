@@ -62,7 +62,8 @@
   "name": "POPPY FOUNDATION",
   "city": "Las Vegas",
   "ein": "205485159",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "PALOMINO VALLEY PET RESCUE INC",
@@ -142,7 +143,8 @@
   "name": "FORECLOSED UPON PETS INC",
   "city": "North Las Vegas",
   "ein": "263297087",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "LAS VEGAS COCKER RESCUE",
@@ -186,7 +188,7 @@
   "ein": "270461322",
   "status": "not_rescue",
   "q": 0,
-  "note": "Lipizzan horses (name)"
+  "note": "Lipizzan horses only; site shows horse rescue"
  },
  {
   "name": "HUMANE NETWORK",
@@ -222,7 +224,8 @@
   "name": "YOU GOTTA LOVE THEM INC",
   "city": "Las Vegas",
   "ein": "271313645",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "bird sanctuary focus"
  },
  {
   "name": "THOSE LEFT BEHIND FOUNDATION",
@@ -252,7 +255,8 @@
   "name": "FURGOTTEN FRIENDS DOG RESCUE INC",
   "city": "Pahrump",
   "ein": "274892371",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "DOUGLAS ANIMAL WELFARE GROUP",
@@ -300,7 +304,8 @@
   "name": "WHISKERS & TAILS RESCUE",
   "city": "Las Vegas",
   "ein": "332546176",
-  "status": "todo"
+  "status": "out_of_state",
+  "note": "site says based in Greater Houston, incorporated in Las Vegas"
  },
  {
   "name": "ANIMANITY CLUB INC",
@@ -324,7 +329,8 @@
   "name": "SAINTS OF THE WEST",
   "city": "Sparks",
   "ein": "333053550",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "PUGS & KISSES - ANIMAL RESCUE AND SANCTUARY FOR PUGS AND THEIR SMALL",
@@ -413,13 +419,14 @@
   "name": "CHUPIS CAT TREE",
   "city": "Las Vegas",
   "ein": "335016358",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "linktr.ee",
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "note": "TNR community resource only"
  },
  {
   "name": "HAPPY ACRE SANCTUARY INC",
@@ -532,7 +539,8 @@
   "name": "THAT 70S SANCTUARY",
   "city": "Las Vegas",
   "ein": "394087018",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm animal sanctuary"
  },
  {
   "name": "CUTIE PAWS",
@@ -633,7 +641,9 @@
    "jotform.com",
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "pre-read"
  },
  {
   "name": "FILOS FOUNDATION",
@@ -784,7 +794,8 @@
   "name": "SOUTHERN NEVADA BEAGLE RESCUE FOUNDATION",
   "city": "Las Vegas",
   "ein": "452576479",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "NEVADA FRENCHIE RESCUE INC",
@@ -976,7 +987,8 @@
   "name": "COLD NOSE RESCUE & SANCTUARY",
   "city": "Minden",
   "ein": "471055707",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "FURFRIENDS ANIMAL RESCUE INC",
@@ -1012,7 +1024,8 @@
   "name": "PAWSITIVE DIFFERENCE",
   "city": "Las Vegas",
   "ein": "474492798",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "LBL EQUINE RESCUE",
@@ -1054,7 +1067,8 @@
   "name": "CARSON TAHOE SPCA",
   "city": "Carson City",
   "ein": "800260449",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "WASHOE COUNTY K9 PARTNERS",
@@ -1357,7 +1371,8 @@
   "name": "TENDER LOVING COOPS",
   "city": "Las Vegas",
   "ein": "844090783",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "animal sanctuary (sponsor an animal)"
  },
  {
   "name": "TAHOE PAWS",
@@ -1514,13 +1529,15 @@
   "name": "KISS MY PAWS RESCUE",
   "city": "Las Vegas",
   "ein": "872683435",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "RSO FOUNDATION",
   "city": "Incline Vlg",
   "ein": "873044183",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "grant-making foundation and affordable vet care"
  },
  {
   "name": "FERAL AT HEART",
@@ -1556,7 +1573,8 @@
   "name": "RESCUED HEARTS RANCH",
   "city": "Zephyr Cove",
   "ein": "874804145",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "youth care-farming program"
  },
  {
   "name": "4 PAWS SAKE PET RESCUE",
@@ -1574,7 +1592,8 @@
   "name": "NEVADA HUMANE SOCIETY INC",
   "city": "Reno",
   "ein": "880072720",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "THE ANIMAL FOUNDATION",
@@ -1616,7 +1635,8 @@
   "name": "WE CARE FOR ANIMALS",
   "city": "Mesquite",
   "ein": "880348135",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "NEVADA GREYHOUNDS UNLIMITED",
@@ -1640,7 +1660,8 @@
   "name": "SUGARLAND RANCH INC",
   "city": "Reno",
   "ein": "880481591",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "ranch and dog boarding program"
  },
  {
   "name": "BRISTLECONE ANIMAL AID RESCUE AND XPRESS",
@@ -1711,13 +1732,16 @@
   "name": "VEGAS CAT RESCUE",
   "city": "Las Vegas",
   "ein": "911606075",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read; TNR-focused, no adoption steps on site"
  },
  {
   "name": "REPUGLICKIN PUG RESCUE",
   "city": "Henderson",
   "ein": "920363818",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true,
+  "note": "pre-read"
  },
  {
   "name": "ATSWAT FOUNDATION",
@@ -1821,7 +1845,8 @@
   "name": "LOST AND FOUND ANIMAL FOUNDATION",
   "city": "Las Vegas",
   "ein": "923879548",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "AMYS ARK EXOTIC ANIMAL RESCUE",
@@ -1917,7 +1942,8 @@
   "name": "LOVE MY RESCUE BABIES",
   "city": "Las Vegas",
   "ein": "934131253",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read; mostly lost-dog search and rescue"
  },
  {
   "name": "MAGIC PAW WORLD",
@@ -1947,7 +1973,8 @@
   "name": "ANIMAL ARK INC",
   "city": "Reno",
   "ein": "942991026",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "wildlife sanctuary (Animal Ark)"
  },
  {
   "name": "NEVADA OPERATION GAME THIEF CITIZENS BOARD",
@@ -1971,7 +1998,8 @@
   "name": "DONKEYS OF PAHRUMP CO",
   "city": "Pahrump",
   "ein": "991171109",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "donkey sanctuary"
  },
  {
   "name": "HOUND N PUSSY RESCUE NETWORK",
@@ -1989,7 +2017,8 @@
   "name": "PATH TO FUREVER HOME",
   "city": "Las Vegas",
   "ein": "991445470",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read"
  },
  {
   "name": "APOLLO RUBY FOUNDATION",
@@ -2061,7 +2090,8 @@
   "name": "LIVE LAUGH CATS",
   "city": "Las Vegas",
   "ein": "992945278",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "TNR and spay/neuter fundraising"
  },
  {
   "name": "PAROWAN GAP DOG RESCUE SANCTUARY",
@@ -2079,7 +2109,8 @@
   "name": "MISFIT RANCH",
   "city": "Las Vegas",
   "ein": "993387595",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read; adoption page not loaded"
  },
  {
   "name": "MILLIE JEAN RIVERA FOUNDATION",
@@ -2091,7 +2122,8 @@
   "name": "EMERALD ARK",
   "city": "Reno",
   "ein": "993591567",
-  "status": "todo"
+  "status": "done",
+  "note": "pre-read; sanctuary with adoptable dog program"
  },
  {
   "name": "SIERRA SKIES SANCTUARY FOR ANIMALS",
