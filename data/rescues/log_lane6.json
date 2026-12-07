@@ -934,5 +934,19 @@
   "todo_left": 252,
   "note": "lane 6: no pre-read OH parts left (all 26 done, guessed rows handled, address pass complete); search method 3 searches per group, Boardman to Columbia Station; no own sites found in any result list (directories only); stopped at ~136 searches",
   "_run": "lane6-s64"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OH",
+  "step": "3b",
+  "groups_checked": 7,
+  "records_saved": 7,
+  "with_page": 0,
+  "name_only": 7,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 245,
+  "note": "lane 6: no pre-read OH parts left (all 26 done, guessed rows handled); search method 3 searches per group, Columbus to Conneaut; no own sites found (directories only); stopped early, session context limit",
+  "_run": "lane6-s65"
  }
 ]
