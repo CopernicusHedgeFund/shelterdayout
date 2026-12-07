@@ -172,16 +172,41 @@ def kind_art(r, w=64):
     return art(aw if aw in ("dog", "cat") else "pets", w if aw in ("dog", "cat") else round(w * 1.7), eager=True)
 
 
+DESC_MAX = 155   # search results cut descriptions off past about this length
+
+
+def clip(text, n=DESC_MAX):
+    """Trim a description to fit a search result, ending on a whole sentence or word."""
+    text = " ".join(str(text or "").split())
+    if len(text) <= n:
+        return text
+    cut = text[:n]
+    stop = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    if stop >= 90:
+        return cut[:stop + 1]
+    return cut.rsplit(" ", 1)[0].rstrip(" ,;:(&-") + "…"
+
+
+_SHARE = ROOT / "data" / "rescue_share.png"   # 1200x630 picture shown when a page is shared; made once by build_assets when it can be drawn
+SHARE_TAGS = (f'<meta property="og:image" content="{SITE}/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+              f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/assets/share.png">') if True else ""
+
+
 def page(title, desc, body, path, head=""):
     PAGES.append(path)
     if len(title) > TITLE_MAX and title.endswith(" | " + BRAND):
         title = title[:-len(" | " + BRAND)]
+    if len(title) > TITLE_MAX:   # a very long rescue name: cut at a word, never mid-word
+        title = title[:TITLE_MAX - 1].rsplit(" ", 1)[0].rstrip(" ,:;(&-") + "…"
+    desc = clip(desc)
+    crumb = "" if ("BreadcrumbList" in head or path in ("/", "/404.html")) else crumbs_ld([("Home", "/"), (title.split(" | ")[0].split(":")[0], path)])
     top = sorted(BY, key=lambda s: -sum(1 for r in BY[s] if r["_ok"]))[:8]
     states_nav = "".join(f'<li><a href="/{slugify(STATES[s])}/">{STATES[s]} rescues</a></li>' for s in sorted(top, key=lambda s: STATES[s])) + ('<li><a href="/#states">All states</a></li>' if len(BY) > 8 else "")
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{SITE}{path}">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}{path}"><meta property="og:site_name" content="{esc(BRAND)}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css">{head}</head><body>
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}{path}"><meta property="og:site_name" content="{esc(BRAND)}">{SHARE_TAGS}
+<meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="robots" content="max-image-preview:large"><meta name="theme-color" content="#0f766e">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css">{head}{crumb}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/">{LOGO}<span>{esc(BRAND)}</span></a>
 <nav class="main"><a href="/#find">Find a rescue</a><a href="/dog-rescues/">Dog rescues</a><a href="/cat-rescues/">Cat rescues</a><a href="/breeds/">Breeds</a><a href="/foster/">Foster</a><a href="/guides/">Guides</a><a href="/about/">About</a></nav></div></header>
 <main><div class="wrap">{body}{art("paws", 300, cls="pawline")}</div></main>
@@ -407,6 +432,30 @@ def nearby(st, city, rs, kind=None, limit=8):
     pool = [x for x in BY[st] if x["_ok"] and x["city"] != city and (not kind or takes(x, kind))]
     pat = re.compile(r"\b" + re.escape(city.lower()) + r"\b")
     return [(x, None) for x in sorted([x for x in pool if pat.search(str(x.get("serves") or "").lower())][:limit], key=lambda r: r["org"])]
+
+
+def neighbors_block(st, good, kind=None, limit=8, within=300):
+    """For a state with only a few rescues: the closest rescues across the state line, so the page is still useful."""
+    if len(good) >= 5:
+        return ""
+    pts = [g for g in (_CITY_GEO.get((st, c)) for (s2, c) in CITIES if s2 == st) if g]
+    if not pts:
+        return ""
+    here = (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
+    cand = []
+    for (s2, c2), rs in CITIES.items():
+        g = _CITY_GEO.get((s2, c2))
+        if s2 == st or not g:
+            continue
+        d = miles_between(here, g)
+        if d <= within:
+            cand += [(d, r) for r in rs if not kind or takes(r, kind)]
+    cand = sorted(cand, key=lambda x: (x[0], x[1]["org"]))[:limit]
+    if not cand:
+        return ""
+    what = (kind + " rescues") if kind else "rescues"
+    return (f"<h2>The closest {what} in neighboring states</h2><p>{STATES[st]} has only a few listed {what} so far. These groups are the nearest ones across the state line, "
+            f"and many rescues adopt to homes in the next state.</p><ul class=\"grid\">" + "".join(card(r, True) for _, r in cand) + "</ul>")
 
 
 def near_links(st, city, kind=None, limit=12):
@@ -705,10 +754,12 @@ def build_states():
 {city_links}
 <h2>{sname} rescue groups by city</h2>{list_by_city(good, st)}
 {rest_html}
+{neighbors_block(st, good)}
 <h2>Questions people ask</h2>{fh}"""
         j = {"@context": "https://schema.org", "@type": "ItemList", "name": f"Animal rescues in {sname}",
              "itemListElement": [{"@type": "ListItem", "position": i, "name": r["org"], "url": f"{SITE}/rescue/{r['slug']}/"} for i, r in enumerate(good[:200], 1)]}
-        write(path, page(f"Animal Rescues in {sname}: {len(good)} {'' if irs(st) else 'Licensed '}Dog & Cat Rescue Groups | {BRAND}",
+        write(path, page(fit(f"Animal Rescues in {sname}: {len(good)} {'' if irs(st) else 'Licensed '}Dog & Cat Rescue Groups | {BRAND}", f"Animal Rescues in {sname}: {len(good)} {'' if irs(st) else 'Licensed '}Dog & Cat Rescue Groups",
+                             f"Animal Rescues in {sname}: {len(good)} Dog & Cat Rescue Groups", f"Animal Rescues in {sname}: {len(good)} Dog & Cat Rescues"),
                          f"Find a dog or cat rescue in {sname}. {len(good)} rescue groups, each {checked(st)}, with how to apply, fees and adoptable pets.",
                          body, path, ld(j) + fj + crumbs_ld([("Home", "/"), (sname, path)])))
 
@@ -739,9 +790,11 @@ def build_kind(kind):
 {banner(kind, f"{K} rescues in {sname}", f"{len(good)} {badge(st)} rescue groups in {sname} that take {plural}. {only} work only with {plural}; the rest take other animals too.")}
 <div class="prose"><p>Each group below is {'an IRS-registered charity (' + ext(reg['registry_url'], 'IRS search') + ')' if irs(st) else 'on the ' + ext(reg['registry_url'], reg['agency']) + ' list'} and has a website of its own that we read for its adoption steps, fees and how to meet its {plural}. {len(breed)} describe a focus, such as a breed, seniors or {plural} with medical needs, shown under the name.</p></div>
 <h2>{sname} {kind} rescues by city</h2>{list_by_city(good, st, kind)}
+{neighbors_block(st, good, kind)}
 <h2>Questions people ask</h2>{fh}
 <p>See also <a href="/{other}-rescues/{sslug}/">{other} rescues in {sname}</a> and <a href="/{sslug}/">all rescues in {sname}</a>.</p>"""
-        write(path, page(f"{K} Rescues in {sname}: {len(good)} {'' if irs(st) else 'Licensed '}{K} Rescue Groups | {BRAND}",
+        write(path, page(fit(f"{K} Rescues in {sname}: {len(good)} {'' if irs(st) else 'Licensed '}{K} Rescue Groups | {BRAND}", f"{K} Rescues in {sname}: {len(good)} {'' if irs(st) else 'Licensed '}{K} Rescue Groups",
+                             f"{K} Rescues in {sname}: {len(good)} {K} Rescue Groups", f"{K} Rescues in {sname}: {len(good)} Rescue Groups"),
                          f"{len(good)} {kind} rescues in {sname}, each {checked(st)}. See adoptable {plural}, adoption fees and how to apply to each rescue.",
                          body, path, fj + crumbs_ld([("Home", "/"), (f"{K} rescues", f"/{kind}-rescues/"), (sname, path)])))
         hub_cards.append(f'<li><a href="{path}">{K} rescues in {sname}</a> ({len(good)})</li>')
@@ -938,7 +991,8 @@ var p=document.createElement('p');p.textContent=d.c+', '+d.s+(d.a?' \\u00b7 '+d.
 if(!n){{var e=document.createElement('li');e.textContent='No rescue matches that yet. Try a nearby city or choose a state.';hits.appendChild(e)}}}}
 q.oninput=function(){{if(data)return show();fetch('/assets/rescues.json').then(function(r){{return r.json()}}).then(function(j){{data=j;show()}})}};}})();
 </script>"""
-    j = {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE + "/"}
+    j = {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE + "/", "description": "A free directory of dog and cat rescue groups, each checked against an official record.",
+         "publisher": {"@type": "NGO", "name": CFG["owner"], "url": CFG.get("owner_url") or "https://charitygood.org/"}}
     write("/", page("Pet Rescue Near Me: Find Dog & Cat Rescue Groups",
                     f"A free directory of {len(GOOD):,} dog and cat rescue groups, each checked against an official record. See adoptable pets, adoption fees and how to apply.",
                     body, "/", ld(j) + fj))
@@ -989,14 +1043,14 @@ def build_static():
 <h2>Add a rescue</h2><p>We add groups from official records. If your rescue is a registered charity or holds a state license and is missing, send its name and its EIN or license number.</p>
 <h2>Remove a listing</h2><p>Ask from your rescue's email address and we will take the page down.</p>
 <p class="small">We cannot help with adopting or surrendering an animal. Please contact a rescue directly.</p></div>"""
-    write("/contact/", page(f"Contact {BRAND}", f"Contact {BRAND} to correct, add or remove a rescue listing.", contact, "/contact/"))
+    write("/contact/", page(f"Contact {BRAND}: Fix, Add or Remove a Rescue Listing", f"Contact {BRAND} to correct, add or remove a rescue listing. Rescues can send updates from their own email address and we change the page within days.", contact, "/contact/"))
     privacy = f"""<div class="crumbs"><a href="/">Home</a> / Privacy</div><h1>Privacy</h1><div class="prose">
 <p>{esc(BRAND)} has no accounts and asks for no personal information to browse.</p>
 <h2>What we record</h2><p>We count page views to learn which pages are useful: the page, the time, the referring site and the kind of device and browser. We do not use advertising trackers and we do not sell or share visitor data.</p>
 <h2>Email</h2><p>If you email us, we use your address only to reply.</p>
 <h2>Rescue contact details</h2><p>Phone numbers and email addresses shown on rescue pages are the ones each rescue publishes on its own website for the public. We do not list personal names, home addresses or personal phone numbers. A rescue can ask us to change or remove its details at any time: see <a href="/contact/">contact</a>.</p>
 <h2>Links</h2><p>Links to rescue and state websites take you to sites we do not control.</p></div>"""
-    write("/privacy/", page(f"Privacy | {BRAND}", f"What {BRAND} records about visits and how rescue contact details are handled.", privacy, "/privacy/"))
+    write("/privacy/", page(f"Privacy Policy | {BRAND}", f"What {BRAND} records about visits (no accounts, no ad tracking) and how the contact details rescues publish are handled.", privacy, "/privacy/"))
     terms = f"""<div class="crumbs"><a href="/">Home</a> / Terms</div><h1>Terms of use</h1><div class="prose">
 <p>{esc(BRAND)} is a free information directory. By using it you agree to these terms.</p>
 <h2>Information only</h2><p>Listings are gathered from government records and rescues' own websites and can be out of date or wrong. Confirm everything with the rescue before you rely on it. A listing is not an endorsement, and a state license is not a guarantee of how a rescue operates.</p>
@@ -1004,7 +1058,7 @@ def build_static():
 <h2>No scraping or copying</h2><p>You may not copy, scrape or republish this directory or a substantial part of it, by hand or by automated means, without written permission. Ordinary linking and brief quotation with credit are welcome.</p>
 <h2>No warranty</h2><p>The site is provided as is, without warranties of any kind, and we are not liable for loss arising from its use, to the extent the law allows.</p>
 <h2>Changes</h2><p>We may update these terms; the current version is always on this page.</p></div>"""
-    write("/terms/", page(f"Terms of Use | {BRAND}", f"Terms for using the {BRAND} directory.", terms, "/terms/"))
+    write("/terms/", page(f"Terms of Use | {BRAND}", f"Terms for using the {BRAND} rescue directory: information only, no part in adoptions, and no scraping or copying of listings.", terms, "/terms/"))
     nf = art("lost", 240, "A puzzled dog", eager=True) + '<h1>Page not found</h1><p>That page is not here. <a href="/">Find a licensed rescue</a> or see the <a href="/guides/">guides</a>.</p>'
     (DIST / "404.html").write_text(page(f"Page not found | {BRAND}", "Page not found.", nf, "/404.html", '<meta name="robots" content="noindex">'), encoding="utf-8")
     PAGES.remove("/404.html")
@@ -1049,11 +1103,53 @@ def build_assets():
     (api / "hit.php").write_text(hit.replace(own, "if ($ref === strtolower(preg_replace('/^www\\./', '', (string)($_SERVER['HTTP_HOST'] ?? '')))) $ref = '';"), encoding="utf-8")
     (api / "impact.php").write_text(IMPACT_PHP, encoding="utf-8")
     (api / "_traffic.php").write_text((src / "_traffic.php").read_text(), encoding="utf-8")   # shared tally, so the counter covers all our sites
+    share_svg = _svg(1200, 630, '<rect width="1200" height="630" fill="#d6efe9"/><path d="M0 500q300-110 600-30t600-40v200H0z" fill="#b9e0d6"/><circle cx="1070" cy="110" r="64" fill="#fde7b0"/>'
+                     + '<g transform="translate(770 255) scale(2.3)">' + _dog(60, 60) + '</g><g transform="translate(955 270) scale(2.3)">' + _cat(60, 60) + '</g>'
+                     + _HEART.format(x=985, y=205, c="#ef6f7c") + _paw(120, 540, 2.0, "#8fcfc2", -18) + _paw(250, 575, 1.5, "#8fcfc2", 12)
+                     + f'<text x="70" y="235" font-family="DejaVu Sans,Arial,sans-serif" font-size="68" font-weight="700" fill="#143c38">{esc(BRAND)}</text>'
+                     + '<text x="70" y="310" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#1f5f58">Find a dog or cat rescue near you</text>'
+                     + '<text x="70" y="372" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" fill="#3b6f69">Every rescue checked against</text>'
+                     + '<text x="70" y="410" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" fill="#3b6f69">an official record</text>')
+    try:
+        import cairosvg
+        cairosvg.svg2png(bytestring=share_svg.encode(), write_to=str(_SHARE), output_width=1200, output_height=630)
+    except Exception:
+        pass   # no drawing library here: keep the picture already saved in data/
+    if _SHARE.exists():
+        shutil.copyfile(_SHARE, DIST / "assets" / "share.png")
     (DIST / "favicon.svg").write_text(LOGO.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '), encoding="utf-8")
     (DIST / "robots.txt").write_text(f"# {BRAND}: a free public directory. No scraping or copying (see /terms/).\nUser-agent: *\nAllow: /\nDisallow: /assets/rescues.json\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{TODAY}</lastmod></url>" for p in sorted(set(PAGES)))
     (DIST / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n', encoding="utf-8")
-    (DIST / ".htaccess").write_text("ErrorDocument 404 /404.html\nOptions -Indexes\n<IfModule mod_headers.c>\nHeader set X-Content-Type-Options \"nosniff\"\n</IfModule>\n", encoding="utf-8")
+    host = SITE.split("//", 1)[1]
+    (DIST / ".htaccess").write_text(f"""ErrorDocument 404 /404.html
+Options -Indexes
+# One address per page: always https, never www, never /index.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{{HTTPS}} !=on [OR]
+RewriteCond %{{HTTP_HOST}} !^{re.escape(host)}$ [NC]
+RewriteRule ^(.*)$ https://{host}/$1 [R=301,L]
+RewriteCond %{{THE_REQUEST}} \\s/+(.*/)?index\\.html[\\s?] [NC]
+RewriteRule ^(.*/)?index\\.html$ /$1 [R=301,L]
+</IfModule>
+<IfModule mod_headers.c>
+Header set X-Content-Type-Options "nosniff"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+# Smaller, faster pages
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml text/xml application/xml text/plain
+</IfModule>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/html "access plus 1 hour"
+ExpiresByType text/css "access plus 7 days"
+ExpiresByType image/svg+xml "access plus 30 days"
+ExpiresByType image/png "access plus 30 days"
+ExpiresByType application/json "access plus 1 hour"
+</IfModule>
+""", encoding="utf-8")
 
 
 def main():
