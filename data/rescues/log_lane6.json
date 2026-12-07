@@ -752,5 +752,19 @@
   "todo_left": 0,
   "note": "lane 6: re-verified by EIN against rescue-pages index: 0 pre-read groups todo in all six states; no parts left. Search method not run: this firing's prompt limited it to the pre-read fast path",
   "_run": "lane6-s51"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "AZ WA SC NV NE AK",
+  "step": "3a fast path",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "lane 6: re-verified by EIN against rescue-pages index: 0 pre-read groups todo in all six states; no parts left. search_lanes assigns no state to lane 6 (AZ=7, WA=15, SC=14, NV=2, NE=10, AK=5), so no search work either",
+  "_run": "lane6-s52"
  }
 ]
