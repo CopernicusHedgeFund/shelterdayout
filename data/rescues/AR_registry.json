@@ -141,7 +141,8 @@
    "petfinder.com",
    "adoptapet.com",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SOUTHERN HEARTS RESCUE LLC",
@@ -165,7 +166,8 @@
    "adoptapet.com",
    "mapquest.com",
    "causeiq.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CARLTON RESCUE - OPERATION PUPPY LOVE",
@@ -363,7 +365,8 @@
    "petfinder.com",
    "adoptapet.com",
    "idealist.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MISSISSIPPI COUNTY ANIMAL RESCUE",
@@ -499,13 +502,9 @@
   "name": "PROJECT FERAL CATS CORP",
   "city": "Cave Springs",
   "ein": "923514980",
-  "status": "done",
-  "q": 2,
-  "saw": [
-   "petfinder.com (NWA Community Cat Project, a different group)",
-   "kuaf.com",
-   "gofundme.com"
-  ]
+  "status": "not_rescue",
+  "note": "trap-neuter-return focus; site shows no adoption program",
+  "from_guess": true
  },
  {
   "name": "KL ANIMAL RESCUE ARKANSAS",
@@ -683,13 +682,9 @@
   "name": "AGAINST ALL ODDS ANIMAL RESQ INC",
   "city": "Crossett",
   "ein": "204831790",
-  "status": "done",
-  "q": 2,
-  "saw": [
-   "petfinder.com (listed in Hamilton, MO)",
-   "adoptapet.com"
-  ],
-  "note": "directories list an Against All Odds Animal Resq in Hamilton MO; none found in Crossett AR"
+  "status": "out_of_state",
+  "note": "own site places the rescue near Hamilton, Missouri",
+  "from_guess": true
  },
  {
   "name": "CROSSETT CANINE RESCUE",
@@ -845,8 +840,9 @@
   "name": "BIG PAWS OF THE OZARKS INC",
   "city": "Fayetteville",
   "ein": "464740246",
-  "status": "todo",
-  "note": "lane22: 1 search; bigpawsozarks.org looks like dog training business, needs page reader to confirm"
+  "status": "done",
+  "note": "lane22: 1 search; bigpawsozarks.org looks like dog training business, needs page reader to confirm",
+  "from_guess": true
  },
  {
   "name": "FRIENDS OF WASHINGTON COUNTY ANIMALS",
@@ -1194,7 +1190,8 @@
   "name": "HEBER SPRINGS HUMANE SOCIETY",
   "city": "Heber Springs",
   "ein": "710653244",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MEALS ON WHEELS FOR HELENA WEST HELENA DOGS",
@@ -1206,7 +1203,8 @@
   "name": "HOPE FOR PAWS INC",
   "city": "Hope",
   "ein": "464088599",
-  "status": "todo"
+  "status": "todo",
+  "guess_rejected": true
  },
  {
   "name": "ARKANSAS THOROUGHBRED RETIREMENT AND REHABILITATION FOUNDATION INC",
@@ -1646,13 +1644,9 @@
   "name": "RESCUE ROAD",
   "city": "Little Rock",
   "ein": "460945046",
-  "status": "done",
-  "q": 3,
-  "saw": [
-   "instagram.com",
-   "givelively.org",
-   "charitynavigator.org"
-  ]
+  "status": "not_rescue",
+  "note": "sends dogs to northern partners; site says it cannot adopt dogs locally",
+  "from_guess": true
  },
  {
   "name": "RESCUE TALES SANCTUARY AND REHOME",
@@ -1732,7 +1726,6 @@
   "city": "Malvern",
   "ein": "412289336",
   "status": "not_rescue",
-  "q": 0,
   "note": "Project Snip: spay/neuter by name"
  },
  {
@@ -1763,7 +1756,8 @@
   "name": "WOBBLES & STOMPS",
   "city": "Mayflower",
   "ein": "992540451",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MY ZOUY RESCUE",
@@ -1817,7 +1811,8 @@
   "name": "ROCKY RIDGE REFUGE INC",
   "city": "Midway",
   "ein": "454288863",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "KC PET RESCUE",
@@ -2049,7 +2044,8 @@
   "name": "BUBBADOG RESCUE",
   "city": "Perryville",
   "ein": "994905961",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "JEFFERSON COUNTY HUMANE SOCIETY INC",
@@ -2221,7 +2217,6 @@
   "city": "Springdale",
   "ein": "061833843",
   "status": "not_rescue",
-  "q": 0,
   "note": "spay/neuter only by name"
  },
  {
@@ -2369,7 +2364,8 @@
    "adoptapet.com",
    "petfinder.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WEST FORK ANIMAL ADVOCATES",

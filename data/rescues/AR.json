@@ -976,15 +976,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "460945046",
-  "org": "Rescue Road",
-  "city": "Little Rock",
-  "state": "AR",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "934003003",
   "org": "Stand With Strays",
   "city": "Little Rock",
@@ -1282,6 +1273,57 @@
   "ein": "825382304",
   "org": "Tails of the Forgotten Paws",
   "city": "Batesville",
+  "url": "https://www.tailsoftheforgottenpaws.org/",
+  "adopt_url": "https://www.tailsoftheforgottenpaws.org/adoptable-dogs-1",
+  "animals": "Dogs, Cats",
+  "focus": "Rescue plus sanctuary, hospice, senior and medical-needs dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 1997,
+  "fees": "Puppies and dogs up to 3 years $485; dogs 3 to 5 years $385; dogs over 5 years $285; cats $285; kittens too young to sterilize $175",
+  "fee_table": [
+   {
+    "who": "Puppies and dogs up to 3 years",
+    "fee": "$485"
+   },
+   {
+    "who": "Dogs 3 to 5 years",
+    "fee": "$385"
+   },
+   {
+    "who": "Dogs over 5 years",
+    "fee": "$285"
+   },
+   {
+    "who": "Cats (fully vetted)",
+    "fee": "$285"
+   },
+   {
+    "who": "Kittens too young to sterilize",
+    "fee": "$175"
+   }
+  ],
+  "meet": "Approved adopters book a private meet and greet held twice a month at a Pet Supplies Plus store in Lake in the Hills, Illinois, and take the animal home the same day. Public events every other Saturday are outreach only; no animals are placed there.",
+  "about": "Tails of the Forgotten Paws is a volunteer-run dog and cat rescue and sanctuary, listed in Batesville, Arkansas, that says it has worked since 1997. Besides adoptable puppies, adult dogs and cats, it keeps sanctuary, senior, hospice and medical cases. It has no paid staff and cares for more than 200 animals. Adopters apply online, sign a contract and reserve a meet and greet before taking an animal home.",
+  "process": [
+   "Submit the adoption application and wait for an approval email, usually within 3 to 5 days",
+   "Read, sign and return the adoption contract linked in the approval email",
+   "Reserve a meet and greet date, or commit to foster-to-adopt or fostering",
+   "Attend your private meet and greet and adoption event",
+   "Sign the final paperwork and take your animal home"
+  ],
+  "requirements": [
+   "Signed adoption contract",
+   "Refundable reservation deposit",
+   "Animal must be returned to the rescue if the adoption fails"
+  ],
+  "return_policy": "Every adopted animal must be returned to the rescue if the adoption does not work out; giving away, selling or surrendering it elsewhere breaches the contract.",
+  "trial_adoption": "Foster-to-adopt available",
+  "services": [
+   "Sanctuary and hospice care"
+  ],
+  "email_main": "Info@TailsoftheForgottenPaws.org",
+  "phone": "(847) 961-2133",
   "state": "AR",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -1300,6 +1342,41 @@
   "ein": "200311119",
   "org": "Beebe Humane Society",
   "city": "Beebe",
+  "url": "https://beebehumanesociety.org",
+  "adopt_url": "https://beebehumanesociety.org/adopt",
+  "animals": "Dogs",
+  "focus": "Rescue dogs from White County, Arkansas, transported to adopters in New England",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2000,
+  "serves": "Adopters from Pennsylvania to Maine; other areas by arrangement",
+  "adopt_area_rule": "Adopters mainly in the Northeast; outside that area, contact the group to discuss",
+  "fees": "Adoption fee varies with the dog's age and needs (amount not posted)",
+  "included": [
+   "Spay or neuter",
+   "Vaccinations up to date",
+   "Microchip"
+  ],
+  "requirements": [
+   "Application review",
+   "Meet and greet with the dog",
+   "Reference and landlord checks where they apply",
+   "Signed adoption agreement",
+   "Landlord approval or proof pets are allowed for renters"
+  ],
+  "return_policy": "If an adoption does not work out, contact the group, which arranges the dog's safe return.",
+  "meet": "Meet and greets are part of every adoption; adopters are encouraged to bring a current dog to check compatibility.",
+  "transport": "Dogs are transported from Arkansas to adopters in New England.",
+  "about": "Beebe Humane Society is a dog rescue founded in February 2000 that serves White County, Arkansas, answering cruelty and neglect cases beyond the city limits. It works from private and foster homes, and says it often runs at capacity. Many dogs are vetted and transported to adopters in the Northeast. Adopters apply, meet the dog, pass reference checks and sign an agreement, a process that takes a few days to a week.",
+  "process": [
+   "Submit an adoption application, usually reviewed within a few days",
+   "Meet and greet with the dog, bringing your own dog if you have one",
+   "Reference and landlord checks where they apply",
+   "Final approval and signed adoption agreement"
+  ],
+  "email_main": "desphousedogs@aol.com",
+  "phone": "(501) 882-5281",
+  "zip": "72012",
   "state": "AR",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -1500,6 +1577,16 @@
   "ein": "844177986",
   "org": "Mended Paws Sanctuary",
   "city": "Blytheville",
+  "url": "https://mendedpaws.org",
+  "animals": "Dogs",
+  "focus": "No-kill rescue for dogs with medical and emotional needs",
+  "nonprofit": "501(c)(3)",
+  "founded": 2018,
+  "foster_based": false,
+  "serves": "Mississippi County, Arkansas",
+  "about": "Mended Paws Sanctuary is a no-kill dog rescue in rural Mississippi County, Arkansas, that began in 2018 taking dogs the local humane society lacked the resources to save. It focuses on dogs with medical and emotional needs, some of whom may never be adoptable and stay at the sanctuary. It also helps the county sheriff's office investigate animal abuse cases and places rehabilitated dogs in homes.",
+  "phone": "870-740-1532",
+  "zip": "72315",
   "state": "AR",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -1590,15 +1677,6 @@
   "ein": "393055687",
   "org": "County Line Canine Rescue",
   "city": "Cave City",
-  "state": "AR",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "923514980",
-  "org": "Project Feral Cats",
-  "city": "Cave Springs",
   "state": "AR",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -1698,15 +1776,6 @@
   "ein": "813925323",
   "org": "Underdog Rescue of Arkansas",
   "city": "Cotton Plant",
-  "state": "AR",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "204831790",
-  "org": "Against All Odds Animal Resq",
-  "city": "Crossett",
   "state": "AR",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -2131,11 +2200,43 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "House of Little Dogs Inc",
   "ein": "474096593",
+  "org": "House of Little Dogs",
+  "city": "West Fork",
+  "url": "https://www.houseoflittledogs.com/",
+  "apply_url": "https://www.houseoflittledogs.com/?page_id=186",
+  "donate_url": "https://www.houseoflittledogs.com/?page_id=204",
+  "animals": "Dogs",
+  "focus": "Senior and special-needs little dogs",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "serves": "Northwest Arkansas; long-distance adopters considered",
+  "fees": "No adoption fee; donations welcome",
+  "adopt_area_rule": "Adoptions outside Northwest Arkansas are possible",
+  "home_visit": true,
+  "requirements": [
+   "One-page application",
+   "Interview in the adopter's home",
+   "Landlord details if renting",
+   "Veterinarian details"
+  ],
+  "about": "House of Little Dogs Rescue and Sanctuary rescues small dogs from local shelters that need medical or behavioral help, and also takes owner surrenders and dogs from other rescues. It focuses on senior and special-needs little dogs, and keeps some very old or chronically ill dogs for life as a sanctuary. Dogs are placed with adopters after an application and a home interview, with no adoption fee.",
+  "process": [
+   "Complete the one-page adoption application",
+   "An interview takes place in your home",
+   "Approved adopters take the dog home with no fee",
+   "Long-distance applicants are welcome to inquire"
+  ],
+  "services": [
+   "Sanctuary for senior and special-needs dogs",
+   "Owner surrender intake",
+   "Foster program"
+  ],
+  "mailing": "P.O. Box 228, Fayetteville, AR 72702-0228",
+  "zip": "72702",
+  "email_main": "houseoflittledogs@gmail.com",
   "state": "AR",
   "source": "irs",
-  "city": "West Fork",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },
@@ -2277,6 +2378,197 @@
   "state": "AR",
   "source": "irs",
   "city": "Mulberry",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "464740246",
+  "org": "Big Paws of the Ozarks",
+  "city": "Fayetteville",
+  "url": "https://www.bigpawsozarks.org/",
+  "adopt_url": "https://www.bigpawsozarks.org/adopt",
+  "apply_url": "https://www.bigpawsozarks.org/adoption-application",
+  "foster_url": "https://www.bigpawsozarks.org/foster",
+  "events_url": "https://www.bigpawsozarks.org/events",
+  "animals": "Dogs",
+  "focus": "Large dogs in crisis, plus dog training",
+  "foster_based": true,
+  "founded": 2016,
+  "serves": "Northwest Arkansas",
+  "meet": "Meet and greets are held with the adopter's current pets present; the group has a Fayetteville facility with large dog runs and space for meetings.",
+  "placed": "2,200+ adoptions since 2016; 522+ dogs rescued in 2025",
+  "foster_terms": "Fosters provide space, time and food; the group covers veterinary care; a foster stay is typically 1 to 2 months.",
+  "about": "Big Paws of the Ozarks is a foster-based dog rescue in Fayetteville, Arkansas, that began in 2016 as a rescue for big dogs. It takes dogs from neglect, abandonment and crowded shelters, and every dog is fostered, vetted and behaviorally assessed before placement. Since 2022 it has had a Fayetteville facility with dog runs, and it also runs a paid dog training program. It reports more than 2,200 adoptions since 2016.",
+  "process": [
+   "Complete the short online application; reviews take 1 to 2 business days",
+   "Talk by phone with the group about fit, lifestyle and possible matches",
+   "Meet and greet, including introducing your current pets",
+   "Finalize the adoption and receive ongoing support"
+  ],
+  "included": [
+   "Full medical vetting",
+   "Behavioral assessment",
+   "Foster-based personality insights",
+   "Post-adoption support"
+  ],
+  "services": [
+   "Dog training and board and train",
+   "Community pack walks",
+   "Training help resources"
+  ],
+  "volunteer_roles": [
+   "Foster",
+   "Community pack walks"
+  ],
+  "address": "71 Colt Square Dr., Fayetteville, AR 72703",
+  "zip": "72703",
+  "phone": "(479) 316-6045",
+  "email_main": "info@bigpawsoftheozarks.org",
+  "state": "AR",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "710653244",
+  "org": "Heber Springs Humane Society",
+  "city": "Heber Springs",
+  "url": "https://www.heberspringshumanesociety.com/",
+  "adopt_url": "https://www.heberspringshumanesociety.com/adoptions",
+  "volunteer_url": "https://www.heberspringshumanesociety.com/volunteer",
+  "donate_url": "https://www.heberspringshumanesociety.com/donate",
+  "animals": "Dogs, Cats",
+  "focus": "No-kill shelter for Cleburne County",
+  "nonprofit": "501(c)(3)",
+  "founded": 1980,
+  "foster_based": false,
+  "serves": "Cleburne County, Arkansas",
+  "fees": "Dogs $125 and cats $75 unless special circumstances",
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$125"
+   },
+   {
+    "who": "Cats",
+    "fee": "$75"
+   }
+  ],
+  "hours": "Fall hours: Tuesday to Saturday 12:00 to 4:30 pm; closed Sunday and on Thanksgiving, Christmas and New Year's Day",
+  "meet": "Adoptions are by appointment only. After an application is approved, a volunteer calls within 2 to 3 business days to set a one-hour meet and greet; dog meetings are outside in a dog park when weather allows and an existing dog may come along.",
+  "requirements": [
+   "Application approved before meeting a pet",
+   "Puppies under 6 months and kittens under 4 months must be spayed or neutered later, with proof emailed to the shelter",
+   "Bring a leash and harness for a dog, or a carrier for a cat"
+  ],
+  "placed": "467 animals came through in 2023; 423 were adopted",
+  "about": "Heber Springs Humane Society is a no-kill animal shelter serving Cleburne County, Arkansas, and says it has operated since 1980. It takes in homeless dogs and cats, gives them food, shelter and medical care, and places them by appointment. A thrift shop and aluminum-can recycling help pay costs. In 2023 it reported 467 dogs and cats arriving and 423 adopted. The shelter is open Tuesday to Saturday afternoons.",
+  "process": [
+   "Complete the online or paper adoption application",
+   "A volunteer contacts you within 2 to 3 business days after approval",
+   "Attend a one-hour appointment meet and greet",
+   "Pay the fee and sign paperwork at adoption; already-fixed animals can often go home the same day",
+   "Young animals return later for spay or neuter, with proof sent to the shelter"
+  ],
+  "volunteer_roles": [
+   "Dog walking",
+   "Socializing puppies",
+   "Thrift store",
+   "Transport to vets and rescues",
+   "Fundraisers and adoption events"
+  ],
+  "services": [
+   "Thrift shop",
+   "Foster care application"
+  ],
+  "address": "49 Shelter Lane, Heber Springs, AR 72543",
+  "mailing": "P.O. Box 401, Heber Springs, AR 72543",
+  "zip": "72543",
+  "phone": "501-362-7322",
+  "email_main": "Shelter@heberspringshumanesociety.com",
+  "state": "AR",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "992540451",
+  "org": "Wobbles & Stomps",
+  "city": "Mayflower",
+  "url": "https://www.wobblesandstomps.org/",
+  "adopt_url": "https://www.wobblesandstomps.org/adopt",
+  "donate_url": "https://www.wobblesandstomps.org/donate",
+  "animals": "Dogs, Cats",
+  "focus": "Special-needs and disabled companion animals",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "fees": "Sliding-scale adoption fee",
+  "requirements": [
+   "Adoption application",
+   "Veterinary references",
+   "Adoption fee on a sliding scale"
+  ],
+  "meet": "Adoptable animals live with the group for months or years and are listed on its adoptions page.",
+  "about": "Wobbles & Stomps is a special-needs animal sanctuary in Mayflower, Arkansas, that gives dogs and cats with lifelong disabilities a safe home and also provides medical fostering. It works to rehabilitate and rehome animals that would otherwise face poor outcomes, from newborns to injury recovery cases. Residents who would do better with more individual attention can be adopted through an application that asks for vet references and a sliding-scale fee.",
+  "process": [
+   "Browse the adoptable animals on the adoptions page",
+   "Submit an adoption application with veterinary references",
+   "Agree an adoption fee on the sliding scale",
+   "Placement into the approved home"
+  ],
+  "mailing": "P.O. Box 222, Mayflower, AR 72106",
+  "zip": "72106",
+  "email_main": "wobblestomp@gmail.com",
+  "services": [
+   "Medical fostering",
+   "Special-needs sanctuary"
+  ],
+  "state": "AR",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "454288863",
+  "org": "Rocky Ridge Refuge",
+  "city": "Midway",
+  "url": "https://rockyridgerefuge.com",
+  "adopt_url": "https://rockyridgerefuge.com/adoptables/",
+  "apply_url": "https://rockyridgerefuge.com/adoption-form/",
+  "animals": "Dogs",
+  "focus": "Dogs and other animals with medical, abuse or neglect histories",
+  "nonprofit": "501(c)(3)",
+  "foster_based": false,
+  "adopt_area_rule": "Adopts out of state where transport can be arranged",
+  "transport": "Out-of-state adoptions where transport can be arranged",
+  "meet": "The refuge is not set up for visitors or volunteers; adopters start by requesting an application by email.",
+  "about": "Rocky Ridge Refuge is a small animal refuge in Midway, Arkansas, run by one person who has worked as a veterinary technician and dog trainer. It cares for dogs and other animals, often with medical, abuse or neglect histories, and lists current adoptable dogs on its site. It adopts out of state when transport can be arranged. It does not take visitors or volunteers, and a pet therapy program is also part of its work.",
+  "process": [
+   "Request an adoption application by email",
+   "Complete and return the adoption form",
+   "Arrange transport if you live out of state"
+  ],
+  "mailing": "P.O. Box 105, Midway, AR 72651",
+  "zip": "72651",
+  "email_main": "lurch372003@yahoo.com",
+  "state": "AR",
+  "source": "irs",
+  "checked_on": "2026-12-07",
+  "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "994905961",
+  "org": "Bubbadog Rescue",
+  "city": "Perryville",
+  "url": "https://www.bubbadogrescue.org/",
+  "animals": "Dogs",
+  "focus": "Stray dogs, rehabilitation and spay/neuter outreach",
+  "foster_based": false,
+  "about": "Bubbadog Rescue is a volunteer dog rescue in Perryville, Arkansas, that says it rescues and rehabilitates stray dogs, looks for homes for dogs in its care and promotes spay and neuter to prevent future homelessness. Its website describes a no-kill policy, community outreach and an adoption program but gives no fees or application steps.",
+  "phone": "501.391.6120",
+  "email_main": "bubbadogrescue@gmail.com",
+  "state": "AR",
+  "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  }
