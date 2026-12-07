@@ -660,5 +660,18 @@
   "skipped": 0,
   "todo_left": 292,
   "note": "lane 5: no pre-read parts or address pass left in lane-5 states (only 2 TN reread records); NC 4 groups searched q=2 each, 3 had own sites read via reader; stopped early, search results use heavy context"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "NC",
+  "step": "3b search",
+  "groups_checked": 3,
+  "records_saved": 3,
+  "with_page": 2,
+  "name_only": 1,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 289,
+  "note": "lane 5: no pre-read parts or address pass left in lane-5 states; searched NC groups with 2-3 searches each, 2 own sites read via reader; stopped early, search results use heavy context"
  }
 ]
