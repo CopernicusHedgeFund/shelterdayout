@@ -90,5 +90,19 @@
   "todo_left": 190,
   "searches": 21,
   "note": "Searched 11 VA groups (2 WebSearch each; 21 calls incl. 1 AWLA Alexandria). Own site found for Animal Welfare League of Alexandria (alexandriaanimals.org): home page read, inner pages failed twice in page reader, saved with url + reread:true. Animal Welfare League of Arlington is already an existing listing. Then WebSearch returned HTTP 429 rate limit for every call; stopped, rest left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "VA",
+  "step": "3b search method (lane 22)",
+  "groups_checked": 7,
+  "records_saved": 6,
+  "with_page": 0,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 183,
+  "searches": 28,
+  "note": "7 Fairfax groups, 3 WebSearch each (Whiskers Paws and Love: own site read via page reader, education nonprofit -> not_rescue). Then WebSearch returned HTTP 429 on every call incl. after 65s and 100s waits; stopped, rest left todo."
  }
 ]
