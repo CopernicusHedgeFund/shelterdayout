@@ -4374,7 +4374,8 @@
   "name": "SADDLEBRED RESCUE INC",
   "city": "Hardwick",
   "ein": "204675891",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horse rescue"
  },
  {
   "name": "TURTLE RESCUE OF NEW JERSEY INC",
@@ -5217,7 +5218,8 @@
   "city": "Bloomingdale",
   "ein": "223402212",
   "status": "todo",
-  "note": "IRS site mismatch: page is a Florida vet clinic, needs search"
+  "note": "guessed site is a Florida vet clinic, wrong org",
+  "guess_rejected": true
  },
  {
   "name": "BLOOMSBURY HERD",
@@ -5961,7 +5963,8 @@
   "city": "Summit",
   "ein": "221818304",
   "status": "todo",
-  "note": "IRS site mismatch: Wisconsin vet clinic, needs search"
+  "note": "guessed site is a Wisconsin vet clinic, wrong org",
+  "guess_rejected": true
  },
  {
   "name": "JORDYS FELINE FOUNDATION INC",

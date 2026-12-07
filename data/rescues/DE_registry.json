@@ -84,7 +84,8 @@
   "name": "CLASSIC CATS CORPORATION",
   "city": "Clayton",
   "ein": "270494350",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "BLIND DOG RESCUE ALLIANCE",
@@ -386,13 +387,15 @@
   "name": "NATIONAL HUMANE SOCIETY",
   "city": "Newark",
   "ein": "582399783",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "sweepstakes fundraiser site, no adoptions"
  },
  {
   "name": "WORLD ANIMAL ORGANIZATION",
   "city": "Dover",
   "ein": "612342737",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "international advocacy/education, no adoptions"
  },
  {
   "name": "DUMPSTER CATS RESCUE LEAGUE INC",
@@ -513,7 +516,8 @@
   "name": "COMMUNITY CAT ACTION LEAGUE INC",
   "city": "Cheswold",
   "ein": "854054545",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "TNR trap loans and spay/neuter fund only, no adoptions"
  },
  {
   "name": "PETLANTHROPY ANIMAL CARE HEALTH & LIFESAVING SOCIETY",
@@ -568,7 +572,8 @@
   "name": "HUMANE ANIMAL PARTNERS INC",
   "city": "Wilmington",
   "ein": "882921386",
-  "status": "todo"
+  "status": "existing",
+  "note": "Humane Animal Partners (Wilmington/Stanton/Rehoboth campuses) in data/sweep/DE.json"
  },
  {
   "name": "H & W SANCTUARY FOUNDATION",
