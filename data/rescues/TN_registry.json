@@ -301,7 +301,8 @@
   "name": "ALIVE RESCUE MEMPHIS",
   "city": "Memphis",
   "ein": "465762012",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "ALL HEART ANIMAL RESCUE",
@@ -381,13 +382,25 @@
   "name": "LADIES FIRST DOG RESCUE",
   "city": "Memphis",
   "ein": "334766755",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "welovedoodles.com"
+  ]
  },
  {
   "name": "MEMPHIS ANIMAL ADVOCATES INC",
   "city": "Memphis",
   "ein": "812207026",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "propublica.org",
+   "adoptapet.com",
+   "getholdings.com"
+  ]
  },
  {
   "name": "MEWTOPIA CAT RESCUE",
@@ -405,43 +418,80 @@
   "name": "MID-SOUTH COCKER SPANIEL RESCUE",
   "city": "Memphis",
   "ein": "208960537",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "jotform.com"
+  ]
  },
  {
   "name": "PUDDY TAT PROTECTORS INC",
   "city": "Memphis",
   "ein": "621616734",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "zeffy.com",
+   "atlasobscura.com"
+  ]
  },
  {
   "name": "PURRFECT MATCH CAT ADOPTIONS",
   "city": "Memphis",
   "ein": "412076215",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "RACHELS RACCOON REHABILITATION & EDUCATION",
   "city": "Memphis",
   "ein": "331697325",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Rachel's Raccoon Rehabilitation (wildlife), no search needed"
  },
  {
   "name": "REAL GOOD DOG RESCUE",
   "city": "Memphis",
   "ein": "061798475",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "SECOND NATURE",
   "city": "Memphis",
   "ein": "900367341",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "SOCIETY OF THE PREVENTION OF CRUELTY TO ANIMALS SPCA OF MEMPHIS",
   "city": "Memphis",
   "ein": "300130057",
-  "status": "todo"
+  "status": "done",
+  "q": 4,
+  "saw": [
+   "causeiq.com",
+   "petfinder.com",
+   "aspca.org"
+  ]
  },
  {
   "name": "STREETDOG FOUNDATION INC",
@@ -459,13 +509,25 @@
   "name": "TINY LIVES KITTEN RESCUE",
   "city": "Memphis",
   "ein": "415209043",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "UNCHAIN MEMPHIS",
   "city": "Memphis",
   "ein": "392189225",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "UNITY FOR ANIMALS",
@@ -477,7 +539,13 @@
   "name": "WOOF RIVER ANIMAL RESCUE INC",
   "city": "Memphis",
   "ein": "810941919",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "idealist.org",
+   "jotform.com"
+  ]
  },
  {
   "name": "ADOPT A GOLDEN KNOXVILLE INC",
