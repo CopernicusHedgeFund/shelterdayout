@@ -163,5 +163,22 @@
   "skipped": 0,
   "todo_left": 107,
   "note": "SC has 0 todo; VT 60 todo untouched (CT is first in lane order). 3 WebSearch calls per group (4 for a few weak result sets); q and saw on every row. Own sites found and read with the page reader: Halfway Home Rescue (full record, city North Haven per site), OPIN Outreach to Pets in Need (full record, site on a squarespace host). New England Airedale Rescue has a Google Sites page the reader could not load twice (ok false), saved with url and reread true. Tails of Joy is a therapy-animal group (own site read) so marked not_rescue. MEOW Cat Rescue (Kirkland WA) turned up for MEOW Inc Litchfield; reader showed it is a different group so MEOW Inc was saved name-only. Stopped near the ~200 search limit; remaining groups left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "lane": 14,
+  "state": "CT",
+  "step": "search method 3b",
+  "groups_checked": 14,
+  "searches_run": 46,
+  "records_saved": 14,
+  "with_page": 0,
+  "name_only": 13,
+  "reread": 1,
+  "not_rescue": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 93,
+  "note": "SC has 0 todo. Short run: each search result list is very long, so I stopped at 14 groups to stay honest. All 14 have q and saw. All About the Dogs Rescue has its own site (allaboutthedogs2022.rescueme.org, from a directory result) saved with url and reread true because the page-reader dispatch was refused by the permission classifier; I did not work around it. Starelief and Pet Assistance (West Haven) searched twice only, left todo."
  }
 ]
