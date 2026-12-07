@@ -315,5 +315,19 @@
   "skipped": 4,
   "todo_left": 168,
   "note": "Lane 16 run (Dec 7 night): IN finished (17 groups: 16 name-only, 1 not_rescue) then KY 36 groups (33 saved, 3 not_rescue: Old Friends horses, quail club by name, Off Course equine). 148 WebSearch calls that counted, 3 per group except where a not_rescue or Pike County Humane Society's own site (sites.google.com/pikehumanesociety.org) was found early. Pike saved with url + reread:true: page reader dispatch denied by the auto-mode classifier, not worked around. No other group's own website showed in any result list. Search tool rate-limited (429) at start for several minutes. Stopped near the ~200-call allowance; KY 142 and ND 26 still todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "KY",
+  "step": "3b search method (lane 16)",
+  "groups_checked": 7,
+  "searches": 21,
+  "records_saved": 7,
+  "with_page": 0,
+  "name_only": 7,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 135,
+  "note": "Search tool returned 429 at the start for several minutes (waited, then recovered). 7 KY groups searched 3 times each, none showed an own website (directories only), saved name-only. Stopped on context budget; remaining KY todo and ND 26 left todo."
  }
 ]
