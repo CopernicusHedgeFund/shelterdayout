@@ -673,22 +673,33 @@
   "name": "BAND FOR ANIMALS INC",
   "city": "Fairfax",
   "ein": "825471014",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "BARK PURR AND LOVE",
   "city": "Fairfax",
   "ein": "422310703",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "no relevant results"
+  ]
  },
  {
   "name": "CATS RULE FELINE RESCUE",
   "city": "Fairfax",
   "ein": "205010843",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "ngobase.org"
+  ]
  },
  {
   "name": "FANCY CATS RESCUE TEAM",
@@ -700,15 +711,24 @@
   "name": "FELINE ARK",
   "city": "Fairfax",
   "ein": "422055573",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "HELPING HOMELESS FELINES",
   "city": "Fairfax",
   "ein": "471773033",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "HOMEWARD TRAILS ANIMAL RESCUE INCORPORATED",
@@ -732,8 +752,13 @@
   "name": "MUTT LOVE RESCUE INC",
   "city": "Fairfax",
   "ein": "900580604",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "jotform.com"
+  ]
  },
  {
   "name": "NOVA PETS ALIVE",
@@ -757,8 +782,9 @@
   "name": "WHISKERS PAWS AND LOVE",
   "city": "Fairfax",
   "ein": "883386331",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "own site (whiskerspawslove.org) shows an education nonprofit, not an adopting rescue"
  },
  {
   "name": "AKITA RESCUE-MID ATLANTIC COAST INC",
