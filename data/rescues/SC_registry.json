@@ -2729,7 +2729,9 @@
   "name": "CHARLESTON ANIMAL SOCIETY",
   "city": "N Charleston",
   "ein": "576021863",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "Already our listing: Charleston Animal Society (North Charleston)"
  },
  {
   "name": "SEARCH AND RESCUE DOGS OF GEORGIA",
@@ -2807,25 +2809,49 @@
   "name": "BOYKIN SPANIEL RESCUE",
   "city": "Boiling Spgs",
   "ein": "631260575",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "benevity.org",
+   "greatnonprofits.org",
+   "adobe.com"
+  ]
  },
  {
   "name": "NEW BEGINNINGS SHEPHERD RESCUE",
   "city": "Holly Hill",
   "ein": "680655252",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "FAITH AND HOPE SANCTUARY",
   "city": "Pendleton",
   "ein": "743101850",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "faithstreet.com",
+   "adoptapet.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "RICHARDSON RESCUE",
   "city": "York",
   "ein": "753124742",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "HALLIE HILL ANIMAL SANCTUARY",
@@ -2837,7 +2863,13 @@
   "name": "DANNY AND RONS RESCUE",
   "city": "Rembert",
   "ein": "770720063",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "midlandsgives.org",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "CAROLINA COONHOUND RESCUE",
@@ -2849,19 +2881,36 @@
   "name": "BIG OAKS RESCUE FARM",
   "city": "Hodges",
   "ein": "800765413",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "gofundme.com",
+   "commitchange.com"
+  ]
  },
  {
   "name": "DOCHAS N GRA HOPE AND LOVE RESCUE",
   "city": "Chesterfield",
   "ein": "800807766",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "greatnonprofits.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "GRAND STRAND GOLDEN RETRIEVER RESCUE",
   "city": "Murrells Inlt",
   "ein": "800866972",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "werescue.pet",
+   "gofundme.com"
+  ]
  },
  {
   "name": "IZZIES POND",
