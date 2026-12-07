@@ -865,5 +865,18 @@
   "skipped": 0,
   "todo_left": 1076,
   "note": "3 WebSearch calls per group (33 total); none showed its own website; run kept short, remaining groups left todo"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "CA",
+  "step": "3b search (lane 3), run 6",
+  "groups_checked": 28,
+  "records_saved": 27,
+  "with_page": 0,
+  "name_only": 26,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 1048,
+  "note": "3 WebSearch calls per group (about 90 total, plus one page-reader batch); no group had its own site in results except The Vegan Animal Rescue (Google Sites), saved with url and reread:true because the reader failed twice; HEERS squarespace site checked and rejected (different org); Switch 4 Good marked not_rescue (dairy-free advocacy); also fixed one row mapped to the wrong EIN early in the run (Sandia Creek back to todo, then searched); stopped to keep rows honest"
  }
 ]
