@@ -2478,7 +2478,8 @@
   "name": "LAST CHANCE ANIMAL RESCUE INC",
   "city": "White Plains",
   "ein": "522328626",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "HUMANE SOCIETY OF SOMMERSET COUNTY INC",
@@ -3257,7 +3258,14 @@
   "name": "WHISKERS",
   "city": "Westernport",
   "ein": "832450984",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ],
+  "note": "No result named this group"
  },
  {
   "name": "NAIL OF RECONCILIATION",
@@ -3276,7 +3284,13 @@
   "name": "KINDNESS MATTERS RESCUE INC",
   "city": "Berlin",
   "ein": "832835868",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "LOVEPAWS",
@@ -3288,7 +3302,13 @@
   "name": "HARFORD HOUNDS",
   "city": "Joppa",
   "ein": "833159891",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "petfinder.com",
+   "harfordshelter.org"
+  ]
  },
  {
   "name": "FIRESIDE HOUND & HORSE ANIMAL RESCUE",
@@ -3301,13 +3321,27 @@
   "name": "DAISYS FARM FRIENDS SANCTUARY INC",
   "city": "Hebron",
   "ein": "834142126",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "farmhousefreshgoods.com",
+   "211md.org",
+   "gofundme.com"
+  ],
+  "note": "No result named this group"
  },
  {
   "name": "TRAVELLERS REST FARM SANCTUARY",
   "city": "Hughesville",
   "ein": "834531103",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "idealist.org",
+   "benevity.org",
+   "thebaynet.com"
+  ],
+  "note": "Farm sanctuary; news result describes a horse blanket bank"
  },
  {
   "name": "LOST AND FOUND DONKEY RESCUE FOUNDATION",
@@ -3357,25 +3391,51 @@
   "name": "WENDY B RANCH RESCUE FOUNDATION INC",
   "city": "Oxford",
   "ein": "843644274",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "equinenow.com",
+   "kindora.co"
+  ],
+  "note": "Listed on an equine rescue directory (ranch rescue); no dog or cat adoption found"
  },
  {
   "name": "HERO RESCUE INCORPORATED",
   "city": "Jarrettsville",
   "ein": "843813052",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "harfordhelps.com"
+  ]
  },
  {
   "name": "FINALLY HOME ANIMAL RESCUE INC",
   "city": "Sykesville",
   "ein": "844209913",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "PET PALS LOVING CARE",
   "city": "Ft Washington",
   "ein": "844235779",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "care.com",
+   "rover.com",
+   "bbb.org"
+  ],
+  "note": "No result named this group"
  },
  {
   "name": "BELTSVILLE COMMUNITY CATS",
@@ -3388,7 +3448,13 @@
   "name": "FUR EVER HOMES ANIMAL RESCUE & SANCTUARY OF MARYLAND INC",
   "city": "White Marsh",
   "ein": "844382825",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "PETEY AND FURENDS INC",
