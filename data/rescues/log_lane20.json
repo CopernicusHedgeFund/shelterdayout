@@ -122,5 +122,22 @@
    "MN": 170
   },
   "note": "13 groups, 3 WebSearch calls each (39 searches). 2 not_rescue by name (spay-only, TNR-only). Shanwee = Animal Rescue Center of Shawnee: own site arcshawnee-a746.pages.dev found, reader failed twice (ok:false), saved url+reread:true. Others directory-only. Stopped: search result lists fill context; rest left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "OK",
+  "step": "3b search",
+  "groups_checked": 24,
+  "searches_run": 48,
+  "records_saved": 24,
+  "with_page": 0,
+  "name_only": 24,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "OK": 49,
+   "MN": 170
+  },
+  "note": "24 OK groups, 2 WebSearch calls each (name search, then official-website search); every result list directory-only (petfinder, adoptapet, bestfriends, gofundme, givebutter, propublica etc.); no own-site address mentioned anywhere, so all saved name-only with q and saw. Stopped at 48 searches because result lists fill context; rest left todo. MN not worked."
  }
 ]
