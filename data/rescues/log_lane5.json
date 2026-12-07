@@ -673,5 +673,18 @@
   "skipped": 0,
   "todo_left": 289,
   "note": "lane 5: no pre-read parts or address pass left in lane-5 states; searched NC groups with 2-3 searches each, 2 own sites read via reader; stopped early, search results use heavy context"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "NC",
+  "step": "3b search (no pre-read parts left in lane 5 states)",
+  "groups_checked": 6,
+  "records_saved": 6,
+  "with_page": 0,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 283,
+  "note": "all pre-read parts for NC,TN,CT,LA,ID,WY,DC already finished; 3 searches per group; TN Bonaparte's Retreat and Mexipets still have reread:true"
  }
 ]
