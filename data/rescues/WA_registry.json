@@ -502,31 +502,54 @@
   "name": "Alternative Humane Society Of Whatcom County",
   "city": "Bellingham",
   "ein": "911551706",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Bel-West Cat Rescue & Adoption",
   "city": "Bellingham",
   "ein": "203821713",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Faiths Dane Haven",
   "city": "Bellingham",
   "ein": "334254083",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "Grateful Dogs Off Leash Association",
   "city": "Bellingham",
   "ein": "300317079",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Grateful Dogs Off Leash Association: off-leash park advocacy (name)"
  },
  {
   "name": "Happy Tails Happy Homes",
   "city": "Bellingham",
   "ein": "275325873",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "Hayburner Project",
@@ -538,7 +561,9 @@
   "name": "Love2Hope",
   "city": "Bellingham",
   "ein": "991748766",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "pet food and vet-care aid, not adoption (whatcomtalk, findglocal)"
  },
  {
   "name": "Ninjas Woof Haus",
@@ -550,13 +575,24 @@
   "name": "Northwest Animal Foundation",
   "city": "Bellingham",
   "ein": "414354031",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "Poi Dog Rescue",
   "city": "Bellingham",
   "ein": "833622752",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "whatcomtalk.com"
+  ]
  },
  {
   "name": "Shadows Forever Friends",
@@ -568,7 +604,13 @@
   "name": "Tattered Paws And Golden Hearts Rescue",
   "city": "Bellingham",
   "ein": "830985794",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "every.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "Bangtail Dog Rescue",
