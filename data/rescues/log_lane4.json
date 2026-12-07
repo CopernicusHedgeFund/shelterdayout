@@ -971,5 +971,23 @@
    "DC": 8
   },
   "note": "lane 4 seventh run today; 3 WebSearch calls each (27 calls); directories only, no own sites in results; FL finished; stopped for session size; HOLD present, no build"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "KY",
+  "step": "3b search",
+  "groups_checked": 11,
+  "records_saved": 8,
+  "with_page": 0,
+  "name_only": 8,
+  "existing": 0,
+  "skipped": 3,
+  "todo_left": {
+   "FL": 0,
+   "KY": 269,
+   "ME": 84,
+   "DC": 8
+  },
+  "note": "lane 4 eighth run today; 3 WebSearch calls each for 8 groups, all directories only; 3 ferret/tortoise groups not_rescue; WebSearch rate limited (HTTP 429) after 24 calls incl. one retry after 70s, stopped; pre-read parts and address pass already finished for KY/ME/DC; HOLD present, no build"
  }
 ]
