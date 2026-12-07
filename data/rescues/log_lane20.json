@@ -144,14 +144,18 @@
   "date": "2026-12-07",
   "state": "OK",
   "step": "3b search",
-  "run": "lane20 run 3 (in progress)",
-  "groups_checked": 8,
-  "searches_run": 24,
-  "records_saved": 8,
+  "run": "lane20 run 3",
+  "groups_checked": 11,
+  "searches_run": 33,
+  "records_saved": 11,
   "with_page": 0,
-  "name_only": 8,
+  "name_only": 11,
   "existing": 0,
   "skipped": 0,
-  "note": "Pre-read parts for OK/MN: all 5 pending parts were wrong-organisation guesses (ferret company, Rochester MN Paws and Claws, probiotic shop, auto page); written nothing from them. 8 OK groups, 3 searches each, directory-only results."
+  "note": "Pre-read parts for OK/MN: all 5 pending parts were wrong-organisation guesses (ferret company, Rochester MN Paws and Claws, probiotic shop, auto page); written nothing from them. 8 OK groups, 3 searches each, directory-only results. Stopped after 33 searches because result lists fill context; remaining OK/MN groups left todo. Next OK todo starts at AKITA CLUB OF AMERICA RESCUE (Moore; IRS web akitaclubrescuefund.org, pre-read guess was a wrong site, search it).",
+  "todo_left": {
+   "OK": 38,
+   "MN": 170
+  }
  }
 ]
