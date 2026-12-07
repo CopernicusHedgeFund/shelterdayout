@@ -1102,13 +1102,25 @@
   "name": "GREENWOOD ANIMAL SHELTER",
   "city": "Greenwood",
   "ein": "850941029",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "mapquest.com",
+   "bbb.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "GREENWOOD TNR AND CAT RESCUE",
   "city": "Greenwood",
   "ein": "333243339",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "nwaonline.com",
+   "taxexemptworld.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "URBAN ACRES SANCTUARY",
@@ -1277,13 +1289,25 @@
   "name": "ANGELS CARE ANIMAL RESCUE INC",
   "city": "Jacksonville",
   "ein": "201410678",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "propublica.org",
+   "grantwatch.com",
+   "warmhearts.org"
+  ]
  },
  {
   "name": "CENTRAL ARKANSAS SPCA",
   "city": "Jacksonville",
   "ein": "800276816",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "mapquest.com",
+   "givebear.io",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "COMMUNITY CATS GLOBAL",
@@ -1667,37 +1691,49 @@
   "name": "BARK N PAWS",
   "city": "Lonsdale",
   "ein": "333565296",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "HOPE FUR PAWS RESCUE",
   "city": "Lonsdale",
   "ein": "834436053",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "bestfriends.org",
+   "petfinder.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "COLUMBIA COUNTY ANIMAL PROTECTION SOCIETY INC",
   "city": "Magnolia",
   "ein": "710792875",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "H & P ANIMAL ALLIANCE",
   "city": "Magnolia",
   "ein": "464120484",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "CUDDLE BABIES ANIMAL RESCUE INC",
   "city": "Malvern",
   "ein": "923607171",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "PROJECT SNIP",
   "city": "Malvern",
   "ein": "412289336",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "Project Snip: spay/neuter by name"
  },
  {
   "name": "STOP ANIMAL CRUELTY IN HOT SPRING COUNTY ARKANSAS INC",
@@ -1880,13 +1916,20 @@
   "name": "HEART OF KEZIA",
   "city": "Mulberry",
   "ein": "871574791",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "cuddly.com",
+   "adoptapet.com",
+   "allevents.in"
+  ]
  },
  {
   "name": "PAWZATIVELY CANINE INCORPORATION",
   "city": "Mulberry",
   "ein": "474091302",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "ARKANSAS CHIHUAHUA RESCUE",

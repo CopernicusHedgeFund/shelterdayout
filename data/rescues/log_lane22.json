@@ -28,5 +28,21 @@
   "skipped": 2,
   "todo_left": 116,
   "note": "Page reader worked this run (bellavista-animalshelter.org read in full). 64 groups had no own website after 2 searches each (directories only). 2 marked not_rescue (child safety center; pet transport drivers; Lifeline Service Dogs by name). Stopped at a full run, search tool still answering."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "AR",
+  "step": "3b search method, lane 22 (run 3)",
+  "groups_checked": 53,
+  "searches_run": 87,
+  "records_saved": 50,
+  "with_page": 0,
+  "full_records": 0,
+  "own_site_to_reread": 26,
+  "name_only": 24,
+  "existing": 0,
+  "skipped": 3,
+  "todo_left": 63,
+  "note": "Page reader dispatch was blocked by the permission classifier (not worked around), so 26 groups whose own website appeared in results were saved with url and reread:true for a later read; 3 marked not_rescue by name (rabbit rescue, spay/neuter x2). Ruby's Rescue, Gait Ways and Bark N Paws carry verify_match:true (site found by search, match to the IRS group not confirmed). 24 name-only after 2 to 3 searches each, using one search with directory domains filtered out. Stopped with search tool still answering."
  }
 ]
