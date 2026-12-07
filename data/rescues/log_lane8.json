@@ -1106,5 +1106,18 @@
   "skipped": 0,
   "todo_left": 272,
   "note": "No pre-read parts left and address pass complete in WI, NE, HI. Search tool rate-limited (429) after a 65s wait; no groups searched, all left todo."
+ },
+ {
+  "date": "2026-12-07",
+  "state": "WI/NE/HI",
+  "step": "3a-0 then 3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 272,
+  "note": "No pre-read parts or unhandled guessed groups left in WI, NE, HI. WebSearch returned HTTP 429 on 3 tries over ~4 minutes; no groups marked, all left todo."
  }
 ]
