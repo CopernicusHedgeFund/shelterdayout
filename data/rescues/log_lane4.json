@@ -836,5 +836,18 @@
   "skipped": 0,
   "todo_left": 176,
   "note": "3 searches each; no own websites"
+ },
+ {
+  "date": "2026-12-07",
+  "state": "FL",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 176,
+  "note": "WebSearch returned HTTP 429 rate limit on every call for ~10 minutes; no groups marked. HOLD present, no build."
  }
 ]
