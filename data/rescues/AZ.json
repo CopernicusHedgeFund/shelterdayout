@@ -7455,26 +7455,6 @@
  },
  {
   "state": "AZ",
-  "org": "Bethanys Gait Inc",
-  "city": "Chino Valley",
-  "ein": "651295634",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "zip": "86323"
- },
- {
-  "state": "AZ",
-  "org": "Blue Moon Rescue And Sanctuary",
-  "city": "Chino Valley",
-  "ein": "811691118",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "zip": "86323"
- },
- {
-  "state": "AZ",
   "org": "My Lifes Work Animal Refuge Inc",
   "city": "Chino Valley",
   "ein": "472026805",
@@ -7585,10 +7565,30 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "AZ",
-  "org": "Tails Of Love Rescue",
-  "city": "Show Low",
   "ein": "843701877",
+  "org": "Tails of Love Rescue",
+  "city": "Show Low",
+  "url": "https://tailsofloverescue.com",
+  "adopt_url": "https://www.adoptapet.com/shelter/196637-tails-of-love-rescue-show-low-arizona",
+  "apply_url": "https://www.jotform.us/252247716716057",
+  "donate_url": "https://www.paypal.com/donate?hosted_button_id=NQR8USJUZG2G8",
+  "animals": "Dogs",
+  "email_main": "tailsofloverescuerezdogs@gmail.com",
+  "serves": "Show Low, Pinetop-Lakeside and the surrounding White Mountains",
+  "focus": "Reservation dogs: rescue, rehabilitation and rehoming",
+  "services": [
+   "Spay/neuter partnerships",
+   "Public education"
+  ],
+  "meet": "Approved applicants arrange a meet and greet, and the group holds events where dogs can be met in person.",
+  "about": "Tails of Love Rescue is a volunteer group in Show Low, Arizona that rescues, rehabilitates and rehomes dogs from nearby reservations. It began when volunteers near an Indian Hospital saw starving dogs and started feeding, treating and rescuing them, then added spay and neuter work and public education with partners such as Animal Balance, Blue Ridge Veterinary Clinic and Pack 911. Adopters apply online, then arrange a meet and greet.",
+  "process": [
+   "Look at the available pets",
+   "Complete the online adoption application",
+   "Arrange a meet and greet with the dog",
+   "Finalize the adoption"
+  ],
+  "state": "AZ",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -7696,15 +7696,6 @@
   "org": "Animal Guardian Network",
   "city": "Camp Verde",
   "ein": "263216234",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "AZ",
-  "org": "Animal Protectors of the Verde Valley",
-  "city": "Camp Verde",
-  "ein": "414313096",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -7984,12 +7975,19 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "AZ",
-  "org": "Rebels Misfits Rescue Inc",
-  "city": "Benson",
   "ein": "922663623",
+  "org": "Rebel's Misfits Rescue",
+  "city": "Benson",
+  "url": "https://www.rebelsmisfitsrescue.org/",
+  "events_url": "https://www.rebelsmisfitsrescue.org/event-list",
+  "donate_url": "https://www.rebelsmisfitsrescue.org/donate",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "email_main": "rebelsmisfitsrescue@gmail.com",
+  "serves": "Cochise County, Arizona",
+  "about": "Rebel's Misfits Rescue is a registered 501(c)(3) in Benson, Arizona working to ease animal overpopulation in Cochise County. It runs community events such as a holiday market at the Benson Walmart and a community dog wash and vendor fair to raise funds, and it asks for donations to care for community animals.",
+  "state": "AZ",
   "source": "irs",
-  "zip": "85602",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
  },
@@ -8085,16 +8083,6 @@
  },
  {
   "state": "AZ",
-  "org": "Little Orphan Animals Inc",
-  "city": "Cornville",
-  "ein": "262819852",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "zip": "86325"
- },
- {
-  "state": "AZ",
   "org": "Disco Dog Club Rescue",
   "city": "Casa Grande",
   "ein": "332867723",
@@ -8142,16 +8130,6 @@
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07",
   "zip": "86413"
- },
- {
-  "state": "AZ",
-  "org": "Snouts of Sedona",
-  "city": "Hereford",
-  "ein": "882303002",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "zip": "85615"
  },
  {
   "state": "AZ",
@@ -8447,10 +8425,20 @@
   "addr_pass": "2026-12-07"
  },
  {
+  "ein": "412635996",
+  "org": "Safe Hands Sanctuary",
+  "city": "Hereford",
+  "url": "https://safehandssanctuary.com",
+  "adopt_url": "https://safehandssanctuary.com/adoption",
+  "volunteer_url": "https://safehandssanctuary.com/volunteer",
+  "donate_url": "https://safehandssanctuary.com/donate",
+  "animals": "Dogs",
+  "nonprofit": "501(c)(3)",
+  "email_main": "safehandssanctuary@gmail.com",
+  "focus": "Dogs including special-needs dogs, with foster and foster-to-forever options",
+  "trial_adoption": "Foster-to-forever option",
+  "about": "Safe Hands Sanctuary is a 501(c)(3) animal rescue in Hereford, Arizona that is building a sanctuary for dogs in need. Its adoption page lists dogs with long profiles, such as spayed, vaccinated dogs with special needs like hip dysplasia, and invites people to apply to adopt, foster or foster-to-forever. It also takes volunteer sign-ups and donations toward fencing for the sanctuary.",
   "state": "AZ",
-  "org": "Fannin Family Rescue Ranch And Animal Sanctuary",
-  "city": "Snowflake",
-  "ein": "994091632",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"

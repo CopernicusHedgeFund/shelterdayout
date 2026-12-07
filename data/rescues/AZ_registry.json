@@ -3857,7 +3857,7 @@
   "name": "BETHANYS GAIT INC",
   "city": "Chino Valley",
   "ein": "651295634",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "guidestar.org",
@@ -3869,7 +3869,7 @@
   "name": "BLUE MOON RESCUE AND SANCTUARY",
   "city": "Chino Valley",
   "ein": "811691118",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
@@ -4237,7 +4237,7 @@
   "name": "FANNIN FAMILY RESCUE RANCH AND ANIMAL SANCTUARY",
   "city": "Snowflake",
   "ein": "994091632",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
@@ -4261,7 +4261,7 @@
   "name": "GREAT SPIRIT ANIMAL SANCTUARY INC",
   "city": "Snowflake",
   "ein": "821095343",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "PAWS CLAWS AND HOOVES ANIMAL RESCUE & SANCTUARY INC",
@@ -4297,7 +4297,7 @@
   "name": "ANIMAL PROTECTORS OF THE VERDE VALL EY",
   "city": "Camp Verde",
   "ein": "414313096",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
@@ -4427,7 +4427,8 @@
    "adoptapet.com",
    "guidestar.org",
    "petsmartcharities.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "THE SECOND CHANCE RANCH AND RESCUE",
@@ -4541,13 +4542,14 @@
   "name": "SAFE HANDS SANCTUARY",
   "city": "Hereford",
   "ein": "412635996",
-  "status": "todo"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SNOUTS OF SEDONA",
   "city": "Hereford",
   "ein": "882303002",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
@@ -4714,7 +4716,8 @@
    "adoptapet.com",
    "zeffy.com",
    "sniffspot.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SMILING DOG RESCUE",
@@ -4780,7 +4783,7 @@
   "name": "LITTLE ORPHAN ANIMALS INC",
   "city": "Cornville",
   "ein": "262819852",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
