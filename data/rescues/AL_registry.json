@@ -179,9 +179,12 @@
   "name": "WILLOW FARMS ALL BREED CANINEEQUINE RESCUE INC",
   "city": "Loxley",
   "ein": "208103113",
-  "status": "todo",
-  "q": 1,
-  "note": "candidate site willowfarms.pages.dev appeared in search, unverified, reader refused; left todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "own site (willowfarms.pages.dev, Loxley AL) presents an equine rescue; no dog or cat adoption information",
+  "saw": [
+   "willowfarms.pages.dev"
+  ]
  },
  {
   "name": "ALABAMA ANIMAL ALLIANCE INC",
@@ -457,31 +460,61 @@
   "name": "STRAY LOVE FOUNDATION INC",
   "city": "Magnolia Spgs",
   "ein": "272447293",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "werescue.pet"
+  ]
  },
  {
   "name": "GREENE COUNTY HUMANE SOCIETY INC",
   "city": "Eutaw",
   "ein": "273797342",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "bestfriends.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "ALABAMA SIBERIAN HUSKY RESCUE",
   "city": "Springville",
   "ein": "275006954",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "nokillnetwork.org",
+   "husky.rescueme.org",
+   "bringfido.ca"
+  ]
  },
  {
   "name": "FAIRY DOGMOTHER RESCUE & REHAB INC",
   "city": "Baileyton",
   "ein": "300340911",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "werescue.pet",
+   "petfinder.com"
+  ]
  },
  {
   "name": "SAFE HAVEN ANIMAL RESCUE & KENNEL",
   "city": "Abbeville",
   "ein": "300513158",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ALL ABOUT DOGS COASTAL RESCUE",
@@ -493,13 +526,23 @@
   "name": "ZEKES RESCUED PAWS",
   "city": "Foley",
   "ein": "301378565",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "southbaldwinchamber.com"
+  ]
  },
  {
   "name": "HOPES RESCUE",
   "city": "Ohatchee",
   "ein": "320206104",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SAMPSONS SANCTUARY INC",
@@ -523,7 +566,12 @@
   "name": "MERCY PET STOP INC",
   "city": "Letohatchee",
   "ein": "331509588",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "LOVE FOR ALL ANIMAL SANCTUARY",
@@ -543,7 +591,12 @@
   "name": "ANGEL PAWS RESCUES",
   "city": "Piedmont",
   "ein": "332125037",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PINHOTI ANIMAL RESCUE INC",
@@ -555,19 +608,37 @@
   "name": "GENESIS ONE ANIMAL RESCUE",
   "city": "Sterrett",
   "ein": "332309206",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gudsy.org"
+  ]
  },
  {
   "name": "PAWSITIVE HEARTS OF PERRY COUNTY",
   "city": "Marion",
   "ein": "332575693",
-  "status": "todo"
+  "status": "done",
+  "q": 4,
+  "saw": [
+   "bibbvoice.com",
+   "jotform.com",
+   "runsignup.com"
+  ],
+  "note": "newly formed Perry County group; no own website found (news article gives only an email domain and Facebook page)"
  },
  {
   "name": "FELINE FINE CAT RESCUE",
   "city": "Phenix City",
   "ein": "332860637",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "PAWS OF PEACE",
