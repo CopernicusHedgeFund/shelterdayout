@@ -283,5 +283,19 @@
   "todo_left": 123,
   "searches": 3,
   "note": "NV has no todo left. WebSearch returned HTTP 429 rate limit on repeated tries over ~4 minutes (3 searches answered, 1 each for Misty's Misfits, Northwest Kansas Animal Shelter, Furry Angels; not enough to finish any group). Stopped; all groups left todo (KS 36, ID 54, SD 33)."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "KS",
+  "step": "3b search",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 123,
+  "searches": 0,
+  "note": "WebSearch returned HTTP 429 on 3 tries over ~5 minutes (waits of 75s and 2+ min); no group could be searched, so none marked. KS 36, ID 54, SD 33 left todo."
  }
 ]
