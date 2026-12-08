@@ -5980,25 +5980,49 @@
   "name": "LOVE IS A 4-LEGGED WORD FOUNDATION",
   "city": "Belle Mead",
   "ein": "934802160",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "BUDDHA POOCH DOG RESCUE PROJECT A NJ NONPROFIT CORPORATION",
   "city": "Belleville",
   "ein": "862878848",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "MIDATLANTIC BULLDOG RESCUE",
   "city": "Belmar",
   "ein": "261267736",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "HOME FOR GOOD DOG RESCUE INC",
   "city": "Berkley Hghts",
   "ein": "273373388",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "homeforgooddogs.networkforgood.com (donation page only)"
+  ]
  },
  {
   "name": "HOMEWARD BOUND PET ADOPTION CENTER INC",
@@ -6010,33 +6034,63 @@
   "name": "BLOOMINGDALE ANIMAL SHELTER SOCIETY INC",
   "city": "Bloomingdale",
   "ein": "223402212",
-  "status": "todo",
-  "note": "guessed site is a Florida vet clinic, wrong org",
-  "guess_rejected": true
+  "status": "done",
+  "note": "results show a borough shelter, name-only",
+  "guess_rejected": true,
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "news12.com (shelter reported closed)"
+  ]
  },
  {
   "name": "BLOOMSBURY HERD",
   "city": "Bloomsbury",
   "ein": "413668750",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wikipedia.org",
+   "aspca.org",
+   "bookstores"
+  ]
  },
  {
   "name": "NORTHSTAR PET RESCUE INC",
   "city": "Boonton",
   "ein": "815348036",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "werescue.pet"
+  ]
  },
  {
   "name": "FIGHTING ENTROPHY",
   "city": "Bordentown",
   "ein": "352902666",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "issuu.com",
+   "wikipedia.org",
+   "gematsu.com"
+  ]
  },
  {
   "name": "RESCUED HEARTS",
   "city": "Byram Twp",
   "ein": "831728283",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF NJ",
@@ -6048,7 +6102,13 @@
   "name": "A SECOND CHANCE FOR ZIVA INC",
   "city": "Chatham",
   "ein": "820591775",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "PAWS FOR LIFE COALITION INC",
@@ -6072,7 +6132,8 @@
   "name": "SAFE HAVEN RABBIT RESCUE INC",
   "city": "Clinton",
   "ein": "510474684",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "rabbit rescue by name"
  },
  {
   "name": "CLOSTER ANIMAL WELFARE SOCIETY",
