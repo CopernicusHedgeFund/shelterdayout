@@ -259,7 +259,8 @@
   "name": "GREATER HOPE SERVICE DOGS INC",
   "city": "Columbia Fls",
   "ein": "334803935",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "service dogs"
  },
  {
   "name": "STAFFORD ANIMAL SHELTER",
@@ -303,7 +304,8 @@
   "name": "LOVING HERPS RESCUE SOCAL",
   "city": "Kalispell",
   "ein": "392671358",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "reptile rescue (herps)"
  },
  {
   "name": "NORRIS ARK TRAINING & RECOVERY CENTER",
@@ -387,13 +389,25 @@
   "name": "SOUTH SLOPE RESCUE",
   "city": "Billings",
   "ein": "423102600",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "army.mil",
+   "billingsmt.gov"
+  ]
  },
  {
   "name": "SKYS PATH TO HOME",
   "city": "Billings",
   "ein": "424149525",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "courts.mt.gov"
+  ]
  },
  {
   "name": "MILLER CREEK HORSE ALLIANCE",
@@ -451,7 +465,8 @@
   "name": "WOLVES OF THE ROCKIES INC",
   "city": "Stevensville",
   "ein": "460664417",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "wolves, wildlife"
  },
  {
   "name": "CHIHUAHUAS FOREVER HOME",
@@ -470,7 +485,13 @@
   "name": "JEWELED HEART RANCH N RESCUE",
   "city": "Kalispell",
   "ein": "462126695",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "REZ DOG RESCUE OF MONTANA INC",
@@ -518,7 +539,13 @@
   "name": "SOUTHERN MUTTS RESCUE INC",
   "city": "Kalispell",
   "ein": "471475492",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com (co442 listing)",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "WOLF POINT POUND PUPPIES ANIMAL RESCUE",
@@ -537,7 +564,13 @@
   "name": "TAILS AS OLD AS TIME",
   "city": "Lewistown",
   "ein": "473320457",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "visitmt.com"
+  ]
  },
  {
   "name": "BELA ANIMAL LEGAL DEFENSE AND RESCUE",
@@ -600,7 +633,8 @@
   "name": "YELLOWSTONE RADIO CLUB",
   "city": "Billings",
   "ein": "800963636",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "radio club, name makes it certain"
  },
  {
   "name": "HUMANE SOCIETY OF WESTERN MONTANA",
@@ -671,7 +705,8 @@
   "name": "MONTANA LOON SOCIETY",
   "city": "Helena",
   "ein": "810532013",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "loon society, wildlife"
  },
  {
   "name": "FLATHEAD SPAY & NEUTER TASK FORCE INC",
@@ -727,7 +762,13 @@
   "name": "SAVING ANIMALS FROM EUTHANASIA",
   "city": "Lewistown",
   "ein": "814745202",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ktvh.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "LEWIS & CLARK HUMANE SOCIETY",
@@ -759,7 +800,8 @@
   "name": "HOOVES OF PROMISE",
   "city": "Arlee",
   "ein": "825312540",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horses (hooves)"
  },
  {
   "name": "FRIENDS OF HAVRE ANIMAL SHELTER",
@@ -790,7 +832,8 @@
   "name": "HELPING HOOVES",
   "city": "Dillon",
   "ein": "833043104",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horses (hooves)"
  },
  {
   "name": "MONTANA MUSTANG CONNECTION AND RESCUE",
@@ -815,7 +858,13 @@
   "name": "POOCHZ B&B",
   "city": "Billings",
   "ein": "844797935",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "simplylocalbillings.com",
+   "guidestar.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "QUAILWINGS RESCUE",
@@ -848,7 +897,13 @@
   "name": "WE LOVE DOGGOS",
   "city": "Kalispell",
   "ein": "862160615",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "sniffspot.com"
+  ]
  },
  {
   "name": "POVERTY FLATS FARM AND SANCTUARY",
@@ -901,7 +956,13 @@
   "name": "THREE KINGS SANCTUARY INC",
   "city": "Billings",
   "ein": "873342288",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "propublica.org",
+   "guidestar.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "COWBOY HEAVEN MINIATURE HORSE SAFE HAVEN",
@@ -914,7 +975,13 @@
   "name": "SAVAGE CAT RESCUE INC",
   "city": "Billings",
   "ein": "880964838",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "petrescue.com.au"
+  ]
  },
  {
   "name": "J & PS POUND PUPPIES",
@@ -938,7 +1005,8 @@
   "name": "DOG RESEARCH EXPOSED PODCAST",
   "city": "Billings",
   "ein": "884021285",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "podcast, name makes it certain"
  },
  {
   "name": "HAMSTER BOY AND TIGER LILLY RESCUE",
@@ -950,7 +1018,13 @@
   "name": "HEART OF MONTANA CANINE CENTER",
   "city": "Lewistown",
   "ein": "900509950",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bozemanmagazine.com",
+   "dojmt.gov"
+  ]
  },
  {
   "name": "PRAIRIE OASIS ANIMAL SHELTER INC",
@@ -1046,6 +1120,12 @@
   "name": "CAT LIVES MATTER",
   "city": "Billings",
   "ein": "995090217",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "alleycat.org",
+   "petfinder.com"
+  ]
  }
 ]
