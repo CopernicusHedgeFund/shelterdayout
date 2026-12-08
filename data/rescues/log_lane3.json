@@ -1332,5 +1332,18 @@
   "skipped": 0,
   "todo_left": 806,
   "note": "No pre-read CA groups left todo. WebSearch returned HTTP 429 (rate limited) on every call for ~8 minutes; stopped, nothing marked done, all groups left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "CA",
+  "step": "3b search (lane 3, shared with lane 1)",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 798,
+  "note": "No pre-read CA groups left todo. WebSearch returned HTTP 429 (rate limited) on 8 attempts over ~13 minutes; stopped, nothing marked done, all groups left todo."
  }
 ]
