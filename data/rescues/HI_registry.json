@@ -3,13 +3,25 @@
   "name": "BULLDOG RESCUE OF HAWAII",
   "city": "Aiea",
   "ein": "800707987",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "greatnonprofits.org",
+   "getbuddy.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "FOREVER PAWS",
   "city": "Aiea",
   "ein": "414468394",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "foreverpaws.com (another state)",
+   "taxexemptworld.com",
+   "zoominfo.com"
+  ]
  },
  {
   "name": "KAT CHARITIES",
@@ -21,19 +33,30 @@
   "name": "SECOND CHANCE ANAHOLA RESCUE",
   "city": "Anahola",
   "ein": "393654745",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "philanthropy.org",
+   "secondchancenc.org (other group)"
+  ]
  },
  {
   "name": "D-FIN FOUNDATION",
   "city": "Captain Cook",
   "ein": "332049869",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "taxexemptworld.com",
+   "philanthropy.org"
+  ]
  },
  {
   "name": "PETFIX SPAY AND NEUTER",
   "city": "Captain Cook",
   "ein": "843924495",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "spay and neuter clinic by name"
  },
  {
   "name": "FUR EWA CAT RESCUE",
@@ -45,7 +68,12 @@
   "name": "SHIMAGUA CAT AND DOG RESCUES INC",
   "city": "Ewa Beach",
   "ein": "820770142",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "puppyreports.com",
+   "hawaiianhumane.org"
+  ]
  },
  {
   "name": "KITTY CHARM FARM INC",
@@ -63,7 +91,13 @@
   "name": "MAUI PITBULL RESCUE",
   "city": "Haiku",
   "ein": "271204305",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "nokillnetwork.org",
+   "petshelters.org",
+   "mauitime.com"
+  ]
  },
  {
   "name": "SAVE AN ANIMAL",
@@ -75,7 +109,11 @@
   "name": "SURF CAT RANCH FERAL CAT RESCUE",
   "city": "Haiku",
   "ein": "842816911",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "own-site-mentioned: surfcatranchmaui.com"
+  ]
  },
  {
   "name": "UPCOUNTRY ANIMAL SANCTUARY",
@@ -99,7 +137,13 @@
   "name": "MALAMA POPOKI",
   "city": "Haleiwa",
   "ein": "770644941",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "greatnonprofits.org",
+   "impala.digital"
+  ]
  },
  {
   "name": "SAVE THE SEA TURTLES INTERNATIONAL",
@@ -129,13 +173,20 @@
   "name": "HILO CAT RESCUE",
   "city": "Hilo",
   "ein": "473782588",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "animalshelter.org",
+   "animalshelter.net",
+   "cat.rescueshelter.com"
+  ]
  },
  {
   "name": "HAWAII ISLAND HUMANE SOCIETY SPCA",
   "city": "Holualoa",
   "ein": "996009437",
-  "status": "todo"
+  "status": "existing",
+  "note": "Hawaii Island Humane Society (Animal Community Center in Kona), data/sweep/HI.json"
  },
  {
   "name": "ALOHA OE ANIMAL SANCTUARY",
@@ -153,7 +204,8 @@
   "name": "AALA DOG PARK ASSOCIATION",
   "city": "Honolulu",
   "ein": "823188391",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "dog park association by name"
  },
  {
   "name": "ABANDONED AND FERAL CAT FRIENDS",
@@ -171,31 +223,56 @@
   "name": "ANIMAL RESOURCE KOKUA",
   "city": "Honolulu",
   "ein": "422418413",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "islanddogmagazine.com",
+   "hawaiianhumane.org",
+   "khon2.com"
+  ]
  },
  {
   "name": "ASHLEYS ANIMAL HAVEN",
   "city": "Honolulu",
   "ein": "800708903",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "greatnonprofits.org",
+   "youcangiveback.com",
+   "philanthropy.org"
+  ]
  },
  {
   "name": "BUTCHKIE FOUNDATION",
   "city": "Honolulu",
   "ein": "862379606",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "opencorporates.com",
+   "taxexemptworld.com",
+   "501c3lookup.org"
+  ]
  },
  {
   "name": "CALVIN & SUSIE HAWAII ANIMAL FOUNDATION",
   "city": "Honolulu",
   "ein": "821221524",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "CAT PEOPLE OF HAWAII",
   "city": "Honolulu",
   "ein": "845061786",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "taxexemptworld.com",
+   "ngobase.org",
+   "youcangiveback.com"
+  ]
  },
  {
   "name": "HAWAII BIRD RESCUE",
@@ -207,13 +284,15 @@
   "name": "HAWAII CANINE ASSISTANCE NETWORK",
   "city": "Honolulu",
   "ein": "263334929",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "canine assistance (service dog) network by name"
  },
  {
   "name": "HAWAII CAT FOUNDATION",
   "city": "Honolulu",
   "ein": "990330848",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "HAWAIIAN AGILITY HANDLERS ASSOCIATION",
@@ -341,7 +420,8 @@
   "name": "PAWS FOR LIFE RESCUE",
   "city": "Kailua",
   "ein": "463976664",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "PETS ARE OHANA",
@@ -396,7 +476,8 @@
   "name": "KOHALA ANIMAL RELOCATION AND EDUCATION SERVICE",
   "city": "Kamuela",
   "ein": "270575124",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "CATS & CARING THE IVAN FOUNDATION",
@@ -444,7 +525,8 @@
   "name": "KAUAI ANIMAL WELFARE SOCIETY",
   "city": "Kapaa",
   "ein": "473136926",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "CATSNIP HAWAII",
@@ -487,7 +569,8 @@
   "name": "ALOHA ILIO RESCUE",
   "city": "Keaau",
   "ein": "465495854",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "FERN BLOOM SANCTUARY INC",
@@ -663,7 +746,8 @@
   "name": "ASSISTANCE DOGS OF HAWAII",
   "city": "Makawao",
   "ein": "990353694",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "assistance dogs by name"
  },
  {
   "name": "COMPASSION FARMS FOUNDATION",
@@ -838,7 +922,8 @@
   "name": "OAHU SOCIETY FOR THE PREVENTION OF CRUELTY OF ANIMALS",
   "city": "Wahiawa",
   "ein": "611569948",
-  "status": "todo"
+  "status": "existing",
+  "note": "Oahu SPCA, Wahiawa, data/sweep/HI.json"
  },
  {
   "name": "RESCUE NETWORK",
