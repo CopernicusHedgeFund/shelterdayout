@@ -21415,7 +21415,9 @@
   "name": "GENEVIEVES GENTLE HEARTS RESCUE",
   "city": "Alamo",
   "ein": "834162387",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "goat/farmed animal rescue per own site"
  },
  {
   "name": "LA RUSSA RESCUE CHAMPIONS INC",
@@ -21431,7 +21433,13 @@
   "name": "GLOBAL PAWS RESCUE CORPORATION",
   "city": "Albany",
   "ein": "394295658",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "adoptapet.com",
+   "dogtrekker.com"
+  ]
  },
  {
   "name": "MILO FOUNDATION",
@@ -21443,7 +21451,13 @@
   "name": "LOVE & LIGHT FOUNDATION INC",
   "city": "Aliso Viejo",
   "ein": "883411288",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "siviq.co",
+   "impala.digital",
+   "idealist.org"
+  ]
  },
  {
   "name": "SCOTTISH TERRIER RESCUE OF SOUTHERN CALIFORNIA",
@@ -21455,25 +21469,43 @@
   "name": "PATHFINDER ANIMAL RESCUE CORPORATION",
   "city": "Altadena",
   "ein": "880935449",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "give-freely.netlify.app",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "THE GRREAT UNDERGRROWL RAILROAD INC",
   "city": "Altadena",
   "ein": "061761607",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "underhoundrailroad.org (other group)",
+   "atlasobscura.com"
+  ]
  },
  {
   "name": "ALPACALLAMARESCUE",
   "city": "Alturas",
   "ein": "861805119",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "alpaca/llama rescue by name"
  },
  {
   "name": "MODOC FELINE HUMANE SOCIETY",
   "city": "Alturas",
   "ein": "934290783",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "givebutter.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "3CS RESCUE",
@@ -21491,13 +21523,19 @@
   "name": "STILLWATER CAT HAVEN",
   "city": "Anderson",
   "ein": "274848192",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "TINY TIMS PALS ALL PET RESCUE",
   "city": "Anderson",
   "ein": "454122648",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "greatnonprofits.org",
+   "gudsy.org"
+  ]
  },
  {
   "name": "LOST COAST HUMANE SOCIETY",
@@ -21516,7 +21554,8 @@
   "name": "ROOSTER PROJECT",
   "city": "Arcata",
   "ein": "392245648",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "rooster/farm bird project by name"
  },
  {
   "name": "ANIMAL SHELTER ADOPTION PARTNERS INC",
@@ -21528,13 +21567,24 @@
   "name": "NOVYS ARK",
   "city": "Arroyo Grande",
   "ein": "880567155",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "newtimesslo.com",
+   "docs.google.com (own application form)",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "DOGGONE CRAZY ANIMAL RESCUE INC",
   "city": "Atascadero",
   "ein": "462613043",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "PADDLING PAWS",
