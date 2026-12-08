@@ -238,5 +238,19 @@
   "skipped": 0,
   "todo_left": "MT 8, NH 57, AK 40",
   "note": "Each MT group got 2-3 WebSearches (q recorded on every row). Only Humane Society Lake County Area (Mission Valley Animal Shelter) had its own site, read via page reader in 2 batches. Others showed only directories. Stopped when search result volume made further work unsafe for context; remaining groups left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "MT+NH",
+  "step": "3b search method (lane 19), second run of the day",
+  "groups_checked": 23,
+  "searches_run": 69,
+  "records_saved": 21,
+  "with_page": 0,
+  "name_only": 20,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": "NH 42, AK 40 (MT finished; VA and MD were already finished)",
+  "note": "MT 8 and NH 15 groups, 3 searches each, q on every row. Only Doberman Rescue Unlimited (dru.org) showed its own site; saved with url and reread:true because the page-reader dispatch was refused by the auto-mode classifier (not retried, no workaround). 2 NH rows marked not_rescue (farm sanctuary, equine rescue) after searching. Stopped to protect run context; rest left todo."
  }
 ]
