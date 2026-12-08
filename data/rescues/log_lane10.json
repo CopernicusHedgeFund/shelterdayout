@@ -493,5 +493,19 @@
   "mi_guessed_left": 24,
   "me_todo_left": 61,
   "mi_todo_left": 0
+ },
+ {
+  "date": "2026-12-08",
+  "state": "PA",
+  "step": "search",
+  "groups_checked": 48,
+  "records_saved": 47,
+  "with_page": null,
+  "name_only": 47,
+  "existing": 0,
+  "skipped": 1,
+  "note": "PA search method, 3 WebSearch calls per group (144 searches). No group had a site of its own in any result list (only Petfinder, Adopt a Pet, Chewy, GuideStar-type directories, news pages); all saved name-only with q and saw. 1 marked not_rescue (Dakota Rhoades Foundation: private family foundation per grant databases). Page reader not used (no group had a site). MI guessed-site parts 17-20 (35 name-only groups with guessed addresses) not touched this run: task prompt said no pre-read parts.",
+  "pa_todo_left": 60,
+  "mi_guessed_left": 35
  }
 ]
