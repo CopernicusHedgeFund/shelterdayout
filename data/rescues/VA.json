@@ -3425,11 +3425,29 @@
  },
  {
   "state": "VA",
-  "org": "Forescue Inc",
+  "org": "Forescue, Inc.",
   "city": "Nokesville",
   "ein": "992188697",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "url": "https://forescue.org",
+  "adopt_url": "https://forescue.org/adopt-a-cat-1",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/FOVA/Cat",
+  "donate_url": "https://forescue.org/donate-to-cat-rescue",
+  "animals": "Cats",
+  "focus": "cats and kittens matched to adopters one by one",
+  "email_main": "forescueinc@gmail.com",
+  "serves": "Manassas, Nokesville, Gainesville and Prince William County, Virginia; has placed cats in VA, MD and DC",
+  "hours": "Mon-Fri 9:00 am-5:00 pm, closed Sat and Sun (contact page)",
+  "about": "Forescue, Inc. is a cat rescue near Manassas and Nokesville in Prince William County, Virginia. Its founder acts as a cat match-maker, pairing each cat or kitten with an individual or family after a visit or an in-home adoption meeting. Cats live in an open-floor-plan facility where they have room to play and rest, and the group also cares for sanctuary cats who need ongoing vaccinations and health care. The site says it has placed cats in Virginia, Maryland and Washington, DC, and it accepts donations of supplies and gift cards.",
+  "process": [
+   "Fill out the cat adoption application",
+   "Forescue reviews the answers, which cover housing, landlord approval, household, other pets and long-term care plans",
+   "Arrange a visit or an in-home introduction meeting",
+   "The founder matches you with a cat and the adoption is completed"
+  ],
+  "meet": "Visit the facility or ask for an in-home adoption meeting.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "VA",
@@ -5098,12 +5116,63 @@
  },
  {
   "state": "VA",
-  "org": "Streetborn Cat Rescue Inc",
+  "org": "Streetborn Cat Rescue",
   "city": "Richmond",
   "ein": "424170854",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://streetborn.org",
+  "foster_url": "https://streetborn.org/foster/",
+  "volunteer_url": "https://streetborn.org/volunteer/",
+  "donate_url": "https://streetborn.org/support/",
+  "events_url": "https://streetborn.org/events/",
+  "animals": "Cats",
+  "focus": "adult, FIV+, FeLV+ and medically complex cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "about": "Streetborn Cat Rescue is a small, volunteer-run, foster-based cat rescue in Richmond, Virginia. It pulls local cats into foster homes, pays for vetting and care from community donations, and promotes spay and neuter and trap-neuter-return. The group speaks up for adult, FIV-positive, FeLV-positive and medically complex cats that people often pass over. Adoptable cats are shown at its Petco partner location in Chester and at local adoption events around Richmond, so anyone looking to adopt a rescue cat in Richmond can meet them in person.",
+  "special": "Adult, FIV+, FeLV+ and medically complex cats",
+  "serves": "Richmond, Virginia area",
+  "foster_terms": "Matches fosters to kittens, teens or adults; provides volunteer support, medical oversight and supplies as donations allow; fosters need a quarantine room and vaccinated, fixed resident cats",
+  "partner_locations": [
+   {
+    "name": "Petco Chester",
+    "city": "Chester",
+    "when": "cats available at the store"
+   }
+  ],
+  "included": [
+   "flea/tick preventative",
+   "microchip",
+   "core vaccinations",
+   "FIV/FeLV testing",
+   "spay/neuter"
+  ],
+  "services": [
+   "spay and neuter resources",
+   "TNR programs"
+  ],
+  "events": [
+   {
+    "date": "2026-12-05",
+    "title": "New Friend Social with adoptable cats",
+    "place": "Mainline Brewery, Richmond",
+    "url": "https://streetborn.org/events/"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Pilates and Purrs with adoptable cats",
+    "place": "Niche Pilates, Richmond",
+    "url": "https://streetborn.org/events/"
+   }
+  ],
+  "volunteer_roles": [
+   "cat care at Petco partner location",
+   "litter and cleaning",
+   "socialization",
+   "health tracking"
+  ],
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "VA",
@@ -8101,14 +8170,6 @@
  },
  {
   "state": "VA",
-  "org": "Rivenwool",
-  "city": "Lovettsville",
-  "ein": "881316039",
-  "source": "irs",
-  "checked_on": "2026-12-08"
- },
- {
-  "state": "VA",
   "org": "Katie's Kittenz Inc",
   "city": "Mclean",
   "ein": "873045159",
@@ -8345,7 +8406,54 @@
   "city": "Merrifield",
   "ein": "541786116",
   "source": "irs",
-  "checked_on": "2026-12-08"
+  "url": "https://fourpaws.org",
+  "adopt_url": "https://fourpaws.org/adopt-a-cat/",
+  "apply_url": "https://new.shelterluv.com/matchme/adopt/FPVA/Cat",
+  "donate_url": "https://givebutter.com/4Paws",
+  "events_url": "https://fourpaws.org/adoption-locations-events/",
+  "animals": "Cats",
+  "focus": "cats and kittens in Northern Virginia and the DC area",
+  "foster_based": true,
+  "email_main": "info@fourpaws.org",
+  "phone": "703-715-6369",
+  "about": "4Paws Rescue Team is a volunteer-run, foster-based cat rescue serving Northern Virginia and the wider DC area. Every cat lives in a foster home until adopted, so adopters often meet the foster parent at an adoption fair. The group holds monthly fairs at the Petco stores in Sterling and Fairfax and keeps cats at Petco locations in Sterling, Fairfax, Alexandria and Burke, with volunteers giving daily care. Its site lists available cats, single-cat adoptions and rules for placing kittens, and it is not currently placing barn cats.",
+  "process": [
+   "Pick a cat from the online list or at an adoption fair",
+   "Submit the adoption application and contract",
+   "The application is reviewed, which typically takes 4 to 5 days",
+   "Pre-submit an application before a fair to be pre-approved"
+  ],
+  "requirements": [
+   "Kittens under 4 months, ideally up to 6 months, go to a home with another young active cat or a cat-friendly dog",
+   "Cats marked single must be the only cat in the home",
+   "Bonded cats must be adopted together"
+  ],
+  "ages": "kittens and adult cats",
+  "serves": "Northern Virginia and the DMV area",
+  "partner_locations": [
+   {
+    "name": "Petco Sterling",
+    "city": "Sterling",
+    "when": "monthly adoption fair"
+   },
+   {
+    "name": "Petco Fairfax",
+    "city": "Fairfax",
+    "when": "monthly adoption fair"
+   },
+   {
+    "name": "Petco Alexandria",
+    "city": "Alexandria"
+   },
+   {
+    "name": "Petco Burke",
+    "city": "Burke"
+   }
+  ],
+  "meet": "Meet cats at monthly adoption fairs at Petco Sterling and Petco Fairfax, or at partner Petco stores where cats live until adopted.",
+  "paused": "Not currently placing barn cats (seen 2026-12-08)",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "VA",

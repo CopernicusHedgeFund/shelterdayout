@@ -3202,13 +3202,28 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Hill Hounds Rescue And Animal Sanctuary Inc",
   "state": "MD",
-  "city": "Greensboro",
+  "org": "Hill Hounds Rescue & Animal Sanctuary, Inc.",
+  "city": "Denton",
   "ein": "270779418",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://www.hillhounds.org/",
+  "adopt_url": "https://www.hillhounds.org/adoption",
+  "donate_url": "https://givebutter.com/Iq3HC3",
+  "events_url": "https://www.hillhounds.org/events",
+  "animals": "Dogs",
+  "focus": "dogs from puppies to seniors, with an on-site veterinary clinic",
+  "email_main": "info@hillhounds.org",
+  "phone": "443-448-4221",
+  "address": "531-C Fleetwood Rd., Denton, MD 21629",
+  "zip": "21629",
+  "services": [
+   "veterinary clinic",
+   "discounted veterinary care for other rescues"
+  ],
+  "about": "Hill Hounds Rescue & Animal Sanctuary is a dog rescue on Maryland's Eastern Shore that also runs a veterinary clinic at its Denton location. It takes in dogs, rehabilitates them and places them in homes, and its adoptable dogs range from puppies to seniors. The group offers services to other rescues, including discounted veterinary care. Its site has a sponsor-an-animal program and fundraising events such as online auctions. Anyone looking for a dog rescue near Denton can contact the rescue by email or through the clinic line.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MD",
@@ -3523,11 +3538,31 @@
  },
  {
   "state": "MD",
-  "org": "Purrhaven",
+  "org": "PurrHaven Inc.",
   "city": "Rohrersville",
   "ein": "274700512",
   "source": "irs",
-  "checked_on": "2026-12-07"
+  "url": "https://www.purrhaven.org/",
+  "adopt_url": "https://www.purrhaven.org/adopt.html",
+  "donate_url": "https://www.purrhaven.org/donate.html",
+  "events_url": "https://www.purrhaven.org/events.html",
+  "animals": "Cats",
+  "focus": "outdoor and feral cats, trap-neuter-vaccinate-return, sanctuary",
+  "nonprofit": "501(c)(3)",
+  "founded": 2010,
+  "serves": "Washington County, Maryland",
+  "about": "PurrHaven is a no-kill cat group serving outdoor cats in Washington County, Maryland since 2010. It runs a trap-neuter-return program with surgeries at a Baltimore spay and neuter clinic, helps colony caregivers, and keeps cats that cannot go back outside because of poor health at its sanctuary. Some cats are available to adopt, and pre-adoption dental surgeries are funded by donations. People who want to adopt a cat from PurrHaven send an inquiry form and an application by email.",
+  "process": [
+   "Complete and submit the short adoption inquiry form",
+   "Download the cat adoption application",
+   "Complete it and email it back to PurrHaven"
+  ],
+  "services": [
+   "trap-neuter-return help for colony caregivers",
+   "sanctuary for cats that cannot return outdoors"
+  ],
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MD",
@@ -3715,11 +3750,70 @@
  },
  {
   "state": "MD",
-  "org": "Tiplings Company",
-  "city": "Thurmont",
+  "org": "Tiplings",
+  "city": "Frederick",
   "ein": "394464579",
   "source": "irs",
-  "checked_on": "2026-12-07"
+  "url": "https://tiplings.org",
+  "adopt_url": "https://tiplings.org/adopt",
+  "volunteer_url": "https://tiplings.org/volunteer",
+  "donate_url": "https://tiplings.org/donate",
+  "animals": "Cats",
+  "focus": "cats and kittens, including FeLV and FIV positive cats",
+  "foster_based": true,
+  "founded": 2022,
+  "nonprofit": "501(c)(3)",
+  "email_main": "info@tiplings.org",
+  "phone": "301-465-1094",
+  "address": "PetSmart Adoption Center, 5401 Urbana Pike, Frederick, MD",
+  "hours": "Adoption events Wed 6-8 pm and Sat 1-4 pm at PetSmart; other times by text to 301-465-1094",
+  "fees": "Single cat $175; pair of cats $300; a 3.5% fee is added when paying by card",
+  "fee_table": [
+   {
+    "who": "Single cat",
+    "fee": "$175"
+   },
+   {
+    "who": "Pair of cats",
+    "fee": "$300"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "rabies vaccine",
+   "FVRCP vaccine x2",
+   "microchip",
+   "FeLV/FIV test"
+  ],
+  "serves": "Frederick, Maryland area",
+  "about": "Tiplings is a volunteer-run cat rescue in Frederick, Maryland that began in 2022 as a project of Tip Me Frederick and became its own IRS-recognized charity in 2025. It uses a distributed foster-care model and shows cats at the PetSmart adoption center on Urbana Pike and at the Cat Lounge in Fetch Thrift Shop on Rosemont Avenue. It takes in mothers, tom cats, kittens and seniors, and adopts out neutered, vetted cats, including FeLV and FIV positive cats, with full disclosure. Anyone looking to adopt a cat in Frederick can meet them at weekly events.",
+  "process": [
+   "Meet cats at the PetSmart adoption center or Fetch Thrift Shop, or email info@tiplings.org with the cat's name to set up a meet and greet",
+   "Sign the adoption agreement",
+   "Pay the adoption fee; same-day adoptions are offered",
+   "Bring a hard-sided carrier to take the cat home"
+  ],
+  "partner_locations": [
+   {
+    "name": "PetSmart Adoption Center",
+    "city": "Frederick",
+    "when": "Wed 6-8 pm, Sat 1-4 pm"
+   },
+   {
+    "name": "Fetch Thrift Shop Cat Lounge",
+    "city": "Frederick"
+   }
+  ],
+  "volunteer_roles": [
+   "fostering",
+   "event support",
+   "cleaning at the PetSmart adoption center",
+   "crafting",
+   "transport",
+   "vet tech help"
+  ],
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MD",
