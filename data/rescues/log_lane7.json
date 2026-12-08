@@ -1015,5 +1015,18 @@
   "skipped": 2,
   "todo_left": 209,
   "note": "3 searches per group; none had own website; 1 out_of_state (Chi Society of CT), 1 not_rescue (Desert Oasis, horse); stopped when WebSearch returned HTTP 429 rate limit (retried once after 75s)"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "AZ",
+  "step": "3a (no pre-read todo in AZ/WV) + 3b search",
+  "groups_checked": 21,
+  "records_saved": 21,
+  "with_page": 0,
+  "name_only": 21,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 188,
+  "note": "3 WebSearch per group, none had own website; Desert Dog Project squarespace and Greyhounds of Fairhaven listing could not be read by page reader (ok:false); stopped to avoid search rate limit"
  }
 ]
