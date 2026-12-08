@@ -439,5 +439,20 @@
   "todo_left": 24,
   "note": "MS: 15 name-only (q=3 each, directory results only), 1 not_rescue (MADRF, state fund, q=1). No pre-read parts left for IL/MS/UT/WY. Page reader not needed (no own sites found). Stopped on context budget; search tool still answering. UT (45 todo), WY (40 todo) untouched.",
   "_run": "lane12-s28"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "MS",
+  "step": "search method",
+  "groups_checked": 17,
+  "records_saved": 17,
+  "with_page": 0,
+  "name_only": 17,
+  "existing": 0,
+  "skipped": 0,
+  "searches": 51,
+  "todo_left": 7,
+  "note": "interim: MS name-only q=3 each (directory results only). Homeward Bound Project of MS left todo pending read of vetmed.msstate.edu program page.",
+  "_run": "lane12-s29-interim"
  }
 ]
