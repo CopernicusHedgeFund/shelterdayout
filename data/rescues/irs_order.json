@@ -1,5 +1,5 @@
 {
- "note": "States to research from the IRS list and the lane (1-8) that works each one. Lanes were rebalanced to eight on Dec 4 2026 by the number of pre-read parts. States with a state registry (RI, CO, WI, IA, MA, NY) are lane 1's. Dec 4 4:50pm: California moved from lane 1 to lane 2 (lane 2 had finished its pre-read parts). search_lanes says which of lanes 1 and 2 does the slow search method for each state once all pre-read parts are done. Dec 4 5:25pm: Colorado, Wisconsin and Iowa are worked from the IRS list like the rest (lane 1); their state license lists are kept under state_registry for a later pass. Dec 5 7:20am: Ward wants the sweep fully done before launch, so ALL EIGHT lanes now do the search method; search_lanes was rebalanced by the number of groups left (search_todo). Dec 6 6:20am: rebalanced by measured speed. Lanes 2, 3 and 4 were clearing 40 to 80 groups a run while lanes 5, 6 and 7 cleared about 9, so the states the slow lanes had not started moved to lanes 2, 3 and 4. Each slow lane keeps only the state it is in the middle of. Dec 6 8:10pm: Ward asked for extra lanes (\"add the extra lanes, I want faster but same or better quality\"). Sixteen lanes now; search_lanes spreads the states with groups left across lanes 1 to 16, and each of lanes 1 to 8 kept the state it was in the middle of. Dec 7 7:40am: Ward reset his usage and asked to speed up with better quality. Lanes 17 to 24 added (24 lanes); each of lanes 1 to 16 kept the state it was in the middle of and the other states were spread across all 24. Dec 7 7:50am: only lanes 19, 20, 21 and 22 could be created (the other four were refused), so there are 20 lanes: 1 to 16 and 19 to 22. No state is assigned to lanes 17, 18, 23 or 24. Dec 7 10:50am: unverified name-only groups (no search record, not found by the website-guess job) were put back to todo and the states re-spread across the 20 lanes. Dec 7 11:05am: California and Florida are the longest queues, so each now has a second lane on the opposite half of the hour (CA: lane 3 at :30 plus lane 1 at :00; FL: lane 4 at :45 plus lane 2 at :15), listed in also_lanes. Lanes 1 and 2 gave their other states to the remaining lanes. Dec 7 7:15pm: 4,603 groups left. Lane 13 had finished its states (GA, OR) and Texas (443) and North Carolina (295) were the longest single-lane queues, so each gets a second lane in also_lanes: TX lane 11 at :19 plus lane 15 at :49; NC lane 5 at :07 plus lane 13 at :34. Lane 15 gave its other states away (LA to 14, MS to 12, ME to 10, NM to 16), and ID moved to 21, VA to 19 and HI to 20 to even the loads. Dec 8 6:20am: 1,008 groups left (CA 571, AZ 141, WI 101). Texas and North Carolina are finished, so their second lanes are released. Arizona gets a second lane (lane 7 at :37 plus lane 5 at :07) and Wisconsin too (lane 8 at :52 plus lane 6 at :22); NE moved to lane 10 and OH to lane 12 so lanes 8 and 6 hold only what they share.",
+ "note": "States to research from the IRS list and the lane (1-8) that works each one. Lanes were rebalanced to eight on Dec 4 2026 by the number of pre-read parts. States with a state registry (RI, CO, WI, IA, MA, NY) are lane 1's. Dec 4 4:50pm: California moved from lane 1 to lane 2 (lane 2 had finished its pre-read parts). search_lanes says which of lanes 1 and 2 does the slow search method for each state once all pre-read parts are done. Dec 4 5:25pm: Colorado, Wisconsin and Iowa are worked from the IRS list like the rest (lane 1); their state license lists are kept under state_registry for a later pass. Dec 5 7:20am: Ward wants the sweep fully done before launch, so ALL EIGHT lanes now do the search method; search_lanes was rebalanced by the number of groups left (search_todo). Dec 6 6:20am: rebalanced by measured speed. Lanes 2, 3 and 4 were clearing 40 to 80 groups a run while lanes 5, 6 and 7 cleared about 9, so the states the slow lanes had not started moved to lanes 2, 3 and 4. Each slow lane keeps only the state it is in the middle of. Dec 6 8:10pm: Ward asked for extra lanes (\"add the extra lanes, I want faster but same or better quality\"). Sixteen lanes now; search_lanes spreads the states with groups left across lanes 1 to 16, and each of lanes 1 to 8 kept the state it was in the middle of. Dec 7 7:40am: Ward reset his usage and asked to speed up with better quality. Lanes 17 to 24 added (24 lanes); each of lanes 1 to 16 kept the state it was in the middle of and the other states were spread across all 24. Dec 7 7:50am: only lanes 19, 20, 21 and 22 could be created (the other four were refused), so there are 20 lanes: 1 to 16 and 19 to 22. No state is assigned to lanes 17, 18, 23 or 24. Dec 7 10:50am: unverified name-only groups (no search record, not found by the website-guess job) were put back to todo and the states re-spread across the 20 lanes. Dec 7 11:05am: California and Florida are the longest queues, so each now has a second lane on the opposite half of the hour (CA: lane 3 at :30 plus lane 1 at :00; FL: lane 4 at :45 plus lane 2 at :15), listed in also_lanes. Lanes 1 and 2 gave their other states to the remaining lanes. Dec 7 7:15pm: 4,603 groups left. Lane 13 had finished its states (GA, OR) and Texas (443) and North Carolina (295) were the longest single-lane queues, so each gets a second lane in also_lanes: TX lane 11 at :19 plus lane 15 at :49; NC lane 5 at :07 plus lane 13 at :34. Lane 15 gave its other states away (LA to 14, MS to 12, ME to 10, NM to 16), and ID moved to 21, VA to 19 and HI to 20 to even the loads. Dec 8 6:20am: 1,008 groups left (CA 571, AZ 141, WI 101). Texas and North Carolina are finished, so their second lanes are released. Arizona gets a second lane (lane 7 at :37 plus lane 5 at :07) and Wisconsin too (lane 8 at :52 plus lane 6 at :22); NE moved to lane 10 and OH to lane 12 so lanes 8 and 6 hold only what they share. Dec 8 6:55am: 793 left, California 559. Florida and Colorado are finished, so lanes 2 (:15) and 4 (:45) join lanes 3 (:30) and 1 (:00) on California: four lanes a quarter of an hour apart, each run on California capped at 10 minutes so no two ever write at once.",
  "order": [
   "IA",
   "WI",
@@ -155,9 +155,9 @@
  },
  "search_lanes": {
   "TX": 11,
-  "CO": 4,
+  "CO": 20,
   "CA": 3,
-  "FL": 4,
+  "FL": 20,
   "NC": 5,
   "OH": 12,
   "AZ": 7,
@@ -255,10 +255,9 @@
  },
  "also_lanes": {
   "CA": [
-   1
-  ],
-  "FL": [
-   2
+   1,
+   2,
+   4
   ],
   "AZ": [
    5
