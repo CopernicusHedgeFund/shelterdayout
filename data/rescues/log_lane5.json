@@ -998,5 +998,18 @@
   "skipped": 0,
   "todo_left": 295,
   "note": "0 pre-read parts left, so 6-part target not possible. Blocking directory domains in WebSearch surfaced own sites quickly; 10 full records (AARF, Collie Rescue, CRT, GSRA, IAR, Cat Tales, Coastal Canine; Russell, SPCA of Carolinas, Atlantic Paws saved url+reread)."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "NC",
+  "step": "3a (no pre-read todo; 35 guessed not_rescue checked, no change) then 3b search",
+  "groups_checked": 18,
+  "records_saved": 16,
+  "with_page": 0,
+  "name_only": 11,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": 279,
+  "note": "Tip: WebSearch with blocked_domains (adoptapet, petfinder, chewy, guidestar, facebook, causeiq, propublica, mapquest, bestfriends, etc.) surfaced own sites for 8 of 18 groups that unfiltered searches showed directories only. 5 full records (FAPS, NCQ, CAPS Onslow, NC Seaside, Bails for Tails); Gaston ALGC not_rescue (spay/neuter clinic); Okinawa Stray Pet Rescue out_of_state (Japan); Family Addition and Thundering Paws sites did not load (left todo with note). Other Fayetteville/Gastonia/Jacksonville groups name-only after 3 plain searches; they could be re-searched with blocked_domains."
  }
 ]

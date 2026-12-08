@@ -2176,8 +2176,10 @@
   "name": "BAIL FOR TAILS",
   "city": "Fayetteville",
   "ein": "841772927",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 4,
+  "own_site": "lpstk6.wixsite.com"
  },
  {
   "name": "BOSSS BARK HOUSE INC",
@@ -2198,15 +2200,22 @@
   "name": "DIGNIFIED DANES RESCUE",
   "city": "Fayetteville",
   "ein": "923304544",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "FAYETTEVILLE ANIMAL PROTECTION SOCIETY INC",
   "city": "Fayetteville",
   "ein": "581483982",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 4,
+  "own_site": "fapspet.org"
  },
  {
   "name": "FORREST RIVER FARMS RESCUE INC",
@@ -2219,22 +2228,33 @@
   "name": "HELLO D0OGGIE RESCUE",
   "city": "Fayetteville",
   "ein": "334915685",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PETS OF FAYETTEVILLE NC INC",
   "city": "Fayetteville",
   "ein": "422464809",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "THUNDERING PAWS PET ADOPTION CENTER INC",
   "city": "Fayetteville",
   "ein": "261337867",
   "status": "todo",
-  "recheck": "2026-12-07"
+  "recheck": "2026-12-07",
+  "q": 4,
+  "note": "possible site thunderingpawsinc.robertgable.net did not load; retry"
  },
  {
   "name": "UNDERDOGS TO ALLSTARS INC",
@@ -2334,8 +2354,10 @@
   "name": "CAROLINA ANIMAL PROTECTION SOCIETY OF ONSLOW COUNTY INC",
   "city": "Jacksonville",
   "ein": "561598691",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 4,
+  "own_site": "capsrescue.com"
  },
  {
   "name": "FRIENDS OF ANIMAL SERVICES",
@@ -2354,29 +2376,46 @@
   "name": "NO COLLAR QUEENS",
   "city": "Jacksonville",
   "ein": "393584054",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 4,
+  "own_site": "nocollarqueens.com"
  },
  {
   "name": "OKINAWA STRAY PET RESCUE INC",
   "city": "Jacksonville",
   "ein": "814513830",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "out_of_state",
+  "recheck": "2026-12-07",
+  "q": 4,
+  "saw": [
+   "gofundme.com",
+   "propublica.org",
+   "causeiq.com"
+  ],
+  "note": "site: rescue operates on Kadena Air Force Base, Okinawa, Japan"
  },
  {
   "name": "PEGGYS PAWS",
   "city": "Jacksonville",
   "ein": "872518992",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "give-freely.netlify.app",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SEASIDE ANIMAL RESCUE",
   "city": "Jacksonville",
   "ein": "334993574",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 4,
+  "own_site": "ncseasideanimalrescue.org"
  },
  {
   "name": "TINY HINY FARM",
@@ -2388,8 +2427,14 @@
   "name": "WESTERN FERALS OF ONSLOW CAT RESCUE",
   "city": "Jacksonville",
   "ein": "823651901",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "CAROLINE HOUND RESCUE INC",
@@ -2828,15 +2873,27 @@
   "name": "ANIMAL LEAGUE OF GASTON COUNTY",
   "city": "Gastonia",
   "ein": "030417697",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "recheck": "2026-12-07",
+  "q": 4,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "petfinder.com"
+  ],
+  "note": "runs low-cost spay/neuter clinic (gastonspayneuter.com)"
  },
  {
   "name": "ARK OF THE CAROLINAS",
   "city": "Gastonia",
   "ein": "414541234",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "DRAXS DOG SANCTUARY",
@@ -2855,28 +2912,45 @@
   "city": "Gastonia",
   "ein": "270823122",
   "status": "todo",
-  "recheck": "2026-12-07"
+  "recheck": "2026-12-07",
+  "q": 4,
+  "note": "possible site familyadditiondogrescue.org did not load; retry"
  },
  {
   "name": "GASTON HUMANE SOCIETY INC",
   "city": "Gastonia",
   "ein": "561163492",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "mapquest.com",
+   "causeiq.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "MANY PAWS",
   "city": "Gastonia",
   "ein": "393535447",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SONNYS SMALL BREED RESCUE",
   "city": "Gastonia",
   "ein": "333522307",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "FRIENDS OF CUMBERLAND COUNTY ANIMALS",
