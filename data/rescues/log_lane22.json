@@ -217,5 +217,19 @@
   "todo_left": 181,
   "searches": 0,
   "note": "WebSearch returned HTTP 429 (rate limit) on every call (4 attempts over about 6 minutes); no group was searched or marked, all 181 MO todo rows left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "MO (AR has none left)",
+  "step": "3b search method, lane 22",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 181,
+  "searches": 0,
+  "note": "WebSearch returned HTTP 429 on every call (3 attempts over about 5 minutes); no group searched or marked, all 181 MO todo rows left todo."
  }
 ]
