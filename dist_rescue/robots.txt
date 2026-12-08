@@ -1,4 +1,66 @@
-# PetRescueNearMe: a free public directory. No scraping or copying (see /terms/).
+# PetRescueNearMe: a free public directory of dog and cat rescue groups.
+# Search engines and AI assistants are welcome to read these pages and to cite them with a link.
+# Bulk copying or republishing the directory is not allowed (see /terms/). A summary for AI assistants is at /llms.txt
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: bingbot
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
 User-agent: *
 Allow: /
 Disallow: /assets/rescues.json

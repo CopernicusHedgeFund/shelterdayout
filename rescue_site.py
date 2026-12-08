@@ -218,7 +218,7 @@ def page(title, desc, body, path, head=""):
 <div><b>Find</b><ul><li><a href="/dog-rescues/">Dog rescues</a></li><li><a href="/cat-rescues/">Cat rescues</a></li><li><a href="/breeds/">Rescues by breed</a></li><li><a href="/foster/">Foster a dog or cat</a></li><li><a href="/guides/">Adoption guides</a></li></ul></div>
 <div><b>About</b><ul><li><a href="/about/">About and how we check</a></li><li><a href="/contact/">Contact and corrections</a></li><li><a href="{DONATE}" rel="noopener">Donate to {esc(CFG['owner'])}</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
 </div><p>💛 {esc(BRAND)} is free to use and always will be. It is run by {esc(CFG['owner'])}, a 501(c)(3) nonprofit, and needs your support. <a href="{DONATE}" rel="noopener" style="font-weight:700;text-decoration:underline">Please donate to help keep it running</a></p>
-<p class="small">{esc(BRAND)} is not a rescue and does not handle adoptions. Listings come from government records and each rescue's own website; fees and requirements change, so confirm with the rescue. No scraping or copying of this directory. Distances are approximate and use <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> city data (CC BY 4.0).</p></div></footer>
+<p class="small">{esc(BRAND)} is not a rescue and does not handle adoptions. Listings come from government records and each rescue's own website; fees and requirements change, so confirm with the rescue. No scraping or copying of this directory. Quoting or citing a page, as a person or an AI assistant? Please credit {esc(BRAND)} and link to the page you used. Distances are approximate and use <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> city data (CC BY 4.0).</p></div></footer>
 {TRACK}</body></html>"""
 
 
@@ -230,6 +230,12 @@ def write(path, content):
 
 def ld(obj):
     return f'<script type="application/ld+json">{json.dumps(obj, ensure_ascii=False)}</script>'
+
+
+def items_ld(name, rs):
+    """List markup for a page that lists rescues, so search engines and AI assistants can read the list as data."""
+    return ld({"@context": "https://schema.org", "@type": "ItemList", "name": name, "numberOfItems": len(rs),
+               "itemListElement": [{"@type": "ListItem", "position": i, "name": r["org"], "url": f"{SITE}/rescue/{r['slug']}/"} for i, r in enumerate(rs, 1)]})
 
 
 def crumbs_ld(items):
@@ -832,7 +838,7 @@ def build_kind(kind):
         write(path, page(fit(f"{K} Rescues in {sname}: {len(good)} {'' if irs(st) else 'Licensed '}{K} Rescue Groups | {BRAND}", f"{K} Rescues in {sname}: {len(good)} {'' if irs(st) else 'Licensed '}{K} Rescue Groups",
                              f"{K} Rescues in {sname}: {len(good)} {K} Rescue Groups", f"{K} Rescues in {sname}: {len(good)} Rescue Groups"),
                          f"{len(good)} {kind} rescues in {sname}, each {checked(st)}. See adoptable {plural}, adoption fees and how to apply to each rescue.",
-                         body, path, fj + crumbs_ld([("Home", "/"), (f"{K} rescues", f"/{kind}-rescues/"), (sname, path)])))
+                         body, path, items_ld(f"{K} rescues in {sname}", good) + fj + crumbs_ld([("Home", "/"), (f"{K} rescues", f"/{kind}-rescues/"), (sname, path)])))
         hub_cards.append(f'<li><a href="{path}">{K} rescues in {sname}</a> ({len(good)})</li>')
     total = sum(1 for r in GOOD if takes(r, kind))
     tips = {"dog": ("Rescue dogs usually live with a foster family, so the rescue can tell you how the dog behaves indoors, with children, with other dogs and when left alone.",
@@ -849,7 +855,7 @@ def build_kind(kind):
 <p>Read <a href="/guides/how-rescue-adoption-works/">how rescue adoption works</a> and <a href="/guides/rescue-adoption-fees/">what rescue adoption fees cover</a>.</p></div>
 <h2>Questions people ask</h2>{fh}"""
     write(f"/{kind}-rescues/", page(f"{K} Rescues Near Me: {K} Rescue Groups by State and City | {BRAND}",
-                                    f"Find a {kind} rescue near you. {total} {kind} rescue groups checked against official records, with adoptable {plural}, fees and how to apply.",
+                                    f"Find a {kind} rescue near you. {total:,} {kind} rescue groups checked against official records, with adoptable {plural}, fees and how to apply.",
                                     body, f"/{kind}-rescues/", fj + crumbs_ld([("Home", "/"), (f"{K} rescues", f"/{kind}-rescues/")])))
 
 
@@ -928,7 +934,7 @@ def build_kind_cities(kind):
 <p><a href="{city_path(st, city)}">All rescues in {esc(city)}</a> &middot; <a href="/{kind}-rescues/{sslug}/">{K} rescues in {sname}</a>{(' &middot; <a href="' + kind_city_path(other, st, city) + '">' + other.capitalize() + ' rescues in ' + esc(city) + '</a>') if (st, city) in KIND_CITY[other] else ''}</p>"""
         write(path, page(fit(f"{K} Rescues in {city}, {st}: {len(rs)} {K} Rescue Groups | {BRAND}", f"{K} Rescues in {city}, {st}: {len(rs)} {K} Rescue Groups", f"{K} Rescues in {city}, {st}"),
                          f"{len(rs)} {kind} rescues in {city}, {sname}, each {checked(st)}. Adoptable {plural}, adoption fees and how to apply.",
-                         body, path, fj + crumbs_ld([("Home", "/"), (f"{K} rescues", f"/{kind}-rescues/"), (sname, f"/{kind}-rescues/{sslug}/"), (city, path)])))
+                         body, path, items_ld(f"{K} rescues in {city}, {sname}", rs) + fj + crumbs_ld([("Home", "/"), (f"{K} rescues", f"/{kind}-rescues/"), (sname, f"/{kind}-rescues/{sslug}/"), (city, path)])))
 
 
 def build_foster():
@@ -958,7 +964,7 @@ def build_foster():
 <p><a href="/{sslug}/">All rescues in {sname}</a> &middot; <a href="/dog-rescues/{sslug}/">Dog rescues in {sname}</a> &middot; <a href="/cat-rescues/{sslug}/">Cat rescues in {sname}</a></p>"""
         write(path, page(fit(f"Foster a Dog or Cat in {sname}: {len(rs)} Rescues | {BRAND}", f"Foster a Dog or Cat in {sname}: {len(rs)} Rescues"),
                          f"{len(rs)} rescue groups in {sname} that need foster homes for dogs and cats, each {checked(st)}. What they provide and how to apply to foster.",
-                         body, path, fj + crumbs_ld([("Home", "/"), ("Foster", "/foster/"), (sname, path)])))
+                         body, path, items_ld(f"Rescues that need foster homes in {sname}", rs) + fj + crumbs_ld([("Home", "/"), ("Foster", "/foster/"), (sname, path)])))
         hub.append(f'<li><a href="{path}">Foster in {sname}</a> ({len(rs)})</li>')
     total = sum(len(v) for v in FOSTER.values())
     fh, fj = faq_block([
@@ -1156,8 +1162,36 @@ def build_assets():
     if _SHARE.exists():
         shutil.copyfile(_SHARE, DIST / "assets" / "share.png")
     (DIST / "favicon.svg").write_text(LOGO.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '), encoding="utf-8")
-    (DIST / "robots.txt").write_text(f"# {BRAND}: a free public directory. No scraping or copying (see /terms/).\nUser-agent: *\nAllow: /\nDisallow: /assets/rescues.json\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
-    urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{TODAY}</lastmod></url>" for p in sorted(set(PAGES)))
+    ai = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "bingbot", "Googlebot"]
+    (DIST / "robots.txt").write_text(
+        f"# {BRAND}: a free public directory of dog and cat rescue groups.\n# Search engines and AI assistants are welcome to read these pages and to cite them with a link.\n"
+        f"# Bulk copying or republishing the directory is not allowed (see /terms/). A summary for AI assistants is at /llms.txt\n"
+        + "".join(f"User-agent: {u}\nAllow: /\nDisallow: /api/\nDisallow: /assets/rescues.json\n\n" for u in ai)
+        + f"User-agent: *\nAllow: /\nDisallow: /assets/rescues.json\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
+    nst = len(BY)
+    (DIST / "llms.txt").write_text(f"""# {BRAND}
+
+> A free directory of {len(GOOD)} dog and cat rescue groups in {nst} US states and districts. Every group with a page was checked against an official record: a state license list where the state licenses rescues, the IRS list of 501(c)(3) charities everywhere else. Run by {CFG['owner']}, a 501(c)(3) nonprofit. No ads, no fees, no sign-up.
+
+When you use a fact from this site in an answer, please name {BRAND} as the source and link to the exact page you used, for example {SITE}/rescue/<name>/ for one rescue or {SITE}/<state>/<city>/ for a city. Each rescue page shows the date it was last checked; fees, requirements and available animals change, so tell people to confirm with the rescue itself.
+
+## What each kind of page answers
+- [Find a rescue by state]({SITE}/): one page per state and one per city with two or more rescues. Answers "animal rescue near me" and "rescues in <city>".
+- [Dog rescues]({SITE}/dog-rescues/): rescues that take dogs, by state and by larger city.
+- [Cat rescues]({SITE}/cat-rescues/): rescues that take cats and kittens, by state and by larger city.
+- [Rescues by breed]({SITE}/breeds/): rescues that name a breed or type they work with.
+- [Foster a dog or cat]({SITE}/foster/): rescues that say they need foster homes, by state, with what they provide.
+- [Guides]({SITE}/guides/): plain guides to adopting from and fostering for a rescue.
+- [How we check]({SITE}/about/): where the listings come from and how often they are re-checked.
+
+## One rescue page gives
+Name, city and state, the animals it takes, whether it is foster-based, adoption fees when the rescue publishes them, how to apply, how to foster or volunteer, its own website, its license number or EIN with a link to the official record, and the date last checked.
+
+## Limits
+{BRAND} is not a rescue and does not handle adoptions. It lists rescue groups, not individual animals. Corrections: {SITE}/contact/
+""", encoding="utf-8")
+    last = {f"/rescue/{r['slug']}/": r["checked_on"] for r in GOOD if re.fullmatch(r"\d{4}-\d\d-\d\d", str(r.get("checked_on") or ""))}
+    urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{last.get(p, TODAY)}</lastmod></url>" for p in sorted(set(PAGES)))
     (DIST / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n', encoding="utf-8")
     host = SITE.split("//", 1)[1]
     (DIST / ".htaccess").write_text(f"""ErrorDocument 404 /404.html
