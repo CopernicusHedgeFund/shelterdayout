@@ -436,5 +436,19 @@
   "note": "10 full records from guessed-site parts 19/20, 2 not_rescue. 12 searched groups: 5 own websites found but unread (reread:true) because page-reader dispatch was denied by the auto-mode classifier (not retried, no workaround); rest name-only. Stopped on context budget.",
   "pa_todo_left": 175,
   "mi_todo_left": 0
+ },
+ {
+  "date": "2026-12-08",
+  "state": "PA",
+  "step": "3b search",
+  "batch": "run6",
+  "groups_checked": 12,
+  "searches": 36,
+  "records_saved": 12,
+  "name_only": 12,
+  "existing": 0,
+  "note": "12 groups, 3 real searches each, none had own website (directories only). Stopped on context budget; rest left todo.",
+  "pa_todo_left": 163,
+  "mi_todo_left": 0
  }
 ]
