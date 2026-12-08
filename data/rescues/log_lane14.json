@@ -487,5 +487,26 @@
    "SC": 0
   },
   "note": "WebSearch returned HTTP 429 (rate limit) on two attempts about 90s apart; stopped with no groups searched. All rows left todo, nothing marked without a search."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 14,
+  "state": "AL",
+  "step": "search method 3b",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "AL": 53,
+   "CT": 17,
+   "VT": 49,
+   "LA": 106,
+   "SC": 0
+  },
+  "note": "WebSearch returned HTTP 429 (rate limit) on two attempts about 70s apart; stopped with no groups searched. All rows left todo, nothing marked without a search."
  }
 ]
