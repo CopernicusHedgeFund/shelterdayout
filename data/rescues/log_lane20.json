@@ -163,16 +163,16 @@
   "state": "OK",
   "step": "3b search",
   "run": "lane20 run 4",
-  "groups_checked": 11,
-  "searches_run": 33,
-  "records_saved": 11,
+  "groups_checked": 16,
+  "searches_run": 49,
+  "records_saved": 16,
   "with_page": 0,
-  "name_only": 11,
+  "name_only": 15,
   "existing": 0,
   "skipped": 0,
-  "note": "Pre-read part for Akita Club was a wrong-organisation guess (probiotic shop), rejected. 3 searches per group, directory-only results; stopped to keep context manageable; rest left todo.",
+  "note": "Pre-read part for Akita Club was a wrong-organisation guess (probiotic shop), rejected. 3 searches per group, directory-only results; stopped to keep context manageable; rest left todo. Second batch of 5: Lost Paws Oklahoma Society has a Google Sites page (saved with url + reread:true) because the page reader dispatch was denied by the permission classifier; not retried.",
   "todo_left": {
-   "OK": 27,
+   "OK": 22,
    "MN": 170
   }
  }
