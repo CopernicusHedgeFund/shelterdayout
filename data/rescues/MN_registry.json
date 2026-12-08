@@ -497,7 +497,13 @@
   "name": "DARCI DOG SANCTUARY",
   "city": "Jackson",
   "ein": "332270067",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "darcidogsanctuary.org (found via search)",
+   "adoptapet.com",
+   "taxexemptworld.com"
+  ]
  },
  {
   "name": "FIRM FOUNDATION RESCUE",
@@ -587,7 +593,13 @@
   "name": "WAGS AND WHISKERS ANIMAL RESCUE OF MN",
   "city": "Burnsville",
   "ein": "364641735",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wagsmn.org (own site; reader could not load it)",
+   "petfinder.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "HAPPY SCALES RESCUE & REHAB",
@@ -670,7 +682,12 @@
   "name": "MINNESOTA HUMANE SOCIETY",
   "city": "Saint Paul",
   "ein": "410956478",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "mnhumane.org"
+  ],
+  "note": "mnhumane.org: statewide advocacy and education group; says it has no animals available for adoption and is not taking new animals into foster"
  },
  {
   "name": "BLUE EARTH-NICOLLET COUNTY HUMANE SOCIETY INC",
@@ -832,13 +849,20 @@
   "name": "HEARTLAND ANIMAL RESCUE TEAM",
   "city": "Brainerd",
   "ein": "411590374",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "hartpets.org (found via search)",
+   "animalshelter.org",
+   "givemn.org"
+  ]
  },
  {
   "name": "CARVER SCOTT COUNTY HUMANE SOCIETY TREASURER",
   "city": "Chaska",
   "ein": "411638325",
-  "status": "todo"
+  "status": "existing",
+  "note": "Sota Saves (formerly Carver Scott Humane Society), Hopkins (already in our shelter listings)"
  },
  {
   "name": "HUMANE SOCIETY OF THE LAKES",
@@ -851,7 +875,13 @@
   "name": "STEELE COUNTY HUMANE SOCIETY",
   "city": "Owatonna",
   "ein": "411667722",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "steelecountyhumanesociety.net (found via search)",
+   "animalshelter.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "LAKES AREA HUMANE SOCIETY INC",
@@ -883,7 +913,8 @@
   "name": "PRECIOUS PAWS HUMANE SOCIETY",
   "city": "Chisholm",
   "ein": "411740717",
-  "status": "todo"
+  "status": "existing",
+  "note": "Precious Paws Humane Society of Chisholm (already in our shelter listings)"
  },
  {
   "name": "WINONA AREA HUMANE SOCIETY",
@@ -902,7 +933,13 @@
   "name": "SECOND CHANCE ANIMAL RESCUE",
   "city": "White Bear Lk",
   "ein": "411780387",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "secondchancerescue.org (found via search)",
+   "yelp.com",
+   "givemn.org"
+  ]
  },
  {
   "name": "MOWER COUNTY HUMANE SOCIETY",
@@ -921,13 +958,25 @@
   "name": "CONTENTED CRITTERS",
   "city": "Ely",
   "ein": "411835418",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "contentedcrittersmn.org (found via search)",
+   "facebook.com",
+   "givemn.org"
+  ]
  },
  {
   "name": "RETRIEVE A GOLDEN OF MINNESOTA",
   "city": "Minnetonka",
   "ein": "411856124",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "ragom.org (found via search)",
+   "givemn.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "ANIMAL SANCTUARY OF THE ST CROIX VALLEY",
