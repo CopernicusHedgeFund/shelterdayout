@@ -1330,8 +1330,14 @@
   "name": "CHI SOCIETY OF CT INC",
   "city": "Tucson",
   "ein": "263475085",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "out_of_state",
+  "note": "Based in Glastonbury, CT per Petfinder/Adopt a Pet listings",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "CLAWS AND PAWS RESCUE INC",
@@ -1355,8 +1361,13 @@
   "name": "COMPANION ANIMAL CARE TEAM AND URBA N SANCTUARY INC",
   "city": "Tucson",
   "ein": "394230620",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "tucsonchamber.org",
+   "adoptapet.com",
+   "211arizona.org"
+  ]
  },
  {
   "name": "D-S RESCUE",
@@ -1374,8 +1385,14 @@
   "name": "DESERT OASIS RESCUE INC",
   "city": "Tucson",
   "ein": "832720048",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "note": "Listed by thoroughbredaftercare.org: horse rescue",
+  "q": 3,
+  "saw": [
+   "thoroughbredaftercare.org",
+   "zeffy.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "DESERT SKY RANCH AND SANCTUARY",
@@ -1387,8 +1404,13 @@
   "name": "EL DUENDE ORGANIZATION",
   "city": "Tucson",
   "ein": "413163671",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wikipedia.org",
+   "azgives.org",
+   "zeffy.com"
+  ]
  },
  {
   "name": "ELEBALANCE INC",
@@ -1406,15 +1428,25 @@
   "name": "FETCH A FRIEND INC",
   "city": "Tucson",
   "ein": "272842788",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "jotform.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "FINALLY MY FOREVER HOME RESCUE",
   "city": "Tucson",
   "ein": "832405094",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "guidestar.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "FOCUS GIVES INC",
