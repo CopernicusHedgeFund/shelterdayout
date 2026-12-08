@@ -567,5 +567,19 @@
   "todo_left": 0,
   "searches": 0,
   "note": "Lane 16 done: no groups left. Re-read search_lanes (lane 16 = IN, KY, NM, ND), 0 todo rows, no pending reread parts; guessed groups not saved with a url are all existing/not_rescue/out_of_state rows from earlier decisions, left alone."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "IN,KY,NM,ND",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "searches": 0,
+  "note": "Lane 16 done: no groups left. 0 todo rows in IN, KY, NM, ND; no pending guessed or reread parts (unsaved guessed groups are all existing, not_rescue, out_of_state or guess_rejected)."
  }
 ]
