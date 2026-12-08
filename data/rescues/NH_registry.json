@@ -918,7 +918,11 @@
   "name": "PAW HAVEN SANCTUARY & RESCUE",
   "city": "Northfield",
   "ein": "331469121",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com"
+  ]
  },
  {
   "name": "LAKES REGION HUMANE SOCIETY INC",
@@ -954,7 +958,7 @@
   "name": "SAVE YOUR ASS LONG EAR RESCUE",
   "city": "S Acworth",
   "ein": "261117817",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "THOSE CAT RESCUE PEOPLE IN NEW HAMPSHIRE",
@@ -977,7 +981,8 @@
   "name": "AMAZING GRACE ANIMAL SANCTUARY",
   "city": "Sullivan",
   "ein": "814757878",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3
  },
  {
   "name": "MONADNOCK REGION HUMANE SOCIETY",
@@ -1002,7 +1007,8 @@
   "name": "FUNDS4PAWS",
   "city": "Weirs Beach",
   "ein": "842120789",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3
  },
  {
   "name": "SURVIVORS PAWS ANIMAL RESCUE",
@@ -1020,13 +1026,20 @@
   "name": "BARK AND BRAY FARM AND ANIMAL SANCTUARY INC",
   "city": "Wilmot",
   "ein": "882819441",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3
  },
  {
   "name": "SECOND CHANCE ANIMAL RESCUE",
   "city": "Wilton",
   "ein": "261575790",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "DRAFT GRATITUDE",
