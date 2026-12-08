@@ -965,7 +965,8 @@
   "ein": "273101011",
   "status": "done",
   "guess_rejected": true,
-  "note": "guessed page is an IRS-data stub, not the group's own adoption site"
+  "note": "guessed page is an IRS-data stub, not the group's own adoption site",
+  "from_guess": true
  },
  {
   "name": "FOREVER FREE SANCTUARY",
@@ -1182,7 +1183,8 @@
   "city": "Durham",
   "ein": "883365977",
   "status": "done",
-  "q": 3
+  "q": 3,
+  "reread_done": true
  },
  {
   "name": "SCHNAUZER SAVERS RESCUE OF WEST TENNESSEE INC",
@@ -1368,7 +1370,8 @@
   "ein": "272814434",
   "status": "done",
   "guess_rejected": true,
-  "note": "guessed page is an IRS-data stub, not the group's own adoption site"
+  "note": "guessed page is an IRS-data stub, not the group's own adoption site",
+  "from_guess": true
  },
  {
   "name": "CAMS RESCUE & TRANSPORT",
@@ -1452,7 +1455,8 @@
   "city": "Monroe",
   "ein": "991773311",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true
  },
  {
   "name": "STEVIES SAVIORS ANIMAL RESCUE INC",
@@ -1489,7 +1493,8 @@
   "city": "Monroe",
   "ein": "472780641",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true
  },
  {
   "name": "ADDIE CATZ SANCTUARY",
@@ -2414,7 +2419,8 @@
   "ein": "932289485",
   "status": "done",
   "guess_rejected": true,
-  "note": "guessed page is an IRS-data stub"
+  "note": "guessed page is an IRS-data stub",
+  "from_guess": true
  },
  {
   "name": "BARK N RIDE RESCUE & RELOCATION TEAM",
@@ -4968,7 +4974,8 @@
   "ein": "463727615",
   "status": "done",
   "guess_rejected": true,
-  "note": "guessed page is an IRS-data stub"
+  "note": "guessed page is an IRS-data stub",
+  "from_guess": true
  },
  {
   "name": "BLAZIN TRAILS BOTTLE BABIES INC",
@@ -5615,7 +5622,8 @@
   "ein": "201372097",
   "status": "done",
   "guess_rejected": true,
-  "note": "guessed page is an IRS-data stub"
+  "note": "guessed page is an IRS-data stub",
+  "from_guess": true
  },
  {
   "name": "CAROLINA ANIMAL NETWORK",
@@ -6243,7 +6251,8 @@
   "status": "done",
   "recheck": "2026-12-07",
   "q": 3,
-  "note": "own site giofund.blogspot.com (also giofund.org); home page failed to load twice, about page read"
+  "note": "own site giofund.blogspot.com (also giofund.org); home page failed to load twice, about page read",
+  "reread_done": true
  },
  {
   "name": "PITTY RESCUE INC",
@@ -8343,7 +8352,8 @@
   "name": "PURRING ANGELS INC",
   "city": "Bridgeton",
   "ein": "853433482",
-  "status": "done"
+  "status": "done",
+  "reread_done": true
  },
  {
   "name": "ALLIS FOSTER HOUSE",
@@ -8460,7 +8470,8 @@
   "name": "ANIMAL ARK OF SUMMERLIN DOG RESCUE",
   "city": "Clemmons",
   "ein": "932190247",
-  "status": "done"
+  "status": "done",
+  "reread_done": true
  },
  {
   "name": "RUBY AND LAUREL ANIMAL RESCUE INC",

@@ -4027,9 +4027,11 @@
   "city": "Monroe",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05",
-  "animals": "Dogs"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "animals": "Dogs",
+  "url": "https://angelsdogrescue.org",
+  "email_main": "admin@angelsdogrescue.org"
  },
  {
   "org": "Paws and Reset Animal Rescue",
@@ -4110,8 +4112,15 @@
   "city": "Winston Salem",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://fallenangelfund.org",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "founded": 2012,
+  "serves": "Winston Salem and surrounding Piedmont communities, North Carolina",
+  "nonprofit": "501(c)(3)",
+  "about": "Fallen Angel Fund is a companion animal group in Winston Salem, North Carolina, recognized as a 501(c)(3) charity since late 2012. Its website says it places rescued dogs and cats with volunteer foster families, matches displaced animals with screened adoptive homes across North Carolina, and helps local pet owners and neighborhood shelters with supplies, transport and outreach in Forsyth County."
  },
  {
   "org": "Pup N Purr Rescue",
@@ -4208,8 +4217,21 @@
   "city": "Fayetteville",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://underdogstoallstars.com",
+  "animals": "Dogs",
+  "foster_based": true,
+  "focus": "Overlooked and medically vulnerable shelter dogs",
+  "serves": "Cumberland County and surrounding Sandhills shelters; adopts to homes across North Carolina",
+  "nonprofit": "501(c)(3)",
+  "included": [
+   "veterinary exam",
+   "heartworm treatment",
+   "spay/neuter",
+   "vaccinations"
+  ],
+  "about": "Underdogs to Allstars is a dog rescue in Fayetteville, North Carolina, that takes overlooked and medically vulnerable dogs from Cumberland County and other Sandhills shelters. Its website says each dog gets a full veterinary exam, heartworm treatment when needed, spay or neuter surgery, vaccinations and behavioral support while living in a foster home, and is then matched with an adoptive household in North Carolina."
  },
  {
   "org": "Adoption First Animal Rescue",
@@ -4951,8 +4973,10 @@
   "city": "Saint Pauls",
   "ein": "201372097",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://pamperedpetsrescue.org",
+  "email_main": "admin@pamperedpetsrescue.org"
  },
  {
   "state": "NC",
@@ -4960,8 +4984,26 @@
   "city": "Statesville",
   "ein": "463727615",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://troutmancaninerescue.org",
+  "animals": "Dogs",
+  "foster_based": true,
+  "founded": 2014,
+  "nonprofit": "501(c)(3)",
+  "focus": "Urgent medical intakes, senior hounds, stray mothers with litters and overlooked mixed breeds",
+  "serves": "Statesville, Troutman and Iredell County, North Carolina; also takes transfers from Rowan County animal services",
+  "included": [
+   "heartworm testing and treatment",
+   "spay/neuter",
+   "core vaccinations",
+   "microchip"
+  ],
+  "services": [
+   "heartworm and surgical care fund"
+  ],
+  "sources": "County animal services in Iredell and Rowan counties and other rural Piedmont shelters",
+  "about": "Troutman Canine Rescue is an all-volunteer dog rescue in Statesville, North Carolina, founded in June 2014. Dogs live in volunteer foster homes around Statesville and Troutman. The group takes urgent medical cases, senior hounds, stray mothers with litters and overlooked mixed breeds from rural Piedmont shelters, including Iredell and Rowan county animal services. Each dog is heartworm tested and treated, spayed or neutered, vaccinated and microchipped before adoption."
  },
  {
   "org": "Foothills Canine Rescue Inc",
@@ -7381,12 +7423,12 @@
    "trap-neuter-return",
    "spay/neuter help"
   ],
-  "reread": true,
   "state": "NC",
   "ein": "853433482",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "donate_url": "https://purringangels.com/donate/"
  },
  {
   "org": "Colorblind Dog Rescue",
@@ -7423,13 +7465,12 @@
   "url": "https://animalarkofsummerlindogrescue.com",
   "animals": "Dogs",
   "phone": "336-918-6049",
-  "about": "Animal Ark of Summerlin Dog Rescue is a dog rescue based in Clemmons, North Carolina. Its website describes compassionate dog rescue services aimed at saving lives and finding forever homes for dogs, and it takes donations through PayPal. The home page gives a phone number for contact, but it does not post adoption steps or fees.",
-  "reread": true,
+  "about": "Animal Ark of Summerlin Dog Rescue is a dog rescue in Clemmons, North Carolina. Its website calls it a rescue, rehab, boarding and adoption center that grew out of the story of one rescued dog, Phoenix, and says the group is new. It accepts donations by PayPal, Zelle, Venmo and Cash App, and takes gifts from an Amazon wish list. The home page does not post adoption steps or fees.",
   "state": "NC",
   "ein": "932190247",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "org": "Little Blue Tattoos",
@@ -8577,14 +8618,13 @@
  {
   "city": "Durham",
   "foster_based": true,
-  "reread": true,
   "url": "https://russellrescuecarolinas.com/",
   "adopt_url": "https://russellrescuecarolinas.com/available-jack-russell-terriers/",
   "nonprofit": "501(c)(3)",
   "animals": "Dogs",
   "focus": "Jack Russell Terriers",
   "serves": "North Carolina, South Carolina, Virginia and parts of Maryland",
-  "about": "Russell Rescue of the Carolinas is a foster-based Jack Russell Terrier rescue formed in 2022 when volunteers from several earlier Jack Russell rescues merged. It has no central location; each dog lives in a foster home. Dogs come from county shelters, owner surrenders, strays and vet referrals. Every terrier is vaccinated, heartworm tested, microchipped and altered before adoption.",
+  "about": "Russell Rescue of the Carolinas is a foster-based Jack Russell Terrier rescue formed in 2022 when volunteers from several earlier Jack Russell rescues merged. It has no central location. Each dog lives in a foster home in North Carolina, South Carolina, Virginia or Maryland. Dogs come from county shelters, owner surrenders, strays and vet referrals. Every terrier is vaccinated, heartworm tested, microchipped and altered before adoption, and the group holds a deposit if a young dog still needs surgery.",
   "included": [
    "Vaccinations",
    "Heartworm test",
@@ -8597,11 +8637,41 @@
   "source": "irs",
   "org": "Russell Rescue of the Carolinas",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://russellrescuecarolinas.com/adopt-jack-russell-terrier/",
+  "foster_url": "https://russellrescuecarolinas.com/foster-jack-russell-terrier/",
+  "volunteer_url": "https://russellrescuecarolinas.com/volunteer/",
+  "donate_url": "https://russellrescuecarolinas.com/donations/",
+  "zip": "27707",
+  "founded": 2022,
+  "home_visit": true,
+  "adopt_area_rule": "Adopts out of state, but a home visit by a local volunteer is required, so adopters must live near one",
+  "sources": "County shelters, owner surrenders, strays and vet referrals",
+  "special": "Seniors may get bloodwork or a dental before adoption",
+  "requirements": [
+   "completed adoption application",
+   "home visit by a volunteer",
+   "final match decided by the foster home and adoption coordinator"
+  ],
+  "foster_terms": "Provides all vetting, a crate if needed, flea/tick/heartworm prevention and a food stipend on request. Foster homes must be indoor-only, have no children under 6, usually have fencing, take the terrier to vet visits, meet adopters and sign a hold harmless form.",
+  "volunteer_roles": [
+   "foster homes",
+   "transport",
+   "administration",
+   "photos and biographies",
+   "foster coordination",
+   "home visits"
+  ],
+  "surrender": "Takes owner surrenders through an Owner Surrender page on its site",
+  "process": [
+   "Look through the available Jack Russell Terriers on the site",
+   "Fill out the online adoption application (it can be on file before the right dog arrives)",
+   "The foster home and adoption coordinator review the application and decide on the match",
+   "A volunteer does a home visit, then the terrier goes home vaccinated, heartworm tested, microchipped and altered"
+  ]
  },
  {
   "city": "Monroe",
-  "reread": true,
   "url": "https://www.spcaofthecarolinas.org/",
   "animals": "Dogs",
   "email_main": "hello@spcaofthecarolinas.org",
@@ -8610,11 +8680,14 @@
   "source": "irs",
   "org": "SPCA of the Carolinas",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.spcaofthecarolinas.org/available-pets",
+  "serves": "North Carolina and South Carolina",
+  "nonprofit": "501(c)(3)",
+  "about": "SPCA of the Carolinas is a 501(c)(3) dog rescue based in Monroe, North Carolina, working in North Carolina and South Carolina. Its site says it rescues, rehabilitates and rehomes dogs of all sizes, taking calls from shelters and owners who need help with a dog. Visitors can browse adoptable dogs on its available pets page, apply to foster, or donate by Venmo, Zelle or PayPal. Questions go to its published email address."
  },
  {
   "city": "Monroe",
-  "reread": true,
   "url": "https://www.theatlanticpawsproject.org/",
   "animals": "Dogs",
   "email_main": "atlanticpawsproject@gmail.com",
@@ -8623,7 +8696,29 @@
   "source": "irs",
   "org": "The Atlantic Paws Project",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.theatlanticpawsproject.org/adoptable-dogs",
+  "donate_url": "https://www.theatlanticpawsproject.org/donate",
+  "founded": 2025,
+  "foster_based": true,
+  "serves": "East Coast service area including KY, TN, WV and AL; cannot facilitate adoptions in Massachusetts",
+  "adopt_area_rule": "Adopts along the East Coast; no adoptions in Massachusetts because of state regulations",
+  "requirements": [
+   "online application",
+   "veterinary reference check",
+   "personal references",
+   "background check on all adopters"
+  ],
+  "transport": "Plans transport to bring the dog to the adopter once the match is confirmed",
+  "services": [
+   "spay/neuter initiatives"
+  ],
+  "process": [
+   "Submit the online adoption application",
+   "Application, vet and references are checked, then a phone call confirms the home is a good match",
+   "Sign the paperwork and arrange transport of the dog to your home"
+  ],
+  "about": "The Atlantic Paws Project is an all-breed dog rescue formed in the winter of 2025 by four friends with years of experience in rescues, shelters, fostering and adopting. It rescues and rehabilitates dogs, supports spay and neuter work, and checks adopters thoroughly, including references and background. It adopts to families along the East Coast, including Kentucky, Tennessee, West Virginia and Alabama, but not Massachusetts, and arranges transport once a match is approved."
  },
  {
   "org": "Cat Tales Rescue NC",
@@ -10577,9 +10672,11 @@
   "founded": 2011,
   "phone": "910 782 8222",
   "about": "Gio Fund is a no-kill dog welfare charity serving the greater Wilmington area from Leland, North Carolina. It was set up in 2011 in memory of Gio, a coonhound that had been rescued from a kill shelter, and it raises money so that at-risk dogs can get shelter, food and medical care. The group also runs a thrift shop in Leland and posts individual dogs that need homes on its site.",
-  "reread": true,
   "addr_pass": "2026-12-08",
-  "checked_on": "2026-12-08"
+  "checked_on": "2026-12-08",
+  "address": "117 Village Road, Unit E, Leland, NC 28451",
+  "email_main": "events@giofund.org",
+  "donate_url": "https://www.paypal.com/biz/fund?id=UPT9LZGNSMBEW"
  },
  {
   "ein": "562150848",
