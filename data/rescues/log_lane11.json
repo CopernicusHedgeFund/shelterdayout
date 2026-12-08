@@ -412,5 +412,19 @@
   "todo_left": 390,
   "note": "8 TX groups x 3 WebSearch each (24 searches), PAWPRINT SANCTUARY through HIGH DESERT ANIMAL HAVEN INC. No own website in any result list. Stopped on context budget, not search-tool failure. Next: TRI CITY ANIMAL SANCTUARY (Poteet) onward. TN has 1 todo (KINDNESS COUNTS).",
   "searches": 24
+ },
+ {
+  "date": "2026-12-08",
+  "state": "TX",
+  "step": "3b search",
+  "groups_checked": 24,
+  "records_saved": 24,
+  "with_page": 0,
+  "name_only": 23,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 366,
+  "note": "24 TX groups x 3 WebSearch each (72 searches), TRI CITY ANIMAL SANCTUARY through RUFF MUTT BORDER COLLIE RESCUE. 1 own site (pughearts.com) found; page reader failed twice (URLError) so saved url + reread:true. 23 name-only. Next: FIONA ANIMAL REFUGE (Livingston) onward; skipped none.",
+  "searches": 72
  }
 ]
