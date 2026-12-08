@@ -472,5 +472,16 @@
   "todo_left": 0,
   "note": "No todo rows in GA or OR. Completed the second reads for 15 GA groups and 2 OR groups from the pre-read parts plus one page-reader batch (16 records filled, Portland Animal Welfare Team moved to not_rescue: vet care and supply bank, no adoptions). Audit: 9 of 100 sample groups searched three ways each, 1 website found (Boston Terrier Rescue of East Tennessee, bostonterriertn.org, linked from its store page), 8 none. Stopped the audit there because each search returns long result lists; 91 sample groups remain.",
   "_run": "lane13-s35"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "GA/OR",
+  "step": "audit",
+  "groups_checked": 30,
+  "searches_run": 90,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "No todo rows in GA or OR; no pending second reads; the 17 guessed-site groups were already checked against their pages. Audit: 30 more sample groups searched three ways each (90 searches). 29 none, 1 unverified (Rolling Dog Farm vs rollingdogranch.org, could not read the page). 61 of 100 sample groups remain.",
+  "_run": "lane13-s36"
  }
 ]

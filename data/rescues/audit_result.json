@@ -146,14 +146,14 @@
   "ein": "810537598",
   "name": "ROLLING DOG FARM",
   "state": "NH",
-  "found": "CANDIDATE",
+  "found": "unverified",
   "url": "https://rollingdogranch.org/",
   "searches": [
    "ROLLING DOG FARM Lancaster NH",
    "ROLLING DOG FARM adopt foster",
    "ROLLING DOG FARM facebook"
   ],
-  "note": "rollingdogranch.org (Rolling Dog Ranch, RDF) returned for 'Rolling Dog Farm'; name differs (Ranch) and location not shown in results; needs a page read to confirm Lancaster NH."
+  "note": "rollingdogranch.org (Rolling Dog Ranch, RDF) returned for 'Rolling Dog Farm'; name differs (Ranch) and location not shown in results; needs a page read to confirm Lancaster NH. Not confirmed this run (could not read the page), so review before counting."
  },
  {
   "ein": "311660980",
@@ -349,5 +349,161 @@
    "SAY IT ONCE RESCUE LEAGUE facebook"
   ],
   "note": "Only a Petfinder profile (Irwin PA), GoFundMe, Rhinegeist fundraiser page, a ma.to venue page and a Pitt volunteer listing; no own site or Facebook page seen."
+ },
+ {
+  "ein": "393392168",
+  "name": "COUNTRY ACRES RESCUE",
+  "state": "SC",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "COUNTRY ACRES RESCUE Chester SC",
+   "COUNTRY ACRES RESCUE adopt foster",
+   "COUNTRY ACRES RESCUE facebook"
+  ],
+  "note": "Chewy, Bonfire, Zeffy, plus Jotform adoption and foster application forms (form host, not own site); no website or Facebook page seen."
+ },
+ {
+  "ein": "581502865",
+  "name": "CAROLINA ANIMAL RESCUE & ADOPTION INC",
+  "state": "NC",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "CAROLINA ANIMAL RESCUE & ADOPTION INC Sanford NC",
+   "CAROLINA ANIMAL RESCUE & ADOPTION INC adopt foster",
+   "CAROLINA ANIMAL RESCUE & ADOPTION INC facebook"
+  ],
+  "note": "Petfinder, Adopt a Pet, Best Friends partner, nokill network, Benevity, GoFundMe, Charity Navigator; no own domain or Facebook page in results."
+ },
+ {
+  "ein": "334101032",
+  "name": "SOMEBODYS ANGEL RESCUE",
+  "state": "MS",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "SOMEBODYS ANGEL RESCUE Calhoun City MS",
+   "SOMEBODYS ANGEL RESCUE adopt foster",
+   "SOMEBODYS ANGEL RESCUE facebook"
+  ],
+  "note": "Results show Somebody To The Rescue (Corinth MS) and other groups, a different organisation; nothing for this group."
+ },
+ {
+  "ein": "873779347",
+  "name": "CAVALIER AND SMALL BREED RESCUE INC",
+  "state": "CT",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "CAVALIER AND SMALL BREED RESCUE INC Suffield CT",
+   "CAVALIER AND SMALL BREED RESCUE INC adopt foster",
+   "CAVALIER AND SMALL BREED RESCUE INC facebook"
+  ],
+  "note": "Adopt a Pet, Petfinder and breed-club lists; a cavalier.rescueme.org page appears but is a different Cavalier rescue directory entry, not confirmed as this group."
+ },
+ {
+  "ein": "364946821",
+  "name": "ALL FOR CATS FOUNDATION",
+  "state": "CT",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "ALL FOR CATS FOUNDATION Stamford CT",
+   "ALL FOR CATS FOUNDATION adopt foster",
+   "ALL FOR CATS FOUNDATION facebook"
+  ],
+  "note": "Only 990 data sites; results show Friends of Felines and Pitter Patter Feline Rescue (other Stamford groups)."
+ },
+ {
+  "ein": "311823161",
+  "name": "COMMUNITY CATS",
+  "state": "NV",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "COMMUNITY CATS Reno NV",
+   "COMMUNITY CATS adopt foster",
+   "COMMUNITY CATS facebook"
+  ],
+  "note": "Best Friends partner page, Chewy listing (Community Cats of Reno) and county TNR pages; no own site or Facebook page in results."
+ },
+ {
+  "ein": "814641971",
+  "name": "ASHBERRY FARMS INC",
+  "state": "IN",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "ASHBERRY FARMS INC New Castle IN",
+   "ASHBERRY FARMS INC adopt foster",
+   "ASHBERRY FARMS INC facebook"
+  ],
+  "note": "Results were farm and real-estate listings and the Henry County shelter; nothing for this group."
+ },
+ {
+  "ein": "844309258",
+  "name": "GINGERBREAD HOUSE SANCTUARY & RESCUE",
+  "state": "NJ",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "GINGERBREAD HOUSE SANCTUARY & RESCUE Wharton NJ",
+   "GINGERBREAD HOUSE SANCTUARY & RESCUE adopt foster",
+   "GINGERBREAD HOUSE SANCTUARY & RESCUE facebook"
+  ],
+  "note": "Petfinder, Adopt a Pet, GuideStar, Chewy, GoFundMe, GreatNonprofits; a village.ai company page named gingerbreaddogs hints at a possible site but no web address shown, unconfirmed."
+ },
+ {
+  "ein": "850607648",
+  "name": "ANIMAL OHANA HAWAII INCORPORATED",
+  "state": "HI",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "ANIMAL OHANA HAWAII INCORPORATED Waipahu HI",
+   "ANIMAL OHANA HAWAII INCORPORATED adopt foster",
+   "ANIMAL OHANA HAWAII INCORPORATED facebook"
+  ],
+  "note": "Results were Hawaiian Humane Society, PAWS of Hawaii and vet clinics; nothing for this group."
+ },
+ {
+  "ein": "272650537",
+  "name": "MAGGIES ANGELS",
+  "state": "TX",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "MAGGIES ANGELS Fort Worth TX",
+   "MAGGIES ANGELS adopt foster",
+   "MAGGIES ANGELS facebook"
+  ],
+  "note": "Petfinder (Keller TX) and Adopt a Pet profiles only; nothing own-site or Facebook."
+ },
+ {
+  "ein": "471695265",
+  "name": "FORGOTTEN PAWS ANIMAL RESCUE",
+  "state": "MI",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "FORGOTTEN PAWS ANIMAL RESCUE North Branch MI",
+   "FORGOTTEN PAWS ANIMAL RESCUE adopt foster",
+   "FORGOTTEN PAWS ANIMAL RESCUE facebook"
+  ],
+  "note": "Petfinder, Adopt a Pet, nokill network, Gudsy, Benevity; a Jotform adoption application titled Tails of the Forgotten Paws appears but is a form host and not confirmed as this group."
+ },
+ {
+  "ein": "263194593",
+  "name": "ANIMAL SAVERS RESCUE INC",
+  "state": "GA",
+  "found": "none",
+  "url": "",
+  "searches": [
+   "ANIMAL SAVERS RESCUE INC Doraville GA",
+   "ANIMAL SAVERS RESCUE INC adopt foster",
+   "ANIMAL SAVERS RESCUE INC facebook"
+  ],
+  "note": "GuideStar, Gudsy and two fundraiser pages (gogophotocontest.com, kidsthatdogood.com) that are third-party hosted; no own site or Facebook page."
  }
 ]
