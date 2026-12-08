@@ -13369,13 +13369,79 @@
   "addr_pass": "2026-12-06"
  },
  {
-  "org": "Care Love Give Inc",
-  "city": "Ft Lauderdale",
   "state": "FL",
+  "org": "Wonder Paws Rescue",
+  "city": "Fort Lauderdale",
   "ein": "814545885",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "url": "https://wonderpawsrescue.com/",
+  "adopt_url": "https://wonderpawsrescue.com/adopt/",
+  "foster_url": "https://wonderpawsrescue.com/foster/",
+  "donate_url": "https://wonderpawsrescue.com/donate/",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "focus": "All-breed dogs, puppies, cats and kittens pulled from high-kill shelters in Broward and Miami-Dade",
+  "serves": "South Florida",
+  "meet": "After you send an application the group contacts you to schedule a visit with the animal, which lives in a volunteer foster home.",
+  "about": "Wonder Paws Rescue is a home-based dog and cat rescue in South Florida, run by the nonprofit Care Love Give, Inc. Every animal lives in a volunteer foster home while it gets veterinary care, food and rehabilitation. The group takes dogs, puppies, cats and kittens out of high-kill shelters in Broward and Miami-Dade counties and accepts direct owner surrenders. Its site says it has saved more than 2,500 dogs and cats. If you want to adopt a rescue dog or cat in South Florida, you apply online for a specific animal and the group arranges a visit.",
+  "process": [
+   "Browse the dogs and cats listed on the adopt page",
+   "Fill in the dog or cat adoption application",
+   "Wait for the group to contact you to schedule a visit",
+   "Complete the adoption and pay the fee, which covers the medical care listed"
+  ],
+  "fees": "Dogs: seniors $200-$250, adults 4-6 years $300, young 1-3 years $350, puppies $400-$500, breed-specific $600. Cats: short hair $75-$125 (adult $75, kitten $125), medium hair $150, long hair $175",
+  "fee_table": [
+   {
+    "who": "Senior dogs",
+    "fee": "$200-$250"
+   },
+   {
+    "who": "Adult dogs (4-6 years)",
+    "fee": "$300"
+   },
+   {
+    "who": "Young dogs (1-3 years)",
+    "fee": "$350"
+   },
+   {
+    "who": "Puppies under a year",
+    "fee": "$400-$500"
+   },
+   {
+    "who": "Breed-specific dogs",
+    "fee": "$600"
+   },
+   {
+    "who": "Domestic short hair cats",
+    "fee": "$75-$125"
+   },
+   {
+    "who": "Domestic medium hair cats",
+    "fee": "$150"
+   },
+   {
+    "who": "Domestic long hair cats",
+    "fee": "$175"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations (DHLPP, rabies for dogs; distemper for cats)",
+   "deworming",
+   "microchip and registration",
+   "flea and tick medication",
+   "heartworm medication (dogs)",
+   "FeLV/FIV testing (cats)"
+  ],
+  "sources": "High-kill shelters in Broward and Miami-Dade counties and owner surrenders",
+  "special": "Dogs with special needs or behavior issues may carry lower fees",
+  "placed": "More than 2,500 dogs and cats saved, per the site",
+  "email_main": "wonderpawsrescue@gmail.com",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true
  },
  {
   "org": "Kritter Kare Inc",
