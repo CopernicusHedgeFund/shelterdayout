@@ -22119,8 +22119,8 @@
   "name": "COMPANION ANIMAL FOUNDATION",
   "city": "Eureka",
   "ein": "943244839",
-  "status": "todo",
-  "note": "lane4: possible own site companion-animal-admin.squarespace.com (unread, reader dispatch denied this run); kept todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "FRIENDS FOR LIFE CANINE RESCUE INC",
@@ -22172,7 +22172,7 @@
   "name": "RIVER OTTER ECOLOGY PROJECT",
   "city": "Forest Knolls",
   "ein": "454997526",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "THE DOG SHACK",
@@ -22201,7 +22201,12 @@
   "name": "AUSTRALIAN SHEPHERD HEALTH AND GEMETICS INSTITUTE INC",
   "city": "Grover Beach",
   "ein": "912152576",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "ashgi.org"
+  ],
+  "note": "Breed health/genetics research institute, not an adopting rescue"
  },
  {
   "name": "STONECLIFFE ANIMAL RESCUE",
@@ -22265,19 +22270,37 @@
   "name": "FOSTER CAT CARE SUPPORT",
   "city": "Hawthorne",
   "ein": "270917604",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "HEALING RIVER FOUNDATION",
   "city": "Hawthorne",
   "ein": "414821831",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "idealist.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "HEAVEN SENT RESCUE INC",
   "city": "Herald",
   "ein": "823105492",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "mapquest.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "PEACHY DAY FARMS RESCUE",
