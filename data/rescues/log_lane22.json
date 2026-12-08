@@ -288,5 +288,19 @@
   "todo_left": 151,
   "searches": 50,
   "note": "15 MO groups searched 3 times each (Babes Ducks Waterfowl Rescue 1 search, marked not_rescue). 14 saved name-only with q and saw. Yuppy Puppies Forever: group website found on its owner spa site (yuppypuppyspa.com/yp-rescues, read with page reader); saved with url, but the page gives no fees or adoption steps beyond a linked application, so likely too thin for its own page. WebSearch then returned HTTP 429 on three tries over about 4 minutes; stopped, remaining MO rows left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "MO",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 151,
+  "searches": 0,
+  "note": "WebSearch returned HTTP 429 (rate limited) on 4 tries over about 5 minutes; stopped without marking any group. AR has no todo left. MO rows left todo."
  }
 ]
