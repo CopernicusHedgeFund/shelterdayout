@@ -1089,5 +1089,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "Lane 5 done: no groups left. NC registry has 0 todo; pre-read parts 1-30 all finished; 7 guessed-site rows without url are all guess_rejected (unrelated pages). No new parts on rescue-pages."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "NC",
+  "step": "3a-0/3a",
+  "groups_checked": 33,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 33,
+  "todo_left": 0,
+  "note": "Lane 5: NC registry has 0 todo and all pre-read parts 1-30 are finished. Re-reviewed the 33 guessed-site rows that were sorted not_rescue by name (parts 21-30) against their page text: all are sanctuaries, farms, spay/neuter or fundraising groups, a vet clinic, or a breeder with a side rescue (Red Paw Farm, kept not_rescue as in the earlier run), so no rows changed. 3 NC records (Castaways Rescue, Great Dane Rescue Of The Carolinas, Paws For Your Heart) still lack addr_pass: they have no pre-read part and their own sites did not appear in this run's WebSearch results, so they were left. No other lane-5 search states with todo."
  }
 ]
