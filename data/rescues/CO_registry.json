@@ -411,8 +411,8 @@
   "name": "THE FELINE FIX",
   "city": "Commerce City",
   "ein": "263781322",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "note": "spay/neuter clinic by name (The Feline Fix)"
  },
  {
   "name": "PROJECT ANIMALAID",
@@ -1098,8 +1098,12 @@
   "name": "NOCO ANIMAL WELFARE SOCIETY",
   "city": "Fort Collins",
   "ein": "392923627",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "nocohumane.org (different org, not matched)",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "CASITA PALOMA",
@@ -1702,8 +1706,13 @@
   "name": "DANCING DOG RESCUE AND RECOVERY RANCH INC",
   "city": "Commerce City",
   "ein": "461206302",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "coloradogives.org",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "OH BE DOGFUL RESCUE INC",
@@ -1736,8 +1745,13 @@
   "name": "ALL ABOARD ANIMAL RESCUE AND SHELTER INC",
   "city": "Fort Collins",
   "ein": "461650774",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "coloradogives.org",
+   "petfinder.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "BIG BONES CANINE RESCUE SERVICE",
@@ -2267,8 +2281,13 @@
   "name": "FOR PETS SAKE INC",
   "city": "Cortez",
   "ein": "742422520",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "bestfriends.org",
+   "coloradogives.org",
+   "mapquest.com"
+  ]
  },
  {
   "name": "SAFE HARBOR LAB RESCUE",
@@ -2807,8 +2826,13 @@
   "name": "HARMONY ANIMAL MATCHMAKER AND SANCTUARY",
   "city": "Grand Jct",
   "ein": "831401197",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "GINGERSNAP RESCUE RANCH",
@@ -2865,8 +2889,13 @@
   "name": "UNTIL THEYRE HOME",
   "city": "Fort Collins",
   "ein": "832357263",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "coloradogives.org"
+  ]
  },
  {
   "name": "PURRENDIPITY INC",
@@ -3119,8 +3148,12 @@
   "name": "RECYCLED RACERS",
   "city": "Commerce City",
   "ein": "841247283",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "halepetdoor.com",
+   "give-freely.netlify.app"
+  ]
  },
  {
   "name": "SECOND CHANCE HUMANE SOCIETY INC",
@@ -3977,8 +4010,12 @@
   "name": "PAIRED SOULS ANIMAL RESCUE AND REHABILITATION INC",
   "city": "Cortez",
   "ein": "880578867",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "naiaonline.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "JULIE S FRIENDS",
@@ -4277,8 +4314,12 @@
   "name": "RESCUED PETS SOCIETY INC",
   "city": "Cortez",
   "ein": "923472403",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PAY AND FRIENDS INC",
