@@ -118,11 +118,21 @@ def guess_state(st, d):
     with cf.ThreadPoolExecutor(16) as ex:
         res = list(ex.map(guess_group, want))
     good = [r for r in res if r]
+    # Second read (Dec 8 2026): records saved with a known website but "reread": true because the reader failed at the time.
+    rr = [{"ein": re.sub(r"\D", "", str(r.get("ein") or "")), "name": r.get("org") or "", "city": r.get("city") or "", "state": st, "web": r["url"]}
+          for r in recs if r.get("reread") and r.get("url") and r.get("ein")]
+    rr = [g for g in rr if g["ein"] not in old.get("reread_tried", [])]
+    with cf.ThreadPoolExecutor(16) as ex:
+        res2 = [dict(r, reread=True) for r in ex.map(read_group, rr) if r["pages"]]
+    old["reread"] = sorted(set(old.get("reread", [])) | {r["ein"] for r in res2})
+    old["reread_tried"] = sorted(set(old.get("reread_tried", [])) | {g["ein"] for g in rr})
+    print(st, "second reads tried", len(rr), "read", len(res2))
+    good += res2
     parts = [good[i:i + 10] for i in range(0, len(good), 10)]
     for i, p in enumerate(parts, old["parts"] + 1):
         (d / f"part-{i:03d}.json").write_text(json.dumps(p, ensure_ascii=False))
         for r in p: old["part_of"][r["ein"]] = i
-    old["guessed"] = dict(old.get("guessed", {}), **{r["ein"]: r["web"] for r in good})
+    old["guessed"] = dict(old.get("guessed", {}), **{r["ein"]: r["web"] for r in good if not r.get("reread")})
     old["guess_tried"] = sorted(set(old.get("guess_tried", [])) | {g["ein"] for g in want})
     old["read"] = old.get("read", 0) + len(good); old["parts"] += len(parts)
     (d / "index.json").write_text(json.dumps(old, ensure_ascii=False))
