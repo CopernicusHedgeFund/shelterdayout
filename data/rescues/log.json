@@ -1224,5 +1224,18 @@
   "skipped": 0,
   "todo_left": 1000,
   "note": "short run"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "CA",
+  "step": "3a-0 + 3b search (lane 1, CA also_lane): no new guessed/pre-read parts usable (8 guessed rows already rejected, 5 leftover parts unreliable, left todo); 7 San Diego groups searched 3x each, no own sites (directories only), saved name-only; HOLD present so no build",
+  "groups_checked": 7,
+  "records_saved": 7,
+  "with_page": 0,
+  "name_only": 7,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 960,
+  "note": "short run, search tool gave directory-only results"
  }
 ]
