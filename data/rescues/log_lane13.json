@@ -376,5 +376,19 @@
   "todo_left": 94,
   "note": "lane 13 NC (starts :34). GA and OR had no todo left. Every searched group got 3 real WebSearch calls (q/saw on each row). No group had its own website in results except Cape Fear Critters (Google Sites, saved with url + reread:true); Beare Garden Plantation has its own newsletter host but no address shown, saved name-only. Page-reader dispatch was denied by the permission system, so no page was read and no workaround was tried. Southern Sun Farm Sanctuary marked not_rescue (own site is a horse rescue). Outer Banks SPCA marked existing (Dare County Animal Shelter in data/sweep/NC.json). WebSearch then returned HTTP 429 rate limit on every call, so the run stopped; the rest stay todo.",
   "_run": "lane13-s26"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "NC",
+  "step": "3b search method (shared state, lane 13 second run)",
+  "groups_checked": 33,
+  "records_saved": 30,
+  "with_page": 0,
+  "name_only": 30,
+  "existing": 1,
+  "skipped": 2,
+  "todo_left": 39,
+  "note": "Every searched group got 3 real WebSearch calls (q/saw on each row), 94 searches in all. No group had its own website in results (Second Chance Rescue of NC: a secondchancenc.org page appeared but belongs to a different group, Second Chance Pet Adoptions, so not used). Scotland County Humane Society marked existing (already in data/sweep/NC.json). Cavallo Volante marked not_rescue after 1 search (horse rescue farm); Ferret Guardian Rescue Haven marked not_rescue from its name. Page reader not used (no website found). WebSearch then returned HTTP 429 on every call, even after a 70-second wait, so the run stopped; the rest stay todo.",
+  "_run": "lane13-s27"
  }
 ]
