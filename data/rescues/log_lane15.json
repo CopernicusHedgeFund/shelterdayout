@@ -471,5 +471,20 @@
   "searches_run": 0,
   "todo_left": 149,
   "note": "WA (only state marked 15) has no todo left; worked TX via also_lanes. No TX todo group is in a pre-read part. WebSearch returned HTTP 429 on 3 attempts over ~5 minutes (08:50-08:56 UTC); stopped without marking any group."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 15,
+  "state": "TX",
+  "step": "3b search (also_lanes)",
+  "groups_checked": 13,
+  "records_saved": 13,
+  "with_page": 0,
+  "name_only": 13,
+  "existing": 0,
+  "skipped": 0,
+  "searches_run": 42,
+  "todo_left": 80,
+  "note": "WA (only state marked 15) has no todo left; worked TX via also_lanes at 09:49 UTC. 3 searches per group, all 13 name-only (directories only). Delilah's Hope Rescue (Canton) searched 3 times but left todo: a bankfsb.com article result could not be read because the page-reader dispatch was denied by the permission classifier. WebSearch then returned HTTP 429 repeatedly (09:51-09:56 UTC); stopped and left the rest todo."
  }
 ]
