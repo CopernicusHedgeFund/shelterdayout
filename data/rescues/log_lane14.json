@@ -380,5 +380,20 @@
    "SC": 0
   },
   "note": "3 searches per group, none had its own website (directories only). Perry County group: news article names only an email domain, no site. Willow Farms (willowfarms.pages.dev) read via page reader: equine rescue, marked not_rescue. WebSearch returned HTTP 429 after 113 calls (retries after 75s and 150s also 429); stopped per rules, remaining groups left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 14,
+  "state": "AL",
+  "step": "search method 3b",
+  "groups_checked": 18,
+  "searches_run": 54,
+  "records_saved": 16,
+  "with_page": 0,
+  "name_only": 16,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": 103,
+  "note": "SC finished earlier; CT, VT queued after AL. Every group had 3 WebSearch calls, results were directories only. Alabama Veterinary Services and UR FED Foundation marked not_rescue (no rescue presence found). Stopped at 18 groups to keep the run within what could be searched carefully; rest left todo."
  }
 ]
