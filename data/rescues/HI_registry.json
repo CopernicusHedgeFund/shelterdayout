@@ -79,7 +79,8 @@
   "name": "KITTY CHARM FARM INC",
   "city": "Haiku",
   "ein": "880775780",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true
  },
  {
   "name": "MAUI CAT HOUSE INC",
@@ -1261,7 +1262,8 @@
    "change.org"
   ],
   "note": "trap-neuter-return-manage colony care, not adoption",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "MAUI CAT RESCUE",
@@ -1291,6 +1293,7 @@
   "name": "YUMI FOUNDATION",
   "city": "Waipahu",
   "ein": "920739578",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true
  }
 ]

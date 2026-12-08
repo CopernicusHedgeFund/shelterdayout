@@ -529,7 +529,8 @@
    "petfinder.com"
   ],
   "note": "low-cost spay/neuter clinic",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "BAL ANIMAL RESCUE INC",
@@ -883,7 +884,8 @@
   "ein": "394153755",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "TNR charity; cat cafe only planned"
+  "note": "TNR charity; cat cafe only planned",
+  "guess_rejected": true
  },
  {
   "name": "KIAMICHI VALLEY ANIMAL OUTREACH INC",
@@ -1162,7 +1164,8 @@
    "none-relevant"
   ],
   "note": "dog transport network, no adoptions",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "HOPPERS HAVEN KITTY RESCUE",
@@ -1450,7 +1453,8 @@
   "ein": "461436871",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "spay/neuter clinic charity"
+  "note": "spay/neuter clinic charity",
+  "guess_rejected": true
  },
  {
   "name": "HONEY BEE RESCUE FOUNDATION",
@@ -2765,7 +2769,8 @@
   "ein": "842345729",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "pet food supply charity for rescues, no adoptions"
+  "note": "pet food supply charity for rescues, no adoptions",
+  "guess_rejected": true
  },
  {
   "name": "BRISTOW BARNYARD FARM AND DOMESTIC ANIMAL RESCUE",
