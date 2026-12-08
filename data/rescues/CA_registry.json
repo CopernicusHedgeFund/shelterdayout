@@ -21833,7 +21833,9 @@
   "name": "GALLOPING HEARTS RESCUE",
   "city": "Bonsall",
   "ein": "423498141",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true,
+  "note": "horse rescue"
  },
  {
   "name": "BARK PARTY CHARITIES",
@@ -22658,7 +22660,9 @@
    "adoptapet.com",
    "guidestar.org",
    "gudsy.org"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "guessed site is Berkeley Humane, a different organisation"
  },
  {
   "name": "ROSIES BROKEN TO BRAVE HEROES",
@@ -23474,7 +23478,8 @@
   "city": "Sausalito",
   "ein": "882180668",
   "status": "not_rescue",
-  "note": "works in Lebanon"
+  "note": "works in Lebanon, not a US adoption rescue",
+  "guess_rejected": true
  },
  {
   "name": "HELEN SANDERS CAT PROTECTION AND WELFARE SOCIETY",
@@ -24217,7 +24222,8 @@
   "city": "Clayton",
   "ein": "943400283",
   "status": "not_rescue",
-  "note": "rat rescue"
+  "note": "rat rescue",
+  "guess_rejected": true
  },
  {
   "name": "BROOKS LEGACY SENIOR DOG RESCUE",
@@ -24303,7 +24309,8 @@
   "city": "Coulterville",
   "ein": "333267954",
   "status": "not_rescue",
-  "note": "horse ranch"
+  "note": "horse rescue",
+  "guess_rejected": true
  },
  {
   "name": "BONES PET RESCUE",
@@ -25128,7 +25135,8 @@
   "city": "Montrose",
   "ein": "422722802",
   "status": "not_rescue",
-  "note": "student outreach initiative"
+  "note": "student outreach initiative",
+  "guess_rejected": true
  },
  {
   "name": "SUGARLOAF RANCH ANIMAL RESCUE",
@@ -25314,7 +25322,8 @@
   "city": "Pauma Valley",
   "ein": "994551018",
   "status": "not_rescue",
-  "note": "farm sanctuary"
+  "note": "retirement sanctuary, no public adoption",
+  "guess_rejected": true
  },
  {
   "name": "LITTLE TROOPER RANCH",
@@ -25370,7 +25379,8 @@
   "city": "Playa Del Rey",
   "ein": "473814385",
   "status": "not_rescue",
-  "note": "rabbit and general animal center, no dog/cat adoption"
+  "note": "rabbit and mixed animal rescue",
+  "guess_rejected": true
  },
  {
   "name": "GERMAN SHEPHERD RESCUE OF SACRAMENTO VALLEY",
@@ -25629,7 +25639,8 @@
   "city": "Royal Oaks",
   "ein": "332043790",
   "status": "not_rescue",
-  "note": "TNVR only"
+  "note": "TNVR only",
+  "guess_rejected": true
  },
  {
   "name": "CRUSTY CREW RESCUE",
@@ -25809,7 +25820,8 @@
   "city": "Santa Rosa Va",
   "ein": "873226765",
   "status": "not_rescue",
-  "note": "large animal vet training foundation"
+  "note": "veterinary mentoring foundation",
+  "guess_rejected": true
  },
  {
   "name": "LUV MEOW KITTY RESCUE",
@@ -25835,7 +25847,8 @@
   "city": "Shafter",
   "ein": "825455179",
   "status": "not_rescue",
-  "note": "horse rescue"
+  "note": "horse rescue",
+  "guess_rejected": true
  },
  {
   "name": "EL DORADO COUNTY GERMAN SHEPHERD RESCUE",
@@ -26091,7 +26104,8 @@
   "city": "Val Verde",
   "ein": "993235349",
   "status": "not_rescue",
-  "note": "events venue ranch, rescue animals not dogs/cats"
+  "note": "guest ranch",
+  "guess_rejected": true
  },
  {
   "name": "MOTHER LODE HUSKY HAVEN",
@@ -26221,7 +26235,8 @@
   "city": "Willow Creek",
   "ein": "394575766",
   "status": "not_rescue",
-  "note": "spay/neuter and heartworm assistance programs"
+  "note": "spay/neuter and heartworm assistance, no adoption",
+  "guess_rejected": true
  },
  {
   "name": "NEW BEGINNINGS FOR MERCED COUNTY ANIMALS INC",
