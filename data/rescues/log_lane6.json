@@ -1117,5 +1117,23 @@
   "skipped": 0,
   "todo_left": 81,
   "note": "lane 6: 3 searches per group, directory results only; RescuedOhio saved with url www.rescuedohio.org and reread:true (reader could not load it); stopped early, no pre-read parts left"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "OH/AZ/WA/SC/NV/NE/AK",
+  "step": "3a pre-read",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "OH": 81,
+   "AZ": 141,
+   "NE": 57,
+   "AK": 31
+  },
+  "note": "no pre-read todo left in any lane-6 state; 21 OH guessed parts re-checked and all stay not_rescue/existing (e.g. Pay It Forward For Pets funds programs, adopts via county animal control)"
  }
 ]
