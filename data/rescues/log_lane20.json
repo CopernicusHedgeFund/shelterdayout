@@ -193,5 +193,23 @@
    "OK": 0,
    "MN": 170
   }
+ },
+ {
+  "date": "2026-12-08",
+  "run": "lane20 run 5b",
+  "state": "MN",
+  "step": "3b",
+  "groups_checked": 6,
+  "searches_run": 18,
+  "records_saved": 6,
+  "with_page": 0,
+  "name_only": 6,
+  "existing": 0,
+  "skipped": 2,
+  "note": "MN: 6 groups, 3 searches each, directory-only results (petfinder, adoptapet, halepetdoor, givemn); 2 not_rescue by name (ferrets, wildcat sanctuary). Stopped to keep context manageable; rest left todo.",
+  "todo_left": {
+   "OK": 0,
+   "MN": 162
+  }
  }
 ]

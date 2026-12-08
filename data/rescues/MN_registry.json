@@ -3,31 +3,56 @@
   "name": "PLEADING PAWS PET RESCUE",
   "city": "Hugo",
   "ein": "010660204",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "halepetdoor.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "IN THE COMPANY OF FERRETS INC",
   "city": "Zimmerman",
   "ein": "043629559",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "ferrets (not dog/cat), by IRS name"
  },
  {
   "name": "MINNESOTA SHELTIE RESCUE",
   "city": "Circle Pines",
   "ein": "113707334",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "benevity.org"
+  ]
  },
  {
   "name": "SAFE HANDS ANIMAL RESCUE",
   "city": "Minneapolis",
   "ein": "134347636",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "PEKE N CHIN MIDWEST",
   "city": "Inver Grove",
   "ein": "134348790",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "halepetdoor.com",
+   "givemn.org"
+  ]
  },
  {
   "name": "SUNDOWN HORSE RESCUE",
@@ -40,13 +65,25 @@
   "name": "GEMINI ROTTWEILER AND PITBULL RESCUE INC",
   "city": "Madison",
   "ein": "200419256",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "givemn.org"
+  ]
  },
  {
   "name": "COMPANION ANIMAL REHABILITATION EDUCATION & SANCTUARY",
   "city": "Wyoming",
   "ein": "200938793",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "every.org"
+  ]
  },
  {
   "name": "RESCUED PETS ARE WONDERFUL",
@@ -120,7 +157,8 @@
   "name": "THE WILDCAT SANCTUARY",
   "city": "Sandstone",
   "ein": "223857401",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "wildcat sanctuary, by IRS name"
  },
  {
   "name": "EVER AFTER RESCUE AND SANCTUARY INC",
