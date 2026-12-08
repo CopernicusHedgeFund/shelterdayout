@@ -6831,7 +6831,13 @@
   "name": "MADDY AND SVENS ANIMAL SANCTUARY",
   "city": "New Egypt",
   "ein": "873763632",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "501c3lookup.org",
+   "getholdings.com"
+  ]
  },
  {
   "name": "JERSEY MEOWS CAT RESCUE",
@@ -7277,7 +7283,14 @@
   "name": "SQUANCATS",
   "city": "Wall Township",
   "ein": "261539358",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "manasquan-nj.gov",
+   "halepetdoor.com"
+  ],
+  "note": "directories list Friends of Squan Cats (Manasquan), likely the same group; no own site seen"
  },
  {
   "name": "DONT BULLY US RESCUE INC",
@@ -7301,19 +7314,37 @@
   "name": "WEST ORANGE ANIMAL WELFARE LEAGUE",
   "city": "West Orange",
   "ein": "222249975",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "change.org"
+  ]
  },
  {
   "name": "CAIRN RESCUE USA",
   "city": "West Windsor",
   "ein": "061660788",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "halepetdoor.com"
+  ],
+  "note": "directories place Cairn Rescue USA in NY/IL; IRS city West Windsor NJ"
  },
  {
   "name": "CASSAFORTE ANIMAL SANCTUARY AND RESCUE",
   "city": "Westmont",
   "ein": "933465234",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "HEAD START ANIMAL RESCUE",
@@ -7325,13 +7356,24 @@
   "name": "ROGERS RESCUES INC",
   "city": "Whitehouse Station",
   "ein": "260152070",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "BUTTERCUP DUNE CATS & FRIENDS",
   "city": "Wildwood Crst",
   "ein": "994573491",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "alphapaw.com"
+  ],
+  "note": "no result for the name; results were unrelated Wildwood Crest pages"
  },
  {
   "name": "ANIMAL WELFARE SOCIETY OF NEW JERSEY",
@@ -7349,7 +7391,8 @@
   "name": "DARWINS EXOTIC ANIMAL RESCUE",
   "city": "Woodlynne",
   "ein": "992317469",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "exotic animal rescue, by name"
  },
  {
   "name": "ANIMAL RESCUE & CONTROL",

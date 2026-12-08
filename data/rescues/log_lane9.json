@@ -417,7 +417,21 @@
  {
   "date": "2026-12-08",
   "state": "NJ",
-  "step": "search method (lane 9), run 4 in progress",
-  "note": "chunk 1: 12 groups searched"
+  "step": "search method (lane 9), run 4",
+  "groups_checked": 65,
+  "searches": 176,
+  "records_saved": 59,
+  "with_page": 0,
+  "name_only": 58,
+  "own_site_found_to_reread": 1,
+  "existing": 0,
+  "skipped": 6,
+  "todo_left": {
+   "NJ": 7,
+   "IA": 0,
+   "DE": 54,
+   "DC": 0
+  },
+  "note": "3 searches per group (2 where an own site turned up). Only one group had its own site in results: P-U-R-R-S N Pups (purrsnpupsanimalrescue.blogspot.com), saved with url and reread:true. The page reader dispatch was denied by the permission check, so no site was read; nothing was worked around. Candidate Google Sites page for Purrfect Cat Catchers left unverified (reread:true, no url). 6 not_rescue by name (horse x2, rabbit, beaver, farm sanctuary, exotic). Stopped at about 176 searches, remaining NJ and all DE groups left todo."
  }
 ]
