@@ -1852,13 +1852,13 @@
   "email_main": "info@misfitranch.org",
   "phone": "725-543-3100",
   "surrender": "Owner surrender and stray intake information pages listed on the contact page",
-  "reread": true,
   "about": "Misfit Ranch is a Las Vegas dog rescue and sanctuary and a federally recognized 501(c)(3). It describes giving second chances to dogs who need them most, with a sanctuary for some dogs and an adoption process, intake process and owner surrender information linked from its contact page. It pulls dogs from shelters and accepts sponsors, supplies and volunteers.",
   "state": "NV",
   "ein": "993387595",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "donate_url": "https://www.misfitranch.org/support"
  },
  {
   "org": "Emerald Ark",
@@ -1884,12 +1884,84 @@
   "city": "Las Vegas",
   "url": "https://heartsalivevillage.org/",
   "adopt_url": "https://heartsalivevillage.org/adopt/",
-  "reread": true,
   "state": "NV",
   "ein": "463622732",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "animals": "Dogs, Cats",
+  "focus": "adoption center, low-cost vet care and foster-to-adopt",
+  "serves": "Las Vegas and Henderson, Nevada",
+  "nonprofit": "501(c)(3)",
+  "founded": 2013,
+  "fees": "Puppies $200; adult dogs 30 lbs and over $50; adult dogs under 30 lbs $105; kittens $125; cats $90; senior cats $75; bonded cat pair $75 each",
+  "fee_table": [
+   {
+    "who": "Puppies",
+    "fee": "$200"
+   },
+   {
+    "who": "Adult dogs 30 lbs and over",
+    "fee": "$50"
+   },
+   {
+    "who": "Adult dogs under 30 lbs",
+    "fee": "$105"
+   },
+   {
+    "who": "Kittens",
+    "fee": "$125"
+   },
+   {
+    "who": "Cats",
+    "fee": "$90"
+   },
+   {
+    "who": "Senior cats",
+    "fee": "$75"
+   },
+   {
+    "who": "Bonded cat pair",
+    "fee": "$75 each"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "up-to-date vaccines"
+  ],
+  "meet": "Visit the Everyday Adoption Center in Henderson, open daily 10 a.m. to 6 p.m., or apply online for a pet and arrange a meet and greet; some pets are in foster homes and need an approved application first.",
+  "hours": "Everyday Adoption Center open daily 10:00 AM to 6:00 PM",
+  "address": "286 W Lake Mead Parkway, Henderson, NV 89015",
+  "zip": "89015",
+  "about": "Hearts Alive Village is a Las Vegas area nonprofit that runs an everyday adoption center in Henderson, a cat cafe, foster programs and low-cost veterinary clinics. People can adopt a rescue dog or cat there; every animal goes home spayed or neutered, microchipped and vaccinated. Many dogs wait in foster homes first, so adopters can ask the foster family about behavior. It started in 2013 and reports more than 20,000 animals rescued, and it also offers a pet food bank and spay/neuter services.",
+  "process": [
+   "Browse the adoptable dogs and cats on the website or visit the Everyday Adoption Center",
+   "Click Apply on the pet you like and submit the application",
+   "Meet the pet; a meet and greet with your current dog is encouraged, and some pets in foster homes need an approved application first",
+   "Pay the adoption fee; landlord approval or a home visit may be required",
+   "Take your pet home spayed or neutered, microchipped and vaccinated; cats go home in a secured carrier"
+  ],
+  "requirements": [
+   "adopter at least 18 years old",
+   "cats taken home in a secured carrier",
+   "no declawing",
+   "no adopting dogs as guard or yard dogs",
+   "landlord approval or home visit may be required"
+  ],
+  "home_visit": true,
+  "trial_adoption": "Foster-to-adopt program: a trial run to make sure the match is right",
+  "email_main": "info@heartsalivevillage.org",
+  "placed": "20,867 animals rescued (site total)",
+  "foster_terms": "Supplies and support are provided; a Hybrid Foster program lets people foster dogs part of the day",
+  "services": [
+   "low-cost veterinary clinics",
+   "spay/neuter services",
+   "pet food bank",
+   "cat cafe",
+   "veteran support services"
+  ],
+  "special": "Also runs a horse rescue and an adoptable barnyard animals program"
  },
  {
   "org": "Heaven Can Wait Animal Society",
@@ -1930,12 +2002,30 @@
   "breeds": [
    "Cocker Spaniel"
   ],
-  "reread": true,
   "state": "NV",
   "ein": "263350070",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "volunteer_url": "https://www.lvcr.org/volunteer-information",
+  "donate_url": "https://www.lvcr.org/donations-and-benefactors",
+  "events_url": "https://www.lvcr.org/news-and-events",
+  "foster_based": true,
+  "about": "Las Vegas Cocker Rescue is an all-volunteer dog rescue in Las Vegas, Nevada, that focuses on rescuing, rehabilitating and re-homing English and American Cocker Spaniels. It has no physical shelter, so rescued cockers live in volunteer foster homes until they are placed, and the group pays approved medical costs for its fosters. It also helps local shelters and private owners rehome their cocker spaniels, and it says it cannot pull some cockers that the Animal Foundation lists for adoption, so it points people there.",
+  "serves": "Las Vegas, Nevada",
+  "meet": "The rescue has no shelter; adoption events and foster homes are where cockers are met. Its member meetings are held at a Las Vegas restaurant on a published schedule.",
+  "email_main": "info@lvcr.org",
+  "special": "Cocker spaniels only; points adopters to the Animal Foundation for cockers it is not allowed to pull",
+  "foster_terms": "The rescue pays approved medical costs; the foster provides a safe home, daily care, feeding and grooming",
+  "volunteer_roles": [
+   "fostering",
+   "transport to the vet and events",
+   "home visits for adopters",
+   "adoption event help"
+  ],
+  "surrender": "Helps private owners rehome cocker spaniels when the need is brought to it",
+  "home_visit": true,
+  "sources": "Local shelters and private owners"
  },
  {
   "org": "Lone Woof Rescue",
@@ -2068,24 +2158,23 @@
   "url": "https://boxersandbuddies.com",
   "animals": "Dogs",
   "focus": "boxers",
-  "reread": true,
   "state": "NV",
   "ein": "464512760",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "city": "Virginia City"
+  "checked_on": "2026-12-08",
+  "city": "Virginia City",
+  "addr_pass": "2026-12-08"
  },
  {
   "org": "Scoot to the Stars Rescue",
   "url": "https://www.scoottothestars.com/",
   "adopt_url": "https://www.scoottothestars.com/adopt",
   "donate_url": "https://www.scoottothestars.com/donate",
-  "reread": true,
-  "addr_pass": "2026-12-07",
+  "addr_pass": "2026-12-08",
   "state": "NV",
   "ein": "883931126",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-08",
   "city": "Sparks"
  },
  {

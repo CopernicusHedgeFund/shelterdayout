@@ -251,7 +251,8 @@
   "ein": "332000919",
   "status": "done",
   "recheck": "2026-12-07",
-  "preread": true
+  "preread": true,
+  "reread_done": true
  },
  {
   "name": "DIVA PETS RESCUE",
@@ -384,7 +385,8 @@
    "own-site-mentioned: humanesocietyfh.blogspot.com",
    "bestfriends.org",
    "nokillnetwork.org"
-  ]
+  ],
+  "reread_done": true
  },
  {
   "name": "MIDWEST VIZSLA RESCUE",
@@ -466,13 +468,15 @@
   "name": "STRAY DOG INSTITUTE",
   "city": "Leawood",
   "ein": "841801091",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "own-site-mentioned: straydoginstitute.org",
    "grantwatch.com",
    "animalgrantmakers.org"
-  ]
+  ],
+  "note": "farmed-animal advocacy grantmaker; no adoptions (site read Dec 8)",
+  "reread_done": true
  },
  {
   "name": "TOMODACHI ANIMAL RESCUE INC",
