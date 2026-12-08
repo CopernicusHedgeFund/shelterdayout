@@ -514,5 +514,15 @@
   "todo_left": 0,
   "note": "12 guessed IL sites and 24 IL second reads plus 2 MS second reads. Full records written from pre-read pages for 28 groups (12 guessed + 14 IL rereads + Lazy H and HSSM in MS). Marked not_rescue: Cats in Action (TNR resource group), Lake County APA (spay/neuter blog, last post 2013), Quincy K-9 Connection (transport network, no public adoptions), RRR Sanctuary (horses). Marked gone: Rescue Me Clifford (suspended Jan 2023). Left flagged reread because the pages came back empty or bot-checked: Animal Rescue of Southern Illinois, Hope Pet Rescue, Edgar County Humane Association, Friends of Petraits. OH guess 316040909 is an existing shelter, skipped. No todo in OH, IL, MS, UT, WY, so no searches run.",
   "_run": "lane12-s33"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "OH, IL, MS, UT, WY",
+  "step": "3a-0 check, 3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "Lane 12 done: no groups left. All five states have no todo rows. Guessed groups with no url are either rejected or not_rescue already; 5 IL rereads (River Bend, Animal Rescue of Southern Illinois, Hope Pet Rescue, Edgar County, Friends of Petraits) still have empty or near-empty pre-read pages, and no page reader is available this run, so they stay flagged reread. No searches run.",
+  "_run": "lane12-s34"
  }
 ]
