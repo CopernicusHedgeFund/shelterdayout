@@ -660,5 +660,27 @@
    "VT": 1
   },
   "note": "Second reads: 9 full records written (SC 4, AL 1, LA 2, CT 1 and 1 more counted above); 2 SC and 1 LA pages came back empty so those records stay as they were. 17 guessed sites read and all stay not_rescue (funds, parades, TNR, sanctuary, horses, rabbits, hospice). VT: 8 groups name-only after 3 searches each; Vermont Disaster Animal Response Team not_rescue (2 searches); Mustang and Exotic groups not_rescue by name. Brown Dog Farm left todo: a squarespace address appeared in results but the page reader dispatch was refused by the permission classifier (reader refused), so it could not be read; no WebFetch or agents used."
+ },
+ {
+  "date": "2026-12-08",
+  "run_tag": "2026-12-08-r9",
+  "lane": 14,
+  "state": "VT",
+  "step": "search method 3b",
+  "groups_checked": 1,
+  "searches_run": 1,
+  "records_saved": 1,
+  "with_page": 0,
+  "name_only": 1,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "SC": 0,
+   "AL": 0,
+   "LA": 0,
+   "CT": 0,
+   "VT": 0
+  },
+  "note": "Only Brown Dog Farm (VT) was left. Search plus page reader: the squarespace site is a Wisconsin livestock farm (contact browndogfarmwi.com), not the Vermont group; Petfinder only, so name-only. No second reads or guessed sites pending in SC, AL, CT, LA, VT. Lane 14 done: no groups left."
  }
 ]
