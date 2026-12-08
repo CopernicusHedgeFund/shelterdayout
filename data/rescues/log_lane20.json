@@ -232,5 +232,26 @@
    "MN": 107,
    "HI": 80
   }
+ },
+ {
+  "date": "2026-12-08",
+  "run": "lane20 run 7",
+  "state": "MN",
+  "step": "3b",
+  "groups_checked": 61,
+  "searches_run": 190,
+  "records_saved": 12,
+  "with_page": 0,
+  "full_records": 0,
+  "name_only": 2,
+  "reread_pending": 10,
+  "existing": 0,
+  "skipped": 7,
+  "note": "Page-reader dispatch was refused by the permission check, so no site could be read; every own site found is saved with url and reread:true. First ~50 groups were searched without blocking directory domains and every one came back directories only; a test of 10 of them with blocked_domains (adoptapet, petfinder, chewy, bbb, givemn, etc.) found an own site for 8 (saved reread:true). The other 44 name-only rows from the unblocked searches were therefore put back to todo (note + q_unblocked) so the next run redoes them WITH blocked_domains. Saved name-only after a blocked search: Land of Lakes Dog Rescue, Tiny Whiskers (Instagram only). not_rescue: MN Pocket Pet Rescue, Little Acorn Sanctuary, Greater Twin Cities French Bulldog Club, Salvation Animal Hospital, Mission Animal Hospital, EZMZGI Foundation, Vet Partners Cares. Own site found by plain search: Animal Sanctuary of the St Croix Valley (homeforlife.org), United Teddy Roosevelt Terrier Club (utrtca.org). Pit Squad Rescue MN and Pause 4 Paws left todo with an unverified squarespace candidate. Search budget used up; HI not started.",
+  "todo_left": {
+   "OK": 0,
+   "MN": 88,
+   "HI": 80
+  }
  }
 ]
