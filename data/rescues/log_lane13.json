@@ -505,5 +505,15 @@
   "todo_left": 0,
   "note": "No todo rows in GA or OR; no reread or guess work pending. Audit finished: last 31 sample groups searched three ways each (93 searches), all 31 none (Rahway Kitty Hall is a real cat cafe covered by news but no own site or Facebook page surfaced, so worth one more look). All 100 sample groups are now in audit_result.json and audit_sample.json is marked finished.",
   "_run": "lane13-s38"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "GA/OR",
+  "step": "search",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 13 done: no groups left. Audit already finished. 7 records still flagged reread (GA 4, OR 3) are not yet in the pre-read reread lists, so nothing to complete."
  }
 ]
