@@ -507,5 +507,21 @@
   "note": "PA search method, 3 WebSearch calls per group (144 searches). No group had a site of its own in any result list (only Petfinder, Adopt a Pet, Chewy, GuideStar-type directories, news pages); all saved name-only with q and saw. 1 marked not_rescue (Dakota Rhoades Foundation: private family foundation per grant databases). Page reader not used (no group had a site). MI guessed-site parts 17-20 (35 name-only groups with guessed addresses) not touched this run: task prompt said no pre-read parts.",
   "pa_todo_left": 60,
   "mi_guessed_left": 35
+ },
+ {
+  "date": "2026-12-08",
+  "state": "PA",
+  "step": "search",
+  "batch": "run 3",
+  "groups_checked": 60,
+  "searches": 180,
+  "records_saved": 57,
+  "name_only": 57,
+  "existing": 0,
+  "skipped": 2,
+  "note": "PA search method, 3 WebSearch calls per group (180 searches). No group had a site of its own in any result list (only Petfinder, Adopt a Pet, Chewy, BBB, GuideStar-type directories and news pages); 57 saved name-only with q and saw. 2 not_rescue (Pleasant Valley Rescue Ranch: news describes a horse rescue ranch; Animal Welfare Council of the Alleghenies: EIN listed as a spay/neuter clinic). Heavenly Paws Animal Shelter left todo: a brandfetch result hints at heavenlypawsshelter.com but it could not be verified and the page reader dispatch was refused by the classifier (no fallback used). MI and ME not touched this run (search budget used on PA).",
+  "pa_todo_left": 1,
+  "me_todo_left": 61,
+  "mi_todo_left": 0
  }
 ]
