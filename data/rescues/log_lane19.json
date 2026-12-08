@@ -336,5 +336,16 @@
   "records_saved": 10,
   "todo_left": 0,
   "note": "No searching: VA, MD, MT, NH, AK have 0 todo. Read 16 guessed-site parts: 13 are not adopting rescues (service/therapy, sanctuary, vet clinic, dog park, TNR-only, parrots, pet-loss fund), their name-only records removed; 2 guesses were other organisations (Pets in Peril = Flint MI, Floyd County HS = Indiana) already rejected. Second reads: full records for Bath AWF, Norfolk SPCA, HS of Loudoun, AHOTO, Safe at Last, HS Carroll County, U2SA, Doberman Rescue Unlimited, Dogs Deserve Better ESVA; Casey's House and Juliana's marked not_rescue. Partial updates (still reread) for Meeting Place, House of Hope, Montgomery County HS, Last Chance, Greyt Expectations, Ring Dog Rescue. Still empty from the pre-read (no text): Friends For Life, Whisker Wranglers, Goochland Pet Lovers, Basset Rescue, Alexandria AWL, Arctic German Shepherd Rescue; the page_reader dispatch to retry them was refused by the permission classifier, so they stay marked reread."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 19,
+  "state": "VA/MD/MT/NH/AK",
+  "step": "checked search_lanes and pre-read parts",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "No todo rows in any lane 19 state. Remaining guessed/reread items were all handled in the earlier run (not_rescue decisions made; reread ones have empty pre-read text and the reader dispatch was refused earlier), so nothing new to write."
  }
 ]
