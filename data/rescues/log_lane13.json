@@ -390,5 +390,15 @@
   "todo_left": 39,
   "note": "Every searched group got 3 real WebSearch calls (q/saw on each row), 94 searches in all. No group had its own website in results (Second Chance Rescue of NC: a secondchancenc.org page appeared but belongs to a different group, Second Chance Pet Adoptions, so not used). Scotland County Humane Society marked existing (already in data/sweep/NC.json). Cavallo Volante marked not_rescue after 1 search (horse rescue farm); Ferret Guardian Rescue Haven marked not_rescue from its name. Page reader not used (no website found). WebSearch then returned HTTP 429 on every call, even after a 70-second wait, so the run stopped; the rest stay todo.",
   "_run": "lane13-s27"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "GA/OR/NC",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 13 done: no groups left (GA, OR, NC registries have no todo rows). No searches run.",
+  "_run": "lane13-s28"
  }
 ]
