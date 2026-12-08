@@ -9719,10 +9719,10 @@
   "animals": "Dogs, Cats",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "serves": "El Paso, Doña Ana County and nearby communities",
+  "serves": "El Paso, Do\u00f1a Ana County and nearby communities",
   "phone": "(915) 299-7112",
   "special": "Kitten nursery; takes bunnies when available",
-  "about": "Chihuahuan Desert Animal Shelter and Sanctuary is a foster-based, no-kill rescue serving El Paso, Doña Ana County and nearby communities. It takes in dogs, cats and bunnies, cares for them in foster homes and helps them find new families, and runs a kitten nursery. The group is a 501(c)(3) nonprofit and funds food, supplies and vet care through one-time gifts and a monthly giving society, and it takes owner surrenders through a separate page.",
+  "about": "Chihuahuan Desert Animal Shelter and Sanctuary is a foster-based, no-kill rescue serving El Paso, Do\u00f1a Ana County and nearby communities. It takes in dogs, cats and bunnies, cares for them in foster homes and helps them find new families, and runs a kitten nursery. The group is a 501(c)(3) nonprofit and funds food, supplies and vet care through one-time gifts and a monthly giving society, and it takes owner surrenders through a separate page.",
   "checked_on": "2026-12-05",
   "addr_pass": "2026-12-05"
  },
@@ -18560,7 +18560,7 @@
   "adopt_url": "https://www.casualcatcharities.org/events",
   "donate_url": "https://www.casualcatcharities.org/donate",
   "animals": "Cats",
-  "focus": "Café cat adoptions and vet bill help for cat owners",
+  "focus": "Caf\u00e9 cat adoptions and vet bill help for cat owners",
   "serves": "Cats in The Casual Cat Cafe, Euless, Texas",
   "nonprofit": "501(c)(3)",
   "email_main": "casualcatcharities@gmail.com",
@@ -18570,7 +18570,7 @@
   "instagram_url": "https://instagram.com/thecasualcatcafe",
   "services": [
    "help with vet bills for other rescues and cat owners",
-   "onsite cat food for the café"
+   "onsite cat food for the caf\u00e9"
   ]
  },
  {
@@ -22701,15 +22701,6 @@
  },
  {
   "state": "TX",
-  "org": "Gunners Mission & Pet Sanctuary",
-  "ein": "422017577",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "city": "Lone Oak"
- },
- {
-  "state": "TX",
   "org": "Silver Paws Animal Rescue",
   "ein": "422229487",
   "source": "irs",
@@ -23316,8 +23307,36 @@
   "city": "Eustace",
   "ein": "752756374",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://straydog.org",
+  "adopt_url": "https://straydog.org/adopt/",
+  "apply_url": "https://straydog.org/adoption-form/",
+  "foster_url": "https://straydog.org/foster-form/",
+  "donate_url": "https://straydog.org/donate/",
+  "events_url": "https://straydog.org/news-events/",
+  "animals": "Dogs",
+  "focus": "No-kill dog shelter and sanctuary",
+  "nonprofit": "501(c)(3)",
+  "founded": 1997,
+  "about": "Straydog is a no-kill dog shelter and sanctuary in East Texas near Eustace. It was started as a nonprofit in 1997 to rescue, rehabilitate and rehome abandoned, abused and homeless dogs, and it keeps dogs that are never adopted for life in its sanctuary. A building for at least 20 dogs was donated in 2008, and the home page reports about 160 dogs in care and 1,295 dogs placed in forever homes. Adopters apply online with a detailed form and can also apply to foster. This dog rescue in East Texas shows adoptable dogs on its website and at adoption events.",
+  "process": [
+   "Meet the dogs on the website or at an adoption event",
+   "Complete the online adoption application",
+   "Straydog may contact your vet and landlord as references",
+   "Finalize the adoption once approved"
+  ],
+  "placed": "1,295 dogs placed (home page count)",
+  "mailing": "P.O. Box 1465, Gun Barrel City, TX 75147",
+  "zip": "75147",
+  "phone": "(903) 479-3497",
+  "email_main": "straydogshelter@gmail.com",
+  "requirements": [
+   "application with vet reference",
+   "landlord information for renters",
+   "agreement to yearly vet check-ups and lifelong heartworm preventative"
+  ],
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true
  },
  {
   "state": "TX",
@@ -24952,13 +24971,59 @@
   "addr_pass": "2026-12-07"
  },
  {
+  "state": "TX",
   "org": "APET SPCA",
   "city": "Mineola",
-  "state": "TX",
   "ein": "113705642",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://apetspca.org",
+  "adopt_url": "https://apetspca.org/adoptable-search.html",
+  "apply_url": "https://apetspca.org/adoptable-search.html",
+  "foster_url": "https://apetspca.org/adoptable-search.html",
+  "volunteer_url": "https://apetspca.org/donations.html",
+  "donate_url": "https://apetspca.org/donations.html",
+  "events_url": "https://apetspca.org/adoptable-search.html",
+  "animals": "Dogs, Cats",
+  "focus": "Stray dogs and cats in Wood County",
+  "serves": "Wood County, Texas and surrounding East Texas towns",
+  "nonprofit": "501(c)(3)",
+  "about": "Animal Preservation of East Texas (APET SPCA) runs an animal shelter just west of Mineola for stray dogs and cats from Wood County and nearby communities. Every animal is spayed or neutered before adoption, and the group also promotes the county's low-cost spay/neuter assistance program and offers public education on responsible pet ownership. Besides the shelter, APET takes adoptable pets to monthly adoption events in towns such as Mineola, Quitman, Winnsboro and Lindale, and it relies on foster homes, volunteers and two thrift stores. It is a dog rescue and cat rescue option for adopters across East Texas.",
+  "process": [
+   "Look through the available pets on the shelter's adopt page",
+   "Fill out the adoption application",
+   "Visit the shelter on an open day or meet pets at a monthly adoption event",
+   "Call the shelter at 903-638-6902 with questions or to arrange an appointment"
+  ],
+  "meet": "Visit the shelter Thursday to Saturday, 11am to 4pm, or by appointment; adoption events run monthly in nearby towns.",
+  "hours": "Thursday to Saturday, 11am to 4pm, or by appointment",
+  "included": [
+   "spay/neuter"
+  ],
+  "address": "657 CR 2840, Mineola, TX",
+  "phone": "(903) 638-6902",
+  "services": [
+   "low-cost spay/neuter assistance program",
+   "thrift stores"
+  ],
+  "foster_terms": "The shelter says it supplies everything a foster needs and covers the foster animal's medical needs.",
+  "volunteer_roles": [
+   "adoption events"
+  ],
+  "partner_locations": [
+   {
+    "name": "Petsense Lindale",
+    "city": "Lindale",
+    "when": "monthly adoption event"
+   },
+   {
+    "name": "Tractor Supply / Brookshire's",
+    "city": "Mineola",
+    "when": "adoption events"
+   }
+  ],
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true
  },
  {
   "org": "HONORINAS RESCUE INC",
@@ -27061,15 +27126,6 @@
   "org": "Blue Angel Weimaraner Rescue",
   "city": "Burleson",
   "ein": "611751535",
-  "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
- },
- {
-  "state": "TX",
-  "org": "Paws4Christ Animal Rescue",
-  "city": "Inez",
-  "ein": "612283319",
   "source": "irs",
   "checked_on": "2026-12-08",
   "addr_pass": "2026-12-08"

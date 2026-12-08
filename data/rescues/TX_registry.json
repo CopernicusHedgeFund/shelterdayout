@@ -255,7 +255,8 @@
    "petfinder.com",
    "adoptapet.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "TEXAS SCOTTIE RESCUE FUND INC",
@@ -6041,12 +6042,14 @@
   "name": "GUNNERS MISSION & PET SANCTUARY",
   "city": "Lone Oak",
   "ein": "422017577",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "zeffy.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "guessed site read: mobile/low-cost vaccine and spay-neuter clinic focus, no adoptions seen"
  },
  {
   "name": "REJOICERANCHSANCTUARY FOUNDATION",
@@ -9496,13 +9499,15 @@
   "name": "PAWS4CHRIST ANIMAL RESCUE",
   "city": "Inez",
   "ein": "612283319",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "google forms"
-  ]
+  ],
+  "from_guess": true,
+  "note": "guessed site read: helps owners keep their pets during illness; not an adopting rescue"
  },
  {
   "name": "BELGIAN MALIN OIS POLICE AND MILITA RT RESCUE",
@@ -10634,7 +10639,8 @@
    "adoptapet.com",
    "petfinder.com",
    "networkforgood.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FERAL FRIENDS COMMUNITY CAT ALLIANCE",
