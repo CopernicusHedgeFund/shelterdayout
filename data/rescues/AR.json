@@ -2478,46 +2478,73 @@
  {
   "org": "Henderson Home Animal Rescue",
   "url": "https://hendersonhomeanimalrescue.org/",
-  "reread": true,
   "ein": "333879718",
   "state": "AR",
   "source": "irs",
   "city": "N Little Rock",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "org": "The Henry Wrinkles Foundation",
-  "url": "https://henrywrinkles.org/",
-  "reread": true,
-  "ein": "270629166",
-  "state": "AR",
-  "source": "irs",
-  "city": "Paragould",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "animals": "Dogs",
+  "focus": "Senior dogs rescued from high-kill shelters and unsafe situations",
+  "founded": 2016,
+  "foster_based": true,
+  "about": "Henderson Home Animal Rescue is a senior dog rescue in North Little Rock, Arkansas that has worked since 2016. It pulls older dogs from high-kill shelters and unsafe situations, gives them full veterinary care and rehabilitation, and then matches each one with a family. Dogs on its adoption list include beagle, pomeranian, shih tzu, basset, lab and dalmatian mixes ranging from about 6 to 16 years old. For people not ready to adopt, a Doggy Day Out program lets a senior dog spend a day out, and the site offers foster sign-up and a rescue-dog adjustment guide.",
+  "ages": "Seniors, roughly 6 to 16 years old",
+  "special": "Senior dogs; Doggy Day Out outings for those not ready to adopt",
+  "services": [
+   "Doggy Day Out program",
+   "food donations to shelters"
+  ]
  },
  {
   "org": "Paragould Animal Welfare Society (PAWS)",
   "url": "https://pawsparagould.org/",
-  "reread": true,
   "ein": "710820083",
   "state": "AR",
   "source": "irs",
   "city": "Paragould",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "animals": "Dogs, Cats",
+  "mailing": "PO Box 563, Paragould, AR 72450",
+  "zip": "72450",
+  "email_main": "pawsar@att.net",
+  "address": "1103 E. Kingshighway, Paragould, AR 72450",
+  "note": "Site read Dec 8 2026 has only a location page (PO box, street address, email); no about or adoption pages."
  },
  {
   "org": "Rescue & Welfare Trust Fund of the Bull Terrier Club of America",
   "url": "https://bullterrierclubofamericarescue.com/",
-  "reread": true,
   "ein": "270912779",
   "state": "AR",
   "source": "irs",
   "city": "Glenwood",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://bullterrierclubofamericarescue.com/available-dogs/",
+  "donate_url": "https://bullterrierclubofamericarescue.com/donation-info/",
+  "animals": "Dogs",
+  "focus": "Bull Terriers (breed rescue run by the Bull Terrier Club of America)",
+  "nonprofit": "501(c)(3)",
+  "serves": "United States, through volunteer rescue coordinators by state",
+  "about": "The Rescue and Welfare Trust Fund of the Bull Terrier Club of America is an all-volunteer breed rescue for bull terriers, working through a network of state rescue coordinators across the United States. Coordinators review, interview and approve adopter homes and also handle veterinary care, fostering and transportation for the dogs. Available dogs are listed by state, and people who want a rescue bull terrier contact the coordinator named for that dog. It also publishes breed education and a national rescue contact list, and takes donations as a 501(c)(3).",
+  "process": [
+   "Look through available bull terriers listed by state",
+   "Contact the coordinator listed for the dog you want",
+   "Coordinator reviews and interviews you and approves your home",
+   "Arrange transport and bring the dog home"
+  ],
+  "breeds": [
+   "Bull Terrier"
+  ],
+  "transport": "Coordinators handle transportation of rescue dogs",
+  "email_main": "bullterrierhelp@gmail.com",
+  "phone": "1-800-BTBT-911",
+  "foster_terms": "Coordinators foster dogs and provide veterinary care",
+  "services": [
+   "breed education",
+   "national rescue contact list"
+  ]
  },
  {
   "org": "870 Cat Daddy",
@@ -2569,35 +2596,62 @@
  {
   "org": "Ozark Humane Society",
   "url": "https://ozarkhumanesociety.org/",
-  "reread": true,
   "ein": "710415699",
   "state": "AR",
   "source": "irs",
   "city": "Harrison",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "org": "Love for Whiskers and Paws",
-  "url": "https://www.loveforwhiskersandpaws.org/",
-  "reread": true,
-  "ein": "822547010",
-  "state": "AR",
-  "source": "irs",
-  "city": "Mountain View",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://ozarkhumanesociety.org/adopt",
+  "volunteer_url": "https://ozarkhumanesociety.org/volunteer",
+  "donate_url": "https://ozarkhumanesociety.org/donate",
+  "animals": "Dogs, Cats",
+  "focus": "Abandoned and homeless dogs and cats; low-cost spay/neuter clinics",
+  "founded": 1970,
+  "serves": "Harrison and the surrounding Arkansas area",
+  "about": "Ozark Humane Society is a nonprofit shelter in Harrison, Arkansas, founded in 1970, that rescues abandoned and homeless dogs and cats and places about 300 of them a year. Animals stay in the shelter until they are vaccinated, spayed or neutered and matched with a new home. The Cause for Paws Thrift Store provides most of its funding, and the group runs low-cost spay and neuter clinics and a voucher program for people below the poverty line. Visitors can walk in to meet the animals, and no appointment is needed to adopt.",
+  "process": [
+   "Look at the dogs and cats on the website or Petfinder",
+   "Visit the shelter in Harrison; no appointment is needed",
+   "Animals cannot be reserved and are adopted first come, first served",
+   "Complete adoption of a vaccinated, spayed or neutered animal"
+  ],
+  "meet": "Come to the shelter to meet the animals; no appointment needed.",
+  "address": "5147 Rock Springs Rd, Harrison, AR 72601",
+  "zip": "72601",
+  "phone": "870-741-3050",
+  "email_main": "ohsshelter@gmail.com",
+  "included": [
+   "vaccinations",
+   "spay/neuter"
+  ],
+  "placed": "about 300 cats and dogs per year",
+  "services": [
+   "low-cost spay/neuter clinics ($25 registration)",
+   "spay/neuter voucher program",
+   "Cause for Paws Thrift Store at 201 E. Crandall Avenue"
+  ],
+  "volunteer_roles": [
+   "walking dogs",
+   "socializing dogs and cats",
+   "grooming",
+   "spay/neuter clinic help",
+   "fundraisers",
+   "thrift store"
+  ],
+  "foster_terms": "Shelter supplies food for foster animals; fosters provide care and attention",
+  "special": "No reservations; first-come, first-served"
  },
  {
   "org": "Stone County Humane Society",
   "url": "https://www.schspets.org/",
-  "reread": true,
   "ein": "710825609",
   "state": "AR",
   "source": "irs",
   "city": "Mountain View",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "note": "Website read Dec 8 2026 returned only the word Home (page builds content with scripts); nothing to save."
  },
  {
   "org": "Ozark Homeward Bound",
@@ -2660,13 +2714,48 @@
  {
   "org": "Pit Ridge Rescue",
   "url": "https://pitridge.org/",
-  "reread": true,
   "ein": "844387316",
   "state": "AR",
   "source": "irs",
   "city": "Rogers",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.petfinder.com/member/us/ar/rogers/pit-ridge-rescue-ar386/",
+  "apply_url": "https://forms.gle/UA7Ln2WZ6BwrPVr87",
+  "donate_url": "https://donorbox.org/pit-ridge-support",
+  "animals": "Dogs",
+  "focus": "At-risk dogs with under 24 hours left at low-life-saving shelters; puppies and adults; fear-free training",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Adopts anywhere in the U.S.; based in Rogers, Arkansas",
+  "fees": "Puppies $175, adults $150; specials run often",
+  "fee_table": [
+   {
+    "who": "Puppies",
+    "fee": "$175"
+   },
+   {
+    "who": "Adults",
+    "fee": "$150"
+   }
+  ],
+  "about": "Pit Ridge Rescue is a Fear Free all-dog rescue in Rogers, Arkansas. It focuses on dogs from low-life-saving shelters that had less than 24 hours before being euthanized, and it uses positive reinforcement training and natural therapy. Dogs and puppies are listed on Petfinder, and the group moves dogs in and out by transport across the United States, so adopters do not have to live nearby. It holds adoption events every Saturday and does not accept owner surrenders or strays from the public.",
+  "process": [
+   "Look at available dogs on Petfinder",
+   "Fill out the online adoption application",
+   "Meet the dog at a Saturday adoption event or by appointment on Friday or Saturday",
+   "Pay the adoption fee and take the dog home or arrange transport"
+  ],
+  "meet": "Saturday adoption events (schedule on its Facebook page) or appointments on Fridays and Saturdays.",
+  "hours": "Appointments Friday and Saturday; adoption events every Saturday",
+  "transport": "Transports dogs in and out all over the U.S.",
+  "surrender": "No owner surrenders or strays; intake is by form for at-risk shelter dogs only",
+  "volunteer_roles": [
+   "Saturday adoption assistants",
+   "puppy fosters"
+  ],
+  "email_main": "pitridgerescue@gmail.com",
+  "sources": "Dogs from shelters with low life-saving rates"
  },
  {
   "org": "Noah's Ark Animal Rescue Inc",
@@ -2687,27 +2776,29 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Ruby's Rescue & Refuge Inc",
-  "url": "https://www.rubysrescues.org/",
-  "reread": true,
-  "verify_match": true,
-  "ein": "850658339",
-  "state": "AR",
-  "source": "irs",
-  "city": "Springdale",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "org": "Midnight Animal Rescue",
   "url": "https://www.midnightrescue.org/",
-  "reread": true,
   "ein": "862264336",
   "state": "AR",
   "source": "irs",
   "city": "Texarkana",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.midnightrescue.org/our-animals/",
+  "donate_url": "https://www.midnightrescue.org/donate/",
+  "animals": "Dogs, Cats",
+  "focus": "Local animals in need in the Texarkana area, with out-of-state transport to partner rescues, and a pet food pantry",
+  "foster_based": true,
+  "serves": "Texarkana area",
+  "about": "Midnight Animal Rescue is a small, all-volunteer rescue in Texarkana, Arkansas. It rescues, shelters and provides veterinary care for local animals in need, and runs a pet food pantry to help families keep their pets. Because adoption rates in the area are low, it prioritizes transporting animals out of state to partner rescues for a better chance at adoption. The site says the group has spayed or neutered over 200 animals and saved over 500 locally, and lists current animals on an Our Animals page.",
+  "transport": "Transports animals out of state to partner rescues",
+  "services": [
+   "pet food pantry",
+   "spay/neuter",
+   "community fundraising events"
+  ],
+  "placed": "500+ animals saved locally (as stated on site)",
+  "note": "Site template still has placeholder text and contact details (read Dec 8); no usable contact saved."
  },
  {
   "org": "Almost Home Shelter and Rescue Inc",

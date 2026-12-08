@@ -1111,7 +1111,8 @@
   "city": "Glenwood",
   "ein": "270912779",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "LONE PINE RANCH ANIMAL SHELTER",
@@ -1239,7 +1240,8 @@
   "city": "Harrison",
   "ein": "710415699",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "TRACY ACRES EQUINE SANCTUARY",
@@ -2066,8 +2068,10 @@
   "name": "LOVE FOR WHISKERS AND PAWS",
   "city": "Mountain View",
   "ein": "822547010",
-  "status": "done",
-  "q": 1
+  "status": "not_rescue",
+  "q": 1,
+  "note": "Site (read Dec 8): volunteer veterinary charity giving medical care and low-cost vaccines and spay/neuter; no adoptions",
+  "reread_done": true
  },
  {
   "name": "ROSCO P COAL TRAINS COMMUNITY OUTREACH",
@@ -2081,7 +2085,8 @@
   "city": "Mountain View",
   "ein": "710825609",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "SHEPHERD MOUNTAIN HORSE RESCUE INC",
@@ -2127,7 +2132,8 @@
   "city": "N Little Rock",
   "ein": "333879718",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true
  },
  {
   "name": "LITTLE LOVES RABBIT RESCUE AND EDUCATION",
@@ -2224,15 +2230,18 @@
   "name": "HENRY WRINKLES FOUNDATION",
   "city": "Paragould",
   "ein": "270629166",
-  "status": "done",
-  "q": 1
+  "status": "not_rescue",
+  "q": 1,
+  "note": "Site (read Dec 8): animal-assisted therapy and equine therapy foundation with a thrift store and spay/neuter fundraising; not an adoption rescue",
+  "reread_done": true
  },
  {
   "name": "PARAGOULD ANIMAL WELFARE SOCIETY INC",
   "city": "Paragould",
   "ein": "710820083",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "FURGET ME NOT",
@@ -2373,7 +2382,8 @@
   "city": "Rogers",
   "ein": "844387316",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "ARKANSAS EQUINE RESCUE AND RETIREMENT SANCTUARY",
@@ -2505,8 +2515,10 @@
   "name": "RUBY S RESCUE & REFUGE INC",
   "city": "Springdale",
   "ein": "850658339",
-  "status": "done",
-  "q": 2
+  "status": "not_rescue",
+  "q": 2,
+  "note": "Site (read Dec 8): licensed wildlife rehabber for orphaned squirrels and similar animals, based in Atlanta; not a dog or cat adoption rescue",
+  "reread_done": true
  },
  {
   "name": "SPAYARKANSAS",
@@ -2575,7 +2587,8 @@
   "city": "Texarkana",
   "ein": "862264336",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "SHELBYS PAWS",
