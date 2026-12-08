@@ -10,7 +10,9 @@
   "name": "MAINE STATE SOCIETY FOR THE PROTECTION OF ANIMALS",
   "city": "South Windham",
   "ein": "010212545",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "horse/large-animal sanctuary per results (neglected horses, sanctuary federation)"
  },
  {
   "name": "BANGOR HUMANE SOCIETY",
@@ -44,15 +46,27 @@
   "name": "PROTECTORS OF ANIMAL LIFE SOCIETY",
   "city": "Winthrop",
   "ein": "010369020",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "guidestar.org"
+  ]
  },
  {
   "name": "WALDO COUNTY HUMANE SOCIETY",
   "city": "Belfast",
   "ein": "010373772",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "mapquest.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "PENOBSCOT VALLEY HUMANE SOCIETY",
@@ -86,7 +100,13 @@
   "name": "POPE MEMORIAL HUMANE SOCIETY OF KNOX COUNTY",
   "city": "Rockland",
   "ein": "010445336",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "camdenrockland.com"
+  ]
  },
  {
   "name": "VOICE FOR ANIMALS INC",
@@ -98,7 +118,13 @@
   "name": "ANIMAL ORPHANAGE",
   "city": "Orono",
   "ein": "010462882",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "networkforgood.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "FRIENDS OF THE MAINE WILDLIFE PARK",
@@ -159,8 +185,14 @@
   "name": "MORSES FELINE RESCUE FOUNDATION",
   "city": "Milford",
   "ein": "010538690",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com",
+   "bdnblogs.com"
+  ]
  },
  {
   "name": "GREATER ANDROSCOGGIN HUMANE SOCIETY",
@@ -173,7 +205,13 @@
   "name": "SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS OF HANCOCK CTY",
   "city": "Trenton",
   "ein": "016018214",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "MIDCOAST HUMANE",
@@ -186,7 +224,13 @@
   "name": "P A W S - PROTECTION OF ANIMALS WANDERING THE STREETS",
   "city": "Calais",
   "ein": "043355699",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "nokillnetwork.org",
+   "intellispect.co"
+  ]
  },
  {
   "name": "MAINE GREYHOUND PLACEMENT SERVICE",
@@ -202,7 +246,13 @@
   "name": "HOME FOR UNWANTED WAIFS INC",
   "city": "Addison",
   "ein": "043528866",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "maine.gov",
+   "petfinder.com"
+  ]
  },
  {
   "name": "EVER AFTER MUSTANG RESCUE TRAINING AND EDUCATIONAL CENTER",
@@ -215,7 +265,13 @@
   "name": "TALL TAILS BEAGLE RESCUE",
   "city": "Mechanic Fls",
   "ein": "201948203",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "pressherald.com",
+   "maine.gov"
+  ]
  },
  {
   "name": "DOWNEAST EQUINE AND LARGE ANIMAL SOCIETY",
@@ -235,7 +291,13 @@
   "name": "JOURNEY HOME DOG RESCUE INC",
   "city": "Freeport",
   "ein": "208205396",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petcurious.com",
+   "maine.gov"
+  ]
  },
  {
   "name": "HARVEST HILLS ANIMAL SHELTER INC",
@@ -281,7 +343,13 @@
   "name": "PENQUIS ANIMAL WELFARE SANCTUARY",
   "city": "Milo",
   "ein": "260776994",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "observer-me.com",
+   "maine.gov"
+  ]
  },
  {
   "name": "MAINELY RAT RESCUE",
@@ -294,7 +362,13 @@
   "name": "COASTAL MAINE GREAT DANE RESCUE",
   "city": "Topsham",
   "ein": "261534975",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gofundme.com",
+   "welovedoodles.com"
+  ]
  },
  {
   "name": "LUCKY PUP RESCUE INC",
@@ -321,19 +395,37 @@
   "name": "PROTECTING ANIMALS WELFARE INC",
   "city": "Sullivan",
   "ein": "271472787",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "intellispect.co",
+   "maine.gov"
+  ]
  },
  {
   "name": "RIVER VALLEY ANIMAL ADVOCATES",
   "city": "Canton",
   "ein": "271634385",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "sunjournal.com",
+   "maine.gov"
+  ]
  },
  {
   "name": "BEST FRIENDS ANIMAL ADOPTION CENTER",
   "city": "Bangor",
   "ein": "273661788",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "NEW ENGLAND LAB RESCUE INC",
