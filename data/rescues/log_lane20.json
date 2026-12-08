@@ -329,5 +329,25 @@
    "HI": 11
   },
   "note": "OK and MN were already finished. HI: 43 groups each searched up to 3 times (q recorded). Only Rusty Mauicat Collective has its own website (a Google Sites page); the page reader dispatch was blocked by the permission classifier this run, so it was saved with url and reread true. Kauai Ferals shares its EIN with Kauai Community Cat Project (no site in results). Search tool returned HTTP 429 and still refused after a 70 second wait, so the last 11 HI groups were left todo (Chole S Rescue and Earthsong Foundation had 2 searches that were not credited and will be searched again)."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 20,
+  "state": "HI",
+  "step": "3b search method",
+  "groups_checked": 11,
+  "searches_run": 33,
+  "records_saved": 11,
+  "full_records": 0,
+  "with_url_reread": 0,
+  "name_only": 11,
+  "existing": 0,
+  "not_rescue": 0,
+  "todo_left": {
+   "OK": 0,
+   "MN": 0,
+   "HI": 0
+  },
+  "note": "OK and MN were already finished; the last 11 HI groups left todo by the earlier run were each searched 3 times (q=3). No result list showed an own website for any of them (only Petfinder, Adopt a Pet, GoFundMe, Best Friends, charity databases or unrelated pages), so all are name-only. Puna Cat Sanctuary appears to share its Pahoa cats with Volcano Cat Sanctuary; Earthsong Foundation and Ka Leo O Ke Kai Naia results looked like retreat or ocean-culture pages, not rescues, but no group site confirmed this so they stay name-only. Page reader not needed. Lane 20 has no groups left."
  }
 ]
