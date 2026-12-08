@@ -2893,8 +2893,13 @@
   "name": "PET PROVISIONS INCORPORATED",
   "city": "Bakersfield",
   "ein": "392677129",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "yellowpages.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "PETZ HAVENS",
@@ -3163,8 +3168,13 @@
   "name": "TEACHERS PETS",
   "city": "San Francisco",
   "ein": "423083146",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "TENTH LIFE FOUNDATION",
@@ -3283,8 +3293,13 @@
   "name": "BELLA CHARITY",
   "city": "San Jose",
   "ein": "842943454",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "impala.digital"
+  ]
  },
  {
   "name": "CAT CUDDLE RESCUE",
@@ -3424,8 +3439,8 @@
   "name": "NIKE ANIMAL RESCUE FOUNDATION",
   "city": "San Jose",
   "ein": "770099174",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "ONE PLANET RESCUE",
@@ -3437,15 +3452,25 @@
   "name": "PAWS OF COMFORT",
   "city": "San Jose",
   "ein": "994776129",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "idealist.org",
+   "adoptapet.com",
+   "sanjoseca.gov"
+  ]
  },
  {
   "name": "PAWSPECTRUM ORGANIZATION",
   "city": "San Jose",
   "ein": "994026272",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "idealist.org",
+   "petfinder.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "PETS CARE",
@@ -13516,7 +13541,13 @@
   "name": "WESTSIDE RESCUE INC",
   "city": "Clovis",
   "ein": "273193425",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "WILEYS WISH",
@@ -18522,8 +18553,14 @@
   "name": "LOST COAST HUMANE SOCIETY",
   "city": "Arcata",
   "ein": "204358412",
-  "status": "todo",
-  "reread": true
+  "status": "done",
+  "reread": true,
+  "q": 3,
+  "saw": [
+   "greatnonprofits.org",
+   "adoptapet.com",
+   "getholdings.com"
+  ]
  },
  {
   "name": "ROOSTER PROJECT",
