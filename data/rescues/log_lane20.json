@@ -309,5 +309,25 @@
    "HI": 54
   },
   "note": "MN finished earlier this run. HI: full records for Calvin & Susie, Aloha Ilio Rescue, Paws For Life, KARES, Hawaii Cat Foundation, Kauai Animal Welfare Society; PAWs of Hawaii and Surf Cat Ranch saved with url and reread true. HIHS and Oahu SPCA marked existing. Search tool returned HTTP 429 (rate limit) and still refused after a 75 second wait, so the rest of HI was left todo. borderterrierrescue.com (MN) redirects to an unrelated site."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 20,
+  "state": "HI",
+  "step": "3b search method",
+  "groups_checked": 43,
+  "searches_run": 128,
+  "records_saved": 43,
+  "full_records": 0,
+  "with_url_reread": 1,
+  "name_only": 42,
+  "existing": 0,
+  "not_rescue": 0,
+  "todo_left": {
+   "OK": 0,
+   "MN": 0,
+   "HI": 11
+  },
+  "note": "OK and MN were already finished. HI: 43 groups each searched up to 3 times (q recorded). Only Rusty Mauicat Collective has its own website (a Google Sites page); the page reader dispatch was blocked by the permission classifier this run, so it was saved with url and reread true. Kauai Ferals shares its EIN with Kauai Community Cat Project (no site in results). Search tool returned HTTP 429 and still refused after a 70 second wait, so the last 11 HI groups were left todo (Chole S Rescue and Earthsong Foundation had 2 searches that were not credited and will be searched again)."
  }
 ]
