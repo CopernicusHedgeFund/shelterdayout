@@ -352,5 +352,19 @@
   "searches_run": 55,
   "todo_left": 312,
   "note": "All 18 groups had three real WebSearch calls each (ARF Inc four); none showed its own website (directories only). Search tool then returned HTTP 429 (retried after 60s, still refused), so the run stopped; one extra search for HOPE for Animals does not count, it stays todo. Todo: {\"LA\": 106, \"NM\": 19, \"MS\": 118, \"ME\": 69}"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "LA",
+  "step": "3b search",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "searches_run": 0,
+  "todo_left": 212,
+  "note": "Search tool returned HTTP 429 on first calls and again after a 65s wait; stopped without marking any group. Todo: {\"LA\": 106, \"NM\": 19, \"MS\": 118, \"ME\": 69}"
  }
 ]
