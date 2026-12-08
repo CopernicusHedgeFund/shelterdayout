@@ -483,5 +483,16 @@
   "todo_left": 0,
   "note": "No todo rows in GA or OR; no pending second reads; the 17 guessed-site groups were already checked against their pages. Audit: 30 more sample groups searched three ways each (90 searches). 29 none, 1 unverified (Rolling Dog Farm vs rollingdogranch.org, could not read the page). 61 of 100 sample groups remain.",
   "_run": "lane13-s36"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "GA/OR",
+  "step": "audit",
+  "groups_checked": 30,
+  "searches_run": 90,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "No todo rows in GA or OR; second reads already done (15 GA, 2 OR). Audit: 30 more sample groups searched three ways each (90 searches), all 30 none (no own website or Facebook page; several only on Petfinder, Adopt a Pet, GoFundMe, Zeffy, Givebutter or Jotform pages). 69 of 100 sample groups now in audit_result.json; 31 remain.",
+  "_run": "lane13-s37"
  }
 ]
