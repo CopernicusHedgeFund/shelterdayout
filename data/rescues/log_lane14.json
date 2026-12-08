@@ -415,5 +415,26 @@
    "SC": 0
   },
   "note": "3 WebSearch calls per group; results were directories/news only. Humane Society of Shelby County: shelbyhumane.org named in a brandfetch result, saved with url + reread (page reader dispatch was refused by the permission classifier, not worked around). Tigers for Tomorrow (exotic preserve) and Trussville Dog Parks Auxiliary marked not_rescue by name. Stopped at 42 searched groups, search tool still answering."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 14,
+  "state": "AL",
+  "step": "search method 3b",
+  "groups_checked": 6,
+  "searches_run": 18,
+  "records_saved": 4,
+  "with_page": 0,
+  "name_only": 4,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": {
+   "AL": 53,
+   "CT": 17,
+   "VT": 49,
+   "LA": 106,
+   "SC": 0
+  },
+  "note": "3 WebSearch calls per group, results were directories only. Finding Faith Farms (exotic animal farm) and NoMoreLitters (no rescue presence) marked not_rescue. Then WebSearch returned HTTP 429 rate limit on every call, including after a 65s wait and one retry; stopped and left the rest todo."
  }
 ]
