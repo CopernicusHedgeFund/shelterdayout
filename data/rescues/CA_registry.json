@@ -139,7 +139,8 @@
   "city": "Los Angeles",
   "ein": "853339387",
   "status": "out_of_state",
-  "note": "based in Todos Santos, Baja California, Mexico"
+  "note": "Based in Baja California, Mexico (site says Todos Santos / Rosarito); not a California group",
+  "from_guess": true
  },
  {
   "name": "BARKITECTURE LA",
@@ -2103,7 +2104,8 @@
   "city": "San Diego",
   "ein": "922078784",
   "status": "out_of_state",
-  "note": "based in Rosarito, Baja California, Mexico"
+  "note": "Based in Baja California, Mexico (site says Todos Santos / Rosarito); not a California group",
+  "from_guess": true
  },
  {
   "name": "WE SAVED A PUPPY ANIMAL RESCUE",
@@ -16146,15 +16148,23 @@
   "name": "KARLAS PACK",
   "city": "Westminster",
   "ein": "922962196",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "MUNCHIE ANIMAL WELFARE CHARITY",
   "city": "Westminster",
   "ein": "990905017",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "SECOND CHANCE PET ADOPTIONS",
@@ -16166,22 +16176,36 @@
   "name": "WESTMINSTER ADOPTION GROUP AND SERVICES INC",
   "city": "Westminster",
   "ein": "452740601",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "ALLIES FOR ANIMALS INC",
   "city": "Agoura Hills",
   "ein": "461881116",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "L I F E ANIMAL RESCUE",
   "city": "Agoura Hills",
   "ein": "954550643",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "MUTT MATCH LA",
@@ -16278,8 +16302,12 @@
   "name": "TELL THE TAIL",
   "city": "Buena Park",
   "ein": "332003859",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "AMANDAS CAT RESCUE INCORPORATED",
@@ -16339,8 +16367,12 @@
   "name": "DODGER S DEN CORPORATION",
   "city": "Carson",
   "ein": "332245896",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "NEWBORN FELINE RESCUE INCORPORATED",
@@ -16352,8 +16384,12 @@
   "name": "PAWNOMENAL",
   "city": "Carson",
   "ein": "392434968",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "change.org"
+  ]
  },
  {
   "name": "PUG NATION RESCUE OF LOS ANGELES INC",
@@ -16371,15 +16407,23 @@
   "name": "CV-SPCA",
   "city": "Cathedral Cty",
   "ein": "882149944",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rcdas.org"
+  ]
  },
  {
   "name": "LEND-A-PAW OPERATION SHELTER INC",
   "city": "Cathedral Cty",
   "ein": "237202493",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "PET MEMORIAL PARK CEMETERY",
