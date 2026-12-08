@@ -357,5 +357,19 @@
   "skipped": 0,
   "todo_left": 113,
   "note": "Search tool returned 429 for about 5 minutes at start, then recovered. 13 KY groups (Winchester, Albany, Ashland, Bardstown, Benton, Butler) searched 3 times each; none showed an own website (directories, fundraising pages, state business records only), saved name-only with q and saw. Stopped on context budget; ND 26 and the rest of KY left todo. The 26 guessed-site pre-read groups in KY were already handled."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "KY",
+  "step": "search method 3b, lane 16 (third run of the day)",
+  "groups_checked": 23,
+  "searches": 69,
+  "records_saved": 23,
+  "with_page": 0,
+  "name_only": 22,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 116,
+  "note": "Search tool returned 429 for about 6 minutes at start, then recovered. 23 KY groups (River to Hazard) searched 3 times each. Menifee County Animal Shelter showed its own site (menifeeshelter.com), saved with url and reread:true because the page_reader dispatch was denied by the permission classifier (not worked around). Two groups (Rescue Warriors Inc, Save Our Shelter Dogs) had a possible site in results (rescuewarriorscorp.org, saveourshelter.com) whose identity could not be confirmed from result titles alone; saved name-only with the address noted in saw as unconfirmed. KY todo 90, ND todo 26. Stopped on context budget."
  }
 ]
