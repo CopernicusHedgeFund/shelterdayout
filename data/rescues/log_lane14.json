@@ -395,5 +395,25 @@
   "skipped": 2,
   "todo_left": 103,
   "note": "SC finished earlier; CT, VT queued after AL. Every group had 3 WebSearch calls, results were directories only. Alabama Veterinary Services and UR FED Foundation marked not_rescue (no rescue presence found). Stopped at 18 groups to keep the run within what could be searched carefully; rest left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 14,
+  "state": "AL",
+  "step": "search method 3b",
+  "groups_checked": 44,
+  "searches_run": 126,
+  "records_saved": 42,
+  "with_page": 0,
+  "name_only": 41,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": {
+   "AL": 59,
+   "CT": 17,
+   "VT": 49,
+   "SC": 0
+  },
+  "note": "3 WebSearch calls per group; results were directories/news only. Humane Society of Shelby County: shelbyhumane.org named in a brandfetch result, saved with url + reread (page reader dispatch was refused by the permission classifier, not worked around). Tigers for Tomorrow (exotic preserve) and Trussville Dog Parks Auxiliary marked not_rescue by name. Stopped at 42 searched groups, search tool still answering."
  }
 ]
