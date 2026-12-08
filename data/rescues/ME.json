@@ -1340,11 +1340,11 @@
   "url": "https://www.lpbhpr.org",
   "animals": "Dogs",
   "focus": "Pekingese",
-  "reread": true,
   "addr_pass": "2026-12-07",
   "state": "ME",
   "source": "irs",
-  "checked_on": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "note": "site text unreadable on second read (page code returned); kept as saved"
  },
  {
   "state": "ME",
@@ -1353,8 +1353,36 @@
   "ein": "850908246",
   "source": "irs",
   "url": "https://elafmaine.org/",
-  "reread": true,
-  "checked_on": "2026-12-08"
+  "checked_on": "2026-12-08",
+  "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Maine",
+  "email_main": "info@elafmaine.org",
+  "mailing": "91 Auburn St Suite J, Portland, ME 04103",
+  "zip": "04103",
+  "adopt_url": "https://elafmaine.org/adoption",
+  "apply_url": "https://elafmaine.org/adoption-application",
+  "foster_url": "https://elafmaine.org/fostering",
+  "donate_url": "https://elafmaine.org/donate-now",
+  "about": "Ellie's Legacy Animal Foundation is a volunteer-run, foster-based dog rescue in Portland, Maine. It has no kennel building; dogs live in foster homes while the rescue pays for food and veterinary care. Many of its dogs are rescued from Texas and transported north, and it aims to have most of them adopted before they reach Maine. Adopters complete a detailed application, give references and take part in a virtual home tour before a dog travels.",
+  "sources": "Dogs rescued in Texas and transported to Maine",
+  "transport": "Dogs are transported to Maine after veterinary care and quarantine; adopters may wait during this",
+  "home_visit": true,
+  "trial_adoption": "",
+  "requirements": [
+   "at least 21 years old with 3 years of employment history",
+   "able to provide daily care, exercise and veterinary care",
+   "other household pets spayed or neutered and current on vaccines and heartworm and flea/tick prevention",
+   "three non-family personal references and a veterinary reference"
+  ],
+  "process": [
+   "Submit the adoption application with 3 personal references and a veterinary reference",
+   "Application is reviewed",
+   "Virtual home tour meeting covering the dog, transport, quarantine and decompression",
+   "Wait for veterinary care, quarantine and transport, then the dog arrives"
+  ],
+  "foster_terms": "Foster families care for the dog at home while the rescue pays for food and veterinary care"
  },
  {
   "state": "ME",
@@ -1363,8 +1391,35 @@
   "ein": "043387579",
   "source": "irs",
   "url": "https://www.greyhoundplacement.com/",
-  "reread": true,
-  "checked_on": "2026-12-08"
+  "checked_on": "2026-12-08",
+  "animals": "Dogs",
+  "focus": "Retired racing greyhounds",
+  "nonprofit": "non-profit",
+  "serves": "New England and beyond",
+  "adopt_url": "https://www.greyhoundplacement.com/adoption.html",
+  "apply_url": "https://www.greyhoundplacement.com/adoption-application.html",
+  "volunteer_url": "https://www.greyhoundplacement.com/volunteers.html",
+  "donate_url": "https://www.greyhoundplacement.com/donations.html",
+  "events_url": "https://www.greyhoundplacement.com/events/monthly-view.html",
+  "about": "Maine Greyhound Placement Service is a volunteer-run nonprofit that finds homes for retired racing greyhounds. It runs an adoption center in Augusta, Maine and places dogs with adopters in New England and beyond. The site describes greyhounds as adaptable dogs that settle into homes after a short adjustment period. Adoptable dogs are posted with photos on its Facebook album, the group holds greyhound meet-and-learn events, and it sells greyhound coats.",
+  "breeds": [
+   "Greyhound"
+  ],
+  "special": "Retired racing greyhounds",
+  "paused": "Adoptions paused December 14 to 28 so greyhounds are not adopted as Christmas gifts (seen Dec 2026)",
+  "return_policy": "Has a return policy page on its site",
+  "volunteer_roles": [
+   "weekly greyhound care",
+   "holding gates and chores"
+  ],
+  "process": [
+   "See available greyhounds on the adoption page and its Facebook photo album",
+   "Fill out the adoption application",
+   "Meet the greyhounds at the Augusta adoption center or an event"
+  ],
+  "services": [
+   "greyhound coats"
+  ]
  },
  {
   "ein": "010369020",

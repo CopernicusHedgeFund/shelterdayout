@@ -5172,10 +5172,57 @@
   "city": "Lansing",
   "ein": "382242863",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-08",
   "addr_pass": "2026-12-07",
   "url": "https://apbdogs.org/",
-  "reread": true
+  "animals": "Dogs",
+  "foster_based": true,
+  "founded": 1978,
+  "email_main": "info@apbdogs.org",
+  "adopt_url": "https://apbdogs.org/category/adopt-a-dog/",
+  "apply_url": "https://apbdogs.org/apply-for-adoption/",
+  "foster_url": "https://apbdogs.org/foster-a-dog/",
+  "volunteer_url": "https://apbdogs.org/volunteer-opportunities/",
+  "donate_url": "https://apbdogs.org/make-a-donation/",
+  "about": "Animal Placement Bureau is a no-kill, all-volunteer dog rescue in Lansing, Michigan, founded in 1978 in Livingston County. It takes in abandoned and mistreated dogs from Michigan and other states, places them in volunteer foster homes and finds permanent homes through an application, reference check and home visit. It lists adoptable dogs by type, from senior dogs to terriers, hounds and bully breeds, and holds regular adoption meet and greets at pet stores around Lansing and Okemos.",
+  "fees": "Adoption fee $250, paid by cash or certified check",
+  "meet": "Meet and greet events on Sundays 1 to 4 pm at Feeders pet stores in Okemos and Lansing; dogs live in foster homes.",
+  "requirements": [
+   "at least 18 years old",
+   "$250 cash or certified check and valid ID with current address",
+   "knowledge and consent of all adults in the household",
+   "landlord name, phone and proof of pet approval for renters",
+   "check email often during the process"
+  ],
+  "home_visit": true,
+  "process": [
+   "Choose a dog and submit the adoption application",
+   "Board and the dog's foster home review the application",
+   "Volunteers check personal and veterinary references",
+   "Home visit, ideally with the dog",
+   "Sign paperwork at a meet-up with the foster and a board member and pay the fee"
+  ],
+  "sources": "Dogs from Michigan and other states",
+  "partner_locations": [
+   {
+    "name": "Feeders pet store",
+    "city": "Okemos",
+    "when": "Sundays 1-4 pm adoption meet and greets"
+   },
+   {
+    "name": "Feeders pet store",
+    "city": "Lansing",
+    "when": "Sundays 1-4 pm adoption meet and greets"
+   }
+  ],
+  "surrender": "Has a surrender page for owners considering giving up a dog",
+  "ages": "Puppies to seniors",
+  "special": "Extensive care dogs",
+  "volunteer_roles": [
+   "foster",
+   "events",
+   "reference checks"
+  ]
  },
  {
   "state": "MI",
@@ -5423,10 +5470,37 @@
   "city": "Kalamazoo",
   "ein": "383614688",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-08",
   "addr_pass": "2026-12-07",
   "url": "https://spcaswmich.org/",
-  "reread": true
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "founded": 2002,
+  "serves": "Southwest Michigan",
+  "email_main": "info@spcaswmich.org",
+  "phone": "(269) 344-1474",
+  "address": "6955 West KL Avenue, Kalamazoo, MI 49009",
+  "zip": "49009",
+  "hours": "Monday to Friday 11am to 7pm, Saturday 11am to 4pm",
+  "adopt_url": "https://www.spcaswmich.org/adopt/",
+  "foster_url": "https://www.spcaswmich.org/volunteer/",
+  "volunteer_url": "https://www.spcaswmich.org/volunteer/",
+  "donate_url": "https://www.spcaswmich.org/donate/",
+  "events_url": "https://www.spcaswmich.org/events/",
+  "about": "The SPCA of Southwest Michigan has rescued homeless dogs, cats, puppies and kittens since 2002 and runs an adoption center on West KL Avenue in Kalamazoo. It is a private nonprofit that is not a county pound, though it works with area agencies to save animals, and it receives no government funding. Animals get medical care and socialization while they wait, and the group also runs education, spay and neuter and pet food bank programs to reduce relinquishment.",
+  "meet": "Visit the Kalamazoo adoption center during open hours to tour and meet dogs and cats in an adoption room; bring your own dog to check that everyone gets along.",
+  "process": [
+   "View available cats and dogs on the website",
+   "Visit for a short tour and talk with an adoption counselor",
+   "Spend time with the animal you pick in an adoption room, bringing your own dog if you have one",
+   "Complete the adoption and take your pet home"
+  ],
+  "surrender": "Takes owner rehomes case by case through an Intake Assessment form; not authorized to accept strays",
+  "services": [
+   "spay and neuter education",
+   "pet food for local food banks",
+   "temporary housing resources for the elderly"
+  ]
  },
  {
   "state": "MI",
@@ -5454,10 +5528,10 @@
   "source": "irs",
   "url": "https://www.fewstepsfromhome.com",
   "animals": "Dogs, Cats",
-  "reread": true,
   "serves": "Michigan",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "note": "site did not load text on second read; kept as saved"
  },
  {
   "state": "MI",
@@ -6500,17 +6574,6 @@
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
- },
- {
-  "state": "MI",
-  "org": "Happy Feet Pet Rescue",
-  "city": "Saint Johns",
-  "ein": "852335836",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "https://happyfeetrescue.squarespace.com/",
-  "reread": true
  },
  {
   "state": "MI",

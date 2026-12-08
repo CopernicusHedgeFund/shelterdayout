@@ -1735,7 +1735,8 @@
   "city": "Lansing",
   "ein": "382242863",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "HUMANE SOCIETY OF BRANCH COUNTY",
@@ -2388,7 +2389,8 @@
   "city": "Kalamazoo",
   "ein": "383614688",
   "status": "done",
-  "q": 3
+  "q": 3,
+  "reread_done": true
  },
  {
   "name": "BEST OF FRIENDS HUMANE SOCIETY INC",
@@ -2437,7 +2439,8 @@
    "petfinder.com",
    "chewy.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "reread_done": true
  },
  {
   "name": "HEARTS FOR CRITTERS INC",
@@ -5427,13 +5430,15 @@
   "name": "HAPPY FEET PET RESCUE",
   "city": "Saint Johns",
   "ein": "852335836",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "petfinder.com",
    "happyfeetrescue.squarespace.com"
-  ]
+  ],
+  "note": "wildlife rehabilitator in Round Rock TX (site read Dec 8)",
+  "reread_done": true
  },
  {
   "name": "MITTEN MISFITS FARM SANCTUARY",
