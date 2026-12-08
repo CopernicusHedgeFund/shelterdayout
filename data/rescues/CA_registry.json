@@ -139,7 +139,7 @@
   "city": "Los Angeles",
   "ein": "853339387",
   "status": "out_of_state",
-  "note": "Based in Baja California, Mexico (site says Todos Santos / Rosarito); not a California group",
+  "note": "Based in Todos Santos, Baja California Sur, Mexico per own site",
   "from_guess": true
  },
  {
@@ -529,7 +529,7 @@
   "city": "Los Angeles",
   "ein": "880861796",
   "status": "not_rescue",
-  "note": "animal sanctuary, no public adoption",
+  "note": "sanctuary for farm animals, not adopting out",
   "from_guess": true
  },
  {
@@ -1438,7 +1438,7 @@
   "city": "San Diego",
   "ein": "415265454",
   "status": "not_rescue",
-  "note": "temporary foster for pets of people in addiction treatment; not adopting out; intake closed",
+  "note": "temporary foster for pets of people in addiction treatment; not public adoption; intake paused",
   "from_guess": true
  },
  {
@@ -2104,7 +2104,7 @@
   "city": "San Diego",
   "ein": "922078784",
   "status": "out_of_state",
-  "note": "Based in Baja California, Mexico (site says Todos Santos / Rosarito); not a California group",
+  "note": "cat lounge in Rosarito, Baja California, Mexico",
   "from_guess": true
  },
  {
@@ -2218,7 +2218,7 @@
   "city": "Sacramento",
   "ein": "424083940",
   "status": "not_rescue",
-  "note": "assistance program for seniors/veterans, not adoption",
+  "note": "pet care financial assistance program, no adoptions",
   "from_guess": true
  },
  {
@@ -2973,7 +2973,7 @@
   "city": "San Francisco",
   "ein": "333123777",
   "status": "not_rescue",
-  "note": "fostering network connector, not a rescue adopting directly",
+  "note": "foster referral network pointing to other agencies, does not adopt out itself",
   "from_guess": true
  },
  {
@@ -3353,7 +3353,7 @@
   "city": "San Jose",
   "ein": "993466422",
   "status": "not_rescue",
-  "note": "veterinary financial aid, not adoption",
+  "note": "financial aid for chronically ill pets; no adoptions",
   "from_guess": true
  },
  {
@@ -3514,7 +3514,7 @@
   "city": "San Jose",
   "ein": "921389754",
   "status": "not_rescue",
-  "note": "farm animal sanctuary",
+  "note": "farm animal sanctuary, no dog/cat adoption",
   "from_guess": true
  },
  {
@@ -3693,8 +3693,8 @@
   "name": "FRESNO FURRY FRIENDS",
   "city": "Fresno",
   "ein": "810890383",
-  "status": "not_rescue",
-  "note": "spay/neuter and transport, no public adoption",
+  "status": "done",
+  "note": "site is spay/neuter and transport focused; no adoption steps published; kept name-only",
   "from_guess": true
  },
  {
@@ -4176,7 +4176,7 @@
   "city": "Long Beach",
   "ein": "423622640",
   "status": "not_rescue",
-  "note": "surrender-prevention support, not adoption",
+  "note": "owner-support network, no adoptions",
   "from_guess": true
  },
  {
@@ -4344,7 +4344,7 @@
   "city": "Riverside",
   "ein": "842022558",
   "status": "not_rescue",
-  "note": "humane officers / training, not adoption",
+  "note": "humane officers / cruelty prevention, no public adoption program",
   "from_guess": true
  },
  {
@@ -4451,7 +4451,7 @@
   "city": "Riverside",
   "ein": "842032130",
   "status": "gone",
-  "note": "closing; assets to Labrador Rescuers of San Diego",
+  "note": "site says West Coast Labrador Retriever Rescue will close",
   "from_guess": true
  },
  {
@@ -4598,7 +4598,8 @@
   "city": "Santa Monica",
   "ein": "920486336",
   "status": "not_rescue",
-  "note": "media and veterinary company, not adopting"
+  "note": "pet media and vet company, no adoptions",
+  "from_guess": true
  },
  {
   "name": "PAW PROJECT - ANIMAL GENERAL HOSPITAL",
@@ -4775,7 +4776,7 @@
    "propublica.org",
    "guidestar.org"
   ],
-  "note": "therapy sanctuary; adoption page says coming soon",
+  "note": "horse/farm sanctuary and therapy programs; adoption page says coming soon",
   "from_guess": true
  },
  {
@@ -5343,7 +5344,8 @@
    "looktothestars.org",
    "wikipedia.org"
   ],
-  "note": "training foundation"
+  "note": "dog training foundation, no adoption program",
+  "from_guess": true
  },
  {
   "name": "THE KRIS KELLY FOUNDATION",
@@ -5886,14 +5888,15 @@
   "name": "CHIQUITAS FRIENDS",
   "city": "Woodland Hls",
   "ein": "452071542",
-  "status": "not_rescue",
+  "status": "out_of_state",
   "q": 3,
   "saw": [
    "petfinder.com",
    "chewy.com",
    "zeffy.com"
   ],
-  "note": "Baja Mexico sanctuary, not adopting to US public"
+  "note": "spay/neuter and dog sanctuary work in Baja, Mexico",
+  "from_guess": true
  },
  {
   "name": "FIXNATION INC",
@@ -6176,7 +6179,7 @@
   "city": "Modesto",
   "ein": "364787006",
   "status": "not_rescue",
-  "note": "TNR and spay/neuter only",
+  "note": "TNR and spay/neuter support for community cats; no adoptions",
   "from_guess": true
  },
  {
@@ -6590,7 +6593,7 @@
    "adoptapet.com",
    "chewy.com"
   ],
-  "note": "veterinary access service",
+  "note": "veterinary access coordination, no adoptions",
   "from_guess": true
  },
  {
@@ -7865,14 +7868,16 @@
    "mapquest.com",
    "charitynavigator.org"
   ],
-  "note": "animal control contractor"
+  "note": "contracted animal control services, not an adoption rescue",
+  "from_guess": true
  },
  {
   "name": "LUCKY ONES RANCH",
   "city": "Vacaville",
   "ein": "300889961",
   "status": "not_rescue",
-  "note": "sanctuary, no adoptions"
+  "note": "animal sanctuary (llamas, farm animals); not adopting out",
+  "from_guess": true
  },
  {
   "name": "PITTER PATTER RESCUE AND ADOPTION",
@@ -8437,7 +8442,7 @@
    "givebutter.com",
    "idealist.org"
   ],
-  "note": "media nonprofit",
+  "note": "storytelling/video nonprofit, no adoptions",
   "from_guess": true
  },
  {
@@ -8522,7 +8527,8 @@
    "givebutter.com",
    "guidestar.org"
   ],
-  "note": "education nonprofit, no adoptions"
+  "note": "supports shelters and vets; no adoption program of its own",
+  "from_guess": true
  },
  {
   "name": "VEGAN ANIMAL RESCUE INC",
