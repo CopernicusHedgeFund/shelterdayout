@@ -573,5 +573,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 13:58Z-16:33Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks M01-M25 last ran 2026-12-01, next 2027-01-01; quarterly sweeps run on the 6th of Feb/May/Aug/Nov, next 2027-02-06). The hourly inbox relay kick last ran 16:36Z SUCCEEDED. All 50 commits in the last 3 h are Rescue research lanes, outside watchdog scope. Data: 0 conflict markers, all data JSON loads; listings 1273, 0 duplicates by state+org+program+city; sweep files 4066 entries, 0 duplicates by org+program+city; 562 events, 0 past (end-or-start before 2026-12-07 ET). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups (HOLD), 562 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1; rebuild changed 0 tracked files. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach (snapshot 16:46:44Z): 220 shelters emailed (+20), 17 press pitches sent (+8); by_day now has 2026-12-07 {shelters 20, press 8}, so it is growing. No email."
+ },
+ {
+  "at": "2026-12-08T08:52Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 05:50Z-08:25Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks M01-M25 last ran 2026-12-01, next 2027-01-01; quarterly sweeps next 2027-02-06). All commits in the last 3 h are Rescue research lanes, outside watchdog scope. Data: 0 conflict markers, all data JSON loads; listings 1273, 0 duplicates; sweep files 4066 entries, 0 duplicates; removed 7 past events dated before 2026-12-08 ET (CA 1, GA 4, LA 1, OK 1), 555 events remain. Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups (HOLD), 555 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach (snapshot 08:36:53Z): 240 shelters emailed, 24 press pitches sent; by_day 2026-12-07 {shelters 40, press 15}, growing. No email."
  }
 ]
