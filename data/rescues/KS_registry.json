@@ -1305,25 +1305,45 @@
   "name": "DAVID E ALLEY CHARITABLE TR",
   "city": "Eastborough",
   "ein": "876760339",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "grant-making charitable trust (searched: foundation directories only)"
  },
  {
   "name": "ANOTHER DAY ANIMAL SANCTUARY INC",
   "city": "El Dorado",
   "ein": "842160643",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "bbb.org",
+   "gofundme.com"
+  ]
  },
  {
   "name": "MERCY MEADOWS INCE",
   "city": "Ellis",
   "ein": "423446247",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "greatnonprofits.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "MEOWY MATCHMAKERS CAT RESCUE INC",
   "city": "Fairway",
   "ein": "920992637",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "HUMAN ANIMAL BOND PROGRAM FORT LEAVENWORTH KANSAS",
@@ -1341,7 +1361,13 @@
   "name": "FINNEY COUNTY HUMANE SOCIETY INC",
   "city": "Garden City",
   "ein": "481197716",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "KIKOS SPECIAL KITTY SANCTUARY",
