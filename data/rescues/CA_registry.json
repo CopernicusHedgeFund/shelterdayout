@@ -3476,8 +3476,13 @@
   "name": "PETS CARE",
   "city": "San Jose",
   "ein": "710887789",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "sanjoseca.gov",
+   "petfinder.com"
+  ]
  },
  {
   "name": "PHOEBES PROMISE FOUNDATION",
@@ -3556,8 +3561,13 @@
   "name": "ANIMAL COMPASSION TEAM OF CALIFORNIA",
   "city": "Fresno",
   "ein": "270647770",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "ANIMAL RESCUE OF FRESNO",
@@ -3575,8 +3585,13 @@
   "name": "BUY SELL RESCUE INC",
   "city": "Fresno",
   "ein": "822006642",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "501c3lookup.org",
+   "bbb.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "CENTRAL CALIFORNIA ANIMAL DISASTER TEAM",
@@ -3651,8 +3666,13 @@
   "name": "FRESNO ANIMAL RESCUE INC",
   "city": "Fresno",
   "ein": "422829001",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "FRESNO FURRY FRIENDS",
@@ -3664,8 +3684,13 @@
   "name": "FRESNO H O P E ANIMAL FOUNDATION",
   "city": "Fresno",
   "ein": "770508414",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "alleycat.org",
+   "abc30.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "FRESNO HUMANE ANIMAL SERVICES",
@@ -3723,15 +3748,25 @@
   "name": "THE CAT CROWD",
   "city": "Fresno",
   "ein": "831247908",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "yahoo.com",
+   "gofundme.com",
+   "philanthropy.org"
+  ]
  },
  {
   "name": "VALLEY ANIMAL CENTER",
   "city": "Fresno",
   "ein": "770540565",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "ALFIES KITTEN RESCUE",
@@ -19231,8 +19266,14 @@
   "name": "CALIFORNIA HUMANE SOCIETY",
   "city": "Lemon Grove",
   "ein": "422281439",
-  "status": "todo",
-  "guess_rejected": true
+  "status": "done",
+  "guess_rejected": true,
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "gudsy.org"
+  ]
  },
  {
   "name": "ROSIES BROKEN TO BRAVE HEROES",
@@ -21276,8 +21317,14 @@
   "name": "PAWS HELPING PEOPLE INC",
   "city": "Soquel",
   "ein": "275502745",
-  "status": "todo",
-  "guess_rejected": true
+  "status": "done",
+  "guess_rejected": true,
+  "q": 3,
+  "saw": [
+   "santacruzpl.org",
+   "idealist.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "CANYON HOUSE",
