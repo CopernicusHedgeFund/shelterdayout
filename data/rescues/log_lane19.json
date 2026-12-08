@@ -325,5 +325,16 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "lane 19 done: no groups left. All five search states have 0 todo (irs_order.json search_todo for VA/MD/MT/NH/AK is stale). No guessed or reread parts pending for rows with status done; 27 guessed sites belong to rows already not_rescue (left as is). Possible not_rescue rows worth a human look: VA Purr Kup Rescue Foundation (cat rescue, 415026162), MD Rude Ranch Animal Rescue (cats, adoption, 522312763), MD Soft Paws Sanctuary (senior cats, 394371688), VA Big Heart Animal Foundation (rescue and transport, 394536341)."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 19,
+  "state": "VA/MD/NH/AK",
+  "step": "pre-read pass 3a-0 (guessed sites and second reads); no todo rows in any lane 19 state",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 10,
+  "todo_left": 0,
+  "note": "No searching: VA, MD, MT, NH, AK have 0 todo. Read 16 guessed-site parts: 13 are not adopting rescues (service/therapy, sanctuary, vet clinic, dog park, TNR-only, parrots, pet-loss fund), their name-only records removed; 2 guesses were other organisations (Pets in Peril = Flint MI, Floyd County HS = Indiana) already rejected. Second reads: full records for Bath AWF, Norfolk SPCA, HS of Loudoun, AHOTO, Safe at Last, HS Carroll County, U2SA, Doberman Rescue Unlimited, Dogs Deserve Better ESVA; Casey's House and Juliana's marked not_rescue. Partial updates (still reread) for Meeting Place, House of Hope, Montgomery County HS, Last Chance, Greyt Expectations, Ring Dog Rescue. Still empty from the pre-read (no text): Friends For Life, Whisker Wranglers, Goochland Pet Lovers, Basset Rescue, Alexandria AWL, Arctic German Shepherd Rescue; the page_reader dispatch to retry them was refused by the permission classifier, so they stay marked reread."
  }
 ]

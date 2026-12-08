@@ -2577,13 +2577,14 @@
   "nonprofit": "501(c)(3)",
   "about": "Safe At Last, Inc. is a no-kill cat rescue in the Baltimore, Maryland area for abused, stray and unwanted cats. Many of its cats stay as permanent residents because past abuse left them mistrustful of people, and some have special dietary or medical needs. Cats with a chance at a healthy life receive medical care regardless of cost. Suitable homes are sought for cats that can be placed, and its website has a cat adoption page.",
   "email_main": "safeatlast@comcast.net",
-  "reread": true,
   "state": "MD",
   "city": "Baltimore",
   "ein": "522089818",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "meet": "Visits to the cats are by appointment only; email the rescue to set one up.",
+  "special": "permanent residents with past abuse and cats with special dietary or medical needs"
  },
  {
   "org": "Callie Cat Adoptions Inc",
@@ -2712,23 +2713,45 @@
    {
     "date": "2026-12-12",
     "title": "Dog Adoption Show",
-    "place": "Petsmart, Silver Spring, MD",
-    "url": "https://www.ahomeoftheirownrescue.org/events/"
+    "place": "Calverton PetSmart, 12020 Cherry Hill Rd, Silver Spring, MD",
+    "url": "https://www.ahomeoftheirownrescue.org/event/dog-adoption-show-12-12-26/"
    },
    {
     "date": "2026-12-19",
     "title": "Dog Adoption Show",
-    "place": "Unleashed, Olney, MD",
-    "url": "https://www.ahomeoftheirownrescue.org/events/"
+    "place": "Unleashed by Petco, 3134 Olney Sandy Spring Rd, Olney, MD",
+    "url": "https://www.ahomeoftheirownrescue.org/event/dog-adoption-show-12-19-26/"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "Dog Adoption Show",
+    "place": "Calverton PetSmart, 12020 Cherry Hill Rd, Silver Spring, MD",
+    "url": "https://www.ahomeoftheirownrescue.org/event/dog-adoption-show-12-26-26/"
    }
   ],
-  "reread": true,
   "state": "MD",
   "city": "Silver Spring",
   "ein": "990979473",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.ahomeoftheirownrescue.org/",
+  "apply_url": "https://www.ahomeoftheirownrescue.org/dog-adoption-resources/",
+  "foster_url": "https://www.ahomeoftheirownrescue.org/foster/",
+  "volunteer_url": "https://www.ahomeoftheirownrescue.org/volunteer/",
+  "donate_url": "https://www.ahomeoftheirownrescue.org/donate/",
+  "nonprofit": "501(c)(3)",
+  "founded": 2024,
+  "serves": "Washington, D.C. metro area, including Maryland and DC",
+  "focus": "dogs and cats placed through a transparent, supportive adoption process with post-adoption help",
+  "hours": "Dog adoption shows run 1:00 to 3:00 PM on the dates listed",
+  "meet": "Meet adoptable dogs at its weekend adoption shows at pet stores in Silver Spring and Olney.",
+  "about": "A Home of Their Own (AHOTO) is a dog and cat rescue in Silver Spring, Maryland, serving the Washington, D.C. area. Founded in 2024 by people with long rescue experience, it aims to make adopting clear and supportive, and works with each applicant to match them with the right dog or cat. Adopters get education, training and outreach help after the adoption contract is signed. Adoptable dogs are shown at regular adoption shows at local pet stores, and the group also recruits fosters and volunteers.",
+  "services": [
+   "post-adoption education and training support",
+   "foster program",
+   "adoption resources for dog and cat adopters"
+  ]
  },
  {
   "org": "Lizzy's Lodge Rescue",
@@ -2843,25 +2866,54 @@
   "org": "Humane Society of Carroll County",
   "url": "https://humanesocietycarrollcounty.org/",
   "adopt_url": "https://humanesocietycarrollcounty.org/adoption/",
-  "foster_url": "https://humanesocietycarrollcounty.org/",
-  "events_url": "https://humanesocietycarrollcounty.org/",
+  "foster_url": "https://humanesocietycarrollcounty.org/foster/",
+  "events_url": "https://humanesocietycarrollcounty.org/event-calendar/",
   "animals": "Dogs, Cats",
   "focus": "Dogs, cats, small and large animals and barn cats; spay/neuter and pet pantry services",
   "about": "The Humane Society of Carroll County, based in Westminster, Maryland, lists dogs, cats, small or large animals and barn cats for adoption through its website. It runs adoption events at PetSmart, a Military Matches program, a foster program, a spay and neuter service, trap-neuter-return resources, a pet pantry and a lost and found page. Volunteers can sign up for general help, Doggy Day Out and PetSmart opportunities.",
   "services": [
    "spay/neuter service",
-   "trap-neuter-return resources",
+   "TNR resources",
    "pet pantry",
-   "microchip",
-   "stray and lost pet help"
+   "PetSmart adoption partner events",
+   "Military Matches adoption program",
+   "foster program"
   ],
-  "reread": true,
   "state": "MD",
   "city": "Westminster",
   "ein": "520689149",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://humanesocietycarrollcounty.org/adoption/",
+  "volunteer_url": "https://humanesocietycarrollcounty.org/volunteer/",
+  "donate_url": "https://humanesocietycarrollcounty.org/donate/",
+  "phone": "410-848-4810",
+  "address": "2517 Littlestown Pike, Westminster, MD 21158",
+  "zip": "21158",
+  "hours": "Walk-in adoption hours: Mon-Wed and Fri 10:00-12:30 and 2:00-4:00; Thu 10:00-12:30 and 2:00-6:30; Sat 9:00-1:00",
+  "serves": "Carroll County, Maryland",
+  "meet": "Visit the shelter during walk-in hours, or meet cats at PetSmart in-store adoption centers in Silver Spring, Westminster and Owings Mills; foster animals are met by contacting the foster.",
+  "process": [
+   "Visit the shelter during adoption hours or check the website for current animals",
+   "Talk with an adoption counselor about the right match",
+   "Meet adoption requirements: age 18+, and pet history verified",
+   "Renters bring landlord permission for pets",
+   "If you have a dog, bring it for a meet-and-greet with a dog you want to adopt",
+   "Sign the paperwork and take your pet home, often the same day"
+  ],
+  "requirements": [
+   "age 18 or older",
+   "landlord permission for renters",
+   "existing dog meets the new dog",
+   "pet history check"
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "vaccinations"
+  ],
+  "special": "barn cat program for poorly socialized or feral cats, adopted at no charge"
  },
  {
   "org": "Maryland Animal Rescue Foundation - The Meeting Place",
@@ -2871,8 +2923,14 @@
   "city": "Westminster",
   "ein": "393060232",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-07",
+  "adopt_url": "https://www.themeetingplacemd.com/adoption-opportunities.html",
+  "apply_url": "https://www.themeetingplacemd.com/applications.html",
+  "foster_url": "https://www.themeetingplacemd.com/fostering-opportunities.html",
+  "events_url": "https://www.themeetingplacemd.com/upcoming-events.html",
+  "donate_url": "https://www.themeetingplacemd.com/general-donation.html",
+  "nonprofit": "501(c)(3)"
  },
  {
   "org": "Kuddles & Kisses K-9 Rescue",
@@ -2902,13 +2960,25 @@
    "support for dog owners to keep their pets"
   ],
   "about": "Uniting 2 Save Animals, known as U2SA, is a nonprofit dog rescue based in the Frederick and Hagerstown, Maryland area. It finds homes for dogs from West Virginia shelters and other dogs in dire circumstances, many of which have only a short window before facing euthanasia. Volunteers place dogs through adopters, foster homes and trusted rescue partners, and the group is working to expand low-cost spay and neuter access. Its site reports 109 lives impacted since May 2026, including 37 direct adoptions.",
-  "reread": true,
   "state": "MD",
   "city": "Frederick",
   "ein": "453320677",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "email_main": "unitingtosaveanimals@gmail.com",
+  "phone": "301-842-4559",
+  "mailing": "PO Box 89, Clear Spring, MD 21722",
+  "zip": "21722",
+  "hours": "Contact by appointment",
+  "events": [
+   {
+    "date": "2026-12-31",
+    "title": "New Year's Eve Gala",
+    "place": "Dutch's Daughter, 581 Himes Ave, Frederick, MD 21703",
+    "url": "https://u2sa.org/events"
+   }
+  ]
  },
  {
   "org": "HoundPilot Inc",
@@ -2924,7 +2994,7 @@
   "city": "North East",
   "url": "https://hohanimalrescue.org/",
   "adopt_url": "https://hohanimalrescue.org/available-dogs/",
-  "apply_url": "https://hohanimalrescue.org/",
+  "apply_url": "https://hohanimalrescue.org/adoption-application/",
   "animals": "Dogs",
   "focus": "Rescue dogs brought in from across the country",
   "serves": "Cecil County, Maryland, near Baltimore and Wilmington/Newark, Delaware",
@@ -2939,8 +3009,17 @@
   "state": "MD",
   "ein": "451676778",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-07",
+  "foster_url": "https://hohanimalrescue.org/foster-application/",
+  "volunteer_url": "https://hohanimalrescue.org/volunteer-application/",
+  "founded": 2010,
+  "volunteer_roles": [
+   "bathing and caring for dogs",
+   "transport",
+   "grant writing"
+  ],
+  "special": "dogs rescued from shelters across the country, including medical cases"
  },
  {
   "org": "Delmarva Cat Connection Inc",
@@ -3023,12 +3102,15 @@
   "city": "Lusby",
   "ein": "141842635",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-08",
   "addr_pass": "2026-12-07",
-  "url": "https://greytexpectationsblog.blogspot.com/",
+  "url": "http://gegr.org/",
   "reread": true,
   "animals": "Dogs",
-  "focus": "Greyhound adoption"
+  "focus": "retired racing Greyhounds",
+  "adopt_url": "http://gegr.org/page.asp?ID=8",
+  "serves": "Maryland, Virginia, Delaware and Washington, D.C.",
+  "foster_based": true
  },
  {
   "org": "Feline Rescue Association Inc",
@@ -3183,16 +3265,6 @@
  },
  {
   "state": "MD",
-  "org": "Juliana's Animal Sanctuary Inc",
-  "city": "Gaithersburg",
-  "ein": "473548963",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "url": "https://julianasanimalsanctuary.org/",
-  "reread": true
- },
- {
-  "state": "MD",
   "org": "Salisbury Maryland Kennel",
   "city": "Salisbury",
   "ein": "272805339",
@@ -3277,9 +3349,36 @@
   "city": "Rockville",
   "ein": "526044968",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-08",
   "url": "https://www.mchumane.org/",
-  "reread": true
+  "reread": true,
+  "adopt_url": "https://www.mchumane.org/adoptable-pets",
+  "donate_url": "https://www.mchumane.org/donate",
+  "events_url": "https://www.mchumane.org/events",
+  "volunteer_url": "https://www.mchumane.org/volunteer",
+  "animals": "Dogs, Cats",
+  "focus": "no-kill rescue of cats, dogs, puppies and kittens",
+  "serves": "Montgomery County, Maryland",
+  "nonprofit": "501(c)(3)",
+  "email_main": "mchs@mchumane.org",
+  "phone": "(240) 252-2555",
+  "address": "601 S Stonestreet Ave, Rockville, MD 20850",
+  "zip": "20850",
+  "about": "The Montgomery County Humane Society in Rockville, Maryland, ran the county's public shelter for more than 50 years and has been an independent, privately funded no-kill rescue since April 2014. It rescues, cares for and adopts out dogs, cats, puppies and kittens, with no time limit on how long an animal stays. It also runs a low-cost spay/neuter clinic opened in 2019, vaccination and microchip services, a pet food pantry and a thrift store, and considers owner surrenders case by case.",
+  "surrender": "accepts pet relinquishments case by case through an online form; space is limited",
+  "services": [
+   "low-cost spay/neuter clinic",
+   "vaccination clinics",
+   "microchipping and registration",
+   "pet food pantry",
+   "thrift store",
+   "community outreach programs"
+  ],
+  "languages": [
+   "Spanish",
+   "French",
+   "Chinese"
+  ]
  },
  {
   "state": "MD",
@@ -3366,14 +3465,6 @@
   "org": "Canine Corps DOG Sanctuary Inc",
   "city": "Brandywine",
   "ein": "270795390",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "MD",
-  "org": "Halos Haven Rescue Inc",
-  "city": "St Michaels",
-  "ein": "272488811",
   "source": "irs",
   "checked_on": "2026-12-07"
  },
@@ -3571,22 +3662,6 @@
  },
  {
   "state": "MD",
-  "org": "Soft Paws Sanctuary",
-  "city": "Lusby",
-  "ein": "394371688",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "MD",
-  "org": "Golden Grazers Sanctuary Inc",
-  "city": "Manchester",
-  "ein": "394150852",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "MD",
   "org": "Tiplings Company",
   "city": "Thurmont",
   "ein": "394464579",
@@ -3606,22 +3681,6 @@
   "org": "Good Shepherd Rescue Llc",
   "city": "Forest Hill",
   "ein": "412757775",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "MD",
-  "org": "Bears Legacy PET Foundation",
-  "city": "Boyds",
-  "ein": "413442352",
-  "source": "irs",
-  "checked_on": "2026-12-07"
- },
- {
-  "state": "MD",
-  "org": "Tiny BUT Mighty Inc",
-  "city": "Dickerson",
-  "ein": "413656173",
   "source": "irs",
   "checked_on": "2026-12-07"
  },
@@ -5353,18 +5412,30 @@
    "Email the group with questions"
   ],
   "services": [
-   "low-cost spay/neuter",
-   "animal hospital",
-   "disaster relief for pets",
-   "foster program"
+   "low-cost spay/neuter (The Spay Spot)",
+   "Paw Prints Animal Hospital",
+   "disaster-relief services for pets"
   ],
   "nonprofit": "501(c)(3)",
   "reread": true,
   "state": "MD",
   "ein": "522328626",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://www.lastchanceanimalrescue.org/adoptus/",
+  "volunteer_url": "https://www.lastchanceanimalrescue.org/volunteer/",
+  "donate_url": "https://www.lastchanceanimalrescue.org/donate/",
+  "events_url": "https://www.lastchanceanimalrescue.org/events-2/",
+  "sources": "cats and dogs taken in from more than 50 high-kill shelters in 12 states",
+  "placed": "about 10,000 pets a year and more than 100,000 since 1999 (as stated on its site)",
+  "partner_locations": [
+   {
+    "name": "PetSmart and Petco in-store cat adoption centers",
+    "city": "across D.C., Maryland and Virginia",
+    "when": "more than 30 stores"
+   }
+  ]
  },
  {
   "ein": "851418383",

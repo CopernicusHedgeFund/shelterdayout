@@ -448,13 +448,8 @@
   "city": "St Michaels",
   "ein": "272488811",
   "status": "not_rescue",
-  "q": 3,
-  "saw": [
-   "adoptapet.com",
-   "petfinder.com",
-   "chewy.com"
-  ],
-  "note": "horse rescue farm"
+  "note": "website read Dec 8: not a dog/cat rescue adopting to the public",
+  "from_guess": true
  },
  {
   "name": "SALISBURY MARYLAND KENNEL",
@@ -948,13 +943,8 @@
   "city": "Manchester",
   "ein": "394150852",
   "status": "not_rescue",
-  "q": 3,
-  "saw": [
-   "marylandsbest.maryland.gov",
-   "veganparadise.org",
-   "farmsanctuary.org (different org)"
-  ],
-  "note": "farm animal sanctuary"
+  "note": "website read Dec 8: not a dog/cat rescue adopting to the public",
+  "from_guess": true
  },
  {
   "name": "RUNWAYS & RESCUES",
@@ -973,13 +963,8 @@
   "city": "Lusby",
   "ein": "394371688",
   "status": "not_rescue",
-  "q": 3,
-  "saw": [
-   "adoptapet.com",
-   "bbb.org",
-   "chewy.com"
-  ],
-  "note": "senior/special needs cat sanctuary with permanent residents; no adoption program on site"
+  "note": "website read Dec 8: not a dog/cat rescue adopting to the public",
+  "from_guess": true
  },
  {
   "name": "TIPLINGS COMPANY",
@@ -1066,13 +1051,8 @@
   "city": "Boyds",
   "ein": "413442352",
   "status": "not_rescue",
-  "q": 3,
-  "saw": [
-   "petsmartcharities.org",
-   "zeffy.com (different org)",
-   "none-own-site"
-  ],
-  "note": "end-of-life pet care financial assistance"
+  "note": "website read Dec 8: not a dog/cat rescue adopting to the public",
+  "from_guess": true
  },
  {
   "name": "KELLYNS WAYWARD WAGGERS",
@@ -1098,13 +1078,8 @@
   "city": "Dickerson",
   "ein": "413656173",
   "status": "not_rescue",
-  "q": 3,
-  "saw": [
-   "intellispect.co",
-   "adoptapet.com",
-   "none-own-site"
-  ],
-  "note": "chicken sanctuary"
+  "note": "website read Dec 8: not a dog/cat rescue adopting to the public",
+  "from_guess": true
  },
  {
   "name": "BALTIMORE CRITTER SOCIETY INC",
@@ -1427,7 +1402,8 @@
   "city": "Frederick",
   "ein": "453320677",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true
  },
  {
   "name": "KEESTONE KATZ INC",
@@ -1837,8 +1813,10 @@
   "name": "JULIANAS ANIMAL SANCTUARY INC",
   "city": "Gaithersburg",
   "ein": "473548963",
-  "status": "done",
-  "q": 1
+  "status": "not_rescue",
+  "q": 1,
+  "note": "farm-animal sanctuary in Colombia, no adoptions (re-read Dec 8)",
+  "reread_done": true
  },
  {
   "name": "SENIOR DOG SANCTUARY OF MARYLAND INC",
@@ -1981,7 +1959,8 @@
   "city": "Westminster",
   "ein": "520689149",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "HUMANE SOCIETY OF KENT COUNTY INCORPORATED",
@@ -2285,7 +2264,8 @@
   "city": "Baltimore",
   "ein": "522089818",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "MARYLAND HORSE RESCUE INC",
@@ -4124,7 +4104,8 @@
   "city": "Silver Spring",
   "ein": "990979473",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "MUDDY BOOTS HORSE FARM AND RESCUE",
