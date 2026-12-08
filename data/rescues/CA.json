@@ -25557,11 +25557,13 @@
   "nonprofit": "501(c)(3)",
   "email_main": "foxyandthehounds@gmail.com",
   "focus": "injured, neglected and overlooked dogs from Los Angeles shelters",
-  "reread": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "about": "Foxy and the Hounds is a Los Angeles dog rescue and 501(c)(3) nonprofit that pulls dogs of all breeds, sizes and ages from local shelters, owner surrenders and hoarding cases. Its main focus is injured, neglected, abandoned and abused dogs and the overlooked ones at risk of euthanasia, which it rehabilitates before placing them. The group describes itself as a matchmaker between each dog and the family that adopts it, and its stated goal is to one day clear an entire shelter.",
+  "sources": "Los Angeles shelters, owner surrenders and hoarding situations",
+  "serves": "Los Angeles"
  },
  {
   "ein": "463259773",
@@ -25726,11 +25728,17 @@
    "dog walking",
    "adoption fairs"
   ],
-  "reread": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "about": "Callie's Canine Rescue is a foster-based dog rescue in Thousand Oaks that takes dogs from high-kill shelters across Southern California and keeps them in foster homes until they are adopted. It reports more than 250 success stories. The rescue supplies all food and supplies to its fosters, and volunteers help with dog walking and adoption fairs. Dogs available to adopt are listed through its Petfinder profile.",
+  "process": [
+   "Look at the adoptable dogs on the rescue's Petfinder listing",
+   "Contact the rescue about the dog",
+   "Complete the adoption process with the rescue"
+  ],
+  "sources": "high-kill shelters in Southern California"
  },
  {
   "ein": "845060707",
@@ -25744,11 +25752,13 @@
    "community cat spay/neuter",
    "foster care program"
   ],
-  "reread": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "about": "Cat Rescue Team is a Pasadena nonprofit that works for cats in Southern California through a Community Care program and a Foster Care program. Community Care pays for spay/neuter of stray, feral and pet cats whose owners cannot afford it, and sometimes gives pet food or vet care. The group says its aid is limited by funding and volunteers, and its site lists resources for vet costs and local rescues. Donations by check or online are tax-deductible as a 501(c)(3).",
+  "nonprofit": "501(c)(3)",
+  "focus": "community cat spay/neuter and foster care"
  },
  {
   "ein": "461958507",
@@ -25882,6 +25892,12 @@
   "serves": "Antelope Valley, CA",
   "events": [
    {
+    "date": "2026-12-12",
+    "title": "PetSmart Adoption Day",
+    "place": "PetSmart, Palmdale",
+    "url": "https://www.jillsacres.org/"
+   },
+   {
     "date": "2026-12-19",
     "title": "PetSmart Adoption Day",
     "place": "PetSmart, Palmdale",
@@ -25901,11 +25917,11 @@
     "when": "adoption days, 10am-4pm"
    }
   ],
-  "reread": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "about": "Jill's Acres is a dog and cat rescue in Palmdale serving the Antelope Valley. It lists its adoptable pets on its website and meets adopters at regular PetSmart adoption days in Palmdale, with several dates in December 2026. Questions go to the rescue by email. It is run by a small team of directors led by its founder and president."
  },
  {
   "ein": "811543009",
@@ -25979,19 +25995,6 @@
    "Submit an application",
    "Meet the pug and adopt"
   ],
-  "state": "CA",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "844050030",
-  "org": "We Care Rescue Ranch",
-  "city": "Newport Beach",
-  "url": "https://wecarerescueranch.org",
-  "animals": "Dogs, Cats",
-  "founded": 2019,
-  "reread": true,
   "state": "CA",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -26081,11 +26084,13 @@
   "nonprofit": "501(c)(3)",
   "email_main": "info@hopeforchinadogsrescue.org",
   "focus": "dogs rescued from China",
-  "reread": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "mailing": "PO Box 69126, West Hollywood, CA 90048",
+  "zip": "90048",
+  "about": "Hope For China Dogs Rescue is a Los Angeles-area 501(c)(3) that rescues dogs from China, including starving and chained dogs that volunteers there nurse back to health before they travel to the United States. Its founder has been rescuing dogs from China for more than five years. The group asks for donations through its website and can be reached by email or the contact form for adoption questions."
  },
  {
   "ein": "953953965",
@@ -26204,11 +26209,16 @@
   "nonprofit": "501(c)(3)",
   "phone": "714-249-3818",
   "focus": "rescue and sanctuary run alongside a Menifee dog boarding business",
-  "reread": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "about": "Venturing Pack Rescue is a 501(c)(3) animal rescue and sanctuary in Menifee, Riverside County, that pulls animals from overcrowded local shelters. It runs alongside a separate dog boarding, daycare and training business on a seven-acre ranch home. Its site has a rescue adoption form, an adoption contract, a foster application and a donate page, and its dogs are listed on Petfinder.",
+  "process": [
+   "Choose a dog listed on Petfinder",
+   "Submit the rescue adoption form",
+   "Sign the adoption contract"
+  ]
  },
  {
   "ein": "333608943",
@@ -26220,11 +26230,26 @@
   "phone": "707-738-8068",
   "email_main": "hearts4paws26@gmail.com",
   "focus": "dogs rescued from a shelter south of Belgrade, Serbia",
-  "reread": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "serves": "Adopters placed from the US and UK/EU volunteers; dogs travel from Serbia",
+  "about": "Hearts for Paws of Serbia is a Napa-based 501(c)(3) run by volunteers in the US, EU and UK that rescues and rehomes dogs from Serbia. Its main shelter south of Belgrade cares for around 225 dogs and puppies, many saved from abuse or neglect. Dogs listed for adoption are vaccinated, microchipped and neutered or spayed, and travel with a pet passport. The group began from a small street-dog shelter in Bor and built its own shelter in 2020.",
+  "process": [
+   "Find a dog on the available dogs page",
+   "Submit the adoption request form",
+   "Arrange travel for the dog once approved"
+  ],
+  "included": [
+   "neuter/spay",
+   "vaccinations",
+   "microchip",
+   "pet passport"
+  ],
+  "transport": "dogs are flown or driven from Serbia once vaccinated and passported",
+  "zip": "94558",
+  "nonprofit": "501(c)(3)"
  },
  {
   "ein": "422882579",
@@ -26260,11 +26285,18 @@
   "foster_based": true,
   "email_main": "WTFNapa@gmail.com",
   "serves": "Napa, CA",
-  "reread": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "about": "Whiskers, Tails and Ferals is a volunteer-run, foster-based rescue in Napa that places cats, kittens, dogs and puppies. It relies on foster families, typically asking them to take in and raise litters of three kittens or puppies aged six to eight weeks, and says foster homes are its most urgent need. Its site covers how to adopt, special-needs animals needing medical care, and helpful articles for new cat owners. Contact is by email.",
+  "process": [
+   "Read the How to Adopt page",
+   "Contact the group about an animal",
+   "Complete the adoption with the rescue"
+  ],
+  "special": "cats and dogs needing special medical attention or surgery",
+  "foster_terms": "Foster families usually take litters of three 6 to 8 week old kittens or puppies"
  },
  {
   "ein": "421875990",
@@ -26274,14 +26306,24 @@
   "adopt_url": "https://www.harveysrescuehouse.org/get-involved/adopt/meet-the-animals",
   "foster_url": "https://www.harveysrescuehouse.org/get-involved/foster",
   "volunteer_url": "https://www.harveysrescuehouse.org/get-involved/volunteer",
-  "animals": "Dogs, Cats",
+  "animals": "Dogs",
   "email_main": "admin@harveysrescuehouse.org",
   "focus": "animal welfare in the Kotayk region of Armenia",
-  "reread": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "serves": "Armenia-based rescue with a US (Glendale) nonprofit; adopters apply online",
+  "about": "Harvey's Rescue House is a nonprofit based in Glendale that works for vulnerable street animals in the Kotayk region of Armenia, started after the founders met a stray dog named Harvey in Sharjah. It covers feeding, vaccination, spay/neuter, community education and welfare advocacy, and is working toward land for a permanent shelter. Dogs in foster care are listed on its Meet the Animals page, and adopters complete an application so the rescue can match personality to home.",
+  "process": [
+   "Meet the animals on the site",
+   "Start the adoption application",
+   "The rescue asks questions and offers guidance to find the right match"
+  ],
+  "foster_based": true,
+  "included": [
+   "medical care before adoption"
+  ]
  },
  {
   "ein": "932762855",
@@ -26778,11 +26820,22 @@
   "volunteer_url": "https://www.ambassadorsoflovefromabove.org/volunteer",
   "animals": "Dogs, Cats",
   "nonprofit": "501(c)(3)",
-  "reread": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "about": "Ambassadors of Love From Above is an all-volunteer animal rescue and sanctuary based in Southern California and a 501(c)(3). It places dogs and cats it calls Ambassadors through foster homes: fosters give daily care and training while the nonprofit keeps legal ownership and financial responsibility until adoption. Adopters fill in an application that asks about housing, yard and experience so the group can match each animal to the right home.",
+  "foster_terms": "Fosters provide feeding, vet visits and care; the rescue keeps legal ownership and responsibility until adoption",
+  "foster_based": true,
+  "process": [
+   "Complete the online adoption application",
+   "The rescue reviews your home and experience to match you with an animal",
+   "Finalize the adoption"
+  ],
+  "requirements": [
+   "rent or own and pet restrictions disclosed",
+   "home environment and exercise space described"
+  ]
  },
  {
   "org": "Forgotten Paws Animal Rescue",
@@ -27730,9 +27783,8 @@
   "facebook_url": "https://www.facebook.com/JindoLoveRescue",
   "instagram_url": "https://www.instagram.com/jindoloverescue/",
   "youtube_url": "https://www.youtube.com/@jindoloverescue5764",
-  "reread": true,
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "CA",

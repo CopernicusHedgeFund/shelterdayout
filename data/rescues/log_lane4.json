@@ -1398,5 +1398,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 4 done: no groups left (CA registry has no todo; no guessed or reread parts pending)"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "CA",
+  "step": "3a-0 backlog (lane 4, 10 min cap)",
+  "groups_checked": 31,
+  "records_saved": 13,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": "11 guessed pages cleared via guess_rejected, 1 set not_rescue",
+  "todo_left": 0,
+  "note": "3 rereads left: Atlas, Westside (reader returned no text), AnimalSave (nav text only)"
  }
 ]
