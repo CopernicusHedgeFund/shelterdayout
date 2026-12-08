@@ -500,5 +500,19 @@
   "searches_run": 0,
   "todo_left": 14,
   "note": "WA (only state marked 15) has no todo left. TX has 14 todo, none with a pre-read part or guessed address. WebSearch returned HTTP 429 on every call (10:50-10:55 UTC, waited ~60s and ~2min between tries); stopped with no groups searched, all 14 left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "TX (also_lanes; WA has no todo)",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "searches_run": 3,
+  "todo_left": 1,
+  "note": "Only 1 TX todo left (Dragonfly Animal Rescue, Temple). 3 searches found a Google Sites page (dragonfly-fostering-rescue) but it could not be verified; page reader returned ok:false twice. Left todo. WA has no todo."
  }
 ]
