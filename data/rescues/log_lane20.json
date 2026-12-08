@@ -175,5 +175,23 @@
    "OK": 22,
    "MN": 170
   }
+ },
+ {
+  "date": "2026-12-08",
+  "run": "lane20 run 5",
+  "state": "OK",
+  "step": "3b",
+  "groups_checked": 22,
+  "searches_run": 64,
+  "records_saved": 21,
+  "with_page": 0,
+  "name_only": 21,
+  "existing": 0,
+  "skipped": 1,
+  "note": "OK finished. 3 searches per group (Hogz-N-Dogz Hunting marked not_rescue after 1). All directory-only results; no own sites found. Page reader not needed.",
+  "todo_left": {
+   "OK": 0,
+   "MN": 170
+  }
  }
 ]
