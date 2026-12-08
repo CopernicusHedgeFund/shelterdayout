@@ -3000,12 +3000,12 @@
   "serves": "Cecil County, Maryland, near Baltimore and Wilmington/Newark, Delaware",
   "about": "House of Hope Animal Rescue is a nonprofit dog rescue serving Cecil County, Maryland, with adopters coming from the Baltimore and Wilmington and Newark, Delaware areas. It rescues dogs from across the country and places them in homes after giving them medical attention and care. People can browse the dogs available for adoption on its website, submit an adoption application, apply to foster or volunteer, and support the group through its annual Paws in the Park fundraiser.",
   "process": [
-   "Browse the rescue dogs on the Available Dogs page",
-   "Submit the adoption application",
-   "Foster and volunteer applications are available on the website"
+   "Browse the dogs on the Available Dogs page",
+   "Submit the adoption application and tell your vet's office to expect a reference call (allow up to 3 weeks for a reply)",
+   "After references check out and the application is approved, an adoption coordinator emails you",
+   "Meet the dog at its foster home, then complete the adoption and pay the fee"
   ],
   "foster_based": true,
-  "reread": true,
   "state": "MD",
   "ein": "451676778",
   "source": "irs",
@@ -3019,7 +3019,42 @@
    "transport",
    "grant writing"
   ],
-  "special": "dogs rescued from shelters across the country, including medical cases"
+  "special": "dogs rescued from shelters across the country, including medical cases",
+  "fees": "Dogs under 4 years and puppies $400; ages 4-6 $350; ages 7-9 $300; over 9 decided case by case. Fees are nonrefundable; puppies 2-6 months need a $100 nonrefundable deposit at application approval.",
+  "fee_table": [
+   {
+    "who": "Puppies and dogs under 4 years",
+    "fee": "$400"
+   },
+   {
+    "who": "Dogs 4-6 years",
+    "fee": "$350"
+   },
+   {
+    "who": "Dogs 7-9 years",
+    "fee": "$300"
+   },
+   {
+    "who": "Dogs over 9 years",
+    "fee": "case by case"
+   }
+  ],
+  "hold_deposit": "$100 nonrefundable, non-transferable deposit for puppies 2-6 months, due at final application approval",
+  "included": [
+   "microchip",
+   "deworming",
+   "core vaccines",
+   "heartworm and flea/tick preventatives",
+   "spay/neuter for dogs over 6 months"
+  ],
+  "meet": "After an application is approved an adoption coordinator schedules a meet and greet; adopters travel to the foster home to meet the dog.",
+  "requirements": [
+   "veterinarian reference",
+   "willing to travel to the foster home to meet the dog",
+   "puppies under 6 months must be spayed or neutered by the adopter"
+  ],
+  "foster_terms": "Provides food, medical care, crates and supplies; fosters give a home and time.",
+  "sources": "dogs pulled from high-kill shelters across the country"
  },
  {
   "org": "Delmarva Cat Connection Inc",
@@ -3105,12 +3140,12 @@
   "checked_on": "2026-12-08",
   "addr_pass": "2026-12-07",
   "url": "http://gegr.org/",
-  "reread": true,
   "animals": "Dogs",
   "focus": "retired racing Greyhounds",
   "adopt_url": "http://gegr.org/page.asp?ID=8",
   "serves": "Maryland, Virginia, Delaware and Washington, D.C.",
-  "foster_based": true
+  "foster_based": true,
+  "about": "Greyt Expectations Greyhound Rescue is a greyhound rescue in Lusby, in Southern Maryland, that helps retired racing greyhounds move into pet homes across Maryland, Virginia, Delaware and the Washington, D.C. area. Dogs live with foster families while they wait, and the group's blog introduces its current foster greyhounds and posts rescue events. Anyone looking to adopt a retired racer, foster or volunteer can start from the adoption information page on the group's website."
  },
  {
   "org": "Feline Rescue Association Inc",
@@ -3351,7 +3386,6 @@
   "source": "irs",
   "checked_on": "2026-12-08",
   "url": "https://www.mchumane.org/",
-  "reread": true,
   "adopt_url": "https://www.mchumane.org/adoptable-pets",
   "donate_url": "https://www.mchumane.org/donate",
   "events_url": "https://www.mchumane.org/events",
@@ -3378,6 +3412,25 @@
    "Spanish",
    "French",
    "Chinese"
+  ],
+  "hours": "Rescue building open to visitors daily 11 a.m. to 4:30 p.m.",
+  "meet": "Visit the rescue building at 601 S. Stonestreet Ave, Rockville, any day 11 a.m. to 4:30 p.m.; applications are made in person after meeting the animals.",
+  "process": [
+   "Visit the rescue between 11 a.m. and 4:30 p.m. and meet the animals",
+   "Complete an application on site; applications are first-come, first-served",
+   "All family members must visit the animal before the application is complete",
+   "Application is reviewed for fit with that animal and then approved"
+  ],
+  "requirements": [
+   "all family members must visit the animal",
+   "applications in person only; online applications no longer accepted"
+  ],
+  "included": [
+   "heartworm test (dogs) or FeLV/FIV test (cats)",
+   "basic vaccines",
+   "flea preventive",
+   "spay/neuter",
+   "microchip"
   ]
  },
  {
@@ -5407,9 +5460,9 @@
   "meet": "Dogs appear at Saturday adoption events (11 a.m. to 3 p.m.); cats are in PetSmart and Petco in-store adoption centers.",
   "about": "Last Chance Animal Rescue is a 501(c)(3) nonprofit that works to minimize the euthanasia of homeless pets through adoption and low-cost, high-quality spay/neuter for dogs and cats. It takes in cats and dogs from dozens of high-kill shelters in several states and provides disaster-relief services for pets. Cats are adopted through in-store centers at more than 20 PetSmart and Petco locations in the region, and dogs are shown at weekend adoption events. Its Waldorf site includes an animal hospital and a spay/neuter clinic.",
   "process": [
-   "Submit the online dog adoption application, or bring the completed cat adoption form to an in-store adoption center",
-   "Meet the pet at a Saturday event or in-store location",
-   "Email the group with questions"
+   "Dogs: submit the online application for the dog you like, or email the dog team with questions",
+   "Cats: download the cat adoption request form and bring it completed to an in-store adoption center",
+   "Meet the animal at a Saturday adoption event (dogs) or in-store center (cats)"
   ],
   "services": [
    "low-cost spay/neuter (The Spay Spot)",
@@ -5417,7 +5470,6 @@
    "disaster-relief services for pets"
   ],
   "nonprofit": "501(c)(3)",
-  "reread": true,
   "state": "MD",
   "ein": "522328626",
   "source": "irs",
@@ -5435,7 +5487,9 @@
     "city": "across D.C., Maryland and Virginia",
     "when": "more than 30 stores"
    }
-  ]
+  ],
+  "email_main": "dogs@lastchanceanimalrescue.org",
+  "hours": "Dog adoption events every Saturday 11 a.m. to 3 p.m.; locations posted Friday and Saturday mornings on its Facebook page"
  },
  {
   "ein": "851418383",
