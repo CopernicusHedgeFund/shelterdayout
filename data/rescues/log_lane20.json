@@ -465,5 +465,22 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "lane 20 done: no groups left. No todo rows in CO, FL, OK, MN, HI; all guessed groups already decided (record, from_guess, or not_rescue/gone); 3 reread records (OK, MN, HI) still have no readable page text, left as is."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 20,
+  "states": [
+   "CO",
+   "FL",
+   "OK",
+   "MN",
+   "HI"
+  ],
+  "step": "3a-0 guessed/reread cleanup",
+  "groups_checked": 9,
+  "searches": 0,
+  "records_saved": 2,
+  "todo_left": 0,
+  "note": "No todo rows in CO, FL, OK, MN, HI. Finished 6 guessed-site groups and 1 reread from their pre-read parts: full records for ZoomRescue (FL) and Shannon Farmz (OK); not_rescue for Pams Place (farm sanctuary), Centaur Rising (horses), Purrzilla (TNR only), Houndhaven (no longer takes dogs), Abaykitties (TNR colony care), with name-only records removed. Reread records with unreadable pages (Big Dogs Huge Paws, My Fairy Dawg Mother, Sophies Circle, Ladyhawk, Tiny Paws, Charlies Rescue, Surf Cat Ranch) left as is."
  }
 ]

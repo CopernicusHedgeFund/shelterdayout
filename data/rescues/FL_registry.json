@@ -2211,13 +2211,14 @@
   "name": "PURRZILLA CAT RESCUE INC",
   "city": "Greenacres",
   "ein": "275500244",
-  "status": "done",
-  "q": 3,
+  "status": "not_rescue",
   "saw": [
    "adoptapet.com",
    "give-freely.netlify.app",
    "petfinder.com"
-  ]
+  ],
+  "note": "trap-neuter-return only",
+  "from_guess": true
  },
  {
   "name": "LONGBOAT KEY TURTLE WATCH INC",
@@ -3469,7 +3470,8 @@
   "saw": [
    "adoptapet.com",
    "zoominfo.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SIS FOUNDATION INC",
@@ -9476,13 +9478,14 @@
   "name": "HOUNDHAVEN INC",
   "city": "Minneola",
   "ein": "593655448",
-  "status": "done",
-  "q": 3,
+  "status": "not_rescue",
   "saw": [
    "adoptapet.com",
    "guidestar.org",
    "bestfriends.org"
-  ]
+  ],
+  "note": "no longer takes in dogs; funds vet care only",
+  "from_guess": true
  },
  {
   "name": "RETURN TO EDEN INC",

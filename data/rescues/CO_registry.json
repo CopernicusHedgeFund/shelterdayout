@@ -138,14 +138,15 @@
   "name": "CENTAUR RISING",
   "city": "Pine",
   "ein": "202390637",
-  "status": "done",
+  "status": "not_rescue",
   "recheck": "2026-12-07",
-  "q": 2,
   "saw": [
    "guidestar.org",
    "gofundme.com",
    "own-site-mentioned: centaurrising.org"
-  ]
+  ],
+  "note": "horse program, not dog/cat rescue",
+  "reread_done": true
  },
  {
   "name": "BEST PETS INC",
@@ -4869,12 +4870,13 @@
   "name": "PAMS PLACE - ANIMAL RESCUE AND SANCTUARY",
   "city": "Parker",
   "ein": "932975601",
-  "status": "done",
-  "q": 2,
+  "status": "not_rescue",
   "saw": [
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "note": "farm animal sanctuary, no dog/cat adoption",
+  "from_guess": true
  },
  {
   "name": "COLLINSKEEP",

@@ -2798,15 +2798,6 @@
  },
  {
   "state": "OK",
-  "org": "Shannon Farmz Animal Rescue Foundation",
-  "city": "Harrah",
-  "ein": "851580992",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "OK",
   "org": "BT Rescue of Oklahoma Foundation",
   "city": "Muskogee",
   "ein": "475007391",
@@ -3805,5 +3796,47 @@
   "ein": "994168714",
   "source": "irs",
   "checked_on": "2026-12-08"
+ },
+ {
+  "ein": "851580992",
+  "org": "Shannon Farmz Animal Rescue Foundation",
+  "city": "Harrah",
+  "state": "OK",
+  "source": "irs",
+  "url": "https://shannonfarmz.org",
+  "adopt_url": "https://www.adoptapet.com/shelter/228267/available-pets",
+  "apply_url": "https://shannonfarmz.org/adoption-application/",
+  "donate_url": "https://shannonfarmz.org/donate/",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "serves": "Harrah, Oklahoma area; home drop-off by the rescue",
+  "about": "Shannon Farmz Animal Rescue Foundation is a small Oklahoma-licensed rescue in Harrah that helps neglected and abandoned animals and works with other rescues locally and nationwide. Its facility was donated by a partner rescue in 2020 and renovated over time. Adopters apply online, are approved or declined by email, meet the animal at the facility with their current pets, and then receive a home drop-off with a home visit. The group says it will always take an adopted animal back.",
+  "process": [
+   "Fill out the online adoption application",
+   "Wait for the approval or decline email, which the group promises within 72 hours",
+   "Meet the animal at the rescue facility, with your current pets, on neutral ground",
+   "Home drop-off with a home visit, adoption contract signing and payment",
+   "10-day trial period, with a full refund of the fee if the animal is returned"
+  ],
+  "meet": "Meet and greet at the rescue facility in Harrah before a home drop-off and home visit.",
+  "home_visit": true,
+  "trial_adoption": "10-day trial period after the final home visit; full refund of the adoption fee if returned",
+  "return_policy": "Adopters must return the animal to the rescue if they can no longer keep it; the rescue says it will always take animals back",
+  "included": [
+   "rabies, Bordetella and DAPP/DHPP vaccines",
+   "spay/neuter (large breed dogs at 12-18 months)",
+   "microchip registered to the adopter after the trial period"
+  ],
+  "requirements": [
+   "Approved adoption application",
+   "Home visit at drop-off",
+   "Current pets meet the new animal first"
+  ],
+  "email_main": "info@shannonfarmz.com",
+  "address": "2169 Copperridge Lane, Harrah, OK 73045",
+  "zip": "73045",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true
  }
 ]
