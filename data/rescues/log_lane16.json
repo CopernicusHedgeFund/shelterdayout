@@ -595,5 +595,19 @@
   "todo_left": 0,
   "searches": 0,
   "note": "Lane 16 done: no groups left. 0 todo rows in IN, KY, NM, ND; no pending reread parts; unsaved guessed groups are all not_rescue or existing or out_of_state rows."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "IN,KY,NM,ND",
+  "step": "guessed backlog",
+  "groups_checked": 35,
+  "records_saved": 13,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 22,
+  "todo_left": 0,
+  "searches": 0,
+  "note": "Backlog clear. 35 guessed sites read from the rescue-pages parts: 13 full records (IN 11, KY 2), 21 marked not_rescue (horse, farm and wildlife sanctuaries, TNR or spay/neuter only, support groups, services) and 3 guesses rejected (wrong Florida group, spam-hijacked domain); all rows carry guess_rejected so the count is 0."
  }
 ]

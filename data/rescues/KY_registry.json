@@ -771,7 +771,9 @@
   "city": "Midway",
   "ein": "331532100",
   "status": "not_rescue",
-  "note": "Horse rescue (Racing to Rescue, Resolute Racing, thoroughbreds)"
+  "note": "equine aftercare, horses only",
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "KENTUCKY ANIMAL TALES INC",
@@ -1054,8 +1056,10 @@
    "adoptapet.com",
    "sos.ky.gov"
   ],
-  "note": "software platform for rescue coordination, no animals adopted out",
-  "from_guess": true
+  "note": "volunteer coordination platform, no adoptions",
+  "from_guess": true,
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "TURTLE UTOPIA INC",
@@ -2150,8 +2154,10 @@
    "charitynavigator.org",
    "idealist.org"
   ],
-  "note": "trap-neuter-return for community cats, does not adopt out",
-  "from_guess": true
+  "note": "trap-neuter-return and spay/neuter for community cats only",
+  "from_guess": true,
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "PETS IN NEED SOCIETY",
@@ -2299,7 +2305,9 @@
   "city": "Greensburg",
   "ein": "611524626",
   "status": "not_rescue",
-  "note": "Spay/neuter voucher and TNR charity; no adoptions"
+  "note": "low-cost spay/neuter vouchers and TNR only",
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "HORSE LICK CREEK ANIMAL RESCUE INC",
@@ -2319,8 +2327,9 @@
   "name": "HOPKINS COUNTY HUMANE SOCIETY INC",
   "city": "Madisonville",
   "ein": "616038980",
-  "status": "existing",
-  "note": "Hopkins County Humane Society"
+  "status": "done",
+  "note": "Hopkins County Humane Society",
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF HENDERSON COUNTY",
@@ -2796,7 +2805,9 @@
   "city": "Nicholasville",
   "ein": "823739863",
   "status": "not_rescue",
-  "note": "Horse and burro literacy program (For Hank's Sake)"
+  "note": "horse rescue / equine-assisted learning, no dog or cat adoptions",
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "MISPITS AND FRIENDS RESCUE INC",
@@ -3026,7 +3037,9 @@
   "city": "Hopkinsville",
   "ein": "843315149",
   "status": "not_rescue",
-  "note": "Farm animal sanctuary; only virtual adoptions offered"
+  "note": "farm animal and horse sanctuary, virtual adoptions only",
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "HENRY AND CLARK FOUNDATION INC",
@@ -3390,7 +3403,9 @@
   "city": "Cynthiana",
   "ein": "882298797",
   "status": "not_rescue",
-  "note": "Connemara pony retirement by name"
+  "note": "Connemara pony rescue, horses only",
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "FEARLESS FRIENDS ANIMAL RESCUE",
@@ -3790,7 +3805,7 @@
   "name": "CAT PATCH INC",
   "city": "Monticello",
   "ein": "993136409",
-  "status": "not_rescue",
+  "status": "done",
   "q": 3,
   "saw": [
    "adoptapet.com",

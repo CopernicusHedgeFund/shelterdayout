@@ -910,8 +910,10 @@
    "business.clovisnm.org",
    "easternnewmexiconews.com"
   ],
-  "note": "Site: advocacy, spay/neuter and vaccine clinics; keeps no animals and has none for adoption",
-  "from_guess": true
+  "note": "no animals for adoption at its facility; spay/neuter and advocacy group",
+  "from_guess": true,
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "K&D 4 PUPPIES",
@@ -1132,8 +1134,10 @@
    "ktaos.com",
    "bestfriends.org"
   ],
-  "note": "Site: prevention-focused pet-and-people services; not an adoption rescue",
-  "from_guess": true
+  "note": "prevention and pet-owner support services for Taos County; no adoption program",
+  "from_guess": true,
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "ESPANOLA VALLEY HUMANE SOCIETY",
@@ -1155,7 +1159,10 @@
   "q": 3,
   "saw": [
    "givebutter.com"
-  ]
+  ],
+  "note": "donkey and mule rescue, equines only",
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "4 CORNERS WOLF DOG RESCUE SANCTUARY INC",
@@ -1270,8 +1277,10 @@
    "sharenm.org",
    "petfinder.com"
   ],
-  "note": "Site: supports city shelters in Hobbs and Lovington; no animals of its own",
-  "from_guess": true
+  "note": "supports city shelters in Hobbs and Lovington; no animals of its own",
+  "from_guess": true,
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "PAWS FOR LIFE ANIMAL RESCUE INC",
@@ -1460,8 +1469,10 @@
    "sharenm.org",
    "petfinder.com"
   ],
-  "note": "Site: funds spay/neuter and care for Sierra County animals; does not adopt out",
-  "from_guess": true
+  "note": "sponsors spay/neuter and vet aid; no adoption program of its own",
+  "from_guess": true,
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "SPAY & NEUTER ACTION PROGRAM SNAP",
@@ -2184,7 +2195,9 @@
   "city": "Tijeras",
   "ein": "473456501",
   "status": "not_rescue",
-  "note": "farmed-animal sanctuary, not adopting"
+  "note": "farmed-animal sanctuary",
+  "guess_rejected": true,
+  "guess_checked": "2026-12-08"
  },
  {
   "name": "SUNFLOWER SANCTUARY ANIMAL RESCUE",
