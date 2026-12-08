@@ -587,5 +587,16 @@
   "todo_left": 0,
   "note": "lane 12 done: no groups left. Re-read search_lanes (12 = OH, IL, MS, UT, WY); no todo rows. Checked guessed parts: every guessed group already has a full record. 9 reread records (4 OH, 5 IL) still wait on pre-read pages that were empty. No searches run.",
   "_run": "lane12-s40"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "OH, IL, MS, UT, WY",
+  "step": "pre-read backlog (guessed and reread parts)",
+  "groups_checked": 47,
+  "searches_run": 0,
+  "records_saved": 2,
+  "todo_left": 0,
+  "note": "No todo rows. 45 guessed/reread parts read: 43 guess pages were not-rescue sites (clinics, sanctuaries, food banks, friends-of groups, horse/farm/wildlife, rabbit), marked guess_rejected with notes (rows already not_rescue or existing); 2 OH reread records completed (NE Ohio Greyhound Rescue, SheppHaven). 2 OH rereads (Animal Adoption Foundation, BARK) left: their pre-read pages are empty or a wrong shop page.",
+  "_run": "lane12-s41"
  }
 ]

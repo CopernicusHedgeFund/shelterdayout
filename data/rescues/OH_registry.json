@@ -104,7 +104,10 @@
   "name": "MOLLYS WHEELS OF HOPE",
   "city": "Akron",
   "ein": "823511311",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "assists sick and injured animals through fundraising; site shows no adoptions (checked own site 2026-12-08)"
  },
  {
   "name": "ONE OF A KIND PET RESCUE INC",
@@ -123,7 +126,10 @@
   "name": "PAY IT FORWARD FOR PETS INC",
   "city": "Akron",
   "ein": "463222930",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "funds shelter-pet programs and lists county animal control dogs; adoptions are through Summit County Animal Control, not its own (checked own site 2026-12-08)"
  },
  {
   "name": "RUNNINGDOG",
@@ -323,7 +329,10 @@
   "name": "FRIENDS OF ASHLAND COUNTY DOGS",
   "city": "Ashland",
   "ein": "412293206",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "says it is not a rescue and houses no dogs; supports shelters and rescues (checked own site 2026-12-08)"
  },
  {
   "name": "HOMEWARD BOUND DOG SHELTER OF ASHLAND COUNTY",
@@ -2756,7 +2765,10 @@
    "chewy.com",
    "adoptapet.com",
    "vindy.com"
-  ]
+  ],
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "volunteer group supporting the Trumbull County dog pound; adoptions go through the county pound (checked own site 2026-12-08)"
  },
  {
   "name": "COSHOCTON COUNTY HUMANE SOCIETY",
@@ -2842,7 +2854,10 @@
    "adoptapet.com",
    "petfinder.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "low-cost spay/neuter and vaccine clinic, no adoptions (checked own site 2026-12-08)"
  },
  {
   "name": "SHELTER PET STUDIO",
@@ -3173,7 +3188,10 @@
    "dublinchamber.org",
    "idealist.org",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "fundraising charity that sponsors events for rescues; no adoptions of its own (checked own site 2026-12-08)"
  },
  {
   "name": "RASCAL CHARITIES INC",
@@ -3190,7 +3208,10 @@
   "saw": [
    "chewy.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "supplies pet food to food pantries, no adoptions (checked own site 2026-12-08)"
  },
  {
   "name": "A PAWSITIVE IMPACT",
@@ -3713,7 +3734,8 @@
   "q": 2,
   "saw": [
    "own site: sanctuaryanimals.org (sanctuary, adoption pages unread)"
-  ]
+  ],
+  "reread_done": true
  },
  {
   "name": "NEW HOPE RANCH",
@@ -3875,7 +3897,10 @@
    "guidestar.org",
    "zoominfo.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "feline health industry council, not a rescue (checked own site 2026-12-08)"
  },
  {
   "name": "PROJECT CECIL SAVE 1 FOR ME INC",
@@ -4373,7 +4398,8 @@
   "q": 1,
   "saw": [
    "own site found"
-  ]
+  ],
+  "reread_done": true
  },
  {
   "name": "SECOND CHANCE HUMANE SOCIETY",
@@ -5073,7 +5099,10 @@
   "name": "GUARDIANS ARK INC",
   "city": "Maineville",
   "ein": "394885708",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "planned pet sanctuary and estate-planning trust, no adoptions (checked own site 2026-12-08)"
  },
  {
   "name": "OHIO AMERICAN ESKIMO RESCUE",
@@ -5705,7 +5734,10 @@
   "name": "THE HEALING BARN",
   "city": "Millbury",
   "ein": "300456096",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "horse and dog wellness products shop, not a rescue (checked own site 2026-12-08)"
  },
  {
   "name": "HOLMES COUNTY HUMANE SOCIETY INC",
@@ -6005,7 +6037,10 @@
   "saw": [
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "home-based wildlife rehabilitation, not a dog or cat rescue (checked own site 2026-12-08)"
  },
  {
   "name": "HENRY COUNTY HUMANE SOCIETY",
@@ -6096,7 +6131,10 @@
   "name": "SAVE OHIO PETS",
   "city": "New Albany",
   "ein": "465170599",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "free monthly vet-care and spay/neuter clinics, no adoptions of its own (checked own site 2026-12-08)"
  },
  {
   "name": "RESCUE ME INC",
@@ -6356,7 +6394,10 @@
   "name": "RESCUE ANIMAL MP3 PROJECT INC",
   "city": "North Canton",
   "ein": "300699068",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "donates calming music players to shelters, no adoptions (guess page checked 2026-12-08)"
  },
  {
   "name": "SNAP NEUTER ASSISTANCE PROGRAM-SNAP OF NE OHIO",
@@ -6962,7 +7003,10 @@
   "name": "ADVENTURE UNLEASHED",
   "city": "Reynoldsburg",
   "ein": "471372127",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "dog training school, not a rescue (guess page checked 2026-12-08)"
  },
  {
   "name": "OHIO SHORTHAIR RESCUE INC",
@@ -7015,7 +7059,10 @@
   "name": "BE LIKE CHERYL",
   "city": "Rome",
   "ein": "332733535",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "therapy-dog and donation charity, no adoptions (guess page checked 2026-12-08)"
  },
  {
   "name": "CIRCLE OF LIFE ANIMAL RESCUE INC",
@@ -7440,7 +7487,9 @@
   "city": "St Clairsvle",
   "ein": "813012656",
   "status": "not_rescue",
-  "note": "Supports the county dog pound (friends-of group); site checked 2026-12-08"
+  "note": "Supports the county dog pound (friends-of group); site checked 2026-12-08; friends-of group for the county pound; the pound itself adopts (guess page checked 2026-12-08)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "REDEMPTION TAILS RESCUE",
@@ -7537,7 +7586,9 @@
   "city": "Sugarcreek",
   "ein": "334181332",
   "status": "not_rescue",
-  "note": "site sells breeder puppies through a shopping cart, not a rescue adopting to the public"
+  "note": "site sells breeder puppies through a shopping cart, not a rescue adopting to the public; sells puppies through a shopping cart (guess page checked 2026-12-08)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "FERAL FELINE REFUGE",
@@ -8431,7 +8482,9 @@
   "city": "Whitehouse",
   "ein": "854364249",
   "status": "not_rescue",
-  "note": "farm animal sanctuary and therapy programs, not a dog or cat rescue"
+  "note": "farm animal sanctuary and therapy programs, not a dog or cat rescue; farm animal sanctuary (guess page checked 2026-12-08)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "NORTH COAST GREYHOUND CONNECTION INC",
@@ -8525,7 +8578,9 @@
   "city": "Woodmere",
   "ein": "300516947",
   "status": "not_rescue",
-  "note": "veterinary care voucher charity, not an adoption rescue"
+  "note": "veterinary care voucher charity, not an adoption rescue; vet-care voucher charity (guess page checked 2026-12-08)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "CROSSED PAWS ANIMAL SHELTER",
@@ -8761,7 +8816,9 @@
   "city": "Youngstown",
   "ein": "843672481",
   "status": "not_rescue",
-  "note": "wholistic pet care products and articles, no adoptions"
+  "note": "wholistic pet care products and articles, no adoptions; pet care products and articles (guess page checked 2026-12-08)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "PAINTED ACRES ANIMAL RESCUE",
@@ -8780,7 +8837,9 @@
   "city": "Zanesville",
   "ein": "316040909",
   "status": "existing",
-  "note": "already a shelter listing: The Animal Shelter Society, Inc., Zanesville"
+  "note": "already a shelter listing: The Animal Shelter Society, Inc., Zanesville; already our shelter listing, no rescue record needed (guess page checked 2026-12-08)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "HOWL AT THE MOON SIBERIAN HUSKY RESCUE INC",
