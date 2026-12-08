@@ -1850,13 +1850,15 @@
   "name": "ALL FRIENDS ANIMAL SANCTUARY",
   "city": "Las Vegas",
   "ein": "843019641",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
    "plantspack.com",
    "grantedai.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "farmed animal sanctuary, no dog/cat adoption"
  },
  {
   "name": "CRAZY4PAWZ ANIMAL RESCUE",
@@ -1911,7 +1913,8 @@
    "chewy.com",
    "gofundme.com",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SAMPSON AND BUTTERS RESCUE AND REHAB INC",
@@ -2322,7 +2325,13 @@
   "name": "DRAGN ASS RESCUE & SANCTUARY",
   "city": "Pahrump",
   "ein": "882262089",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "mapquest.com",
+   "pvtimes.com"
+  ]
  },
  {
   "name": "ANGEL PAWS RESCUE",
@@ -2359,13 +2368,24 @@
   "name": "RELIEF4NOSES2TAILS",
   "city": "Carlin",
   "ein": "884302033",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "redrover.org"
+  ]
  },
  {
   "name": "CANINE REHABILITATION CENTER AND CAT SANCTUARY",
   "city": "Washoe Valley",
   "ein": "900687180",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "givebutter.com/crccs"
+  ]
  },
  {
   "name": "ALL VEGAS HORSES",
@@ -2404,13 +2424,24 @@
   "name": "ROGUE ANIMAL RESCUE",
   "city": "Las Vegas",
   "ein": "920406687",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "ROAM THE RANGE",
   "city": "Las Vegas",
   "ein": "920772469",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "SPACE COAST EQUINE INC",
@@ -2422,13 +2453,20 @@
   "name": "SAVE THE BEES FOUNDATION",
   "city": "Reno",
   "ein": "921247980",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "bees"
  },
  {
   "name": "ENDLESS PAWSIBILITIES FOUNDATION",
   "city": "Elko",
   "ein": "922002890",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "zeffy.com",
+   "elkonevada.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "CASA TORTUGA TURTLE SHELL-TER",
@@ -2440,13 +2478,23 @@
   "name": "RESCUE HELP",
   "city": "Las Vegas",
   "ein": "922411953",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "RESOURCES FOR RESCUES",
   "city": "Las Vegas",
   "ein": "922691194",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "HEARTS FOR STREET DOGS",
@@ -2470,7 +2518,13 @@
   "name": "STREETCATS CARE AND RESCUE",
   "city": "Las Vegas",
   "ein": "923403205",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ngobase.org",
+   "bestfriends.org",
+   "gofundme.com"
+  ]
  },
  {
   "name": "SHARIS SHEPHERD SANCTUARY",
@@ -2497,7 +2551,8 @@
   "name": "AMYS ARK EXOTIC ANIMAL RESCUE",
   "city": "Carson City",
   "ein": "923974744",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "exotic animal rescue by name"
  },
  {
   "name": "TWILIGHT SPRINGS HORSE SANCTUARY INC",
@@ -2509,7 +2564,8 @@
   "name": "BEST QUAIL RESCUE",
   "city": "Henderson",
   "ein": "931922532",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "quail (birds)"
  },
  {
   "name": "SEARCH SQUAD OF PAHRUMP",
@@ -2521,7 +2577,12 @@
   "name": "ROSARITO DOG RESCUE FOUNDATION",
   "city": "Las Vegas",
   "ein": "932073401",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "grantedai.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SOFT LANDING SENIOR HORSE RESCUE INC",
@@ -2585,7 +2646,13 @@
   "name": "PAHRUMP ANIMAL PROTECTION ASSOCIATION",
   "city": "Pahrump",
   "ein": "934081977",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "LOVE MY RESCUE BABIES",
@@ -2616,7 +2683,8 @@
   "name": "CHICK-RANCH INC",
   "city": "Reno",
   "ein": "934801020",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "chicks/poultry by name"
  },
  {
   "name": "ANIMAL ARK INC",
@@ -2635,7 +2703,13 @@
   "name": "PALNV",
   "city": "Las Vegas",
   "ein": "954516403",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "zeffy.com"
+  ]
  },
  {
   "name": "HOPE VALLEY FOUNDATION",
