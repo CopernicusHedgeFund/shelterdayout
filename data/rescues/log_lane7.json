@@ -1258,5 +1258,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 7 done: no groups left. AZ and WV (search_lanes 7) have 0 todo rows, all pre-read parts done, no guessed group lacking a record, the one reread group already reread_done."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "AZ,WV",
+  "step": "3a",
+  "groups_checked": 1,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 0,
+  "note": "lane 7 done: no groups left; checked guessed K9 KAOS AZ, confirmed not_rescue"
  }
 ]
