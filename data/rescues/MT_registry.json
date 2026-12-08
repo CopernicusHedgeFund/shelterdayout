@@ -9,28 +9,40 @@
   "name": "HEART OF THE DIVIDE HUMANE SOCIETY",
   "city": "Butte",
   "ein": "043809115",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "every.org"
+  ]
  },
  {
   "name": "PINTLER PETS",
   "city": "Anaconda",
   "ein": "134255387",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "UNITED IN LIGHT INC",
   "city": "Livingston",
   "ein": "200469874",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "results show a draft horse sanctuary, not a dog/cat rescue"
  },
  {
   "name": "LIFE SAVERS ANIMAL RESCUE",
   "city": "Polson",
   "ein": "201206323",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "MONTANA HORSE SANCTUARY",
@@ -49,25 +61,48 @@
   "name": "DEDMAN FOUNDATION INC",
   "city": "Fort Benton",
   "ein": "202070604",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "EASTERN MONTANA HUMANE SOCIETY INC",
   "city": "Baker",
   "ein": "202382772",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "propublica.org",
+   "redrover.org"
+  ]
  },
  {
   "name": "BEARTOOTH HUMANE ALLIANCE",
   "city": "Red Lodge",
   "ein": "204513120",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "alleycat.org"
+  ]
  },
  {
   "name": "MONTANAS PRECIOUS GOLD",
   "city": "Roundup",
   "ein": "204556322",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "ANIMEALS",
@@ -80,7 +115,13 @@
   "name": "BELGIAN SHEEPDOG RESCUE TRUST",
   "city": "Billings",
   "ein": "205091978",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "rescueme.org",
+   "adoptapet.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "HELENA AREA FRIENDS OF PETS",
@@ -186,7 +227,13 @@
   "name": "WOOF TRIBE SANCTUARY & RESCUE INC",
   "city": "Missoula",
   "ein": "334017294",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "bonfire.com"
+  ]
  },
  {
   "name": "GREATER HOPE SERVICE DOGS INC",
@@ -212,13 +259,25 @@
   "name": "PARTNERSHIP FOR ANIMAL WELFARE HUMANE SOCIETY",
   "city": "Deer Lodge",
   "ein": "364098540",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "give-freely.netlify.app",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "LINCOLN COUNTY SHELTER FRIENDS",
   "city": "Troy",
   "ein": "392129272",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "thewesternnews.com",
+   "lincolncountymt.us"
+  ]
  },
  {
   "name": "LOVING HERPS RESCUE SOCAL",
@@ -276,7 +335,13 @@
   "name": "GIGIS GEMS CHIHUAHUA RESCUE",
   "city": "Havre",
   "ein": "414170865",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "rescueme.org",
+   "adoptapet.com",
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "PET CONNECTION RESCUE SANCTUARY & ADVOCACY",
