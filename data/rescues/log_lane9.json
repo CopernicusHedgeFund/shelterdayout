@@ -635,5 +635,23 @@
    "DC": 0
   },
   "note": "lane 9 done: no groups left. search_lanes states NJ, IA, DE, DC have no todo rows; guessed and reread items already handled. No searches run."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 9,
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "NJ": 0,
+   "IA": 0,
+   "DE": 0,
+   "DC": 0
+  },
+  "note": "lane 9 done: no groups left. Re-checked search_lanes (NJ, IA, DE, DC), rescue-pages reread and guessed lists: nothing pending. No searches run."
  }
 ]
