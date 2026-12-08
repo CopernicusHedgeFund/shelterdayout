@@ -87,7 +87,8 @@
    "greenwichfreepress.com"
   ],
   "from_guess": true,
-  "note": "guessed site shows the shelter is at 23 Cox Avenue, Armonk, NY (mailing PO Box in Greenwich CT)"
+  "note": "Adopt-A-Dog Inc: shelter is in Armonk, NY (PO Box in Greenwich CT); adopters must be within commuting distance of the NY shelter (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "ANIMAL FRIENDS OF CONNECTICUT INC",
@@ -678,7 +679,8 @@
    "501c3lookup.org"
   ],
   "from_guess": true,
-  "note": "motorcycle club advocating against cruelty, no adoptions"
+  "note": "Bikers Against Animal Cruelty: awareness and fundraising motorcycle group, no adoptions (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "DOUBLE DOG RESCUE",
@@ -1467,8 +1469,9 @@
    "bbb.org",
    "bringfido.com"
   ],
-  "note": "community cat TNR group founded 2026; no adoption program on site Guessed site read Dec 8: does not adopt dogs or cats to the public (fund, event, TNR, sanctuary, or other animals); stays not_rescue.",
-  "guess_checked": "2026-12-08"
+  "note": "Joyful Paws and Happy Tails: community cat TNR, places cats via shelter partners (guessed site read)",
+  "guess_checked": "2026-12-08",
+  "guess_rejected": true
  },
  {
   "name": "GOOD DAY ANIMAL RESCUE AND SANCTUAR Y INC",
@@ -1505,8 +1508,9 @@
    "adoptapet.com",
    "guidestar.org"
   ],
-  "note": "grantmaking foundation; does not adopt out animals Guessed site read Dec 8: does not adopt dogs or cats to the public (fund, event, TNR, sanctuary, or other animals); stays not_rescue.",
-  "guess_checked": "2026-12-08"
+  "note": "Animal Life Foundation: grantmaking charity, not an adoption rescue (guessed site read)",
+  "guess_checked": "2026-12-08",
+  "guess_rejected": true
  },
  {
   "name": "CHARLIE CHICKEN BONES SANCTUARY FOR GOOD BOYS WITHOUT GOOD HUMANS",
@@ -1669,8 +1673,9 @@
    "psychologytoday.com",
    "petfinder.com"
   ],
-  "note": "horse, foal and farm animal rescue; no dogs or cats Guessed site read Dec 8: does not adopt dogs or cats to the public (fund, event, TNR, sanctuary, or other animals); stays not_rescue.",
-  "guess_checked": "2026-12-08"
+  "note": "Hope and Love Option: horses and farm animals (guessed site read)",
+  "guess_checked": "2026-12-08",
+  "guess_rejected": true
  },
  {
   "name": "NEW BEGINNINGS CAT RESCUE CT INC",
@@ -1797,8 +1802,9 @@
    "adoptapet.com",
    "idealist.org"
   ],
-  "note": "cat sanctuary providing lifetime care; not an adoption rescue Guessed site read Dec 8: does not adopt dogs or cats to the public (fund, event, TNR, sanctuary, or other animals); stays not_rescue.",
-  "guess_checked": "2026-12-08"
+  "note": "Better Days Rescue Fund: cat sanctuary, lifetime care, not adopting (guessed site read)",
+  "guess_checked": "2026-12-08",
+  "guess_rejected": true
  },
  {
   "name": "PRESENTS FOR PAWS",
@@ -1901,8 +1907,9 @@
    "bbb.org",
    "petrescue.com.au"
   ],
-  "note": "pet loss, pantry and vet-fund charity; does not adopt out animals Guessed site read Dec 8: does not adopt dogs or cats to the public (fund, event, TNR, sanctuary, or other animals); stays not_rescue.",
-  "guess_checked": "2026-12-08"
+  "note": "With Love From Lily: vet-bill financial assistance, no adoptions (guessed site read)",
+  "guess_checked": "2026-12-08",
+  "guess_rejected": true
  },
  {
   "name": "WEST HARTFORD DOG PARK SUPPORT GROUP INC",
@@ -2727,7 +2734,8 @@
   "ein": "873419133",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "veterinary financial assistance foundation"
+  "note": "Pieper Olson Foundation: veterinary care fund, no adoptions (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "LILI TO THE RESCUE",
@@ -2888,9 +2896,10 @@
   "name": "OUTRIDER DOGS RESCUE INC",
   "city": "Simsbury",
   "ein": "921248406",
-  "status": "not_rescue",
+  "status": "done",
   "from_guess": true,
-  "note": "dog training business, no adoption program seen"
+  "note": "site has an \"Our Rescue\" menu; rescue page not yet read (reread)",
+  "q": 1
  },
  {
   "name": "TRAILS END EQUINE RETIREMENT INC",
