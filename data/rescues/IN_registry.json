@@ -1054,14 +1054,15 @@
   "name": "SPROUTS HELPING PAWS INC",
   "city": "Whitestown",
   "ein": "334253465",
-  "status": "not_rescue",
+  "status": "done",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "chewy.com",
    "petfinder.com"
   ],
-  "note": "feral/barn cat TNR services only; no adoptions"
+  "note": "feral/barn cat TNR services only; no adoptions",
+  "from_guess": true
  },
  {
   "name": "GRATEFULHOUSE",
@@ -1169,21 +1170,23 @@
   "name": "HUMANE INDIANA INC",
   "city": "Highland",
   "ein": "350895837",
-  "status": "existing",
+  "status": "done",
   "q": 3,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "bestfriends.org"
   ],
-  "note": "our listing: Humane Indiana (Munster)"
+  "note": "our listing: Humane Indiana (Munster)",
+  "from_guess": true
  },
  {
   "name": "ALMOST HOME HUMANE SOCIETY INC",
   "city": "Lafayette",
   "ein": "350984028",
-  "status": "existing",
-  "note": "Almost Home Humane Society"
+  "status": "done",
+  "note": "Almost Home Humane Society",
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF HOBART INC",
@@ -1282,14 +1285,15 @@
   "name": "DEKALB HUMANE SOCIETY INC",
   "city": "Auburn",
   "ein": "351362542",
-  "status": "existing",
+  "status": "done",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "petfinder.com",
    "501c3lookup.org"
   ],
-  "note": "our listing: DeKalb Humane Society (Auburn)"
+  "note": "our listing: DeKalb Humane Society (Auburn)",
+  "from_guess": true
  },
  {
   "name": "HENDRICKS COUNTY HUMANE SOCIETY ARK INC",
@@ -1325,14 +1329,15 @@
   "name": "STARKE COUNTY HUMANE SOCIETY INC",
   "city": "North Judson",
   "ein": "351504717",
-  "status": "existing",
+  "status": "done",
   "q": 3,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "townepost.com"
   ],
-  "note": "our listing: Starke County Humane Society (North Judson)"
+  "note": "our listing: Starke County Humane Society (North Judson)",
+  "from_guess": true
  },
  {
   "name": "ACTION FOR ANIMALS INC",
@@ -1369,8 +1374,9 @@
   "name": "WARRICK HUMANE SOCIETY INC",
   "city": "Newburgh",
   "ein": "351574531",
-  "status": "existing",
-  "note": "Warrick Humane Society"
+  "status": "done",
+  "note": "Warrick Humane Society",
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF PERRY COUNTY",
@@ -1404,17 +1410,19 @@
   "name": "GREENE COUNTY HUMANE SOCIETY INC",
   "city": "Linton",
   "ein": "351691956",
-  "status": "existing",
+  "status": "done",
   "note": "our listing: Greene County Humane Society (Linton)",
-  "q": 3
+  "q": 3,
+  "from_guess": true
  },
  {
   "name": "BLACKFORD COUNTY ANIMAL SHELTER INC",
   "city": "Hartford City",
   "ein": "351712186",
-  "status": "existing",
+  "status": "done",
   "note": "our listing: Blackford County Animal Shelter (Hartford City)",
-  "q": 3
+  "q": 3,
+  "from_guess": true
  },
  {
   "name": "RIPLEY COUNTY HUMANE SOCIETY INC",
@@ -1542,7 +1550,7 @@
   "city": "Centerpoint",
   "ein": "351952727",
   "status": "not_rescue",
-  "note": "big cat sanctuary (from name)"
+  "note": "exotic big-cat sanctuary, no public adoptions (guessed site read Dec 8)"
  },
  {
   "name": "RUSH COUNTY HUMANE SOCIETY INC",
@@ -1797,7 +1805,8 @@
   "city": "Michigan City",
   "ein": "356031959",
   "status": "existing",
-  "note": "our listing: Michiana Humane Society (Michigan City)"
+  "note": "guessed domain: home page is 2018-era and inner pages now serve a spam site; not usable",
+  "guess_rejected": true
  },
  {
   "name": "CALVERT ROD & GUN CLUB INC",
@@ -2178,7 +2187,7 @@
    "adoptapet.com",
    "petsmartcharities.org"
   ],
-  "note": "Filomena's Friends fosters pets for owners in hospital or long-term care; not a public adoption rescue",
+  "note": "pet foster for owners in hospital/need; no adoptions (guessed site read Dec 8)",
   "from_guess": true
  },
  {
@@ -2473,8 +2482,9 @@
   "name": "LAKESHORE PAWS INC",
   "city": "Valparaiso",
   "ein": "451658156",
-  "status": "existing",
-  "note": "our listing: Lakeshore PAWS (Valparaiso)"
+  "status": "done",
+  "note": "our listing: Lakeshore PAWS (Valparaiso)",
+  "from_guess": true
  },
  {
   "name": "FELINE COMMUNITY NETWORK INC",
@@ -2630,7 +2640,7 @@
   "city": "Frankfort",
   "ein": "454560385",
   "status": "not_rescue",
-  "note": "Fundraising group for the Humane Society of Clinton County; site says it is not involved in adoptions"
+  "note": "fundraising support group for Humane Society of Clinton County; does not adopt itself"
  },
  {
   "name": "HOUNDSONG RESCUE INC",
@@ -2702,8 +2712,9 @@
   "name": "WABASH COUNTY ANIMAL SHELTER INC",
   "city": "Wabash",
   "ein": "461120939",
-  "status": "existing",
-  "note": "our listing: Wabash County Animal Shelter (Wabash)"
+  "status": "done",
+  "note": "our listing: Wabash County Animal Shelter (Wabash)",
+  "from_guess": true
  },
  {
   "name": "LENNOXS LEGACY RESCUE INC",
@@ -3167,7 +3178,8 @@
   "city": "Fountaintown",
   "ein": "811742874",
   "status": "out_of_state",
-  "note": "Site is Canine Castaways, Arcadia FL (Florida registration notice, Animal Ark of Arcadia), not Fountaintown IN"
+  "note": "guessed site is Canine Castaways of Arcadia, Florida, not the Fountaintown IN group",
+  "guess_rejected": true
  },
  {
   "name": "CANINE RESCUE CARE INC",
@@ -3582,7 +3594,7 @@
    "chewy.com",
    "adoptapet.com"
   ],
-  "note": "veterinary financial aid fund, no adoptions"
+  "note": "vet-bill financial assistance for dogs; no adoptions"
  },
  {
   "name": "K-911 LOST & FERAL DOG RESCUE INC",
@@ -3919,7 +3931,7 @@
   "city": "Carmel",
   "ein": "853086391",
   "status": "not_rescue",
-  "note": "spay/neuter by name (Hoosier Fix)"
+  "note": "spay/neuter financial assistance only; site says it does not rescue or rehome"
  },
  {
   "name": "PURRHARMONY INC",
@@ -4329,7 +4341,7 @@
   "city": "Westville",
   "ein": "883513851",
   "status": "not_rescue",
-  "note": "Elsa's Acres is a sanctuary farm keeping its animals as forever residents; no adoptions to the public"
+  "note": "farm sanctuary for horses, goats and farm animals; no public adoptions"
  },
  {
   "name": "SOUL DOGS INC",
@@ -4548,8 +4560,9 @@
   "name": "PIKE ANIMAL WELFARE SHELTER INC",
   "city": "Petersburg",
   "ein": "933669280",
-  "status": "existing",
-  "note": "our listing: Pike Animal Welfare Shelter (Pike County PAWS) (Petersburg)"
+  "status": "done",
+  "note": "our listing: Pike Animal Welfare Shelter (Pike County PAWS) (Petersburg)",
+  "from_guess": true
  },
  {
   "name": "HAGRIDS HOPE",
