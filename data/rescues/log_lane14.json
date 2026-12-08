@@ -616,5 +616,27 @@
    "VT": 49
   },
   "note": "LA Kountrys Kritters through Lost Ball Canine Rescue, 3 searches each (q/saw recorded). Page-reader dispatch was denied by the auto-mode classifier, so it was not retried or worked around: Avoyelles Animal Welfare Society (sites.google.com/view/avoyellesanimalshelter) and Swampy Paws (swampypaws.blogspot.com, 2011 blog, unverified) saved with url and reread:true for a later read; Trampled Rose has an unverified squarespace result noted in saw only. Stopped at 19 groups because of working-context size, not because the search tool failed. VT untouched."
+ },
+ {
+  "date": "2026-12-08",
+  "run_tag": "2026-12-08-r7",
+  "lane": 14,
+  "state": "LA, VT",
+  "step": "search method 3b",
+  "groups_checked": 44,
+  "searches_run": 108,
+  "records_saved": 34,
+  "with_page": 0,
+  "name_only": 34,
+  "existing": 8,
+  "skipped": 2,
+  "todo_left": {
+   "SC": 0,
+   "AL": 0,
+   "CT": 0,
+   "LA": 0,
+   "VT": 12
+  },
+  "note": "LA finished (7 groups, 3 searches each, all name-only). VT: 8 groups matched our shelter listings (existing), 2 not_rescue by name (dog park, sled dog veterinary association), 27 name-only after 3 searches each with q/saw recorded. No group showed its own website, so the page reader was not needed. Stopped at 44 groups because of working-context size, not because the search tool failed. 12 VT groups left todo."
  }
 ]
