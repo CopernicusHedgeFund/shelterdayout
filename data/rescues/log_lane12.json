@@ -394,5 +394,20 @@
   "todo_left": 66,
   "note": "MS: 12 groups, q=3 each (name+state, rescue adopt, official website), directory results only (adoptapet, petfinder, bestfriends, causeiq, news); no own site or own-site mention found. Stopped on context budget; search tool still answering. IL has no todo. UT (45 todo), WY (40 todo) untouched.",
   "_run": "lane12-s25"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "MS",
+  "step": "3b search method",
+  "groups_checked": 14,
+  "records_saved": 13,
+  "with_page": 0,
+  "name_only": 11,
+  "existing": 0,
+  "skipped": 1,
+  "searches": 42,
+  "todo_left": 52,
+  "note": "MS: 14 groups, q=3 each. 11 directory-only name-only records; 2 records (Bless Their Hearts, Lazy H) saved with url + reread because the page reader dispatch was denied by the auto-mode classifier this run (not retried or worked around); Rescue the Perishing marked not_rescue (human needs ministry). Stopped on context budget; search tool still answering. UT (45 todo), WY (40 todo) untouched.",
+  "_run": "lane12-s26"
  }
 ]
