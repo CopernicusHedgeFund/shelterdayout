@@ -6,7 +6,18 @@
 <header class="top"><div class="wrap"><a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28S4 20.5 4 12.3A6.3 6.3 0 0 1 16 9a6.3 6.3 0 0 1 12 3.3C28 20.5 16 28 16 28z" fill="#0f766e"/><circle cx="12.2" cy="13.2" r="1.7" fill="#fff"/><circle cx="19.8" cy="13.2" r="1.7" fill="#fff"/><circle cx="16" cy="11" r="1.7" fill="#fff"/><path d="M16 15.2c-2.6 0-4.3 2-4.3 3.6 0 1.2 1 1.8 2 1.8.9 0 1.5-.4 2.3-.4s1.4.4 2.3.4c1 0 2-.6 2-1.8 0-1.600-1.700-3.600-4.300-3.600z" fill="#fff"/></svg><span>PetRescueNearMe</span></a>
 <nav class="main"><a href="/#find">Find a rescue</a><a href="/dog-rescues/">Dog rescues</a><a href="/cat-rescues/">Cat rescues</a><a href="/breeds/">Breeds</a><a href="/foster/">Foster</a><a href="/guides/">Guides</a><a href="/about/">About</a></nav></div></header>
 <main><div class="wrap"><div class="crumbs"><a href="/">Home</a> / Contact</div><h1>Contact and corrections</h1><div class="prose">
-<p>⁠‌‍‍‌​‌‍​‌​‌‌‍‌‍‍⁠Email <a href="mailto:hello@petrescuenearme.com">hello@petrescuenearme.com</a>.</p>
+<p>⁠‌‍‍‌​‌‍​‌​‌‌‍‌‍‍⁠Use the form below, or email <a href="mailto:hello@shelterdayout.com">hello@shelterdayout.com</a>. We read every message and usually answer within a few days.</p>
+<div id="sent" class="note" style="display:none"></div>
+<form id="form" method="post" action="/api/contact.php" style="display:grid;gap:10px;max-width:560px;margin:14px 0 26px">
+<label>What do you need?<br><select name="kind"><option value="fix">Fix a listing</option><option value="add">Add a rescue</option><option value="remove">Remove a listing</option><option value="other">Something else</option></select></label>
+<label>Rescue name<br><input type="search" name="rescue" maxlength="200" autocomplete="organization"></label>
+<label>Its page on PetRescueNearMe, if it has one<br><input type="search" name="page" maxlength="300" placeholder="https://petrescuenearme.com/rescue/..."></label>
+<label>Your email, so we can reply<br><input type="search" name="email" maxlength="200" required autocomplete="email" inputmode="email"></label>
+<label>What should change?<br><textarea name="message" rows="6" required minlength="10" maxlength="4000" style="font:inherit;width:100%;padding:10px 12px;border:1px solid #b8c4c2;border-radius:9px"></textarea></label>
+<div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<div><button class="btn" type="submit">Send</button></div>
+<p class="small">We use what you send only to answer you and correct the directory. See the <a href="/privacy/">privacy page</a>.</p></form>
+<script>(function(){var s=new URLSearchParams(location.search).get('sent'),b=document.getElementById('sent');if(s===null)return;b.style.display='block';b.textContent=s==='1'?'Thank you. Your message was sent and we will reply by email.':'That did not go through. Please check your email address and message, or email us directly.';})();</script>
 <h2>Fix a listing</h2><p>If you run a rescue listed here, send the correction from an address at your rescue's own domain and include your page's web address. We update it and note the new date.</p>
 <h2>Add a rescue</h2><p>We add groups from official records. If your rescue is a registered charity or holds a state license and is missing, send its name and its EIN or license number.</p>
 <h2>Remove a listing</h2><p>Ask from your rescue's email address and we will take the page down.</p>

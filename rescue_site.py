@@ -49,7 +49,7 @@ ROWS = []
 for _st in sorted(REGS):
     _f = DATA / f"{_st}.json"
     if REGS[_st].get("status") in ("public list", "irs list") and _f.exists():
-        ROWS += [r for r in json.loads(_f.read_text()) if r.get("state") == _st and r.get("org")]
+        ROWS += [r for r in json.loads(_f.read_text()) if r.get("state") == _st and r.get("org") and not r.get("removed")]   # "removed": taken down at the rescue's request
 esc = lambda s: html.escape(str(s or ""), quote=True)
 PAGES = []   # (path, lastmod-ish priority)
 
@@ -1082,7 +1082,18 @@ def build_static():
 <h2>Corrections</h2><p>Run a rescue listed here, or see something wrong? <a href="/contact/">Tell us</a> and we will fix it.</p></div>"""
     write("/about/", page(f"About {BRAND}: How We Check Every Rescue", f"How {BRAND} builds its directory of dog and cat rescues: state license lists, the IRS charity list, each rescue's own website, and regular checks.", about, "/about/", crumbs_ld([("Home", "/"), ("About", "/about/")])))
     contact = f"""<div class="crumbs"><a href="/">Home</a> / Contact</div><h1>Contact and corrections</h1><div class="prose">
-<p>Email <a href="mailto:{esc(EMAIL)}">{esc(EMAIL)}</a>.</p>
+<p>Use the form below, or email <a href="mailto:{esc(EMAIL)}">{esc(EMAIL)}</a>. We read every message and usually answer within a few days.</p>
+<div id="sent" class="note" style="display:none"></div>
+<form id="form" method="post" action="/api/contact.php" style="display:grid;gap:10px;max-width:560px;margin:14px 0 26px">
+<label>What do you need?<br><select name="kind"><option value="fix">Fix a listing</option><option value="add">Add a rescue</option><option value="remove">Remove a listing</option><option value="other">Something else</option></select></label>
+<label>Rescue name<br><input type="search" name="rescue" maxlength="200" autocomplete="organization"></label>
+<label>Its page on {esc(BRAND)}, if it has one<br><input type="search" name="page" maxlength="300" placeholder="{SITE}/rescue/..."></label>
+<label>Your email, so we can reply<br><input type="search" name="email" maxlength="200" required autocomplete="email" inputmode="email"></label>
+<label>What should change?<br><textarea name="message" rows="6" required minlength="10" maxlength="4000" style="font:inherit;width:100%;padding:10px 12px;border:1px solid #b8c4c2;border-radius:9px"></textarea></label>
+<div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<div><button class="btn" type="submit">Send</button></div>
+<p class="small">We use what you send only to answer you and correct the directory. See the <a href="/privacy/">privacy page</a>.</p></form>
+<script>(function(){{var s=new URLSearchParams(location.search).get('sent'),b=document.getElementById('sent');if(s===null)return;b.style.display='block';b.textContent=s==='1'?'Thank you. Your message was sent and we will reply by email.':'That did not go through. Please check your email address and message, or email us directly.';}})();</script>
 <h2>Fix a listing</h2><p>If you run a rescue listed here, send the correction from an address at your rescue's own domain and include your page's web address. We update it and note the new date.</p>
 <h2>Add a rescue</h2><p>We add groups from official records. If your rescue is a registered charity or holds a state license and is missing, send its name and its EIN or license number.</p>
 <h2>Remove a listing</h2><p>Ask from your rescue's email address and we will take the page down.</p>
@@ -1091,7 +1102,7 @@ def build_static():
     privacy = f"""<div class="crumbs"><a href="/">Home</a> / Privacy</div><h1>Privacy</h1><div class="prose">
 <p>{esc(BRAND)} has no accounts and asks for no personal information to browse.</p>
 <h2>What we record</h2><p>We count page views to learn which pages are useful: the page, the time, the referring site and the kind of device and browser. We do not use advertising trackers and we do not sell or share visitor data. One exception protects the directory from being copied: when a visit looks like an automated scraper pretending to be a person, we note the network range it came from (never the full address) so we can block it.</p>
-<h2>Email</h2><p>If you email us, we use your address only to reply.</p>
+<h2>Email and the contact form</h2><p>If you email us or use the contact form, we use your address and message only to reply and to correct the directory. The form keeps a daily count of messages per sender as a scrambled code, never the address itself, so it cannot be used to flood us.</p>
 <h2>Rescue contact details</h2><p>Phone numbers and email addresses shown on rescue pages are the ones each rescue publishes on its own website for the public. We do not list personal names, home addresses or personal phone numbers. A rescue can ask us to change or remove its details at any time: see <a href="/contact/">contact</a>.</p>
 <h2>Links</h2><p>Links to rescue and state websites take you to sites we do not control.</p></div>"""
     write("/privacy/", page(f"Privacy Policy | {BRAND}", f"What {BRAND} records about visits (no accounts, no ad tracking) and how the contact details rescues publish are handled.", privacy, "/privacy/"))
@@ -1108,6 +1119,34 @@ def build_static():
     PAGES.remove("/404.html")
 
 
+CONTACT_PHP = r"""<?php
+// Contact and corrections form. Sends one plain email to the site's mailbox; nothing is stored except a daily
+// count per sender (a salted hash, never the address) so the form cannot be used to flood the mailbox.
+@ini_set('display_errors', '0');
+require __DIR__ . '/_lib.php';
+header('X-Robots-Tag: noindex'); header('Cache-Control: no-store');
+function back($q) { header('Location: /contact/?' . $q . '#form', true, 303); exit; }
+if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') back('sent=0');
+if (trim((string)($_POST['website'] ?? '')) !== '') back('sent=1');            // honeypot: pretend it worked
+$clean = fn($v, $n) => mb_substr(trim(preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F]/u', '', (string)$v)), 0, $n);
+$one = fn($v, $n) => preg_replace('/[\r\n]+/', ' ', $clean($v, $n));
+$kind = in_array($_POST['kind'] ?? '', ['fix', 'add', 'remove', 'other'], true) ? $_POST['kind'] : 'other';
+$from = $one($_POST['email'] ?? '', 200); $rescue = $one($_POST['rescue'] ?? '', 200); $page = $one($_POST['page'] ?? '', 300);
+$msg = $clean($_POST['message'] ?? '', 4000);
+if (!filter_var($from, FILTER_VALIDATE_EMAIL) || mb_strlen($msg) < 10) back('sent=0');
+if (preg_match_all('#https?://#i', $msg) > 3) back('sent=0');
+$dir = sdo_private() . '/contact'; @mkdir($dir, 0700, true);
+$f = $dir . '/' . gmdate('Y-m-d') . '.json'; $n = json_decode((string)@file_get_contents($f), true) ?: [];
+$k = substr(hash('sha256', sdo_secret() . '|' . ($_SERVER['REMOTE_ADDR'] ?? '')), 0, 16);
+if (($n[$k] ?? 0) >= 5 || array_sum($n) >= 200) back('sent=0');
+$n[$k] = ($n[$k] ?? 0) + 1; @file_put_contents($f, json_encode($n), LOCK_EX);
+foreach (glob($dir . '/*.json') ?: [] as $old) if (filemtime($old) < time() - 3 * 86400) @unlink($old);
+$labels = ['fix' => 'Fix a listing', 'add' => 'Add a rescue', 'remove' => 'Remove a listing', 'other' => 'Other'];
+$body = "Form: {$labels[$kind]}\nRescue: $rescue\nPage: $page\nReply to: $from\n\n$msg\n\n-- sent from the __BRAND__ contact form";
+$ok = @mail('__EMAIL__', '[__BRAND__] ' . $labels[$kind] . ($rescue !== '' ? ': ' . $rescue : ''), $body,
+            "From: __BRAND__ form <forms@__DOMAIN__>\r\nReply-To: $from\r\nContent-Type: text/plain; charset=UTF-8", '-fforms@__DOMAIN__');
+back($ok ? 'sent=1' : 'sent=0');
+"""
 IMPACT_PHP = r"""<?php
 @ini_set('display_errors', '0');
 // Public counter for the home page: how many people ALL our sites (this rescue directory, ShelterDayOut and ShelterAdoption)
@@ -1146,6 +1185,7 @@ def build_assets():
     assert own in hit, "hit.php changed: update the own-site referrer line in rescue_site.py"
     (api / "hit.php").write_text(hit.replace(own, "if ($ref === strtolower(preg_replace('/^www\\./', '', (string)($_SERVER['HTTP_HOST'] ?? '')))) $ref = '';"), encoding="utf-8")
     (api / "impact.php").write_text(IMPACT_PHP, encoding="utf-8")
+    (api / "contact.php").write_text(CONTACT_PHP.replace("__BRAND__", BRAND).replace("__EMAIL__", EMAIL).replace("__DOMAIN__", CFG["domain"]), encoding="utf-8")
     (api / "_traffic.php").write_text((src / "_traffic.php").read_text(), encoding="utf-8")   # shared tally, so the counter covers all our sites
     share_svg = _svg(1200, 630, '<rect width="1200" height="630" fill="#d6efe9"/><path d="M0 500q300-110 600-30t600-40v200H0z" fill="#b9e0d6"/><circle cx="1070" cy="110" r="64" fill="#fde7b0"/>'
                      + '<g transform="translate(770 255) scale(2.3)">' + _dog(60, 60) + '</g><g transform="translate(955 270) scale(2.3)">' + _cat(60, 60) + '</g>'

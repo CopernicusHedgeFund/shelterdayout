@@ -21,3 +21,9 @@ After launch
 On launch day, after the final rebuild and audit, run `RESCUE_FREEZE=1 python3 rescue_site.py` once and commit
 `data/rescues/rescue_live.json`. From then on at most 25 new rescue pages a week go live (see `tools/rescue_upkeep.md`).
 Add a weekly rebuild workflow so waiting rescues are let in without anyone running it.
+
+## Contact form and inbox (added Dec 8 2026)
+- The contact page has a form (`/api/contact.php`) that mails hello@shelterdayout.com. On launch day send one test message
+  through it and confirm it reaches the inbox queue and a reply goes out signed PetRescueNearMe.
+- Give the shelter inbox task the rules in `tools/rescue_inbox.md` (Ward asked for the same monitoring and replies as the
+  shelter sites). A record with `"removed"` is left off the site entirely (`rescue_site.py` skips it).
