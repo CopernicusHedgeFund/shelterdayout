@@ -2577,13 +2577,65 @@
   "addr_pass": "2026-12-07"
  },
  {
+  "state": "MI",
   "org": "Detroit Alley Cats Inc",
   "city": "Detroit",
-  "state": "MI",
   "ein": "872077737",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://detroitalleycats.org",
+  "adopt_url": "https://detroitalleycats.org/adopt/",
+  "apply_url": "https://detroitalleycats.org/adoption-application/",
+  "foster_url": "https://detroitalleycats.org/foster/",
+  "volunteer_url": "https://detroitalleycats.org/volunteer/",
+  "donate_url": "https://detroitalleycats.org/donate/",
+  "animals": "Cats",
+  "focus": "Detroit street cats, TNR, bonded pairs, FIV+ special-case cats",
+  "nonprofit": "501(c)(3)",
+  "serves": "Detroit, Highland Park and Hamtramck",
+  "fees": "Kittens $250; adults $200; kitten pair $400; cat pair $350; special case $80",
+  "fee_table": [
+   {
+    "who": "Kitten",
+    "fee": "$250"
+   },
+   {
+    "who": "Adult cat",
+    "fee": "$200"
+   },
+   {
+    "who": "Kitten pair",
+    "fee": "$400"
+   },
+   {
+    "who": "Cat pair",
+    "fee": "$350"
+   },
+   {
+    "who": "Special case cat",
+    "fee": "$80"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "disease testing",
+   "microchip",
+   "worm and flea treatment if needed"
+  ],
+  "services": [
+   "trap-neuter-return",
+   "intake by form for cats needing rescue help"
+  ],
+  "process": [
+   "Pick a cat on the Adoptable Cats page and press Apply to fill in the cat name",
+   "Complete the adoption application",
+   "The rescue contacts you once the application is approved or declined",
+   "Pay the adoption fee and take your cat home"
+  ],
+  "about": "Detroit Alley Cats is a no-kill cat rescue and trap-neuter-return group serving Detroit, Highland Park and Hamtramck in Michigan. It began in Southwest Detroit feeding, fixing and sheltering street cats and now places adoptable cats, including bonded pairs and FIV-positive special-case cats, through an online application. Adoption fees range from $80 to $400 and cover spay or neuter, vaccines, testing and a microchip. Rescue help requests go through an intake form.",
+  "email_main": "detroitalleycatz@gmail.com",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "org": "Burrow Detroit Inc",
@@ -3589,15 +3641,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Little Rascals Cat Sanctuary Inc",
-  "city": "Manistee",
-  "state": "MI",
-  "ein": "872199343",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "org": "Manistee County Humane Society",
   "city": "Manistee",
   "state": "MI",
@@ -3866,15 +3909,6 @@
   "org": "Streethearts Animal Rescue",
   "city": "Burton",
   "ein": "472640665",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MI",
-  "org": "Last Dance Rescue Ranch",
-  "city": "Charlevoix",
-  "ein": "830527665",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -4217,8 +4251,33 @@
   "city": "South Lyon",
   "ein": "881963433",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://www.canineliberationleague.com/",
+  "adopt_url": "https://www.adoptapet.com/shelter/194737-canine-liberation-league-south-lyon-michigan",
+  "apply_url": "https://www.canineliberationleague.com/application",
+  "foster_url": "https://www.canineliberationleague.com/foster-application",
+  "volunteer_url": "https://www.canineliberationleague.com/volunteer",
+  "donate_url": "https://www.canineliberationleague.com/donate",
+  "animals": "Dogs",
+  "foster_based": true,
+  "focus": "dogs from shelters, rehabilitation and hospice care",
+  "serves": "Southeast Michigan",
+  "requirements": [
+   "complete the application fully, using N/A where a question does not apply"
+  ],
+  "process": [
+   "Pick a dog on the rescue Adopt-a-Pet profile and read its story and requirements",
+   "Fill out the adoption application completely",
+   "The rescue reviews it and sets up the match with the foster home"
+  ],
+  "services": [
+   "hospice dog care"
+  ],
+  "about": "Canine Liberation League is a small foster-based dog rescue in South Lyon, Michigan with no physical shelter, so every dog lives with an unpaid volunteer foster. It says it has saved hundreds of dogs, rehabilitates them to live as normal home pets and runs a hospice care program. It can only take in as many dogs as it has foster homes. Adoptable dogs are on its Adopt-a-Pet profile, and adopters fill out a full online application.",
+  "mailing": "P.O. Box 832, South Lyon, MI 48178",
+  "zip": "48178",
+  "email_main": "canineliberationleague@gmail.com",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MI",
@@ -4253,8 +4312,30 @@
   "city": "Warren",
   "ein": "842521172",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://mamadogrescue.org",
+  "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/?shelter_id%5B0%5D=MI1093",
+  "foster_url": "https://mamadogrescue.org",
+  "donate_url": "https://mamadogrescue.org",
+  "animals": "Dogs",
+  "foster_based": true,
+  "founded": 2019,
+  "nonprofit": "501(c)(3)",
+  "focus": "expectant and nursing mother dogs, puppies, strays, seniors and special-needs dogs",
+  "serves": "Warren and Metro Detroit, Michigan",
+  "meet": "Meet-and-greets and adoption conversations are arranged by phone or email appointment, in the foster home.",
+  "process": [
+   "Find a dog on the rescue Petfinder listing (MI1093)",
+   "Contact the rescue by email or phone with your questions or application",
+   "Arrange a meet-and-greet by appointment",
+   "Adopt, with guidance on nutrition and care from the rescue"
+  ],
+  "foster_terms": "Foster homes provide a quiet room; the volunteer team helps coordinate vet visits, feeding plans and introductions",
+  "about": "Mama Dog Rescue is a volunteer foster-home dog rescue founded in 2019 in Warren, Michigan. It gives expectant and nursing mothers, growing litters, strays and older or fragile dogs a quiet place in a real household instead of a kennel, with veterinary care and whole-food nutrition. Current dogs are posted on Petfinder, and meet-and-greets are arranged by phone or email appointment. The group serves Warren and Metro Detroit.",
+  "phone": "586-610-2436",
+  "email_main": "info@mamadogrescue.org",
+  "zip": "48091",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MI",
@@ -4527,8 +4608,30 @@
   "city": "Bloomfld Hls",
   "ein": "992964827",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://www.birminghamdogrescue.com/",
+  "adopt_url": "https://www.birminghamdogrescue.com/fosteradopt",
+  "apply_url": "https://www.birminghamdogrescue.com/foster-application-1",
+  "foster_url": "https://www.birminghamdogrescue.com/foster-application",
+  "volunteer_url": "https://www.birminghamdogrescue.com/volunteer",
+  "donate_url": "https://www.birminghamdogrescue.com/donate",
+  "events_url": "https://www.birminghamdogrescue.com/events-2-1",
+  "animals": "Dogs",
+  "foster_based": true,
+  "focus": "dogs from high-kill shelters across the country",
+  "sources": "High-kill shelters and transport networks nationwide, brought to Michigan",
+  "transport": "Partners with shelters and transport networks nationwide to bring dogs to Michigan",
+  "serves": "Michigan",
+  "foster_terms": "The rescue covers food, veterinary care and supplies for foster dogs, for a few weeks or months",
+  "surrender": "Surrender form available on the website",
+  "meet": "There is no shelter; every dog lives in a foster home and is matched with an adopter.",
+  "process": [
+   "Browse available dogs and complete the adoption application",
+   "The rescue reviews the application and matches the dog to the home",
+   "Complete the adoption"
+  ],
+  "about": "Birmingham Dog Rescue is a fully foster-based dog rescue serving Michigan from Bloomfield Hills. It pulls dogs from high-kill shelters around the country through shelter partners and transport networks, gives them medical care in foster homes, and matches them with adopters. The rescue covers food, vet care and supplies for foster dogs and accepts applications to foster, adopt and volunteer. It also takes surrender requests and holds fundraising events in the Metro Detroit area.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MI",
@@ -5349,8 +5452,12 @@
   "city": "Gladwin",
   "ein": "383796814",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://www.fewstepsfromhome.com",
+  "animals": "Dogs, Cats",
+  "reread": true,
+  "serves": "Michigan",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MI",
@@ -6300,21 +6407,45 @@
  },
  {
   "state": "MI",
-  "org": "Second Chance Mushers Rescue",
-  "city": "Central Lake",
-  "ein": "832533842",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MI",
   "org": "Mitten Mutts Dog Rescue",
   "city": "Essexville",
   "ein": "832870055",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://www.mittenmuttsdogrescue.com/",
+  "adopt_url": "https://www.mittenmuttsdogrescue.com/adoptable-dogs",
+  "apply_url": "https://www.mittenmuttsdogrescue.com/adopt",
+  "foster_url": "https://www.mittenmuttsdogrescue.com/volunteer",
+  "volunteer_url": "https://www.mittenmuttsdogrescue.com/volunteer",
+  "donate_url": "https://www.mittenmuttsdogrescue.com/donate",
+  "animals": "Dogs",
+  "foster_based": true,
+  "focus": "most at-risk dogs in Michigan",
+  "serves": "Michigan residents; foster homes mostly in Bay City and Saginaw",
+  "adopt_area_rule": "currently adopts only to Michigan residents",
+  "fees": "Normally $100 to $350, depending on age and vetting; large-breed puppies may go on a spay/neuter contract with part of the fee reimbursed",
+  "home_visit": true,
+  "trial_adoption": "21-day trial period; adopters may finalize early, then the fee is deposited and the microchip transferred",
+  "return_policy": "The adopter drives the dog back if the adoption fails during the trial.",
+  "requirements": [
+   "apply only if ready to adopt within a week or two",
+   "references checked",
+   "home visit"
+  ],
+  "meet": "Meets happen at the foster home, the Bay County Animal Services community room or a neutral place like a park; family members and dogs may come.",
+  "process": [
+   "Choose a dog from Current Dogs and submit the adoption application",
+   "Volunteers check references and review the application",
+   "Home visit",
+   "Meet and greet at the foster home or a neutral place",
+   "Pay the fee and sign the contract, then a 21-day trial period before finalizing"
+  ],
+  "mailing": "PO Box 21, Essexville, MI 48732",
+  "zip": "48732",
+  "phone": "248-531-8314",
+  "email_main": "MittenMuttsDogRescue@gmail.com",
+  "about": "Mitten Mutts Dog Rescue is a volunteer-run, foster-based dog rescue in Essexville, Michigan that helps the most at-risk dogs in the state. It has no facility, so dogs live in foster homes, mostly around Bay City and Saginaw. Michigan adopters pick a dog, apply, pass a reference check and home visit, then meet the dog and pay a fee of about $100 to $350. Every adoption starts with a 21-day trial before it is finalized.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MI",
@@ -6414,8 +6545,18 @@
   "city": "China",
   "ein": "863462635",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://www.savingdestiny.org/",
+  "adopt_url": "https://petlover.petstablished.com/public/search/shelter/2285025",
+  "foster_url": "https://www.savingdestiny.org/",
+  "donate_url": "https://www.savingdestiny.org/team-3",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "serves": "Southeast Michigan",
+  "surrender": "Surrender requests are taken through the website",
+  "about": "Saving Destiny Animal Rescue is a non-profit, volunteer-run, foster-based rescue in southeast Michigan that takes in vulnerable animals left unloved, unattended or unhomed. Its website offers adoption, foster and volunteer applications, surrender requests, medical records and microchip registration. Adoptable animals are listed on its Petstablished page. It seeks new foster and volunteer members and takes donations through Venmo, Cash App and PayPal.",
+  "email_main": "savingdestinyanimalrescue@gmail.com",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MI",
@@ -6504,8 +6645,22 @@
   "city": "Hamilton",
   "ein": "871915247",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://kittensinthemitten.org",
+  "foster_url": "https://kittensinthemitten.org/Become-A-Foster/",
+  "donate_url": "https://kittensinthemitten.org/DONATE-NOW/",
+  "events_url": "https://kittensinthemitten.org/Events/",
+  "animals": "Cats",
+  "focus": "feral and at-risk cats and kittens, special-needs cats, FIP",
+  "nonprofit": "501(c)(3)",
+  "services": [
+   "trap-neuter-return for fully feral cats"
+  ],
+  "surrender": "Closed for intake until further notice",
+  "paused": "Closed for intake until further notice (seen 2026-12-08)",
+  "about": "Kittens in the Mitten is a small volunteer-run cat rescue in Hamilton, Michigan, funded only by donations. Its mission is to reduce feral cat colonies by practicing trap-neuter-return for fully feral cats and by socializing cats that can become family pets, then adopting them out. It has pages for special-needs cats and feline infectious peritonitis and recruits foster homes with medical bills, food and litter covered. It is closed to new intake until further notice.",
+  "serves": "Western Michigan",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MI",
@@ -6513,8 +6668,19 @@
   "city": "Warren",
   "ein": "872409270",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://www.michigananimalinitiative.org/",
+  "adopt_url": "https://www.michigananimalinitiative.org/team-4",
+  "foster_url": "https://www.michigananimalinitiative.org/",
+  "donate_url": "https://www.michigananimalinitiative.org/",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Metro Detroit, Michigan",
+  "focus": "stray and unwanted animals in Metro Detroit",
+  "email_main": "board@mianimalinitiative.org",
+  "about": "Michigan Animal Initiative is a 501(c)(3), foster-based rescue in Warren serving the Metro Detroit area. Its stated mission is to change the lives of stray and unwanted animals through education, community outreach and expanding its rescue services. Its website lists adoptable dogs and cats, including pit bulls and cats that are spayed or neutered, microchipped and vaccinated, and invites volunteers to apply to foster. It funds the work through donations, fundraising and community events.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MI",
@@ -6540,8 +6706,41 @@
   "city": "Hudsonville",
   "ein": "874269181",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://communitycatcrew.org",
+  "adopt_url": "https://communitycatcrew.org/adopt/",
+  "apply_url": "https://communitycatcrew.org/adoption-application/",
+  "foster_url": "https://communitycatcrew.org/foster-application/",
+  "volunteer_url": "https://communitycatcrew.org/volunteer-opportunities-2/",
+  "donate_url": "https://communitycatcrew.org/donate/",
+  "events_url": "https://communitycatcrew.org/events/",
+  "animals": "Cats",
+  "nonprofit": "501(c)(3)",
+  "focus": "community, stray and feral cats; FIV+ cats; TNVR",
+  "address": "3901 Chicago Dr SW, Suite 107, Grandville, MI 49418",
+  "zip": "49418",
+  "phone": "616-885-0831",
+  "email_main": "communitycatcrew@gmail.com",
+  "hours": "Adoption Center open Friday 3:30-7:30 pm, Saturday 12-4 pm and Sunday 12-4 pm; visiting cats is free during open hours",
+  "requirements": [
+   "no same-day adoptions",
+   "a meeting with the cat and an adoption coordinator is required before adopting"
+  ],
+  "meet": "Visit the adoption center during open hours; a signed liability waiver is required before entering the cat room, and under-18s need an adult.",
+  "process": [
+   "Browse adoptable cats and complete the adoption application",
+   "Meet the cat and an adoption coordinator; there are no same-day adoptions",
+   "Complete the adoption once approved"
+  ],
+  "services": [
+   "trap-neuter-vaccinate-return",
+   "spay/neuter assistance for owned cats",
+   "managed intake by request form",
+   "community resource referrals"
+  ],
+  "foster_terms": "Fosters get food, litter, supplies, vaccinations, spay/neuter and vet care, plus coordinator support, and bring cats to meet-and-greets",
+  "about": "Community Cat Crew is a 100% volunteer-run cat rescue in Grandville, Michigan that helps stray and feral cats through trap-neuter-vaccinate-return, rescue, rehabilitation and adoption. Adoptable cats can be visited for free at its adoption center storefront on Friday evenings and weekend afternoons. It works on managed intake as space allows, offers spay and neuter help for owned cats and supports FIV-positive cats. Adopters apply online and meet a coordinator; no same-day adoptions.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MI",
@@ -6593,15 +6792,6 @@
   "org": "The Community Cat Collaborative",
   "city": "Waterford",
   "ein": "883168892",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MI",
-  "org": "Wise and Wonderful Farms",
-  "city": "Lewiston",
-  "ein": "883420952",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -6819,8 +7009,49 @@
   "city": "Farmingtn Hls",
   "ein": "994655531",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://firstwatchrescue.org/",
+  "adopt_url": "https://firstwatchrescue.org/store/",
+  "apply_url": "https://firstwatchrescue.org/store/",
+  "donate_url": "https://firstwatchrescue.org/donate/",
+  "animals": "Cats, Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "focus": "trap-neuter-return of feral cats, kittens and cats; some dogs and puppies",
+  "serves": "Southeast Michigan",
+  "fees": "Kittens under 12 months $175; cats 12 months and older $90 (promo specials); puppies under 12 months $350; dogs over 12 months $300",
+  "fee_table": [
+   {
+    "who": "Kitten under 12 months",
+    "fee": "$175"
+   },
+   {
+    "who": "Cat 12 months and older",
+    "fee": "$90"
+   },
+   {
+    "who": "Puppy under 12 months",
+    "fee": "$350"
+   },
+   {
+    "who": "Dog over 12 months",
+    "fee": "$300"
+   }
+  ],
+  "meet": "Adoptable pets are listed on the rescue Adopt-a-Pet profile; a coordinator follows up about the meet and greet and adoption process.",
+  "process": [
+   "Look at the adoptable pets and submit your interest or the pre-approval application",
+   "A coordinator follows up about the meet and greet",
+   "Complete the adoption and pay the fee"
+  ],
+  "services": [
+   "trap-neuter-return",
+   "help with rehoming pets",
+   "low-cost spay/neuter information"
+  ],
+  "email_main": "firstwatchrescue@gmail.com",
+  "about": "First Watch Rescue is a foster-based, cage-free 501(c)(3) run by a small board in Farmington Hills, Michigan. Its mission is trap-neuter-return for feral cat colonies, plus rescuing, rehabilitating and rehoming animals in crisis in southeast Michigan. Adoptable cats, kittens and dogs are listed on its Adopt-a-Pet profile, and a coordinator follows up on interest. Posted fees are $175 for kittens, $90 for adult cats, $350 for puppies and $300 for adult dogs.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MI",
@@ -6828,8 +7059,23 @@
   "city": "Sturgis",
   "ein": "994845007",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "url": "https://www.peppershope.com/",
+  "adopt_url": "https://www.shelterluv.com/matchme/adopt/MIPH/Dog",
+  "apply_url": "https://www.peppershope.com/",
+  "donate_url": "https://www.peppershope.com/",
+  "events_url": "https://www.peppershope.com/about-3",
+  "animals": "Dogs",
+  "serves": "Sturgis, Michigan area",
+  "phone": "269-221-3763",
+  "email_main": "peppershoperescue@gmail.com",
+  "zip": "49091",
+  "services": [
+   "assistance with medical care for owned dogs and cats",
+   "community education on pet overpopulation and pet care"
+  ],
+  "about": "Pepper's Hope Dog Rescue is a not-for-profit dog rescue in Sturgis, Michigan. It rescues, rehabilitates and provides care for unwanted dogs and cats so they can be placed in permanent homes, and it helps owners with medical costs so pets are not surrendered. It also teaches the community about pet overpopulation. Adopters apply on the website, browse adoptable dogs on its Shelterluv listing, and the rescue offers matchmaking services. It holds an annual 5K fun run.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MI",

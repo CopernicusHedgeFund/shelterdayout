@@ -2436,7 +2436,8 @@
    "adoptapet.com",
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HEARTS FOR CRITTERS INC",
@@ -4895,13 +4896,15 @@
   "name": "LAST DANCE RESCUE RANCH",
   "city": "Charlevoix",
   "ein": "830527665",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "business.charlevoix.org",
    "intellispect.co",
    "petfinder.com"
-  ]
+  ],
+  "note": "own site: animal sanctuary with lifelong care, no adoptions",
+  "from_guess": true
  },
  {
   "name": "KZOO CAT RESCUE",
@@ -5024,13 +5027,15 @@
   "name": "SECOND CHANCE MUSHERS RESCUE",
   "city": "Central Lake",
   "ein": "832533842",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "gofundme.com",
    "mynorth.com"
-  ]
+  ],
+  "note": "own site: animal sanctuary with lifelong care, no adoptions",
+  "from_guess": true
  },
  {
   "name": "TRICOUNTY DOG RESCUE",
@@ -5066,7 +5071,8 @@
    "petfinder.com",
    "gofundme.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PAINT PONY HAVEN",
@@ -5168,7 +5174,9 @@
    "chewy.com",
    "causeiq.com",
    "guidestar.org"
-  ]
+  ],
+  "guess_rejected": true,
+  "guess_note": "guessed page is a records-only shell (EIN and officer emails) with no animals, city or adoption information"
  },
  {
   "name": "ARC ANIMAL RESCUE AND WELFARE",
@@ -5192,7 +5200,8 @@
    "petfinder.com",
    "mapquest.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CRAZY 4 BIRDS",
@@ -5599,7 +5608,8 @@
    "petfinder.com",
    "zeffy.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "NURTURING SOULS ANIMAL HAVEN",
@@ -5688,7 +5698,8 @@
   "saw": [
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "DETROIT ALLEY CATS INC",
@@ -5700,7 +5711,8 @@
    "bestfriends.org",
    "gofundme.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "FELINE FUND",
@@ -5718,13 +5730,15 @@
   "name": "LITTLE RASCALS CAT SANCTUARY INC",
   "city": "Manistee",
   "ein": "872199343",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
    "501c3lookup.org",
    "naiaonline.org"
-  ]
+  ],
+  "note": "own site: permanent cat sanctuary, no adoption program",
+  "from_guess": true
  },
  {
   "name": "UPSYDOGSY CANINE RESCUE",
@@ -5748,7 +5762,8 @@
    "zeffy.com",
    "chewy.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "NEXT CHAPTER PET RESCUE",
@@ -5891,7 +5906,8 @@
    "idealist.org",
    "petfinder.com",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "LITTLE WOODS ANIMAL SANCTUARY INC",
@@ -6007,7 +6023,8 @@
    "petfinder.com",
    "adoptapet.com",
    "petsmartcharities.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "RABBIT ANGELS RESCUE",
@@ -6085,13 +6102,15 @@
   "name": "WISE AND WONDERFUL FARMS LLC",
   "city": "Lewiston",
   "ein": "883420952",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "bbb.org",
    "localdifference.org",
    "farmsanctuary.org"
-  ]
+  ],
+  "note": "own site: lifetime livestock sanctuary, states it is not an adoption organization",
+  "from_guess": true
  },
  {
   "name": "SECOND CHANCE BIRD DOGS",
@@ -6843,7 +6862,8 @@
    "petfinder.com",
    "gofundme.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "THRIVING WILD COMPANION ANIMAL SANCTUARY",
@@ -7005,7 +7025,8 @@
    "adoptapet.com",
    "chewy.com",
    "givebutter.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PEPPERS HOPE DOG RESCUE",
@@ -7017,7 +7038,8 @@
    "petfinder.com",
    "adoptapet.com",
    "givebutter.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BUNNIES-R-US RESCUE INC",
