@@ -324,3 +324,11 @@ number in `search_lanes` (and `also_lanes`), run `python3 tools/rescue_guess_lef
 - `reread`: complete the record from its part and remove `"reread"` (see "Second reads" above).
 Work until the script prints 0 for all your states or the run's time is up; save and push after every 10. The 10-minute cap on
 California still applies. When all your states print 0, log "backlog clear" and stop.
+
+
+## Removing HOLD (Ward, Dec 8 2026: "when the sweep is all done you remove hold")
+This overrides "never delete that file". The sweep is done only when ALL of these are true, checked across every state in
+`irs_order.json`: no registry row has status `todo`; `python3 tools/rescue_guess_left.py <ST>` prints 0 guessed and 0 second
+reads for every state; no `recheck`ed rows are left. Then, and only then, the run that sees this: `git rm data/rescues/HOLD`,
+run `python3 build.py && python3 tools/site_check.py`, read one new rescue page, commit and push, and log "sweep complete, HOLD
+removed". If any state still has work, leave HOLD alone. Do not remove it for any other reason.
