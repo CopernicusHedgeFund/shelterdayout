@@ -599,5 +599,23 @@
    "DC": 0
   },
   "note": "lane 9 done: no groups left. Re-read search_lanes (NJ, IA, DE, DC): no todo rows. No searches run."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 9,
+  "step": "3a-0",
+  "groups_checked": 4,
+  "records_saved": 4,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "NJ": 0,
+   "IA": 0,
+   "DE": 0,
+   "DC": 0
+  },
+  "note": "No todo rows in IA, NJ, DE, DC. Completed 4 NJ guessed-site records from part 24 (Sammyvale, Mama Rhea, Peace4Paws, Res-Q-Pets). No searches run. Other guessed groups already had urls or were handled."
  }
 ]

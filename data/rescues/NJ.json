@@ -3442,8 +3442,40 @@
   "city": "Montclair",
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.sammyvale.org/",
+  "adopt_url": "https://www.sammyvale.org/adoptables",
+  "apply_url": "https://www.sammyvale.org/application",
+  "animals": "Cats",
+  "focus": "Kittens and cats from nearby cities",
+  "foster_based": true,
+  "serves": "Northern New Jersey (meet and greet at the Upper Montclair foster home)",
+  "founded": 2000,
+  "fees": "$100 per kitten, covering the 8-week vet visit, deworming and first distemper vaccine; spay/neuter done later at 5-6 months (rescue price $110 neuter, $140 spay through its vet)",
+  "meet": "Approved applicants visit the foster home in Upper Montclair for a meet and greet with the kittens.",
+  "about": "Sammyvale Animal Sanctuary is a small cat and kitten rescue in Upper Montclair, New Jersey, formed in 2000. It takes in homeless kittens and cats, many from streets in Newark, Irvington, Paterson and East Orange, many arriving in poor health and needing quick veterinary care. The kittens are socialized in foster homes in northern New Jersey and placed from 8 weeks old. Anyone looking to adopt a rescue kitten here applies first, gives a vet reference and meets the kittens at the foster home.",
+  "process": [
+   "Complete the adoption application and expect a reply within 3-4 days",
+   "The group checks your vet reference",
+   "Visit the foster home for a meet and greet with the kittens",
+   "Hear within about 3 days whether you are a match, then sign an adoption contract to neuter or spay by 6 months"
+  ],
+  "requirements": [
+   "Kittens go only to homes with children aged 8 or older",
+   "Vet reference",
+   "Sign a contract to spay or neuter by 6 months",
+   "Adopter must not re-home the pet themselves or take it to a shelter; contact the rescue first"
+  ],
+  "return_policy": "If the adoption does not work out, the adopter contacts Sammyvale first and gives it the chance to re-home the kitten.",
+  "included": [
+   "8-week vet visit",
+   "deworming",
+   "first distemper vaccine"
+  ],
+  "ages": "Kittens from 8 weeks; litter-mates preferred in pairs",
+  "phone": "973-722-9396",
+  "zip": "07043"
  },
  {
   "ein": "414554867",
@@ -3838,10 +3870,26 @@
   "city": "Hillsborough",
   "state": "NJ",
   "source": "irs",
-  "animals": "Dogs",
+  "animals": "Dogs, Cats",
   "apply_url": "https://form.jotform.com/252667939357172",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.mamarhea.org/",
+  "adopt_url": "https://www.petfinder.com/member/us/nj/hillsborough/mama-rhea-animal-rescue-inc-nj10005/",
+  "foster_url": "https://form.jotform.com/mamarheaanimalrescue/mama-rhea-foster-application-form",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Within 2 hours of Hillsborough, NJ",
+  "adopt_area_rule": "Only fosters and adopts within 2 hours of Hillsborough, NJ",
+  "meet": "Pets live with foster families, who can speak to each animal's behavior and quirks; applicants are put in touch after applying.",
+  "about": "Mama RHEA Animal Rescue is a volunteer-run dog and cat rescue in Hillsborough, New Jersey, and a registered 501(c)(3) nonprofit. Its animals live in foster homes, where foster parents learn each animal's strengths, behavior hurdles and quirks so the rescue can match every pet with the right adopter. It funds its work through donations and grants and adopts and fosters only within about two hours of Hillsborough. People can apply to adopt a rescue dog or cat, foster, or volunteer.",
+  "process": [
+   "Browse available pets on the rescue's Petfinder page",
+   "Complete the dog or cat adoption application (the group asks adopters to apply for both fostering and adoption)",
+   "The rescue contacts you to discuss a match with the foster family",
+   "Adoption is limited to homes within 2 hours of Hillsborough"
+  ],
+  "email_main": "mamarheaanimalrescue@gmail.com"
  },
  {
   "ein": "261575705",
@@ -7238,7 +7286,58 @@
   "city": "Westwood",
   "ein": "452616678",
   "source": "irs",
-  "checked_on": "2026-12-08"
+  "checked_on": "2026-12-08",
+  "url": "https://peace4paws.org",
+  "adopt_url": "https://peace4paws.org/adoption-process",
+  "apply_url": "https://peace4paws.org/adoption-application",
+  "foster_url": "https://peace4paws.org/foster-application",
+  "volunteer_url": "https://peace4paws.org/volunteer-opportunities",
+  "donate_url": "https://peace4paws.org/donate",
+  "events_url": "https://peace4paws.org/upcoming-events-1",
+  "animals": "Dogs",
+  "foster_based": true,
+  "focus": "Rescue dogs, including beagles; transports dogs from out of state",
+  "fees": "$500 for adult dogs, $535 for puppies; non-refundable after a two-week trial period",
+  "fee_table": [
+   {
+    "who": "Adult dogs",
+    "fee": "$500"
+   },
+   {
+    "who": "Puppies",
+    "fee": "$535"
+   }
+  ],
+  "home_visit": true,
+  "trial_adoption": "Two-week trial period; foster-to-adopt carries no fee until you decide to adopt",
+  "meet": "Applicants meet the dog with all family members present, bringing any resident dogs, usually at the home visit.",
+  "included": [
+   "vaccinations up to date",
+   "vet records",
+   "microchip info when available",
+   "most adults already spayed or neutered"
+  ],
+  "requirements": [
+   "Adoption application before meeting dogs",
+   "Home visit by a volunteer",
+   "All family members present at the meeting",
+   "Bring current dogs to meet",
+   "Spay or neuter (puppies by about 6 months) with proof sent to the rescue",
+   "Register the dog in your town"
+  ],
+  "transport": "Volunteers transport dogs in from other states (for example drop-offs to Best Friends in Chestnut Ridge, New York).",
+  "about": "Peace4Paws is a dog rescue in Westwood, New Jersey that places rescue dogs, including beagles and puppies, with adopters and foster homes. People apply first, then a volunteer does a home visit and the family meets the dog before signing an adoption contract with vet records. Adult dogs are $500 and puppies $535, with a two-week trial period. The group also runs benefit events and relies on volunteers for transport and fostering.",
+  "process": [
+   "Complete the adoption application before meeting any dogs",
+   "A volunteer visits your home to check fencing and hazards",
+   "Meet the dog with all family members and any current dogs",
+   "Sign the adoption contract with the dog's vet records and pay the adoption donation",
+   "Two-week trial period, then spay or neuter proof as the contract requires"
+  ],
+  "email_main": "peace4pawspresident@gmail.com",
+  "phone": "201-280-8696",
+  "zip": "07675",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "NJ",
@@ -7622,7 +7721,44 @@
   "city": "Lawrence Twp",
   "ein": "421692502",
   "source": "irs",
-  "checked_on": "2026-12-08"
+  "checked_on": "2026-12-08",
+  "url": "https://resqpets.org",
+  "adopt_url": "https://resqpets.org/adopt/",
+  "apply_url": "https://resqpets.org/adopt/application/",
+  "volunteer_url": "https://resqpets.org/volunteer/",
+  "donate_url": "https://www.resqpets.org/donate/",
+  "animals": "Dogs, Cats",
+  "focus": "Small breed dogs (about 20 lb or less) and cats",
+  "foster_based": true,
+  "founded": 2006,
+  "serves": "Within a 20 mile radius of Hamilton, NJ",
+  "adopt_area_rule": "Adopts only within a 20 mile radius of Hamilton, NJ",
+  "home_visit": true,
+  "requirements": [
+   "Veterinary reference if applicable",
+   "Personal reference",
+   "Home visit",
+   "Meet and greet with current pets if applicable"
+  ],
+  "included": [
+   "spay/neuter before adoption",
+   "up-to-date vaccinations"
+  ],
+  "sources": "Local shelters, owner surrenders, and puppy and kitten mills",
+  "meet": "Available pets are posted on the rescue's Facebook page; applicants meet them after applying.",
+  "about": "Res-Q-Pets is a volunteer small breed dog and cat rescue founded in 2006 in Hamilton Township, New Jersey. Its animals come from local shelters, owner surrenders and puppy and kitten mills. Small dogs here weigh about 20 pounds or less at full size. Dogs and cats are vaccinated and spayed or neutered before adoption, and the group adopts only within about 20 miles of Hamilton. Adopters apply, give references, and have a home visit.",
+  "process": [
+   "Check the rescue's Facebook page for available small dogs and cats",
+   "Submit the application",
+   "Provide veterinary and personal references",
+   "Home visit and meet-and-greet with current pets",
+   "Pay the adoption fee, which helps cover spay/neuter and vaccines"
+  ],
+  "email_main": "info@resqpets.org",
+  "phone": "609-944-8866",
+  "mailing": "PO Box 9182, Hamilton, NJ 08650",
+  "zip": "08650",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "NJ",
