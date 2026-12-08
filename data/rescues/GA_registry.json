@@ -2618,7 +2618,8 @@
   "name": "LITTLE BIT OF HEAVEN RESCUE INC",
   "city": "Dalton",
   "ein": "861841992",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "MADISON OGLETHORPE ANIMAL SHELTER INC",
@@ -2680,7 +2681,8 @@
    "petfinder.com",
    "adoptapet.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ECHOTA FARM",
@@ -2747,19 +2749,21 @@
    "adoptapet.com",
    "bestfriends.org",
    "benevity.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WATCH AND WARD RESCUE SOCIETY",
   "city": "Dewy Rose",
   "ein": "824244605",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ANIMAL RESCUE ALLIANCE INC",
@@ -2795,7 +2799,8 @@
    "petfinder.com",
    "douglasnow.com",
    "kinship.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "DOODLE S DOG HOUSE INC",
@@ -2862,26 +2867,29 @@
    "petfinder.com",
    "adoptapet.com",
    "patch.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ROTTS N PUPS RESCUE INC",
   "city": "Douglasville",
   "ein": "800472551",
-  "status": "done",
+  "status": "not_rescue",
   "recheck": "2026-12-06",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "chewy.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SECOND CHANCE GREYHOUNDS INC",
   "city": "Douglasville",
   "ein": "264036169",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SILVERLININGS ANIMAL RESCUE INC",
@@ -3068,7 +3076,8 @@
    "petfinder.com",
    "idealist.org",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ARTEMIS HOUSE INC",
@@ -3122,7 +3131,8 @@
    "adoptapet.com",
    "jotform.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ROXYS SECOND HOPE LIMITED",
@@ -3200,7 +3210,8 @@
   "name": "FAYETTE HUMANE SOCIETY INC",
   "city": "Fayetteville",
   "ein": "581592706",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "RESCUECATS INC",
@@ -3441,7 +3452,8 @@
    "gudsy.org",
    "causeiq.com",
    "mapquest.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "DIRT ROAD DOGGIES RESCUE",
@@ -3453,7 +3465,8 @@
    "petfinder.com",
    "adoptapet.com",
    "gagives.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "THE CAT FARM INC",
@@ -3525,7 +3538,8 @@
    "chewy.com",
    "petfinder.com",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MAVROUDIS POODLE RESCUE INC",
@@ -3537,7 +3551,8 @@
    "chewy.com",
    "welovedoodles.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MUTTY PAWS RESCUE GA INC",
@@ -3725,13 +3740,14 @@
   "name": "PASTURE WILDEST DREAMS",
   "city": "Harlem",
   "ein": "414189497",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "bestfriends.org",
    "localharvest.org",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HART COUNTY ANIMAL RESCUE INC",
@@ -3869,7 +3885,8 @@
   "name": "BRANTLEY ANIMAL RESCUE COALITION INC",
   "city": "Hortense",
   "ein": "463288603",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "GATORS DOGGY GROUNDS INC",
@@ -3971,7 +3988,8 @@
    "petfinder.com",
    "adoptapet.com",
    "trackabeast.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MUSH RESCUE INC",
@@ -3989,7 +4007,8 @@
    "petfinder.com",
    "adoptapet.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CATVOCATE INC",
@@ -4248,7 +4267,8 @@
    "petfinder.com",
    "adoptapet.com",
    "hartcountyga.gov"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BONNIE INC",

@@ -3406,44 +3406,132 @@
   "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Little Bit Of Heaven Rescue Inc",
+  "org": "Little Bit Of Heaven Rescue",
   "city": "Dalton",
+  "url": "https://littlebitofheavenrescue.com",
+  "animals": "Cats",
+  "focus": "Cats of Whitfield County and surrounding areas, tested and vaccinated against FeLV and FIV before adoption",
+  "serves": "Whitfield County, Georgia and surrounding area",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "email_main": "littlebitofheavenrescue@gmail.com",
+  "phone": "706-313-8671",
+  "zip": "30720",
+  "included": [
+   "FeLV and FIV testing",
+   "FeLV/FIV, FVRCP and rabies vaccines",
+   "spay/neuter"
+  ],
+  "special": "Vetting averages about $180 per cat before adoption",
+  "about": "Little Bit of Heaven Rescue is a licensed 501(c)(3) cat rescue in Dalton, Georgia that rescues, rehabilitates and rehomes cats from Whitfield County and nearby areas. Its owner has rescued cats since 2008. Unlike many rescues, it tests every cat for FeLV and FIV and vaccinates for FeLV/FIV, FVRCP and rabies, plus spay or neuter, before adoption, which it says costs about $180 per cat. Adopters use an online application and pay the fee online.",
+  "reread": true,
   "ein": "861841992",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "zip": "30721"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Second Chance Greyhounds Inc",
+  "org": "Second Chance Greyhounds",
   "city": "Douglasville",
+  "url": "https://www.secondchancegreyhounds.org/",
+  "animals": "Dogs",
+  "focus": "Retired racing greyhounds trained in Georgia prison partnership programs",
+  "serves": "Georgia",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "breeds": [
+   "Greyhound"
+  ],
+  "fees": "$1,500 for prison-program graduates; $600 for greyhounds returned to the rescue; $200 for seniors 7 and older",
+  "included": [
+   "microchip with lifetime Found Animals registration"
+  ],
+  "home_visit": true,
+  "email_main": "info@secondchancegreyhounds.org",
+  "special": "Prison-program dogs are trained for the AKC Canine Good Citizen test",
+  "about": "Second Chance Greyhounds is an all-volunteer nonprofit in Douglasville, Georgia that places retired racing greyhounds. Its main program partners with Georgia correctional facilities where inmates foster and train the dogs, so they arrive in homes with good manners and prepared for the AKC Canine Good Citizen test. Fees are $1,500 for program graduates, $600 for returned dogs and $200 for seniors. Applicants hear back within 48 hours, a home visit is required, and applications stay valid for six months.",
+  "process": [
+   "Complete the application to adopt",
+   "Adoption committee contacts you within 48 hours",
+   "Home visit",
+   "Match with a greyhound and pay the non-refundable fee"
+  ],
   "ein": "264036169",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "zip": "30134"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Fayette Humane Society Inc",
+  "org": "Fayette Humane Society",
   "city": "Fayetteville",
+  "url": "https://fayettehumane.org",
+  "animals": "Dogs, Cats",
+  "focus": "All-volunteer humane society: spay/neuter programs, rehoming and adoption, with all pets in foster care",
+  "serves": "Fayette County, Georgia and surrounding areas",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "mailing": "PO Box 244, Fayetteville, GA 30214",
+  "zip": "30214",
+  "requirements": [
+   "Current pets spayed or neutered and up to date on shots",
+   "Dogs in the home on heartworm prevention",
+   "Vet history and landlord contact if renting"
+  ],
+  "meet": "Once approved, meet the pet at one of the Adoption Days at PetSmart in Peachtree City (2701 GA-54).",
+  "partner_locations": [
+   {
+    "name": "PetSmart Peachtree City",
+    "city": "Peachtree City",
+    "when": "Adoption Days"
+   }
+  ],
+  "services": [
+   "spay/neuter programs",
+   "community education"
+  ],
+  "surrender": "Receives many surrender requests; usually full",
+  "about": "Fayette Humane Society is an all-volunteer nonprofit in Fayetteville, Georgia. It runs spay and neuter programs, rehoming and adoption services and community outreach for Fayette County. Every pet lives in a foster home before adoption. All adoptions go through an application, with vet and landlord checks, and approved applicants meet the pet at an Adoption Day at the Peachtree City PetSmart. The group says it is usually full and needs foster parents.",
+  "process": [
+   "Complete the adoption application (current pets must be fixed and vaccinated)",
+   "Group checks your vet history and landlord",
+   "Once approved, meet the pet at an Adoption Day at PetSmart in Peachtree City",
+   "Complete the adoption"
+  ],
   "ein": "581592706",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "zip": "30214"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Brantley Animal Rescue Coalition Inc",
+  "org": "Brantley Animal Rescue Coalition",
   "city": "Hortense",
+  "url": "https://www.brantleyanimalrescuecoalition.com/",
+  "animals": "Dogs, Cats",
+  "focus": "Rescue in Brantley County, with a boarding and grooming business that funds it",
+  "serves": "Brantley County and Southeast Georgia",
+  "founded": 2011,
+  "foster_based": false,
+  "requirements": [
+   "Online application with no application fee; apply once to see if you qualify",
+   "Fenced yard or invisible fence questions",
+   "Hours the pet will be alone and crating"
+  ],
+  "app_fee": "None",
+  "about": "Brantley Animal Rescue Coalition (BARC) is a Hortense, Georgia rescue celebrating 15 years of work for dogs and cats in Brantley County. It lists adoptable dogs on Petfinder and runs a boarding and grooming business, BARC Bed and Bath, whose proceeds support the rescue. Its adoption application is a one-time form to see if you qualify, carries no application fee, is answered within 24 hours, and the adoption fee is paid only after you decide to adopt; discounts are offered to health care workers and first responders.",
+  "process": [
+   "Complete the one-time adoption application (no fee)",
+   "BARC responds within 24 hours",
+   "Choose a pet and meet it",
+   "Pay the adoption fee once you decide to adopt"
+  ],
   "ein": "463288603",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "zip": "31543"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -5259,13 +5347,44 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Dawson County Humane Society Inc",
+  "org": "Dawson County Humane Society",
   "city": "Dawsonville",
+  "url": "https://dawsoncountyhumanesociety.org",
+  "animals": "Dogs, Cats",
+  "focus": "Community shelter with adoption, microchipping and foster program",
+  "serves": "Dawson County, Georgia",
+  "founded": 2008,
+  "foster_based": false,
+  "phone": "706-265-9160",
+  "hours": "Tue to Sat 11:00am-4:30pm; closed Sunday and Monday",
+  "fees": "Puppies $220, adult dogs $160, seniors $80, bonded dog pair $200; kittens $120, adult cats $100, bonded cat pair $150; pure or unique breeds vary",
+  "included": [
+   "spay/neuter",
+   "initial vaccines",
+   "dewormer",
+   "heartworm test for dogs over 6 months and monthly preventative"
+  ],
+  "requirements": [
+   "Adopters 18 or older",
+   "Complete an adoption questionnaire",
+   "Sign an adoption contract"
+  ],
+  "services": [
+   "microchipping $20"
+  ],
+  "placed": "About 5,000 lives saved since 2008",
+  "about": "Dawson County Humane Society runs a shelter in Dawsonville, Georgia, open Tuesday to Saturday from 11:00am to 4:30pm. It lists adoptable dogs and cats and says it has saved about 5,000 animals since 2008. Fees are $220 for puppies, $160 for adult dogs, $80 for seniors, $120 for kittens and $100 for adult cats, with bonded-pair discounts, and include spay or neuter, first vaccines and deworming. The shelter also offers microchipping for $20 and takes foster volunteers.",
+  "process": [
+   "Browse the adoptable dogs and cats on the website",
+   "Complete the adoption questionnaire (adopters must be 18 or older)",
+   "Sign the adoption contract",
+   "Pay the adoption fee and take your pet home"
+  ],
   "ein": "753054671",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -5286,22 +5405,37 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Paws Atlanta Incorporated",
+  "org": "PAWS Atlanta",
   "city": "Decatur",
+  "url": "https://www.pawsatlanta.org/",
+  "animals": "Dogs, Cats",
+  "focus": "No-kill shelter in metro Atlanta with foster program, pet food bank and low-cost vaccine clinics",
+  "serves": "Metro Atlanta",
+  "foster_based": false,
+  "address": "5287 Covington Highway, Decatur, GA 30035",
+  "zip": "30035",
+  "email_main": "info@pawsatlanta.org",
+  "phone": "770-593-1155",
+  "placed": "819 animals adopted in 2025",
+  "active_fosters": "518 animals in foster homes in 2025",
+  "services": [
+   "low-cost vaccine clinics every other Sunday",
+   "pet food bank",
+   "microchipping"
+  ],
+  "meet": "After your application is approved, visit during open hours; pets in foster need appointments made in advance.",
+  "about": "PAWS Atlanta is a no-kill animal shelter on Covington Highway in Decatur, Georgia serving metro Atlanta. In 2025 it reported 819 adoptions, 518 animals in foster homes, more than 3,000 pounds of food from its pet food bank and 1,378 pets vaccinated at low-cost clinics. Adoption requires an approved application. Dogs are met in a structured tour of the kennels, foster pets by appointment, and fees vary by species and age.",
+  "process": [
+   "Submit an adoption application and wait for approval",
+   "Visit the shelter during open hours, or book an appointment for a foster pet",
+   "Meet the dog or cat that fits your home",
+   "Pay the adoption fee, which covers vaccinations, spay/neuter and microchip"
+  ],
   "ein": "586074088",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "state": "GA",
-  "org": "Watch And Ward Rescue Society",
-  "city": "Dewy Rose",
-  "ein": "824244605",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -5322,13 +5456,27 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Coffee Cause For Paws Inc",
+  "org": "Coffee Cause for Paws",
   "city": "Douglas",
+  "url": "https://coffeecauseforpaws.com",
+  "animals": "Dogs, Cats",
+  "focus": "Foster-only animal welfare group; every animal lives with a foster",
+  "serves": "Douglas, Georgia area",
+  "foster_based": true,
+  "email_main": "coffeecauseforpaws@gmail.com",
+  "included": [
+   "spay/neuter",
+   "vetting",
+   "microchip"
+  ],
+  "foster_terms": "The group pays for everything a foster pet needs, including food; no cost to fosters",
+  "about": "Coffee Cause for Paws is a private nonprofit animal welfare group in Douglas, Georgia. It has no facility, so every dog or cat must go to a foster home before it can be taken in, and the group pays all of a foster's costs, even food. Animals are spayed or neutered, vetted and microchipped before adoption. People send an adoption application through the site's contact form and can see available pets and events there.",
+  "reread": true,
   "ein": "581945686",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -5358,22 +5506,30 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Purrfect Peaches Cat Rescue Inc",
+  "org": "Purrfect Peaches Cat Rescue",
   "city": "Douglasville",
+  "url": "https://www.purrfectpeaches.org/",
+  "animals": "Cats",
+  "focus": "Fully volunteer cat rescue pulling cats and kittens from local shelters",
+  "serves": "Douglas County, Georgia",
+  "founded": 2015,
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "placed": "Over 7,500 cats and kittens since 2015",
+  "sources": "Local animal shelters",
+  "meet": "Adoption volunteers schedule a meet and greet after you apply; cats are also shown at a rescue house and a PetSmart adoption center.",
+  "about": "Purrfect Peaches Cat Rescue is a fully volunteer 501(c)(3) in Douglas County, Georgia that rescues unwanted cats and kittens from local shelters, many from the euthanasia list. Since 2015 it says it has found homes for over 7,500 cats with PetSmart Charities support. Cats are adopted first come, first served: an application reserves a kitty with no obligation until an adoption volunteer arranges a meet and greet.",
+  "process": [
+   "Browse available cats on the Adopt page",
+   "Fill out an adoption application for a specific cat",
+   "An adoption volunteer contacts you to schedule a meet and greet",
+   "Complete the adoption"
+  ],
   "ein": "562561199",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "state": "GA",
-  "org": "Rotts N Pups Rescue Inc",
-  "city": "Douglasville",
-  "ein": "800472551",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -5457,13 +5613,52 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Furballs Of Atlanta Inc",
+  "org": "Furballs Cat Rescue",
   "city": "Ellenwood",
+  "url": "https://furballscatrescue.org/",
+  "animals": "Cats",
+  "focus": "Foster-based cat rescue in Greater Atlanta with adoption partner locations",
+  "serves": "Greater Atlanta, Georgia",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "combo test",
+   "deworming",
+   "microchip with registration"
+  ],
+  "requirements": [
+   "Kittens under 6 months adopted with a littermate or into a home with another cat",
+   "Cats must never be surrendered to other organizations or shelters"
+  ],
+  "trial_adoption": "Selective foster-to-adopt trials for kittens too young to be fixed, at the adoption team's discretion",
+  "partner_locations": [
+   {
+    "name": "Pet Supermarket Midtown",
+    "city": "Atlanta"
+   },
+   {
+    "name": "Pet Supermarket Decatur",
+    "city": "Decatur"
+   },
+   {
+    "name": "Pet Supermarket McDonough",
+    "city": "McDonough"
+   }
+  ],
+  "about": "Furballs Cat Rescue is a foster-based 501(c)(3) cat rescue serving Greater Atlanta from Ellenwood, Georgia. All cats offered for adoption are fixed, vaccinated, combo tested, dewormed and microchipped with registration. Applicants submit an application for the cats they like, and the team typically reviews it the same or next day. Kittens under six months must go home with a littermate or another cat, and cats can be met at partner locations including several Pet Supermarket stores.",
+  "process": [
+   "Submit an application for the cat or cats you like",
+   "Application reviewed, usually the same or next day",
+   "Meet the cats, including at a partner location",
+   "Complete the adoption"
+  ],
   "ein": "990702314",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -5475,13 +5670,31 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Sherry Saving Discarded Dogs Inc",
+  "org": "Sherry Saving Discarded Dogs",
   "city": "Ellijay",
+  "url": "https://www.sherrysavingdiscardeddogs.com/",
+  "apply_url": "https://www.sherrysavingdiscardeddogs.com/",
+  "animals": "Dogs, Cats",
+  "focus": "Dogs and kittens placed after an application and sometimes a home visit",
+  "serves": "Georgia",
+  "home_visit": true,
+  "requirements": [
+   "Approved application before adopting",
+   "Co-applicant or backup caregiver required",
+   "Home visit or photos of your home in some cases"
+  ],
+  "about": "Sherry Saving Discarded Dogs is a rescue in Ellijay, Georgia that places dogs, puppies and kittens through an online application. The team receives the application within 24 hours and the review can take several days, with pictures of your home or a home visit. Applicants must name a co-applicant or backup caregiver, a single dog can have several applicants, and the fee is paid by cash or card on adoption.",
+  "process": [
+   "Complete and sign the dog or kitten adoption application",
+   "Application review, with photos of your home or a home visit when needed",
+   "Respond quickly to any requests for more information",
+   "Approval, then pay the fee by cash or card"
+  ],
   "ein": "414855920",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -5612,22 +5825,62 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Angel Dog Rescue Inc",
+  "org": "Angel Dog Rescue",
   "city": "Georgetown",
+  "url": "https://angeldogrescue.com",
+  "animals": "Dogs",
+  "focus": "Special-needs, foster-based dog rescue that transports dogs to partner rescues",
+  "serves": "Georgetown, Georgia; dogs often placed through out-of-state partner rescues",
+  "foster_based": true,
+  "transport": "Since 2007 mainly transports dogs to rescues in places with better adoption prospects; reports 63 dogs sent out of state in one month",
+  "included": [
+   "vaccinations",
+   "spay/neuter",
+   "treatment for injuries and disease",
+   "flea, tick, worm and heartworm prevention"
+  ],
+  "special": "Vet costs run at least about $150 per dog and often over $500",
+  "about": "Angel Dog Rescue is a special-needs, foster-based dog rescue in Georgetown, Georgia, named for an abandoned redbone coonhound who looked after dumped puppies. Dogs are treated for illness or injury, vaccinated, and spayed or neutered, and kept on parasite prevention while in foster care. Because local adoption prospects are poor, the group mainly transports dogs to other rescues out of state. Adopters complete an application for screening and sign a contract.",
+  "process": [
+   "Download and complete the adoption application",
+   "Return it by email or mail for screening",
+   "Meet the dog",
+   "Sign the adoption contract"
+  ],
   "ein": "571236932",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
   "org": "Dirt Road Doggies Rescue",
   "city": "Gillsville",
+  "url": "https://dirtroaddoggiesrescue.org",
+  "animals": "Dogs",
+  "focus": "Foster-based dog rescue with a stringent adoption process",
+  "serves": "Georgia",
+  "foster_based": true,
+  "email_main": "contact.drdr@gmail.com",
+  "home_visit": true,
+  "requirements": [
+   "Personal and vet references",
+   "Home visit by a member",
+   "Meet and greet with the whole family"
+  ],
+  "surrender": "Takes owner-surrendered dogs depending on circumstances",
+  "about": "Dirt Road Doggies Rescue in Gillsville, Georgia places dogs from foster homes, listing its adoptable dogs through Petstablished. Adopters complete an online application with personal and vet references, receive a home visit from a member, and then attend a meet and greet where the whole family meets the dog. The group also takes owner-surrendered dogs depending on the circumstances and is always looking for foster homes.",
+  "process": [
+   "Pick a dog and complete the online adoption application with personal and vet references",
+   "Schedule and pass a home visit with a member",
+   "Meet and greet with the whole family",
+   "Finalize the adoption"
+  ],
   "ein": "475058771",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -5666,22 +5919,42 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Boop The Snoot Rescue Inc",
+  "org": "Boop the Snoot Rescue",
   "city": "Grayson",
+  "url": "https://www.boopthesnootrescue.org/",
+  "animals": "Dogs",
+  "focus": "Foster-based rescue saving dogs from death row in Gwinnett County",
+  "serves": "Gwinnett County and surrounding areas, Georgia",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "email_main": "rescue@boopthesnootrescue.org",
+  "about": "Boop the Snoot Rescue is a foster-based 501(c)(3) dog rescue in Grayson, Georgia that saves dogs from death row in Gwinnett County. It aims to lower the euthanasia rate in the area through adoption, education, fostering and donations. The site has separate foster and adoption applications, an adoption contract and a foster-to-adopt contract, and a list of adoptable dogs.",
+  "reread": true,
   "ein": "991888955",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Mavroudis Poodle Rescue Inc",
+  "org": "Mavroudis Poodle Rescue",
   "city": "Grayson",
+  "url": "https://www.mavroudispoodlerescue.org/",
+  "animals": "Dogs",
+  "focus": "Poodles and poodle mixes",
+  "serves": "Atlanta, Georgia area",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "breeds": [
+   "Poodle"
+  ],
+  "about": "Mavroudis Poodle Rescue is a poodle-focused nonprofit in Grayson, Georgia started by a couple after they lost their own poodles, to help poodles in shelters. It works with local veterinarians and spay and neuter clinics, accepts foster volunteers, and has an adoption application and donation wish lists on its site. Its website says it is still building its adoption pages.",
+  "reread": true,
   "ein": "991530549",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -5769,15 +6042,6 @@
   "org": "Unleash The Love Limited",
   "city": "Hampton",
   "ein": "994313926",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
-  "org": "Pasture Wildest Dreams",
-  "city": "Harlem",
-  "ein": "414189497",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -5918,22 +6182,77 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Barkville Dog Rescue Inc",
+  "org": "BarkVille Dog Rescue",
   "city": "Jasper",
+  "url": "https://www.barkvilledogrescue.org/",
+  "animals": "Dogs",
+  "focus": "100 percent volunteer, foster-based dog rescue",
+  "serves": "Georgia",
+  "founded": 2016,
+  "foster_based": true,
+  "email_main": "Tracy@barkvilledogrescue.org",
+  "phone": "470-610-3703",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip",
+   "necessary veterinary care"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "Adoption interview",
+   "Veterinary and personal reference checks",
+   "Home visit before the adoption is final"
+  ],
+  "sources": "Shelters, where dogs arrive as strays or owner surrenders",
+  "about": "BarkVille Dog Rescue is a 100 percent volunteer, foster-based dog rescue in Jasper, Georgia that has been placing dogs since 2016. Most dogs come from shelters as strays or owner surrenders and live in foster homes until adopted, spayed or neutered, vaccinated and microchipped. Its adoption process runs from application and interview to meet and greet, vet and personal reference checks and a home visit, and the group reserves the right to deny an application.",
+  "process": [
+   "Complete the adoption application and interview",
+   "Meet and greet with a BarkVille team member",
+   "Veterinary and personal reference checks",
+   "Home visit",
+   "Pay the adoption fee online and finalize"
+  ],
   "ein": "812919918",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Pickens Animal Rescue Inc",
+  "org": "Pickens Animal Rescue",
   "city": "Jasper",
+  "url": "https://www.pickensanimalrescue.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Rescue ranch, thrift store and vet hospital; spay/neuter programs",
+  "serves": "Pickens County, Georgia",
+  "foster_based": false,
+  "fees": "$150 for most dogs and $75 for most cats",
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccines",
+   "microchip",
+   "initial exam",
+   "heartworm and flea/tick prevention and tests"
+  ],
+  "return_policy": "A full adoption refund is returned if the adoption is voided within the trial period; if you can no longer keep a PAR pet, contact the rescue to help rehome it",
+  "services": [
+   "spay/neuter programs",
+   "thrift store",
+   "PAR vet hospital"
+  ],
+  "about": "Pickens Animal Rescue in Jasper, Georgia works to find homes for abandoned and abused animals in its community and to cut pet overpopulation with spay and neuter programs. Animals wait at its Rescue Ranch, and an adopted pet's space is quickly filled by another. The fee is $150 for most dogs and $75 for most cats and covers spay or neuter, vaccines, a microchip, an exam and heartworm and flea prevention. A trial period allows a full refund if the adoption is voided.",
+  "process": [
+   "Browse the adoptable pets at the Rescue Ranch",
+   "Complete a simple adoption form at the time of adoption",
+   "Pay the adoption fee, which covers vetting",
+   "Take your pet home with a trial period refund option"
+  ],
   "ein": "582341670",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -6080,13 +6399,40 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Northeast Georgia Animal Shelter Inc",
+  "org": "Northeast Georgia Animal Shelter",
   "city": "Lavonia",
+  "url": "https://www.negas.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Nonprofit shelter serving Franklin and Hart Counties with a rescue transport program",
+  "serves": "Franklin and Hart Counties, Georgia",
+  "nonprofit": "non-profit corporation",
+  "foster_based": false,
+  "fees": "Cats and kittens $75; adult dogs $100; puppies under 6 months $150",
+  "included": [
+   "rabies vaccine",
+   "first exam",
+   "spay/neuter or certificate",
+   "deworming",
+   "first vaccines"
+  ],
+  "surrender": "Owner surrenders by appointment only, from residents of the two-county service area",
+  "transport": "Rescue Transport Program moves animals to rescue partners with better adoption odds",
+  "services": [
+   "Community Cat Diversion program",
+   "loans live traps for feral cats"
+  ],
+  "about": "Northeast Georgia Animal Shelter in Lavonia is a nonprofit corporation serving Franklin and Hart Counties. It holds stray and surrendered animals for owners to reclaim, adopts them out, rescues them through partners and runs a rescue transport program. Adoption fees are $75 for cats and kittens, $100 for adult dogs and $150 for puppies and include a rabies vaccine, first exam, spay or neuter, deworming and first vaccines. Owner surrenders need an appointment, and a community cat program offers spay and neuter for feral cats.",
+  "process": [
+   "Browse the adoptable animals on the website",
+   "Visit the shelter to meet the pet",
+   "Pay the adoption fee",
+   "Take your pet home with its spay/neuter certificate or surgery done"
+  ],
   "ein": "581777784",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
