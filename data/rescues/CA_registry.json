@@ -9334,8 +9334,13 @@
   "name": "HEAVENS RANCH",
   "city": "Norco",
   "ein": "300539940",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "activityhero.com",
+   "madbarn.com",
+   "philanthropy.org"
+  ]
  },
  {
   "name": "KITTY CAMP CORPORATION",
@@ -9353,29 +9358,49 @@
   "name": "SOCAL SURVIVING STRAYS ANIMAL RESCUE",
   "city": "Norco",
   "ein": "334466512",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "SOOTYS HOUSE",
   "city": "Norco",
   "ein": "994959286",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bizfileonline.sos.ca.gov",
+   "petfinder.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "SUNNY OASIS RESCUE",
   "city": "Norco",
   "ein": "680636290",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "TR RANCH RESCUE INCOPORATED",
   "city": "Norco",
   "ein": "844468052",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "charitynavigator.org",
+   "madbarn.com"
+  ]
  },
  {
   "name": "ACRE ANIMAL RESCUE INC",
@@ -9501,8 +9526,13 @@
   "name": "AUSTRALIAN CATTLE DOG RESCUE INC",
   "city": "Paso Robles",
   "ein": "330923170",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "HORSEPOWER SANCTUARIES",
@@ -9533,8 +9563,13 @@
   "name": "SECOND WIND RESCUE INC",
   "city": "Paso Robles",
   "ein": "452901565",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "every.org",
+   "guidestar.org"
+  ]
  },
  {
   "name": "SOS ANIMAL HELP INC",
@@ -9976,8 +10011,13 @@
   "name": "ORPHAN KITTEN PROJECT AT UC DAVIS",
   "city": "Davis",
   "ein": "472073385",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "aggielife.ucdavis.edu",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PUREBREDS PLUS CAT RESCUE",
@@ -10055,8 +10095,13 @@
   "name": "LUCKYKATS",
   "city": "Elk Grove",
   "ein": "871724704",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "NORCAL SHELTIE RESCUE INC",
@@ -10097,8 +10142,13 @@
   "name": "BRIE-SKYE-MICKEY RESCUE",
   "city": "Encino",
   "ein": "823847335",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "propublica.org",
+   "petsmartcharities.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "CATS & CANINES INC",
@@ -10160,8 +10210,13 @@
   "name": "SOULMATE RESCUE",
   "city": "Encino",
   "ein": "992280316",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "jotform.com"
+  ]
  },
  {
   "name": "SOUTHERN CALIFORNIA SHIBA INU RESCUE INC",
@@ -10190,8 +10245,13 @@
   "name": "ANIMALS NEED U RESCUE",
   "city": "Fullerton",
   "ein": "474261647",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "BELIEVE RIVERSIDE RANCH",
@@ -10224,8 +10284,10 @@
   "name": "NOBLE FRIENDS FOUNDATION FOR OC ANIMAL CARE",
   "city": "Fullerton",
   "ein": "383801007",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "recheck": "2026-12-07",
+  "q": 1,
+  "note": "Foundation supporting OC Animal Care (public shelter); no own rescue"
  },
  {
   "name": "QTEE PAWSOME COMPANIONS",
