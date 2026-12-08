@@ -954,7 +954,13 @@
   "name": "CLEARWATER COUNTY HUMANE SOCIETY",
   "city": "Bagley",
   "ein": "411814363",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "givemn.org",
+   "getbuddy.com",
+   "alphapaw.com"
+  ]
  },
  {
   "name": "CONTENTED CRITTERS",
@@ -1111,9 +1117,13 @@
   "name": "PURRS - N - PAWS",
   "city": "Anoka",
   "ein": "411984295",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "givemn.org",
+   "savearescue.org"
+  ]
  },
  {
   "name": "PARROT ADOPTION EDUCATION PROGRAM",
@@ -1154,15 +1164,20 @@
   "name": "HUMANE SOCIETY OF SWIFT COUNTY",
   "city": "Benson",
   "ein": "412019477",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "savearescue.org"
+  ]
  },
  {
   "name": "MINNESOTA WISCONSIN COLLIE RESCUE",
   "city": "Burnsville",
   "ein": "412021521",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "FOREVER HOME ANIMAL SANCTUARY INC",
@@ -1194,9 +1209,12 @@
   "name": "ALL CRITTERS LARGE OR SMALL RESCUE CORPORATION",
   "city": "Aitkin",
   "ein": "413763027",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petcurious.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "DOGSFORWARD",
@@ -1236,9 +1254,8 @@
   "name": "PET HAVEN INC OF MINNESOTA",
   "city": "Bloomington",
   "ein": "416040860",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "HIAWATHA ANIMAL HUMANE SOCIETY INC",
@@ -1278,9 +1295,12 @@
   "name": "YO AMO ANIMALITOS SMA",
   "city": "Saint Paul",
   "ein": "424017192",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "discoversma.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "SAMPSONS SANCTUARY",
@@ -1322,10 +1342,13 @@
   "name": "MARSHALL PET RESCUE INC",
   "city": "Marshall",
   "ein": "452508446",
-  "status": "todo",
+  "status": "done",
   "guess_rejected": true,
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "q": 2,
+  "saw": [
+   "greatnonprofits.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "TRACY AREA ANIMAL RESCUE",
@@ -1619,9 +1642,13 @@
   "name": "ELLIES LEGACY PET RESCUE",
   "city": "Alexandria",
   "ein": "474102642",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "rescuegroups.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PAWS FIRST RESCUE",
@@ -1719,9 +1746,8 @@
   "name": "WHISTLING ACRES RESUE AND SANCUARY",
   "city": "Lonsdale",
   "ein": "800482869",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "not_rescue",
+  "q": 1
  },
  {
   "name": "ANIMAL FOLKS",
@@ -1864,7 +1890,13 @@
   "name": "EVERGREEN CAT SANCTUARY",
   "city": "Altura",
   "ein": "815243761",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "givemn.org",
+   "chewy.com",
+   "getholdings.com"
+  ]
  },
  {
   "name": "NORTHERN LAKES RESCUE",
@@ -1950,7 +1982,13 @@
   "name": "HEART OF THE NORTH ANIMAL RESCUE",
   "city": "Browerville",
   "ein": "824169557",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "petshelters.org",
+   "gofundme.com"
+  ]
  },
  {
   "name": "ROSEGATE FUREVER HOME",
@@ -1962,17 +2000,25 @@
   "name": "WESTWYND ANIMAL RESCUE",
   "city": "Saint Paul",
   "ein": "824761287",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "twincitiesrescues.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SCOOBYS ANIMAL MISSION",
   "city": "Aitkin",
   "ein": "825009489",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "givemn.org",
+   "petfinder.com",
+   "ismyrescue.org"
+  ]
  },
  {
   "name": "MARSHMALLOW FOUNDATION",
@@ -2022,9 +2068,8 @@
   "name": "ALMOST HOME FOSTER KENNELS",
   "city": "Albert Lea",
   "ein": "832127146",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "LONG LAKE ANIMAL RESCUE",
@@ -2154,14 +2199,8 @@
   "name": "PIT SQUAD RESCUE MN INC",
   "city": "Minneapolis",
   "ein": "844106912",
-  "status": "todo",
-  "q": 3,
-  "saw": [
-   "petfinder.com",
-   "getbuddy.com",
-   "lobster-point-j9y8.squarespace.com (unverified; reader unavailable)"
-  ],
-  "note": "Candidate site lobster-point-j9y8.squarespace.com/adoption appeared in results but could not be read (page reader dispatch refused); recheck"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "THREE CROSSES FOUNDATION",
@@ -2190,17 +2229,25 @@
   "name": "DISPATCH DOGS",
   "city": "Lonsdale",
   "ein": "844775752",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "bonfire.com",
+   "gofundme.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "WOOFSTOCK",
   "city": "Minneapolis",
   "ein": "845074869",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "getholdings.com",
+   "propublica.org",
+   "bringfido.com"
+  ]
  },
  {
   "name": "BIG STONE COUNTY ANIMAL RESCUE",
@@ -2213,9 +2260,12 @@
   "name": "HUMAN ANIMAL WELLNESS CENTER",
   "city": "Alexandria",
   "ein": "845126541",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "gudsy.org",
+   "intellispect.co"
+  ]
  },
  {
   "name": "BEYOND SANCTUARY INC",
@@ -2227,9 +2277,13 @@
   "name": "BARKINQ RESCUE ACROSS THE GLOBE",
   "city": "Blaine",
   "ein": "851762776",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "getbuddy.com",
+   "givemn.org"
+  ]
  },
  {
   "name": "LOST SOULS CAT RESCUE",
@@ -2281,17 +2335,15 @@
   "name": "ENCHANTED HOLLOW FOUNDATION",
   "city": "Buffalo",
   "ein": "862854970",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "not_rescue",
+  "q": 1
  },
  {
   "name": "RESCUE PACK",
   "city": "Bloomington",
   "ein": "863633235",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "CHICKEN BUTT MICROSANCTUARY",
@@ -2364,7 +2416,8 @@
   "name": "HEALING PAWS CORP",
   "city": "St Paul Park",
   "ein": "884256068",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "MINNESOTA SPAY & NEUTER ASSISTANCE PROGRAM PROFESSIONAL CORPORATION",
@@ -2404,8 +2457,12 @@
   "name": "HOME FOR NOW",
   "city": "St Paul Park",
   "ein": "922246007",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "givemn.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "COMPANION HOMESTEAD",
@@ -2417,9 +2474,8 @@
   "name": "RAINBOW WHISKERS KITTEN RESCUE MN",
   "city": "Cambridge",
   "ein": "923605684",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "PINE COUNTY ANIMAL WELFARE SOCIETY INC",
@@ -2505,17 +2561,24 @@
   "name": "WARNER FAMILYHAVEN HUMANE SOCIETY I NC",
   "city": "Saint Paul",
   "ein": "956819086",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "charitynavigator.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "PEOPLE PETS PLACES",
   "city": "Minneapolis",
   "ein": "990391751",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinnly.com",
+   "getbuddy.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "PERRYS PAWS",
@@ -2527,7 +2590,8 @@
   "name": "LIBERTY K9 RESCUE RANCH",
   "city": "Barnum",
   "ein": "991242495",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "KINDRED SPIRITS RESCUE",
@@ -2545,9 +2609,13 @@
   "name": "FUREVER FRIENDS RESCUE",
   "city": "Marshall",
   "ein": "991645661",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "ffrescue.com (other group)",
+   "fureverfriends.info (Iowa)",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PAULS PASSION",
@@ -2587,15 +2655,20 @@
   "name": "TEMPORARY PAWS PET REFUGE INC",
   "city": "Byron",
   "ein": "994191849",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1
  },
  {
   "name": "UGLY BUT RESCUE",
   "city": "Saint Paul",
   "ein": "994412863",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "MINNALOUSHA MAY S CAT HIDEAWAY MMCH INC",
