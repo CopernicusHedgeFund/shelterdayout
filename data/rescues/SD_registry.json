@@ -21,7 +21,13 @@
   "name": "SHILOH CHARITABLE TR",
   "city": "Newell",
   "ein": "205665871",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "intellispect.co",
+   "gofundme.com (Shiloh's Animal Rescue, not confirmed same group)"
+  ]
  },
  {
   "name": "BATTLE MOUNTAIN HUMANE SOCIETY",
@@ -40,8 +46,10 @@
   "name": "CRAZY CAVIES GUINEA PIG RESCUE INC",
   "city": "Tea",
   "ein": "262270589",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "recheck": "2026-12-07",
+  "q": 0,
+  "note": "guinea pig rescue by name, not dog or cat"
  },
  {
   "name": "SARAHS TREASURES RESCUE",
@@ -78,21 +86,37 @@
   "name": "THE THATCHER PET PROJECT",
   "city": "Rapid City",
   "ein": "300839858",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petsmartcharities.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "WAMAKASKAN ONSICA HUMANE SOCIETY",
   "city": "Selby",
   "ein": "311789547",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "dakotaathome.sd.gov"
+  ]
  },
  {
   "name": "ANIMAL SUPPORT NETWORK",
   "city": "Pierre",
   "ein": "332176094",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "B S MINI RANCH RESCUE INC",
@@ -104,27 +128,44 @@
   "name": "JAMES RIVER ANIMAL HOUSE INC",
   "city": "Bath",
   "ein": "333606934",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "LOKIS FOSTER PARADISE FOUNDATION",
   "city": "Canistota",
   "ein": "333968438",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "guidestar.org"
+  ]
  },
  {
   "name": "GUARDIAN SHEPHERD SERVICE DOGS",
   "city": "Black Hawk",
   "ein": "334143000",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "service dog group by name"
  },
  {
   "name": "BOULDER CANYON RESCUE",
   "city": "Sturgis",
   "ein": "412727738",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "HEARTLAND ANIMAL RESCUE",
