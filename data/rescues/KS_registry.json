@@ -77,13 +77,21 @@
   "name": "KANSAS SART INC",
   "city": "Wichita",
   "ein": "260752144",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "state animal response team (disaster response), no adoption site found"
  },
  {
   "name": "LIFELINE ANIMAL PLACEMENT & PROTECTION INC",
   "city": "Wichita",
   "ein": "481221562",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "PALS ANIMAL RESCUE INC",
@@ -95,13 +103,25 @@
   "name": "REFUGE AT HICKORY HOLLOW FOUNDATION",
   "city": "Wichita",
   "ein": "332602167",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "causeiq.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "RETAIN FOUNDATION INC",
   "city": "Wichita",
   "ein": "742850190",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "causeiq.com",
+   "intellispect.co"
+  ]
  },
  {
   "name": "SECOND CHANCE RABBIT EDUCATION AND RESCUE",
@@ -113,7 +133,9 @@
   "name": "SEDGWICK COUNTY ANIMAL RESPONSE TEAM FOUNDATION",
   "city": "Wichita",
   "ein": "263168091",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "county animal response (disaster) team; sedgwickcounty.org pages only"
  },
  {
   "name": "SPAY-NEUTER KANSAS INC",
@@ -344,7 +366,13 @@
   "name": "HUMANE SOCIETY OF THE FLINT HILLS INC",
   "city": "Emporia",
   "ein": "237184643",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "own-site-mentioned: humanesocietyfh.blogspot.com",
+   "bestfriends.org",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "MIDWEST VIZSLA RESCUE",
