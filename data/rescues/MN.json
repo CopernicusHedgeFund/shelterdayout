@@ -2318,14 +2318,6 @@
  },
  {
   "state": "MN",
-  "org": "United Doberman Rescue And Canine Castaways Of Minnesota",
-  "city": "Elk River",
-  "ein": "201637699",
-  "source": "irs",
-  "checked_on": "2026-12-08"
- },
- {
-  "state": "MN",
   "org": "Minnesota Greyhound Rescue",
   "city": "Inver Grove",
   "ein": "204665625",
@@ -2358,25 +2350,9 @@
  },
  {
   "state": "MN",
-  "org": "Midwest Animal Rescue & Services -Puppy Rescue Of Minnesota",
-  "city": "Brooklyn Park",
-  "ein": "208496665",
-  "source": "irs",
-  "checked_on": "2026-12-08"
- },
- {
-  "state": "MN",
   "org": "Ever After Rescue And Sanctuary Inc",
   "city": "Littlefork",
   "ein": "223887950",
-  "source": "irs",
-  "checked_on": "2026-12-08"
- },
- {
-  "state": "MN",
-  "org": "Sos Rescue Relief Inc",
-  "city": "Maple Grove",
-  "ein": "263060303",
   "source": "irs",
   "checked_on": "2026-12-08"
  },
@@ -2425,14 +2401,6 @@
   "org": "Ruff Start Rescue Inc",
   "city": "Princeton",
   "ein": "272545988",
-  "source": "irs",
-  "checked_on": "2026-12-08"
- },
- {
-  "state": "MN",
-  "org": "Save-A-Bull",
-  "city": "Minneapolis",
-  "ein": "273011035",
   "source": "irs",
   "checked_on": "2026-12-08"
  },
@@ -2900,6 +2868,212 @@
   ],
   "surrender": "Takes surrenders of Goldens and Golden mixes by form",
   "email_main": "rescue@ragom.org",
+  "addr_pass": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Midwest Animal Rescue & Services (MARS)",
+  "city": "Brooklyn Park",
+  "ein": "208496665",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "foster_based": true,
+  "url": "https://www.midwestanimalrescue.org/",
+  "adopt_url": "https://www.midwestanimalrescue.org/available-dogs",
+  "apply_url": "https://www.midwestanimalrescue.org/adoption-process",
+  "foster_url": "https://www.midwestanimalrescue.org/foster",
+  "volunteer_url": "https://www.midwestanimalrescue.org/volunteer",
+  "donate_url": "https://www.midwestanimalrescue.org/donate",
+  "events_url": "https://www.midwestanimalrescue.org/events",
+  "animals": "Dogs, Cats",
+  "focus": "Foster-based rescue with its own low-cost veterinary clinic and community programs",
+  "nonprofit": "501(c)(3)",
+  "founded": 2006,
+  "meet": "Pets live in foster homes; meet-and-greets and adoption appointments are scheduled in advance at the Brooklyn Park adoption center.",
+  "about": "Midwest Animal Rescue & Services, known as MARS, has rescued dogs and cats in Minnesota since 2006 and reports more than 21,000 animals placed. It is entirely foster-based, with no shelter kennels, and also operates a veterinary clinic, obedience training and community resources. Anyone wanting to adopt a rescue dog or cat in the Twin Cities browses available pets, applies online, goes through an application review and a meet-and-greet, then finalizes the adoption. Fees vary with age, species and medical needs.",
+  "process": [
+   "Browse the available dogs and cats",
+   "Submit an adoption application (usually before meeting a pet)",
+   "The adoption team reviews the application",
+   "Attend a scheduled meet-and-greet",
+   "Finalize the adoption; a foster-to-adopt option exists for approved adopters"
+  ],
+  "included": [
+   "vaccinations",
+   "microchip and registration",
+   "spay/neuter"
+  ],
+  "hours": "Adoption center: Tue-Fri 11-7, Sat 9:30-5, closed Sun and Mon; appointments required for meet-and-greets and adoptions",
+  "surrender": "Accepts owner surrenders by request; see its Surrender Your Pet page",
+  "services": [
+   "veterinary clinic",
+   "obedience training",
+   "community resources"
+  ],
+  "email_main": "Connect@midwestanimalrescue.org",
+  "phone": "763-503-4990",
+  "mailing": "PO Box 290073, Brooklyn Center, MN 55429",
+  "zip": "55443",
+  "addr_pass": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Caring for Cats",
+  "city": "North St. Paul",
+  "ein": "411944601",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "foster_based": false,
+  "url": "https://caringforcatsmn.org/",
+  "adopt_url": "https://caringforcatsmn.org/adopt/",
+  "volunteer_url": "https://caringforcatsmn.org/volunteer/",
+  "donate_url": "https://caringforcatsmn.org/donate/",
+  "events_url": "https://caringforcatsmn.org/mews-events/",
+  "animals": "Cats",
+  "focus": "No-kill cat shelter with on-site adoption by appointment",
+  "nonprofit": "501(c)",
+  "meet": "Cats and kittens at the shelter are met during a one-hour appointment at the North St. Paul facility.",
+  "about": "Caring for Cats is a no-kill cat shelter in North St. Paul, Minnesota. Cats and kittens live at the shelter, which has passed state kennel inspections, and people adopt by booking a one-hour appointment to meet cats and complete the adoption. Adopters bring a driver's license or state ID and a way to pay the fee, and renters must meet its rental requirements. It also takes cat surrenders and offers volunteer programs, a sponsor-a-cat program and a livestream kitty cam.",
+  "process": [
+   "Look at the available cats on the website",
+   "Book an adoption appointment (one hour, on time within 10 minutes)",
+   "Meet the cats at the shelter and decide on a good fit",
+   "Bring your driver's license or state ID and pay the adoption fee; renters follow the rental requirements"
+  ],
+  "requirements": [
+   "driver's license or state-issued ID",
+   "renters must meet the shelter's rental requirements",
+   "appointment required"
+  ],
+  "address": "2550 7th Ave E, North St. Paul, MN",
+  "addr_pass": "2026-12-08",
+  "services": [
+   "cat surrender",
+   "sponsor a cat",
+   "kitty cam livestream"
+  ]
+ },
+ {
+  "state": "MN",
+  "org": "Homeward Bound Dog Rescue",
+  "city": "Monticello",
+  "ein": "411956351",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "foster_based": true,
+  "url": "https://www.homewardboundrescue.com/",
+  "adopt_url": "https://www.homewardboundrescue.com/adopt",
+  "foster_url": "https://www.homewardboundrescue.com/foster",
+  "animals": "Dogs, Cats",
+  "focus": "No-kill rescue working with local shelters and other rescues",
+  "nonprofit": "501(c)(3)",
+  "about": "Homeward Bound Dog Rescue in Monticello, Minnesota is a private no-kill 501(c)(3) that rescues and rehomes dogs, with some cats and kittens also listed. It works with local shelters and other rescue organizations to find dogs in need, gives them medical attention and training, and keeps a list of foster homes needed for specific animals. People apply online to adopt, and the rescue relies on donors and volunteers.",
+  "email_main": "rescue@homewardboundrescue.com",
+  "addr_pass": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Aussie Rescue of Minnesota (ARM)",
+  "city": "Elk River",
+  "ein": "411953398",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "foster_based": true,
+  "url": "https://www.aussierescuemn.com/",
+  "adopt_url": "https://www.aussierescuemn.com/available-dogs/",
+  "apply_url": "https://www.aussierescuemn.com/adoption-application/",
+  "foster_url": "https://www.aussierescuemn.com/about-us/foster-home-application/",
+  "volunteer_url": "https://www.aussierescuemn.com/about-us/volunteer/",
+  "donate_url": "https://www.aussierescuemn.com/donations/",
+  "animals": "Dogs",
+  "focus": "Australian Shepherds and Aussie mixes",
+  "home_visit": true,
+  "about": "Aussie Rescue of Minnesota is an all-volunteer adoption and referral service for abandoned Australian Shepherds based in Elk River. Every dog is temperament tested, spayed or neutered, current on shots and checked or treated for heartworm, and lives in a foster home until a suitable forever home is found. Adopters complete an application that asks about household, energy level and experience with Aussies, and are asked to allow a home visit. A small adoption fee covers medical costs.",
+  "process": [
+   "Read about the Aussie breed and browse the available dogs",
+   "Complete the adoption application and agree to a home visit",
+   "The group matches you with a suitable dog and an adoption fee covers medical costs"
+  ],
+  "included": [
+   "temperament test",
+   "spay/neuter",
+   "current shots",
+   "heartworm check or treatment"
+  ],
+  "surrender": "Takes Aussie surrenders by request form",
+  "addr_pass": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Save-A-Bull Rescue",
+  "city": "Minneapolis",
+  "ein": "273011035",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "foster_based": true,
+  "url": "https://saveabullmn.org/",
+  "adopt_url": "https://saveabullmn.org/adopt/",
+  "apply_url": "https://saveabullmn.org/adoption-process/",
+  "foster_url": "https://saveabullmn.org/foster/",
+  "animals": "Dogs",
+  "focus": "Pit bull type dogs; free spay/neuter clinics for qualifying pit bull owners",
+  "serves": "Minneapolis and surrounding areas only",
+  "home_visit": true,
+  "about": "Save-A-Bull Rescue is a volunteer-run, foster-based pit bull rescue in Minneapolis. It has no shelter building; every dog lives with a foster who works on training and medical care. Applicants in the Minneapolis area submit an application that names a dog, then go through review, a home visit with all household members and pets present, and pickup arranged by the team. It also runs Fix Your Pit clinics offering free spay/neuter, vaccines and microchips for income- or military-qualified pit bull owners.",
+  "process": [
+   "Submit a dog adoption application naming the dog you are interested in",
+   "The team reviews it and may recommend a different dog",
+   "A volunteer schedules a home visit with all household members and pets present",
+   "Once approved, arrange a pickup time and receive vaccine records"
+  ],
+  "adopt_area_rule": "considers adopters in Minneapolis and surrounding areas only",
+  "services": [
+   "Fix Your Pit free spay/neuter clinics",
+   "surrender and rehoming help"
+  ],
+  "addr_pass": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "United Doberman Rescue and Canine Castaways of Minnesota",
+  "city": "Elk River",
+  "ein": "201637699",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "foster_based": true,
+  "url": "https://www.uniteddobermanrescue.org/",
+  "adopt_url": "https://www.uniteddobermanrescue.org/info/adoption",
+  "animals": "Dogs",
+  "focus": "Doberman Pinschers",
+  "adopt_area_rule": "adopts within the United States; does not ship dogs",
+  "home_visit": true,
+  "fees": "Adoption fees run $320.63 to $587.81 including Minnesota tax; see the fee table on the adoption FAQ page",
+  "meet": "Dogs live in volunteer foster homes; adopters meet them at the foster home and sign the contract there.",
+  "about": "United Doberman Rescue and Canine Castaways of Minnesota places Doberman Pinschers through volunteer foster homes. Applicants fill out an adoption application on a desktop computer, which is reviewed for the best match rather than first come, first served. Steps include a home visit with all household members present, a vet reference check, meeting the dog in its foster home and signing the adoption contract there. The group does not ship dogs and does not adopt outside the United States.",
+  "process": [
+   "Read the adoption information and submit the adoption application",
+   "Application is reviewed for the best match; stay in contact",
+   "Home visit with all household members present",
+   "Vet reference check with your current and past vets",
+   "Meet the dog at its foster home and sign the adoption contract"
+  ],
+  "email_main": "support@uniteddobermanrescue.org",
+  "addr_pass": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "S.O.S. Rescue Relief (The Adopt-A-Pet Shop)",
+  "city": "Maple Grove",
+  "ein": "263060303",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "foster_based": true,
+  "url": "https://www.theadoptapetshop.org/",
+  "nonprofit": "501(c)(3)",
+  "founded": 2012,
+  "animals": "Cats",
+  "focus": "Support for partner rescues, trap-neuter-return and specialized cat and kitten foster homes",
+  "about": "S.O.S. Rescue Relief is a Minnesota nonprofit started in 2012 that ran a retail adoption center in Plymouth called The Adopt-A-Pet Shop until closing it in July 2020. Since then it has worked with partner rescues, supports trap-neuter-return of community cats across Minnesota, and places fragile, sick and unsocialized cats and kittens in specialized foster homes. Its website still carries adoptable pet and adoption fee pages.",
   "addr_pass": "2026-12-08"
  }
 ]
