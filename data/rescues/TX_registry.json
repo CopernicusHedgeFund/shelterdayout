@@ -2609,7 +2609,8 @@
    "animalwellnessaction.org"
   ],
   "from_guess": true,
-  "note": "food charity for shelters, no adoptions (checked own site 2026-12-08)"
+  "note": "food charity for shelters, no adoptions (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "RIVER RUN RANCH AND ANIMAL RESCUE",
@@ -3182,7 +3183,8 @@
   "ein": "333464979",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "supports Lampasas municipal shelter, no adoptions of its own (checked own site 2026-12-08)"
+  "note": "supports Lampasas municipal shelter, no adoptions of its own (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "THAT CRAZY DOG LADY",
@@ -3340,7 +3342,8 @@
   "ein": "333924217",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "grant-making charity, not a rescue (checked own site 2026-12-08)"
+  "note": "grant-making charity, not a rescue (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "MERCY FOUR PAWS AND CLAWS",
@@ -4322,7 +4325,8 @@
    "findglocal.com"
   ],
   "from_guess": true,
-  "note": "helps owners keep pets, no adoptions (checked own site 2026-12-08)"
+  "note": "helps owners keep pets, no adoptions (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "LAURIE ANN S ANIMAL ORPHANAGE",
@@ -5228,7 +5232,8 @@
    "northtexasgivingday.org"
   ],
   "from_guess": true,
-  "note": "feral cat sanctuary, does not adopt out (checked own site 2026-12-08)"
+  "note": "feral cat sanctuary, does not adopt out (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "SAFE ACRES FARM SANCTUARY",
@@ -5242,7 +5247,8 @@
   "ein": "413171190",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "youth fundraiser for other rescues (checked own site 2026-12-08)"
+  "note": "youth fundraiser for other rescues (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "LITTLE BLESSINGS KITTEN SANCTUARY",
@@ -5774,7 +5780,8 @@
   "ein": "414978771",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "horse rescue (checked own site 2026-12-08)"
+  "note": "horse rescue (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "CHIHUAHUAN DESERT ANIMAL SHELTER AN D SANCTUARY",
@@ -6049,7 +6056,8 @@
    "petfinder.com"
   ],
   "from_guess": true,
-  "note": "guessed site read: mobile/low-cost vaccine and spay-neuter clinic focus, no adoptions seen"
+  "note": "guessed site read: mobile/low-cost vaccine and spay-neuter clinic focus, no adoptions seen",
+  "guess_rejected": true
  },
  {
   "name": "REJOICERANCHSANCTUARY FOUNDATION",
@@ -6123,7 +6131,8 @@
    "easttexasgivingday.org"
   ],
   "from_guess": true,
-  "note": "aid for seniors and veterans pets (checked own site 2026-12-08)"
+  "note": "aid for seniors and veterans pets (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "UNRULY PAWJECT",
@@ -8583,7 +8592,8 @@
   "ein": "471841527",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "mobile adoption service for other groups, holds no animals of its own (checked own site 2026-12-08)"
+  "note": "mobile adoption service for other groups, holds no animals of its own (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "TAILS 2 WHISKERS INC",
@@ -8914,7 +8924,8 @@
   "ein": "473375043",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "farm animal sanctuary (checked own site 2026-12-08)"
+  "note": "farm animal sanctuary (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "BAV - BRAVEHEART ANIMAL VOLUNTEERS",
@@ -9507,7 +9518,8 @@
    "google forms"
   ],
   "from_guess": true,
-  "note": "guessed site read: helps owners keep their pets during illness; not an adopting rescue"
+  "note": "guessed site read: helps owners keep their pets during illness; not an adopting rescue",
+  "guess_rejected": true
  },
  {
   "name": "BELGIAN MALIN OIS POLICE AND MILITA RT RESCUE",
@@ -11463,7 +11475,9 @@
    "petfinder.com",
    "idealist.org",
    "own-site-from-IRS: cuzimatter.org (page read returned no text)"
-  ]
+  ],
+  "reread_done": true,
+  "note": "reread 2026-12-08 (lane 11): page reader returned no text for the site (script-rendered); record keeps url only"
  },
  {
   "name": "ELM ANIMAL RESCUE",
@@ -15937,7 +15951,8 @@
    "propublica.org"
   ],
   "from_guess": true,
-  "note": "site says it is not a rescue group (feeds street cats) (checked own site 2026-12-08)"
+  "note": "site says it is not a rescue group (feeds street cats) (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "CAITIE S FOSTER FAM",
@@ -16639,7 +16654,9 @@
   "saw": [
    "petfinder.com (other group)",
    "own-site-from-IRS: helpinghandsanimalrescueandrehabilitation.com (page read returned no text)"
-  ]
+  ],
+  "reread_done": true,
+  "note": "reread 2026-12-08 (lane 11): page reader returned no text for the site (script-rendered); record keeps url only"
  },
  {
   "name": "PAW PATROL",
@@ -18487,7 +18504,10 @@
   "city": "Splendora",
   "ein": "933742549",
   "status": "not_rescue",
-  "recheck": "2026-12-06"
+  "recheck": "2026-12-06",
+  "guess_rejected": true,
+  "from_guess": true,
+  "note": "guessed site read 2026-12-08: foster-based dog rescue that does not adopt to the public; Texas dogs are placed through partner rescues in WI and MN, site tells Texas adopters to use local shelters"
  },
  {
   "name": "TENDER PAWS",
@@ -19412,7 +19432,8 @@
   "ein": "992440335",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "supply charity for pet owners and fosters, no adoptions (checked own site 2026-12-08)"
+  "note": "supply charity for pet owners and fosters, no adoptions (checked own site 2026-12-08)",
+  "guess_rejected": true
  },
  {
   "name": "CENTRAL TEXAS LITTLE DOG RESCUE INC",
@@ -19972,8 +19993,8 @@
   "ein": "994583862",
   "status": "todo",
   "recheck": "2026-12-07",
-  "lead": "sites.google.com/view/dragonfly-fostering-rescue (about-us, home) seen in results (6 searches run in total); page reader dispatched twice 2026-12-08, both pages ok:false; site not verified as the Temple group, left todo for a later reread; 7th search and a third reader try on 2026-12-08 12:21 again ok:false; left todo, not verified as the Temple group; 8th search 2026-12-08 13:20 again only Google Sites pages and directories, nothing verifying the Temple group; left todo; 9th search 2026-12-08 14:20 only getholdings, issuu, adoptapet, chewy pages, nothing verifying the Temple group; left todo; 10th-12th searches 2026-12-08 15:2x again only Google Sites page, getholdings, issuu, chewy, adoptapet, nothing verifying the Temple group; left todo; 13th search 2026-12-08 19:2x only adoptapet, chewy, petfinder, templetx.gov, nothing verifying the Temple group; left todo; 14th search 2026-12-08 20:2x only getholdings, issuu, templetx.gov, adoptapet, chewy, nothing verifying the Temple group; left todo; 15th search 2026-12-08 (facebook wording) only adoptapet, issuu, templetx.gov, nothing verifying the Temple group; left todo",
-  "q": 15
+  "lead": "sites.google.com/view/dragonfly-fostering-rescue (about-us, home) seen in results (6 searches run in total); page reader dispatched twice 2026-12-08, both pages ok:false; site not verified as the Temple group, left todo for a later reread; 7th search and a third reader try on 2026-12-08 12:21 again ok:false; left todo, not verified as the Temple group; 8th search 2026-12-08 13:20 again only Google Sites pages and directories, nothing verifying the Temple group; left todo; 9th search 2026-12-08 14:20 only getholdings, issuu, adoptapet, chewy pages, nothing verifying the Temple group; left todo; 10th-12th searches 2026-12-08 15:2x again only Google Sites page, getholdings, issuu, chewy, adoptapet, nothing verifying the Temple group; left todo; 13th search 2026-12-08 19:2x only adoptapet, chewy, petfinder, templetx.gov, nothing verifying the Temple group; left todo; 14th search 2026-12-08 20:2x only getholdings, issuu, templetx.gov, adoptapet, chewy, nothing verifying the Temple group; left todo; 15th search 2026-12-08 (facebook wording) only adoptapet, issuu, templetx.gov, nothing verifying the Temple group; left todo; 16th search 2026-12-08 (lane 11) only chewy, templetx.gov, adoptapet, nokillnetwork, nothing verifying the Temple group; left todo",
+  "q": 16
  },
  {
   "name": "WORKDOG RESCUE AND REHABILITATION INC",

@@ -301,7 +301,8 @@
    "propublica.org"
   ],
   "note": "farm animal sanctuary (Willa B Farms); not a dog/cat adoption group",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "ALIVE RESCUE MEMPHIS",
@@ -336,7 +337,8 @@
    "gudsy.org"
   ],
   "note": "humane education organization (Animal World USA); not a rescue",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "BARK ALOT BULLIEZ",
@@ -2239,7 +2241,8 @@
    "501c3lookup.org"
   ],
   "note": "horse rescue (Cowboy Ranch Rescue)",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "PAWS ANGELS DOGS RESCUE",
@@ -2404,7 +2407,8 @@
    "bbb.org"
   ],
   "note": "supports shelter dog training; does not adopt out dogs itself",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "PARTNERS FOR LIFE DOG RESCUE OF EAST TENNESSEE INC",
@@ -3956,15 +3960,16 @@
   "name": "SEVIER COUNTY ANIMAL SHELTER",
   "city": "Sevierville",
   "ein": "830857151",
-  "status": "not_rescue",
+  "status": "existing",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "guidestar.org",
    "petfinder.com"
   ],
-  "note": "county animal shelter (Sevier County Animal Shelter); public shelter, not a rescue group",
-  "from_guess": true
+  "note": "already one of our shelters: Sevier County Animal Shelter (Sevier Animal Care Center); guessed site read 2026-12-08",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "A NUTTER CAT RESCUE",
@@ -5121,7 +5126,8 @@
    "crunchbase.com"
   ],
   "note": "sanctuary (Radical Ranch); no adoption program seen",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "FAITH N FRIENDS",
@@ -5493,7 +5499,8 @@
    "charitynavigator.org"
   ],
   "note": "low-cost spay/neuter organization (For the Love of Paws); no adoptions seen",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "FERAL FRIENDS OF GREENE COUNTY INC",
