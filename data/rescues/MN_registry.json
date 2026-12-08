@@ -843,9 +843,13 @@
   "name": "ANIMAL ALLIES INC OF GOODHUE COUNTY",
   "city": "Red Wing",
   "ein": "411572328",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "animalshelter.net",
+   "getholdings.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "HEARTLAND ANIMAL RESCUE TEAM",
@@ -1067,7 +1071,12 @@
   "name": "LOVE EM OR LEAVE EM CAT SHELTER",
   "city": "Stanchfield",
   "ein": "411933948",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "loveemleaveem.yolasite.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "LAKE OF THE WOODS HUMANE SOCIETY",
@@ -1201,9 +1210,13 @@
   "name": "FOR PETS",
   "city": "Mankato",
   "ein": "412221378",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "forpets-mankato.org",
+   "forpetsmankato.square.site",
+   "givemn.org"
+  ]
  },
  {
   "name": "CASS COUNTY CATS & DOGS INC",
@@ -1255,9 +1268,13 @@
   "name": "LITTLE GREEN ACRES SANCTUARY",
   "city": "Stillwater",
   "ein": "414882764",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "littlegreenacres.com",
+   "homeforlife.org",
+   "givefreely.com"
+  ]
  },
  {
   "name": "NORSE FLORA RESCUE",
@@ -1298,9 +1315,13 @@
   "name": "A TOUCH OF LOVE STRAY CATS IN NEED",
   "city": "Park Rapids",
   "ein": "422615554",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "cat.rescueshelter.com",
+   "bittykittybrigade.org",
+   "headwatersanimalshelter.org"
+  ]
  },
  {
   "name": "CHARLIES RESCUE",
@@ -1343,7 +1364,13 @@
   "name": "REDEMPTION RUN INC",
   "city": "Maplewood",
   "ein": "424412754",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "redemptionroadrescue.rescuegroups.org",
+   "s2fevents.com",
+   "minnesotanonprofits.org"
+  ]
  },
  {
   "name": "ADOPT-A-PET",
@@ -1410,9 +1437,13 @@
   "name": "ADOPT ME DOG RESCUE",
   "city": "Minnetonka",
   "ein": "453072158",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptmedog.org (auto-generated nonprofit page, EIN 00-0000000, not a rescue site)",
+   "mapquest.com",
+   "rocketreach.co"
+  ]
  },
  {
   "name": "SCHNAUZER RESCUE OF MINNESOTA",
@@ -1430,7 +1461,8 @@
   "name": "K9 RESCUE OF FARIBAULT COUNTY",
   "city": "Mountain Lake",
   "ein": "453991176",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "TAKE THE LEAD ANIMAL RESCUE INC",
@@ -1494,7 +1526,13 @@
   "name": "FOOTHILLS ANIMAL RESCUE OF MN",
   "city": "Pine River",
   "ein": "461761821",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "givemn.org",
+   "charitynavigator.org",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "UNITED TEDDY ROOSEVELT TERRIER CLUB OF AMERICA",
@@ -1600,7 +1638,8 @@
   "name": "CANINE CARROLL",
   "city": "Oak Grove",
   "ein": "471819337",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "WILD PAWS MIDWEST ANIMAL SANCTUARY",
@@ -1626,9 +1665,13 @@
   "name": "WEE3BEASTIES SAVING THE STRAYS",
   "city": "New Prague",
   "ein": "472467384",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wee3beasties.rescuegroups.org",
+   "twincitiesrescues.org",
+   "givemn.org"
+  ]
  },
  {
   "name": "MINNESOTA HORSE WELFARE COALITION",
@@ -1691,7 +1734,13 @@
   "name": "PAWS FIRST RESCUE",
   "city": "North Branch",
   "ein": "474605373",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "givemn.org",
+   "southernminn.com",
+   "twincitiesrescues.org"
+  ]
  },
  {
   "name": "GREY FACE RESCUE",
@@ -1746,7 +1795,13 @@
   "name": "NORTH AMERICAN BORDER TERRIER WELFARE INC",
   "city": "Lauderdale",
   "ein": "582412330",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "btcoa.org",
+   "mydogrescue.com",
+   "zoominfo.com"
+  ]
  },
  {
   "name": "WINDMILL ANIMAL RESCUE",
@@ -2086,7 +2141,13 @@
   "name": "MATTYS HEART & SOUL ANIMAL RESCUE",
   "city": "Robbinsdale",
   "ein": "830952742",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "mattysheartandsoulanimalrescue.rescuegroups.org",
+   "givemn.org",
+   "instagram.com"
+  ]
  },
  {
   "name": "LITTLE ACORN SANCTUARY",
@@ -2130,7 +2191,13 @@
   "name": "LONG LAKE ANIMAL RESCUE",
   "city": "Maple Plain",
   "ein": "832132650",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "greatnonprofits.org",
+   "taxexemptworld.com",
+   "youcangiveback.com"
+  ]
  },
  {
   "name": "BITTY KITTY BRIGADE",
@@ -2143,7 +2210,9 @@
   "name": "ANNA LAKE ANIMAL SANCTUARY INC",
   "city": "Underwood",
   "ein": "832298884",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "own site: farm animal sanctuary, no longer taking new rescues"
  },
  {
   "name": "GREAT TAILS ANIMAL RESCUE",
@@ -2447,7 +2516,14 @@
   "name": "FORTUNATE FELINE ANIMAL RESCUE",
   "city": "Pine City",
   "ein": "880743667",
-  "status": "todo"
+  "status": "done",
+  "q": 4,
+  "saw": [
+   "petfinnly.com",
+   "causeiq.com",
+   "hometownsource.com"
+  ],
+  "note": "fortunatefelines.wixsite.com is a Moncton NB group and foreverfortunatefelines.org is Chicago; neither is this group"
  },
  {
   "name": "PUPPAS PALS",
@@ -2563,15 +2639,21 @@
   "name": "FOREVER FIDO PUPPY RESCUE",
   "city": "Racine",
   "ein": "932283619",
-  "status": "todo"
+  "status": "gone",
+  "q": 3,
+  "note": "foreverfido.org (Rochester MN) says the rescue program is ending and the group is becoming Freedom Fido veterans service dog program"
  },
  {
   "name": "TINY TIMS TINY FOSTER FAMILY",
   "city": "Northfield",
   "ein": "932677372",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ko-fi.com",
+   "instagram.com",
+   "chipchick.com"
+  ]
  },
  {
   "name": "TINY WHISKERS ANIMAL RESCUE",

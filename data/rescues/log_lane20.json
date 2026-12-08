@@ -271,5 +271,24 @@
    "HI": 80
   },
   "note": "OK already finished. WebSearch returned HTTP 429 rate limit after about 126 searches and still refused after a 75 second wait, so the remaining 19 MN groups (each had one directory-only search) and all of HI were left todo. Fortunate Feline (Pine City), Matty's Heart & Soul and Adopt Me Dog Rescue left todo with unverified candidate sites (wixsite.com site was a Canadian group; adoptmedog.org was an auto-generated page). Freedom Ride Rescue (Chisholm) not the NC group at freedom-ride.org. Page reader could not read werfurr.org, aarl.dudaone.com, charliesrescue.square.site (saved with url and reread true)."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 20,
+  "state": "MN",
+  "step": "3b search method",
+  "groups_checked": 19,
+  "searches_run": 46,
+  "records_saved": 17,
+  "with_url": 4,
+  "name_only": 13,
+  "not_rescue": 1,
+  "gone": 1,
+  "todo_left": {
+   "OK": 0,
+   "MN": 0,
+   "HI": 80
+  },
+  "note": "MN finished. Real sites: Canine Carroll (full record), K9 Rescue of Faribault County (full record); For Pets and Love Em or Leave Em saved with url and reread true (page reader could not load them). Fortunate Feline: wixsite site is Moncton NB, foreverfortunatefelines.org is Chicago, neither is this group. borderterrierrescue.com now redirects to an unrelated site. Adopt Me Dog (adoptmedog.org) is an auto-generated page. Forever Fido is closing its rescue program (gone); Anna Lake is a farm animal sanctuary (not_rescue). HI not started yet this run."
  }
 ]
