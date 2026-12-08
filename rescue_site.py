@@ -93,6 +93,10 @@ h2 img.art{vertical-align:middle;margin-right:6px}.tag.g{background:#eef7ee;colo
 .card,.steps li{transition:transform .18s ease,box-shadow .18s ease}.card:hover,.steps li:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(31,41,51,.08)}
 .card.pic img{transition:transform .25s ease}.card.pic:hover img{transform:rotate(-6deg) scale(1.08)}.btn{transition:transform .15s ease}.btn:hover{transform:translateY(-2px)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+ul.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px;padding:0;list-style:none;margin:14px 0 26px}
+ul.tiles a{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 10px 14px;text-decoration:none;color:var(--ink);height:100%;transition:transform .18s ease,box-shadow .18s ease}
+ul.tiles a:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(31,41,51,.1)}ul.tiles img{height:72px;width:auto;margin-bottom:4px;animation:bob 4s ease-in-out infinite}ul.tiles li:nth-child(3n+2) img{animation-delay:.6s}ul.tiles li:nth-child(3n) img{animation-delay:1.2s}
+ul.tiles b{font-size:17px;color:var(--acc)}ul.tiles span{font-size:14px;color:var(--mut)}@media(max-width:600px){ul.tiles{grid-template-columns:repeat(2,1fr);gap:10px}ul.tiles img{height:60px}}
 .titlerow{display:flex;align-items:center;gap:14px}.titlerow h1{margin:.2em 0}.pawline{display:block;margin:26px auto 6px;opacity:.9}.card.pic{display:flex;gap:12px;align-items:center}.card.pic img{flex:none}
 @media(max-width:700px){.banner img,.hero.pic img{width:96px;height:auto}.banner,.hero.pic{gap:12px}}
 ul.list{list-style:none;padding:0;display:grid;gap:14px}ul.list .card h3{font-size:19px}ul.list .card p{color:var(--ink);font-size:16px}ul.list .card p.small{color:var(--mut);font-size:14.5px}
@@ -1359,6 +1363,21 @@ def build_home():
         ("How do you check the rescues you list?", "Every group is confirmed against an official record before it gets a page. In states that license rescues, that is the state's published list. Everywhere else it is the IRS list of tax-exempt charities. Each rescue's page shows its license number or EIN so you can look it up yourself."),
         ("Do rescues cost more than shelters?", "Often, yes. Rescue fees usually cover spay or neuter, vaccines, a microchip and sometimes transport and medical care, and rescues do not receive city or county funding.")])
     names = " and ".join(STATES[s] for s in sorted(BY, key=lambda s: STATES[s])) if len(BY) <= 2 else f"{len(BY)} states"
+    _n = lambda k: sum(len(v) for v in PROG[k].values())
+    tiles = "".join(f'<li><a href="{h}">{art(a_, 96)}<b>{t}</b><span>{d}</span></a></li>' for h, a_, t, d in [
+        ("/dog-rescues/", "dog", "Dog rescues", f"{sum(takes(r, 'dog') for r in GOOD):,} groups that take dogs"),
+        ("/cat-rescues/", "cat", "Cat rescues", f"{sum(takes(r, 'cat') for r in GOOD):,} groups that take cats"),
+        ("/puppy-rescues/", "puppy", "Puppies", f"{_n('puppies'):,} rescues with puppies"),
+        ("/kitten-rescues/", "kitten", "Kittens", f"{_n('kittens'):,} rescues with kittens"),
+        ("/foster/", "foster", "Foster a pet", f"{sum(len(v) for v in FOSTER.values()):,} rescues need foster homes"),
+        ("/adoption-events/", "events", "Adoption events", f"{_n('events'):,} rescues hold them"),
+        ("/volunteer/", "volunteer", "Volunteer", f"{_n('volunteer'):,} rescues need help"),
+        ("/breeds/", "search", "Rescues by breed", f"{len(BREEDS)} breeds and types"),
+        ("/community-cats/", "barn", "Community cats", f"{_n('cats'):,} TNR and barn cat programs"),
+        ("/surrender-a-pet/", "rehome", "Rehome a pet", f"{_n('surrender'):,} rescues that take pets in"),
+        ("/guides/", "guide", "Adoption guides", "Plain answers before you apply"),
+        ("/shop/", "shop", "Shop", "What a new rescue pet needs"),
+    ])
     body = f"""<div class="hero pic"><div><h1>Find a pet rescue near you</h1>
 <p class="lede">{len(GOOD):,} dog and cat rescue groups in {names}, each checked against an official record and the rescue's own website.</p>
 <div class="find" id="find"><select id="st" aria-label="Choose a state"><option value="">Choose a state</option>{opts}</select>
@@ -1368,6 +1387,7 @@ def build_home():
 <ul class="grid" id="hits" style="margin-top:14px"></ul>
 {IMPACT}
 <p class="give">💛 This site is free to use, but it needs your support. <a href="{DONATE}" rel="noopener">Please donate to help keep it running</a>. Gifts go to {esc(CFG['owner'])}, the 501(c)(3) nonprofit that runs it.</p>
+<h2>What are you looking for?</h2><ul class="tiles">{tiles}</ul>
 <h2 id="states">Rescues by state</h2><ul class="grid">{state_cards}</ul>
 {('<h2>Rescues by city</h2><ul class="cols">' + cities + '</ul>') if cities else ''}
 <p><b>By breed:</b> {' &middot; '.join(f'<a href="{breed_path(k)}">{v["name"]}</a>' for k, v in sorted(BREEDS.items(), key=lambda kv: -len(kv[1]["rs"]))[:12])} &middot; <a href="/breeds/">all breeds</a></p>

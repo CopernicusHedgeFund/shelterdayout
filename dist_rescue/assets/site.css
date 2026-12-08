@@ -37,6 +37,10 @@ h2 img.art{vertical-align:middle;margin-right:6px}.tag.g{background:#eef7ee;colo
 .card,.steps li{transition:transform .18s ease,box-shadow .18s ease}.card:hover,.steps li:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(31,41,51,.08)}
 .card.pic img{transition:transform .25s ease}.card.pic:hover img{transform:rotate(-6deg) scale(1.08)}.btn{transition:transform .15s ease}.btn:hover{transform:translateY(-2px)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+ul.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px;padding:0;list-style:none;margin:14px 0 26px}
+ul.tiles a{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 10px 14px;text-decoration:none;color:var(--ink);height:100%;transition:transform .18s ease,box-shadow .18s ease}
+ul.tiles a:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(31,41,51,.1)}ul.tiles img{height:72px;width:auto;margin-bottom:4px;animation:bob 4s ease-in-out infinite}ul.tiles li:nth-child(3n+2) img{animation-delay:.6s}ul.tiles li:nth-child(3n) img{animation-delay:1.2s}
+ul.tiles b{font-size:17px;color:var(--acc)}ul.tiles span{font-size:14px;color:var(--mut)}@media(max-width:600px){ul.tiles{grid-template-columns:repeat(2,1fr);gap:10px}ul.tiles img{height:60px}}
 .titlerow{display:flex;align-items:center;gap:14px}.titlerow h1{margin:.2em 0}.pawline{display:block;margin:26px auto 6px;opacity:.9}.card.pic{display:flex;gap:12px;align-items:center}.card.pic img{flex:none}
 @media(max-width:700px){.banner img,.hero.pic img{width:96px;height:auto}.banner,.hero.pic{gap:12px}}
 ul.list{list-style:none;padding:0;display:grid;gap:14px}ul.list .card h3{font-size:19px}ul.list .card p{color:var(--ink);font-size:16px}ul.list .card p.small{color:var(--mut);font-size:14.5px}
