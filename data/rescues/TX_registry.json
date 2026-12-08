@@ -175,7 +175,9 @@
   "city": "Navasota",
   "ein": "043840132",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true,
+  "note": "address now shows another group (Okie Pet Rescue, Oklahoma); url dropped, name-only"
  },
  {
   "name": "H BROOKS TRUST-ANIMAL RESCUE LEAGUE",
@@ -465,7 +467,8 @@
   "city": "College Sta",
   "ein": "201426918",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true
  },
  {
   "name": "FURRY FRIENDZY",
@@ -2603,7 +2606,9 @@
    "adoptapet.com",
    "bestfriends.org",
    "animalwellnessaction.org"
-  ]
+  ],
+  "from_guess": true,
+  "note": "food charity for shelters, no adoptions (checked own site 2026-12-08)"
  },
  {
   "name": "RIVER RUN RANCH AND ANIMAL RESCUE",
@@ -3174,7 +3179,9 @@
   "name": "SAFE LAMPASAS",
   "city": "Lampasas",
   "ein": "333464979",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "supports Lampasas municipal shelter, no adoptions of its own (checked own site 2026-12-08)"
  },
  {
   "name": "THAT CRAZY DOG LADY",
@@ -3330,7 +3337,9 @@
   "name": "ANIMAL RELIEF NETWORK",
   "city": "Austin",
   "ein": "333924217",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "grant-making charity, not a rescue (checked own site 2026-12-08)"
  },
  {
   "name": "MERCY FOUR PAWS AND CLAWS",
@@ -4310,7 +4319,9 @@
   "saw": [
    "pawsforchrist.com",
    "findglocal.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "helps owners keep pets, no adoptions (checked own site 2026-12-08)"
  },
  {
   "name": "LAURIE ANN S ANIMAL ORPHANAGE",
@@ -5214,7 +5225,9 @@
    "getholdings.com",
    "globalgiving.org",
    "northtexasgivingday.org"
-  ]
+  ],
+  "from_guess": true,
+  "note": "feral cat sanctuary, does not adopt out (checked own site 2026-12-08)"
  },
  {
   "name": "SAFE ACRES FARM SANCTUARY",
@@ -5226,7 +5239,9 @@
   "name": "GRACE FOR PAWS",
   "city": "El Paso",
   "ein": "413171190",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "youth fundraiser for other rescues (checked own site 2026-12-08)"
  },
  {
   "name": "LITTLE BLESSINGS KITTEN SANCTUARY",
@@ -5479,7 +5494,9 @@
   "city": "Kingwood",
   "ein": "413966984",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true,
+  "note": "site still a coming-soon page"
  },
  {
   "name": "THE INITIATIVE FOR GROWTH INC",
@@ -5754,7 +5771,9 @@
   "name": "SPIRIT WALKER RANCH",
   "city": "Argyle",
   "ein": "414978771",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "horse rescue (checked own site 2026-12-08)"
  },
  {
   "name": "CHIHUAHUAN DESERT ANIMAL SHELTER AN D SANCTUARY",
@@ -6099,7 +6118,9 @@
   "saw": [
    "mightycause.com",
    "easttexasgivingday.org"
-  ]
+  ],
+  "from_guess": true,
+  "note": "aid for seniors and veterans pets (checked own site 2026-12-08)"
  },
  {
   "name": "UNRULY PAWJECT",
@@ -8557,7 +8578,9 @@
   "name": "RAGTAG RESCUE INCORPORATED",
   "city": "Ben Wheeler",
   "ein": "471841527",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "mobile adoption service for other groups, holds no animals of its own (checked own site 2026-12-08)"
  },
  {
   "name": "TAILS 2 WHISKERS INC",
@@ -8592,7 +8615,8 @@
   "q": 3,
   "saw": [
    "own-site-mentioned: canerossorescue.org"
-  ]
+  ],
+  "reread_done": true
  },
  {
   "name": "WAGGIN TAILZ RESCUE AND ADOPTION",
@@ -8885,7 +8909,9 @@
   "name": "ROWDY GIRL SANCTUARY INC",
   "city": "Waelder",
   "ein": "473375043",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "farm animal sanctuary (checked own site 2026-12-08)"
  },
  {
   "name": "BAV - BRAVEHEART ANIMAL VOLUNTEERS",
@@ -8936,7 +8962,8 @@
   "ein": "473722893",
   "status": "done",
   "q": 3,
-  "note": "own site found (squarespace); reader dispatch denied, needs reread"
+  "note": "own site found (squarespace); reader dispatch denied, needs reread",
+  "reread_done": true
  },
  {
   "name": "HUNT COUNTY PETS ALIVE",
@@ -15902,7 +15929,9 @@
    "instagram.com",
    "grantable.co",
    "propublica.org"
-  ]
+  ],
+  "from_guess": true,
+  "note": "site says it is not a rescue group (feeds street cats) (checked own site 2026-12-08)"
  },
  {
   "name": "CAITIE S FOSTER FAM",
@@ -16740,7 +16769,7 @@
   "name": "BONE VOYAGE DOG RESCUE INC",
   "city": "Houston",
   "ein": "881198662",
-  "status": "done",
+  "status": "gone",
   "recheck": "2026-12-07",
   "q": 3,
   "saw": [
@@ -16748,7 +16777,8 @@
    "petfinder.com",
    "bonevoyagedogrescue.pages.dev"
   ],
-  "note": "own-site-mentioned: bonevoyagedogrescue.pages.dev (found in search results, not yet read: page reader dispatch was denied this run; unverified)"
+  "note": "site says it is no longer an active rescue (2026-12-08)",
+  "reread_done": true
  },
  {
   "name": "BEAR DEN SANCTUARY",
@@ -18019,7 +18049,8 @@
   "city": "Cypress",
   "ein": "931427478",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "ACTIVE PAWS RESCUE INC",
@@ -19373,7 +19404,9 @@
   "name": "LUCCA S LOCKER",
   "city": "Austin",
   "ein": "992440335",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "from_guess": true,
+  "note": "supply charity for pet owners and fosters, no adoptions (checked own site 2026-12-08)"
  },
  {
   "name": "CENTRAL TEXAS LITTLE DOG RESCUE INC",
