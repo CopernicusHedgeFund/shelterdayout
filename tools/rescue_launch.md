@@ -33,3 +33,12 @@ Three page types built before the freeze: `/adoption-events/` (hub plus a page p
 an events page), `/community-cats/` (trap-neuter-return and barn cat programs, same rule) and `/foster/foster-to-adopt/` (one
 national page). A rescue is listed only on its own events page or its own sentence in the record; denials are skipped. Event
 dates are never copied, only linked. These count as part of the frozen structure.
+
+## More page types, shop and insurance link (added Dec 8 2026, Ward: "yes")
+- `/puppy-rescues/`, `/kitten-rescues/`, `/volunteer/`, `/surrender-a-pet/`: a hub plus a page per state with 5 or more rescues,
+  same rule as the program pages (listed only on the rescue's own words; refusals are skipped).
+- Four more guides (rehoming, no-kill, heartworm-positive dogs, FIV cats); 12 guides in all.
+- `/shop/` built from `shop.py`'s store link (set `AFFILIATE` there when Charity Good joins a program; the disclosure changes by
+  itself). Top menu and footer link to petinsurancedatabase.com ("Pet insurance"), as on the shelter sites. This is the one
+  cross-site menu link Ward asked for; there are still none to the shelter sites.
+- Shop and insurance clicks are kept out of the impact count.

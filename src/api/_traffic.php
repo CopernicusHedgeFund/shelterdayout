@@ -136,7 +136,7 @@ function sdo_rescue_clicks(): int {
     foreach (glob(sdo_private() . '/clicks/rescue/*.log') ?: [] as $f) {
         foreach (file($f, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [] as $line) {
             $x = explode("\t", $line); $o = strtolower($x[4] ?? '');
-            if (preg_match('#paylinks\.godaddy\.com|charitygood\.org|\.gov(/|$)|shelterdayout\.com|shelteradoption\.com#', $o)) continue;
+            if (preg_match('#paylinks\.godaddy\.com|charitygood\.org|\.gov(/|$)|shelterdayout\.com|shelteradoption\.com|chewy\.com|geonames\.org|petinsurancedatabase\.com#', $o)) continue;
             $n++;
         }
     }
