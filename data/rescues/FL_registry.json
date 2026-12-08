@@ -4030,8 +4030,13 @@
   "name": "BUFFALO RIDGE ANIMAL SANTUARY INC",
   "city": "Miami",
   "ein": "392971336",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "petfinder.com",
+   "sanctuaryfederation.org"
+  ]
  },
  {
   "name": "FRENCHIE RESCUES OF TAMPA BAY",
@@ -4061,8 +4066,13 @@
   "name": "OFFICE HOURS AT THE TAILGATE FOUNDATION INC",
   "city": "Tampa",
   "ein": "393142160",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "tampabay28.com",
+   "patch.com",
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "CURACAO ANIMAL RIGHTS FOUNDATION-USA INC",
@@ -4092,8 +4102,13 @@
   "name": "JOURNEY KENNELS DOG SANCTUARY",
   "city": "Englewood",
   "ein": "393220839",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "mapquest.com",
+   "rover.com"
+  ]
  },
  {
   "name": "RIVER RUN RACEHORSE RETIREMENT",
@@ -4161,8 +4176,13 @@
   "name": "PRECIOUS FRIENDS NETWORK INC",
   "city": "Deerfield Bch",
   "ein": "393464545",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "idealist.org",
+   "bestfriends.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "EXOTIC ANIMAL LIFE SANCTUARY",
@@ -4199,15 +4219,23 @@
   "name": "SECOND CHANCE WHISKERS",
   "city": "Eaton Park",
   "ein": "393593004",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "own-site-mentioned: sites.google.com/view/secondchancewhiskers"
+  ]
  },
  {
   "name": "KATYS CAT CHARITY CO",
   "city": "Sarasota",
   "ein": "393603890",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "sarasotamagazine.com",
+   "gofundme.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "WIND AND WILD HORSES INC",
@@ -4248,8 +4276,13 @@
   "name": "ABRIGO ANIMAIS AUMIGOS",
   "city": "Palm Bay",
   "ein": "393731930",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bnews.com.br",
+   "chewy.com",
+   "gudsy.org"
+  ]
  },
  {
   "name": "DAISIES IN THE FIELD INC",
@@ -4261,8 +4294,12 @@
   "name": "PLATTS PATCH RESCUE & SANCTUARY INC",
   "city": "Melbourne",
   "ein": "393817091",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "q": 2,
+  "saw": [
+   "wftv.com"
+  ],
+  "note": "farm animal sanctuary (camels, horses, goats, pigs) per WFTV news"
  },
  {
   "name": "SUNSHINE STATE LABRADOR RESCUE INC",
@@ -4304,22 +4341,37 @@
   "name": "ALL THE FLUFFIN ANIMALS INC",
   "city": "Titusville",
   "ein": "393916098",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "intellispect.co"
+  ]
  },
  {
   "name": "JOHNNY ANGEL RESCUE INC",
   "city": "Palm Coast",
   "ein": "393968419",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bbb.org",
+   "gudsy.org"
+  ]
  },
  {
   "name": "PLAY DOG PLAY",
   "city": "Tallahassee",
   "ein": "393992618",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "talgov.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "RYDERS RANCH INC",
@@ -4333,22 +4385,37 @@
   "name": "CHUMAMIS CAT RESCUE INC",
   "city": "St Petersburg",
   "ein": "394026506",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "MIAMI MEOW MISSION INC",
   "city": "Miami",
   "ein": "394086702",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "propublica.org",
+   "givemiamiday.org"
+  ]
  },
  {
   "name": "RR PET RESCUE FUND INC",
   "city": "Boynton Beach",
   "ein": "394127056",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "501c3lookup.org"
+  ]
  },
  {
   "name": "TITOS HOPE INC",
@@ -4373,8 +4440,13 @@
   "name": "ROCK-IT DOGS RESCUE INC",
   "city": "Palm Coast",
   "ein": "394185313",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "guidestar.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "SAVE OUR TAILS CAT SANCTUARY INC",
@@ -4451,8 +4523,13 @@
   "name": "ALWAYS HELPING ANIMALS CORP",
   "city": "North Miami",
   "ein": "394509734",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "humanesocietymiami.org",
+   "guidestar.org"
+  ]
  },
  {
   "name": "SECOND CHANCE ANIMAL REFUGE INC",
