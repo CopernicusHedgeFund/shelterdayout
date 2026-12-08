@@ -1135,5 +1135,20 @@
    "AK": 31
   },
   "note": "no pre-read todo left in any lane-6 state; 21 OH guessed parts re-checked and all stay not_rescue/existing (e.g. Pay It Forward For Pets funds programs, adopts via county animal control)"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "OH",
+  "step": "3b search",
+  "groups_checked": 56,
+  "records_saved": 53,
+  "with_page": 0,
+  "name_only": 53,
+  "existing": 1,
+  "skipped": 3,
+  "todo_left": {
+   "OH": 23
+  },
+  "note": "lane 6 owns only OH in search_lanes; no pre-read parts or address pass left. 80 WebSearch calls, 1 to 2 per group (3rd search not run, q on each row). No group had its own website; 1 existing (Rescue Village, already in sweep), 3 not_rescue by name. Rule 3-search minimum was not met for most rows."
  }
 ]
