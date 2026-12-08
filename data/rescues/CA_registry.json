@@ -19690,13 +19690,19 @@
   "name": "COMMUNICATION ALLIANCE TO NETWORK THOROUGHBRED EX-RACEHORSES",
   "city": "Dixon",
   "ein": "262711117",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "SOCKS INC",
   "city": "Dixon",
   "ein": "932284353",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bizprofile.net",
+   "zoominfo.com",
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "SOLANO KITTEN NETWORK",
@@ -19714,7 +19720,8 @@
   "name": "FAT KITTY CITY HUMANE SOCIETY",
   "city": "El Dorado Hls",
   "ein": "812796888",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "KITTY HAVEN RESCUE",
@@ -19732,7 +19739,13 @@
   "name": "LAWYER DOGS FOUNDATION",
   "city": "El Segundo",
   "ein": "851736498",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "give-freely.netlify.app",
+   "courthousedogs.org"
+  ]
  },
  {
   "name": "RESCUED ANGELS INC",
@@ -19787,8 +19800,14 @@
   "name": "GREYHOUND FRIENDS FOR LIFE",
   "city": "Fulton",
   "ein": "205323161",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "petrescue.halepetdoor.com",
+   "dogtrekker.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "NO BOUNDARIES ANIMAL RESCUE INC",
