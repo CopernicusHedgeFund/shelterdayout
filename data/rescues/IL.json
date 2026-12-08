@@ -3010,19 +3010,34 @@
   "source": "irs",
   "irs_since": "2013-11",
   "zip": "60645",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "ein": "422316516",
-  "org": "Pet Lifeline Chicago Inc",
-  "city": "Chicago",
-  "state": "IL",
-  "source": "irs",
-  "irs_since": "2026-05",
-  "zip": "60628",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://hikittykitty.com",
+  "volunteer_url": "https://hikittykitty.com/volunteer.html",
+  "donate_url": "https://hikittykitty.com/donation.html",
+  "animals": "Cats",
+  "focus": "Cats pulled from Southern Illinois euthanasia lists",
+  "serves": "Chicago area",
+  "hours": "Adoption event every Saturday 2:30-6:00 pm",
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "microchip"
+  ],
+  "meet": "A weekly adoption event is held every Saturday from 2:30 to 6:00 pm; applications are filled out in person at the shelter and cats are delivered to the adopter's home.",
+  "about": "Hi Kitty Kitty is a Chicago cat rescue that pulls cats from high-kill shelters in Southern Illinois that have put them on euthanasia lists. Cats are neutered or spayed, vaccinated, microchipped and checked for health before adoption, and the group welcomes kittens through seniors. Adopters fill out applications in person, approval can take as little as a week, and the group home-delivers the new cat. Anyone looking to adopt a rescue cat in Chicago can meet the cats at its Saturday adoption events.",
+  "process": [
+   "Meet the cats at the Saturday adoption event or browse the Kitties page",
+   "Fill out the adoption application in person at the shelter",
+   "Wait for approval, which can take as little as a week",
+   "The group delivers your new cat to your home"
+  ],
+  "volunteer_roles": [
+   "daily cat care",
+   "adoption events",
+   "fostering"
+  ],
+  "from_guess": true
  },
  {
   "state": "IL",
@@ -3080,8 +3095,46 @@
   "source": "irs",
   "irs_since": "2014-07",
   "zip": "60435",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "foster_based": true,
+  "url": "https://hopefultailsanimalrescue.org/",
+  "adopt_url": "https://hopefultailsanimalrescue.org/adopt/",
+  "foster_url": "https://hopefultailsanimalrescue.org/foster/",
+  "events_url": "",
+  "animals": "Dogs",
+  "focus": "Dogs pulled from high-kill shelters",
+  "serves": "Within two hours of Joliet, Illinois",
+  "nonprofit": "501(c)(3)",
+  "founded": 2013,
+  "adopt_area_rule": "Adopters must live within a two hour radius of Joliet",
+  "requirements": [
+   "at least 21 years of age",
+   "proof of permission to house an animal (lease, landlord approval or proof of ownership)",
+   "able to provide time and money for care, training and medical treatment",
+   "live within two hours of Joliet"
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip",
+   "fecal exam"
+  ],
+  "placed": "over 6,000 dogs",
+  "meet": "Adoption and viewing are by appointment only; regular adoption viewing events are listed on the site.",
+  "about": "Hopeful Tails Animal Rescue is a volunteer-based dog rescue in Joliet, Illinois, that became a foster-based rescue in November 2013. It rescues dogs in danger of euthanasia at high-kill shelters, provides veterinary care including spay or neuter, cares for them in foster homes and places them in matched permanent homes. The group says it has rescued over 6,000 dogs, offers quarterly low-cost vaccination clinics and runs a boarding service. People wanting to adopt a rescue dog near Joliet start with an online application.",
+  "process": [
+   "Email the group or use the site to get the adoption application",
+   "Submit the application with proof of permission to house a pet",
+   "Meet the dog by appointment or at an adoption viewing event",
+   "Adopt, then follow up with your vet and keep vaccinations current"
+  ],
+  "phone": "779-206-2132",
+  "services": [
+   "low-cost vaccination clinics",
+   "boarding"
+  ],
+  "from_guess": true
  },
  {
   "ein": "812004292",
@@ -3718,8 +3771,29 @@
   "source": "irs",
   "irs_since": "2009-04",
   "zip": "60491",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "foster_based": true,
+  "url": "https://cryforhelprescue.com",
+  "adopt_url": "https://cryforhelprescue.com/adoptable-pets",
+  "apply_url": "https://cryforhelprescue.com/adoption-application",
+  "foster_url": "https://cryforhelprescue.com/foster-application",
+  "donate_url": "https://cryforhelprescue.com/donate",
+  "animals": "Dogs, Cats",
+  "focus": "Animals from shelters and owner give-ups, Illinois and Indiana",
+  "serves": "Illinois and Indiana",
+  "nonprofit": "501(c)(3)",
+  "founded": 2008,
+  "home_visit": true,
+  "sources": "Animal control organizations, humane societies and owner give-ups in Illinois and Indiana",
+  "about": "Cry For Help Rescue is a volunteer-led dog and cat rescue in Homer Glen, Illinois, serving Illinois and Indiana since it became a nonprofit in August 2008. Animals come from animal control agencies, humane societies and owners who can no longer keep them, and each is fully vetted and kept in a foster home rather than a kennel. Volunteers do home visits before an adoption. The founder started by transporting dogs out of high-kill shelters, and the group says it has placed thousands of dogs and hundreds of cats.",
+  "process": [
+   "Browse the adoptable pets page",
+   "Submit the online adoption application",
+   "Volunteers contact you and carry out a home visit",
+   "Adopt your fully vetted pet"
+  ],
+  "from_guess": true
  },
  {
   "ein": "364342715",
@@ -6286,15 +6360,6 @@
  },
  {
   "state": "IL",
-  "org": "Paws Critter Crossing",
-  "city": "Chicago Hts",
-  "ein": "311591432",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "IL",
   "org": "Rescue Mommas Animal Rehab",
   "city": "Bridgeport",
   "ein": "331289588",
@@ -7689,8 +7754,61 @@
   "city": "Lombard",
   "ein": "421796474",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "foster_based": true,
+  "url": "https://www.whiskermission.org/",
+  "adopt_url": "https://www.whiskermission.org/adopt",
+  "foster_url": "https://www.whiskermission.org/foster",
+  "volunteer_url": "https://www.whiskermission.org/volunteer",
+  "events_url": "https://www.whiskermission.org/events",
+  "animals": "Cats",
+  "focus": "Kittens and friendly cats, matched to families",
+  "serves": "Western suburbs of Chicago",
+  "fees": "Single kitten (0-6 months) $125; single cat (7 months-8 years) $85; single senior (9+) $55; pairs $175 / $130 / $85",
+  "fee_table": [
+   {
+    "who": "Single kitten, 0-6 months",
+    "fee": "$125"
+   },
+   {
+    "who": "Single cat, 7 months to 8 years",
+    "fee": "$85"
+   },
+   {
+    "who": "Single senior, 9 years and older",
+    "fee": "$55"
+   },
+   {
+    "who": "Pair of kittens",
+    "fee": "$175"
+   },
+   {
+    "who": "Pair of cats, 7 months to 8 years",
+    "fee": "$130"
+   },
+   {
+    "who": "Pair of senior cats",
+    "fee": "$85"
+   }
+  ],
+  "meet": "Cats live in foster homes; the group holds meet-and-greet adoption events, such as one listed for Downers Grove in December 2026.",
+  "about": "Whisker Mission is a foster-based cat rescue in the western suburbs of Chicago that takes in homeless cats and kittens, or cats whose family situation has ended, and keeps them in volunteer foster homes until they are matched with a family. Staying in a home lets the volunteers learn each cat's personality before an adoption is arranged. It is an all-volunteer group, not a trap-neuter-return organization, and it focuses on socializing kittens and friendly cats. Anyone looking to adopt a rescue cat or kitten near Lombard and Wheaton can apply through its site.",
+  "process": [
+   "Read the adoption page and fees, then complete the adoption application",
+   "Volunteers review the application and match the cat to your household",
+   "Meet the cat at a meet-and-greet event or by arrangement",
+   "Pay the adoption fee and take the cat home"
+  ],
+  "mailing": "PO Box 4137, Wheaton, IL 60189",
+  "zip": "60189",
+  "email_main": "info@whiskermission.org",
+  "volunteer_roles": [
+   "adoptables poster",
+   "fostering"
+  ],
+  "surrender": "Takes young kittens and nursing mothers with kittens once trapped, if healthy and space allows",
+  "from_guess": true
  },
  {
   "org": "Community Cat Alliance",
@@ -7887,8 +8005,38 @@
   "city": "Mundelein",
   "ein": "453207671",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "foster_based": true,
+  "url": "https://www.reachrescue.org/",
+  "adopt_url": "https://www.reachrescue.org/adopt",
+  "foster_url": "https://www.reachrescue.org/foster",
+  "events_url": "https://www.reachrescue.org/upcoming-events",
+  "animals": "Dogs",
+  "focus": "Foster-based dog rescue with a storefront adoption center",
+  "serves": "Northern Illinois, Mundelein area",
+  "hours": "Adoption events Saturdays 11am-3pm; adoption center by appointment Monday-Friday",
+  "meet": "Adoption events run Saturdays 11am-3pm at the storefront adoption center in Mundelein; other meetings can be scheduled.",
+  "about": "Reach Rescue is an all-volunteer, foster-based dog rescue in Mundelein, Illinois. It can only save as many dogs as it has foster homes, and it supplies fosters with food and supplies while they provide the home. Dogs are socialized and assessed with children and other pets in foster care, which helps the group pick well-matched adoptive homes. People looking to adopt a rescue dog in Lake County can meet adoptable dogs at its Saturday adoption events or by appointment, and the group also runs a resale shop.",
+  "process": [
+   "Complete the online adoption application",
+   "The application review team checks your references and contacts you",
+   "Meet the dog at a Saturday adoption event or by appointment",
+   "Finalize the match and adopt"
+  ],
+  "address": "372 Townline Road, Mundelein, IL 60060",
+  "zip": "60060",
+  "phone": "847-566-6799",
+  "email_main": "info@reachrescue.org",
+  "volunteer_roles": [
+   "foster homes",
+   "events",
+   "general volunteering"
+  ],
+  "services": [
+   "resale shop"
+  ],
+  "from_guess": true
  },
  {
   "org": "Epitome Dog Rescue",

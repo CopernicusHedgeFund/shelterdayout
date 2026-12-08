@@ -1103,13 +1103,15 @@
   "name": "PAWS CRITTER CROSSING",
   "city": "Chicago Hts",
   "ein": "311591432",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "mapquest.com",
    "gofundme.com",
    "chewy.com"
-  ]
+  ],
+  "note": "site shows wildlife rehab / farm sanctuary",
+  "from_guess": true
  },
  {
   "name": "WESTERN ILLINOIS ANIMAL RESCUE INC",
@@ -3159,7 +3161,8 @@
    "chewy.com",
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PERFECT AS FOUND FOUNDATION INC",
@@ -3207,7 +3210,9 @@
   "name": "PET LIFELINE CHICAGO INC",
   "city": "Chicago",
   "ein": "422316516",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "site shows pet transport service, no adoptions",
+  "from_guess": true
  },
  {
   "name": "YANNIS PAWS OF HOPE",
@@ -3451,7 +3456,8 @@
    "petfinder.com",
    "adoptapet.com",
    "cbsnews.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SECOND CITY CANINE RESCUE",
@@ -3789,7 +3795,8 @@
   "name": "HI KITTY KITTY INC",
   "city": "Chicago",
   "ein": "461924235",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HOMEWARD BOUND WAGGIN INC",
@@ -3947,7 +3954,8 @@
   "name": "HOPEFUL TAILS ANIMAL RESCUE",
   "city": "Joliet",
   "ein": "464050999",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "PET PROFILE RESCUE",
@@ -4394,7 +4402,8 @@
   "name": "CRY FOR HELP RESCUE",
   "city": "Homer Glen",
   "ein": "800261776",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "ILLINOIS ENGLISH BULLDOG RESCUE NFP",
