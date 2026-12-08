@@ -83,14 +83,26 @@
   "name": "PUPPIES AND MORE RESCUE INC",
   "city": "Wilmington",
   "ein": "261796093",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com (All Mutts Matter, other group)",
+   "gudsy.org",
+   "ngobase.org"
+  ]
  },
  {
   "name": "DELAWARE ALLIANCE FOR ANIMAL WELFARE GROUPS INC",
   "city": "Newark",
   "ein": "261897047",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "locable.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "PAWS OF TOMORROW",
@@ -121,14 +133,26 @@
   "name": "ANDYS FRIENDS INC",
   "city": "Wilmington",
   "ein": "271544941",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com (Andys Friends, Glen Mills PA)",
+   "nokillnetwork.org",
+   "ngobase.org"
+  ]
  },
  {
   "name": "KATTY SHACK FELINE RESCUE ORGANIZATION INC",
   "city": "Houston",
   "ein": "272063957",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "zeffy.com",
+   "causeiq.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "CHANGING FATES EQUINE RESCUE OF DELAWARE INC",
@@ -140,52 +164,105 @@
   "name": "CATSMEOWTSIDE ANIMAL RESCUE",
   "city": "Wilmington",
   "ein": "331397201",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com (other Cats Meow groups)",
+   "chewy.com",
+   "petfinder.com"
+  ],
+  "note": "no result for the name; results were other groups"
  },
  {
   "name": "SUDDEN OPPORTUNITIES INC",
   "city": "Middletown",
   "ein": "331766653",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com (It Takes a Village, other group)",
+   "adoptapet.com",
+   "delaware.gov"
+  ],
+  "note": "no result for the name; results were other groups"
  },
  {
   "name": "SAVAGE CAT RESCUE OF DELAWARE",
   "city": "Dover",
   "ein": "332194849",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "bestfriends.org"
+  ],
+  "note": "no result for the name; results were other groups"
  },
  {
   "name": "PAWS FOR RESCUE INC",
   "city": "Seaford",
   "ein": "332660810",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com (Whimsical, other group)",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "PIPERS PAWS RESCUE INC",
   "city": "Magnolia",
   "ein": "333028519",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "petfinder.com (Noahs ARC, other group)",
+   "chewy.com"
+  ]
  },
  {
   "name": "ASHA ANIMAL WELFARE INC",
   "city": "Georgetown",
   "ein": "334112227",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "donorbox.org (Animal Safe Haven and Adoptions, unverified match)",
+   "delaware.gov",
+   "adoptapet.com"
+  ],
+  "note": "no result for the name"
  },
  {
   "name": "CHAPTER BEFORE HOME FOUNDATION",
   "city": "Milford",
   "ein": "334112419",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "delaware.gov",
+   "guidestar.org"
+  ],
+  "note": "no result for the name; results were unrelated"
  },
  {
   "name": "NO-KILL INTERNATIONAL INC",
   "city": "Dover",
   "ein": "334622872",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "nokillnetwork.org",
+   "bestfriends.org",
+   "nokilladvocacycenter.org (other group)"
+  ],
+  "note": "no result for the name"
  },
  {
   "name": "SUSSEX COUNTY ANIMAL ASSOCIATION",
@@ -197,13 +274,27 @@
   "name": "WORLD ANIMAL WELFARE INC",
   "city": "Wilmington",
   "ein": "372179767",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "pr.com (World Animal Welfare volunteer platform, unverified match)",
+   "idealist.org",
+   "spcai.org"
+  ],
+  "note": "no confirmed result for the name"
  },
  {
   "name": "CATPOOL FUND",
   "city": "Dover",
   "ein": "372192805",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "rescueme.org",
+   "adoptapet.com",
+   "change.org"
+  ],
+  "note": "no result for the name"
  },
  {
   "name": "NEENAN CHARITABLE TR",
@@ -277,7 +368,8 @@
   "name": "RESPONSIBLY RAISED INSECTS INSTITUTE",
   "city": "Newark",
   "ein": "414118095",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "insect group by name"
  },
  {
   "name": "ANIMAL WELFARE LEAGUE INTERNATIONAL INC",
@@ -380,7 +472,8 @@
   "name": "SUMMERWINDS STABLES INC",
   "city": "Hartly",
   "ein": "510407643",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "stables (horses) by name"
  },
  {
   "name": "FRIENDS FOR RESCUE AND PET CARE INC",
@@ -462,7 +555,8 @@
   "name": "COMMUNICATION ALLIANCE TO NETWORK THOROUGHBRED EX-RACEHORSES",
   "city": "Wilmington",
   "ein": "820788201",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "ex-racehorse group by name"
  },
  {
   "name": "LOVING HEARTS 4 PAWS",
