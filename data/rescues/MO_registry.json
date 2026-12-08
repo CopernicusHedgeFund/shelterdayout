@@ -1126,7 +1126,8 @@
   "name": "BABES DUCKS WATERFOWL RESCUE",
   "city": "Blue Springs",
   "ein": "394299647",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "waterfowl (ducks) rescue by name"
  },
  {
   "name": "FRANKLIN COUNTY ANIMAL WELFARE FUND",
@@ -1599,7 +1600,13 @@
   "name": "HELP OF RAYMORE INC",
   "city": "Belton",
   "ein": "431787083",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "FELINE CONNECTION INC",
@@ -2409,7 +2416,13 @@
   "name": "MISSOURI PUPPY MILL RESCUE",
   "city": "Belton",
   "ein": "813101126",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "stsabinaparish.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "FRESH START ANIMAL OUTREACH",
@@ -2433,7 +2446,13 @@
   "name": "SHERRYS KITTEN RESCUE INC",
   "city": "Blue Springs",
   "ein": "813566008",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "every.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "MEADOWCREST ANIMAL RESCUE",
@@ -3068,7 +3087,13 @@
   "name": "FELINE FIX INC",
   "city": "Belton",
   "ein": "870815280",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "PIPER PET RESCUE RANCH & SANCTUARY INC",
@@ -3622,7 +3647,13 @@
   "name": "CHARLIS PAWSITIVE IMPACT FOUNDATION",
   "city": "Smithville",
   "ein": "994880995",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "zeffy.com",
+   "charitynavigator.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "LAST STOP SANCTUARY",
