@@ -1002,5 +1002,18 @@
   "skipped": 0,
   "todo_left": 239,
   "note": "search budget used lightly; AZ pre-read parts all done, WV no todo"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "AZ",
+  "step": "3b search (no pre-read todo left in AZ/WV; address pass already complete)",
+  "groups_checked": 28,
+  "records_saved": 26,
+  "with_page": 0,
+  "name_only": 26,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": 209,
+  "note": "3 searches per group; none had own website; 1 out_of_state (Chi Society of CT), 1 not_rescue (Desert Oasis, horse); stopped when WebSearch returned HTTP 429 rate limit (retried once after 75s)"
  }
 ]
