@@ -424,5 +424,18 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "0 todo in all lane 19 states. Re-read the 31 guessed sites the script still lists (VA 9, MD 11, MT 8, NH 5, AK 3) against their part text: each is wildlife, farm, horse, sanctuary, spay/neuter, pet-loss aid, lost-dog recovery, municipal pound or not yet adopting, so the earlier not_rescue/gone/existing marks stand (no guess_rejected flag, since the sites are the right groups). 5 second reads (VA 3, MD 2) have empty or dead pre-read pages, left unchanged. No searches run; page reader not used."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "VA,MD,MT,NH,AK",
+  "step": "backlog (lane 19)",
+  "groups_checked": 36,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 1,
+  "skipped": 35,
+  "todo_left": 0,
+  "note": "no todo rows in lane 19 states. 36 guessed pages read and confirmed as the same group but not adopting dog/cat rescues (or existing Kodiak shelter listing): guess_rejected set. 5 second reads (VA 3, MD 2) still open: their pre-read pages are empty or a dead domain, and the page-reader dispatch was refused by the permission classifier this run; searches run: 0"
  }
 ]
