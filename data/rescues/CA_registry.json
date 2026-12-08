@@ -19227,13 +19227,15 @@
   "ein": "814739254",
   "status": "not_rescue",
   "note": "site is a kids reading-to-dogs Zoom program, no adoptions",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "SPIRITED HEN INC",
   "city": "Woodside",
   "ein": "414720892",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true
  },
  {
   "name": "DOBERMANS IN A PINSCH INCORPORATED",
@@ -19631,7 +19633,8 @@
   "name": "DAVID TORO FOUNDATION",
   "city": "Colton",
   "ein": "474198675",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true
  },
  {
   "name": "GARAGERYINC",
@@ -20056,7 +20059,9 @@
   "name": "FORGOTTEN FELINES RESCUE",
   "city": "Indio",
   "ein": "933090131",
-  "status": "done"
+  "status": "done",
+  "guess_rejected": true,
+  "note": "guess page is Forgotten Felines of Sonoma County, a different group than Indio"
  },
  {
   "name": "DOZERS RESCUE",
@@ -20160,7 +20165,8 @@
   "city": "Lakeport",
   "ein": "393041258",
   "status": "not_rescue",
-  "note": "TNR only per own site"
+  "note": "TNR only per own site",
+  "guess_rejected": true
  },
  {
   "name": "FOR THE ANIMALS OF THE UKIAH SHELTER",
@@ -22492,7 +22498,8 @@
   "city": "Kelseyville",
   "ein": "942856600",
   "status": "not_rescue",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "HAPPY STRAYS RESCUE",
@@ -23577,7 +23584,8 @@
   "city": "Sn Luis Obisp",
   "ein": "952058587",
   "status": "existing",
-  "note": "Woods Humane Society - San Luis Obispo / North County in data/sweep/CA.json"
+  "note": "Woods Humane Society - San Luis Obispo / North County in data/sweep/CA.json",
+  "guess_rejected": true
  },
  {
   "name": "ABANDONED TERRIER RESCUE ASSOC INC",
@@ -23608,7 +23616,8 @@
   "city": "Thousand Plms",
   "ein": "953171867",
   "status": "existing",
-  "note": "Animal Samaritans (Thousand Palms) in data/sweep/CA.json"
+  "note": "Animal Samaritans (Thousand Palms) in data/sweep/CA.json",
+  "guess_rejected": true
  },
  {
   "name": "KASE",
@@ -26196,7 +26205,8 @@
   "city": "Waterford",
   "ein": "331284165",
   "status": "not_rescue",
-  "note": "honors people and animals, not an adoption rescue"
+  "note": "honors people and animals, not an adoption rescue",
+  "guess_rejected": true
  },
  {
   "name": "PURRS OF JOY",
@@ -26217,7 +26227,8 @@
   "city": "Weott",
   "ein": "393644208",
   "status": "not_rescue",
-  "note": "cat sanctuary and TNR, no adoption listed"
+  "note": "cat sanctuary and TNR, no adoption listed",
+  "guess_rejected": true
  },
  {
   "name": "PAWS AND EFFECT",

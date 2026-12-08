@@ -19497,10 +19497,34 @@
   "city": "Burbank",
   "ein": "270187750",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "https://jasonheiglfoundation.org/",
-  "reread": true
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://jasonheigl.foundation/",
+  "adopt_url": "https://jasonheigl.foundation/adopt/",
+  "donate_url": "https://jasonheigl.foundation/donate/",
+  "animals": "Dogs",
+  "nonprofit": "501(c)(3)",
+  "focus": "dogs pulled from high-kill shelters, bonded pairs",
+  "about": "The Jason Heigl Foundation is a dog rescue that pulls vulnerable dogs from high-kill shelters across Southern California and gives them medical care, rehabilitation and training before adoption. Its adoptable dogs are posted on the site, including some kept at its kennel in Oakley, Utah, and it says it has saved more than 25,000 animals, spayed or neutered more than 21,000 and transported over 7,500 to safety. It also funds free spay/neuter grants. Dogs can be adopted singly or as bonded pairs, and some are offered as foster-to-forever.",
+  "included": [
+   "spay/neuter for adults",
+   "vaccinations",
+   "microchip",
+   "grooming"
+  ],
+  "hold_deposit": "Puppies too young to be neutered are adopted with a refundable deposit until the surgery is done",
+  "placed": "25,000+ animals rescued, rehabilitated and placed (as stated on its site)",
+  "transport": "moves dogs from shelters to rescues and adopters (7,500+ transported)",
+  "process": [
+   "Browse the adoptable dogs on the foundation site",
+   "Fill in the Dog Application Form on the dog's page",
+   "The foundation reviews the application",
+   "Complete the adoption; adults go home spayed/neutered, vaccinated and microchipped"
+  ],
+  "trial_adoption": "Some dogs are offered as foster-to-forever",
+  "services": [
+   "free spay/neuter grants"
+  ]
  },
  {
   "state": "CA",
@@ -19517,10 +19541,31 @@
   "city": "Burbank",
   "ein": "200279278",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://www.lindablairworldheart.org/",
-  "reread": true
+  "adopt_url": "https://www.lindablairworldheart.org/available-dogs/",
+  "donate_url": "https://www.lindablairworldheart.org/donate/",
+  "volunteer_url": "https://www.lindablairworldheart.org/get-involved/",
+  "events_url": "https://www.lindablairworldheart.org/events/",
+  "animals": "Dogs",
+  "focus": "bully breeds, abused and neglected dogs",
+  "home_visit": true,
+  "email_main": "lbworldheart1@gmail.com",
+  "about": "The Linda Blair WorldHeart Foundation is an animal rescue and welfare group that rescues, rehabilitates and rehomes abused, neglected and abandoned dogs, with a long record of speaking up for bully breeds against breed bans. Dogs get veterinary care, nutrition, training and socializing at the foundation before adoption. The group runs on donations and also does public education about pet overpopulation and dog fighting. Adopters are asked to visit with several dogs to find the right match, and it stays in touch after adoption.",
+  "process": [
+   "Look through the available dogs and choose one",
+   "Complete the adoption application and email it back",
+   "Once approved, meet and greet with your current pets at the foundation",
+   "Home visit and reference check",
+   "Sign the adoption agreement",
+   "Pay the tax-deductible adoption fee"
+  ],
+  "requirements": [
+   "home visit required",
+   "reference check",
+   "meet-and-greet with current pets"
+  ]
  },
  {
   "state": "CA",
@@ -19546,10 +19591,24 @@
   "city": "Burbank",
   "ein": "202394081",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://tazzyfund.squarespace.com/",
-  "reread": true
+  "animals": "Dogs, Cats",
+  "founded": 2005,
+  "nonprofit": "501(c)(3)",
+  "email_main": "tazzyfund@gmail.com",
+  "apply_url": "https://tazzyfund.squarespace.com/adoption-application",
+  "about": "Tazzy Animal Rescue Fund is a Los Angeles nonprofit founded in 2005 in memory of a rescue boxer named Tazzy. Its stated mission is to reduce the number of dogs and cats that owners give up to city and county shelters, mostly through free community programs that help struggling owners keep their pets. It also places dogs and cats and asks adopters to read a Before You Adopt guide on family fit, then complete a dog or cat adoption application.",
+  "process": [
+   "Read the Before You Adopt guidance",
+   "Complete the dog or cat adoption application",
+   "The group reviews the application and contacts you"
+  ],
+  "services": [
+   "free pet retention programs for owners in financial need"
+  ],
+  "surrender": "Works to keep pets with owners rather than taking surrenders"
  },
  {
   "state": "CA",
@@ -25299,11 +25358,13 @@
   "city": "Beverly Hills",
   "url": "https://dogfoster.org",
   "animals": "Dogs",
-  "reread": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "serves": "Arizona residents only (site is focused on Arizona; Beverly Hills is the IRS city)",
+  "adopt_area_rule": "Must live in Arizona to foster",
+  "foster_based": true
  },
  {
   "ein": "824800324",
@@ -25313,12 +25374,24 @@
   "animals": "Dogs",
   "email_main": "kimberly@mynewhopefoundation.org",
   "phone": "619-292-4229",
-  "focus": "dogs rescued from Mexico",
-  "reread": true,
+  "focus": "dogs rescued from the Southwest and Mexican border cities",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "nonprofit": "501(c)(3)",
+  "about": "My New Hope Foundation rescues abandoned dogs across the southwestern United States and border cities of Mexico, doing weekly search-and-rescue runs that bring in about 15 to 20 dogs a month. Each dog gets point-of-care recovery with first aid and outside veterinary assessment, and dogs needing less care are sheltered and trained before going to adoption. The group describes a thorough adoption process and posts dogs ready for adoption on its site, with a contact phone number for each.",
+  "sources": "weekly search and rescue in the Southwest US and Mexican border cities",
+  "transport": "brings rescued dogs in from Mexican border cities",
+  "process": [
+   "See the dogs listed as ready for adoption on the site",
+   "Call the number listed for the dog",
+   "Go through the foundation's adoption process"
+  ],
+  "services": [
+   "search and rescue",
+   "point-of-care recovery"
+  ]
  },
  {
   "ein": "934980596",
