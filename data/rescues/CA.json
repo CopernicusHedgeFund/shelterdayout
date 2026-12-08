@@ -13315,34 +13315,28 @@
  },
  {
   "ein": "823463227",
-  "state": "CA",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
   "org": "Casa de Love Animal Rescue",
   "city": "Redding",
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true,
   "url": "https://www.casadeloveanimalrescue.org/",
-  "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/?shelter_id%5B0%5D=CA2572&sort%5B0%5D=recently_added",
-  "apply_url": "https://form.jotform.com/82737260284157",
-  "foster_url": "https://www.casadeloveanimalrescue.org/copy-of-about-us",
-  "donate_url": "https://www.paypal.me/casadelove",
+  "foster_url": "https://www.casadeloveanimalrescue.org/copy-of-foster",
   "animals": "Dogs",
-  "focus": "Senior dogs and dogs with medical needs",
+  "foster_based": true,
   "nonprofit": "501(c)(3)",
   "founded": 2017,
-  "about": "Casa de Love Animal Rescue is a dog rescue headquartered in Redding, California. It was started as a nonprofit in 2017 by a rescuer who had been pulling dogs out of shelters one at a time since 2006, and it concentrates on senior dogs and dogs with medical needs that shelters struggle to place. The group takes dogs slated for euthanasia, rehabilitates them in foster care and adopts them out. People who want to adopt a rescue dog from Casa de Love can fill out its online application.",
-  "process": [
-   "Look at the available dogs on the group's Petfinder listing",
-   "Submit the online adoption application",
-   "The rescue reviews the application and follows up with the applicant",
-   "Approved adopters take the dog home"
-  ],
-  "sources": "Dogs taken from California shelters that are slated for euthanasia, especially seniors and medical-need dogs",
-  "special": "Senior dogs and dogs with medical needs",
-  "foster_terms": "Rescue covers all medical care; fosters usually receive supplies such as collar, leash and crate, and food can be provided",
+  "focus": "Senior dogs and dogs with medical needs",
   "email_main": "casadeloveanimalrescue@gmail.com",
   "phone": "510-685-6690",
-  "foster_based": true
+  "about": "Casa de Love Animal Rescue is a dog rescue in Redding, California. Founder Lindy has rescued shelter dogs since 2006 and set up the nonprofit in 2017 to save more dogs at risk of euthanasia. It concentrates on senior dogs and dogs with medical needs that other rescues pass over, and relies on foster homes for care until adoption. Available dogs and the adoption application are on its website.",
+  "process": [
+   "See the available pets on the website.",
+   "Fill out the application.",
+   "The rescue reviews it and matches the dog to the home."
+  ]
  },
  {
   "org": "Joey & Bailey Foundation",
@@ -14487,44 +14481,36 @@
  },
  {
   "ein": "424143096",
-  "state": "CA",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
   "org": "NCO Rescue",
   "city": "Anaheim",
-  "zip": "92802",
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true,
   "url": "https://ncorescue.org",
   "adopt_url": "https://ncorescue.org/adopt",
   "volunteer_url": "https://ncorescue.org/volunteer",
   "donate_url": "https://ncorescue.org/donate",
   "animals": "Cats",
-  "focus": "Cat rescue, kittens and trap-neuter-return in Orange County",
+  "foster_based": true,
   "nonprofit": "501(c)(3)",
   "founded": 2025,
   "serves": "Orange County, California",
-  "about": "NCO Rescue is a cat rescue and trap-neuter-return group in Orange County, California, formed as a nonprofit in October 2025. Cats and kittens that can be socialized live in a foster network until they are matched with a home, while injured or sick cats get treatment through partner veterinarians. The group also feeds community cats daily and runs a TNR program to manage feral colonies. Anyone wanting to adopt a rescue cat in Orange County starts by contacting the group.",
-  "process": [
-   "Follow the group's Instagram to see the cats and kittens in foster",
-   "Contact NCO Rescue with details about your home, family and the cat you want",
-   "The group screens each applicant for a good match",
-   "After approval, the cat goes home with the adopter"
-  ],
-  "sources": "Cats and kittens found injured, sick or abandoned in Orange County, plus community cats",
-  "services": [
-   "trap-neuter-return",
-   "community cat feeding",
-   "emergency veterinary care"
-  ],
-  "foster_terms": "Supplies, food and veterinary care provided; foster stays are about 2 to 8 weeks per cat",
-  "volunteer_roles": [
-   "foster caregiver",
-   "TNR volunteer",
-   "community feeder"
-  ],
-  "placed": "10 adopted since October 2025 founding, as stated by the group",
   "email_main": "ncorescueorg@gmail.com",
-  "foster_based": true
+  "zip": "92802",
+  "services": [
+   "TNR",
+   "community cat feeding"
+  ],
+  "foster_terms": "Provides supplies, food and veterinary care; fosters commit about 2 to 8 weeks per cat.",
+  "about": "NCO Rescue is a cat rescue in Anaheim serving Orange County, California, founded in October 2025. It rescues cats and kittens, places those that can be socialized in a foster network, and runs a trap-neuter-return program for community cats. Cats are shown on its Instagram. Adopters get in touch through the contact page with details about their home, and the rescue matches each cat to a family.",
+  "process": [
+   "Follow the rescue on Instagram to see the cats in foster.",
+   "Reach out by contact page or email about your home.",
+   "The rescue matches a cat to your family.",
+   "Complete the adoption."
+  ]
  },
  {
   "state": "CA",
@@ -26559,72 +26545,108 @@
   "ein": "205123869",
   "org": "Dogs Without Borders",
   "city": "Encino",
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true,
   "url": "https://www.dogswithoutborders.org/",
   "adopt_url": "https://www.dogswithoutborders.org/adopt",
   "foster_url": "https://www.dogswithoutborders.org/foster",
   "volunteer_url": "https://www.dogswithoutborders.org/volunteer",
-  "events_url": "https://www.dogswithoutborders.org/adoption-fair",
   "animals": "Dogs",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "placed": "over 8,000 dogs since inception",
-  "focus": "small breed dogs from Los Angeles area shelters",
-  "sources": "LA area shelters and international rescue partners",
-  "surrender": "Has a surrender-your-dog page",
-  "about": "Dogs Without Borders is a foster-based rescue in Los Angeles that pulls small breed dogs from LA area shelters and works with international rescue partners to rehome dogs. It says it has placed over 8,000 dogs since it started. The site has adoptable dogs, adoption fairs, foster and volunteer applications and an owner surrender page. It is a small dog rescue in Los Angeles based in Encino.",
+  "founded": 2006,
+  "focus": "Small breed dogs",
+  "placed": "Over 8,000 dogs since 2006",
+  "about": "Dogs Without Borders is a foster-based dog rescue in Los Angeles, founded in 2006. It pulls small breed dogs from Los Angeles area shelters and works with international partners, including rescues in Korea and Mexico, to bring dogs in for adoption. It has no public facility, so every dog lives in a foster home until adopted, and it has placed more than 8,000 dogs. The group also stays in touch with adopters for advice and support after adoption.",
   "process": [
-   "Browse adoptable dogs",
-   "Submit an adoption application",
-   "Meet the dog at an adoption fair or with its foster",
-   "Complete the adoption"
+   "Apply online; there is no facility to visit.",
+   "Complete an interview by phone, video call or in person at an adoption fair.",
+   "Meet the dog, often at an adoption fair.",
+   "Adopt; dogs come vet checked, spayed or neutered, vaccinated and microchipped."
   ],
-  "state": "CA",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "meet": "Adoption fairs in the Los Angeles area, or by arrangement after the online application.",
+  "included": [
+   "vet check",
+   "spay/neuter",
+   "vaccines",
+   "microchip"
+  ],
+  "services": [
+   "owner surrender"
+  ],
+  "volunteer_roles": [
+   "transport",
+   "adoption fairs"
+  ],
+  "transport": "Moves dogs to fairs and vet appointments and picks up dogs flown in at LAX."
  },
  {
   "ein": "472814941",
   "org": "Precious Pals Pet Rescue",
   "city": "Encino",
-  "url": "https://www.preciouspalspetrescue.org/site/",
-  "adopt_url": "https://www.preciouspalspetrescue.org/site/available-dogs.html",
-  "apply_url": "https://www.preciouspalspetrescue.org/site/adoption-application.html",
-  "foster_url": "https://www.preciouspalspetrescue.org/site/foster-application.html",
-  "volunteer_url": "https://www.preciouspalspetrescue.org/site/volunteer-application.html",
-  "animals": "Dogs",
-  "nonprofit": "501(c)(3)",
-  "founded": 2015,
-  "email_main": "preciouspalspetrescue@gmail.com",
-  "foster_based": true,
-  "about": "Precious Pals Pet Rescue is a 501(c)(3) dog rescue incorporated in California in 2015 that takes abandoned shelter dogs into foster homes before they go to adoptive families. It describes its adoption process as thorough, aimed at a good match, and has adoption, foster and volunteer applications on its site. It is a Los Angeles area dog rescue based in Encino.",
-  "process": [
-   "Browse available dogs",
-   "Submit the adoption application",
-   "Thorough screening",
-   "Meet the dog and complete the adoption"
-  ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true,
+  "url": "https://www.preciouspalspetrescue.org/site/",
+  "apply_url": "https://www.preciouspalspetrescue.org/site/adoption-application.html",
+  "foster_url": "https://www.preciouspalspetrescue.org/site/foster-information.html",
+  "volunteer_url": "https://www.preciouspalspetrescue.org/site/volunteer-application.html",
+  "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2015,
+  "focus": "Dogs with medical needs",
+  "email_main": "preciouspalspetrescue@gmail.com",
+  "home_visit": true,
+  "about": "Precious Pals Pet Rescue is an all-foster dog rescue in Encino, California, incorporated in 2015. It pulls abandoned and neglected dogs from kill shelters across Southern California, with a focus on dogs that need medical care, and uses veterinarians and board certified specialists. Dogs are trained and socialized in foster homes. Adopters complete an application, meet the dog, and have a home safety check before signing an adoption agreement.",
+  "process": [
+   "Fill out the online adoption application.",
+   "Rescue reviews it and sets up a meet and greet.",
+   "Home check to confirm the home is safe for a dog.",
+   "Sign the adoption agreement."
+  ],
+  "included": [
+   "vaccinations",
+   "spay/neuter",
+   "microchip",
+   "flea treatment",
+   "dentals for adults and seniors"
+  ],
+  "requirements": [
+   "home safety check",
+   "signed adoption agreement"
+  ],
+  "sources": "Kill shelters throughout Southern California"
  },
  {
   "ein": "203370876",
   "org": "Pryor's Planet",
   "city": "Encino",
+  "state": "CA",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true,
   "url": "https://pryorsplanet.com",
   "adopt_url": "https://pryorsplanet.com/FOR-ADOPTION",
   "volunteer_url": "https://pryorsplanet.com/Volunteer",
+  "donate_url": "https://pryorsplanet.com/donations",
   "events_url": "https://pryorsplanet.com/events",
   "animals": "Dogs, Cats",
   "nonprofit": "501(c)(3)",
+  "zip": "91436",
   "email_main": "jennifer@pryorsplanet.com",
-  "reread": true,
-  "state": "CA",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "about": "Pryor's Planet is an animal rescue in Encino, California, carrying on Richard Pryor's love of animals. It rescues animals and also supports other rescuers nationwide, helping find foster homes and covering medical and training needs. Animals available for adoption are listed on Petfinder. Adopters and fosters fill out a Word application and send it back by email or fax.",
+  "process": [
+   "Look at the animals on its Petfinder listings.",
+   "Download and fill out the adoption or foster application.",
+   "Email or fax the completed form to the rescue."
+  ]
  },
  {
   "ein": "833242771",
