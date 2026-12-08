@@ -23395,7 +23395,9 @@
   "name": "ARUKAH ANIMAL INTERNATIONAL",
   "city": "Sausalito",
   "ein": "833021307",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "note": "own site read: arts and animal-rights advocacy, no adoptions"
  },
  {
   "name": "HELP ANIMALS IN LEBANON INC",
@@ -23408,19 +23410,37 @@
   "name": "HELEN SANDERS CAT PROTECTION AND WELFARE SOCIETY",
   "city": "Seal Beach",
   "ein": "271400697",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "guidestar.org"
+  ]
  },
  {
   "name": "PAWS-TO-SHARE FOUNDATION INC",
   "city": "Seal Beach",
   "ein": "414670534",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "BREGO FOUNDATION",
   "city": "Sebastopol",
   "ein": "450664067",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "grantedai.com",
+   "propublica.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "TARASUN ANIMAL RESCUE RETREAT",
@@ -23438,7 +23458,13 @@
   "name": "TINY MASTERS",
   "city": "Shadow Hills",
   "ein": "882141088",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "mapquest.com",
+   "bizfileonline.sos.ca.gov",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SPANDOW HOUSE DOG RESCUE",
