@@ -4690,8 +4690,13 @@
   "name": "GOLDEN PAWS RESCUE INC",
   "city": "Temecula",
   "ein": "334780373",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "dogtrekker.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "HUEY S RESCUE",
@@ -4721,8 +4726,9 @@
   "name": "LANTA ANIMAL WELFARE",
   "city": "Temecula",
   "ein": "461036210",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "out_of_state",
+  "q": 3,
+  "note": "Lanta Animal Welfare operates on Koh Lanta, Thailand (IRS address only in Temecula); not a US adoption rescue"
  },
  {
   "name": "OAKHAVEN RESCUE",
@@ -4753,8 +4759,13 @@
   "name": "RESCUED PUPPIES INC",
   "city": "Temecula",
   "ein": "412685299",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "SAVAGE RANCH",
