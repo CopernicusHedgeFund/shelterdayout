@@ -1061,13 +1061,24 @@
   "name": "UTAH VALLEY ANIMAL CLINIC",
   "city": "Eagle Mtn",
   "ein": "862164696",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "bestfriends.org"
+  ],
+  "note": "Veterinary clinic; results show only a Best Friends partner listing, no adoption program."
  },
  {
   "name": "WINWIN ANIMAL RESCUE",
   "city": "Bountiful",
   "ein": "862204929",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "intellispect.co",
+   "gudsy.org"
+  ]
  },
  {
   "name": "SHADES COMMUNITY CATS SANCTUARY INC",
@@ -1123,13 +1134,25 @@
   "name": "COMPANION GOLDEN RETRIEVER RESCUE PROGRAM",
   "city": "West Jordan",
   "ein": "870497190",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "COMMUNITY ANIMAL WELFARE SOCIETY",
   "city": "Sandy",
   "ein": "870515959",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "benevity.org"
+  ]
  },
  {
   "name": "GREYHOUND GANG",
@@ -1142,13 +1165,19 @@
   "name": "SAVE A DOG AND KIDS",
   "city": "Orem",
   "ein": "870633835",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF MOAB VALLEY",
   "city": "Moab",
   "ein": "870644812",
-  "status": "todo"
+  "status": "done",
+  "q": 4
  },
  {
   "name": "SECOND CHANCE RANCH UTAH DIVISION",
@@ -1160,7 +1189,13 @@
   "name": "ANIMAL OASIS INC",
   "city": "Brigham City",
   "ein": "870670056",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "mapquest.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "SECOND CHANCE FOR HOMELESS PETS",
@@ -1199,13 +1234,24 @@
   "name": "JASPERS HAVEN",
   "city": "Big Water",
   "ein": "871921126",
-  "status": "todo"
+  "status": "done",
+  "q": 4,
+  "saw": [
+   "bestfriends.org",
+   "gofundme.com"
+  ]
  },
  {
   "name": "CASTLE VALLEY ANIMAL RESCUE",
   "city": "Price",
   "ein": "872045033",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "DALO ACRES",
@@ -1225,7 +1271,13 @@
   "name": "WINDHORSE WISDOM",
   "city": "Ivins",
   "ein": "874684266",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "saw": [
+   "philanthropy.org",
+   "kesq.com"
+  ],
+  "note": "Results were horse and equine programs only; no dog or cat rescue found."
  },
  {
   "name": "UTAH ANIMAL CONTROL OFFICERS ASSOCIATION",
@@ -1238,13 +1290,25 @@
   "name": "BIG PAWS RESCUE INC",
   "city": "West Jordan",
   "ein": "881747035",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "STEVEN M AND TANI DENAE DAY FOUNDATION INC",
   "city": "St George",
   "ein": "882198637",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "501c3lookup.org",
+   "intellispect.co",
+   "petfinder.com"
+  ],
+  "note": "Searches also showed a Jackson Day Foundation dog rescue in Hurricane UT on petfinder.com; not confirmed to be the same group."
  },
  {
   "name": "GOLDEN BARK FOUNDATION",
@@ -1276,7 +1340,12 @@
   "name": "TEYAS STEPS INC",
   "city": "Cedar City",
   "ein": "883551603",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "wikipedia.org"
+  ]
  },
  {
   "name": "GEORGIAS PASTURE",
@@ -1335,7 +1404,13 @@
   "name": "MOUNTAIN MAMA PYRS AND PUPS",
   "city": "Midway",
   "ein": "923786686",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "THE SALTY SANCTUARY",
@@ -1347,19 +1422,29 @@
   "name": "MOUNTAIN GUARDIANS ANIMAL ALLIANCE",
   "city": "North Ogden",
   "ein": "932571644",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "LUCYS LEGENDS",
   "city": "Eagle Mtn",
   "ein": "932875629",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "VINE AND BRANCHES",
   "city": "Lehi",
   "ein": "933021714",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "ARCTIC RESCUE",
@@ -1415,7 +1500,9 @@
   "name": "PSYCHDOG HAVEN",
   "city": "Park City",
   "ein": "993956040",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "CATCHALL ANIMAL RESCUE FOUNDATION",
@@ -1438,6 +1525,7 @@
   "name": "ANIMAL SUPPORT AND PROTECTION RESCUE",
   "city": "Hurricane",
   "ein": "994772278",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  }
 ]
