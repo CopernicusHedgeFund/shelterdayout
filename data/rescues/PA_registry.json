@@ -8784,8 +8784,14 @@
   "name": "STRAYS NO MORE",
   "city": "Valley View",
   "ein": "921495093",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "SWPA HUMANE LAW ENFORCEMENT",
@@ -8798,36 +8804,66 @@
   "name": "CHAMPIONS CRUSIADERS RESCUE",
   "city": "Vandergrift",
   "ein": "853291627",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "triblive.com",
+   "adoptapet.com",
+   "thesportsdb.com"
+  ]
  },
  {
   "name": "SAFE ACRES ANIMAL RESCUE INC",
   "city": "Venetia",
   "ein": "873345406",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "gofundme.com",
+   "gudsy.org"
+  ]
  },
  {
   "name": "412 ANIMAL RESCUE",
   "city": "Verona",
   "ein": "834332242",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "petcurious.com",
+   "pa211.org"
+  ]
  },
  {
   "name": "SAFE CAT NETWORK INC",
   "city": "Virginville",
   "ein": "202695521",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "gudsy.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "ENCHANTED EVER AFTER",
   "city": "Watsontown",
   "ein": "863297085",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "lancasterpa.com",
+   "onlyinyourstate.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "WOODYS PLACE - SENIOR GERMAN SHEPHERD SANCTUARY",
@@ -8839,15 +8875,27 @@
   "name": "GOOD DOG ADOPTION AGENCY INC",
   "city": "Wernersville",
   "ein": "260238811",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bbb.org",
+   "gooddog.com (a different adoption-listing site)"
+  ]
  },
  {
   "name": "AS THEY COME ANIMAL RESCUE",
   "city": "West Newton",
   "ein": "301237870",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "getbuddy.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "RESCUE WARRIORS CAT RESCUE ASSOCIATION",
@@ -8866,15 +8914,23 @@
   "name": "BRIGHTER DAYS PET FOSTER AGENCY INC",
   "city": "Womelsdorf",
   "ein": "932849574",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "adoptapet.com (other groups with similar names)",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "ANIMAL WELFARE COUNCIL OF THE ALLEGHENIES",
   "city": "Woodland",
   "ein": "134354828",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "not_rescue",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "note": "EIN 13-4354828 is listed by CauseIQ as Allegheny Spay and Neuter Clinic (spay/neuter-only); no adoption presence in 3 search lists"
  },
  {
   "name": "TAILS END FARM ANIMAL RESCUE",
@@ -8904,8 +8960,14 @@
   "name": "MURPHYS OUTREACH RESOURCES & EDUCATION FOR FURRY FRIENDS",
   "city": "York Nw Salem",
   "ein": "814734334",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "adoptapet.com (as MORE for Furry Friends)",
+   "chewy.com",
+   "pa211.org"
+  ]
  },
  {
   "name": "SMART 4 PAWS INC",
@@ -8927,7 +8989,13 @@
   "name": "COURTNEY CARES DOG RESCUE",
   "city": "Zelienople",
   "ein": "332713384",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "recheck": "2026-12-06",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bbb.org",
+   "petsmartcharities.org"
+  ]
  }
 ]
