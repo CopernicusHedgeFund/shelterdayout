@@ -493,7 +493,8 @@
   "ein": "263938168",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "site: grants/supplies to other animal groups, not adopting"
+  "note": "site: grants/supplies to other animal groups, not adopting",
+  "guess_rejected": true
  },
  {
   "name": "ROCKY MOUNTAIN COCKER RESCUE",
@@ -1309,7 +1310,8 @@
   "status": "not_rescue",
   "from_guess": true,
   "note": "vet-bill aid for service dogs",
-  "q": 0
+  "q": 0,
+  "guess_rejected": true
  },
  {
   "name": "DAPHNE LEGACY TOUR",
@@ -1562,7 +1564,8 @@
   "status": "not_rescue",
   "from_guess": true,
   "note": "senior/unadoptable dogs not adopted out",
-  "q": 0
+  "q": 0,
+  "guess_rejected": true
  },
  {
   "name": "HEART DOG & CAT FUND",
@@ -1984,7 +1987,8 @@
   "status": "not_rescue",
   "from_guess": true,
   "note": "dog daycare",
-  "q": 0
+  "q": 0,
+  "guess_rejected": true
  },
  {
   "name": "REZDAWG RESCUE INC",
@@ -2035,7 +2039,8 @@
   "status": "not_rescue",
   "from_guess": true,
   "note": "advocacy",
-  "q": 0
+  "q": 0,
+  "guess_rejected": true
  },
  {
   "name": "DENVER DACHSHUNDS RESCUE AND TRANSPORT",
@@ -2697,7 +2702,8 @@
   "status": "not_rescue",
   "from_guess": true,
   "note": "spay/neuter and TNR only",
-  "q": 0
+  "q": 0,
+  "guess_rejected": true
  },
  {
   "name": "COLORADO HORSE EDUCATION AND EQUINE RESCUE",
@@ -2818,7 +2824,8 @@
   "status": "not_rescue",
   "from_guess": true,
   "note": "animal transport volunteers, not adopting",
-  "q": 0
+  "q": 0,
+  "guess_rejected": true
  },
  {
   "name": "TEAM LEO ANIMAL RESCUE",
@@ -2904,7 +2911,8 @@
    "gofundme.com"
   ],
   "from_guess": true,
-  "note": "sanctuary"
+  "note": "sanctuary",
+  "guess_rejected": true
  },
  {
   "name": "MOTHER GAIA ANIMAL RESCUE",
@@ -3036,7 +3044,8 @@
    "greatnonprofits.org"
   ],
   "from_guess": true,
-  "note": "sanctuary / disaster response"
+  "note": "sanctuary / disaster response",
+  "guess_rejected": true
  },
  {
   "name": "LASTING IMPRESSIONS RESCUE AND REHABILITATION",
@@ -3318,7 +3327,8 @@
   "status": "not_rescue",
   "from_guess": true,
   "note": "transport and funding for rescues",
-  "q": 0
+  "q": 0,
+  "guess_rejected": true
  },
  {
   "name": "EL PASO COUNTY CANINE RESCUE",
@@ -3740,7 +3750,8 @@
    "mapquest.com"
   ],
   "from_guess": true,
-  "note": "sanctuary"
+  "note": "sanctuary",
+  "guess_rejected": true
  },
  {
   "name": "THE DREAMPOWER FOUNDATION",
@@ -3948,7 +3959,8 @@
    "dickssportinggoods.com"
   ],
   "from_guess": true,
-  "note": "assistance fund / advocacy for senior animals, not adopting"
+  "note": "assistance fund / advocacy for senior animals, not adopting",
+  "guess_rejected": true
  },
  {
   "name": "RABBIT TRACK TRAIL RESCUE",
@@ -4119,7 +4131,8 @@
    "chewy.com"
   ],
   "from_guess": true,
-  "note": "site says not licensed as a shelter and does not adopt out"
+  "note": "site says not licensed as a shelter and does not adopt out",
+  "guess_rejected": true
  },
  {
   "name": "ROICE-HURST HUMANE SOCIETY INC",
@@ -4230,7 +4243,8 @@
   "status": "not_rescue",
   "from_guess": true,
   "note": "fundraising partner of rescues and a sanctuary, not adopting",
-  "q": 0
+  "q": 0,
+  "guess_rejected": true
  },
  {
   "name": "BIRD RESCUE",
@@ -4669,7 +4683,8 @@
   "status": "not_rescue",
   "from_guess": true,
   "note": "comfort bags and donations to shelters",
-  "q": 0
+  "q": 0,
+  "guess_rejected": true
  },
  {
   "name": "PET ASSISTANCE LEAGUE STORE",
@@ -4720,7 +4735,8 @@
    "wetmountaintribune.com"
   ],
   "from_guess": true,
-  "note": "veteran retreat ranch"
+  "note": "veteran retreat ranch",
+  "guess_rejected": true
  },
  {
   "name": "ROCKIN VETS RANCH",
@@ -4876,7 +4892,8 @@
    "petfinder.com"
   ],
   "note": "farm animal sanctuary, no dog/cat adoption",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "COLLINSKEEP",
