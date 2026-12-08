@@ -1583,5 +1583,18 @@
   "skipped": 34,
   "todo_left": 0,
   "note": "34 guessed sites were not adopting rescues (guess_rejected + not_rescue/gone); CA: 37 guessed websites and 20 second reads still to write"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "CA",
+  "step": "backlog",
+  "groups_checked": 2,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "CA has no todo rows. 2 second reads (273193425 Westside Rescue, 851499201 Atlas Animal Rescue) re-read via page reader: sites are script-rendered, only a page title came back; records left with reread:true"
  }
 ]
