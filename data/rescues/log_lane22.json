@@ -273,5 +273,19 @@
   "todo_left": 167,
   "searches": 46,
   "note": "14 MO groups searched 3 to 4 times each, no own website found for any, saved name-only with q and saw. Paused Paws searched 3 times, left todo: one unverified squarespace.com lead could not be checked because the page_reader dispatch was denied by the permission check (not retried). WebSearch then returned HTTP 429 on every call (parallel, then single retries after 75s and 150s); stopped, 167 MO rows left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "MO",
+  "step": "3b search method, lane 22 (in progress)",
+  "groups_checked": 8,
+  "records_saved": 8,
+  "with_page": 0,
+  "name_only": 8,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 159,
+  "searches": 25,
+  "note": "interim save; each group searched 3 times, no own website found"
  }
 ]
