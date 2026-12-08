@@ -872,13 +872,14 @@
   "name": "RESCUEMEATL INC",
   "city": "Atlanta",
   "ein": "332293442",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "charitynavigator.org",
    "donorbox.org",
    "chewy.com"
-  ]
+  ],
+  "note": "site: not a rescue (advocacy / clinic grants / spay-neuter)"
  },
  {
   "name": "RESPECT ANIMAL SANCTUARY INC",
@@ -1021,13 +1022,14 @@
   "name": "THE BOCA FUND INC",
   "city": "Atlanta",
   "ein": "311804129",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "501c3lookup.org",
    "grantable.co",
    "sec.gov"
-  ]
+  ],
+  "note": "site: not a rescue (advocacy / clinic grants / spay-neuter)"
  },
  {
   "name": "THE CATS MEOW ANIMAL RESCUE INC",
@@ -2477,7 +2479,8 @@
    "adoptapet.com",
    "bestfriends.org",
    "own-site-unverified: lettuce-sturgeon-mt5d.squarespace.com/about-us (reader refused)"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "DAHLONEGA HEALING HERDS SANCTUARY CORP",
@@ -3232,7 +3235,8 @@
    "petfinder.com",
    "adoptapet.com",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "LEAP OF FAITH EQUINE RESCUE AND SANCTUARY",
@@ -4828,7 +4832,8 @@
    "petfinder.com",
    "adoptapet.com",
    "gagives.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HARDAGE CAT RESCUE & RE-HOME INC",
@@ -6126,13 +6131,14 @@
   "name": "FIXGEORGIAPETS INC",
   "city": "Sandy Springs",
   "ein": "455492739",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "charitynavigator.org",
    "gagives.org",
    "gofundme.com"
-  ]
+  ],
+  "note": "site: not a rescue (advocacy / clinic grants / spay-neuter)"
  },
  {
   "name": "ANIMALS ANONYMOUS RELIEF FUND",

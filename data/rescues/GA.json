@@ -3816,15 +3816,6 @@
  },
  {
   "state": "GA",
-  "org": "Rescuemeatl Inc",
-  "city": "Atlanta",
-  "ein": "332293442",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
   "org": "Scouts House",
   "city": "Atlanta",
   "ein": "425124033",
@@ -3882,15 +3873,6 @@
   "org": "Tdnr Corporation",
   "city": "Atlanta",
   "ein": "920315897",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
-  "org": "The Boca Fund Inc",
-  "city": "Atlanta",
-  "ein": "311804129",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -3982,8 +3964,65 @@
   "city": "Marietta",
   "ein": "581790828",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.goodmews.org/",
+  "adopt_url": "https://www.goodmews.org/adopt/",
+  "volunteer_url": "https://www.goodmews.org/volunteer/",
+  "donate_url": "https://www.goodmews.org/donate/",
+  "animals": "Cats",
+  "focus": "Cage-free no-kill cat shelter; seniors and cats with medical needs",
+  "serves": "Metro Atlanta; adopters must come into the shelter",
+  "founded": 1988,
+  "fees": "Kittens $125 or two for $200; adult cats under 10 years $100; seniors 10 and older $50 (waived for seniors per the site); purebred cats $200. 50% discount for volunteers and repeat adopters.",
+  "fee_table": [
+   {
+    "who": "Kittens",
+    "fee": "$125, or two for $200"
+   },
+   {
+    "who": "Adults under 10 years",
+    "fee": "$100"
+   },
+   {
+    "who": "Seniors 10 years and older",
+    "fee": "$50"
+   },
+   {
+    "who": "Purebred cats",
+    "fee": "$200"
+   }
+  ],
+  "meet": "Visit the shelter at 3805 Robinson Road in Marietta during adoption hours; all adopters must come in to adopt, and an adoption counselor helps match you with a cat.",
+  "about": "Good Mews Animal Foundation runs a cage-free, no-kill cat shelter in Marietta, Georgia, open since 1988. About 100 cats live at the shelter at a time, with 40 or more more in foster homes, and the group reports more than 600 adoptions a year. Cats roam shared rooms and are caged only for medical observation and a two-week quarantine on arrival. Good Mews also offers spay/neuter for owned cats, trap-neuter-return for community cats and pet pantries. It receives no government funding.",
+  "process": [
+   "Browse the online CATalog and fill out an adoption application",
+   "Come into the shelter; all adopters must visit in person",
+   "Interview with an adoption counselor who matches you with a cat",
+   "Complete the paperwork once approved (the whole process can take 1 to 2 hours)"
+  ],
+  "requirements": [
+   "All adopters must visit the shelter in person"
+  ],
+  "hours": "Saturdays 10 AM to 4 PM, Sundays 1 PM to 4 PM, weekdays by appointment",
+  "address": "3805 Robinson Road, Marietta, GA 30068",
+  "zip": "30068",
+  "phone": "(770) 499-2287",
+  "email_main": "info@goodmews.org",
+  "sources": "Homeless, abused and abandoned cats taken in on a limited-admission basis",
+  "services": [
+   "spay/neuter clinic for owned cats",
+   "TNVR for community cats",
+   "pet pantries"
+  ],
+  "volunteer_roles": [
+   "cat care",
+   "shelter operations",
+   "community outreach",
+   "administration"
+  ],
+  "placed": "Over 600 cats adopted a year; 40+ cats in foster network",
+  "active_fosters": "40+ cats in its foster network"
  },
  {
   "state": "GA",
@@ -7511,15 +7550,6 @@
  },
  {
   "state": "GA",
-  "org": "Fixgeorgiapets Inc",
-  "city": "Sandy Springs",
-  "ein": "455492739",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
   "org": "Jasper County Humane Society Inc",
   "city": "Shady Dale",
   "ein": "010591699",
@@ -8634,8 +8664,46 @@
   "city": "Fayetteville",
   "ein": "311738234",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.rescuecats.org/",
+  "adopt_url": "https://www.rescuecats.org/adopt",
+  "animals": "Cats",
+  "focus": "Kittens and cats released by owners or found homeless",
+  "serves": "Adopters who can travel to meet the cat in person (Fayetteville and Morrow area, metro Atlanta)",
+  "nonprofit": "501(c)(3)",
+  "meet": "Cats are shown at a weekend adoption fair every Saturday, 11 AM to 3 PM, at the PetSmart Adoption Center in Morrow, GA. Cats living in foster homes can be visited once an adoption application has been submitted.",
+  "about": "RescueCats Inc. is a state-licensed, no-kill cat rescue in Fayetteville, Georgia that takes in kittens and cats released by their owners as well as homeless ones. Every cat is spayed or neutered before adoption, and the group says it provides a safe shelter until a stable home is found. Adopters see cats at a Saturday adoption fair at a PetSmart in Morrow, or by visiting a foster home after applying. People looking to adopt a rescue cat near Atlanta can browse the photo gallery on its site.",
+  "process": [
+   "Browse the cats on the RescueCats adopt page and pick the ones you would like to meet",
+   "Email or call ahead so the cat you want is brought to the Saturday adoption fair, or submit an application to visit a cat in a foster home",
+   "Meet the cat in person; adopters must be able to travel to meet the cat before an adoption is finalized",
+   "Complete the adoption and take home a spayed or neutered, vaccinated, microchipped cat"
+  ],
+  "requirements": [
+   "Must meet the cat in person before adopting",
+   "Tiny kittens are not adopted into homes with toddlers",
+   "Does not declaw; the group discourages declawing"
+  ],
+  "included": [
+   "spay/neuter",
+   "flea and worm treatment",
+   "microchip",
+   "RCP and rabies vaccines if old enough",
+   "FeLV/FIV test",
+   "PetSmart Adoption Starter Kit savings"
+  ],
+  "hours": "Adoption fair Saturdays 11 AM to 3 PM at PetSmart, Morrow, GA",
+  "email_main": "rescuecats@hotmail.com",
+  "adopt_area_rule": "Adopters must be able to travel to meet the cat in person",
+  "partner_locations": [
+   {
+    "name": "PetSmart Adoption Center",
+    "city": "Morrow",
+    "when": "Saturdays 11-3"
+   }
+  ],
+  "surrender": "Takes owner-released kittens and cats; the site has a Relinquish page"
  },
  {
   "state": "GA",
