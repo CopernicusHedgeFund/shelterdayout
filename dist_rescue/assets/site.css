@@ -31,6 +31,12 @@ details{background:var(--card);border:1px solid var(--line);border-radius:10px;p
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;padding:0;list-style:none;margin:14px 0}.steps li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-align:center}.steps h3{margin:.4em 0 .2em}.steps p{font-size:15px;color:var(--mut);margin:.2em 0}
 h2 img.art{vertical-align:middle;margin-right:6px}.tag.g{background:#eef7ee;color:#256b2c}.tag.p{background:#fdecec;color:#a02222}.near{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.near li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:15px}
 .impact{text-align:center;font-weight:700;color:var(--mut);margin:4px 0 6px}.impact b{font-size:1.35rem;color:var(--acc)}.give{text-align:center;color:var(--mut);max-width:680px;margin:6px auto 22px}.give a{font-weight:700}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.banner img,.hero.pic img{animation:bob 4.6s ease-in-out infinite}.titlerow img,h2 img.art{animation:sway 5s ease-in-out infinite}
+.steps li img{animation:bob 3.8s ease-in-out infinite}.steps li:nth-child(2) img{animation-delay:.5s}.steps li:nth-child(3) img{animation-delay:1s}.steps li:nth-child(4) img{animation-delay:1.5s}
+.card,.steps li{transition:transform .18s ease,box-shadow .18s ease}.card:hover,.steps li:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(31,41,51,.08)}
+.card.pic img{transition:transform .25s ease}.card.pic:hover img{transform:rotate(-6deg) scale(1.08)}.btn{transition:transform .15s ease}.btn:hover{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .titlerow{display:flex;align-items:center;gap:14px}.titlerow h1{margin:.2em 0}.pawline{display:block;margin:26px auto 6px;opacity:.9}.card.pic{display:flex;gap:12px;align-items:center}.card.pic img{flex:none}
 @media(max-width:700px){.banner img,.hero.pic img{width:96px;height:auto}.banner,.hero.pic{gap:12px}}
 ul.list{list-style:none;padding:0;display:grid;gap:14px}ul.list .card h3{font-size:19px}ul.list .card p{color:var(--ink);font-size:16px}ul.list .card p.small{color:var(--mut);font-size:14.5px}

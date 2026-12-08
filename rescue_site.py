@@ -87,6 +87,12 @@ details{background:var(--card);border:1px solid var(--line);border-radius:10px;p
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;padding:0;list-style:none;margin:14px 0}.steps li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-align:center}.steps h3{margin:.4em 0 .2em}.steps p{font-size:15px;color:var(--mut);margin:.2em 0}
 h2 img.art{vertical-align:middle;margin-right:6px}.tag.g{background:#eef7ee;color:#256b2c}.tag.p{background:#fdecec;color:#a02222}.near{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.near li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:15px}
 .impact{text-align:center;font-weight:700;color:var(--mut);margin:4px 0 6px}.impact b{font-size:1.35rem;color:var(--acc)}.give{text-align:center;color:var(--mut);max-width:680px;margin:6px auto 22px}.give a{font-weight:700}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.banner img,.hero.pic img{animation:bob 4.6s ease-in-out infinite}.titlerow img,h2 img.art{animation:sway 5s ease-in-out infinite}
+.steps li img{animation:bob 3.8s ease-in-out infinite}.steps li:nth-child(2) img{animation-delay:.5s}.steps li:nth-child(3) img{animation-delay:1s}.steps li:nth-child(4) img{animation-delay:1.5s}
+.card,.steps li{transition:transform .18s ease,box-shadow .18s ease}.card:hover,.steps li:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(31,41,51,.08)}
+.card.pic img{transition:transform .25s ease}.card.pic:hover img{transform:rotate(-6deg) scale(1.08)}.btn{transition:transform .15s ease}.btn:hover{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .titlerow{display:flex;align-items:center;gap:14px}.titlerow h1{margin:.2em 0}.pawline{display:block;margin:26px auto 6px;opacity:.9}.card.pic{display:flex;gap:12px;align-items:center}.card.pic img{flex:none}
 @media(max-width:700px){.banner img,.hero.pic img{width:96px;height:auto}.banner,.hero.pic{gap:12px}}
 ul.list{list-style:none;padding:0;display:grid;gap:14px}ul.list .card h3{font-size:19px}ul.list .card p{color:var(--ink);font-size:16px}ul.list .card p.small{color:var(--mut);font-size:14.5px}
@@ -102,13 +108,13 @@ LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28S4 20.5 4 12
 
 
 # ---------------------------------------------------------------- pictures (all drawn here; no photos, nothing borrowed)
-_DOG = ('<ellipse cx="{x}" cy="{y}" rx="34" ry="32" fill="#e8b47a"/><path d="M{l} {t}c-16 2-20 26-12 44 8-4 14-18 16-34z" fill="#9a5b2c"/><path d="M{r} {t}c16 2 20 26 12 44-8-4-14-18-16-34z" fill="#9a5b2c"/>'
-        '<ellipse cx="{x}" cy="{m}" rx="17" ry="13" fill="#fbe9d2"/><circle cx="{e1}" cy="{ey}" r="4" fill="#2b2118"/><circle cx="{e2}" cy="{ey}" r="4" fill="#2b2118"/>'
+_DOG = ('<ellipse cx="{x}" cy="{y}" rx="34" ry="32" fill="#e8b47a"/><path class="ear" d="M{l} {t}c-16 2-20 26-12 44 8-4 14-18 16-34z" fill="#9a5b2c"/><path class="ear r" d="M{r} {t}c16 2 20 26 12 44-8-4-14-18-16-34z" fill="#9a5b2c"/>'
+        '<ellipse cx="{x}" cy="{m}" rx="17" ry="13" fill="#fbe9d2"/><circle class="ey" cx="{e1}" cy="{ey}" r="4" fill="#2b2118"/><circle class="ey" cx="{e2}" cy="{ey}" r="4" fill="#2b2118"/>'
         '<ellipse cx="{x}" cy="{n}" rx="6" ry="4.500" fill="#2b2118"/><path d="M{x} {n2}v6m0 0c-3 4-8 4-10 1m10-1c3 4 8 4 10 1" stroke="#2b2118" stroke-width="2.200" fill="none" stroke-linecap="round"/>'
-        '<path d="M{tg} {ty}q5 12 10 0z" fill="#ef6f7c"/>')
+        '<path class="tg" d="M{tg} {ty}q5 12 10 0z" fill="#ef6f7c"/>')
 _CAT = ('<path d="M{l} {t}l6-30 22 18z" fill="#8d99a6"/><path d="M{r} {t}l-6-30-22 18z" fill="#8d99a6"/><ellipse cx="{x}" cy="{y}" rx="33" ry="29" fill="#a9b4bf"/>'
         '<path d="M{l2} {t2}l4-16 11 10z" fill="#f4b6c0"/><path d="M{r2} {t2}l-4-16-11 10z" fill="#f4b6c0"/>'
-        '<ellipse cx="{e1}" cy="{ey}" rx="4.500" ry="6" fill="#2f6f4f"/><ellipse cx="{e2}" cy="{ey}" rx="4.500" ry="6" fill="#2f6f4f"/><ellipse cx="{e1}" cy="{ey}" rx="1.500" ry="5" fill="#16241c"/><ellipse cx="{e2}" cy="{ey}" rx="1.500" ry="5" fill="#16241c"/>'
+        '<ellipse class="ey c" cx="{e1}" cy="{ey}" rx="4.500" ry="6" fill="#2f6f4f"/><ellipse class="ey c" cx="{e2}" cy="{ey}" rx="4.500" ry="6" fill="#2f6f4f"/><ellipse class="ey c" cx="{e1}" cy="{ey}" rx="1.500" ry="5" fill="#16241c"/><ellipse class="ey c" cx="{e2}" cy="{ey}" rx="1.500" ry="5" fill="#16241c"/>'
         '<path d="M{n1} {ny}h8l-4 5z" fill="#ef6f7c"/><path d="M{x} {n3}c-3 5-9 5-11 1m11-1c3 5 9 5 11 1" stroke="#3a4650" stroke-width="2" fill="none" stroke-linecap="round"/>'
         '<path d="M{w1} {wy}h-20m20 6l-19 5m{wd} -11h20m-20 6l19 5" stroke="#3a4650" stroke-width="1.500" stroke-linecap="round"/>')
 
@@ -123,12 +129,23 @@ def _cat(x, y):
 
 
 def _paw(x, y, s=1.0, c="#0f766e", rot=0):
-    return (f'<g transform="translate({x} {y}) rotate({rot}) scale({s})" fill="{c}"><ellipse cx="0" cy="6" rx="9" ry="7.500"/><circle cx="-10" cy="-4" r="4"/><circle cx="-3.500" cy="-10" r="4"/>'
+    return (f'<g{" class=\"tw\"" if s < 1 else ""} transform="translate({x} {y}) rotate({rot}) scale({s})" fill="{c}"><ellipse cx="0" cy="6" rx="9" ry="7.500"/><circle cx="-10" cy="-4" r="4"/><circle cx="-3.500" cy="-10" r="4"/>'
             '<circle cx="3.500" cy="-10" r="4"/><circle cx="10" cy="-4" r="4"/></g>')
 
 
+# Gentle movement inside the drawings (Ward, Dec 8 2026: "make the graphics move some"): eyes blink, a dog's ears and tongue twitch,
+# small paw prints fade in and out. Switched off for visitors who ask their device for reduced motion.
+_MOVE = ("<style>.ey,.ear,.tg{transform-box:fill-box;transform-origin:50% 50%}.ey{animation:bl 5.5s infinite}.ey.c{animation-duration:7s;animation-delay:1.2s}"
+         "@keyframes bl{0%,93%,100%{transform:scaleY(1)}95.5%,97%{transform:scaleY(.1)}}"
+         ".ear{transform-origin:50% 0;animation:er 6.5s ease-in-out infinite}.ear.r{animation-name:er2}"
+         "@keyframes er{0%,82%,100%{transform:rotate(0)}87%{transform:rotate(-9deg)}93%{transform:rotate(5deg)}}@keyframes er2{0%,82%,100%{transform:rotate(0)}87%{transform:rotate(9deg)}93%{transform:rotate(-5deg)}}"
+         ".tg{transform-origin:50% 0;animation:tg 2.6s ease-in-out infinite}@keyframes tg{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.25)}}"
+         ".tw{animation:tw 3.4s ease-in-out infinite}.tw:nth-of-type(2n){animation-delay:.9s}.tw:nth-of-type(3n){animation-delay:1.8s}@keyframes tw{0%,100%{opacity:1}50%{opacity:.3}}"
+         "@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>")
+
+
 def _svg(w, h, inner):
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{inner}</svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">' + _MOVE + f'{inner}</svg>'
 
 
 _HEART = '<path d="M{x} {y}c-8-10-24-4-24 9 0 13 16 22 24 30 8-8 24-17 24-30 0-13-16-19-24-9z" fill="{c}"/>'
