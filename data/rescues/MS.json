@@ -680,10 +680,10 @@
   "source": "irs",
   "foster_based": false,
   "url": "https://www.hssm.org",
-  "adopt_url": "",
-  "apply_url": "",
-  "foster_url": "",
-  "volunteer_url": "",
+  "adopt_url": "https://www.hssm.org/adoptable-pets",
+  "apply_url": "https://www.hssm.org/adoption-information",
+  "foster_url": "https://www.hssm.org/foster-program",
+  "volunteer_url": "https://www.hssm.org/volunteer-info",
   "donate_url": "",
   "events_url": "",
   "animals": "Dogs, Cats, Small animals, Birds",
@@ -736,9 +736,9 @@
   "zip": "39501",
   "facebook_url": "https://www.facebook.com/MyHSSM",
   "instagram_url": "https://www.instagram.com/humanesocietyofsouthms",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "reread": true
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "fees": "Puppies under 9 months $110+; dogs 10 months to 5 years $20+; small dogs $95+; dogs 5 and older $20+; some pets $175-$350+ to sustain adoption specials"
  },
  {
   "ein": "392759787",
@@ -1808,14 +1808,32 @@
  },
  {
   "state": "MS",
-  "org": "Lazy H Dog Shelter Inc",
+  "org": "Lazy H Dog Rescue",
   "city": "Ripley",
   "ein": "423870501",
   "source": "irs",
   "checked_on": "2026-12-08",
   "addr_pass": "2026-12-08",
   "url": "https://lazyh.pages.dev/",
-  "reread": true
+  "foster_based": false,
+  "apply_url": "https://lazyh.pages.dev/",
+  "animals": "Dogs",
+  "focus": "Abandoned, neglected and homeless dogs of Tippah County, kept on a ranch",
+  "serves": "Tippah County, Mississippi",
+  "founded": 2025,
+  "phone": "(662) 512-8584",
+  "email_main": "lazyhdogrescue@gmail.com",
+  "meet": "Dogs stay on the ranch in Ripley; applicants email the completed application and the rescue arranges a time to get to know them and meet a dog.",
+  "about": "Lazy H Dog Rescue is a small dog rescue founded in 2025 on ranch land in Ripley, Mississippi. It rescues, cares for and rehomes abandoned, neglected and homeless dogs from Tippah County, giving them space to recover on open land with hands-on individual care and veterinary attention. The group matches each dog with a responsible adopter. People download the adoption application and email it back, then the rescue gets in touch to talk about which dog fits their home. Volunteers can help with care on the ranch.",
+  "process": [
+   "Download and complete the Lazy H adoption application",
+   "Email it to the rescue; they reach out to get to know you",
+   "Meet your match and take the dog home"
+  ],
+  "volunteer_roles": [
+   "ranch care",
+   "spread the word"
+  ]
  },
  {
   "state": "MS",

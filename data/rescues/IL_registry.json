@@ -115,7 +115,8 @@
   "ein": "200351812",
   "status": "done",
   "q": 2,
-  "note": "own site found; reader refused first try; record flagged reread"
+  "note": "own site found; reader refused first try; record flagged reread",
+  "reread_done": true
  },
  {
   "name": "OPERATION SAFE INC NFP",
@@ -330,7 +331,8 @@
   "city": "Red Bud",
   "ein": "208902823",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "CATNAP FROM THE HEART INC",
@@ -376,7 +378,8 @@
   "city": "Granite City",
   "ein": "237169230",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true
  },
  {
   "name": "FOX VALLEY HELPING PAWS ANIMAL WELFARE ASSOC INC",
@@ -389,21 +392,25 @@
   "city": "Joliet",
   "ein": "237264098",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "LAKE COUNTY ANIMAL PROTECTION ASSOCIATION",
   "city": "Gurnee",
   "ein": "237293319",
-  "status": "done",
-  "q": 1
+  "status": "not_rescue",
+  "q": 1,
+  "note": "site is a low-cost spay/neuter program with a blog last updated 2013; no adoption pages",
+  "reread_done": true
  },
  {
   "name": "SAVE A PET INC",
   "city": "Grayslake",
   "ein": "237304570",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "WEST SUBURBAN HUMANE SOCIETY",
@@ -431,7 +438,8 @@
   "city": "Genoa",
   "ein": "237372013",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true
  },
  {
   "name": "COLES COUNTY HUMANE ASSOCIATION INC",
@@ -464,28 +472,32 @@
   "city": "E Saint Louis",
   "ein": "260096240",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "OUR HOUSE OF HOPE INC",
   "city": "Libertyville",
   "ein": "260152349",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "NATIONAL ANIMAL WELFARE SOCIETY INC",
   "city": "Orland Park",
   "ein": "260215886",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "ON ANGELS WINGS INC",
   "city": "Crystal Lake",
   "ein": "260243934",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "CHICAGO ENGLISH BULLDOG RESCUE INC NFP",
@@ -503,8 +515,10 @@
   "name": "QUINCY K-9 CONNECTION",
   "city": "Quincy",
   "ein": "260591002",
-  "status": "done",
-  "q": 1
+  "status": "not_rescue",
+  "q": 1,
+  "note": "site shows an all-volunteer network that photographs shelter animals, transports them and hands them to licensed rescue groups; it has no public adoption pages",
+  "reread_done": true
  },
  {
   "name": "ALLIANCE FOR HUMANE ACTION - AHA",
@@ -616,7 +630,8 @@
   "city": "Vernon Hills",
   "ein": "262797062",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "STARDUST ANIMAL SANCTUARY",
@@ -667,7 +682,8 @@
   "city": "Hillsboro",
   "ein": "263225137",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "AQUARIUM FISH SANCTUARY",
@@ -769,7 +785,8 @@
   "city": "Carterville",
   "ein": "264568224",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "GYPSY CATS NFP INC",
@@ -1167,7 +1184,8 @@
   "city": "Channahon",
   "ein": "331156403",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true
  },
  {
   "name": "RESCUE MOMMAS ANIMAL REHAB INC",
@@ -1896,7 +1914,8 @@
   "city": "Chicago",
   "ein": "364204496",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true
  },
  {
   "name": "GUARDIAN ANGEL BASSET RESCUE INC",
@@ -2807,8 +2826,10 @@
   "name": "RRR SANCTUARY",
   "city": "O Fallon",
   "ein": "394162198",
-  "status": "done",
-  "q": 1
+  "status": "not_rescue",
+  "q": 1,
+  "note": "site is a horse ranch sanctuary; animals for adoption are horses",
+  "reread_done": true
  },
  {
   "name": "MEERKATZ ANIMAL HAVEN",
@@ -3480,8 +3501,10 @@
   "name": "RESCUE ME CLIFFORD INC",
   "city": "Paris",
   "ein": "453357947",
-  "status": "done",
-  "q": 2
+  "status": "gone",
+  "q": 2,
+  "note": "site says operations suspended January 2023",
+  "reread_done": true
  },
  {
   "name": "2 LET IT BEE INC",
@@ -4535,7 +4558,8 @@
   "name": "PAWS UP 4 RESCUE INC",
   "city": "Joliet",
   "ein": "812004292",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "K9 ENRICHMENT INITIATIVE INC",
@@ -4622,7 +4646,8 @@
    "adoptapet.com",
    "give-freely.netlify.app",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MOON DOG FARM",
@@ -4735,7 +4760,8 @@
   "name": "GARRIDO STRAY RESCUE FOUNDATION",
   "city": "Chicago",
   "ein": "815315439",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "HEDD MUTT FOUNDATION NFP",
@@ -4984,7 +5010,8 @@
    "petfinder.com",
    "adoptapet.com",
    "shawlocal.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "PERFECTLY POSH PAWS INC",
@@ -5274,7 +5301,8 @@
    "adoptapet.com",
    "petfinder.com",
    "zeffy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CACHE CREEK",
@@ -5723,7 +5751,8 @@
   "name": "CAT CARE AND RESCUE INC",
   "city": "Chicago",
   "ein": "852458666",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "SAYV ANIMAL ORGANIZATION",
@@ -5826,7 +5855,8 @@
    "petfinder.com",
    "adoptapet.com",
    "zeffy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GENTLE GIANTS FOR GENTLE SOULS NFP",
@@ -6279,7 +6309,9 @@
   "name": "CATS IN ACTION NFP",
   "city": "Chicago",
   "ein": "884052929",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "site is a trap-neuter-return resource and education group for outdoor cats; does not adopt out animals",
+  "from_guess": true
  },
  {
   "name": "PAWPACK PRIDE",
@@ -6434,7 +6466,8 @@
    "charitynavigator.org",
    "chewy.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "DOTS FRIENDS",
@@ -6498,7 +6531,8 @@
    "petfinder.com",
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SUNNY ACRES ANIMAL RESCUE",
@@ -6734,7 +6768,8 @@
   "name": "ANGEL DOG ALLIANCE NFP",
   "city": "Naperville",
   "ein": "933982911",
-  "status": "done"
+  "status": "done",
+  "from_guess": true
  },
  {
   "name": "NEW LIFE EQUINE RESCUE & LODGE NFP",
@@ -6845,7 +6880,8 @@
    "petfinder.com",
    "adoptapet.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SAVE THEM ALL ANIMAL RESCUE",
