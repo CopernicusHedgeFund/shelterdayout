@@ -830,10 +830,46 @@
   "city": "Little Rock",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://abbeyroadrescue.org/",
-  "reread": true
+  "adopt_url": "https://abbeyroadrescue.org/adopt/",
+  "apply_url": "https://form.jotform.com/223375266979068",
+  "foster_url": "https://abbeyroadrescue.org/become-a-foster/",
+  "donate_url": "https://abbeyroadrescue.org/donate/",
+  "animals": "Dogs",
+  "focus": "Dogs pulled from overcrowded shelters, strays and owner surrenders",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Arkansas plus Alabama, Louisiana, Mississippi, eastern Oklahoma, north Texas and western Tennessee",
+  "about": "Abbey Road Canine Rescue is a foster-based dog rescue in Little Rock, Arkansas run by volunteers. It pulls adoptable dogs from overcrowded shelters and also takes strays and owner surrenders, placing them in foster homes until a match is found. The group also promotes sterilization to cut shelter crowding and euthanasia. Dogs are vaccinated, tested for heartworm, dewormed and microchipped, and some are transported to adopters out of state. People who want to adopt a rescue dog in Arkansas start with an online application.",
+  "process": [
+   "Fill out the online adoption application",
+   "Look at current dogs on the group's Petfinder page",
+   "Talk with a volunteer about the right match",
+   "Take the dog home on a trial basis, with no risk if it is not the right fit"
+  ],
+  "meet": "The group has no facility; dogs live in foster homes and are matched after an application.",
+  "requirements": [
+   "Application required",
+   "All adoptions start as a trial"
+  ],
+  "trial_adoption": "All adoptions are initially on a trial basis, with no risk if the dog is not the right fit.",
+  "included": [
+   "vaccines",
+   "rabies",
+   "heartworm test",
+   "deworming",
+   "microchip",
+   "sterilization"
+  ],
+  "sources": "Overcrowded shelters, strays and owner surrenders",
+  "transport": "Transports dogs to adopters, including to New England",
+  "foster_terms": "Rescue pays all medical care; fosters supply a safe social home and usually food, bedding and toys, with help if needed",
+  "surrender": "Takes help requests for rehoming through a form",
+  "phone": "501-232-1845",
+  "email_main": "info@abbeyroadrescue.org",
+  "zip": "72223"
  },
  {
   "ein": "203110361",
@@ -859,10 +895,44 @@
   "city": "Little Rock",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://thebufordproject.org/",
-  "reread": true
+  "adopt_url": "https://thebufordproject.org/available-dogs",
+  "apply_url": "https://thebufordproject.org/adopt",
+  "foster_url": "https://thebufordproject.org/foster",
+  "donate_url": "https://thebufordproject.org/donate",
+  "animals": "Dogs, Cats",
+  "focus": "Connecting dogs with foster homes and rescues in Central Arkansas, including abandoned and surrendered dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2023,
+  "serves": "Central Arkansas",
+  "mailing": "PO Box 250031, Little Rock, AR 72225",
+  "zip": "72225",
+  "email_main": "thebufordprojectAR@gmail.com",
+  "about": "The Buford Project is an all-volunteer, foster-based dog rescue in Little Rock, Arkansas, started after its founders helped an abandoned puppy in late 2023. It connects dogs with foster homes and other rescues across Central Arkansas, including dogs left on rural roads, strays and pets surrendered by families, and it also lists some cats. Adoption fees do not cover spay or neuter, vaccines, heartworm testing and deworming, so the group depends on donations. Adopters begin with an online adoption form after browsing available dogs.",
+  "process": [
+   "Browse the available dogs and cats on the group's site",
+   "Fill out the online adoption form",
+   "Talk with the rescue about the match",
+   "Adopt the dog after it is vetted in foster care"
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "heartworm test",
+   "deworming",
+   "heartworm preventative"
+  ],
+  "surrender": "Has a surrender form on its site",
+  "foster_terms": "Foster guidelines manual online; the rescue supplies items such as collars, leashes and tethers through donations",
+  "volunteer_roles": [
+   "fostering"
+  ],
+  "services": [
+   "foster matching"
+  ]
  },
  {
   "ein": "832104556",
@@ -870,10 +940,68 @@
   "city": "Little Rock",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://www.clawscatrescue.org/",
-  "reread": true
+  "adopt_url": "https://www.clawscatrescue.org/adoption",
+  "foster_url": "https://www.clawscatrescue.org/foster",
+  "volunteer_url": "https://www.clawscatrescue.org/volunteer",
+  "donate_url": "https://www.clawscatrescue.org/donate",
+  "events_url": "https://www.clawscatrescue.org/upcoming-events",
+  "animals": "Cats",
+  "focus": "Cats and kittens in foster homes, with transport to Northeast states",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2018,
+  "serves": "Central Arkansas; transport to Northeast states except Massachusetts",
+  "fees": "Arkansas adoptions $100, pair of cats $150, Northeast adoptions $175",
+  "fee_table": [
+   {
+    "who": "Adoption in Arkansas",
+    "fee": "$100"
+   },
+   {
+    "who": "Pair of cats",
+    "fee": "$150"
+   },
+   {
+    "who": "Adoption to Northeast states (except MA)",
+    "fee": "$175"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "rabies vaccine",
+   "kitten shots",
+   "FIV/FeLV test",
+   "deworming",
+   "30-day flea/tick preventative",
+   "microchip"
+  ],
+  "adopt_area_rule": "Adopts in Arkansas and to Northeast states except Massachusetts",
+  "transport": "Transports cats to Northeast states by a licensed pet transport company; adopter pays the transport company directly",
+  "about": "CLAWS: Cats' Lives Are Worth Saving is a volunteer-run cat rescue in central Arkansas, working since 2018 as a team of foster homes. It rescues, fosters, heals and spays or neuters cats and kittens, then places them in permanent homes. All cats are physically in central Arkansas, and the group will arrange professional transport for adopters in the Northeast states. People looking to adopt a rescue cat in Little Rock or beyond complete an adopter questionnaire for the cat they pick. It also holds occasional adoption events at local pet stores.",
+  "process": [
+   "Choose a cat or kitten in the adoption gallery and click Adopt",
+   "Complete the adopter questionnaire, which is required",
+   "Wait for the rescue to contact you after processing",
+   "Pay the fee and arrange pickup or transport"
+  ],
+  "mailing": "PO Box 342, Little Rock, AR 72203",
+  "zip": "72203",
+  "volunteer_roles": [
+   "foster homes",
+   "case managers",
+   "adoption and fundraising",
+   "community education",
+   "grant writing"
+  ],
+  "foster_terms": "Rescue pays all expenses; fosters get advice from experienced rescuers, donated food and supplies when available",
+  "meet": "Occasional in-person adoption events at local pet stores when volunteers are available.",
+  "requirements": [
+   "Questionnaire required before adoption",
+   "No adoptions to Massachusetts residents"
+  ]
  },
  {
   "ein": "710814741",
@@ -881,21 +1009,73 @@
   "city": "Little Rock",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://www.careforanimals.org/",
-  "reread": true
- },
- {
-  "ein": "874064878",
-  "org": "Coalition of Animal Rescue Transporters",
-  "city": "Little Rock",
-  "state": "AR",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "https://www.coalitionanimalrescuetransporters.org/",
-  "reread": true
+  "adopt_url": "https://www.careforanimals.org/shelter-luv-adopt-me",
+  "foster_url": "https://www.careforanimals.org/volunteer-information",
+  "volunteer_url": "https://www.careforanimals.org/volunteer-information",
+  "donate_url": "https://www.careforanimals.org/donate",
+  "events_url": "https://www.careforanimals.org/events",
+  "animals": "Dogs, Cats",
+  "focus": "Dogs and cats pulled from central Arkansas shelters facing euthanasia",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 1998,
+  "fees": "Dogs $300, cats $150",
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$300"
+   },
+   {
+    "who": "Cats",
+    "fee": "$150"
+   }
+  ],
+  "about": "Central Arkansas Rescue Effort for Animals, known as CARE, started in 1998 and now runs with a small paid staff and hundreds of volunteers. It rescues dogs and cats facing euthanasia in central Arkansas shelters and places them in volunteer foster homes or in the Arkansas Paws in Prison dog training program until they are adopted. It has no shelter building, so its website works as a virtual shelter with an online adoption application. CARE says it has placed more than 4,800 animals and also runs spay and neuter vouchers and a pet food pantry.",
+  "process": [
+   "Browse available pets on the website",
+   "Submit the online adoption application (a Spanish version exists)",
+   "A volunteer caseworker reviews it, usually within a few days",
+   "Meet the pet and finish the adoption; adopted animals must come back to CARE if rehoming is needed"
+  ],
+  "meet": "Meet pets at Saturday Showings at CARE headquarters or through the caseworker who handles your application.",
+  "hours": "Office and gift shop Mon-Fri 9am-5pm, Sat 10am-6pm",
+  "address": "5516 Kavanaugh Boulevard, Little Rock, AR 72207",
+  "mailing": "PO Box 7604, Little Rock, AR 72217",
+  "zip": "72207",
+  "return_policy": "All adopted animals must be returned to CARE rather than a shelter",
+  "languages": [
+   "Spanish"
+  ],
+  "placed": "over 4,800 animals",
+  "services": [
+   "spay/neuter vouchers",
+   "pet food pantry",
+   "Paws in Prison dog training program",
+   "gift shop"
+  ],
+  "sources": "Central Arkansas shelters with animals facing euthanasia; finders and owners through its finder-foster program",
+  "phone": "501-603-2273",
+  "email_main": "care@careforanimals.org",
+  "volunteer_roles": [
+   "fostering",
+   "case working",
+   "showing animals",
+   "transport",
+   "gift shop",
+   "office work",
+   "fundraising events"
+  ],
+  "events": [
+   {
+    "date": "2026-12-12",
+    "title": "Saturday Showing at CARE",
+    "place": "CARE headquarters, Little Rock",
+    "url": "https://www.careforanimals.org/events"
+   }
+  ]
  },
  {
   "ein": "922651546",
@@ -921,10 +1101,31 @@
   "city": "Little Rock",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://www.teamfurr.org/",
-  "reread": true
+  "adopt_url": "https://www.teamfurr.org/adopt.html",
+  "volunteer_url": "https://www.teamfurr.org/volunteer.html",
+  "donate_url": "https://www.teamfurr.org/donate.html",
+  "animals": "Cats",
+  "focus": "Stray, feral and abandoned cats; trap-neuter-return and low-cost spay/neuter",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2007,
+  "serves": "Little Rock area, with help across Arkansas",
+  "about": "Feline Rescue and Rehome, called FuRR, is a volunteer-run cat rescue in the Little Rock area, formed in 2007 as a network of foster homes. It helps homeless, stray, feral and abandoned cats, handles emergency rescues, runs trap-neuter-return work and supports a low-cost spay and neuter clinic with Little Rock Animal Village. Its adoptable cats are vetted, current on vaccines and rabies shots and tested for FIV and FeLV. The site says the group is refocusing on feral and stray cat rescue and sends adopters to its Petfinder page for current cats.",
+  "included": [
+   "vaccines",
+   "rabies vaccine",
+   "FIV/FeLV test"
+  ],
+  "services": [
+   "trap-neuter-return",
+   "low-cost spay/neuter clinic",
+   "emergency cat rescue",
+   "spay/neuter assistance grants"
+  ],
+  "phone": "501-661-0956"
  },
  {
   "ein": "311488622",
@@ -999,10 +1200,32 @@
   "city": "Fort Smith",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://cathousepalooza.com/",
-  "reread": true
+  "animals": "Cats",
+  "focus": "Cats and kittens in foster homes, indoor-only adoptions, feral colony care",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Local adoptions around Fort Smith and national placement through qualified out-of-state adoption providers",
+  "about": "Cat House Palooza Rescue is a foster-based cat rescue in Fort Smith, Arkansas. It places cats and kittens in experienced foster homes, pays for medical care and spay or neuter surgery, and finds homes locally and through qualified adoption partners out of state. Every adoptable cat is altered, vaccinated, tested for FIV and FeLV, dewormed, treated for fleas and microchipped. The group supports feeding and trap-neuter-return of local feral colonies and offers rides to a low-cost spay and neuter clinic partner.",
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccines",
+   "FIV/FeLV test",
+   "deworming",
+   "flea treatment",
+   "microchip"
+  ],
+  "requirements": [
+   "Cats adopted as indoor pets only"
+  ],
+  "services": [
+   "transport to low-cost spay/neuter partner clinic",
+   "school education programs",
+   "feral colony TNR support"
+  ],
+  "transport": "Transports cats to qualified out-of-state adoption providers and to a partner spay/neuter clinic"
  },
  {
   "ein": "874107515",
@@ -1022,17 +1245,6 @@
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07",
   "url": "https://jenskittyrehab.com/",
-  "reread": true
- },
- {
-  "ein": "842004655",
-  "org": "Kitties & Kanines Shelter",
-  "city": "Fort Smith",
-  "state": "AR",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "https://www.kittiesandkanines.com/",
   "reread": true
  },
  {
@@ -1068,10 +1280,9 @@
   "city": "Fort Smith",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "https://sebastiancountyhumanesociety.org/",
-  "reread": true
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "note": "Website read Dec 8 2026 appears hijacked by spam posts and placeholder adoption content; not used as a source."
  },
  {
   "ein": "465523571",
@@ -1079,10 +1290,41 @@
   "city": "Fayetteville",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://bigdogrescueproject.org/",
-  "reread": true
+  "adopt_url": "https://bigdogrescueproject.org/available-dogs/",
+  "apply_url": "https://bigdogrescueproject.org/adopt/",
+  "foster_url": "https://bigdogrescueproject.org/volunteerfoster/foster-application/",
+  "volunteer_url": "https://bigdogrescueproject.org/volunteerfoster/",
+  "donate_url": "https://bigdogrescueproject.org/donate/",
+  "events_url": "https://bigdogrescueproject.org/events/",
+  "animals": "Dogs",
+  "focus": "Large-breed dogs from high-kill shelters in the Dallas-Fort Worth area",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Adopters in the Pacific Northwest, the Northeast U.S. and Texas/other U.S.",
+  "about": "Big Dog Rescue Project is a volunteer group of independent dog rescuers that pulls large-breed dogs from high-kill shelters in the Dallas-Fort Worth area. Dogs stay in foster homes, where the rescue pays all medical care and fosters supply food and love, and most foster stays last two to four weeks. Many dogs are then re-homed in the Pacific Northwest and the Northeast, where there are fewer homeless dogs and many qualified adopters. People can adopt a large dog by choosing their region and filling out an adoption application.",
+  "process": [
+   "Choose your region (Northeast, Pacific Northwest or Texas/other) on the adoption page",
+   "Fill out the adoption application",
+   "Review available dogs",
+   "Arrange transport or pickup with the rescue"
+  ],
+  "transport": "Moves dogs from Texas shelters to the Pacific Northwest and East Coast; needs transport volunteers",
+  "foster_terms": "Rescue covers all medical care; fosters provide food, love and photos, usually for 2-4 weeks",
+  "volunteer_roles": [
+   "foster",
+   "transport",
+   "administration",
+   "technology help"
+  ],
+  "surrender": "Has a Surrendering a Dog page",
+  "email_main": "BDRPinfo@gmail.com",
+  "facebook_url": "https://www.facebook.com/BigDogRescueProject",
+  "breeds": [
+   "large breeds"
+  ]
  },
  {
   "ein": "473466688",

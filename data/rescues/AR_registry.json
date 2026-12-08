@@ -852,7 +852,8 @@
   "city": "Fayetteville",
   "ein": "465523571",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true
  },
  {
   "name": "BIG PAWS OF THE OZARKS INC",
@@ -948,7 +949,8 @@
   "city": "Fort Smith",
   "ein": "920437585",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "FSM ANIMAL TRANSPORT INC",
@@ -973,8 +975,10 @@
   "name": "KITTIES & KANINES SHELTER",
   "city": "Fort Smith",
   "ein": "842004655",
-  "status": "done",
-  "q": 2
+  "status": "not_rescue",
+  "q": 2,
+  "note": "Site (read Dec 8): low-cost spay/neuter and wellness veterinary clinic; no adoptions",
+  "reread_done": true
  },
  {
   "name": "MERCY WORK FOUNDATION OF ARKANSAS TRUST",
@@ -1042,7 +1046,9 @@
   "city": "Fort Smith",
   "ein": "710285192",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true,
+  "note": "website hijacked by spam (Dec 8); kept name-only"
  },
  {
   "name": "FRIENDS OF HORSESHOE BEND ANIMALS",
@@ -1526,7 +1532,8 @@
   "city": "Little Rock",
   "ein": "881293400",
   "status": "done",
-  "q": 3
+  "q": 3,
+  "reread_done": true
  },
  {
   "name": "ALL ABOUT LABS NONPROFIT CORPORATION",
@@ -1602,28 +1609,33 @@
   "city": "Little Rock",
   "ein": "994560852",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "CATS LIVES ARE WORTH SAVING",
   "city": "Little Rock",
   "ein": "832104556",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "CENTRAL ARKANSAS RESCUE EFFORT FOR ANIMALS INC",
   "city": "Little Rock",
   "ein": "710814741",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "COALITION OF ANIMAL RESCUE TRANSPORTERS",
   "city": "Little Rock",
   "ein": "874064878",
-  "status": "done",
-  "q": 1
+  "status": "not_rescue",
+  "q": 1,
+  "note": "Site (read Dec 8): animal transport service for member rescues; no intake, no adoptions to the public",
+  "reread_done": true
  },
  {
   "name": "CRAFT WITH A CAUSE",
@@ -1653,7 +1665,8 @@
   "city": "Little Rock",
   "ein": "680541727",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "HELPING HANDS FOR LITTLE PAWS",
