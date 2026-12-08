@@ -1496,7 +1496,13 @@
   "name": "ST FRANCIS ANIMAL SANCTUARY",
   "city": "Tylertown",
   "ein": "721482429",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "BE THE LIGHT RESCUE",
@@ -1627,7 +1633,13 @@
   "name": "REMOS RESCUE",
   "city": "Carthage",
   "ein": "814729185",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "every.org"
+  ]
  },
  {
   "name": "COYOTE HILLS EQUINE RESCUE INC",
@@ -1639,13 +1651,25 @@
   "name": "BOLIVAR COUNTY HUMANE SOCIETY",
   "city": "Cleveland",
   "ein": "640901727",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "gudsy.org"
+  ]
  },
  {
   "name": "MISSISSIPPI ANIMAL DISASTER RELIEF FUND",
   "city": "Clinton",
   "ein": "271183109",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "mbah.ms.gov",
+   "msstate.edu"
+  ],
+  "note": "state board of animal health disaster relief fund, not a rescue"
  },
  {
   "name": "ABRAHAM SCHOOL OF EDUCATION & ENTREPRENEURIAL STUDIES INC",
@@ -1657,19 +1681,37 @@
   "name": "PANOLA PETS FOR LIFE",
   "city": "Courtland",
   "ein": "424924023",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "issuu.com"
+  ]
  },
  {
   "name": "PASSION FOR PITS RESCUE",
   "city": "Crenshaw",
   "ein": "810962574",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gofundme.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "COPIAH COUNTY ANIMAL SHELTER INC",
   "city": "Crystal Spgs",
   "ein": "454930893",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "MISSISSIPPI COALITION FOR ANIMAL PROTECTION",
@@ -1681,13 +1723,25 @@
   "name": "THE LEAST OF THESE ANIMAL RESCUE",
   "city": "Ellisville",
   "ein": "990481327",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "gudsy.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "SOUTHERN PAWS SANCTUARY",
   "city": "Flora",
   "ein": "413724538",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "HOPEFUL HEARTS ANIMAL RESCUE",
@@ -1699,43 +1753,85 @@
   "name": "ITAWAMBA ANIMAL SHELTER",
   "city": "Fulton",
   "ein": "464352397",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "wcbi.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "THE RALPH FOUNDATION",
   "city": "Goodman",
   "ein": "394993774",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "alphapaw.com",
+   "getholdings.com"
+  ]
  },
  {
   "name": "RECYCLED PETS ARE BEST",
   "city": "Gore Springs",
   "ein": "462963743",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bbb.org",
+   "intellispect.co"
+  ]
  },
  {
   "name": "SOUTHERN MUTTS RESCUE INC",
   "city": "Greenwood",
   "ein": "850625878",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "DTP ANIMAL SANCTUARY CORPORATION",
   "city": "Hollandale",
   "ein": "872832603",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "bestfriends.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "SUNFLOWER COUNTY HUMANE SOCIETY",
   "city": "Indianola",
   "ein": "582053417",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "thecountyoffice.com",
+   "gudsy.org",
+   "indianolams.gov"
+  ]
  },
  {
   "name": "TISHOMINGO COUNTY FOSTER RESCUE",
   "city": "Iuka",
   "ein": "842340822",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "501c3lookup.org",
+   "gudsy.org"
+  ]
  },
  {
   "name": "NOAHS BARK ANIMAL FOUNDATION",
