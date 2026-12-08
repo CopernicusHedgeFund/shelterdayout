@@ -292,7 +292,14 @@
   "name": "FOR THE ANIMALS OF SAN MIGUEL DE ALLENDE",
   "city": "Salt Lake City",
   "ein": "392424376",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "theeyehuatulco.com",
+   "mexiconewsdaily.com",
+   "charitynavigator.org"
+  ],
+  "note": "Results show it works for animals in San Miguel de Allende, Mexico; no Utah adoptions found"
  },
  {
   "name": "RAMBLIN PAWS RESCUE",
@@ -587,13 +594,25 @@
   "name": "ORCHARD ANIMAL OUTREACH",
   "city": "W Bountiful",
   "ein": "464997175",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "intellispect.co",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "UTAH VALLEY ANIMAL RESCUE INC",
   "city": "Spanish Fork",
   "ein": "471264869",
-  "status": "todo"
+  "status": "done",
+  "q": 4,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "chamberorganizer.com (chamber listing, not group site)"
+  ]
  },
  {
   "name": "SPAY EAST BAY",
@@ -605,7 +624,13 @@
   "name": "CAVALIER CRAZY RESCUE INC",
   "city": "Midvale",
   "ein": "473736833",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "cavalierrescueusa.org (different group)"
+  ]
  },
  {
   "name": "NEW START K9",
@@ -624,13 +649,25 @@
   "name": "PROVIDING ANIMALS WITH SUPPORT",
   "city": "St George",
   "ein": "481288881",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "idealist.org"
+  ]
  },
  {
   "name": "GREYHOUND RESCUE & ADOPTION OF KENTUCKY",
   "city": "North Ogden",
   "ein": "611333549",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "mapquest.com",
+   "sos.ky.gov (Kentucky registration)"
+  ]
  },
  {
   "name": "A NEW BEGINNING ANIMAL RESCUE INC",
@@ -672,7 +709,8 @@
   "name": "DIAMOND Z ENGLISH SHIRE FOUNDATION",
   "city": "Cedar City",
   "ein": "770654518",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "English Shire horse foundation by name"
  },
  {
   "name": "LORELEIS LEGACY",
@@ -773,7 +811,8 @@
   "name": "EQUIS SAVE FOUNDATION",
   "city": "Bluffdale",
   "ein": "823986420",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "equine rescue by name"
  },
  {
   "name": "SANCTUARY AT CDF",
@@ -808,7 +847,8 @@
   "name": "HAMILTONS FERRET HAVEN",
   "city": "Cleveland",
   "ein": "831813158",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "ferret rescue, not dog or cat"
  },
  {
   "name": "PAROWAN ANIMAL ASSISTANCE LEAGUE",
@@ -1094,7 +1134,8 @@
   "name": "UTAH ANIMAL CONTROL OFFICERS ASSOCIATION",
   "city": "Payson",
   "ein": "880936763",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "animal control officers association, not a rescue by name"
  },
  {
   "name": "BIG PAWS RESCUE INC",
