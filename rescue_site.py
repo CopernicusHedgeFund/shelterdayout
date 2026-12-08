@@ -93,7 +93,7 @@ ul.list{list-style:none;padding:0;display:grid;gap:14px}ul.list .card h3{font-si
 footer{border-top:1px solid var(--line);background:var(--card);padding:24px 0 34px;font-size:15px;color:var(--mut)}
 footer a{color:var(--mut)}footer .cols4{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
 footer b{color:var(--ink)}footer ul{list-style:none;padding:0;margin:.4em 0}
-@media(max-width:600px){h1{font-size:26px}dl.facts{grid-template-columns:1fr}dl.facts dt{margin-top:6px}nav.main{margin-left:0}}
+@media(max-width:600px){h1{font-size:26px}dl.facts{grid-template-columns:1fr}dl.facts dt{margin-top:6px}nav.main{margin-left:0}nav.main{gap:0 18px;font-size:15.5px}nav.main a{padding:9px 0}header.top .wrap{gap:4px 18px;padding-top:10px;padding-bottom:6px}.banner,.hero.pic{flex-direction:column-reverse;align-items:flex-start;gap:8px;padding:16px 16px}.banner img,.hero.pic img{width:84px;height:auto}.lede{font-size:17.5px}.find select,.find input[type=search]{flex:1 1 100%;min-width:0}.card{padding:13px 14px}.card p a,.prose a,ul.cols a{padding:3px 0;display:inline-block}h2{font-size:21px}}
 """
 
 LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28S4 20.5 4 12.3A6.3 6.3 0 0 1 16 9a6.3 6.3 0 0 1 12 3.3C28 20.5 16 28 16 28z" fill="#0f766e"/>'
@@ -153,6 +153,20 @@ ART = {
     "guide": _svg(96, 96, '<circle cx="48" cy="48" r="46" fill="#e6f4f1"/><path d="M20 28q14-6 28 2v42q-14-8-28-2z" fill="#fff" stroke="#0f766e" stroke-width="4" stroke-linejoin="round"/><path d="M76 28q-14-6-28 2v42q14-8 28-2z" fill="#fff" stroke="#0f766e" stroke-width="4" stroke-linejoin="round"/>' + _paw(62, 50, .5)
                   + '<path d="M27 40h14M27 49h14M27 58h10" stroke="#9fd2c8" stroke-width="3" stroke-linecap="round"/>'),
     "lost": _svg(240, 170, '<rect width="240" height="170" rx="20" fill="#fdf0df"/>' + _dog(120, 96) + '<text x="176" y="52" font-family="system-ui,sans-serif" font-size="46" font-weight="800" fill="#b45309">?</text>' + _paw(42, 44, .8, "#f1cfa0", -20) + _paw(66, 132, .7, "#f1cfa0", 15)),
+    "events": _svg(200, 150, '<rect width="200" height="150" rx="18" fill="#e6f4f1"/><rect x="50" y="34" width="100" height="94" rx="12" fill="#fff" stroke="#0f766e" stroke-width="5"/><path d="M50 62V46a12 12 0 0 1 12-12h76a12 12 0 0 1 12 12v16z" fill="#0f766e"/>'
+                   '<rect x="71" y="22" width="8" height="24" rx="4" fill="#b45309"/><rect x="121" y="22" width="8" height="24" rx="4" fill="#b45309"/>' + _paw(100, 96, 1.5) + _HEART.format(x=172, y=24, c="#ef6f7c").replace('fill=', 'transform="translate(86 12) scale(.5)" fill=')
+                   + _paw(26, 118, .6, "#9fd2c8", -20)),
+    "volunteer": _svg(200, 150, '<rect width="200" height="150" rx="18" fill="#fdf0df"/><path d="M100 46c-13-17-40-7-40 15 0 22 27 37 40 50 13-13 40-28 40-50 0-22-27-32-40-15z" fill="#ef6f7c"/>' + _paw(100, 74, 1.0, "#fff")
+                      + '<path d="M34 100q18 40 66 34" fill="none" stroke="#b45309" stroke-width="10" stroke-linecap="round"/><path d="M166 100q-18 40-66 34" fill="none" stroke="#b45309" stroke-width="10" stroke-linecap="round"/>' + _paw(30, 36, .6, "#f1cfa0", -15) + _paw(172, 40, .6, "#f1cfa0", 20)),
+    "rehome": _svg(200, 150, '<rect width="200" height="150" rx="18" fill="#e6f4f1"/><path d="M20 88l30-24 30 24v30a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4z" fill="#fff" stroke="#b45309" stroke-width="4" stroke-linejoin="round"/>' + _paw(50, 102, .6, "#b45309")
+                   + '<path d="M88 100h20m-8-8l8 8-8 8" fill="none" stroke="#0f766e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+                   '<path d="M114 84l34-28 34 28v36a4 4 0 0 1-4 4h-60a4 4 0 0 1-4-4z" fill="#fff" stroke="#0f766e" stroke-width="5" stroke-linejoin="round"/>' + _HEART.format(x=148, y=84, c="#ef6f7c").replace('fill=', 'transform="translate(52 28) scale(.65)" fill=')),
+    "shop": _svg(200, 150, '<rect width="200" height="150" rx="18" fill="#fdf0df"/><path d="M78 56v-10a22 22 0 0 1 44 0v10" fill="none" stroke="#b45309" stroke-width="6" stroke-linecap="round"/><path d="M56 56h88l8 72a6 6 0 0 1-6 6H54a6 6 0 0 1-6-6z" fill="#fff" stroke="#b45309" stroke-width="5" stroke-linejoin="round"/>'
+                 + _paw(100, 98, 1.4) + _paw(26, 40, .6, "#f1cfa0", -15) + _paw(176, 112, .6, "#f1cfa0", 20)),
+    "barn": _svg(200, 150, '<rect width="200" height="150" rx="18" fill="#e6f4f1"/><path d="M30 128V74l26-30h60l26 30v54z" fill="#c2523f"/><path d="M24 78l30-36h64l30 36" fill="none" stroke="#8a2f22" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
+                 '<rect x="68" y="90" width="36" height="38" fill="#fbe9d2"/><path d="M68 90l36 38m0-38l-36 38" stroke="#c2523f" stroke-width="3"/><circle cx="86" cy="64" r="8" fill="#fbe9d2"/><g transform="translate(120 66) scale(.62)">' + _cat(60, 60) + '</g>'),
+    "puppy": _svg(130, 110, '<circle cx="60" cy="55" r="52" fill="#fdf0df"/>' + _dog(60, 56) + '<circle cx="110" cy="92" r="13" fill="#ef6f7c"/><path d="M99 86q11 6 22 0M99 98q11-6 22 0" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/>'),
+    "kitten": _svg(130, 110, '<circle cx="70" cy="55" r="52" fill="#e6f4f1"/>' + _cat(70, 60) + '<circle cx="18" cy="92" r="13" fill="#f4b6c0"/><path d="M8 88q10 8 20-2M9 97q9-9 18-1M18 79q4 13-1 26" fill="none" stroke="#d8869a" stroke-width="2.200" stroke-linecap="round"/><path d="M30 98q10 8 22 2" fill="none" stroke="#d8869a" stroke-width="2.200" stroke-linecap="round"/>'),
     "paws": _svg(300, 30, "".join(_paw(18 + i * 44, 15 + (4 if i % 2 else -3), .55, "#bfe3da" if i % 2 else "#f4d9b4", 15 if i % 2 else -15) for i in range(7))),
 }
 
@@ -1011,17 +1025,17 @@ def _said(r, pat):
 _CATS_PAT = re.compile(r"\btnr\b|trap[- ,/]*neuter|community cats?|barn cats?|working cats?|feral cat|cat colon", re.I)
 _TRY_PAT = re.compile(r"foster[- ]to[- ]adopt|trial adoption|trial period|weekend foster|short[- ]term foster|sleepover|emergency foster", re.I)
 PROGRAMS = {
-    "events": {"base": "/adoption-events/", "art": "pets", "crumb": "Adoption events", "match": lambda r: "yes" if r.get("events_url") else ""},
-    "cats": {"base": "/community-cats/", "art": "cat", "crumb": "Community cats", "match": lambda r: _said(r, _CATS_PAT) if takes(r, "cat") else ""},
+    "events": {"base": "/adoption-events/", "art": "events", "crumb": "Adoption events", "match": lambda r: "yes" if r.get("events_url") else ""},
+    "cats": {"base": "/community-cats/", "art": "barn", "crumb": "Community cats", "match": lambda r: _said(r, _CATS_PAT) if takes(r, "cat") else ""},
     "try": {"base": "/foster/foster-to-adopt/", "art": "foster", "crumb": "Foster-to-adopt", "match": lambda r: _said(r, _TRY_PAT)},
 }
 _PUP_PAT, _KIT_PAT = re.compile(r"\bpuppies\b", re.I), re.compile(r"\bkittens?\b", re.I)
 _NO_SURR = re.compile(r"(does not|do not|doesn't|don't|cannot|can't|unable to|no longer) (take|accept)|not accept(ed|ing)|no owner surrender|closed to|currently closed|not currently|on hold|paused|suspended|works only with|only (takes|accepts) (animals |dogs |cats )?from (shelters|pounds)", re.I)
 PROGRAMS.update({
-    "puppies": {"base": "/puppy-rescues/", "art": "dog", "crumb": "Puppy rescues", "match": lambda r: _said(r, _PUP_PAT) if takes(r, "dog") else ""},
-    "kittens": {"base": "/kitten-rescues/", "art": "cat", "crumb": "Kitten rescues", "match": lambda r: _said(r, _KIT_PAT) if takes(r, "cat") else ""},
-    "volunteer": {"base": "/volunteer/", "art": "pets", "crumb": "Volunteer", "match": lambda r: "yes" if (r.get("volunteer_url") or r.get("volunteer_roles")) else ""},
-    "surrender": {"base": "/surrender-a-pet/", "art": "pets", "crumb": "Surrender or rehome", "match": lambda r: (" ".join(str(r["surrender"]).split()) if r.get("surrender") and not _NO_SURR.search(str(r["surrender"])) else "")},
+    "puppies": {"base": "/puppy-rescues/", "art": "puppy", "crumb": "Puppy rescues", "match": lambda r: _said(r, _PUP_PAT) if takes(r, "dog") else ""},
+    "kittens": {"base": "/kitten-rescues/", "art": "kitten", "crumb": "Kitten rescues", "match": lambda r: _said(r, _KIT_PAT) if takes(r, "cat") else ""},
+    "volunteer": {"base": "/volunteer/", "art": "volunteer", "crumb": "Volunteer", "match": lambda r: "yes" if (r.get("volunteer_url") or r.get("volunteer_roles")) else ""},
+    "surrender": {"base": "/surrender-a-pet/", "art": "rehome", "crumb": "Surrender or rehome", "match": lambda r: (" ".join(str(r["surrender"]).split()) if r.get("surrender") and not _NO_SURR.search(str(r["surrender"])) else "")},
 })
 HUB_KEYS = ("events", "cats", "puppies", "kittens", "volunteer", "surrender")
 PROG = {k: {} for k in PROGRAMS}
@@ -1188,6 +1202,10 @@ def build_programs():
             ]),
     }
     T.update(MORE_T)
+    icons = {"events": ("meet", "apply"), "cats": ("check", "search"), "puppies": ("home", "apply"), "kittens": ("home", "apply"), "volunteer": ("guide", "apply"), "surrender": ("check", "apply")}
+    for _k, _ic in icons.items():   # a small picture beside each section heading
+        _parts = T[_k]["prose"].split("<h2>")
+        T[_k]["prose"] = _parts[0] + "".join("<h2>" + (art(_ic[i], 44) + " " if i < len(_ic) else "") + x for i, x in enumerate(_parts[1:]))
     for key in HUB_KEYS:
         P, t = PROGRAMS[key], T[key]
         base = P["base"]
@@ -1288,10 +1306,10 @@ def build_shop():
             if S.AFFILIATE else
             f"These are ordinary links to {S.STORE}. We do not earn anything from them today. In the future we may earn a small commission that supports {esc(CFG['owner'])}, the nonprofit that runs {esc(BRAND)}, and this note will say so when that happens.")
     parts = [f'<div class="crumbs"><a href="/">Home</a> / Shop</div>',
-             banner("pets", "Shop: what you need for a rescue pet", "Short, practical lists for a new rescue dog, a rescue cat or kitten, and a foster home. Buy anywhere you like, or ask your rescue: many keep a wish list."),
+             banner("shop", "Shop: what you need for a rescue pet", "Short, practical lists for a new rescue dog, a rescue cat or kitten, and a foster home. Buy anywhere you like, or ask your rescue: many keep a wish list."),
              f'<div class="note">{note}</div>']
     for head, key, intro, items in SHOP_SECTIONS:
-        parts.append(f'<h2 id="{key}">{esc(head)}</h2><p>{esc(intro)}</p><ul class="grid">')
+        parts.append(f'<h2 id="{key}">{art({"dog": "puppy", "cat": "kitten", "foster": "foster"}[key], 56)} {esc(head)}</h2><p>{esc(intro)}</p><ul class="grid">')
         for name, q, why in items:
             parts.append(f'<li class="card"><h3>{esc(name)}</h3><p>{esc(why)}</p><p><a href="{esc(S.link(q))}" rel="{rel}" target="_blank" data-shop="{esc(q)}">Shop {esc(name.lower())} &rarr;</a></p></li>')
         parts.append("</ul>")

@@ -37,4 +37,4 @@ ul.list{list-style:none;padding:0;display:grid;gap:14px}ul.list .card h3{font-si
 footer{border-top:1px solid var(--line);background:var(--card);padding:24px 0 34px;font-size:15px;color:var(--mut)}
 footer a{color:var(--mut)}footer .cols4{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
 footer b{color:var(--ink)}footer ul{list-style:none;padding:0;margin:.4em 0}
-@media(max-width:600px){h1{font-size:26px}dl.facts{grid-template-columns:1fr}dl.facts dt{margin-top:6px}nav.main{margin-left:0}}
+@media(max-width:600px){h1{font-size:26px}dl.facts{grid-template-columns:1fr}dl.facts dt{margin-top:6px}nav.main{margin-left:0}nav.main{gap:0 18px;font-size:15.5px}nav.main a{padding:9px 0}header.top .wrap{gap:4px 18px;padding-top:10px;padding-bottom:6px}.banner,.hero.pic{flex-direction:column-reverse;align-items:flex-start;gap:8px;padding:16px 16px}.banner img,.hero.pic img{width:84px;height:auto}.lede{font-size:17.5px}.find select,.find input[type=search]{flex:1 1 100%;min-width:0}.card{padding:13px 14px}.card p a,.prose a,ul.cols a{padding:3px 0;display:inline-block}h2{font-size:21px}}
