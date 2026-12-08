@@ -3353,21 +3353,36 @@
   "org": "Castoff Pet Rescue",
   "city": "Blairsville",
   "url": "https://www.castoffpetrescue.org/",
-  "adopt_url": "https://www.castoffpetrescue.org/adopt-a-dog",
+  "adopt_url": "https://www.castoffpetrescue.org/adopt",
   "animals": "Dogs, Cats",
   "focus": "Dog and cat rescue with a shelter in the North Georgia mountains",
-  "serves": "Blairsville, Georgia and the Alpharetta area",
+  "serves": "Union and Towns Counties in Georgia, Cherokee and Clay Counties in North Carolina, and the Alpharetta area",
   "founded": 2006,
   "address": "240 Patton Place, Blairsville, GA 30512",
   "zip": "30512",
   "foster_based": false,
-  "about": "Castoff Pet Rescue is a dog and cat rescue in Blairsville, Georgia that began in 2006 with a few volunteers fostering in their homes, later turning an old boarding kennel into its first shelter. In 2025 it moved into a new facility on Patton Place. The group says it rescues and nurtures homeless dogs and cats, promotes spay and neuter, and supports other shelters, and it runs an Alpharetta foster group to reach more adopters and fosters.",
-  "reread": true,
+  "about": "Castoff Pet Rescue is a no-kill dog and cat rescue in Blairsville, Georgia serving Union and Towns Counties, with reach into Cherokee and Clay Counties in North Carolina. It began in 2006 with volunteers fostering in their homes and moved into a new facility on Patton Place in 2025. Its foster programs include an Alpharetta foster group, and it runs Doggy Day Out outings, events, a thrift store and online shops that raise funds for the animals.",
   "ein": "204638911",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "foster_url": "https://www.castoffpetrescue.org/foster",
+  "volunteer_url": "https://www.castoffpetrescue.org/register-to-volunteer",
+  "events_url": "https://www.castoffpetrescue.org/events",
+  "email_main": "info@castoffpetrescue.com",
+  "nonprofit": "501(c)(3)",
+  "services": [
+   "foster program",
+   "Doggy Day Out",
+   "thrift store",
+   "adoption events"
+  ],
+  "foster_terms": "Fostering dogs and cats; vet visits for foster animals are paid by the rescue and fosters may be asked to help with transport to the vet.",
+  "process": [
+   "Browse the available dogs and cats on the group's adoption pages",
+   "Apply through the group's online adoption link"
+  ]
  },
  {
   "org": "Etowah Valley Humane Society",
@@ -3424,12 +3439,22 @@
   ],
   "special": "Vetting averages about $180 per cat before adoption",
   "about": "Little Bit of Heaven Rescue is a licensed 501(c)(3) cat rescue in Dalton, Georgia that rescues, rehabilitates and rehomes cats from Whitfield County and nearby areas. Its owner has rescued cats since 2008. Unlike many rescues, it tests every cat for FeLV and FIV and vaccinates for FeLV/FIV, FVRCP and rabies, plus spay or neuter, before adoption, which it says costs about $180 per cat. Adopters use an online application and pay the fee online.",
-  "reread": true,
   "ein": "861841992",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://form.jotform.com/250115554536150",
+  "donate_url": "https://pay.littlebitofheavenrescue.com/donation",
+  "process": [
+   "Fill in the online adoption application",
+   "Pay the adoption fee online through the group's payment link",
+   "Collect your cat, which has been tested for FeLV and FIV, vaccinated and spayed or neutered"
+  ],
+  "placed": "300 to 500 or more cats a year, as the site says",
+  "volunteer_roles": [
+   "small volunteer team"
+  ]
  },
  {
   "org": "Second Chance Greyhounds",
@@ -4138,13 +4163,36 @@
   ],
   "email_main": "hello@southerncrossgermanshepherdrescue.org",
   "phone": "770-883-0118",
-  "about": "Southern Cross German Shepherd Rescue is a foster-based rescue in Cumming that takes in German shepherds across Georgia and the Southeast. Dogs move from a shelter or surrender into a real foster home, where they decompress and show their personality for two weeks to two months before going to an adoptive family. The group asks for foster homes and volunteers and shares dog stories on its site.",
-  "reread": true,
+  "about": "Southern Cross German Shepherd Rescue is a foster-based German shepherd rescue in Cumming, Georgia that takes in dogs from shelters and owner surrenders across Georgia and the Southeast. Each dog lives in a foster home for roughly two weeks to two months before it is matched with an adopter. Adoption follows a seven-step process with references, a meet-and-greet and a home visit. The group is currently rebuilding its foster network, so few or no dogs may be listed for adoption at a given time.",
   "ein": "261357988",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.southerncrossgsr.org/adopt",
+  "apply_url": "https://nonprofit.southerncrossgermanshepherdrescue.org/widget/form/BkvRCdJH2l7tfMum9Zso",
+  "foster_url": "https://www.southerncrossgsr.org/foster",
+  "donate_url": "https://www.southerncrossgsr.org/donate",
+  "home_visit": true,
+  "trial_adoption": "Foster-to-adopt: a foster family can adopt the dog it is fostering.",
+  "foster_terms": "Depending on the dog, the rescue provides veterinary care, food and supplies, crates and equipment, behavioral guidance and volunteer support; the foster application takes about 10 minutes.",
+  "ages": "Dogs are held in foster for two weeks to two months before adoption",
+  "requirements": [
+   "completed application",
+   "veterinary check on current pets",
+   "reference checks",
+   "meet-and-greet with the dog and its foster",
+   "home visit"
+  ],
+  "process": [
+   "Submit an application about your home, household and the companion you want",
+   "The team reviews the application personally",
+   "Veterinary and reference checks confirm current pets are cared for",
+   "Meet-and-greet with the matched dog and its foster",
+   "Brief home visit to check the space is ready",
+   "Adoption approval and finalizing, with support for the dog's life afterward"
+  ],
+  "paused": "No dogs listed for adoption when the site was read (Dec 2026); the group is rebuilding its foster network. Applications stay open year-round."
  },
  {
   "org": "Wags and Wiggles Dog Rescue",
@@ -4650,7 +4698,6 @@
    "Spay/Neuter Assistance Program"
   ],
   "about": "Sumter Humane Society in Americus, Georgia was founded in 1984 to care for orphaned cats and dogs in Sumter County. The shelter says it transfers more than 500 dogs and cats to rescue facilities across the United States each year and sends over 200 to new local homes, while its spay/neuter assistance program sterilizes more than 200 community-owned pets. It runs on an all-volunteer board, a small paid staff and volunteers, and receives city and county funding only to hold an animal five days.",
-  "reread": true,
   "ein": "581627436",
   "state": "GA",
   "source": "irs",
@@ -4918,12 +4965,12 @@
   "serves": "Buena Vista, Georgia",
   "founded": 2024,
   "about": "Task Force Tailwag is a small animal rescue in Buena Vista, Georgia that says it began helping animals in 2024, was established as a Georgia nonprofit in February 2026 and was licensed by the Georgia Department of Agriculture as an animal shelter and rescue in June 2026. It aims to connect military personnel and local residents through volunteering and adoption, and it has a Get Involved page for adopters and volunteers.",
-  "reread": true,
   "ein": "414540205",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "foster_based": false
  },
  {
   "state": "GA",
@@ -4958,10 +5005,35 @@
   "city": "Bainbridge",
   "ein": "364512832",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "https://www.bainbridgehumanesociety.com/",
-  "reread": true
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://bainbridgehumanesociety.com/",
+  "adopt_url": "https://bainbridgehumanesociety.com/adopt-a-dog/",
+  "apply_url": "https://bainbridgehumanesociety.com/animal-shelter-pet-adoption-application/",
+  "foster_url": "https://bainbridgehumanesociety.com/why-foster/",
+  "animals": "Dogs, Cats",
+  "focus": "Community humane society running the Bainbridge Animal Services Center",
+  "serves": "Bainbridge and Decatur County, Georgia",
+  "foster_based": false,
+  "address": "808 Zorn Road, Bainbridge, GA 39817",
+  "zip": "39817",
+  "phone": "(229) 246-0101",
+  "about": "Bainbridge-Decatur County Humane Society is an animal shelter and adoption group in Bainbridge, Georgia, working with the City of Bainbridge at the Bainbridge Animal Services Center on Zorn Road, which opened in 2024 after replacing the older Cox Avenue shelter. The center is open to the public six days a week and lists dogs and cats for adoption, including puppies, kittens and adult animals. The group also runs a foster program, takes volunteers by appointment and offers memberships from $25 a year.",
+  "process": [
+   "Browse the dogs and cats listed on the group's adopt pages",
+   "Fill in the online pet adoption application with household details and why you want the animal",
+   "Meet the animal at the Zorn Road center",
+   "Complete the adoption with the shelter staff"
+  ],
+  "meet": "Animals can be met at the Bainbridge Animal Services Center, 808 Zorn Road; the center is open six days a week.",
+  "volunteer_roles": [
+   "shelter volunteers by appointment (Monday to Saturday, 11:00 to 3:30)"
+  ],
+  "services": [
+   "foster program",
+   "lost and found pets",
+   "spay/neuter help"
+  ]
  },
  {
   "org": "Releash Atlanta",
@@ -5132,12 +5204,12 @@
    "vaccinations"
   ],
   "about": "Hickory Level Hound Rescue in Carrollton, Georgia focuses on hounds and hunting breeds in West Georgia. Dogs coming in from rural shelters get a full vet exam, heartworm treatment, spay or neuter and vaccines, then recover in kennel and foster care before being matched with gentle, socialized adoptive families across Georgia and partner communities. The group also moves dogs by transport to partner rescues.",
-  "reread": true,
   "ein": "453221292",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "zip": "30117"
  },
  {
   "state": "GA",
@@ -5543,12 +5615,24 @@
   ],
   "foster_terms": "The group pays for everything a foster pet needs, including food; no cost to fosters",
   "about": "Coffee Cause for Paws is a private nonprofit animal welfare group in Douglas, Georgia. It has no facility, so every dog or cat must go to a foster home before it can be taken in, and the group pays all of a foster's costs, even food. Animals are spayed or neutered, vetted and microchipped before adoption. People send an adoption application through the site's contact form and can see available pets and events there.",
-  "reread": true,
   "ein": "581945686",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://coffeecauseforpaws.com/available-pets",
+  "apply_url": "https://coffeecauseforpaws.com/contact-us",
+  "events_url": "https://coffeecauseforpaws.com/upcoming-events",
+  "donate_url": "https://coffeecauseforpaws.com/donate%2Fmerchandise",
+  "process": [
+   "Look through the available pets on the site",
+   "Send your adoption application with the contact form (it accepts an attachment) or by email",
+   "The group follows up before the pet, already spayed or neutered, vetted and microchipped, goes home"
+  ],
+  "meet": "Pets live in foster homes; the group has no facility and holds adoption and microchip events.",
+  "services": [
+   "microchip events"
+  ]
  },
  {
   "state": "GA",
@@ -6001,12 +6085,23 @@
   "foster_based": true,
   "email_main": "rescue@boopthesnootrescue.org",
   "about": "Boop the Snoot Rescue is a foster-based 501(c)(3) dog rescue in Grayson, Georgia that saves dogs from death row in Gwinnett County. It aims to lower the euthanasia rate in the area through adoption, education, fostering and donations. The site has separate foster and adoption applications, an adoption contract and a foster-to-adopt contract, and a list of adoptable dogs.",
-  "reread": true,
   "ein": "991888955",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.boopthesnootrescue.org/adoptables",
+  "apply_url": "https://www.boopthesnootrescue.org/forms",
+  "foster_url": "https://www.boopthesnootrescue.org/forms",
+  "donate_url": "https://www.boopthesnootrescue.org/donate",
+  "events_url": "https://www.boopthesnootrescue.org/event-list",
+  "phone": "(678) 322-8647",
+  "process": [
+   "Browse the adoptable dogs on the site",
+   "Fill in the adoption application",
+   "Sign the adoption contract (a foster-to-adopt contract is used only when the rescue directs it)"
+  ],
+  "trial_adoption": "Foster-to-adopt contract available when directed by the rescue."
  },
  {
   "org": "Mavroudis Poodle Rescue",
@@ -6018,15 +6113,37 @@
   "nonprofit": "501(c)(3)",
   "foster_based": true,
   "breeds": [
-   "Poodle"
+   "Poodle",
+   "Poodle mix"
   ],
   "about": "Mavroudis Poodle Rescue is a poodle-focused nonprofit in Grayson, Georgia started by a couple after they lost their own poodles, to help poodles in shelters. It works with local veterinarians and spay and neuter clinics, accepts foster volunteers, and has an adoption application and donation wish lists on its site. Its website says it is still building its adoption pages.",
-  "reread": true,
   "ein": "991530549",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.mavroudispoodlerescue.org/about-1",
+  "apply_url": "https://www.mavroudispoodlerescue.org/support-us",
+  "foster_url": "https://www.mavroudispoodlerescue.org/support-us",
+  "email_main": "info@mavroudispoodles.org",
+  "phone": "404-797-3842",
+  "adopt_area_rule": "Adopts out of state",
+  "included": [
+   "veterinary care",
+   "vaccinations",
+   "spay/neuter",
+   "grooming",
+   "microchip",
+   "preventatives and medical treatment",
+   "basic training and socialization"
+  ],
+  "process": [
+   "Send in the combined foster and adoption application",
+   "The rescue reviews it and matches you with a poodle or poodle mix in its care",
+   "Pay the adoption fee, which covers vetting, vaccines, spay/neuter, grooming, microchip and transport"
+  ],
+  "transport": "Transportation is part of the adoption fee, and the group adopts out of state.",
+  "special": "Fosters often have unique needs"
  },
  {
   "state": "GA",
@@ -6772,12 +6889,21 @@
   "email_main": "rememberingruthierescue@gmail.com",
   "sources": "High-risk dogs in shelters in South Carolina, North Carolina and Tennessee",
   "about": "Remembering Ruthie Rescue is a 501(c)(3) founded in 2012 in memory of a rescue puppy named Ruthie, who died of parvo in foster care. Its main office is in Georgia, and it is a foster-based rescue pulling high-risk dogs from shelters in South Carolina, North Carolina and Tennessee. It keeps 25 to 35 dogs in care at a time, all in foster homes. People view the adoptable dogs and send an adoption application on the site, and can also apply to foster.",
-  "reread": true,
   "ein": "461080303",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.rememberingruthierescue.org/adopt",
+  "apply_url": "https://www.rememberingruthierescue.org/adopt",
+  "foster_url": "https://www.rememberingruthierescue.org/foster",
+  "donate_url": "https://www.rememberingruthierescue.org/donate",
+  "ages": "Senior dogs a focus",
+  "process": [
+   "Look through the adoptable dogs on the Adopt page",
+   "Complete the adoption application on the site",
+   "The group follows up about the dog you applied for"
+  ]
  },
  {
   "state": "GA",
@@ -6859,8 +6985,7 @@
   "focus": "Cat and dog rescue run from Georgia",
   "serves": "Georgia",
   "nonprofit": "501(c)(3)",
-  "about": "Axanar Animal Rescue is a 501(c)(3) non-profit that rescues cats and dogs in need and operates out of Georgia, with a page on the Axanar Productions fan film website. The page says the rescue has helped hundreds of animals find homes. It gives no adoption steps or fees on the pages read, so the details need a second read.",
-  "reread": true,
+  "about": "Axanar Animal Rescue is a 501(c)(3) non-profit that rescues cats and dogs and operates out of Georgia. Its page sits on the website of the Axanar fan film production that started it, where it says the rescue has helped hundreds of animals find homes and lists available cats and kittens. The page gives no adoption steps, fees or contact details, so this listing stays short.",
   "ein": "990497841",
   "state": "GA",
   "source": "irs",
@@ -6994,15 +7119,38 @@
   "nonprofit": "501(c)(3)",
   "foster_based": true,
   "services": [
-   "spay/neuter vouchers"
+   "spay/neuter vouchers",
+   "trap-neuter-return",
+   "community service partners"
   ],
   "about": "Next Stepp Animal Rescue is a 501(c)(3) animal rescue in Pine Mountain, Harris County, Georgia. It places dogs and cats and works with foster caregivers, who give shelter pets a break from kennel stress and help adopters see their personalities. The group reports that 92 percent of its 2025 spending went to animal services and supplies, and it links to a spay and neuter voucher program.",
-  "reread": true,
   "ein": "332896739",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.nextsteppanimalrescue.org/available",
+  "apply_url": "https://www.nextsteppanimalrescue.org/available",
+  "foster_url": "https://www.nextsteppanimalrescue.org/foster",
+  "volunteer_url": "https://www.nextsteppanimalrescue.org/volunteer",
+  "email_main": "info@nextsteppanimalrescue.org",
+  "phone": "706-566-1486",
+  "zip": "31822",
+  "placed": "69 cats and dogs adopted directly in 2025 across 28 adoption events; helped Harris County Animal Control move 289 animals to partner rescues",
+  "active_fosters": "22 foster families cared for 57 cats and dogs in 2025",
+  "volunteer_roles": [
+   "dog walking at Harris County Animal Control on Mondays and Fridays",
+   "social media and advertising",
+   "adoption events",
+   "fundraising"
+  ],
+  "surrender": "Has an owner surrender page on the site.",
+  "process": [
+   "Look at the available dogs and cats on the Adoptions page",
+   "Fill in the dog or cat application",
+   "The rescue follows up with the foster or shelter caring for that animal"
+  ],
+  "sources": "Unowned dogs and cats in Harris County, including animals from Harris County Animal Control"
  },
  {
   "state": "GA",
@@ -7446,12 +7594,16 @@
   "zip": "30039",
   "email_main": "info@littlenuggetsrescue.com",
   "about": "Little Nuggets Rescue is a Snellville, Georgia rescue with a home page, an adoption application and a contact page. It takes mail at a PO Box in Snellville and email at its info address, and lists a Decatur animal hospital where donations for past surgeries can be sent. The site carries little else, so more detail needs a second read.",
-  "reread": true,
   "ein": "452562604",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://forms.gle/szkDnjDri8fqLHZ4A",
+  "process": [
+   "Fill in the online adoption application on the site",
+   "Contact the rescue by email or mail to follow up"
+  ]
  },
  {
   "state": "GA",
@@ -7813,12 +7965,14 @@
   ],
   "transport": "Moves recovered animals to trusted rescue partners",
   "about": "Tift Animal Rescue is a volunteer, no-kill 501(c)(3) in Tifton, Georgia. Animals in its care are spayed or neutered, get veterinary treatment and live in foster homes while waiting for permanent homes. Once recovered they are adopted locally or sent by transport to trusted rescue partners, and the group always needs drivers. Its site lists adoptable pets and has a contact form, phone and email for questions.",
-  "reread": true,
   "ein": "830771248",
   "state": "GA",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.tiftanimalrescue.org/adoptions",
+  "volunteer_url": "https://www.tiftanimalrescue.org/volunteer",
+  "donate_url": "https://www.tiftanimalrescue.org/donate"
  },
  {
   "state": "GA",

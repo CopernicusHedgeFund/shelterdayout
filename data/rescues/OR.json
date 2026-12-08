@@ -1540,14 +1540,71 @@
  },
  {
   "state": "OR",
-  "org": "Greyhound Pets of America Northwest",
+  "org": "Greyhound Pet Adoption Northwest",
   "city": "Portland",
   "ein": "931027344",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://gpanorthwest.squarespace.com/",
-  "reread": true
+  "animals": "Dogs",
+  "focus": "Retired racing greyhounds, many brought from Ireland and Australia",
+  "breeds": [
+   "Greyhound"
+  ],
+  "serves": "Oregon and the southwest corner of Washington",
+  "adopt_area_rule": "Adoption area strictly limited to Oregon and SW Washington",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "adopt_url": "https://gpanorthwest.squarespace.com/adoption",
+  "foster_url": "https://gpanorthwest.squarespace.com/foster",
+  "apply_url": "https://gpanorthwest.squarespace.com/adoption",
+  "mailing": "PO Box 6524, Portland, OR 97228-6524",
+  "zip": "97228",
+  "fees": "$700 adoption fee; $100 application deposit applied toward it if approved",
+  "fee_table": [
+   {
+    "who": "Adoption fee",
+    "fee": "$700"
+   },
+   {
+    "who": "Application deposit (credited to fee)",
+    "fee": "$100"
+   }
+  ],
+  "app_fee": "$100 application deposit, not refunded if the adopter changes their mind",
+  "home_visit": true,
+  "requirements": [
+   "Oregon or SW Washington residents only",
+   "previously adopted a greyhound, or have greyhound or large-dog experience, or own a home or rent with a completely fenced yard",
+   "no children under 5 in the home",
+   "house the dog indoors",
+   "keep the dog leashed outdoors outside a secure fence",
+   "Irish and Australian dogs must not be crated",
+   "return the dog to the group if it cannot be kept; no selling or rehoming it yourself",
+   "home visit by a volunteer"
+  ],
+  "included": [
+   "spay/neuter",
+   "dental treatment"
+  ],
+  "return_policy": "Adopters agree to return the dog to the group if they can no longer care for it.",
+  "transport": "Brings greyhounds in from Ireland and Australia now that most U.S. tracks have closed.",
+  "sources": "Retired racers from tracks and breeders, greyhounds returned to shelters or given up by owners, and dogs from Ireland and Australia.",
+  "foster_terms": "Dogs spend an average of 3 to 6 weeks in an experienced foster home; the group supplies food and covers most medical costs and supports fosters with a foster coordinator. Greyhound-experienced homes preferred.",
+  "meet": "Most available greyhounds live in foster homes; dogs may be brought to the adopter's home or to a visit at the group's temporary kennel, Hounds Rest.",
+  "about": "Greyhound Pet Adoption Northwest is an all-volunteer, foster-based greyhound rescue in Portland, Oregon that places retired racing greyhounds with adopters across Oregon and southwest Washington. It began in the 1980s to rehome dogs leaving the Portland track and gained 501(c)(3) status in 1993. As U.S. tracks have closed, it now brings greyhounds in from Ireland and Australia. Each dog spends several weeks in an experienced foster home before adoption, and the group stays neutral on racing and takes in greyhounds of any age or injury.",
+  "process": [
+   "Fill in the online application and pay the $100 deposit, or mail the printable form to the group's PO Box",
+   "A placement volunteer phones you for an interview",
+   "A volunteer visits your home and builds a profile of the right dog",
+   "The group matches you with foster-home dogs that fit, and dogs may visit your home or the temporary kennel",
+   "You choose a dog and complete the adoption within one week or pay a $20 per day boarding fee"
+  ],
+  "volunteer_roles": [
+   "foster home",
+   "placement volunteer"
+  ]
  },
  {
   "state": "OR",
@@ -1575,17 +1632,6 @@
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
- },
- {
-  "state": "OR",
-  "org": "Portland Animal Welfare Team",
-  "city": "Portland",
-  "ein": "731684628",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "https://pawteam.squarespace.com/",
-  "reread": true
  },
  {
   "state": "OR",
