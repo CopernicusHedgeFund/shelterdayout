@@ -366,5 +366,20 @@
   "searches_run": 0,
   "todo_left": 212,
   "note": "Search tool returned HTTP 429 on first calls and again after a 65s wait; stopped without marking any group. Todo: {\"LA\": 106, \"NM\": 19, \"MS\": 118, \"ME\": 69}"
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 15,
+  "state": "TX",
+  "step": "3b search (also_lanes)",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "searches_run": 0,
+  "todo_left": 425,
+  "note": "WA (only state marked 15 in search_lanes) has no todo left; worked TX via also_lanes. WebSearch returned HTTP 429 on 3 attempts over ~4 minutes; stopped without marking any group."
  }
 ]
