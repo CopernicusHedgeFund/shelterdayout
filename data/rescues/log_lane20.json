@@ -211,5 +211,26 @@
    "OK": 0,
    "MN": 162
   }
+ },
+ {
+  "date": "2026-12-08",
+  "run": "lane20 run 6",
+  "state": "MN",
+  "step": "3b",
+  "groups_checked": 55,
+  "searches_run": 110,
+  "records_saved": 37,
+  "with_page": 0,
+  "full_records": 16,
+  "name_only": 21,
+  "reread_pending": 6,
+  "existing": 10,
+  "skipped": 8,
+  "note": "OK had 0 todo. MN: 55 groups. Searches that block directory domains (adoptapet, petfinder, etc.) surfaced many own sites; 16 groups got full records from own sites (The Bond Between, Last Hope, Hawk Creek, HART, Steele County HS, Second Chance, Contented Critters, RAGOM, MARS, Caring for Cats, Homeward Bound, Aussie Rescue MN, Save-A-Bull, United Doberman, SOS Rescue Relief, DarciDog). Six groups have an own site found but the page reader could not load it (rpaw.org, minnesotagreyhoundrescue.org, minnesotaboxerrescue.com, ruffstartrescue.org, wagsmn.org, nlgamn.org): saved with url and reread:true. Red Lake Rosie's, Heroes K9, Minnesota Humane Society marked not_rescue from their sites. WebSearch hit HTTP 429 rate limit twice after a 70s wait; stopped, remaining groups left todo. Five groups (Animal Allies Goodhue, Pet Adoption of Cannon Valley, Clearwater County HS, Love Em or Leave Em, Purrs-N-Paws) have 1-2 searches each and were left todo. Note: one extra page-reader batch used lane name lane20b by mistake.",
+  "todo_left": {
+   "OK": 0,
+   "MN": 107,
+   "HI": 80
+  }
  }
 ]

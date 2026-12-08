@@ -2318,30 +2318,6 @@
  },
  {
   "state": "MN",
-  "org": "Minnesota Greyhound Rescue",
-  "city": "Inver Grove",
-  "ein": "204665625",
-  "source": "irs",
-  "checked_on": "2026-12-08"
- },
- {
-  "state": "MN",
-  "org": "Minnesota Boxer Rescue",
-  "city": "Woodbury",
-  "ein": "204758118",
-  "source": "irs",
-  "checked_on": "2026-12-08"
- },
- {
-  "state": "MN",
-  "org": "Rescued Pets Are Wonderful",
-  "city": "Minneapolis",
-  "ein": "201246949",
-  "source": "irs",
-  "checked_on": "2026-12-08"
- },
- {
-  "state": "MN",
   "org": "Stray Feral Cat Rescue Associates Of Minnesota",
   "city": "Shafer",
   "ein": "202100559",
@@ -2393,14 +2369,6 @@
   "org": "Paws And Claws Animal Shelter",
   "city": "Hackensack",
   "ein": "271970863",
-  "source": "irs",
-  "checked_on": "2026-12-08"
- },
- {
-  "state": "MN",
-  "org": "Ruff Start Rescue Inc",
-  "city": "Princeton",
-  "ein": "272545988",
   "source": "irs",
   "checked_on": "2026-12-08"
  },
@@ -3075,5 +3043,60 @@
   "focus": "Support for partner rescues, trap-neuter-return and specialized cat and kitten foster homes",
   "about": "S.O.S. Rescue Relief is a Minnesota nonprofit started in 2012 that ran a retail adoption center in Plymouth called The Adopt-A-Pet Shop until closing it in July 2020. Since then it has worked with partner rescues, supports trap-neuter-return of community cats across Minnesota, and places fragile, sick and unsocialized cats and kittens in specialized foster homes. Its website still carries adoptable pet and adoption fee pages.",
   "addr_pass": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Rescued Pets Are Wonderful",
+  "city": "Minneapolis",
+  "ein": "201246949",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "url": "https://rpaw.org/",
+  "reread": true,
+  "note": "Own site rpaw.org (Columbus MN) found by search but the page reader could not load it; read later"
+ },
+ {
+  "state": "MN",
+  "org": "Minnesota Greyhound Rescue",
+  "city": "Inver Grove",
+  "ein": "204665625",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "url": "https://minnesotagreyhoundrescue.org/",
+  "reread": true,
+  "note": "Own site found by search; page reader could not load it; read later"
+ },
+ {
+  "state": "MN",
+  "org": "Minnesota Boxer Rescue",
+  "city": "Woodbury",
+  "ein": "204758118",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "url": "https://minnesotaboxerrescue.com/",
+  "reread": true,
+  "note": "Own site found by search; page reader could not load it; read later"
+ },
+ {
+  "state": "MN",
+  "org": "Ruff Start Rescue Inc",
+  "city": "Princeton",
+  "ein": "272545988",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "url": "https://ruffstartrescue.org/",
+  "reread": true,
+  "note": "Own site found by search; page reader could not load it; read later"
+ },
+ {
+  "state": "MN",
+  "org": "Northern Lights Greyhound Adoption",
+  "city": "Coon Rapids",
+  "ein": "411911346",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "url": "https://www.nlgamn.org/",
+  "reread": true,
+  "note": "Own site nlgamn.org found by search; the page reader returned almost no text (script-built site); read later"
  }
 ]
