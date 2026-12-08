@@ -1216,5 +1216,18 @@
   "skipped": 0,
   "todo_left": 372,
   "note": "Lane 4. WebSearch HTTP 429 on every call over ~6 min (waits of 65s and 120s); no group searched, none marked. No pre-read parts pending for CO/FL. CO todo 130, FL todo 242 (+8 guessed name-only FL rows to redo)."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "CO",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 130,
+  "note": "WebSearch returned HTTP 429 (rate limit) on every call across ~6 minutes of retries; no groups searched, none marked. CO pre-read parts already finished; FL (shared with lane 2) not started."
  }
 ]
