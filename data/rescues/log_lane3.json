@@ -1345,5 +1345,18 @@
   "skipped": 0,
   "todo_left": 798,
   "note": "No pre-read CA groups left todo. WebSearch returned HTTP 429 (rate limited) on 8 attempts over ~13 minutes; stopped, nothing marked done, all groups left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "CA",
+  "step": "3a-0 guess check + 3b search (lane 3, shared with lane 1)",
+  "groups_checked": 14,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 790,
+  "note": "Checked the 14 guessed-site groups saved name-only: 12 already had full records, Pawfect Endings is a kids reading program (not_rescue, record removed), Taylors Angels stays name-only (TNR cats). No pre-read CA groups left todo. WebSearch returned HTTP 429 on every call for ~11 minutes; stopped, no search-based marks made."
  }
 ]
