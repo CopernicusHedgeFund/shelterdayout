@@ -653,5 +653,24 @@
    "DC": 0
   },
   "note": "lane 9 done: no groups left. Re-checked search_lanes (NJ, IA, DE, DC), rescue-pages reread and guessed lists: nothing pending. No searches run."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 9,
+  "step": "backlog",
+  "groups_checked": 22,
+  "records_saved": 1,
+  "with_page": 0,
+  "name_only": 1,
+  "existing": 1,
+  "skipped": 21,
+  "todo_left": {
+   "NJ": 0,
+   "IA": 0,
+   "DE": 0,
+   "DC": 0
+  },
+  "searches_run": 0,
+  "note": "backlog clear: 22 guessed websites read from rescue-pages (NJ 17, DE 4, DC 1). One thin record written (Carn's Furever Farm Cat Sanctuary, adopts some cats); 21 rows marked guess_rejected with a note because the guessed site is the group's own but it is a TNR, grant, horse, bird, sanctuary-only, advocacy or shelter-volunteer group, or already an existing listing. No todo groups in NJ, IA, DE, DC, so no searches run."
  }
 ]

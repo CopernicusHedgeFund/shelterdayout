@@ -608,14 +608,18 @@
   "city": "Newark",
   "ein": "582399783",
   "status": "not_rescue",
-  "note": "sweepstakes fundraiser site, no adoptions"
+  "note": "sweepstakes fundraiser site, no adoptions",
+  "guess_rejected": true,
+  "guess_note": "guessed page read 2026-12-08: it is this group's own site but the group is not a dog/cat rescue that adopts to the public (or is already an existing listing); no rescue record written"
  },
  {
   "name": "WORLD ANIMAL ORGANIZATION",
   "city": "Dover",
   "ein": "612342737",
   "status": "not_rescue",
-  "note": "international advocacy/education, no adoptions"
+  "note": "international advocacy/education, no adoptions",
+  "guess_rejected": true,
+  "guess_note": "guessed page read 2026-12-08: it is this group's own site but the group is not a dog/cat rescue that adopts to the public (or is already an existing listing); no rescue record written"
  },
  {
   "name": "DUMPSTER CATS RESCUE LEAGUE INC",
@@ -782,7 +786,9 @@
   "city": "Cheswold",
   "ein": "854054545",
   "status": "not_rescue",
-  "note": "TNR trap loans and spay/neuter fund only, no adoptions"
+  "note": "TNR trap loans and spay/neuter fund only, no adoptions",
+  "guess_rejected": true,
+  "guess_note": "guessed page read 2026-12-08: it is this group's own site but the group is not a dog/cat rescue that adopts to the public (or is already an existing listing); no rescue record written"
  },
  {
   "name": "PETLANTHROPY ANIMAL CARE HEALTH & LIFESAVING SOCIETY",
@@ -868,7 +874,9 @@
   "city": "Wilmington",
   "ein": "882921386",
   "status": "existing",
-  "note": "Humane Animal Partners (Wilmington/Stanton/Rehoboth campuses) in data/sweep/DE.json"
+  "note": "Humane Animal Partners (Wilmington/Stanton/Rehoboth campuses) in data/sweep/DE.json",
+  "guess_rejected": true,
+  "guess_note": "guessed page read 2026-12-08: it is this group's own site but the group is not a dog/cat rescue that adopts to the public (or is already an existing listing); no rescue record written"
  },
  {
   "name": "H & W SANCTUARY FOUNDATION",
