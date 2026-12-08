@@ -1165,5 +1165,20 @@
    "WI": 76
   },
   "note": "lane 6 shares WI with lane 8. 3 WebSearch calls per group (q=3 on each row), directory results only, no own websites found. 75 searches. Stopped at 25 groups: shared-state cap."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "WI",
+  "step": "3a-0 (no pre-read todo in WI; guessed parts already handled) then 3b search (also_lanes)",
+  "groups_checked": 25,
+  "records_saved": 24,
+  "with_page": 0,
+  "name_only": 24,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": {
+   "WI": 27
+  },
+  "note": "lane 6 shares WI with lane 8. 3 WebSearch calls per group (q=3 on each row), ~75 searches, directory results only. Wisconsin Chow Rescue: one page-reader batch read its old site (foster program closed 2005, referrals only, Janesville) so marked gone. Stopped at 25 groups: shared-state cap."
  }
 ]
