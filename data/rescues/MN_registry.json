@@ -1142,7 +1142,13 @@
   "name": "STEVENSON PAWS ASSOCIATION",
   "city": "Fridley",
   "ein": "412001402",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "getholdings.com",
+   "grantwatch.com",
+   "adoptapet.com (city listings only)"
+  ]
  },
  {
   "name": "ST FRANCIS ANIMAL RESCUE",
@@ -1231,7 +1237,12 @@
   "name": "DOGSFORWARD",
   "city": "Grand Rapids",
   "ein": "413854172",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "TWILIGHT WHISKERS CORPORATION",
@@ -1259,7 +1270,8 @@
   "name": "ARCO SPORTSMENS CLUB",
   "city": "Arco",
   "ein": "416025944",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1
  },
  {
   "name": "PET HAVEN INC OF MINNESOTA",
@@ -1272,7 +1284,8 @@
   "name": "HIAWATHA ANIMAL HUMANE SOCIETY INC",
   "city": "Lake City",
   "ein": "416172550",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "FRIENDS OF LORETO BCS",
@@ -1413,9 +1426,13 @@
   "name": "SCHNAUZER RESCUE OF MINNESOTA",
   "city": "Hastings",
   "ein": "453749220",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "givemn.org",
+   "twincitiesrescues.org",
+   "sites.google.com (Minneapolis Miniature Schnauzer Rescue, other group)"
+  ]
  },
  {
   "name": "K9 RESCUE OF FARIBAULT COUNTY",
@@ -1643,8 +1660,14 @@
   "name": "KIMBERLYS CATS AND DOGS FOUNDATION INC",
   "city": "Hermantown",
   "ein": "473004736",
-  "status": "todo",
-  "guess_rejected": true
+  "status": "done",
+  "guess_rejected": true,
+  "q": 2,
+  "saw": [
+   "gudsy.org",
+   "kimberlyscatsanddogsfoundation.com (auto-generated profile page, not read as the group's own site)",
+   "duluthnewstribune.com"
+  ]
  },
  {
   "name": "CORNER OF KINDNESS INC",
@@ -1717,7 +1740,13 @@
   "name": "STRAY FERAL RESCUE",
   "city": "Lakeland",
   "ein": "562628006",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "givemn.org",
+   "adoptapet.com",
+   "getholdings.com"
+  ]
  },
  {
   "name": "NORTH AMERICAN BORDER TERRIER WELFARE INC",
@@ -1729,7 +1758,8 @@
   "name": "WINDMILL ANIMAL RESCUE",
   "city": "Kilkenny",
   "ein": "611480957",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "SMALL DOG RESCUE OF MN",
@@ -2151,7 +2181,8 @@
   "name": "BULLDOG CLUB OF CENTRAL IOWA INC",
   "city": "Excelsior",
   "ein": "834188430",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1
  },
  {
   "name": "REJECTION COLLECTION BOXER RESCUE",
@@ -2250,9 +2281,8 @@
   "name": "JACKSON COUNTY ANIMAL PROTECTION SOCIETY",
   "city": "Jackson",
   "ein": "844708994",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "GREEN ACRES ANIMAL RESCUE",
@@ -2362,13 +2392,20 @@
   "name": "FOXLOFT CONSERVANCY",
   "city": "Kasson",
   "ein": "861913922",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "givemn.org",
+   "volunteermatch.org",
+   "bonfire.com"
+  ]
  },
  {
   "name": "SOPHIA STABLES",
   "city": "Hamburg",
   "ein": "862757904",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0
  },
  {
   "name": "ENCHANTED HOLLOW FOUNDATION",
@@ -2583,9 +2620,8 @@
   "name": "RESCUED PETS ARE WONDERFUL ANIMAL WELLNESS CENTER PC",
   "city": "Forest Lake",
   "ein": "934326770",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "not_rescue",
+  "q": 1
  },
  {
   "name": "ANIMEOW CONTROL",
@@ -2626,7 +2662,8 @@
   "name": "PERRYS PAWS",
   "city": "Kennedy",
   "ein": "990420785",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "LIBERTY K9 RESCUE RANCH",
@@ -2645,7 +2682,8 @@
   "name": "KIMS KITTY SANCTUARY AND PARADISE RESUCE",
   "city": "Glenwood",
   "ein": "991477779",
-  "status": "todo"
+  "status": "done",
+  "q": 4
  },
  {
   "name": "FUREVER FRIENDS RESCUE",
@@ -2675,9 +2713,12 @@
   "name": "SAVE A PUP",
   "city": "Inver Grove",
   "ein": "992873395",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "savearescue.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ANDERSON ACRES RESCUE",
