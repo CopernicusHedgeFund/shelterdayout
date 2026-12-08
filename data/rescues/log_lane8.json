@@ -1236,5 +1236,18 @@
   "skipped": 0,
   "todo_left": 192,
   "note": "No pre-read parts left in WI or NE (all done); 3 guessed NE groups checked and correctly not_rescue. WebSearch returned HTTP 429 on 3 tries over ~5 minutes; no groups marked, all left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "WI,NE",
+  "step": "3a/3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 192,
+  "note": "all pre-read parts already done; WebSearch rate limited (429) for ~8 min, stopped without marking any group"
  }
 ]
