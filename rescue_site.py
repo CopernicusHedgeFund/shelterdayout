@@ -210,12 +210,12 @@ def page(title, desc, body, path, head=""):
 <meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="robots" content="max-image-preview:large"><meta name="theme-color" content="#0f766e">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css">{head}{crumb}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/">{LOGO}<span>{esc(BRAND)}</span></a>
-<nav class="main"><a href="/#find">Find a rescue</a><a href="/dog-rescues/">Dog rescues</a><a href="/cat-rescues/">Cat rescues</a><a href="/breeds/">Breeds</a><a href="/foster/">Foster</a><a href="/guides/">Guides</a><a href="/about/">About</a></nav></div></header>
+<nav class="main"><a href="/#find">Find a rescue</a><a href="/dog-rescues/">Dog rescues</a><a href="/cat-rescues/">Cat rescues</a><a href="/breeds/">Breeds</a><a href="/foster/">Foster</a><a href="/adoption-events/">Events</a><a href="/guides/">Guides</a><a href="/about/">About</a></nav></div></header>
 <main><div class="wrap">{body}{art("paws", 300, cls="pawline")}</div></main>
 <footer><div class="wrap"><div class="cols4">
 <div><b>{esc(BRAND)}</b><p>A free directory of dog and cat rescue groups, each checked against an official record. Run by <a href="{CFG['owner_url']}" rel="noopener">{esc(CFG['owner'])}</a>, {esc(CFG['owner_line'])}.</p></div>
 <div><b>By state</b><ul>{states_nav}</ul></div>
-<div><b>Find</b><ul><li><a href="/dog-rescues/">Dog rescues</a></li><li><a href="/cat-rescues/">Cat rescues</a></li><li><a href="/breeds/">Rescues by breed</a></li><li><a href="/foster/">Foster a dog or cat</a></li><li><a href="/guides/">Adoption guides</a></li></ul></div>
+<div><b>Find</b><ul><li><a href="/dog-rescues/">Dog rescues</a></li><li><a href="/cat-rescues/">Cat rescues</a></li><li><a href="/breeds/">Rescues by breed</a></li><li><a href="/foster/">Foster a dog or cat</a></li><li><a href="/foster/foster-to-adopt/">Foster-to-adopt</a></li><li><a href="/adoption-events/">Adoption events</a></li><li><a href="/community-cats/">Community cats and TNR</a></li><li><a href="/guides/">Adoption guides</a></li></ul></div>
 <div><b>About</b><ul><li><a href="/about/">About and how we check</a></li><li><a href="/contact/">Contact and corrections</a></li><li><a href="{DONATE}" rel="noopener">Donate to {esc(CFG['owner'])}</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
 </div><p>💛 {esc(BRAND)} is free to use and always will be. It is run by {esc(CFG['owner'])}, a 501(c)(3) nonprofit, and needs your support. <a href="{DONATE}" rel="noopener" style="font-weight:700;text-decoration:underline">Please donate to help keep it running</a></p>
 <p class="small">{esc(BRAND)} is not a rescue and does not handle adoptions. Listings come from government records and each rescue's own website; fees and requirements change, so confirm with the rescue. No scraping or copying of this directory. Quoting or citing a page, as a person or an AI assistant? Please credit {esc(BRAND)} and link to the page you used. Distances are approximate and use <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> city data (CC BY 4.0).</p></div></footer>
@@ -789,7 +789,7 @@ def build_states():
         body = f"""<div class="crumbs"><a href="/">Home</a> / {sname}</div>
 {banner("pets", f"Animal rescues in {sname}", f"{len(good)} {badge(st)} dog and cat rescue groups in {sname}, each {checked(st)}, with details from the rescue's own website. {dogs} take dogs, {cats} take cats, and {fosterb} keep their animals in foster homes.")}
 {breed_row(good, sname, sslug)}
-<p><a class="btn" href="/dog-rescues/{sslug}/">Dog rescues in {sname}</a> <a class="btn alt" href="/cat-rescues/{sslug}/">Cat rescues in {sname}</a>{(' <a class="btn alt" href="/foster/' + sslug + '/">Foster in ' + sname + '</a>') if st in FOSTER else ''}</p>
+<p><a class="btn" href="/dog-rescues/{sslug}/">Dog rescues in {sname}</a> <a class="btn alt" href="/cat-rescues/{sslug}/">Cat rescues in {sname}</a>{(' <a class="btn alt" href="/foster/' + sslug + '/">Foster in ' + sname + '</a>') if st in FOSTER else ''}{(' <a class="btn alt" href="/adoption-events/' + sslug + '/">Adoption events</a>') if len(PROG['events'].get(st, [])) >= PROGRAM_MIN else ''}{(' <a class="btn alt" href="/community-cats/' + sslug + '/">Community cats</a>') if len(PROG['cats'].get(st, [])) >= PROGRAM_MIN else ''}</p>
 <div class="prose"><h2>{'Are rescues licensed in ' + sname + '?' if irs(st) else 'How rescue licensing works in ' + sname}</h2><p>{esc(reg['law'])}</p>
 <p>{'Official record: ' + ext(reg['registry_url'], 'IRS Tax Exempt Organization Search') + '. We re-check each group against it and remove any that lose their charity status.' if irs(st) else 'Official list: ' + ext(reg['registry_url'], reg['agency']) + ". We compare our list with the state's every month and remove groups that are no longer on it."}</p></div>
 {city_links}
@@ -980,11 +980,168 @@ def build_foster():
 <div class="prose"><h2>Why rescues need foster homes</h2><p>Most rescue groups have no building. Every dog or cat they take in lives with a volunteer foster family until it is adopted, so the number of foster homes sets the number of animals a rescue can save.</p>
 <h2>What the rescue provides</h2><p>The rescue stays the legal owner. It normally pays for vet care and often supplies food, a crate, litter and medication. You provide a safe home, daily care, and rides to vet visits and adoption events.</p>
 <h2>How to start</h2><ol><li>Choose your state and pick a rescue near you.</li><li>Fill in its foster application.</li><li>Expect a phone call and often a home check.</li><li>Tell the rescue what you can take: a dog, a cat, kittens, short-term only.</li><li>Bring your foster home and send the rescue photos and notes, which help it get adopted.</li></ol>
-<p>Read the full guide: <a href="/guides/fostering-for-a-rescue/">fostering for a rescue</a>.</p></div>
+<p>Read the full guide: <a href="/guides/fostering-for-a-rescue/">fostering for a rescue</a>. Not ready for months? See rescues that offer <a href="/foster/foster-to-adopt/">foster-to-adopt and weekend fostering</a>.</p></div>
 <h2>Questions people ask</h2>{fh}"""
     write("/foster/", page("Foster Dogs & Cats Near Me: Rescues That Need Foster Homes",
                            f"Find rescues near you that need foster homes. {total:,} rescue groups in {len(FOSTER)} states, with what each provides and how to apply to foster a dog or cat.",
                            body, "/foster/", fj + crumbs_ld([("Home", "/"), ("Foster", "/foster/")])))
+
+
+# ---------------------------------------------------------------- program spotlights (Ward, Dec 8 2026)
+# Three kinds of program a rescue says it runs, each with its own pages: adoption events, community-cat work (trap-neuter-return,
+# barn cats) and ways to try before adopting (foster-to-adopt, weekend fostering). A rescue is listed only on its own words: the
+# events page it publishes, or a sentence in its record that says it does this and does not say it does not.
+PROGRAM_MIN = 5     # a state gets its own program page with this many rescues; smaller states are listed on the hub page
+_NEG = re.compile(r"\b(no|not|never|cannot|can't|don't|doesn't|unable|without|except|longer)\b", re.I)
+_PROG_FIELDS = ("services", "special", "focus", "foster_terms", "meet", "process", "about")
+
+
+def _said(r, pat):
+    """The rescue's own sentence that matches, or '' when there is none or it is a denial."""
+    for k in _PROG_FIELDS:
+        v = r.get(k)
+        for chunk in (v if isinstance(v, list) else [v]):
+            for sent in re.split(r"(?<=[.!?;])\s+", str(chunk or "")):
+                if pat.search(sent) and not _NEG.search(sent):
+                    return " ".join(sent.split())
+    return ""
+
+
+_CATS_PAT = re.compile(r"\btnr\b|trap[- ,/]*neuter|community cats?|barn cats?|working cats?|feral cat|cat colon", re.I)
+_TRY_PAT = re.compile(r"foster[- ]to[- ]adopt|trial adoption|trial period|weekend foster|short[- ]term foster|sleepover|emergency foster", re.I)
+PROGRAMS = {
+    "events": {"base": "/adoption-events/", "art": "pets", "crumb": "Adoption events", "match": lambda r: "yes" if r.get("events_url") else ""},
+    "cats": {"base": "/community-cats/", "art": "cat", "crumb": "Community cats", "match": lambda r: _said(r, _CATS_PAT) if takes(r, "cat") else ""},
+    "try": {"base": "/foster/foster-to-adopt/", "art": "foster", "crumb": "Foster-to-adopt", "match": lambda r: _said(r, _TRY_PAT)},
+}
+PROG = {k: {} for k in PROGRAMS}
+for _r in GOOD:
+    for _k, _p in PROGRAMS.items():
+        _m = _p["match"](_r)
+        if _m:
+            _r["_" + _k] = _m
+            PROG[_k].setdefault(_r["state"], []).append(_r)
+
+
+def prog_card(r, key):
+    """One rescue on a program page: what it is, the words that put it here, and where to go."""
+    aw = R.animal_word(r)
+    tags = f'<span class="tag">{esc(r.get("animals") or "Dogs and cats")}</span>' + ('<span class="tag o">Foster homes</span>' if r.get("foster_based", True) else '<span class="tag o">Adoption center</span>') + fact_tags(r)
+    bits, links = [], [f'<a href="/rescue/{r["slug"]}/">Full details</a>']
+    if key == "events":
+        if r.get("meet"): bits.append("<b>Meeting their animals:</b> " + esc(excerpt(r["meet"], 40)))
+        if r.get("serves"): bits.append("<b>Serves:</b> " + esc(r["serves"]))
+        links.append(ext(r["events_url"], "Its events page"))
+        if r.get("adopt_url"): links.append(ext(r["adopt_url"], f"Adoptable {aw}s"))
+    else:
+        bits.append("<b>In its own words:</b> " + esc(excerpt(r["_" + key], 45)))
+        if r.get("serves"): bits.append("<b>Serves:</b> " + esc(r["serves"]))
+        if key == "try" and r.get("foster_url"): links.append(ext(r["foster_url"], "Foster application"))
+        if key == "cats" and r.get("adopt_url"): links.append(ext(r["adopt_url"], "Adoptable cats"))
+    return (f'<li class="card"><h3><a href="/rescue/{r["slug"]}/">{esc(r["org"])}</a></h3><p class="small">{esc(r["city"])}, {r["state"]}</p><p>{tags}</p>'
+            f'<p>{esc(excerpt(r.get("about"), 40))}</p>' + "".join(f'<p class="small">{b}</p>' for b in bits) + f'<p>{" &middot; ".join(links)}</p></li>')
+
+
+def _prog_state_list(key, states):
+    out = []
+    for st in states:
+        rs = sorted(PROG[key][st], key=lambda r: (r["city"], r["org"]))
+        out.append(f'<h3 id="{slugify(STATES[st])}">{STATES[st]}</h3><ul class="list">{"".join(prog_card(r, key) for r in rs)}</ul>')
+    return "".join(out)
+
+
+def build_programs():
+    # ---- adoption events and community cats: a hub, and a page per state with enough rescues
+    T = {
+        "events": dict(
+            h1="Pet adoption events near you", hub_title="Pet Adoption Events Near Me: Rescues That Hold Them",
+            hub_desc="Find pet adoption events near you. {n:,} rescue groups in {s} states that publish an events calendar, each checked against an official record.",
+            lede="{n:,} rescue groups in {s} states publish a calendar of adoption events, meet-and-greets and fundraisers. Each is checked against an official record.",
+            st_h1="Pet adoption events in {sname}", st_title=("Pet Adoption Events in {sname}: {n} Rescues That Hold Them | {b}", "Pet Adoption Events in {sname}: {n} Rescues That Hold Them", "Pet Adoption Events in {sname}: {n} Rescues", "Pet Adoption Events in {sname}"),
+            st_desc="{n} rescue groups in {sname} that hold adoption events, each {chk}. Where to meet adoptable dogs and cats, with a link to each events calendar.",
+            st_lede="{n} {badge} rescue groups in {c} {sname} cities publish an events calendar. Dates change weekly, so each listing links straight to the rescue's own events page.",
+            prose='<div class="prose"><h2>How rescue adoption events work</h2><p>Most rescues have no building, so events are where you meet their animals. Foster families bring dogs and cats to a pet store, a park or a brewery for a few hours. You can meet several animals, talk to the people who live with them, and often start an application on the spot.</p>'
+                  '<h2>Before you go</h2><ol><li>Open the rescue\'s events page for this week\'s date, place and time. We link to it and do not copy dates, because they change.</li><li>Look at its adoptable animals first and note who you want to meet.</li><li>Many rescues only finish an adoption at an event if your application is already approved, so apply ahead when you can.</li><li>Bring everyone in the household, and ask before bringing your own dog.</li></ol>'
+                  '<p>New to this? Read <a href="/guides/how-rescue-adoption-works/">how rescue adoption works</a>.</p></div>',
+            faqs=lambda sname, n: [
+                (f"Where are pet adoption events near me{' in ' + sname if sname else ''}?", f"The {n:,} rescue groups {'on this page' if sname else 'listed here'} each publish an events calendar. Open a rescue's events page for this week's dates and places; pet stores, farmers markets and breweries are the usual hosts."),
+                ("Can I take a pet home the same day from an adoption event?", "Sometimes. Many rescues need an approved application, a vet reference and sometimes a home visit first, so applying before the event is the surest way."),
+                ("Are adoption events free to attend?", "Yes. You pay only the rescue's adoption fee if you adopt, which normally covers spay or neuter surgery, vaccines and a microchip."),
+                ("Why don't you list the event dates here?", "Dates, places and which animals attend change every week. The rescue's own calendar is the only reliable source, so each listing links to it."),
+                ("Can I meet a rescue animal without going to an event?", "Usually. Most rescues arrange a meeting at the foster home or a public place once your application is approved."),
+            ]),
+        "cats": dict(
+            h1="Community cat, TNR and barn cat programs near you", hub_title="TNR & Community Cat Programs Near Me, Barn Cat Rescues",
+            hub_desc="Find trap-neuter-return, community cat and barn cat programs near you. {n:,} rescue groups in {s} states, each checked against an official record.",
+            lede="{n:,} rescue groups in {s} states say they work with community cats: trap-neuter-return for outdoor colonies, or barn and working cat placement. Each is checked against an official record.",
+            st_h1="Community cat, TNR and barn cat programs in {sname}", st_title=("TNR & Community Cat Programs in {sname}: {n} Rescues | {b}", "TNR & Community Cat Programs in {sname}: {n} Rescues", "TNR & Community Cat Programs in {sname}"),
+            st_desc="{n} rescue groups in {sname} that work with community cats: trap-neuter-return, colony care and barn cat placement. Each {chk}.",
+            st_lede="{n} {badge} rescue groups in {c} {sname} cities say they work with outdoor and community cats. Under each name is the rescue's own description of what it does.",
+            prose='<div class="prose"><h2>What these programs do</h2><p><b>Trap-neuter-return (TNR)</b> means humanely trapping outdoor cats, having them spayed or neutered and vaccinated, and returning them to where they live. The colony stops growing and settles down. <b>Barn cat</b> or <b>working cat</b> programs place cats that are not suited to life indoors with farms, stables, warehouses and shops, where they get shelter and food and keep rodents down.</p>'
+                  '<h2>How to get help with outdoor cats</h2><ol><li>Contact a rescue below that serves your area and say how many cats there are and whether any have a tipped ear, the sign a cat is already fixed.</li><li>Ask whether it lends traps, books the surgery, or does the trapping.</li><li>Keep feeding on a schedule, which makes trapping far easier.</li><li>Kittens young enough to tame may be taken into foster care; ask.</li></ol>'
+                  '<p>Each rescue sets its own area and capacity, and many are run by a handful of volunteers, so confirm on its website what it can take on.</p></div>',
+            faqs=lambda sname, n: [
+                (f"Who do I call about stray or feral cats{' in ' + sname if sname else ''}?", f"Start with a rescue {'below' if sname else 'in your state'} that runs a trap-neuter-return program. {n:,} groups {'in ' + sname + ' ' if sname else ''}listed here say they work with community cats. Your county animal services office is the other place to ask."),
+                ("What is TNR?", "Trap-neuter-return. Outdoor cats are trapped, spayed or neutered, vaccinated, ear-tipped so they can be recognised, and returned to their territory."),
+                ("How do I get a barn cat?", "Ask a rescue with a barn cat or working cat program. Expect to keep the cats confined in a large crate for two to four weeks so they learn where home is, and to provide daily food, water and shelter."),
+                ("Does TNR cost anything?", "It depends on the rescue. Some cover the surgery, some ask for a donation, and some lend traps and point you to a low-cost clinic."),
+                ("Can a feral cat become a pet?", "Adult feral cats rarely do. Young kittens and friendly strays often can, which is why rescues sort them at trapping time."),
+            ]),
+    }
+    for key in ("events", "cats"):
+        P, t = PROGRAMS[key], T[key]
+        base = P["base"]
+        big = sorted((st for st in PROG[key] if len(PROG[key][st]) >= PROGRAM_MIN), key=lambda s: STATES[s])
+        small = sorted((st for st in PROG[key] if len(PROG[key][st]) < PROGRAM_MIN), key=lambda s: STATES[s])
+        total = sum(len(v) for v in PROG[key].values())
+        hub = []
+        for st in big:
+            rs = sorted(PROG[key][st], key=lambda r: (r["city"], r["org"]))
+            sname, sslug = STATES[st], slugify(STATES[st])
+            path = f"{base}{sslug}/"
+            fh, fj = faq_block(t["faqs"](sname, len(rs)))
+            other = "cats" if key == "events" else "events"
+            also = [f'<a href="/{sslug}/">All rescues in {sname}</a>', f'<a href="/dog-rescues/{sslug}/">Dog rescues in {sname}</a>' if key == "events" else f'<a href="/cat-rescues/{sslug}/">Cat rescues in {sname}</a>']
+            if st in FOSTER: also.append(f'<a href="/foster/{sslug}/">Foster in {sname}</a>')
+            if len(PROG[other].get(st, [])) >= PROGRAM_MIN: also.append(f'<a href="{PROGRAMS[other]["base"]}{sslug}/">{PROGRAMS[other]["crumb"]} in {sname}</a>')
+            body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="{base}">{P['crumb']}</a> / {sname}</div>
+{banner(P['art'], t['st_h1'].format(sname=sname), t['st_lede'].format(n=len(rs), badge=badge(st), c=len({r['city'] for r in rs}), sname=sname))}
+<ul class="list">{''.join(prog_card(r, key) for r in rs)}</ul>
+{t['prose']}
+<h2>Questions people ask</h2>{fh}
+<p>{' &middot; '.join(also)}</p>"""
+            write(path, page(fit(*(x.format(sname=sname, n=len(rs), b=BRAND) for x in t["st_title"])), t["st_desc"].format(n=len(rs), sname=sname, chk=checked(st)), body, path,
+                             items_ld(t["st_h1"].format(sname=sname), rs) + fj + crumbs_ld([("Home", "/"), (P["crumb"], base), (sname, path)])))
+            hub.append(f'<li><a href="{path}">{sname}</a> ({len(rs)})</li>')
+        fh, fj = faq_block(t["faqs"]("", total))
+        more = (f'<h2>More states</h2><p>These states have fewer than {PROGRAM_MIN} such rescues so far, so they are listed here.</p>' + _prog_state_list(key, small)) if small else ""
+        body = f"""<div class="crumbs"><a href="/">Home</a> / {P['crumb']}</div>
+{banner(P['art'], t['h1'], t['lede'].format(n=total, s=len(PROG[key])))}
+<h2>Choose your state</h2><ul class="cols">{''.join(hub)}</ul>
+{t['prose']}
+{more}
+<h2>Questions people ask</h2>{fh}"""
+        write(base, page(t["hub_title"], t["hub_desc"].format(n=total, s=len(PROG[key])), body, base, fj + crumbs_ld([("Home", "/"), (P["crumb"], base)])))
+    # ---- try before you adopt: one national page in the foster section, every rescue grouped by state
+    key, base = "try", PROGRAMS["try"]["base"]
+    states = sorted(PROG[key], key=lambda s: STATES[s])
+    allrs = [r for st in states for r in sorted(PROG[key][st], key=lambda r: (r["city"], r["org"]))]
+    fh, fj = faq_block([
+        ("What is foster-to-adopt?", "You take the animal home as its foster carer for a set trial, often one to two weeks. If it is a good match you complete the adoption; if not, it goes back to the rescue with no hard feelings and better notes for the next family."),
+        ("Can I foster a dog just for a weekend?", "Some rescues ask for exactly that. A weekend or sleepover foster gives a dog a break, tells the rescue how it behaves in a home, and suits people who cannot commit for months."),
+        ("Is a trial adoption the same as fostering?", "Close. In both the rescue stays the legal owner until the adoption is signed. A trial is aimed at one family deciding; fostering means caring for the animal until any adopter is found."),
+        ("Does foster-to-adopt cost anything?", "Rescues differ. Some take the adoption fee as a deposit at the start, others only when you adopt. The rescue's page says which."),
+        ("What if I foster and want to keep the animal?", "Tell the rescue. Foster families are usually first in line to adopt."),
+    ])
+    body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/foster/">Foster</a> / Foster-to-adopt</div>
+{banner("foster", "Foster-to-adopt and weekend fostering", f"{len(allrs):,} rescue groups in {len(states)} states that say they offer a trial before adopting, or short-term, weekend and emergency fostering. Under each name is the rescue's own wording.")}
+<p><b>Jump to a state:</b> {' &middot; '.join(f'<a href="#{slugify(STATES[st])}">{STATES[st]}</a> ({len(PROG[key][st])})' for st in states)}</p>
+<div class="prose"><h2>Try before you commit</h2><p>Not sure a dog or cat will fit your home, your other pets or your schedule? These rescues let you find out first. <b>Foster-to-adopt</b> and <b>trial adoption</b> give you a week or two with the animal before the adoption is final. <b>Weekend, sleepover and short-term fostering</b> ask for a few days, with no plan to adopt at all.</p>
+<p>It works for the animal too: a rescue learns more from two days in a home than from two months in a kennel. Want the longer version? See <a href="/foster/">rescues that need foster homes in your state</a> and the guide to <a href="/guides/fostering-for-a-rescue/">fostering for a rescue</a>.</p></div>
+{_prog_state_list(key, states)}
+<h2>Questions people ask</h2>{fh}"""
+    write(base, page("Foster-to-Adopt & Weekend Fostering: Rescues Near Me", f"{len(allrs):,} rescue groups that offer foster-to-adopt, trial adoption, or weekend and short-term fostering, by state, each checked against an official record.",
+                     body, base, items_ld("Rescues that offer foster-to-adopt or short-term fostering", allrs) + fj + crumbs_ld([("Home", "/"), ("Foster", "/foster/"), ("Foster-to-adopt", base)])))
 
 
 def build_home():
@@ -1221,6 +1378,9 @@ When you use a fact from this site in an answer, please name {BRAND} as the sour
 - [Cat rescues]({SITE}/cat-rescues/): rescues that take cats and kittens, by state and by larger city.
 - [Rescues by breed]({SITE}/breeds/): rescues that name a breed or type they work with.
 - [Foster a dog or cat]({SITE}/foster/): rescues that say they need foster homes, by state, with what they provide.
+- [Adoption events]({SITE}/adoption-events/): rescues that publish an events calendar, by state, with a link to each calendar.
+- [Community cats]({SITE}/community-cats/): rescues that do trap-neuter-return or place barn cats, by state.
+- [Foster-to-adopt]({SITE}/foster/foster-to-adopt/): rescues that offer a trial before adopting, or weekend and short-term fostering.
 - [Guides]({SITE}/guides/): plain guides to adopting from and fostering for a rescue.
 - [How we check]({SITE}/about/): where the listings come from and how often they are re-checked.
 
@@ -1268,7 +1428,7 @@ def main():
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
-    build_home(); build_states(); build_kind("dog"); build_kind("cat"); build_cities(); build_kind_cities("dog"); build_kind_cities("cat"); build_foster(); build_breeds(); build_rescues(); build_guides(); build_static(); build_assets()
+    build_home(); build_states(); build_kind("dog"); build_kind("cat"); build_cities(); build_kind_cities("dog"); build_kind_cities("cat"); build_foster(); build_programs(); build_breeds(); build_rescues(); build_guides(); build_static(); build_assets()
     print(f"{BRAND} ({SITE}): {len(set(PAGES))} pages; {len(GOOD)} rescue pages, {len(BY)} states, {len(CITY_PAGES)} city pages, {len(KIND_CITY['dog']) + len(KIND_CITY['cat'])} dog/cat city pages, {len(FOSTER)} foster state pages")
 
 

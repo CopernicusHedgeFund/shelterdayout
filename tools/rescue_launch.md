@@ -27,3 +27,9 @@ Add a weekly rebuild workflow so waiting rescues are let in without anyone runni
   through it and confirm it reaches the inbox queue and a reply goes out signed PetRescueNearMe.
 - Give the shelter inbox task the rules in `tools/rescue_inbox.md` (Ward asked for the same monitoring and replies as the
   shelter sites). A record with `"removed"` is left off the site entirely (`rescue_site.py` skips it).
+
+## Program spotlight pages (added Dec 8 2026, Ward: "yes")
+Three page types built before the freeze: `/adoption-events/` (hub plus a page per state with 5 or more rescues that publish
+an events page), `/community-cats/` (trap-neuter-return and barn cat programs, same rule) and `/foster/foster-to-adopt/` (one
+national page). A rescue is listed only on its own events page or its own sentence in the record; denials are skipped. Event
+dates are never copied, only linked. These count as part of the frozen structure.
