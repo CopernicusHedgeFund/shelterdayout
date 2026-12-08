@@ -456,5 +456,19 @@
   "todo_left": 0,
   "searches": 0,
   "note": "Lane 22 done: no groups left. MO and AR have 0 todo rows; 12 guessed parts already judged not_rescue/gone; 0 second reads pending."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "MO, AR",
+  "step": "backlog",
+  "groups_checked": 15,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 15,
+  "todo_left": 0,
+  "searches": 0,
+  "note": "backlog clear: 15 guessed sites read from parts and rejected (9 MO, 6 AR): sanctuary, police K9, friends-of-shelter, spay/neuter, foster-only, farm, pet-assistance, equine, TNR, therapy, out-of-state, closed, transport-only, rescue fair. guess_rejected set on each row; no todo rows left."
  }
 ]
