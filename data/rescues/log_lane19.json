@@ -224,5 +224,19 @@
   "skipped": 0,
   "todo_left": "VA 0, MT 34, NH 57, AK 40",
   "note": "All 26 VA todo finished. Page reader dispatch worked (1 batch, 4 urls, 3 failed to load, agsr.net returned only a title). Stopped to protect run context; MT, NH, AK left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "MT",
+  "step": "3b search method (lane 19)",
+  "groups_checked": 26,
+  "searches_run": 97,
+  "records_saved": 26,
+  "with_page": "1 full record (Mission Valley Animal Shelter), not counted for IRS states",
+  "name_only": 25,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": "MT 8, NH 57, AK 40",
+  "note": "Each MT group got 2-3 WebSearches (q recorded on every row). Only Humane Society Lake County Area (Mission Valley Animal Shelter) had its own site, read via page reader in 2 batches. Others showed only directories. Stopped when search result volume made further work unsafe for context; remaining groups left todo."
  }
 ]
