@@ -337,7 +337,9 @@
   "name": "SAVE THE KITTIES - TRAP NEUTER RETURN INC",
   "city": "Dakota City",
   "ein": "333100966",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "trap-neuter-return only (name)"
  },
  {
   "name": "GUIDED BY GRACE RESCUE INC",
@@ -350,7 +352,13 @@
   "name": "SAFE HAVEN ANIMAL RESCUE EFFORT",
   "city": "Pawnee City",
   "ein": "352552486",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "gudsy.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "HUSKER WEIM RESCUE INC",
@@ -375,31 +383,58 @@
   "name": "HUMANE SOCIETY OF RICHARDSON COUNTY INC",
   "city": "Falls City",
   "ein": "391903138",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "EVERKIND ANIMAL SANCTUARY",
   "city": "Lincoln",
   "ein": "393220358",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "everkindanimalsanctuary.netlify.app (own site, read)",
+   "chewy.com"
+  ],
+  "note": "own site read: early-stage volunteer sanctuary caring for community cats; no adoption process stated"
  },
  {
   "name": "A SAFE HAVEN FOR PAWS INC",
   "city": "Richland",
   "ein": "393538303",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com"
+  ]
  },
  {
   "name": "RIVERVIEW RESCUE & SANCTUARY",
   "city": "Hastings",
   "ein": "393925319",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "gofundme.com"
+  ],
+  "note": "only a GoFundMe about a cow sanctuary seen; no own site"
  },
  {
   "name": "SAFE PASTURES",
   "city": "Lincoln",
   "ein": "393952095",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "CATS OF WAYNE COUNTY",
@@ -417,7 +452,12 @@
   "name": "THE ELIZABETH PROJECT",
   "city": "Mccook",
   "ein": "412775504",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "HOOVES OF HOPE ANIMAL RESCUE AND REHABILIATION",
@@ -454,7 +494,12 @@
   "name": "CATR INC",
   "city": "Cozad",
   "ein": "422388427",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "THE GRUMPY PUPPY RESCUE INC",
@@ -520,7 +565,13 @@
   "name": "REACHING OUT TO FUREVER FRIENDS RESCUE INC",
   "city": "Adams",
   "ein": "455066528",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "URBAN ACRES HORSE RESCUE INC",
@@ -532,37 +583,68 @@
   "name": "HOLLYJEANS HOPE CAT SPAYING",
   "city": "Ravenna",
   "ein": "460650324",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "cat spaying only (name)"
  },
  {
   "name": "HASTINGS ANIMAL SHELTER ASSOCIATION INC",
   "city": "Hastings",
   "ein": "460846489",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "charitynavigator.org",
+   "501c3lookup.org"
+  ]
  },
  {
   "name": "FUR THE LOVE OF PAWS",
   "city": "North Platte",
   "ein": "460846889",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "JOINING FORCES SAVING LIVES",
   "city": "Lincoln",
   "ein": "460855719",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ngobase.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ADOG",
   "city": "Alliance",
   "ein": "463590037",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "PERKINS COUNTY ANIMAL SHELTER",
   "city": "Grant",
   "ein": "464798354",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "granttribune.com"
+  ]
  },
  {
   "name": "HOMELESS NO MORE CAT RESCUE INC",
@@ -574,19 +656,36 @@
   "name": "DAISYS DARLINGS ANIMAL RESCUE",
   "city": "Clay Center",
   "ein": "465159440",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ROSCOS RESCUE RANCH",
   "city": "Blair",
   "ein": "465431977",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "benevity.org",
+   "blairradio.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "FURBABY RESCUE MIDWEST INC",
   "city": "Norfolk",
   "ein": "465729321",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "CAPITAL HUMANE SOCIETY",
@@ -619,7 +718,13 @@
   "name": "TOWN AND COUNTRY HUMANE SOCIETY",
   "city": "Papillion",
   "ein": "470655586",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "DODGE COUNTY HUMANE SOCIETY",
@@ -943,7 +1048,9 @@
   "name": "NEBRASKA CITY CATS TRAP NEUTER RETURN",
   "city": "Nebraska City",
   "ein": "844174797",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "trap-neuter-return only (name)"
  },
  {
   "name": "SHEPHERDS REST GOAT AND SHEEP RESCUE",
