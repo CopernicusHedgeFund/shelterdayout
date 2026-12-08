@@ -8242,8 +8242,60 @@
   "city": "Palatine",
   "ein": "461938437",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.barbsrescue.org/",
+  "volunteer_url": "https://www.barbsrescue.org/volunteer",
+  "events_url": "https://www.barbsrescue.org/events",
+  "animals": "Cats",
+  "foster_based": false,
+  "nonprofit": "501(c)(3)",
+  "founded": 2014,
+  "zip": "60067",
+  "address": "313 N Quentin Road, Palatine, IL 60067",
+  "hours": "Sundays 10:30am-12:30pm; Wednesdays 6pm-8pm",
+  "fees": "Cats and kittens 8 and younger $200; cats 9 and older $150; $50 off each additional cat adopted together; $50 discount for BPR volunteers and past adopters",
+  "fee_table": [
+   {
+    "who": "Cats and kittens 8 years and younger",
+    "fee": "$200"
+   },
+   {
+    "who": "Adult cats 9 years and older",
+    "fee": "$150"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "initial immunizations"
+  ],
+  "meet": "Visit the Palatine adoption center during public hours to meet the cats and kittens.",
+  "events": [
+   {
+    "date": "2026-12-06",
+    "title": "Whiskers and Wishes pet photos with Santa",
+    "place": "Barb's Precious Rescue",
+    "url": "https://www.barbsrescue.org/events"
+   },
+   {
+    "date": "2027-02-20",
+    "title": "BPR Gala",
+    "place": "Chandler's Chophouse Grille & Banquets, Schaumburg",
+    "url": "https://www.barbsrescue.org/events"
+   }
+  ],
+  "volunteer_roles": [
+   "litter and room cleaning",
+   "cat socialization",
+   "3-hour shifts"
+  ],
+  "about": "Barb's Precious Rescue and Adoption Center is a volunteer-run, no-kill cat rescue in Palatine, Illinois, open since 2014. It takes in cats and kittens that were abused, abandoned or neglected and keeps them in a cage-free, home-style setting, with sick or injured cats housed separately until they recover. The public can meet adoptable cats at the Palatine center on Wednesday evenings and Sunday mornings, and the group is raising funds for a new adoption center.",
+  "process": [
+   "Look at the available cats and kittens online",
+   "Visit the Palatine adoption center during public hours",
+   "Staff introduce you to cats and explain any special-needs details",
+   "Pay the adoption fee, which covers spay/neuter and first shots"
+  ]
  },
  {
   "org": "Forever Fortunate Felines",
@@ -8482,11 +8534,29 @@
  {
   "org": "4 Paw Sake Rescue",
   "state": "IL",
-  "city": "Orland Park",
+  "city": "Lynwood",
   "ein": "474235546",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://4pawsake.com",
+  "adopt_url": "https://4pawsake.com/adopt-a-dog/",
+  "apply_url": "https://4pawsake.com/adoption-application/",
+  "volunteer_url": "https://4pawsake.com/volunteer/",
+  "donate_url": "https://4pawsake.com/donation/",
+  "animals": "Dogs",
+  "foster_based": false,
+  "zip": "60411",
+  "address": "2739 Glenwood Dyer Road, Lynwood, IL 60411",
+  "phone": "708-758-3647",
+  "surrender": "Runs an owner surrender program",
+  "about": "4 Paw Sake Rescue is a non-profit, no-kill dog rescue in Lynwood, Illinois. It grew out of the Paw Palace boarding, daycare and grooming business after staff found a home for a stray dog named Cisco, and it now cares for dogs of every breed and size at its facility until they are adopted. The site lists current adoptable dogs, takes adoption applications and volunteer sign-ups online, and runs an owner surrender program.",
+  "process": [
+   "Browse the dogs for adoption on the website",
+   "Contact the rescue about the dog you like",
+   "Fill out the online adoption application",
+   "Meet the dog and complete the adoption"
+  ]
  },
  {
   "org": "Cache Creek",

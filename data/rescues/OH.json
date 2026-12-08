@@ -3879,15 +3879,6 @@
  },
  {
   "state": "OH",
-  "org": "Harrison County Dog Pound Volunteers Inc",
-  "city": "St Clairsvle",
-  "ein": "813012656",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "OH",
   "org": "Camden-Rockport Animal Rescue Trust",
   "city": "Brooklyn",
   "ein": "016084540",
@@ -5222,8 +5213,34 @@
   "city": "Hillsboro",
   "ein": "824845788",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://muttliecrew.com",
+  "adopt_url": "https://muttliecrew.com/availabledogs.htm",
+  "apply_url": "https://muttliecrew.com/adopt_application.htm",
+  "donate_url": "https://muttliecrew.com/donate.htm",
+  "contact_url": "https://muttliecrew.com/contact.htm",
+  "foster_based": true,
+  "animals": "Dogs",
+  "focus": "Senior, middle-aged and special-needs dogs",
+  "zip": "45133",
+  "fees": "Adoption fees range from $0 to $300; one listed dog is $275",
+  "included": [
+   "spay/neuter",
+   "DHLPP vaccine",
+   "rabies",
+   "heartworm test and prevention",
+   "flea prevention",
+   "microchip"
+  ],
+  "about": "Muttlie Crew Pet Rescue and Sanctuary is a dog rescue in Hillsboro, Ohio that focuses on finding homes for senior, middle-aged and special-needs dogs. Its dogs live in foster care, and each is brought up to date on medical care, spayed or neutered and microchipped before adoption, with the chip transferred into the adopter's name. The site lists the adoptable dogs with short personality notes, and a separate page covers its sanctuary for dogs that stay long term.",
+  "process": [
+   "Browse the available dogs page",
+   "Fill out the printable adoption application and mail it in or scan and email it",
+   "Application is reviewed before an adoption is arranged",
+   "Microchip is transferred into your name at adoption"
+  ],
+  "meet": "All dogs are in Hillsboro, Ohio at this time."
  },
  {
   "state": "OH",
@@ -8176,8 +8193,43 @@
   "city": "Columbus",
   "ein": "311690791",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.petpromise.org/",
+  "adopt_url": "https://www.petpromise.org/adopt",
+  "foster_url": "https://www.petpromise.org/foster",
+  "volunteer_url": "https://www.petpromise.org/volunteer",
+  "donate_url": "https://www.zeffy.com/en-US/donation-form/1c750f10-c07d-4232-81a2-32346046a9d2",
+  "events_url": "https://www.petpromise.org/our-events",
+  "foster_based": true,
+  "animals": "Dogs, Cats",
+  "founded": 2000,
+  "serves": "Columbus, Ohio area",
+  "about": "PetPromise is a foster-based dog and cat rescue in Columbus, Ohio, founded in 2000. Every animal lives in a volunteer foster home while a coordinator looks for an adopter, and the group takes in pets from abuse, neglect and medical situations. Besides adoptions it runs a trap-neuter-return program for community cats, a pet food pantry and a low-cost vet resource list, and it is raising money for a physical Pet Connection building.",
+  "process": [
+   "Complete and submit the online adoption application",
+   "A volunteer adoption coordinator reviews it and contacts your references",
+   "Schedule a home visit with an adoption counselor",
+   "The adoption committee approves, and the adoption is completed at your home with the contract, medical records and microchip details",
+   "You receive electronic copies of the records and microchip registration"
+  ],
+  "home_visit": true,
+  "foster_terms": "Fosters provide a home, food and care; PetPromise covers and coordinates vet care.",
+  "volunteer_roles": [
+   "foster",
+   "adoption counselor",
+   "foster coordinator",
+   "TNR colony caretaker",
+   "event planning",
+   "fundraising",
+   "pet food pantry"
+  ],
+  "services": [
+   "TNR for community cats",
+   "pet food pantry",
+   "low-cost vet service list"
+  ],
+  "email_main": "pets@petpromise.org"
  },
  {
   "state": "OH",
@@ -8196,9 +8248,52 @@
   "source": "irs",
   "url": "https://catwelfareassociation.squarespace.com/",
   "animals": "Cats",
-  "reread": true,
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://catwelfareassociation.squarespace.com/adoption-info",
+  "apply_url": "https://catwelfareassociation.squarespace.com/adoption-form",
+  "volunteer_url": "https://catwelfareassociation.squarespace.com/volunteer",
+  "events_url": "https://catwelfareassociation.squarespace.com/events",
+  "foster_based": false,
+  "phone": "(614) 268-6096",
+  "fees": "$50 for cats and kittens; $35 for seniors (11 and older) and cats with special needs",
+  "included": [
+   "vaccinations",
+   "de-worming",
+   "feline leukemia test",
+   "FIV test",
+   "spay/neuter",
+   "microchip"
+  ],
+  "fee_table": [
+   {
+    "who": "Cats and kittens",
+    "fee": "$50"
+   },
+   {
+    "who": "Seniors 11+ and special-needs cats",
+    "fee": "$35"
+   }
+  ],
+  "return_policy": "30-day health guarantee and return policy",
+  "requirements": [
+   "renters bring a copy of the lease or landlord contact",
+   "proof of pet deposit paid if one is required",
+   "an emotional support animal letter does not guarantee approval"
+  ],
+  "surrender": "Always accepts cats adopted from the group; other cats depend on space",
+  "services": [
+   "spay and neuter programs",
+   "stray cat intake by phone"
+  ],
+  "about": "Cat Welfare Association is a cat shelter and adoption center in Columbus, Ohio that cares for homeless, abused, injured and abandoned cats and kittens. It reports more than 250 cats waiting for homes, and cats that are not placed live out their lives in its care. Adoption fees cover vaccines, testing, spay or neuter and a microchip, and the group also runs spay and neuter programs, a volunteer program and community events.",
+  "process": [
+   "Browse the adoptable cat listings",
+   "Complete the adoption application before visiting to speed things up",
+   "Bring lease or landlord details if you rent",
+   "Visit the shelter to meet the cat and finish the adoption",
+   "Adopted cats come with a 30-day health guarantee"
+  ]
  },
  {
   "state": "OH",
@@ -9525,14 +9620,62 @@
   "adopt_url": "https://www.oesr.org/adopt",
   "foster_url": "https://www.oesr.org/foster",
   "animals": "Dogs",
-  "focus": "English setters",
+  "focus": "English Setters",
   "email_main": "info@oesr.org",
-  "reread": true,
   "q": 1,
   "state": "OH",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "about_url": "https://www.oesr.org/about",
+  "contact_url": "https://www.oesr.org/contact",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2009,
+  "mailing": "6545 Market Ave N, Suite 100, Canton, OH 44721",
+  "zip": "44721",
+  "fees": "Puppy under 1 year $600; ages 1-3 $500; ages 4-6 $450; ages 7-9 $400; seniors 10+ $300; plus $75 health certificate per dog for transport",
+  "fee_table": [
+   {
+    "who": "Puppy under 1 year",
+    "fee": "$600"
+   },
+   {
+    "who": "Dogs 1-3 years",
+    "fee": "$500"
+   },
+   {
+    "who": "Dogs 4-6 years",
+    "fee": "$450"
+   },
+   {
+    "who": "Dogs 7-9 years",
+    "fee": "$400"
+   },
+   {
+    "who": "Seniors 10+",
+    "fee": "$300"
+   },
+   {
+    "who": "Health certificate (required for transport)",
+    "fee": "$75"
+   }
+  ],
+  "requirements": [
+   "a safe containment system such as a physical or invisible fence, or an adequate exercise plan",
+   "dogs already in the home need a heartworm test within 12 months and proof of heartworm preventative"
+  ],
+  "serves": "Adopters, fosters and transporters throughout the continental United States",
+  "transport": "Dogs can be transported to adopters; a health certificate is required",
+  "surrender": "Takes owner surrenders through its owner surrender page",
+  "about": "Our English Setter Rescue is a volunteer-run, breed-specific rescue for English Setters, founded in Ohio in 2009 as Ohio English Setter Rescue. Its dogs live in approved foster homes while they are evaluated and vetted, and the group takes dogs from shelters, owners and breeders. Fosters, adopters and transporters now work across the continental United States, so an English Setter rescue like this can place dogs well beyond Ohio.",
+  "process": [
+   "Read the adoption requirements and fees",
+   "Submit an adoption application",
+   "Applicants are screened and matched to a dog's needs",
+   "Arrange transport and a health certificate if the dog travels",
+   "Finish the adoption"
+  ]
  },
  {
   "ein": "310793084",
@@ -9546,21 +9689,48 @@
   "founded": 1969,
   "mailing": "PO Box 471, Hillsboro, OH 45133",
   "zip": "45133",
-  "phone": "937-393-2110",
+  "phone": "(937) 393-2110",
   "email_main": "information@highlandhumanesociety.org",
   "services": [
    "low-cost spay/neuter",
-   "vaccination and microchip clinics",
+   "vaccine and microchip clinics",
+   "affordable dog training",
    "pet food pantry",
-   "managed intake"
+   "managed intake of owner surrenders"
   ],
-  "about": "Highland County Humane Society is a 501(c)(3) animal shelter in Hillsboro, Ohio, open since 1969, that gives adoptable dogs and cats a temporary home and medical care before placing them in suitable homes. It does not pick up strays. A full-time staff and board run the shelter, which also offers low-cost spay and neuter, vaccination and microchip clinics, a pet food pantry and managed intake of pets in need across Highland County.",
-  "reread": true,
+  "about": "Highland County Humane Society is a 501(c)(3) animal shelter in Hillsboro, Ohio, open since 1969, taking in dogs and cats from Highland County and nearby areas through managed intake. It says it rescued 311 dogs and 334 cats in 2024. Adoptions are handled one animal at a time rather than by rigid rules, and the shelter also runs vaccine and microchip clinics, low-cost spay and neuter, dog training and a pet food pantry for local families.",
   "q": 1,
   "state": "OH",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.highlandhumanesociety.org/dogs/",
+  "events_url": "https://www.highlandhumanesociety.org/Upcoming-Events/",
+  "contact_url": "https://www.highlandhumanesociety.org/contact-us/",
+  "foster_based": false,
+  "serves": "Highland County, Ohio and surrounding areas",
+  "address": "9331 State Route 124, Hillsboro, OH 45133",
+  "hours": "Monday-Friday 12pm-5pm; Saturday 11am-3pm; closed Sunday and holidays. Walk-ins welcome",
+  "fees": "Dog fees vary; cats age 1 and older are $30 for adopters 65 and over (Purrfect Company program)",
+  "included": [
+   "spay/neuter",
+   "microchip with lifetime membership",
+   "age-appropriate vaccinations",
+   "flea and tick preventative",
+   "dewormer",
+   "Lyme and heartworm testing for dogs",
+   "FIV/FeLV testing for cats"
+  ],
+  "trial_adoption": "Foster-to-adopt: take any dog 4 months or older home for a week; $100 deposit credited to the adoption fee or refunded if it is not a fit",
+  "hold_deposit": "$100 refundable deposit for foster-to-adopt",
+  "placed": "311 dogs and 334 cats rescued in 2024",
+  "process": [
+   "Browse the adoptable dogs and cats online or in the shelter's photo albums",
+   "Visit during shelter hours; walk-ins are welcome",
+   "Meet the animal and talk through the match with staff",
+   "Optionally try a dog at home first through foster-to-adopt with a refundable $100 deposit",
+   "Complete the adoption"
+  ]
  },
  {
   "ein": "422891393",
@@ -9568,7 +9738,7 @@
   "city": "Huber Heights",
   "foster_based": true,
   "url": "https://www.hamandbeanscaninerescue.org/",
-  "adopt_url": "https://new.shelterluv.com/matchme/adopt/HBCR/Dog",
+  "adopt_url": "https://www.hamandbeanscaninerescue.org/adopt",
   "foster_url": "https://new.shelterluv.com/matchme/foster/HBCR/Dog",
   "volunteer_url": "https://new.shelterluv.com/form/volunteer/HBCR/171293-volunteer",
   "donate_url": "https://checkout.shelterluv.com/donate/hbcr",
@@ -9576,14 +9746,51 @@
   "animals": "Dogs",
   "email_main": "admin@hamandbeanscaninerescue.org",
   "phone": "(937) 204-3411 (text only)",
-  "placed": "62 dogs rescued and 46 adopted as of 2026-12-03",
-  "about": "Ham and Beans Canine Rescue is a 100% volunteer-run dog rescue in Huber Heights, Ohio that relies on foster homes, volunteers, donors and adopters. As of early December 2026 it reports 62 dogs rescued and 46 adopted. Fosters apply online and the rescue says it supports them throughout. Anyone looking to adopt a rescue dog near Huber Heights can browse the available dogs and apply through the rescue's online adoption system.",
-  "reread": true,
+  "placed": "62 dogs rescued and 46 adopted as of 12/3/2026",
+  "about": "Ham and Beans Canine Rescue is a 100 percent volunteer-run dog rescue based in Huber Heights, Ohio. Dogs stay with foster volunteers until they are adopted, and the group posts its adoptable dogs through Shelterluv. As of early December 2026 it reports 62 dogs rescued and 46 adopted. It holds adoption events at pet stores in the Dayton area and asks for fosters, transporters and event helpers.",
   "q": 1,
   "state": "OH",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "partner_locations": [
+   {
+    "name": "Hollywood Feed Far Hills Avenue",
+    "when": "Saturday, December 19, 11am-2pm"
+   },
+   {
+    "name": "Hollywood Feed Springboro",
+    "when": "Saturday, January 23, 2027, 11am-2pm"
+   }
+  ],
+  "events": [
+   {
+    "date": "2026-12-19",
+    "title": "Adoption event",
+    "place": "Hollywood Feed, Far Hills Avenue",
+    "url": "https://www.hamandbeanscaninerescue.org/events"
+   },
+   {
+    "date": "2027-01-23",
+    "title": "Adoption event",
+    "place": "Hollywood Feed, Springboro",
+    "url": "https://www.hamandbeanscaninerescue.org/events"
+   }
+  ],
+  "volunteer_roles": [
+   "transportation",
+   "events",
+   "fundraising",
+   "social media",
+   "administrative tasks"
+  ],
+  "surrender": "Has a surrender page on its adoption site",
+  "process": [
+   "Look through the dogs on the Meet Our Dogs page",
+   "Submit an adoption application",
+   "Meet the dog at an adoption event or through its foster",
+   "Complete the adoption"
+  ]
  },
  {
   "ein": "421836189",
