@@ -1042,5 +1042,19 @@
   "skipped": 0,
   "todo_left": 188,
   "note": "AZ and WV pre-read parts all finished already; 2 guessed sites checked and rejected (AZ Arizona Rescue, WV Huntington Humane Society); search tool rate limited (HTTP 429) for the whole run, no group marked without searching"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "AZ",
+  "step": "3a-0/3b",
+  "parts_done": [],
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 188,
+  "note": "AZ and WV pre-read parts and address pass already finished (no todo in any part, no unused guessed parts); WebSearch returned HTTP 429 on every call incl. after 65s wait; no group marked without searching"
  }
 ]
