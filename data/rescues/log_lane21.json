@@ -491,5 +491,21 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "lane 21 done: no groups left. No todo rows in NV, KS, ID, SD; all guessed groups with records already have a url; no reread pending."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 21,
+  "states": [
+   "NV",
+   "KS",
+   "ID",
+   "SD"
+  ],
+  "step": "3a-0/3b",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 21 done: no groups left. No todo rows in NV, KS, ID, SD; all reread entries already marked reread_done."
  }
 ]
