@@ -6276,7 +6276,6 @@
   "city": "Lucama",
   "ein": "921705864",
   "status": "not_rescue",
-  "q": 0,
   "note": "name shows horse (Twisted Mane) / ferret (Pit Stop Ferret Center) rescue, not dog or cat"
  },
  {
@@ -6372,7 +6371,6 @@
   "city": "Mint Hill",
   "ein": "881890535",
   "status": "not_rescue",
-  "q": 0,
   "note": "name shows horse (Twisted Mane) / ferret (Pit Stop Ferret Center) rescue, not dog or cat"
  },
  {
@@ -6696,7 +6694,6 @@
   "city": "Vass",
   "ein": "475590249",
   "status": "not_rescue",
-  "q": 0,
   "note": "Canter horse racehorse rehoming; not dog or cat"
  },
  {
@@ -7177,13 +7174,25 @@
   "name": "GINSTONE RESCUE",
   "city": "Harmony",
   "ein": "990543827",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petcurious.com",
+   "gudsy.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "PAWS & CLAWS 4 LIFE CORP",
   "city": "Harrisburg",
   "ein": "934492099",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "SHELTER DOG HOME FOUNDATION LTD",
@@ -7201,7 +7210,12 @@
   "name": "BOYD FOUNDATION INC",
   "city": "Henderson",
   "ein": "450647780",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "propublica.org"
+  ]
  },
  {
   "name": "MAW & PAWS ARK INC",
@@ -7249,7 +7263,8 @@
   "name": "OUR WILD NEIGHBORS INC",
   "city": "Hillsborough",
   "ein": "454448403",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "wildlife (Our Wild Neighbors), from name"
  },
  {
   "name": "ANGELS NEEDED INC",
@@ -7310,7 +7325,12 @@
   "name": "TARHEEL OLD ENGLISH SHEEPDOG RESCUE INC",
   "city": "Lewisville",
   "ein": "510578999",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "welovedoodles.com"
+  ]
  },
  {
   "name": "HARNETT ANIMAL WELFARE COALITION",
@@ -7323,7 +7343,12 @@
   "name": "RISE AND SHINE PIT BULL RESCUE INC",
   "city": "Lillington",
   "ein": "834076372",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "jotform.com"
+  ]
  },
  {
   "name": "HOPE S ANIMAL KINGDOM DOG AND CAT RESCUE INC",
@@ -7335,7 +7360,13 @@
   "name": "TIBETAN SPANIEL CLUB RESCUE ANDHEALTH TRUST",
   "city": "Louisburg",
   "ein": "204129223",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "rescueme.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "DOGGY DAZE BOARDING & RESCUE INC",
@@ -7395,7 +7426,8 @@
   "name": "OUTER BANKS SPCA",
   "city": "Manteo",
   "ein": "561590963",
-  "status": "todo"
+  "status": "existing",
+  "note": "Dare County Animal Shelter (Outer Banks SPCA), Manteo - already in data/sweep/NC.json"
  },
  {
   "name": "BEYOND ANIMAL SHELTERING",
@@ -7421,7 +7453,11 @@
   "name": "K9S IN NEED OF SPECIAL SUPPORT",
   "city": "Morrisville",
   "ein": "262541813",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com"
+  ]
  },
  {
   "name": "CABARRUS & STANLY COUNTY ANIMAL RESCUE",
@@ -7962,7 +7998,6 @@
   "city": "Wendell",
   "ein": "415172351",
   "status": "not_rescue",
-  "q": 0,
   "note": "scales and reptile rescue; not dog or cat"
  },
  {
