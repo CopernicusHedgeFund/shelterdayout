@@ -40,7 +40,12 @@
   "name": "UTAH COLLIE RESCUE INC",
   "city": "Sandy",
   "ein": "208336857",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "collie.rescueme.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "BEST FRIENDS ANIMAL SOCIETY",
@@ -79,7 +84,13 @@
   "name": "SHETLAND SHEEPDOG RESCUE",
   "city": "Sandy",
   "ein": "263618552",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "halepetdoor.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "COLOR COUNTRY ANIMAL WELFARE",
@@ -377,8 +388,13 @@
   "name": "ANIMAL RESCUE CENTER OF UTAH INC",
   "city": "Bountiful",
   "ein": "452957007",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "gudsy.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "KIMMELA CENTER FOR ANIMAL ADVOCACY INC",
@@ -781,8 +797,14 @@
   "name": "WASATCH ANIMAL RESCUE INC",
   "city": "Sandy",
   "ein": "861071513",
-  "status": "todo",
-  "guess_rejected": true
+  "status": "done",
+  "guess_rejected": true,
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "halepetdoor.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "SUGAR FACE FOUNDATION",

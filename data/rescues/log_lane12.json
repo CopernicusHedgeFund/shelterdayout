@@ -304,5 +304,20 @@
   "todo_left": 32,
   "note": "lane 12: 16 full records written from guessed/pre-read parts (2nd Hand Ranch, Dachsies to Danes, Kava Kitty Lounge, Whimsical Whiskers, Chicago Cat Rescue, ALIVE, Trio, Find A Home, Boxer Rebound, Secondhand Shelties, Foster Pet Outreach, For Good, Woof, Whiskers & Hopes, Cozy Critter, Buddies and Pals); Haflinger Haven not_rescue (horses); Help Save Pets guess_rejected (lorem ipsum template); 7 groups searched q=3 each, all name-only. About 20 more IL guessed-site groups (parts 17-21 still name-only) not yet rewritten; UT and WY untouched; run stopped on context budget, search tool still answering.",
   "_run": "lane12-s19"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "IL, UT",
+  "step": "3b search method",
+  "groups_checked": 36,
+  "records_saved": 36,
+  "with_page": 0,
+  "name_only": 36,
+  "existing": 0,
+  "skipped": 0,
+  "searches": 108,
+  "todo_left": 105,
+  "note": "IL finished (all 32 todo rows searched q=3 each, none showed an own website, all name-only). UT: 4 groups (Utah Collie Rescue, Sheltie Rescue of Utah, Animal Rescue Center of Utah, Wasatch Animal Rescue) q=3 each, name-only. Pre-read parts and address pass skipped per task prompt. Stopped on context budget; search tool still answering.",
+  "_run": "lane12-s20"
  }
 ]
