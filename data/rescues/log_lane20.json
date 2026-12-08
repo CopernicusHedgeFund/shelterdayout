@@ -375,5 +375,18 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "Lane 20 done: no groups left. Re-read search_lanes (OK, MN, HI); all registry rows are done/not_rescue/existing/gone/out_of_state. Guessed-website check: every guessed group that was saved done already has its url record; the rest are not_rescue/gone."
+ },
+ {
+  "date": "2026-12-08",
+  "states": [
+   "OK",
+   "MN",
+   "HI"
+  ],
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "Lane 20 done: no groups left. OK, MN, HI have no todo rows (checked by EIN); all guessed-website groups already have url records."
  }
 ]
