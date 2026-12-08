@@ -312,3 +312,15 @@ For each group not yet in the result file:
 Do NOT edit the group's record or registry row; this is a measurement, and the result is reviewed before anything changes.
 The privacy rules above apply (no person's name, personal phone or home address). When all 100 are in the result file, add
 `"finished": true` to `audit_sample.json`, push, and go back to the normal lane work.
+
+
+## FINISH THE PRE-READ BACKLOG (added Dec 8 2026, 3pm; EVERY lane, FIRST thing every run)
+The searching is finished in every state, but about 500 websites found by the guess job and a few second reads still have no
+finished record. "No todo groups left" is NOT a reason to stop. At the start of every run, for each state marked with your lane
+number in `search_lanes` (and `also_lanes`), run `python3 tools/rescue_guess_left.py <ST> --list`. For every EIN it prints:
+- `guessed`: open the part file it names on the `rescue-pages` branch, decide whether the page really is this group (same name
+  AND its city or state), and either write the full record with `"from_guess": true`, or put `"guess_rejected": true` on the
+  registry row. One or the other, every time, so the count goes down.
+- `reread`: complete the record from its part and remove `"reread"` (see "Second reads" above).
+Work until the script prints 0 for all your states or the run's time is up; save and push after every 10. The 10-minute cap on
+California still applies. When all your states print 0, log "backlog clear" and stop.
