@@ -21323,7 +21323,8 @@
   "name": "THERAPEUTIC RIDING AND OFF-TRACK REHABILITATION",
   "city": "Woodland",
   "ein": "262024415",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horse therapeutic riding / off-track thoroughbred program"
  },
  {
   "name": "CAMP COOKIE",
@@ -21335,7 +21336,12 @@
   "name": "LORD LOVES A WORKING MAN",
   "city": "Yountville",
   "ein": "394940328",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bandcamp.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "WAGGIN TRAILS RESCUE FOUNDATION",
@@ -21351,19 +21357,36 @@
   "name": "SHOWCASE ANIMAL RESCUE FOUNDATION",
   "city": "Adelanto",
   "ein": "330934743",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bizprofile.net",
+   "adoptapet.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "TNT CROSSROADS",
   "city": "Adelanto",
   "ein": "414224302",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "sbcfire.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "EASTWOOD RANCH FOUNDATION",
   "city": "Agoura",
   "ein": "461014738",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "eastwoodranch.org",
+   "adoptapet.com"
+  ],
+  "reread": true
  },
  {
   "name": "MY SPECKLED CALF RESCUE",
@@ -21381,7 +21404,12 @@
   "name": "SWEET PEAS RESCUE RANCH",
   "city": "Aguanga",
   "ein": "922261788",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "GENEVIEVES GENTLE HEARTS RESCUE",
