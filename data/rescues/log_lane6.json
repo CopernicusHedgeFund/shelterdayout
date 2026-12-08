@@ -1150,5 +1150,20 @@
    "OH": 23
   },
   "note": "lane 6 owns only OH in search_lanes; no pre-read parts or address pass left. 80 WebSearch calls, 1 to 2 per group (3rd search not run, q on each row). No group had its own website; 1 existing (Rescue Village, already in sweep), 4 not_rescue by name. Rule 3-search minimum was not met for most rows."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "WI",
+  "step": "3a-0 (0 pre-read todo; 6 guessed parts re-checked, unchanged) then 3b search (also_lanes)",
+  "groups_checked": 25,
+  "records_saved": 25,
+  "with_page": 0,
+  "name_only": 25,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "WI": 76
+  },
+  "note": "lane 6 shares WI with lane 8. 3 WebSearch calls per group (q=3 on each row), directory results only, no own websites found. 75 searches. Stopped at 25 groups: shared-state cap."
  }
 ]
