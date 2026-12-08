@@ -444,8 +444,13 @@
   "name": "FETCH HAWAII",
   "city": "Kailua",
   "ein": "994414240",
-  "status": "todo",
-  "note": "q=2 so far, nothing found"
+  "status": "done",
+  "note": "q=2 so far, nothing found",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "HAWAII ANIMAL SANCTUARY",
@@ -482,14 +487,25 @@
   "name": "PETS ARE OHANA",
   "city": "Kailua",
   "ein": "474826547",
-  "status": "todo",
-  "note": "q=2 so far, nothing found"
+  "status": "done",
+  "note": "q=2 so far, nothing found",
+  "q": 3,
+  "saw": [
+   "hawaiianhumane.org",
+   "no matching result"
+  ]
  },
  {
   "name": "ADVOCATS INC",
   "city": "Kailua Kona",
   "ein": "990341278",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "intellispect.co",
+   "westhawaiitoday.com"
+  ]
  },
  {
   "name": "ALOHA ANIMAL ALLIANCE",
@@ -508,21 +524,37 @@
   "name": "KONA DOGS KOKUA",
   "city": "Kailua Kona",
   "ein": "821695660",
-  "status": "todo",
-  "note": "q=2 so far, nothing found"
+  "status": "done",
+  "note": "q=2 so far, nothing found",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "nokillnetwork.org",
+   "no matching result"
+  ]
  },
  {
   "name": "MAKALAUNA CARES",
   "city": "Kailua Kona",
   "ein": "920868528",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "no matching result"
+  ]
  },
  {
   "name": "ANIMAL RESCUE COALITION OF HAWAII",
   "city": "Kamuela",
   "ein": "454497464",
-  "status": "todo",
-  "note": "q=2 so far, nothing found"
+  "status": "done",
+  "note": "q=2 so far, nothing found",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "nokillnetwork.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "CIRCLE J SANCTUARY FOUNDATION",
@@ -541,13 +573,24 @@
   "name": "CATS & CARING THE IVAN FOUNDATION",
   "city": "Kaneohe",
   "ein": "990333261",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "petsmartcharities.org"
+  ]
  },
  {
   "name": "JOEYS FELINE FRIENDS A RESCUE FOUNDATION",
   "city": "Kaneohe",
   "ein": "990339218",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "KEALOHA KENNELS RESCUE INC",
@@ -591,7 +634,12 @@
   "name": "CATSNIP HAWAII",
   "city": "Kapaau",
   "ein": "271594604",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "westhawaiitoday.com",
+   "no own site in results"
+  ]
  },
  {
   "name": "HAWAII WILDLIFE CENTER",
@@ -609,7 +657,13 @@
   "name": "FUR-ANGEL FOUNDATION",
   "city": "Kapolei",
   "ein": "474033399",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "zeffy.com"
+  ]
  },
  {
   "name": "POI DOGS & POPOKI",
