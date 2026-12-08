@@ -1245,5 +1245,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 7 done: no groups left. AZ and WV have 0 todo rows, all pre-read parts finished, 2 guessed name-only groups already guess_rejected, no pending reread groups."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "AZ, WV",
+  "step": "3a-0 check",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "lane 7 done: no groups left. AZ and WV (search_lanes 7) have 0 todo rows, all pre-read parts done, no guessed group lacking a record, the one reread group already reread_done."
  }
 ]
