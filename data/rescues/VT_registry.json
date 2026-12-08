@@ -15,13 +15,17 @@
   "name": "HUMANE SOCIETY OF CHITTENDEN COUNTY",
   "city": "S Burlington",
   "ein": "030193150",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "Humane Society of Chittenden County (our shelter listing)"
  },
  {
   "name": "BENNINGTON COUNTY HUMANE SOCIETY INC",
   "city": "Arlington",
   "ein": "030212493",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "Second Chance Animal Center (Bennington County Humane Society dba Second Chance Animal Center; our shelter listing)"
  },
  {
   "name": "CENTRAL VERMONT HUMANE SOCIETY INC",
@@ -34,31 +38,49 @@
   "name": "ADDISON COUNTY HUMANE SOCIETY INC",
   "city": "Middlebury",
   "ein": "030264068",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "Homeward Bound (Addison County's Humane Society; our shelter listing)"
  },
  {
   "name": "FRANKLIN COUNTY HUMANE SOCIETY INC",
   "city": "Saint Albans",
   "ein": "030275269",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "Franklin County Animal Rescue (Franklin County Humane Society dba Franklin County Animal Rescue; our shelter listing)"
  },
  {
   "name": "VERMONT VOLUNTEER SERVICES FOR ANIMALS",
   "city": "Bridgewater",
   "ein": "030318162",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gofundme.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "POPE MEMORIAL FRONTIER ANIMAL SHELTER INC",
   "city": "Orleans",
   "ein": "030337856",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "Pope Memorial Frontier Animal Shelter (our shelter listing)"
  },
  {
   "name": "CALEDONIA ANIMAL RESCUE INC",
   "city": "St Johnsbury",
   "ein": "030354573",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com (Caledonia MI/ON only)",
+   "petfinder.com (Caledon ON)",
+   "no result for this group"
+  ]
  },
  {
   "name": "EDDY FARM SCHOOL FOR HORSE AND RIDER CORPORATION",
@@ -77,7 +99,9 @@
   "name": "RUTLAND COUNTY HUMANE SOCIETY INC",
   "city": "Pittsford",
   "ein": "036006930",
-  "status": "todo"
+  "status": "existing",
+  "q": 1,
+  "note": "Rutland County Humane Society (our shelter listing)"
  },
  {
   "name": "WINDHAM COUNTY HUMANE SOCIETY",
@@ -95,13 +119,21 @@
   "name": "RIVERSIDE RESCUE",
   "city": "Lunenburg",
   "ein": "202184387",
-  "status": "todo"
+  "status": "existing",
+  "q": 0,
+  "note": "Riverside Animal Rescue, Lunenburg (our shelter listing, same city)"
  },
  {
   "name": "PROVIDING ETHICAL TREATMENT FOR STRAYS OF THE KINGDOM INC",
   "city": "Brownington",
   "ein": "203433168",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "propublica.org",
+   "no result for this group"
+  ]
  },
  {
   "name": "COLLIE RESCUE LEAGUE OF NEW ENGLAND INC",
@@ -113,7 +145,9 @@
   "name": "SPRINGFIELD HUMANE SOCIETY INC",
   "city": "Springfield",
   "ein": "237032106",
-  "status": "todo"
+  "status": "existing",
+  "q": 0,
+  "note": "Springfield Humane Society (our shelter listing)"
  },
  {
   "name": "GOOD KARMA RESCUE INCORPORATED",
@@ -131,7 +165,13 @@
   "name": "NORTHERN VERMONT ANIMAL RESCUE & ADOPTION",
   "city": "Wolcott",
   "ein": "261859272",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "vermont211.org",
+   "adoptapet.com (other VT groups)"
+  ]
  },
  {
   "name": "CHAMPLAIN VALLEY PUG RESCUE",
@@ -143,7 +183,13 @@
   "name": "WHITE RIVER ANIMAL RESCUE",
   "city": "White Riv Jct",
   "ein": "263821674",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petcurious.com",
+   "pr.com"
+  ]
  },
  {
   "name": "LONG TRAIL CANINE RESCUE INC",
@@ -167,19 +213,33 @@
   "name": "OSCARS MEMORIAL DOG PARK INC",
   "city": "Newbury",
   "ein": "320399184",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 0,
+  "note": "dog park by name"
  },
  {
   "name": "WINNIES LEGACY CANINE RESCUE",
   "city": "N Ferrisburgh",
   "ein": "320603713",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "zeffy.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "PURRFECT PAWS HAVEN INC",
   "city": "Highgate Springs",
   "ein": "331752566",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "petfinder.com (other groups)",
+   "no result for this group"
+  ]
  },
  {
   "name": "ROVING HORSE RANCH AND RESUE INC",
@@ -203,7 +263,13 @@
   "name": "SECONDHAND JUDY CO",
   "city": "Northfield",
   "ein": "392493118",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "no result for this group",
+   "sevendaysvt.com (unrelated)",
+   "ebay.com (unrelated)"
+  ]
  },
  {
   "name": "SPAY STATION",
