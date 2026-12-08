@@ -743,5 +743,26 @@
    "VT": 0
   },
   "note": "Re-read search_lanes (lane 14 = SC, AL, LA, CT, VT); no todo rows in any state. Lane 14 done: no groups left."
+ },
+ {
+  "date": "2026-12-08-r13",
+  "lane": 14,
+  "state": "SC/AL/LA/CT/VT",
+  "step": "3a-0 guessed-site pass; search method 3b",
+  "groups_checked": 3,
+  "searches_run": 0,
+  "records_saved": 2,
+  "with_page": 2,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": {
+   "SC": 0,
+   "AL": 0,
+   "LA": 0,
+   "CT": 0,
+   "VT": 0
+  },
+  "note": "No todo rows in any lane-14 state. Wrote full records from guessed sites for KatDadde (AL) and Army's Legacy (CT); DoggoneExpress (LA) marked not_rescue (service-dog training). Other guessed groups already guess_checked as not_rescue. Lane 14 done: no groups left."
  }
 ]
