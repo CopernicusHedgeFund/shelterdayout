@@ -5690,7 +5690,8 @@
   "name": "HUG-A-BUNNY RABBIT RESCUE INC",
   "city": "Waldwick",
   "ein": "208508635",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "rabbit rescue by name"
  },
  {
   "name": "ALL HUMANE ANIMAL RESCUE CORP",
@@ -5702,7 +5703,13 @@
   "name": "NORTH JERSEY KITTY COMMITTEE INC",
   "city": "Wanaque",
   "ein": "994115440",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nj.gov"
+  ]
  },
  {
   "name": "MID ATLANTIC BASSET HOUND RESCUE INC",
@@ -5714,13 +5721,20 @@
   "name": "POTBELLY HAVEN AT COLOR OF HEAVEN FARM A NJ NONPROFIT CORPORATION",
   "city": "Washington",
   "ein": "882971371",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "potbelly pig farm by name"
  },
  {
   "name": "B & B RESCUE INC",
   "city": "West Berlin",
   "ein": "812411637",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bbb.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "FRIENDS OF CAMDEN CART INC A NJ NONPROFIT CORPORATION",
@@ -5738,13 +5752,25 @@
   "name": "ORPHANED PETS INC",
   "city": "West Caldwell",
   "ein": "223811265",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "PAWS AND CLAWS SOCIETY INC",
   "city": "West Deptford",
   "ein": "223227994",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "charitynavigator.org",
+   "gudsy.org"
+  ]
  },
  {
   "name": "SHADOW AND SKY RESCUE INC",
@@ -5768,13 +5794,25 @@
   "name": "CARING ABOUT THE STRAYS C A T S INC",
   "city": "Westwood",
   "ein": "223392588",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "PEACE4PAWS INC",
   "city": "Westwood",
   "ein": "452616678",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "zeffy.com"
+  ]
  },
  {
   "name": "JONAHS ARK ANIMAL RESCUE",
@@ -5786,13 +5824,25 @@
   "name": "RESCUE ME INC",
   "city": "Whiting",
   "ein": "203669730",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "gudsy.org"
+  ]
  },
  {
   "name": "SOCIETY TO PROTECT ANIMALS",
   "city": "Woodstown",
   "ein": "222714690",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gudsy.org",
+   "nj.gov"
+  ]
  },
  {
   "name": "STONE CREEK RESCUE INC",
@@ -5811,13 +5861,25 @@
   "name": "RICKY FOUNDATION",
   "city": "Wyckoff",
   "ein": "414870422",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "patch.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "RED WOLF PRODUCTIONS INC",
   "city": "Aberdeen",
   "ein": "223267149",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "crunchbase.com",
+   "zoominfo.com",
+   "productionhub.com"
+  ]
  },
  {
   "name": "ONLY MAINE COONS RESCUE",
@@ -5836,19 +5898,27 @@
   "name": "CAT ASSISTANCE NETWORK",
   "city": "Allenhurst",
   "ein": "223684694",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "gudsy.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "ROOSTERS OF RAGNAROK",
   "city": "Alloway",
   "ein": "923706924",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "roosters by name"
  },
  {
   "name": "GOATS OF ANARCHY INC",
   "city": "Annandale",
   "ein": "812325062",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "goats by name"
  },
  {
   "name": "HUMANE SOCIETY OF ATLANTIC COUNTY",
@@ -5866,25 +5936,45 @@
   "name": "KIT & KENZIE RESCUE AND REFUGE",
   "city": "Audubon",
   "ein": "432129259",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "SHAR-PEI RESCUE OF VIRGINIA INC",
   "city": "Barnegat Lgt",
   "ein": "541995118",
-  "status": "todo"
+  "status": "out_of_state",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "vdacs.virginia.gov",
+   "chewy.com"
+  ],
+  "note": "results show group based in Onancock VA"
  },
  {
   "name": "KITTY FARM RESCUE FOUNDATION",
   "city": "Beachwood",
   "ein": "883097995",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "getholdings.com",
+   "nj.gov",
+   "chewy.com"
+  ]
  },
  {
   "name": "FOR THE LOVE OF BIRDS A NEW JERSEY NON PROFIT CORPORATION",
   "city": "Belford",
   "ein": "473317753",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "birds by name"
  },
  {
   "name": "LOVE IS A 4-LEGGED WORD FOUNDATION",
