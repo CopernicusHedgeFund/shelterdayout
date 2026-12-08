@@ -14388,7 +14388,8 @@
    "every.org",
    "atlasobscura.com"
   ],
-  "from_guess": true
+  "guess_rejected": true,
+  "note": "sanctuary, not a public adoption rescue (own site read from guess; not a dog/cat adoption rescue)"
  },
  {
   "name": "KITTY CORRALERS",
@@ -16771,8 +16772,8 @@
   "ein": "831153382",
   "status": "not_rescue",
   "recheck": "2026-12-06",
-  "note": "declawing advocacy site, no adoptions",
-  "from_guess": true
+  "note": "advocacy site against declawing, not an adoption rescue (own site read from guess; not a dog/cat adoption rescue)",
+  "guess_rejected": true
  },
  {
   "name": "FURPA FRIENDS UNDER RESCUE PET ADOPTION INC",
@@ -16889,7 +16890,8 @@
   "ein": "421921417",
   "status": "not_rescue",
   "recheck": "2026-12-06",
-  "note": "safe housing for domestic violence survivors pets, no public adoptions"
+  "note": "houses pets of domestic violence survivors, no public adoption (own site read from guess; not a dog/cat adoption rescue)",
+  "guess_rejected": true
  },
  {
   "name": "SACRAMENTO INDEPENDENT ANIMAL RESCUERS INC",
@@ -17008,7 +17010,8 @@
    "gudsy.org",
    "gofundme.com",
    "petfinder.com"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "BOWES ANIMAL RESCUE",
@@ -17974,7 +17977,9 @@
   "name": "BREES WING",
   "city": "Galt",
   "ein": "934131058",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "note": "therapy dog visits, no adoption (own site read from guess; not a dog/cat adoption rescue)",
+  "guess_rejected": true
  },
  {
   "name": "MOTORS RESCUE",
@@ -18476,7 +18481,8 @@
   "city": "Placerville",
   "ein": "414469517",
   "status": "not_rescue",
-  "from_guess": true
+  "note": "farm animal sanctuary being built (own site read from guess; not a dog/cat adoption rescue)",
+  "guess_rejected": true
  },
  {
   "name": "SECOND CHANCE RANCH ANIMAL RESCUE",
@@ -18944,7 +18950,9 @@
   "name": "CHARLIES ACRES",
   "city": "Sonoma",
   "ein": "814125573",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true,
+  "note": "farmed animal sanctuary"
  },
  {
   "name": "FLYING TAILS INC",
@@ -20805,7 +20813,9 @@
   "city": "Redlands",
   "ein": "333531126",
   "status": "not_rescue",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "farm animal rescue"
  },
  {
   "name": "FETCH MEDIA MATTERS",
@@ -21064,7 +21074,9 @@
   "city": "Sn Jun Batsta",
   "ein": "923454552",
   "status": "not_rescue",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "horses and farm animals"
  },
  {
   "name": "THULANI SENIOR GERMAN SHEPHERD RESCUE INC",
@@ -21388,7 +21400,9 @@
   "q": 0,
   "saw": [
    "own-site is a warning campaign, not the group"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "site is an accountability campaign about the group, not the group's own site"
  },
  {
   "name": "THERAPEUTIC RIDING AND OFF-TRACK REHABILITATION",
@@ -21463,13 +21477,17 @@
   "name": "MY SPECKLED CALF RESCUE",
   "city": "Agoura",
   "ein": "823228662",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true,
+  "note": "dairy calves and farm animals"
  },
  {
   "name": "SADDLE UP RANCH",
   "city": "Aguanga",
   "ein": "873238132",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true,
+  "note": "horse ranch"
  },
  {
   "name": "SWEET PEAS RESCUE RANCH",
@@ -24674,7 +24692,8 @@
   "city": "Homeland",
   "ein": "392759761",
   "status": "not_rescue",
-  "note": "all kinds of animals, no dog/cat adoption shown"
+  "note": "livestock and domestic bird rescue (own site read from guess; not a dog/cat adoption rescue)",
+  "guess_rejected": true
  },
  {
   "name": "HECTIC PAWS ANIMAL RESCUE",
@@ -25089,8 +25108,8 @@
   "city": "Montecito",
   "ein": "414703235",
   "status": "not_rescue",
-  "note": "funds and trains other rescues",
-  "from_guess": true
+  "note": "funds and trains other rescues, no adoption (own site read from guess; not a dog/cat adoption rescue)",
+  "guess_rejected": true
  },
  {
   "name": "HUGS 4 RESCUES",
