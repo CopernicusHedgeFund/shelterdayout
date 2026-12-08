@@ -600,5 +600,14 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "13 guessed sites re-verified against their part pages: each is the right group; 12 are not adopting dog/cat rescues (not_rescue) and Camano is existing, so no records written. rescue_guess_left.py still prints 13 because it only counts rows lacking a record url or guess_rejected, and does not skip not_rescue/existing rows; rows now carry guess_checked."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "WA",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 15 done: no groups left. WA has 0 todo rows; the 13 guessed rows were already resolved (guess_checked, not_rescue/existing), the script count of 13 is a counting quirk. Backlog clear."
  }
 ]
