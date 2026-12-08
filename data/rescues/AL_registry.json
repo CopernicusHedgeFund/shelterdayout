@@ -1582,14 +1582,26 @@
   "name": "AMERICAN LURCHER PROJECT INC",
   "city": "Gulf Shores",
   "ein": "471938704",
-  "status": "todo",
-  "guess_rejected": true
+  "status": "done",
+  "guess_rejected": true,
+  "q": 3,
+  "saw": [
+   "pledgeling.com",
+   "jotform.com (adoption form)",
+   "petfinder.com (Ohio group of similar name)"
+  ]
  },
  {
   "name": "PETE & BO FOREVER INC",
   "city": "Centre",
   "ein": "472088456",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "getbuddy.com",
+   "petfinder.com (other groups)",
+   "none for this group"
+  ]
  },
  {
   "name": "KITTY KOTTAGE",
@@ -1645,7 +1657,13 @@
   "name": "POOR GUYS CAT RESCUE",
   "city": "Evergreen",
   "ein": "473310578",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "filed.dev",
+   "gofundme.com"
+  ]
  },
  {
   "name": "FORGOTTEN TAILS RESCUE OF ALABAMA",
@@ -1677,13 +1695,25 @@
   "name": "CANS FOR KRITTERS",
   "city": "Brookwood",
   "ein": "474439695",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "953thebear.com (fundraiser news)",
+   "alt1017.com",
+   "chewy.com (other groups)"
+  ]
  },
  {
   "name": "ROSE ACRES RESCUE NO KILL SHELTER",
   "city": "Attalla",
   "ein": "474540131",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "CAVALIER RESCUE OF ALABAMA INC",
@@ -1707,7 +1737,13 @@
   "name": "TLC FOR PAWS",
   "city": "Madison",
   "ein": "474886235",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com (other groups)",
+   "petfinder.com (other groups)",
+   "tlcpetfood.com (unrelated)"
+  ]
  },
  {
   "name": "SOUTHEAST EQUINE RESCUE INC",
@@ -1747,7 +1783,14 @@
   "name": "CHATTAHOOCHEE HUMANE SOCIETY INC",
   "city": "Valley",
   "ein": "581278694",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "valleytimes-news.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "ARK INCORPORATED",
@@ -1795,7 +1838,13 @@
   "name": "REBECCAS PAWS AND CLAWS",
   "city": "Remlap",
   "ein": "611626305",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petsmartcharities.org",
+   "give-freely.netlify.app"
+  ]
  },
  {
   "name": "GREATER BIRMINGHAM HUMANE SOCIETY",
@@ -1877,37 +1926,74 @@
   "name": "HUMANE SOCIETY OF PIKE COUNTY ALABAMA",
   "city": "Troy",
   "ein": "630811543",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "troyal.gov (city shelter)",
+   "give-freely.netlify.app"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF SHELBY COUNTY",
   "city": "Columbiana",
   "ein": "630817987",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "own-site-mentioned: shelbyhumane.org (brandfetch.com)",
+   "adoptapet.com",
+   "bestfriends.org"
+  ],
+  "note": "own site named in brandfetch result; page reader dispatch refused, record saved with url + reread"
  },
  {
   "name": "ANIMAL AID FUND INC",
   "city": "Moundville",
   "ein": "630837381",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "taxexemptworld.com",
+   "gudsy.org",
+   "intellispect.co"
+  ]
  },
  {
   "name": "LAKE MARTIN HUMANE SOCIETY INC",
   "city": "Alex City",
   "ein": "630847295",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com (Lake Martin Animal Shelter)",
+   "petfinder.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "LAMAR COUNTY HUMANE SOCIETY",
   "city": "Vernon",
   "ein": "630865369",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "spcai.org",
+   "jotform.com"
+  ]
  },
  {
   "name": "S O S ANIMAL ADOPTION CENTER",
   "city": "Enterprise",
   "ein": "630870011",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "flowcode.com"
+  ]
  },
  {
   "name": "PRATTVILLE AUTAUGA HUMANE SOCIETY INC",
@@ -1933,13 +2019,25 @@
   "name": "ANDALUSIA AREA HUMANE SOCIETY INC",
   "city": "Andalusia",
   "ein": "630968136",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org",
+   "andalusiastarnews.com"
+  ]
  },
  {
   "name": "HUMANE SOCIETY ANIMAL RESOURCES OF DEKALB INC",
   "city": "Fort Payne",
   "ein": "630971671",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com (Friends of DeKalb County)",
+   "gudsy.org",
+   "taxexemptworld.com"
+  ]
  },
  {
   "name": "BULLOCK COUNTY HUMANE SOCIETY",
