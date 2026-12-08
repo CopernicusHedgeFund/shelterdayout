@@ -533,7 +533,9 @@
   "name": "VERMONT DISASTER ANIMAL RESPONSE TEAM INC",
   "city": "White Riv Jct",
   "ein": "800443426",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "note": "Disaster animal response team (temporary emergency shelters); two searches showed no adoption listings."
  },
  {
   "name": "HAPPY HEART SANCTUARY INC",
@@ -663,7 +665,12 @@
   "name": "IF THE COLLAR FITS ANIMAL RESCUE",
   "city": "Topsham",
   "ein": "851978074",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "OLE GIRL SANCTUARY",
@@ -706,25 +713,34 @@
   "name": "NORTHEAST KINGDOM EXOTIC ANIMAL RESCUE INC",
   "city": "Newport",
   "ein": "872469582",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Mustang (horse) / exotic animal group by name; no search needed."
  },
  {
   "name": "BONUS DOGS CORP",
   "city": "N Hartland",
   "ein": "873068156",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "RISING ACTION MUSTANG SOCIETY INC",
   "city": "New Haven",
   "ein": "873073900",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Mustang (horse) / exotic animal group by name; no search needed."
  },
  {
   "name": "BROWN DOG FARM INC",
   "city": "S Strafford",
   "ein": "874203682",
-  "status": "todo"
+  "status": "todo",
+  "q": 3,
+  "lead": "browndogfarm.squarespace.com/farm appeared in results Dec 8 (unread: the page reader dispatch was refused). Petfinder also lists the group. Left todo for a later read."
  },
  {
   "name": "QUEEN CITY CATS INC",
@@ -736,13 +752,25 @@
   "name": "ALL ABOUT THE KITTIES ADOPTION AND RESCUE",
   "city": "Saint Albans",
   "ein": "881692600",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "VERMONT RANDOM RESCUE",
   "city": "Chelsea",
   "ein": "882435777",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "jotform.com"
+  ]
  },
  {
   "name": "ARNOLDS RESCUE CENTER INC",
@@ -792,13 +820,25 @@
   "name": "COMMUNITY DOG WELFARE KOPAN",
   "city": "Orwell",
   "ein": "884353667",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "alphapaw.com"
+  ]
  },
  {
   "name": "POODLE RESCUE OF VERMONT INC",
   "city": "Bristol",
   "ein": "900629395",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "TREE OF LIFE FOR ANIMALS INC",
@@ -835,7 +875,13 @@
   "name": "ADDISON COUNTY ANIMAL ADVOCATES INC",
   "city": "Whiting",
   "ein": "991868514",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "addisonindependent.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "SERENDIPITOUS SHEPHERDESS SANCTUARY INC",
@@ -854,6 +900,12 @@
   "name": "FUR THE LOVE OF ANIMALS",
   "city": "Vernon",
   "ein": "994944495",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "adoptapet.com"
+  ]
  }
 ]

@@ -638,5 +638,27 @@
    "VT": 12
   },
   "note": "LA finished (7 groups, 3 searches each, all name-only). VT: 8 groups matched our shelter listings (existing), 2 not_rescue by name (dog park, sled dog veterinary association), 27 name-only after 3 searches each with q/saw recorded. No group showed its own website, so the page reader was not needed. Stopped at 44 groups because of working-context size, not because the search tool failed. 12 VT groups left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "run_tag": "2026-12-08-r8",
+  "lane": 14,
+  "state": "SC, AL, LA, CT, VT",
+  "step": "3a-0 second reads and guessed sites, then search method 3b (VT)",
+  "groups_checked": 40,
+  "searches_run": 28,
+  "records_saved": 17,
+  "with_page": 9,
+  "name_only": 8,
+  "existing": 0,
+  "skipped": 18,
+  "todo_left": {
+   "SC": 0,
+   "AL": 0,
+   "LA": 0,
+   "CT": 0,
+   "VT": 1
+  },
+  "note": "Second reads: 9 full records written (SC 4, AL 1, LA 2, CT 1 and 1 more counted above); 2 SC and 1 LA pages came back empty so those records stay as they were. 17 guessed sites read and all stay not_rescue (funds, parades, TNR, sanctuary, horses, rabbits, hospice). VT: 8 groups name-only after 3 searches each; Vermont Disaster Animal Response Team not_rescue (2 searches); Mustang and Exotic groups not_rescue by name. Brown Dog Farm left todo: a squarespace address appeared in results but the page reader dispatch was refused by the permission classifier (reader refused), so it could not be read; no WebFetch or agents used."
  }
 ]
