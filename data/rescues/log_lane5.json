@@ -1207,5 +1207,18 @@
   "skipped": 2,
   "todo_left": 0,
   "note": "No todo rows and no other pre-read parts left in NC or AZ. Full records: Cat Tails (NC), Western NC Sheltie Rescue (NC), Angels for Paws (AZ), United Animal Friends second read (AZ). Rejected guess: Carolina Animal Rescue & Adoption (site is a vet hospital in Creedmoor). K-9 Kaos AZ marked not_rescue (funds police K9 units), record removed."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "NC, AZ",
+  "step": "3a-0 / 3a / 3a-2 check",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "No todo rows in NC or AZ; all pre-read parts done; all guessed and reread EINs already handled. 3 NC records (Castaways Rescue, Great Dane Rescue Of The Carolinas, Paws For Your Heart) still have url + reread:true but no addr_pass; their sites did not appear in this run's WebSearch results, so they were not opened and wait for the next reread part. Lane 5 done: no groups left."
  }
 ]
