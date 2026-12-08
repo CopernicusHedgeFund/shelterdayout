@@ -4241,7 +4241,9 @@
   "name": "RUNAWAY FARM",
   "city": "Bayville",
   "ein": "881817724",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "search: news of a farm animal sanctuary opening, not a dog/cat adoption group"
  },
  {
   "name": "SURE SAFE ANIMAL RESCUE",
@@ -4301,7 +4303,13 @@
   "name": "SOUTH BRUNSWICK COMMUNITY CATS & TNVR",
   "city": "Branchburg",
   "ein": "990776726",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "CHASING TAILS TRAP & RESCUE",
@@ -4313,7 +4321,9 @@
   "name": "NEW JERSEY S FREEDOM FARM ANIMAL RESCUE INC",
   "city": "Cedarville",
   "ein": "813395723",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "farm animal sanctuary (own press coverage), not dog/cat adoption"
  },
  {
   "name": "MONTEGO BAY ANIMAL HAVEN LTD",
@@ -4331,13 +4341,21 @@
   "name": "ONE MORE SMITH INC",
   "city": "Chester",
   "ein": "870764010",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "projects.propublica.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "UDDER CHAOS ANIMAL SANCTUARY",
   "city": "Chesterfield",
   "ein": "871477680",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "note": "farm sanctuary, not dog/cat adoption"
  },
  {
   "name": "WHISKER ME AWAY CAT RESCUE INC",
@@ -4464,19 +4482,37 @@
   "name": "KENOLS CATS",
   "city": "Elizabeth",
   "ein": "991293625",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "meowtel.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "LIFE OUT OF KENNELS ANIMAL RESCUE",
   "city": "Elizabeth",
   "ein": "843928185",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "mapquest.com",
+   "petfinder.com",
+   "nj.gov"
+  ]
  },
  {
   "name": "NINE LIVES SANCTUARY",
   "city": "Estell Manor",
   "ein": "394185787",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "petfinder.com",
+   "wobm.com"
+  ]
  },
  {
   "name": "SANFRAN FARM",
@@ -4494,7 +4530,13 @@
   "name": "THE 11TH HOUR ANIMAL RESCUE INC",
   "city": "Flanders",
   "ein": "300294525",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "guidestar.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "ANIMAL NETWORK ASSOCIATION INC",
@@ -4512,13 +4554,25 @@
   "name": "LAUGHING DOGS LOUNGE",
   "city": "Garwood",
   "ein": "873652153",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bringfido.co.uk",
+   "timeout.com",
+   "wanderlog.com"
+  ]
  },
  {
   "name": "THE REAL PIT BULL INC",
   "city": "Garwood",
   "ein": "263736718",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "CARLS CATS",
