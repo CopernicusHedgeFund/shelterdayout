@@ -320,5 +320,16 @@
   "todo_left": 0,
   "note": "lane 13: 12 WebSearch calls, 3 per group; directories only (adoptapet, petfinder, causeiq, charity databases), no own websites. Trillium Creek results hinted at horse/health sites but nothing confirmed, so left name-only not not_rescue. GA and OR now have no todo rows. BACKLOG FLAGGED, NOT DONE (prompt said lane 13 has no pre-read parts): 68 GA groups plus Array Animal Rescue (OR, EIN 991437461) have a guessed website in rescue-pages index.json 'guessed' (parts GA 16-22, OR 13, page text read OK, names match) but are saved name-only; per registry step 3a-0 they should be rewritten as full records. A lane with room for ~9KB of page text per group should take them.",
   "_run": "lane13-s22"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "GA/OR",
+  "step": "3b",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 13 done: no groups left (GA and OR have no todo rows). Guessed-website backlog flagged in the earlier entry still stands.",
+  "_run": "lane13-s23"
  }
 ]
