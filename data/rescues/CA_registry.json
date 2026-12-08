@@ -9094,15 +9094,25 @@
   "name": "TOUGH LUCK TRIO INC",
   "city": "Acton",
   "ein": "863151586",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "propublica.org",
+   "gudsy.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ALWADI RESCUE ANIMAL SHELTER",
   "city": "Glendale",
   "ein": "413549196",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "mapquest.com",
+   "bayut.com"
+  ]
  },
  {
   "name": "BETTERTOGETHER FOREVER",
@@ -9167,8 +9177,12 @@
   "name": "SAVE BY HART",
   "city": "Glendale",
   "ein": "994753435",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "STRAY DOG FOUNDATION",
@@ -9197,8 +9211,9 @@
   "name": "ANIMALSAVE",
   "city": "Grass Valley",
   "ein": "942307359",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "note": "own site found via search result (squarespace address; org email is @animalsave.org)"
  },
  {
   "name": "BAY AREA RESCUE KEESHONDEN INC",
