@@ -448,5 +448,22 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "lane 20 done: no groups left. No todo rows in CO, FL, OK, MN, HI. Guessed groups all already handled (from_guess or guess_rejected). 3 reread records (OK Tiny Paws Kitten Rescue, MN Charlie's Rescue, HI Surf Cat Ranch) still have no readable page text (71, 88 and 1 characters), left as is."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 20,
+  "states": [
+   "CO",
+   "FL",
+   "OK",
+   "MN",
+   "HI"
+  ],
+  "step": "3b",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 20 done: no groups left. No todo rows in CO, FL, OK, MN, HI; all guessed groups already decided (record, from_guess, or not_rescue/gone); 3 reread records (OK, MN, HI) still have no readable page text, left as is."
  }
 ]
