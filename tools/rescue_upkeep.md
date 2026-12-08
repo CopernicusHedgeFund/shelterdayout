@@ -4,6 +4,13 @@ Ward's decision: a small free check every month, the heavy refresh once a quarte
 the site's structure (page types, menus, layout are frozen at launch). Only facts on existing pages change, and single rescue
 listings are added or removed. Set these up AT LAUNCH, after the sweep lanes are switched off.
 
+## Never many new pages at once (Ward, Dec 7 2026: "i never want to be adding bunch of pages at once")
+After launch a rescue new to the site gets its own page only through the weekly limit built into `rescue_site.py`
+(`NEW_PER_WEEK = 25`, tracked in `data/rescues/rescue_live.json`). Rescues over the limit wait in the named list and get their
+page in a later week, so a quarterly refresh that finds hundreds of new groups still reaches the site 25 pages a week. Never
+raise the limit, delete `rescue_live.json`, or add a new page type without Ward saying so. A weekly rebuild (GitHub Actions, no
+model, free) lets the next 25 in; set it up at launch.
+
 ## Monthly (close to no credits)
 1. Site health, by GitHub Actions on the 1st (no model): open each rescue's own website once (robots.txt respected). Keep a
    count of consecutive failures per rescue on the `rescue-health` branch.

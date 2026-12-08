@@ -16,3 +16,8 @@ At launch (Ward's decisions, Dec 6 2026)
 
 After launch
 8. Structure frozen. Upkeep as in tools/rescue_upkeep.md (Ward approved Dec 7: free monthly check plus one guide a month; heavy refresh quarterly). Switch off the 20 sweep lanes and create the upkeep tasks.
+
+## Weekly page limit (added Dec 7 2026)
+On launch day, after the final rebuild and audit, run `RESCUE_FREEZE=1 python3 rescue_site.py` once and commit
+`data/rescues/rescue_live.json`. From then on at most 25 new rescue pages a week go live (see `tools/rescue_upkeep.md`).
+Add a weekly rebuild workflow so waiting rescues are let in without anyone running it.

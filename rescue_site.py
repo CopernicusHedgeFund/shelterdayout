@@ -7,7 +7,7 @@ stays frozen: after launch only listings data and one or two guides a month chan
 
     python3 rescue_site.py          build dist_rescue/
 """
-import html, json, math, re, shutil, sys
+import html, json, math, os, re, shutil, sys
 from datetime import date
 from pathlib import Path
 
@@ -340,6 +340,26 @@ for r in ROWS:
         r["fees"] = (f[:1].upper() + f[1:]) if f else r["fees"]
     d = re.sub(r"\D", "", r.get("phone") or "")[-10:]
     r["tel"] = "+1" + d if len(d) == 10 else ""
+# Slow drip after launch (Ward, Dec 7 2026: "i never want to be adding bunch of pages at once"). Until data/rescue_live.json
+# exists there is no limit (the site is not live). `RESCUE_FREEZE=1 python3 rescue_site.py` writes it at launch with every page
+# that is live that day. From then on a rescue not in the list gets its own page only when a build lets it in, at most
+# NEW_PER_WEEK per calendar week; the rest wait in the named list (no page of their own) for a later week.
+NEW_PER_WEEK = 25
+_LIVE_F = DATA / "rescue_live.json"
+if os.environ.get("RESCUE_FREEZE") == "1" and not _LIVE_F.exists():
+    _LIVE_F.write_text(json.dumps({"launched": date.today().isoformat(), "slugs": sorted(r["slug"] for r in ROWS if r["_ok"]), "weeks": {}}, indent=0))
+if _LIVE_F.exists():
+    _live = json.loads(_LIVE_F.read_text())
+    _have = set(_live["slugs"])
+    _wk = "%d-W%02d" % date.today().isocalendar()[:2]
+    _room = NEW_PER_WEEK - _live["weeks"].get(_wk, 0)
+    for r in sorted((r for r in ROWS if r["_ok"] and r["slug"] not in _have), key=lambda r: r["slug"]):
+        if _room > 0:
+            _have.add(r["slug"]); _room -= 1; _live["weeks"][_wk] = _live["weeks"].get(_wk, 0) + 1
+        else:
+            r["_ok"] = False
+    _live["slugs"] = sorted(_have)
+    _LIVE_F.write_text(json.dumps(_live, indent=0))
 BY = {}
 for r in ROWS:
     BY.setdefault(r["state"], []).append(r)
