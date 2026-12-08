@@ -306,5 +306,19 @@
   "todo_left": 4,
   "note": "GA has no todo left. Searched 45 groups, 133 WebSearch calls, 3 per group except 2 for Pioneer Humane (existing PAWS) and Rios Refuge (horse refuge). 1 own-site candidate (Cat Alliance Team Sanctuary, sites.google.com/site/catallianceteam) saved with url + reread + url_unverified because the page reader dispatch was refused by the permission classifier (not worked around). 2 existing (Pioneer Humane = PAWS Pendleton; Saving Grace Inc = Saving Grace Humane Society). 3 not_rescue from results/name (Pet Disease Alerts, JDD Claussen Family Foundation, Rios Refuge horses). Others name-only with saw. Next todo: Foundation for Animal Empathy (Westlake), PERCH (West Linn), Trillium Creek Training and Rehabilitation Coalition, USPCA (Yamhill).",
   "_run": "lane13-s21"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "OR",
+  "step": "3b search method (lane 13)",
+  "groups_checked": 4,
+  "records_saved": 4,
+  "with_page": 0,
+  "name_only": 4,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "lane 13: 12 WebSearch calls, 3 per group; directories only (adoptapet, petfinder, causeiq, charity databases), no own websites. Trillium Creek results hinted at horse/health sites but nothing confirmed, so left name-only not not_rescue. GA and OR now have no todo rows. BACKLOG FLAGGED, NOT DONE (prompt said lane 13 has no pre-read parts): 68 GA groups plus Array Animal Rescue (OR, EIN 991437461) have a guessed website in rescue-pages index.json 'guessed' (parts GA 16-22, OR 13, page text read OK, names match) but are saved name-only; per registry step 3a-0 they should be rewritten as full records. A lane with room for ~9KB of page text per group should take them.",
+  "_run": "lane13-s22"
  }
 ]
