@@ -2521,9 +2521,34 @@
   "city": "Saint Charles",
   "ein": "992170389",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-08",
   "url": "https://www.catzenlounge.com/",
-  "reread": true
+  "adopt_url": "https://www.catzenlounge.com/adopt",
+  "animals": "Cats",
+  "focus": "Cat cafe and adoption lounge with cats from partner shelters and rescues",
+  "serves": "Saint Charles, Missouri area",
+  "nonprofit": "501(c)(3)",
+  "meet": "Visit the free-roaming cat lounge in downtown Saint Charles; reservations are recommended and walk-ins are taken when space allows.",
+  "about": "Cat Zen Feline Society is the nonprofit partner of Cat Zen Cafe and Lounge, a cat cafe in historic downtown Saint Charles, Missouri. The lounge typically fosters 12 to 20 cats and kittens at a time, all coming from local shelter and rescue partners and vetted before they arrive. Visitors book a 30 or 60 minute session with the cats, and anyone who connects with one can apply to adopt. It suits people looking for cat adoption near Saint Charles who want to meet a cat in person first.",
+  "process": [
+   "Visit the cat lounge (reservation recommended) to meet the cats",
+   "Submit the online adoption application for the cat, through the partner shelter or rescue named on its listing",
+   "Wait for an application review; approval is not first come, first served and can take one to two weeks or more",
+   "Pick up your cat at the lounge, usually on Sunday between 3 and 5 pm, and bring a carrier"
+  ],
+  "requirements": [
+   "Applicants must be 21 or older",
+   "Kittens go preferentially to homes with a young cat or to pairs"
+  ],
+  "hours": "Adoption pick-ups usually Sundays 3-5 pm",
+  "fees": "Lounge visit $15 for 60 minutes or $10 for 30 minutes; adoption fees are set by the partner shelter or rescue",
+  "sources": "Partner shelters and rescues, including Smelly Cat Rescue and city and county animal shelters",
+  "email_main": "info@catzenlounge.com",
+  "phone": "(636) 757-3330",
+  "address": "319 N Main Street, Saint Charles, MO 63301",
+  "zip": "63301",
+  "surrender": "Does not take in homeless cats directly; refers people to shelters",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MO",
@@ -2531,9 +2556,50 @@
   "city": "Saint Charles",
   "ein": "823977076",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-08",
   "url": "https://www.mastino-rescue-inc.org/",
-  "reread": true
+  "adopt_url": "https://www.mastino-rescue-inc.org/adopt",
+  "apply_url": "https://www.mastino-rescue-inc.org/familyprofile",
+  "volunteer_url": "https://www.mastino-rescue-inc.org/volunteer-application",
+  "donate_url": "https://www.mastino-rescue-inc.org/donate",
+  "events_url": "https://www.mastino-rescue-inc.org/general-7",
+  "animals": "Dogs",
+  "focus": "Neapolitan Mastiffs",
+  "serves": "Nationwide",
+  "nonprofit": "501(c)(3)",
+  "founded": 2017,
+  "about": "Mastino Rescue is a volunteer-run, breed-specific rescue for Neapolitan Mastiffs, formed in 2017 and based in the Saint Charles, Missouri area. It takes in Neapolitan Mastiffs from shelters and owner situations across the United States, places them in experienced foster homes, and covers approved medical care before adoption. The group says it has placed more than 200 dogs in 38 states. If you want to adopt a Neapolitan Mastiff, it asks applicants to complete a Family Profile Application first.",
+  "process": [
+   "Read the foster and adopt information",
+   "Complete the Family Profile Application",
+   "Rescue reviews the application and may arrange a home visit",
+   "Meet and be matched with a dog from foster, with transport arranged if needed"
+  ],
+  "requirements": [
+   "No adoptions to families with children under 10",
+   "Fenced yard usually required; a 6 ft fence is recommended"
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "microchip"
+  ],
+  "foster_based": true,
+  "foster_terms": "Rescue pays all approved vet care; a foster coordinator supports the foster",
+  "placed": "Over 200 dogs placed in 38 states",
+  "breeds": [
+   "Neapolitan Mastiff"
+  ],
+  "volunteer_roles": [
+   "application review",
+   "home visits",
+   "transport",
+   "fundraising",
+   "fostering"
+  ],
+  "adopt_area_rule": "Adopts nationwide",
+  "surrender": "Has a surrender page for Neapolitan Mastiffs",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MO",
@@ -2541,19 +2607,37 @@
   "city": "Saint Charles",
   "ein": "474563037",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-08",
   "url": "https://www.7morecats.org/",
-  "reread": true
- },
- {
-  "state": "MO",
-  "org": "Working Dog Initiative",
-  "city": "Saint Charles",
-  "ein": "415318509",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "url": "https://workingdoginitiative.org/",
-  "reread": true
+  "adopt_url": "https://www.7morecats.org/adoption",
+  "donate_url": "https://www.7morecats.org/donate",
+  "volunteer_url": "https://www.7morecats.org/volunteer",
+  "animals": "Cats",
+  "focus": "Cats and kittens, including TNR",
+  "serves": "Greater Saint Charles area",
+  "founded": 2006,
+  "about": "Seven More Cats Rescue is a volunteer-run, no-kill cat rescue in Saint Charles, Missouri, started in 2006 after its founder began feeding strays. It takes in cats and kittens that need medical care or socializing, spays or neuters, vaccinates, tests for FIV and feline leukemia, microchips and then places them in homes. It also does trap-neuter-return for stray and feral colonies. People looking to adopt a cat in Saint Charles can visit the rescue during posted hours.",
+  "process": [
+   "Visit the rescue during open hours to meet the cats",
+   "Complete the adoption application",
+   "Rescue reviews the application and sets a time to finalize"
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "FIV/FeLV test"
+  ],
+  "hours": "Monday to Saturday 10 am to 3 pm; Sunday by appointment",
+  "email_main": "info@7morecats.org",
+  "phone": "636-675-8550",
+  "address": "403 Droste Rd, St. Charles, MO 63301",
+  "zip": "63301",
+  "services": [
+   "TNR",
+   "help for owners to keep pets"
+  ],
+  "surrender": "Tries to help owners keep pets with food and litter when funds allow",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "MO",
