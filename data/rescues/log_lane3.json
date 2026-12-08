@@ -1272,13 +1272,13 @@
   "date": "2026-12-08",
   "state": "CA",
   "step": "3a-0 pre-read + 3b search (lane 3, 2nd run)",
-  "groups_checked": 32,
-  "records_saved": 32,
-  "with_page": 1,
-  "name_only": 31,
+  "groups_checked": 46,
+  "records_saved": 46,
+  "with_page": 2,
+  "name_only": 44,
   "existing": 0,
   "skipped": 0,
-  "todo_left": 894,
-  "note": "4 pre-read parts checked (3 had empty/placeholder sites, 1 was another org); Nike Animal Rescue Foundation read via page reader and saved as full record; others name-only after 3 searches each; stopped at the 25-minute shared-state window with lane 1"
+  "todo_left": 880,
+  "note": "4 pre-read parts checked (3 had empty or placeholder sites, 1 was another organisation: Berkeley Humane); Nike Animal Rescue Foundation and Foster Army Animal Rescue read via page reader and saved as fuller records; 44 name-only after 2-3 searches each (Westside Rescue saved with url and reread flag, its site returned no text). Stopped when WebSearch returned 429 rate limit; remaining groups left todo."
  }
 ]
