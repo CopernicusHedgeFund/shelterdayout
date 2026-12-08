@@ -356,5 +356,24 @@
    "DC": 0
   },
   "note": "Run 9 lane 9: NJ, 17 groups x 3 searches (3 farm sanctuaries marked not_rescue after 1 search each), 14 name-only (directories only), Monmouth County SPCA found its own site and got a full record via page reader. Purrfect Cat Catchers left todo (google site unverified, reader ok:false twice). Stopped for context size."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "NJ",
+  "step": "3b search method (lane 9)",
+  "groups_checked": 12,
+  "records_saved": 12,
+  "with_page": 0,
+  "name_only": 11,
+  "existing": 0,
+  "skipped": 0,
+  "searches": 35,
+  "todo_left": {
+   "NJ": 175,
+   "IA": 0,
+   "DE": 54,
+   "DC": 0
+  },
+  "note": "12 groups searched; 11 name-only (directories only), Tommy's Cats has own site tommyscatsnj.org saved with reread:true because the page_reader workflow dispatch was denied by the permission classifier; stopped there rather than work around it."
  }
 ]
