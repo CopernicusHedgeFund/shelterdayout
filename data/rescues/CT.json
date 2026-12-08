@@ -1627,10 +1627,54 @@
   "org": "Kitten Associates Inc",
   "city": "Newtown",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "http://kittenassociates.org",
-  "reread": true
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://kittenassociates.org",
+  "adopt_url": "https://kittenassociates.org/available-cats",
+  "apply_url": "https://kittenassociates.org/node/add/adoption-application",
+  "foster_url": "https://kittenassociates.org/node/add/volunteer-foster-form",
+  "volunteer_url": "https://kittenassociates.org/volunteer",
+  "donate_url": "https://kittenassociates.org/donate",
+  "animals": "Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "email_main": "info@kittenassociates.org",
+  "phone": "203-744-9228",
+  "mailing": "P.O. Box 354, Newtown, CT 06470-0354",
+  "zip": "06470",
+  "hours": "Phone, email, home visits and adoptions Mon 12-6 and Wed-Sat 12-6; closed Sunday, Tuesday and federal holidays",
+  "about": "Kitten Associates is a foster-based cat and kitten rescue in Newtown, Connecticut, founded by a writer who began by raising money to pull at-risk cats from overcrowded high-kill shelters in the southern states. Rescued cats are vetted, socialized and live in foster homes until adopted, and the group takes on medical cases. People looking to adopt a rescue kitten or cat in Connecticut fill out a pre-adoption form, then arrange a home visit and meet cats at a foster home.",
+  "process": [
+   "Fill out the adoption application",
+   "An adoption counselor reviews it, aiming to reply within one to three business days",
+   "Home visit with all family members available",
+   "Meet the cats at a foster home; same-day adoption after signing the terms and paying the fee"
+  ],
+  "fees": "$225 per kitten or $325 for two; $100 per cat over 9 months",
+  "fee_table": [
+   {
+    "who": "Kitten",
+    "fee": "$225"
+   },
+   {
+    "who": "Two kittens",
+    "fee": "$325"
+   },
+   {
+    "who": "Cat over 9 months",
+    "fee": "$100"
+   }
+  ],
+  "home_visit": true,
+  "included": [
+   "fully vetted and socialized"
+  ],
+  "sources": "At-risk cats from overcrowded southern shelters, per its about page",
+  "requirements": [
+   "Home visit with all family members",
+   "Vet records release for reference check"
+  ],
+  "meet": "Meet your match at one of the Kitten Associates foster homes."
  },
  {
   "ein": "334764631",

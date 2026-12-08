@@ -1086,35 +1086,48 @@
   "url": "https://purrsofhope.org",
   "adopt_url": "https://purrsofhope.org/adoptable-cats",
   "apply_url": "https://purrsofhope.org/adoption-process",
-  "donate_url": "https://purrsofhope.org",
-  "reread": true,
+  "donate_url": "https://www.paypal.com/ncp/payment/TM9JNR66TA3QA",
   "animals": "Cats",
   "focus": "Stray and unwanted cats and kittens, TNR, FIP awareness",
   "nonprofit": "501(c)(3)",
   "foster_based": true,
-  "serves": "Hammond, Louisiana area",
+  "serves": "Hammond and the surrounding Tangipahoa Parish area",
   "included": [
-   "combo testing",
+   "combo test",
    "vaccinations",
    "worming",
    "flea treatment"
   ],
   "services": [
    "TNR",
-   "spay/neuter education",
-   "transport help to low-cost spay/neuter clinics"
+   "spay/neuter transport help"
   ],
-  "about": "Purrs of Hope Rescue is an all-volunteer, no-kill cat rescue in Hammond, Louisiana. It takes in stray and unwanted cats and kittens, gives them vet care and keeps every one in a volunteer foster home, never a shelter, until adoption. Each cat gets combo testing, vaccines, worming and flea treatment. The group also runs trap-neuter-return for feral cats, teaches the public about spay and neuter, and partners with local nonprofits to help people reach low-cost clinics. Its site lists adoptable cats and an adoption process page, and it has an FIP awareness page.",
+  "about": "Purrs of Hope Rescue is an all-volunteer, foster-based cat rescue in Hammond, Louisiana serving Tangipahoa Parish. Every cat and kitten lives in a volunteer's home, never a shelter, until adopted, and each receives combo testing, vaccinations, worming and flea treatment. The group also runs a trap-neuter-return program for feral cats and works with local nonprofits on spay and neuter transport. Anyone wanting to adopt a rescue cat or kitten near Hammond applies through the website.",
   "process": [
-   "Browse the adoptable cats on the website",
-   "Read the adoption process page and apply",
-   "Cats stay in foster homes until adopted"
+   "Fill out the adoption application",
+   "Volunteer team reviews it",
+   "Meet and greet with the cat or kitten",
+   "Possible home check",
+   "Sign the adoption agreement and pay the fee"
   ],
   "special": "No-kill promise: a cat stays in the rescue until adopted or placed in long-term foster",
   "state": "LA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "volunteer_url": "https://purrsofhope.org/contact-us",
+  "requirements": [
+   "Age 21 or older",
+   "Valid photo ID",
+   "Written landlord approval for renters",
+   "Current pets spayed/neutered and vaccinated",
+   "Indoor-only home for the cat",
+   "Regular veterinary care",
+   "Return the cat to the rescue if you can no longer keep it"
+  ],
+  "home_visit": true,
+  "return_policy": "Adopters agree to return the cat to Purrs of Hope if they can no longer care for it",
+  "meet": "Meet-and-greet arranged after application approval; current cats are listed on Petfinder."
  },
  {
   "ein": "474950777",
@@ -1373,11 +1386,66 @@
   "city": "New Orleans",
   "state": "LA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "url": "https://www.la-spca.org",
-  "reread": true,
-  "adopt_url": "https://www.la-spca.org/adoptionprocedures",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "url": "https://www.louisianaspca.org/",
+  "adopt_url": "https://www.louisianaspca.org/adopt/animals/",
+  "addr_pass": "2026-12-08",
+  "foster_url": "https://www.louisianaspca.org/get-involved/foster-program/",
+  "volunteer_url": "https://www.louisianaspca.org/get-involved/volunteer/questions/",
+  "events_url": "https://www.louisianaspca.org/events/",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "phone": "(504) 658-2299",
+  "serves": "New Orleans area; open-admission shelter",
+  "about": "The Louisiana SPCA is New Orleans' oldest and largest animal shelter, an independent nonprofit not affiliated with the ASPCA. As an open-admission shelter it takes in 4,000 to 5,000 animals a year, mostly dogs and cats, as strays, owner surrenders and humane-law rescues. It offers adoption, foster, a transport program that moves animals to partner shelters around the country, a community vet clinic, a pet food pantry and dog training classes. Adopters can take a pet home on a 72-hour sleepover first.",
+  "process": [
+   "Browse the adoptable animals online",
+   "Visit and talk with staff; adoptions are first come, first served and holds are not placed",
+   "Optional 72-hour sleepover ($25 donation) to test the match",
+   "Pay the fee and take your pet home"
+  ],
+  "fees": "Puppies and small dogs $210; large dogs $90; kittens $100; cats $90; seniors 65+ adopting a pet 6+ years $25",
+  "fee_table": [
+   {
+    "who": "Puppies and small dogs",
+    "fee": "$210"
+   },
+   {
+    "who": "Large dogs",
+    "fee": "$90"
+   },
+   {
+    "who": "Kittens",
+    "fee": "$100"
+   },
+   {
+    "who": "Cats",
+    "fee": "$90"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "microchip",
+   "heartworm test",
+   "bag of food",
+   "one month of pet insurance"
+  ],
+  "return_policy": "Return within 2 weeks and choose another animal without a second adoption fee",
+  "trial_adoption": "72-hour sleepover for a $25 donation",
+  "sources": "Strays, owner surrenders and humane law enforcement rescues; partner shelters",
+  "transport": "Transports animals to partner shelters across the country",
+  "services": [
+   "community vet clinic",
+   "TNVR for feral cats",
+   "pet food pantry",
+   "dog training classes",
+   "humane law and rescue"
+  ],
+  "placed": "More than 3,000 animals adopted in 2020",
+  "requirements": [
+   "The shelter may deny an adoption it feels is not in the animal's best interest"
+  ]
  },
  {
   "ein": "814392395",
