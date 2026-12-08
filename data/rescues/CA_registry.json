@@ -4477,22 +4477,32 @@
   "name": "FORGOTTEN DOG FOUNDATION",
   "city": "Santa Monica",
   "ein": "270916948",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "FUZZY PET FOUNDATION-TFPF",
   "city": "Santa Monica",
   "ein": "203949123",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "GIRLS WHO LOVE DOGS",
   "city": "Santa Monica",
   "ein": "932617614",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "jotform.com",
+   "iheartdogs.com"
+  ]
  },
  {
   "name": "HONEYLOVE",
@@ -4504,8 +4514,13 @@
   "name": "JAKE PRECIOUS AND SCRUFFYS RESCUE INC",
   "city": "Santa Monica",
   "ein": "475236254",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "petrescue.com.au"
+  ]
  },
  {
   "name": "KARMA RESCUE INC",
@@ -4536,8 +4551,13 @@
   "name": "LILLY S HAVEN INC",
   "city": "Santa Monica",
   "ein": "831989450",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "LOS ANGELES HUMANE SOCIETY",
@@ -4563,8 +4583,13 @@
   "name": "PHILOZOIA",
   "city": "Santa Monica",
   "ein": "464533575",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "SANDY DOG RESCUE",
