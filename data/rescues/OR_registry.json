@@ -212,7 +212,8 @@
   "name": "STOP ANIMAL SEXUAL ASSAULT",
   "city": "Beaverton",
   "ein": "824092471",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true
  },
  {
   "name": "TANDEM CAT INSTITUTE",
@@ -341,7 +342,8 @@
   "city": "Bend",
   "ein": "461948460",
   "status": "not_rescue",
-  "note": "horse rescue"
+  "note": "horse rescue",
+  "guess_rejected": true
  },
  {
   "name": "NUGGETS RESCUE RANCH",
@@ -519,7 +521,8 @@
   "city": "Cascade Locks",
   "ein": "394923534",
   "status": "not_rescue",
-  "note": "TNR only"
+  "note": "TNR only",
+  "guess_rejected": true
  },
  {
   "name": "HEARTBEATS EQUINE SANCTUARY",
@@ -664,7 +667,8 @@
   "city": "Corvallis",
   "ein": "933746545",
   "status": "not_rescue",
-  "note": "dog fencing aid, no adoptions"
+  "note": "dog fencing aid, no adoptions",
+  "guess_rejected": true
  },
  {
   "name": "ETHICAL AXOLOTLS",
@@ -1335,7 +1339,8 @@
   "city": "Hammond",
   "ein": "900443414",
   "status": "not_rescue",
-  "note": "pet food and support services, passes cats to other rescues"
+  "note": "pet food and support services, passes cats to other rescues",
+  "guess_rejected": true
  },
  {
   "name": "JADE RABBIT SMALL ANIMAL RESCUE",
@@ -1434,7 +1439,8 @@
   "city": "Hillsboro",
   "ein": "413974494",
   "status": "not_rescue",
-  "note": "vehicle donation platform"
+  "note": "vehicle donation platform",
+  "guess_rejected": true
  },
  {
   "name": "ADOPT A DOG INC",
@@ -2129,7 +2135,8 @@
   "city": "Myrtle Point",
   "ein": "853785952",
   "status": "not_rescue",
-  "note": "farm animal sanctuary"
+  "note": "farm animal sanctuary",
+  "guess_rejected": true
  },
  {
   "name": "ANIMAL HAVEN BY THE SEA",
@@ -2191,7 +2198,8 @@
   "city": "Newport",
   "ein": "237393221",
   "status": "not_rescue",
-  "note": "vet assistance and community cat program, no adoptions"
+  "note": "vet assistance and community cat program, no adoptions",
+  "guess_rejected": true
  },
  {
   "name": "FOR THE LOVE OF A CAT",
@@ -2564,7 +2572,8 @@
    "adoptapet.com",
    "petfinder.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "BAMM RESCUE",
@@ -2656,7 +2665,8 @@
   "city": "Portland",
   "ein": "825196560",
   "status": "not_rescue",
-  "note": "legal advocacy"
+  "note": "legal advocacy",
+  "guess_rejected": true
  },
  {
   "name": "DELICIOUS MICKEY GRRRL RESCUE",
@@ -2682,7 +2692,8 @@
   "city": "Portland",
   "ein": "300554675",
   "status": "not_rescue",
-  "note": "name: fences for chained dogs"
+  "note": "name: fences for chained dogs",
+  "guess_rejected": true
  },
  {
   "name": "FERAL CAT COALITION OF OREGON",
@@ -2847,7 +2858,8 @@
   "city": "Portland",
   "ein": "930386880",
   "status": "existing",
-  "note": "Oregon Humane - Portland Campus"
+  "note": "Oregon Humane - Portland Campus already a shelter listing",
+  "guess_rejected": true
  },
  {
   "name": "OREGON WEIMARANER RESCUE",
@@ -2871,7 +2883,8 @@
   "city": "Portland",
   "ein": "881941431",
   "status": "not_rescue",
-  "note": "name: cat trapping TNR"
+  "note": "name: cat trapping TNR",
+  "guess_rejected": true
  },
  {
   "name": "PERROS PROJECT",
@@ -2911,7 +2924,8 @@
   "city": "Portland",
   "ein": "270646992",
   "status": "not_rescue",
-  "note": "name: great apes (Pongo Fund)"
+  "note": "name: great apes (Pongo Fund)",
+  "guess_rejected": true
  },
  {
   "name": "PORTLAND ANIMAL RESCUE CONNECTION",
@@ -3106,7 +3120,8 @@
   "city": "Rainier",
   "ein": "874082418",
   "status": "not_rescue",
-  "note": "horses and farm animals"
+  "note": "horses and farm animals",
+  "guess_rejected": true
  },
  {
   "name": "RECOVERING OUR AKITAS RESCUE",
@@ -3747,7 +3762,8 @@
   "city": "Talent",
   "ein": "873140872",
   "status": "not_rescue",
-  "note": "spay/neuter and outreach, no adoptions"
+  "note": "spay/neuter and outreach, no adoptions",
+  "guess_rejected": true
  },
  {
   "name": "SPAY-NEUTER YOUR PET",
