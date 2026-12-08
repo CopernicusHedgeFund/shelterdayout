@@ -1220,5 +1220,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "No todo rows in NC or AZ; all pre-read parts done; all guessed and reread EINs already handled. 3 NC records (Castaways Rescue, Great Dane Rescue Of The Carolinas, Paws For Your Heart) still have url + reread:true but no addr_pass; their sites did not appear in this run's WebSearch results, so they were not opened and wait for the next reread part. Lane 5 done: no groups left."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "NC, AZ",
+  "step": "3a-0 / 3a / 3a-2 check",
+  "groups_checked": 1,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 0,
+  "note": "No todo rows in NC or AZ; all pre-read parts done; index reread list empty. Checked the one remaining guessed AZ group in part 27 (K-9 KAOS AZ): site confirms it funds police K9 units and does not adopt out, so not_rescue stands, no record. Lane 5 done: no groups left."
  }
 ]
