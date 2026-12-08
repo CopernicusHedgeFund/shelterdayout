@@ -436,5 +436,20 @@
    "SC": 0
   },
   "note": "3 WebSearch calls per group, results were directories only. Finding Faith Farms (exotic animal farm) and NoMoreLitters (no rescue presence) marked not_rescue. Then WebSearch returned HTTP 429 rate limit on every call, including after a 65s wait and one retry; stopped and left the rest todo."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 14,
+  "state": "AL",
+  "step": "search method 3b",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 53,
+  "note": "SC has no todo left, so started on AL. WebSearch returned HTTP 429 (rate limit) on every call, including after waits of 65s and 150s and retries; stopped with no groups searched and left all todo. Nothing marked without a search."
  }
 ]
