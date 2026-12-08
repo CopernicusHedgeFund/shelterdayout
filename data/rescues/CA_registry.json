@@ -22315,37 +22315,66 @@
   "name": "TERAWATTS ROBOTICS INITIATIVE",
   "city": "Inglewood",
   "ein": "883545142",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "FIRST robotics team, not an animal rescue"
  },
  {
   "name": "ZS ANIMAL RESCUE",
   "city": "Inglewood",
   "ein": "270117186",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "mapquest.com",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "GOLD COUNTRY FERAL KITTIES INC",
   "city": "Jamestown",
   "ein": "862264514",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "petfinder.com",
+   "localwiki.org"
+  ]
  },
  {
   "name": "HUMANE SOCIETY OF TUOLUMNE COUNTY INCORPORATED",
   "city": "Jamestown",
   "ein": "942492469",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "PRATER MADE INC",
   "city": "Jamul",
   "ein": "992789692",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "none relevant"
+  ]
  },
  {
   "name": "TIJUANA RIVER VALLEY ANIMAL RESCUE",
   "city": "Jamul",
   "ein": "364629908",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "GRANDMA BETTY S ANIMAL RESCUE",
@@ -22357,13 +22386,18 @@
   "name": "WOLF EDUCATION PROJECT",
   "city": "Julian",
   "ein": "460856312",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "wildlife/wolf education"
  },
  {
   "name": "BREEZES STREET FRIENDS",
   "city": "Kelseyville",
   "ein": "994605890",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "none relevant"
+  ]
  },
  {
   "name": "SPCA OF LAKE COUNTY",
@@ -22381,7 +22415,8 @@
   "name": "PARROTS FIRST",
   "city": "La Canada",
   "ein": "753029205",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "parrots (birds)"
  },
  {
   "name": "SECOND ACTS",
@@ -22393,13 +22428,24 @@
   "name": "SOFT COATED WHEATEN TERRIER RESCUE OF SOUTHERN CALIFORNIA - SCWTRSC",
   "city": "La Crescenta",
   "ein": "814772013",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "scwtca.org",
+   "rescueme.org",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "CASSIE LEE CAT RESCUE INC",
   "city": "La Palma",
   "ein": "871732341",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SAVING SHELTER SOULS",
