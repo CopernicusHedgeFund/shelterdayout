@@ -1349,9 +1349,8 @@
   "name": "ADOPT-A-PET",
   "city": "Moorhead",
   "ein": "450404057",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 4
  },
  {
   "name": "ARROWHEAD ANIMAL RESCUE",
@@ -1390,14 +1389,8 @@
   "name": "PAUSE 4 PAWS",
   "city": "Plymouth",
   "ein": "452865854",
-  "status": "todo",
-  "q": 1,
-  "note": "Candidate site crow-wolf-rm5c.squarespace.com appeared in results but could not be read (page reader dispatch refused); recheck",
-  "saw": [
-   "charitynavigator.org",
-   "petfinder.com",
-   "crow-wolf-rm5c.squarespace.com (unverified)"
-  ]
+  "status": "done",
+  "q": 1
  },
  {
   "name": "REDWOOD AREA FRIENDS OF THE ANIMAL SHELTER",
@@ -1410,9 +1403,8 @@
   "name": "NO DOG LEFT BEHIND",
   "city": "Princeton",
   "ein": "452953879",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 5
  },
  {
   "name": "ADOPT ME DOG RESCUE",
@@ -1463,7 +1455,8 @@
   "name": "BLUE SKY RESCUE OF MINNESOTA",
   "city": "Wayzata",
   "ein": "455302065",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "INTERNATIONAL OWL CENTER",
@@ -1543,7 +1536,8 @@
   "name": "COTTONWOOD COUNTY ANIMAL RESCUE",
   "city": "Windom",
   "ein": "464129719",
-  "status": "todo"
+  "status": "done",
+  "q": 4
  },
  {
   "name": "BASILS CRADLE INC",
@@ -2029,7 +2023,8 @@
   "name": "WARRIOR DOG RESCUE",
   "city": "Shakopee",
   "ein": "822874036",
-  "status": "todo"
+  "status": "done",
+  "q": 6
  },
  {
   "name": "ADOPT A HUSKY MINNESOTA",
@@ -2273,9 +2268,8 @@
   "name": "THREE CROSSES FOUNDATION",
   "city": "Rosemount",
   "ein": "844686955",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "not_rescue",
+  "q": 1
  },
  {
   "name": "JACKSON COUNTY ANIMAL PROTECTION SOCIETY",
@@ -2519,7 +2513,8 @@
   "name": "WINDY KITTY COMMUNITY RESCUE",
   "city": "Tyler",
   "ein": "921028321",
-  "status": "todo"
+  "status": "done",
+  "q": 4
  },
  {
   "name": "MIDWEST DOGO ARGENTINO RESCUE INC",

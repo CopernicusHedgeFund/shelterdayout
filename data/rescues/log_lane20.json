@@ -253,5 +253,23 @@
    "MN": 88,
    "HI": 80
   }
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 20,
+  "state": "MN",
+  "step": "3b search method",
+  "groups_checked": 69,
+  "searches_run": 126,
+  "records_saved": 61,
+  "with_url": 56,
+  "name_only": 60,
+  "not_rescue": 8,
+  "todo_left": {
+   "OK": 0,
+   "MN": 19,
+   "HI": 80
+  },
+  "note": "OK already finished. WebSearch returned HTTP 429 rate limit after about 126 searches and still refused after a 75 second wait, so the remaining 19 MN groups (each had one directory-only search) and all of HI were left todo. Fortunate Feline (Pine City), Matty's Heart & Soul and Adopt Me Dog Rescue left todo with unverified candidate sites (wixsite.com site was a Canadian group; adoptmedog.org was an auto-generated page). Freedom Ride Rescue (Chisholm) not the NC group at freedom-ride.org. Page reader could not read werfurr.org, aarl.dudaone.com, charliesrescue.square.site (saved with url and reread true)."
  }
 ]
