@@ -563,5 +563,23 @@
    "DC": 0
   },
   "note": "lane 9 done: no groups left. Re-read search_lanes (NJ, IA, DE, DC), no todo rows; no pending reread/guessed parts needing records. No searches run."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 9,
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "NJ": 0,
+   "IA": 0,
+   "DE": 0,
+   "DC": 0
+  },
+  "note": "lane 9 done: no groups left. Re-read search_lanes (NJ, IA, DE, DC): no todo rows; guessed/reread parts all already handled (NJ Tommy's Cats reread_done). No searches run."
  }
 ]
