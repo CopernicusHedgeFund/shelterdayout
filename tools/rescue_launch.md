@@ -42,3 +42,15 @@ dates are never copied, only linked. These count as part of the frozen structure
   itself). Top menu and footer link to petinsurancedatabase.com ("Pet insurance"), as on the shelter sites. This is the one
   cross-site menu link Ward asked for; there are still none to the shelter sites.
 - Shop and insurance clicks are kept out of the impact count.
+
+## Search engines (added Dec 8 2026)
+Built in: one sitemap with a true last-changed date per page (`dist_rescue/lastmod.json` keeps a fingerprint of each page, so a
+date moves only when the page's content does), `urls.txt`, the IndexNow key file, and `BingSiteAuth.xml` (same Bing account as
+the shelter sites). Every page is in the sitemap and within two clicks of the home page.
+On launch day, once the site answers on its own address:
+1. Bing Webmaster Tools: add petrescuenearme.com (the auth file is already in place) and submit `/sitemap.xml`.
+2. Google Search Console: add the property. A domain property needs a DNS record at Ward's registrar; a URL-prefix property can
+   be verified with a file placed in the site. Either way it is done in Ward's Google account, with his go-ahead. Submit
+   `/sitemap.xml` and add `petrescuenearme.com` to `PROPS` in `tools/gsc_daily.py`.
+3. Run the IndexNow workflow once with all=1. After that it announces changed pages by itself (it skips this site until
+   `data/rescues/rescue_live.json` exists).

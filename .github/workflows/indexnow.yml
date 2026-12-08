@@ -5,11 +5,11 @@ name: IndexNow ping
 on:
   push:
     branches: [main]
-    paths: ["dist/lastmod.json", "dist_adopt/lastmod.json"]
+    paths: ["dist/lastmod.json", "dist_adopt/lastmod.json", "dist_rescue/lastmod.json"]
   workflow_dispatch:
     inputs:
       all:
-        description: "1 = submit every URL of both sites"
+        description: "1 = submit every URL of every live site"
         required: false
 
 concurrency:
@@ -35,6 +35,9 @@ jobs:
           import json, os, re, subprocess, urllib.request
           key = re.search(r'INDEXNOW_KEY = "([0-9a-f]+)"', open("build.py").read()).group(1)
           sites = {"dist": "https://shelterdayout.com", "dist_adopt": "https://shelteradoption.com"}
+          # the rescue site joins once it is live (data/rescues/rescue_live.json is written on launch day)
+          if os.path.exists("data/rescues/rescue_live.json") and os.path.exists("dist_rescue/lastmod.json"):
+              sites["dist_rescue"] = "https://petrescuenearme.com"
           for folder, site in sites.items():
               cur = json.load(open(f"{folder}/lastmod.json"))
               prev = {}

@@ -7,7 +7,7 @@ stays frozen: after launch only listings data and one or two guides a month chan
 
     python3 rescue_site.py          build dist_rescue/
 """
-import html, json, math, os, re, shutil, sys
+import hashlib, html, json, math, os, re, shutil, sys
 from datetime import date
 from pathlib import Path
 
@@ -257,10 +257,17 @@ def page(title, desc, body, path, head=""):
 {TRACK}</body></html>"""
 
 
+HASHES = {}        # page address -> fingerprint of its content, so the sitemap can say truthfully when each page last changed
+PREV_LASTMOD = {}  # the fingerprints and dates from the build before this one
+INDEXNOW_KEY = "31de02e2d1ad0d69c5434587a63bcb12"   # public by design, same key as the shelter sites: IndexNow checks this file at the site root
+
+
 def write(path, content):
     f = DIST / path.strip("/") / "index.html" if path.endswith("/") else DIST / path.lstrip("/")
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(content, encoding="utf-8")
+    if path.endswith("/"):
+        HASHES[path] = hashlib.sha1(content.encode("utf-8")).hexdigest()[:12]
 
 
 def ld(obj):
@@ -1612,7 +1619,17 @@ Name, city and state, the animals it takes, whether it is foster-based, adoption
 {BRAND} is not a rescue and does not handle adoptions. It lists rescue groups, not individual animals. Corrections: {SITE}/contact/
 """, encoding="utf-8")
     last = {f"/rescue/{r['slug']}/": r["checked_on"] for r in GOOD if re.fullmatch(r"\d{4}-\d\d-\d\d", str(r.get("checked_on") or ""))}
-    urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{last.get(p, TODAY)}</lastmod></url>" for p in sorted(set(PAGES)))
+    # A page keeps its date until its content really changes; search engines trust dates that behave this way.
+    lastmod = {}
+    for p in sorted(set(PAGES)):
+        old = PREV_LASTMOD.get(p) or {}
+        d = old["d"] if old.get("h") == HASHES.get(p) and old.get("d") else (TODAY if PREV_LASTMOD else min(last.get(p, TODAY), TODAY))
+        lastmod[p] = {"h": HASHES.get(p, ""), "d": d}
+    (DIST / "lastmod.json").write_text(json.dumps(lastmod, separators=(",", ":"), sort_keys=True), encoding="utf-8")
+    (DIST / "urls.txt").write_text("".join(f"{SITE}{p}\n" for p in sorted(lastmod)), encoding="utf-8")
+    (DIST / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
+    (DIST / "BingSiteAuth.xml").write_text(seo.BING_AUTH, encoding="utf-8")
+    urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{lastmod[p]['d']}</lastmod></url>" for p in sorted(lastmod))
     (DIST / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n', encoding="utf-8")
     host = SITE.split("//", 1)[1]
     (DIST / ".htaccess").write_text(f"""ErrorDocument 404 /404.html
@@ -1646,6 +1663,10 @@ ExpiresByType application/json "access plus 1 hour"
 
 
 def main():
+    try:
+        PREV_LASTMOD.update(json.loads((DIST / "lastmod.json").read_text()))
+    except Exception:
+        pass
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
