@@ -703,5 +703,24 @@
    "VT": 0
   },
   "note": "Re-read search_lanes; no todo rows in any lane-14 state; all guessed and second-read items already handled. Lane 14 done: no groups left."
+ },
+ {
+  "date": "2026-12-08-r11",
+  "lane": 14,
+  "state": "SC/CT/LA",
+  "step": "search method 3b",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "SC": 0,
+   "CT": 0,
+   "LA": 0
+  },
+  "note": "Re-read search_lanes (lane 14 = SC, CT, LA); no todo rows, no pending guessed or second-read items. Lane 14 done: no groups left."
  }
 ]
