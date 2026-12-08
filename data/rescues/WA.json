@@ -3827,22 +3827,20 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "822940308",
-  "state": "WA",
-  "org": "One Animal World Foundation",
-  "city": "La Center",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "471021261",
   "state": "WA",
   "org": "Pacific Animal Society",
   "city": "La Center",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://pacificanimalsociety.org",
+  "adopt_url": "https://www.petfinder.com/member/us/wa/la-center/pacific-animal-society-wa613/",
+  "animals": "Dogs, Cats",
+  "founded": 2014,
+  "foster_based": true,
+  "serves": "Southwest Washington",
+  "about": "Pacific Animal Society is a small, all-volunteer, foster-based dog and cat rescue in Southwest Washington that has been helping animals since 2014. Its site invites visitors to meet its adoptable animals through its Petfinder listing and to submit an application to adopt. Animals live in foster homes rather than a shelter building, and the group is funded by donations through PayPal."
  },
  {
   "ein": "923035163",
@@ -3850,8 +3848,44 @@
   "org": "Sacred Pawz Rescue",
   "city": "La Center",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.sacredpawz.org/",
+  "adopt_url": "https://www.sacredpawz.org/ourdogs",
+  "apply_url": "https://www.sacredpawz.org/apply",
+  "foster_url": "https://www.sacredpawz.org/foster",
+  "events_url": "https://www.sacredpawz.org/upcoming-events",
+  "donate_url": "https://www.sacredpawz.org/donate",
+  "animals": "Dogs",
+  "foster_based": true,
+  "fees": "Puppies under one year $450; puppies over one year $350",
+  "fee_table": [
+   {
+    "who": "Puppies under 1 year",
+    "fee": "$450"
+   },
+   {
+    "who": "Dogs over 1 year",
+    "fee": "$350"
+   }
+  ],
+  "included": [
+   "health certificates for dogs brought from California or Texas",
+   "heartworm testing",
+   "Distemper/Parvo vaccines",
+   "dewormer",
+   "flea and tick treatment",
+   "spay/neuter as needed"
+  ],
+  "sources": "Shelter dogs from Washington, Oregon, California and Texas",
+  "transport": "Brings dogs up from California and Texas with health certificates",
+  "about": "Sacred Pawz Rescue is a foster-based dog rescue in La Center, Washington that saves shelter dogs, including dogs brought up from California and Texas, and places them in foster homes until adopted. The adoption fee is $450 for puppies under a year and $350 for older dogs. Adopters start by contacting the rescue about a specific dog and where they live, then complete an application and an adoption contract, and the rescue says this takes about three days on average.",
+  "process": [
+   "Contact the rescue about the dog you want and where you live.",
+   "Complete the adoption application.",
+   "Sign the adoption contract and pay the fee.",
+   "Take the dog home, usually about three days after you begin."
+  ]
  },
  {
   "ein": "383790658",
@@ -3859,8 +3893,36 @@
   "org": "Collar Of Hope",
   "city": "Olalla",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.collarofhope.org/",
+  "adopt_url": "https://www.collarofhope.org/animals/browse?Status=Available",
+  "apply_url": "https://www.collarofhope.org/forms/",
+  "foster_url": "https://www.collarofhope.org/forms/",
+  "donate_url": "https://www.collarofhope.org/info/donate",
+  "events_url": "https://www.collarofhope.org/info/events",
+  "animals": "Dogs, Cats",
+  "focus": "all-breed dogs, plus cats",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "founded": 2013,
+  "email_main": "collarofhoperescue@gmail.com",
+  "mailing": "PO Box 518, Olalla, WA 98359",
+  "zip": "98359",
+  "fees": "Adoption fees range from $100 to $500: seniors and special-needs on the lower end, purebreds, puppies and long-haired dogs on the higher end",
+  "requirements": [
+   "pre-approved application before meeting any pet",
+   "vet reference when you have pets",
+   "everyone in the home and the dogs must attend the meet"
+  ],
+  "meet": "There is no facility to visit; animals are met after pre-approval in volunteer foster homes.",
+  "about": "Collar of Hope is an all-volunteer, all-breed home-based rescue in Olalla, Washington, that has placed animals since August 2013. Its dogs and cats stay in volunteer foster homes, so there is no facility to visit and pets can be met only after an application is pre-approved. Adoption fees range from $100 to $500, lower for seniors and special-needs animals. It holds fundraisers such as a wine-tasting event in Gig Harbor. Anyone seeking a dog rescue in Olalla or the Gig Harbor area applies online.",
+  "process": [
+   "Complete the dog or cat adoption application online.",
+   "Have your references and veterinarian contacted.",
+   "Meet the animal with everyone in the home once pre-approved.",
+   "Sign the adoption contract and pay the non-refundable fee in cash or check."
+  ]
  },
  {
   "ein": "843102640",
@@ -4316,8 +4378,33 @@
   "org": "Forgotten Dogs Rescue",
   "city": "Richland",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.forgottendogsrescue.com/",
+  "adopt_url": "https://www.forgottendogsrescue.com/adopt",
+  "apply_url": "https://www.forgottendogsrescue.com/adoption-application",
+  "foster_url": "https://www.forgottendogsrescue.com/foster",
+  "volunteer_url": "https://www.forgottendogsrescue.com/volunteer",
+  "donate_url": "https://www.forgottendogsrescue.com/donations",
+  "events_url": "https://www.forgottendogsrescue.com/event-list",
+  "animals": "Dogs",
+  "focus": "homeless and medical-needs dogs",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "email_main": "info@forgottendogsrescue.com",
+  "sources": "Mostly Washington shelters, especially in Eastern Washington",
+  "serves": "Washington State plus parts of Canada, Oregon and Idaho",
+  "home_visit": true,
+  "trial_adoption": "Two-week trial period for adult dogs",
+  "return_policy": "Adopters must return the dog to the rescue at any point in its life if they cannot keep it; stated in the contract.",
+  "about": "Forgotten Dogs Rescue is a foster-based dog rescue in Richland, Washington, that saves homeless dogs and dogs with medical needs, mostly from Eastern Washington shelters, and places them in foster homes. It matches adopters through an application, reference and vet calls, a home visit and an introduction to the foster family. Adult dogs have a two-week trial, and the contract requires adopters to return a dog they cannot keep. Adoptable dogs are listed on Petfinder and Facebook.",
+  "process": [
+   "Find a dog on Petfinder or Facebook and submit an application.",
+   "The rescue calls your vet and personal references.",
+   "A board member or volunteer visits your home with the household present.",
+   "Connect with the foster and meet the dog with the foster family.",
+   "Sign the adoption contract and pay the fee."
+  ]
  },
  {
   "ein": "993403739",
@@ -4365,28 +4452,10 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "415120692",
-  "state": "WA",
-  "org": "Kodas Legacy Foundation",
-  "city": "Yelm",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "460850107",
   "state": "WA",
   "org": "Little Angels Pet Rescue",
   "city": "Yelm",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "010919961",
-  "state": "WA",
-  "org": "Prevent Homeless Pets",
-  "city": "Benton City",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -4559,22 +4628,59 @@
   "org": "Oasis For Animals",
   "city": "Langley",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://oasisforanimals.org",
+  "adopt_url": "https://oasisforanimals.org/about-our-animals/adoptions.html",
+  "donate_url": "https://oasisforanimals.org/make-a-donation.html",
+  "animals": "Dogs, Cats",
+  "focus": "no-kill rescue on Whidbey Island with TNR and spay/neuter",
+  "nonprofit": "501(c)(3)",
+  "founded": 2001,
+  "foster_based": true,
+  "phone": "360-321-4142",
+  "fees": "Adult cats $90 without microchip, $95 with microchip; kittens $95; dogs $100-$200",
+  "fee_table": [
+   {
+    "who": "Adult cat without microchip",
+    "fee": "$90"
+   },
+   {
+    "who": "Adult cat with microchip",
+    "fee": "$95"
+   },
+   {
+    "who": "Kitten",
+    "fee": "$95"
+   },
+   {
+    "who": "Dog",
+    "fee": "$100-$200"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "deworming",
+   "feline leukemia and FIV testing for cats"
+  ],
+  "adopt_area_rule": "Does not ship animals to adopters",
+  "sources": "Rescue groups, overburdened shelters, area veterinarians, owner surrenders when possible, and feral kittens it tames",
+  "services": [
+   "TNR",
+   "low-cost spay/neuter"
+  ],
+  "about": "Oasis for Animals is a no-kill animal rescue in Langley, Washington, established in December 2001. It has no shelter building; animals live in a network of volunteer foster homes. It mostly takes animals about to be euthanized at shelters, plus animals from rescue groups, vets and owners, and tames feral kittens for adoption. It also runs a trap-neuter-return program. Adopters complete a cat or dog application or phone the rescue, and adoption fees range from $90 to $200.",
+  "process": [
+   "Look at available animals on the group's Petfinder page.",
+   "Fill out the cat or dog adoption application, or call the rescue.",
+   "Meet the animal and complete the adoption; animals are not shipped."
+  ]
  },
  {
   "ein": "825180852",
   "state": "WA",
   "org": "Pacific Northwest Cattle Dog Rescue",
-  "city": "Mount Vernon",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "455189936",
-  "state": "WA",
-  "org": "Skagit Animals In Need",
   "city": "Mount Vernon",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -4635,8 +4741,22 @@
   "org": "Pawsitive Animal Impact Rescue",
   "city": "Port Angeles",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.pawsitiveanimalimpact.org/",
+  "adopt_url": "https://www.pawsitiveanimalimpact.org/adopt",
+  "animals": "Dogs, Cats",
+  "focus": "low-cost spay/neuter plus sheltering and rehoming",
+  "nonprofit": "501(c)(3)",
+  "email_main": "pair.clallam@gmail.com",
+  "phone": "360-775-6648",
+  "serves": "Port Angeles and Clallam County",
+  "services": [
+   "low-cost spay/neuter clinics",
+   "vaccinations",
+   "microchipping"
+  ],
+  "about": "Pawsitive Animal Impact Rescue, known as PAIR, is a Port Angeles, Washington nonprofit that works to reduce unwanted animals through low-cost spay and neuter clinics, shelter for homeless dogs and cats, and rehoming. Its clinics offer sterilization, vaccines and microchips for pets from lower-income families and are held in donated community space. People who want to adopt a cat or dog in Port Angeles contact the group by email."
  },
  {
   "ein": "263626034",
@@ -4680,8 +4800,24 @@
   "org": "Pacos Rescue Network",
   "city": "Redmond",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://pacosrescuenetwork.org",
+  "adopt_url": "https://pacosrescuenetwork.org/adopt",
+  "foster_url": "https://pacosrescuenetwork.org/foster",
+  "donate_url": "https://pacosrescuenetwork.org/donate",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "irs_since": "2017",
+  "foster_based": true,
+  "email_main": "info@pacosrescuenetwork.org",
+  "about": "Pacos Rescue Network is a volunteer-driven nonprofit in Redmond, Washington, recognized by the IRS since 2017. It rescues abandoned, lost or abused dogs and cats, often working with shelters and lost-pet networks, gives them medical care and behavioral training in foster homes, and rehomes them. Its site lists the animals available, filterable by species, age and size. Adoption involves an application, a conversation with the team and support after placement, so people seeking a rescue dog in Redmond start with an application.",
+  "process": [
+   "Browse the available dogs and cats and choose an animal.",
+   "Submit an adoption application for that animal.",
+   "Talk with the rescue team.",
+   "Complete the adoption and receive support after placement."
+  ]
  },
  {
   "ein": "911647180",

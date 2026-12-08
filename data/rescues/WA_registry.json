@@ -1941,13 +1941,15 @@
   "name": "One Animal World Foundation",
   "city": "La Center",
   "ein": "822940308",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "benevity.org",
    "petfinder.com",
    "ifaw.org"
-  ]
+  ],
+  "note": "International grant-making foundation for animal advocacy; no adoptions.",
+  "from_guess": true
  },
  {
   "name": "Pacific Animal Society",
@@ -1959,7 +1961,8 @@
    "petfinder.com",
    "benevity.org",
    "sniffspot.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Sacred Pawz Rescue",
@@ -1971,7 +1974,8 @@
    "adoptapet.com",
    "petfinder.com",
    "gofundme.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Collar Of Hope",
@@ -1983,7 +1987,8 @@
    "adoptapet.com",
    "kitsapgreatgive.org",
    "werescue.pet"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Gundogz Rescue",
@@ -2038,7 +2043,8 @@
    "petfinder.com",
    "bestfriends.org",
    "wagives.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Tri-City Dog Park Society",
@@ -2267,12 +2273,14 @@
   "name": "Kodas Legacy Foundation",
   "city": "Yelm",
   "ein": "415120692",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "zeffy.com",
    "gofundme.com"
-  ]
+  ],
+  "note": "Grants to families for dog cancer treatment; no adoptions.",
+  "from_guess": true
  },
  {
   "name": "Little Angels Pet Rescue",
@@ -2317,13 +2325,15 @@
   "name": "Prevent Homeless Pets",
   "city": "Benton City",
   "ein": "010919961",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "alleycat.org",
    "1027kord.com",
    "charitynavigator.org"
-  ]
+  ],
+  "note": "Low-cost spay/neuter clinic; site says it is not a shelter or rescue.",
+  "from_guess": true
  },
  {
   "name": "Washington Boxer Rescue",
@@ -2620,7 +2630,8 @@
    "adoptapet.com",
    "guidestar.org",
    "savearescue.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Friends For Life Animal Rescue",
@@ -2644,13 +2655,15 @@
   "name": "Skagit Animals In Need",
   "city": "Mount Vernon",
   "ein": "455189936",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "causeiq.com"
-  ]
+  ],
+  "note": "Horses and livestock rescue only.",
+  "from_guess": true
  },
  {
   "name": "Animals In Need",
@@ -2738,7 +2751,8 @@
    "petfinder.com",
    "givebutter.com",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Pet Posse",
@@ -2805,7 +2819,8 @@
    "adoptapet.com",
    "petfinder.com",
    "petsmartcharities.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Seattle Purebred Dog Rescue",
