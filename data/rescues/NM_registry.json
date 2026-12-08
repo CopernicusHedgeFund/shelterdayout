@@ -2006,13 +2006,21 @@
   "name": "SANTA FE ANIMAL SAVIORS",
   "city": "Santa Fe",
   "ein": "364589354",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "sharenm.org",
+   "groundworksnm.org"
+  ]
  },
  {
   "name": "SANTA FE ANIMAL SHELTER INC",
   "city": "Santa Fe",
   "ein": "856000484",
-  "status": "todo"
+  "status": "existing",
+  "note": "Santa Fe Animal Shelter & Humane Society (our sweep listing)",
+  "q": 3
  },
  {
   "name": "SANTA FE CAT CAFE RESCUE",
@@ -2042,7 +2050,13 @@
   "name": "REZROADS RESCUE",
   "city": "Shiprock",
   "ein": "923670019",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "guidestar.org",
+   "bonfire.com"
+  ]
  },
  {
   "name": "END OF THE ROAD RANCH",
@@ -2072,13 +2086,23 @@
   "name": "LUCKY CAT HAVEN",
   "city": "Silver City",
   "ein": "334288758",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "newmexico.org",
+   "sharenm.org"
+  ]
  },
  {
   "name": "NM BARC",
   "city": "Silver City",
   "ein": "994886998",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ANIMAL PROTECTIVE ASSOCIATION OF SOCORRO",
@@ -2120,13 +2144,25 @@
   "name": "LAP DOG RESCUE OF NEW MEXICO",
   "city": "Tijeras",
   "ein": "850477845",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "halepetdoor.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "MASLENA RESCUE FOUNDATION",
   "city": "Tijeras",
   "ein": "872821198",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "greatnonprofits.org",
+   "change.org"
+  ]
  },
  {
   "name": "ROOTS ANIMAL SANCTUARY",
@@ -2175,19 +2211,37 @@
   "name": "COMPANION ANIMAL ACTION TEAM",
   "city": "Williamsburg",
   "ein": "455639740",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "sierracountycitizen.org",
+   "sharenm.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "MDTCAT RESCUE",
   "city": "Williamsburg",
   "ein": "853426240",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "rescueme.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SIERRA COUNTY HUMANE SOCIETY INC",
   "city": "Williamsburg",
   "ein": "850383202",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "groundworksnm.org",
+   "deserthavenanimalrefuge.blogspot.com (2012 blog only)"
+  ]
  },
  {
   "name": "HORSESHOE CANYON RESCUE RANCH",
