@@ -1533,7 +1533,11 @@
   "name": "NATIONAL ANIMAL CONTROL ASSOCIATION",
   "city": "Lindsborg",
   "ein": "742158707",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "nacanet.org"
+  ]
  },
  {
   "name": "BARKIN DOGS RESCUE INC",
@@ -1595,7 +1599,13 @@
   "name": "SRL INC",
   "city": "Minneapolis",
   "ein": "275363656",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "benevity.org"
+  ]
  },
  {
   "name": "BOOT HILL LIFELINE RESCUE INC",
@@ -1608,7 +1618,13 @@
   "name": "ANIMALKIND INC",
   "city": "Mission Woods",
   "ein": "743105423",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "guidestar.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "DIRT ROAD RESCUE INC",
@@ -1626,19 +1642,35 @@
   "name": "BLESS THE BEASTS INC",
   "city": "Nickerson",
   "ein": "030491943",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "gudsy.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "SARAS SAVES K9 RESCUE",
   "city": "Oakley",
   "ein": "994453518",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "OSAGE FRIENDS FOR FELINES TNR",
   "city": "Osage City",
   "ein": "921812662",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "chewy.com"
+  ]
  },
  {
   "name": "PRAIRIE PAWS ANIMAL SHELTER INC",
@@ -1651,13 +1683,24 @@
   "name": "WIGGLEBUTTS AUSSIE RESCUE INC",
   "city": "Parker",
   "ein": "814853031",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PROUD ANIMAL LOVERS SHELTER",
   "city": "Parsons",
   "ein": "271466070",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "LL DOG RESCUE",
@@ -1682,19 +1725,35 @@
   "name": "3 CORNERS CANINE RESCUE",
   "city": "Russell",
   "ein": "994534467",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "REDEMPTION ANIMAL RESCUE",
   "city": "S Hutchinson",
   "ein": "993480880",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "hutchpost.com"
+  ]
  },
  {
   "name": "COMMUNITY ANIMAL PROTECTION SOCIETY",
   "city": "Sabetha",
   "ein": "900433741",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "guidestar.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "CHEYENNE COUNTY WILDLIFE INC",
@@ -1706,49 +1765,95 @@
   "name": "BROKEN FENCE RANCH AND RESCUE INC",
   "city": "Salina",
   "ein": "881505678",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "501c3lookup.org",
+   "grantable.co"
+  ]
  },
  {
   "name": "MIDWEST MISFITS ANIMAL RESCUE ASSOCIATION",
   "city": "Scranton",
   "ein": "834676706",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "propublica.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "HEARTSTRINGS ANIMAL ADVOCATES INC",
   "city": "Severy",
   "ein": "813637707",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "benevity.org"
+  ]
  },
  {
   "name": "ALWAYS & FUREVER MIDWEST ANIMAL SANCTUARY INC",
   "city": "Spring Hill",
   "ein": "815468682",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "zeffy.com",
+   "issuu.com"
+  ]
  },
  {
   "name": "FRIENDS OF ANIMALS RICE COUNTY INC",
   "city": "Sterling",
   "ein": "481103521",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "HOLD MY PAW FOUNDATION",
   "city": "Stilwell",
   "ein": "425098369",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "kshumane.org"
+  ]
  },
  {
   "name": "FUREVER FRIENDS HUMANE SOCIETY OF GRANT COUNTY",
   "city": "Ulysses",
   "ein": "873877428",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "501c3lookup.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "JEFFERSON COUNTY HUMANE SOCIETY INCORPORATED",
   "city": "Valley Falls",
   "ein": "481198810",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "SHOOTING STAR EQUINE RESCUE INC",
@@ -1760,7 +1865,13 @@
   "name": "PURPLE POWER ANIMAL WELFARE SOCIETY INC",
   "city": "Wamego",
   "ein": "462496718",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "WELLINGTON HUMANE SOCIETY INC",
@@ -1779,6 +1890,12 @@
   "name": "WHITEWATER KS COMMUNITY CATS INC",
   "city": "Whitewater",
   "ein": "831808520",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "gudsy.org",
+   "charitynavigator.org"
+  ]
  }
 ]
