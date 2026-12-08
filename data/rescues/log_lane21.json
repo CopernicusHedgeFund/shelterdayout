@@ -269,5 +269,19 @@
   "todo_left": 36,
   "searches": 46,
   "note": "Pre-read parts for NV/KS/ID/SD already finished. No own website found for any group (directory results only: petfinder, adoptapet, chewy, bestfriends). 1 grant-making trust and 1 TNR-only group marked not_rescue. Page reader not needed (no own sites found). Stopped when WebSearch returned HTTP 429 rate limit (retried once after 65s, still refused); KS 36, ID 54, SD 33 left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "KS",
+  "step": "3b search",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 123,
+  "searches": 3,
+  "note": "NV has no todo left. WebSearch returned HTTP 429 rate limit on repeated tries over ~4 minutes (3 searches answered, 1 each for Misty's Misfits, Northwest Kansas Animal Shelter, Furry Angels; not enough to finish any group). Stopped; all groups left todo (KS 36, ID 54, SD 33)."
  }
 ]
