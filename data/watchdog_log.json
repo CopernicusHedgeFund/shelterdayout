@@ -591,5 +591,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 07:58Z-10:33Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks next 2027-01-01; no monthly/quarterly commits since 2026-12-01). All 50 commits in the last 3 h are Rescue research lanes plus the copycat watch, outside watchdog scope. Data: 0 conflict markers, all data JSON loads; sweep files 0 duplicates (org+city); 68 events with start before 2026-12-08 ET, all still running (end on or after today), 0 ended events to remove. Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups (HOLD), 555 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach (snapshot 10:36:55Z): 240 shelters emailed, 24 press pitches sent; by_day 2026-12-07 {shelters 40, press 15}; today's send window not open yet. No email."
+ },
+ {
+  "at": "2026-12-08T12:52Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 09:48Z-12:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks next 2027-01-01; no monthly/quarterly commits since 2026-12-01). All 50 commits in the last 3 h are Rescue research lanes, outside watchdog scope. Data: 0 conflict markers, all data JSON loads; sweep files 0 duplicates (org+city); 68 events with start before 2026-12-08 ET, all still running, 0 ended events to remove. Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups (HOLD), 555 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach: 240 shelters emailed, 24 press pitches sent; by_day 2026-12-07 {shelters 40, press 15}; today's send window (14:00Z) not open yet. No email."
  }
 ]
