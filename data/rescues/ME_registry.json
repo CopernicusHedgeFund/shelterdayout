@@ -192,7 +192,11 @@
   "name": "MAINE GREYHOUND PLACEMENT SERVICE",
   "city": "Augusta",
   "ein": "043387579",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "own-site-found: www.greyhoundplacement.com"
+  ]
  },
  {
   "name": "HOME FOR UNWANTED WAIFS INC",
@@ -283,7 +287,8 @@
   "name": "MAINELY RAT RESCUE",
   "city": "Auburn",
   "ein": "261315302",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "rats"
  },
  {
   "name": "COASTAL MAINE GREAT DANE RESCUE",
@@ -516,7 +521,8 @@
   "name": "ROCKBIRD REFUGE",
   "city": "Buxton",
   "ein": "423750539",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "birds"
  },
  {
   "name": "4R ANIMAL SHELTER",
@@ -630,7 +636,8 @@
   "name": "THOMASTON DOG PARK ASSOCIATION",
   "city": "Rockland",
   "ein": "472450762",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "dog park association"
  },
  {
   "name": "3 DOGS RESCUE",
@@ -664,7 +671,8 @@
   "name": "ACADIA BIRDING FESTIVAL",
   "city": "Yarmouth",
   "ein": "474761322",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "birding festival"
  },
  {
   "name": "NORTHBOUND HOUNDS",
@@ -695,7 +703,8 @@
   "name": "PREVENT EUTHANASIA THROUGH STERILIZATION PETS",
   "city": "Ripley",
   "ein": "562281871",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "spay/neuter-only by name"
  },
  {
   "name": "SHELTIE RESCUE OF SOUTHERN MAINE",
@@ -856,7 +865,11 @@
   "name": "ELLIES LEGACY ANIMAL FOUNDATION",
   "city": "Portland",
   "ein": "850908246",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "own-site-found: elafmaine.org"
+  ]
  },
  {
   "name": "MAPLE CREST FARM ANIMAL RESCUE",
@@ -1000,7 +1013,8 @@
   "name": "FIRST CALL THOROUGHBREDS OF MAINE",
   "city": "Auburn",
   "ein": "934641972",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horses"
  },
  {
   "name": "HALFWAY HOME PET RESCUE INC",

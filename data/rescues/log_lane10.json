@@ -478,5 +478,20 @@
   "note": "15 groups, 3 real WebSearch calls each, no own website found for any (directories/donation pages only). Stopped on context budget; rest left todo.",
   "pa_todo_left": 108,
   "mi_todo_left": 0
+ },
+ {
+  "date": "2026-12-08",
+  "state": "MI+ME",
+  "step": "3a-0 guessed parts 15-16, then ME search",
+  "groups_checked": 23,
+  "records_saved": 13,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 6,
+  "note": "MI guessed-site groups in parts 15-16 (20 groups): 13 full records, 6 not_rescue, 1 left name-only (Michigan Animal Adoption Network, pre-read pages too thin); parts 17-20 (24 groups) still to do. ME: 6 not_rescue by name, 2 own sites found by search saved url+reread (reader dispatch refused by the classifier; no fallback used), 4 groups had 2 searches and stay todo. Searches run: 13.",
+  "mi_guessed_left": 24,
+  "me_todo_left": 61,
+  "mi_todo_left": 0
  }
 ]
