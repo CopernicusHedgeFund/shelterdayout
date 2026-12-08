@@ -3041,34 +3041,75 @@
   "addr_pass": "2026-12-05"
  },
  {
-  "state": "GA",
-  "org": "Adopt A Golden Atlanta",
+  "org": "Adopt a Golden Atlanta",
   "city": "Atlanta",
-  "zip": "30342",
+  "url": "https://adoptagoldenatlanta.com",
+  "adopt_url": "https://adoptagoldenatlanta.com/adoptable-goldens/",
+  "foster_url": "https://adoptagoldenatlanta.com/how-you-can-help/foster/",
+  "donate_url": "https://adoptagoldenatlanta.com/how-you-can-help/donate/",
+  "animals": "Dogs",
+  "focus": "Golden retrievers and high golden mixes; foster-based",
+  "serves": "Atlanta area",
+  "foster_based": true,
+  "placed": "Over 5,000 dogs rescued",
+  "breeds": [
+   "Golden Retriever",
+   "golden mixes"
+  ],
+  "foster_terms": "Fosters need time for the dog (no more than 4 hours away at a time) and must be 24 or older and not a full-time student; permanent foster homes for special-needs dogs have medical bills paid",
+  "special": "Heartworm-positive and special-needs goldens; heartworm treatment sponsorships",
+  "facebook_url": "https://www.facebook.com/AdoptAGoldenAtlanta/",
+  "instagram_url": "https://www.instagram.com/adoptagoldenatl/",
+  "email_main": "info@adoptagoldenatlanta.com",
+  "phone": "404-364-5377",
+  "included": [
+   "spay/neuter",
+   "veterinary care",
+   "behavioral training if needed"
+  ],
+  "about": "Adopt a Golden Atlanta is a volunteer, 100 percent foster-based golden retriever rescue in Atlanta. It takes purebred goldens and high golden mixes, and a non-golden best friend can come along and be placed in the same home. Every dog gets an evaluation, spay or neuter, vet care and training if needed. The group says it has rescued more than 5,000 dogs. Adopters apply online, and applications are processed in the order received, which can take a few weeks.",
+  "process": [
+   "Submit the adoption application",
+   "Wait for review; applications are handled in the order received",
+   "Once approved, get matched with a golden that fits your home",
+   "Meet the dog and finalize the adoption"
+  ],
   "ein": "200188301",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Ahimsa House",
-  "city": "Atlanta",
-  "zip": "31106",
-  "ein": "311833734",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "GA",
   "org": "Atlanta Lab Rescue",
   "city": "Atlanta",
-  "zip": "30325",
+  "url": "https://atlantalabrescue.com",
+  "adopt_url": "https://atlantalabrescue.com/adopt/",
+  "animals": "Dogs",
+  "focus": "Labrador retrievers and large-breed mixes from overwhelmed shelters",
+  "serves": "Atlanta area",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "breeds": [
+   "Labrador Retriever",
+   "large breed mixes"
+  ],
+  "placed": "400+ adoptions a year",
+  "transport": "Transport team drives over 60,000 miles a year, over 20,000 of them helping other rescues",
+  "special": "Heartworm treatment, surgery and diagnostics such as MRI and ultrasound; vetting averages over $1,200 per dog",
+  "about": "Atlanta Lab Rescue rescues Labrador retrievers and large-breed mixes from overwhelmed shelters and abusive situations, rehabilitates them and places them in homes. The group reports about 400 adoptions a year and a daily roster of 50 or more dogs, with around 20 shown on the website at a time. It spends an average of more than $1,200 per dog on vetting, including heartworm treatment and diagnostics, and also helps other rescues with boarding and transport costs.",
+  "process": [
+   "Browse the adoptable dogs",
+   "Complete the adoption application",
+   "Interview with the adoption coordinator",
+   "Meet and greet with the dog",
+   "Finalize the adoption and pay the fee"
+  ],
   "ein": "331166905",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -3309,24 +3350,60 @@
   "irs_since": "1985-11"
  },
  {
-  "state": "GA",
-  "org": "Castoff Pet Rescue Inc",
+  "org": "Castoff Pet Rescue",
   "city": "Blairsville",
+  "url": "https://www.castoffpetrescue.org/",
+  "adopt_url": "https://www.castoffpetrescue.org/adopt-a-dog",
+  "animals": "Dogs, Cats",
+  "focus": "Dog and cat rescue with a shelter in the North Georgia mountains",
+  "serves": "Blairsville, Georgia and the Alpharetta area",
+  "founded": 2006,
+  "address": "240 Patton Place, Blairsville, GA 30512",
+  "zip": "30512",
+  "foster_based": false,
+  "about": "Castoff Pet Rescue is a dog and cat rescue in Blairsville, Georgia that began in 2006 with a few volunteers fostering in their homes, later turning an old boarding kennel into its first shelter. In 2025 it moved into a new facility on Patton Place. The group says it rescues and nurtures homeless dogs and cats, promotes spay and neuter, and supports other shelters, and it runs an Alpharetta foster group to reach more adopters and fosters.",
+  "reread": true,
   "ein": "204638911",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "zip": "30512"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Etowah Valley Humane Society Inc",
+  "org": "Etowah Valley Humane Society",
   "city": "Cartersville",
+  "url": "https://etowahvalleyhumane.org",
+  "animals": "Dogs, Cats",
+  "focus": "Humane society shelter with appointment-only adoptions",
+  "serves": "Cartersville and Bartow County, Georgia",
+  "foster_based": false,
+  "fees": "Dogs and puppies $250; cats and kittens $199",
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "shots",
+   "dewormer",
+   "flea treatment if needed",
+   "first vet visit",
+   "rabies vaccine",
+   "heartworm/FIV/feline leukemia tests when old enough"
+  ],
+  "email_main": "info@EtowahValleyHumane.org",
+  "phone": "770-383-3338",
+  "meet": "Adoptions are by appointment only with an approved application; you can book more than one visit.",
+  "about": "Etowah Valley Humane Society runs an animal shelter in Cartersville, Georgia. Adoptions are by appointment only: applicants fill out an application for a dog or cat, staff review it within 24 hours, and an email gives the result and a scheduling link for a visit. Fees are $250 for dogs and puppies and $199 for cats and kittens, covering spay or neuter, microchip, shots, deworming, a first vet visit and testing for heartworm, FIV and feline leukemia where age allows.",
+  "process": [
+   "View the adoptable pets online",
+   "Fill out an application for a dog or cat",
+   "Staff review the application within 24 hours",
+   "Schedule a visit through the emailed link",
+   "Pay the adoption fee and take your pet home"
+  ],
   "ein": "582261919",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "zip": "30120"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -3380,15 +3457,6 @@
  },
  {
   "state": "GA",
-  "org": "Anything Animal Foundation Corp",
-  "city": "Atlanta",
-  "ein": "814123583",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
   "org": "Atlanta Rescue Dog Cafe",
   "city": "Atlanta",
   "ein": "823388486",
@@ -3425,15 +3493,6 @@
  },
  {
   "state": "GA",
-  "org": "Cuddles Legacy",
-  "city": "Atlanta",
-  "ein": "452700885",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
   "org": "Family Furst Inc",
   "city": "Atlanta",
   "ein": "333858260",
@@ -3451,13 +3510,40 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Jumr Foundation Inc",
+  "org": "JUMR Foundation",
   "city": "Atlanta",
+  "url": "https://www.jumrfoundation.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Metro Atlanta cat and dog rescue building a sanctuary; rescue, reunification and rehoming",
+  "serves": "Atlanta and metro Atlanta",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "requirements": [
+   "Adopters 18 or older",
+   "Scheduled home visit",
+   "Background screening"
+  ],
+  "home_visit": true,
+  "services": [
+   "pet surrender requests",
+   "rescuer assistance",
+   "spay and neuter solutions",
+   "appointment and first-aid transport"
+  ],
+  "meet": "Meet the cat or dog in person and spend time together before applying.",
+  "about": "JUMR Foundation is a Georgia registered nonprofit that rescues stray, abandoned and surrendered cats and dogs in Atlanta and metro Atlanta. Alongside rescue and medical care it offers reunification, rehoming, pet-surrender requests and help for people who find animals. The group is raising money for a sanctuary with a mobile transport and first-aid unit. Adopters browse the animals on its site, meet them, apply, and then complete a home visit and background screening.",
+  "process": [
+   "View the available cats and dogs online",
+   "Meet the animal in person",
+   "Submit the pet adoption application",
+   "Complete a home visit and background screening",
+   "Prepare your home and take your pet home"
+  ],
   "ein": "394398189",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -3505,13 +3591,42 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Perfect Pets Rescue Inc",
+  "org": "Perfect Pets Rescue",
   "city": "Atlanta",
+  "url": "https://perfectpetsrescue.org",
+  "animals": "Dogs, Cats",
+  "focus": "Georgia shelter dogs and cats quarantined in Atlanta and adopted out in the Hudson Valley, New York",
+  "serves": "Hudson Valley area of New York, where the animals are adopted",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "fees": "About $420 adoption donation, depending on age and breed",
+  "included": [
+   "shots",
+   "deworming",
+   "fecal exam",
+   "spay/neuter",
+   "microchip",
+   "first flea and heartworm prevention",
+   "heartworm test for dogs over 6 months"
+  ],
+  "sources": "High-kill shelters in Georgia",
+  "transport": "Animals are quarantined and vetted in Atlanta, then transported to the Hudson Valley, New York for adoption",
+  "requirements": [
+   "Vet reference; call your vet to authorize them to speak with the rescue"
+  ],
+  "meet": "After approval, meet the animal; all animals live in foster homes and there is no shelter.",
+  "about": "Perfect Pets Rescue is an all-volunteer rescue licensed by the Georgia Department of Agriculture. It pulls dogs and cats from high-kill Georgia shelters, quarantines and vets them in Atlanta, and transports them to the Hudson Valley area of New York for adoption. All animals live with foster families rather than in a shelter. The group asks for an adoption donation of about $420 that covers vaccines, spay or neuter, microchip and parasite care, and it encourages applying before you see a pet you want.",
+  "process": [
+   "Submit a dog or cat application and vet reference",
+   "Application is approved",
+   "Arrange a meet and greet with a foster family",
+   "Complete the adoption agreement and pay the donation"
+  ],
   "ein": "263032898",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -3523,13 +3638,34 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Pounce De Leon Inc",
+  "org": "Pounce de Leon Cat Rescue",
   "city": "Atlanta",
+  "url": "https://www.pouncedeleon.org/",
+  "animals": "Cats",
+  "focus": "No-kill, volunteer cat rescue in foster homes",
+  "serves": "Metro Atlanta and Northwest Georgia",
+  "foster_based": true,
+  "fees": "$175 per cat; $150 each for a pair and for senior and special-needs cats",
+  "included": [
+   "spay/neuter",
+   "microchip registry",
+   "vaccinations",
+   "medical treatment"
+  ],
+  "meet": "Once approved, the group sets a time to meet the cat and answer questions.",
+  "about": "Pounce de Leon is a no-kill, volunteer-based cat rescue serving Metro Atlanta and Northwest Georgia. It rescues homeless and abandoned cats, including those in overcrowded shelters, and keeps them in foster homes with medical care until they are placed. Every cat is spayed or neutered, vaccinated and microchipped. The adoption fee is $175, or $150 each for pairs, seniors and special-needs cats, and the team aims to answer applications within 24 to 72 hours.",
+  "process": [
+   "Browse the adoptable cats on the website",
+   "Fill out an adoption application",
+   "Wait for the application to be processed (24 to 72 hours)",
+   "Meet the cat at a time the group sets up",
+   "Pay the fee and take your cat home"
+  ],
   "ein": "922933562",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -3838,31 +3974,91 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Releashed Rescue Inc",
+  "org": "Releashed Rescue",
   "city": "Cumming",
+  "url": "https://www.releashedrescue.com/",
+  "animals": "Dogs",
+  "focus": "Huskies and husky mixes, foster-based, with a sanctuary program for dogs deemed unadoptable",
+  "serves": "Georgia",
+  "foster_based": true,
+  "fees": "$100 adoption fee",
+  "included": [
+   "DHPP, bordetella and rabies vaccines",
+   "spay/neuter",
+   "microchip",
+   "heartworm free"
+  ],
+  "breeds": [
+   "Siberian Husky"
+  ],
+  "home_visit": true,
+  "email_main": "releashedrescue@gmail.com",
+  "special": "Sanctuary dogs: foster dogs judged unadoptable stay in care",
+  "about": "Releashed Rescue is a Cumming, Georgia rescue that takes in huskies and cares for them in foster homes, covering food, shelter, medical treatment, shots, spay or neuter and training. It asks a $100 adoption fee, which it says is below its real vet and boarding cost, and the fee includes vaccines, neuter, microchip and a heartworm-free test. After an application is reviewed the group calls to learn about your needs and schedules a home visit. It also keeps some unadoptable huskies as sanctuary dogs.",
+  "process": [
+   "Submit an adoption application",
+   "Application review and a call about your needs and preferences",
+   "Home visit",
+   "Meet the husky and pay the $100 fee"
+  ],
   "ein": "461357554",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Southern Cross German Shepherd Rescue Inc",
+  "org": "Southern Cross German Shepherd Rescue",
   "city": "Cumming",
+  "url": "https://www.southerncrossgsr.org/",
+  "animals": "Dogs",
+  "focus": "German shepherds, foster-based, Georgia and the Southeast",
+  "serves": "Georgia and the Southeast",
+  "foster_based": true,
+  "breeds": [
+   "German Shepherd"
+  ],
+  "email_main": "hello@southerncrossgermanshepherdrescue.org",
+  "phone": "770-883-0118",
+  "about": "Southern Cross German Shepherd Rescue is a foster-based rescue in Cumming that takes in German shepherds across Georgia and the Southeast. Dogs move from a shelter or surrender into a real foster home, where they decompress and show their personality for two weeks to two months before going to an adoptive family. The group asks for foster homes and volunteers and shares dog stories on its site.",
+  "reread": true,
   "ein": "261357988",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Wags And Wiggles Dog Rescue",
+  "org": "Wags and Wiggles Dog Rescue",
   "city": "Cumming",
+  "url": "https://www.wagsandwigglesdogrescue.org/",
+  "animals": "Dogs",
+  "focus": "Abused and neglected dogs from high-kill shelters and local dogs in need",
+  "serves": "Georgia; extra transport fees may apply by distance",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "fees": "$400 to $500 depending on age and breed, plus transport fees for distance",
+  "requirements": [
+   "Applicants 25 or older",
+   "Vet and landlord contact details on the application"
+  ],
+  "email_main": "wagsandwigglesdogrescue@gmail.com",
+  "phone": "770-265-2179",
+  "mailing": "PO Box 96, Cumming, GA 30040",
+  "zip": "30040",
+  "sources": "High-kill shelters and local dogs in need across Georgia",
+  "about": "Wags and Wiggles Dog Rescue is a Cumming, Georgia nonprofit that saves abused and neglected dogs from high-kill shelters and local dogs in need. Dogs stay in foster homes until matched. Adoption fees run $400 to $500 depending on age and breed, and distance transport can add a fee. Adopters must be 25 or older, give their vet and landlord contacts, and may be one of several applicants for the same dog, since the group picks the best match.",
+  "process": [
+   "Complete the adoption application with vet and landlord contacts",
+   "Rescue contacts you about next steps",
+   "Meet and greet with the applicant judged the best match",
+   "Pay the fee and sign the adoption"
+  ],
   "ein": "832778898",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -4148,15 +4344,6 @@
  },
  {
   "state": "GA",
-  "org": "Road Trip Home Animal Rescue",
-  "city": "Acworth",
-  "ein": "455455432",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
   "org": "Senior Paws & Furry Friends",
   "city": "Acworth",
   "ein": "261292278",
@@ -4183,13 +4370,41 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
   "org": "Albany Humane Society",
   "city": "Albany",
+  "url": "https://albanyhumane.org/",
+  "adopt_url": "https://albanyhumane.org/adoptable-animals",
+  "events_url": "https://albanyhumane.org/upcoming-events",
+  "donate_url": "https://albanyhumane.org/donate",
+  "volunteer_url": "https://service.sheltermanager.com/asmservice?account=zs1508&method=online_form_html&formid=31",
+  "animals": "Dogs, Cats",
+  "focus": "Open-admission shelter for Albany and Dougherty County; no-kill status reached 2020 to 2023",
+  "serves": "Albany and Dougherty County, Georgia",
+  "nonprofit": "501(c)(3)",
+  "foster_based": false,
+  "address": "1705 Oakridge Dr, Albany, GA 31707",
+  "zip": "31707",
+  "phone": "229-888-7387",
+  "surrender": "Open admission; asks a $50 fee per animal or litter surrendered by the public",
+  "sources": "Strays from the public, Albany city and Dougherty County animal control, and owner surrenders",
+  "services": [
+   "microchipping",
+   "humane education",
+   "spay/neuter initiatives"
+  ],
+  "meet": "Meet adoptable pets at the shelter after your application is approved and a volunteer phones you to arrange a meet and greet.",
+  "about": "Albany Humane Society is an open-admission animal shelter on Oakridge Drive in Albany, Georgia. It takes in strays from the public and from Albany and Dougherty County animal control, plus pets surrendered by owners, and houses around 200 animals at a time. The shelter says it reached no-kill status (90 percent live release) from 2020 through 2023. Besides adoptions it offers microchipping and humane education, and it asks for foster homes for dogs who need a place to wait for a family.",
+  "process": [
+   "Send an inquiry about the pet you like",
+   "A volunteer emails you an adoption application",
+   "Once approved, you get a call to arrange a meet and greet",
+   "Finalize the adoption at the shelter"
+  ],
   "ein": "237013884",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -4246,22 +4461,69 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "You Lucky Dog Rescue And Sanctuary",
+  "org": "You Lucky Dog Rescue",
   "city": "Alpharetta",
+  "url": "https://youluckydogrescue.org",
+  "adopt_url": "https://youluckydogrescue.org/adoptables",
+  "apply_url": "http://youluckydogrescue.org/adoption-application",
+  "foster_url": "https://youluckydogrescue.org/fostering",
+  "events_url": "http://youluckydogrescue.org/upcoming-adoption-events",
+  "animals": "Dogs",
+  "focus": "Dogs pulled from high-kill shelters in North Georgia and placed through foster homes",
+  "serves": "Georgia",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "fees": "Adoption fee $300 per dog",
+  "requirements": [
+   "Adopters must be 25 or older",
+   "Reference check",
+   "Home visit before the dog is placed",
+   "Other pets in the home must be spayed or neutered and up to date on shots",
+   "Signed adoption contract"
+  ],
+  "home_visit": true,
+  "included": [
+   "vet checkup and vaccinations",
+   "spay/neuter before adoption"
+  ],
+  "sources": "High-kill shelters in North Georgia",
+  "meet": "You meet a dog only after your application is complete, usually with its foster home.",
+  "about": "You Lucky Dog Rescue is an Alpharetta based dog rescue that pulls homeless and abandoned dogs from high-kill shelters in North Georgia. Each dog goes straight to a vet for vaccines and a checkup, is spayed or neutered if needed, and then lives in a foster home for training and socializing. The group asks adopters to read its Before You Adopt page, complete an application, pass a reference check and home visit, and sign a contract before a dog goes home.",
+  "process": [
+   "Read the Before You Adopt page",
+   "Complete the adoption application",
+   "Reference check and meeting with the dog",
+   "Home visit, often by the dog's foster",
+   "Sign the adoption contract and pay the fee"
+  ],
   "ein": "454038998",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
   "org": "Sumter Humane Society",
   "city": "Americus",
+  "url": "https://sumterhumanesociety.org",
+  "animals": "Dogs, Cats",
+  "focus": "Community shelter for Sumter County; transfers hundreds of animals to rescues",
+  "serves": "Sumter County, Georgia",
+  "founded": 1984,
+  "nonprofit": "501(c)(3)",
+  "foster_based": false,
+  "hours": "Mon, Tue, Thu, Fri 12:00-5:00; Sat 10:00-12:00; closed Wed and Sun",
+  "placed": "Over 200 local adoptions and 500 transfers to rescue facilities each year, as the site says",
+  "services": [
+   "Spay/Neuter Assistance Program"
+  ],
+  "about": "Sumter Humane Society in Americus, Georgia was founded in 1984 to care for orphaned cats and dogs in Sumter County. The shelter says it transfers more than 500 dogs and cats to rescue facilities across the United States each year and sends over 200 to new local homes, while its spay/neuter assistance program sterilizes more than 200 community-owned pets. It runs on an all-volunteer board, a small paid staff and volunteers, and receives city and county funding only to hold an animal five days.",
+  "reread": true,
   "ein": "581627436",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -4318,22 +4580,43 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Thats What Friends Are For",
-  "city": "Augusta",
-  "ein": "262223839",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
-  "org": "Meow Or Never",
-  "city": "Avondale Est",
+  "org": "Meow or Never",
+  "city": "Atlanta",
+  "url": "https://www.meowornever.org/",
+  "animals": "Cats",
+  "focus": "Trap-neuter-return and community cat care, with kittens and cats adopted out",
+  "serves": "Atlanta, Georgia",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "fees": "Kittens $125, adult cats $95; second fee waived for a pair",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip",
+   "FIV/FeLV test",
+   "deworming",
+   "flea treatment"
+  ],
+  "requirements": [
+   "Adopters at least 21 years old"
+  ],
+  "email_main": "meowornevertnr@gmail.com",
+  "services": [
+   "TNR",
+   "community outreach on low-cost spay/neuter"
+  ],
+  "about": "Meow or Never is an all-volunteer Atlanta nonprofit that helps stray and feral cats through trap-neuter-return, and places cats and kittens in homes when returning them outdoors is not possible. Cats up for adoption are fostered, then adopted with spay or neuter, vaccines, microchip, FIV and FeLV testing, deworming and flea treatment included. Adoption fees are $125 for kittens and $95 for adult cats, with the second fee waived when you adopt a pair.",
+  "process": [
+   "Complete the adoption application on the website, or email the group",
+   "Application review; adopters must be 21 or older",
+   "Meet the cat",
+   "Pay the adoption fee and take your cat home"
+  ],
   "ein": "821009067",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -4354,13 +4637,45 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
   "org": "Big Canoe Animal Rescue",
   "city": "Big Canoe",
+  "url": "https://www.bigcanoeanimalrescue.org/",
+  "adopt_url": "https://www.bigcanoeanimalrescue.org/adoption/",
+  "animals": "Dogs, Cats",
+  "focus": "All-volunteer shelter for dogs, puppies, cats and kittens",
+  "serves": "Big Canoe and surrounding Georgia counties",
+  "foster_based": false,
+  "address": "7506 Wilderness Parkway, Big Canoe, GA 30143",
+  "zip": "30143",
+  "phone": "706-268-1346",
+  "hours": "Open house every Saturday 11am to 2pm",
+  "requirements": [
+   "Adopter 21 or older",
+   "Home visit",
+   "Pet lives indoors as a family member",
+   "Own your home",
+   "Children over 5",
+   "Vet and reference check",
+   "Complete an application"
+  ],
+  "home_visit": true,
+  "placed": "68 animals rescued in 2024, about $3,000 spent per rescue",
+  "services": [
+   "pet food help for families who cannot afford it"
+  ],
+  "about": "Big Canoe Animal Rescue is an all-volunteer dog and cat rescue operating a shelter at 7506 Wilderness Parkway in Big Canoe, Georgia, with a public open house every Saturday from 11am to 2pm. Volunteers care for the animals every day of the year. The group reports rescuing 68 animals in 2024 at an average cost of about $3,000 each, and it also helps local families feed their pets. Standard adoption requirements include being 21, a home visit, a vet and reference check, and an application.",
+  "process": [
+   "Complete an adoption application",
+   "Vet and reference check",
+   "Home visit",
+   "Meet the pet at the shelter open house",
+   "Finalize the adoption"
+  ],
   "ein": "582147881",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -4376,15 +4691,6 @@
   "org": "Humane Animal Rescue Program-Harp-Inc",
   "city": "Blackshear",
   "ein": "208426239",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
-  "org": "Fight Like Capone",
-  "city": "Bloomingdale",
-  "ein": "422302043",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -4444,13 +4750,20 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
   "org": "Task Force Tailwag",
   "city": "Buena Vista",
+  "url": "https://www.taskforcetailwag.org/",
+  "animals": "Dogs",
+  "focus": "New Georgia-licensed shelter and rescue connecting military personnel and local residents with pets",
+  "serves": "Buena Vista, Georgia",
+  "founded": 2024,
+  "about": "Task Force Tailwag is a small animal rescue in Buena Vista, Georgia that says it began helping animals in 2024, was established as a Georgia nonprofit in February 2026 and was licensed by the Georgia Department of Agriculture as an animal shelter and rescue in June 2026. It aims to connect military personnel and local residents through volunteering and adoption, and it has a Get Involved page for adopters and volunteers.",
+  "reread": true,
   "ein": "414540205",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -4491,13 +4804,38 @@
   "reread": true
  },
  {
-  "state": "GA",
   "org": "Releash Atlanta",
   "city": "Buford",
+  "url": "https://releashatlanta.com/",
+  "apply_url": "https://releashatlanta.com/adoption-process.php",
+  "animals": "Dogs",
+  "focus": "Dogs saved from high-kill shelters and placed through foster homes",
+  "serves": "Georgia",
+  "foster_based": true,
+  "fees": "$350 per dog",
+  "included": [
+   "vet exam",
+   "vaccinations",
+   "heartworm test",
+   "microchip",
+   "spay/neuter",
+   "treatment for ailments"
+  ],
+  "email_main": "adopt@releashatlanta.com",
+  "sources": "High-kill animal shelters",
+  "about": "Releash Atlanta is a volunteer dog rescue based in Buford, Georgia that pulls dogs from high-kill shelters. Each dog is taken straight to a vet for an exam, vaccines, heartworm test, microchip, spay or neuter and treatment for any ailments, then lives in a foster home until adopted. Every dog has a $350 adoption fee. Applicants apply for a specific dog, an approvals team responds in 24 to 72 hours, and approved applications are passed to the dog's foster.",
+  "process": [
+   "Apply for the dog you like with the Adopt this dog button or the adoption application form",
+   "Approvals team contacts you within 24 to 72 hours",
+   "Approved applications go to the dog's foster home",
+   "Meet the dog with the foster",
+   "Pay the $350 fee and sign the contract"
+  ],
   "ein": "471961534",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -4563,13 +4901,44 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
   "org": "Carroll County Humane Society",
   "city": "Carrollton",
+  "url": "https://carrollcountyhumane.org",
+  "adopt_url": "https://carrollcountyhumane.org/adopt",
+  "events_url": "https://carrollcountyhumane.org/events",
+  "animals": "Dogs, Cats",
+  "focus": "Nonprofit supporting the Carroll County Animal Shelter; adoption, low-cost spay/neuter, pet food help",
+  "serves": "Carroll County, Georgia",
+  "founded": 1970,
+  "nonprofit": "501(c)(3)",
+  "foster_based": false,
+  "hours": "Adoptable pets at the Carroll County Animal Shelter, 251 Automation Drive, Carrollton: Mon to Wed 12:30-4:30, Thu 12:30-6:00, Fri 12:30-4:30, Sat 9:00-4:00",
+  "included": [
+   "spay/neuter",
+   "rabies shot",
+   "FVRCP shot",
+   "FIV/FeLV test",
+   "deworming",
+   "microchip"
+  ],
+  "services": [
+   "low-cost spay/neuter through the West Georgia Spay/Neuter Clinic",
+   "pet food assistance"
+  ],
+  "email_main": "CCHS@carrollcountyhumane.org",
+  "phone": "770-830-2763",
+  "meet": "Visit the adoptable pets at the Carroll County Animal Shelter during its posted hours.",
+  "about": "Carroll County Humane Society is a Carrollton nonprofit founded in 1970 that works to improve the lives of animals through advocacy, education and care. It lists adoptable dogs and cats from the Carroll County Animal Shelter, whose adoption fee covers spay or neuter, rabies and distemper shots, FIV and leukemia testing, deworming and a microchip. The society also funds low-cost spay and neuter through the West Georgia clinic and gives pet food to families who cannot afford it.",
+  "process": [
+   "Browse adoptable pets on the society's adopt page",
+   "Visit the Carroll County Animal Shelter during posted hours",
+   "Complete the adoption at the shelter; the fee covers vetting and a microchip"
+  ],
   "ein": "582284855",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -4581,13 +4950,34 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
   "org": "Hickory Level Hound Rescue",
   "city": "Carrollton",
+  "url": "https://hickorylevelhoundrescue.org",
+  "animals": "Dogs",
+  "focus": "Hounds and hunting breeds; rehabilitation, foster care and adoption",
+  "serves": "Carroll County and West Georgia; places hounds across Georgia",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "breeds": [
+   "hounds",
+   "hunting breeds",
+   "working dogs"
+  ],
+  "email_main": "hounds@hickorylevelhoundrescue.org",
+  "phone": "770-834-5926",
+  "included": [
+   "vet exam",
+   "heartworm treatment",
+   "spay/neuter",
+   "vaccinations"
+  ],
+  "about": "Hickory Level Hound Rescue in Carrollton, Georgia focuses on hounds and hunting breeds in West Georgia. Dogs coming in from rural shelters get a full vet exam, heartworm treatment, spay or neuter and vaccines, then recover in kennel and foster care before being matched with gentle, socialized adoptive families across Georgia and partner communities. The group also moves dogs by transport to partner rescues.",
+  "reread": true,
   "ein": "453221292",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
