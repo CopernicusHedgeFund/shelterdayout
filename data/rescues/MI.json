@@ -2613,15 +2613,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Amazing Grace Animal Shelter Inc",
-  "city": "Grand Rapids",
-  "state": "MI",
-  "ein": "261085065",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "org": "Micheles Rescue",
   "city": "Grand Rapids",
   "state": "MI",
@@ -2820,15 +2811,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Lunas Pawprints Foundation",
-  "city": "St Clr Shores",
-  "state": "MI",
-  "ein": "320862922",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "org": "Majors Fund",
   "city": "St Clr Shores",
   "state": "MI",
@@ -2892,13 +2874,45 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Last Day Dog Rescue Inc",
-  "city": "Livonia",
-  "state": "MI",
   "ein": "208736110",
+  "url": "https://www.lastdaydogrescue.org/",
+  "adopt_url": "https://www.lastdaydogrescue.org/animals/browse?Species=Dog",
+  "foster_url": "http://www.lastdaydogrescue.org/forms/form?formid=1536",
+  "donate_url": "https://www.lastdaydogrescue.org/info/display?PageID=14086",
+  "wishlist_url": "https://www.amazon.com/hz/wishlist/ls/3CH8B24PUVW65",
+  "animals": "Dogs, Cats",
+  "focus": "Dogs and cats at risk of euthanasia, including puppies, kittens, seniors and medical cases",
+  "serves": "Michigan",
+  "nonprofit": "501(c)(3)",
+  "founded": 2007,
+  "foster_based": true,
+  "included": [
+   "comprehensive vet exam",
+   "heartworm test",
+   "full vaccinations",
+   "flea, tick and heartworm preventatives",
+   "spay/neuter"
+  ],
+  "email_main": "info@lastdaydogrescue.org",
+  "mailing": "P.O. Box 51935, Livonia, MI 48151-5935",
+  "zip": "48151",
+  "facebook_url": "https://www.facebook.com/LastDayDogRescue",
+  "instagram_url": "https://www.instagram.com/lastdaydogrescue",
+  "meet": "Animals live in foster homes across Michigan; browse the dogs and cats online and apply for the one you like.",
+  "about": "Last Day Dog Rescue is a no-kill dog and cat rescue based in Livonia, Michigan, with a network of foster homes across the state. Since 2007 it has taken in thousands of animals, with a focus on those unlikely to survive without help because of breed, age, disability or illness, while also accepting healthy puppies and kittens. Every dog gets a vet exam, heartworm test, vaccinations and parasite preventatives before adoption. Listings of adoptable dogs and cats are on the website.",
+  "process": [
+   "Browse the dogs and cats on the website",
+   "Submit an adoption application for the animal you like",
+   "The rescue reviews the application and arranges to meet the animal in its foster home",
+   "Complete the adoption once approved"
+  ],
+  "fees": "Adoption fee charged; amount listed with each animal",
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "org": "Last Day Dog Rescue Inc",
+  "city": "Livonia"
  },
  {
   "org": "Cocker Nation Rescue Of Michigan",
@@ -2910,13 +2924,49 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Happy Days Dog And Cat Rescue Incorporated",
-  "city": "Livonia",
-  "state": "MI",
   "ein": "364825301",
+  "url": "https://www.happydaysdogandcatrescue.org/",
+  "events_url": "https://www.happydaysdogandcatrescue.org/info/events",
+  "donate_url": "https://www.networkforgood.org/donation/ExpressDonation.aspx?ORGID2=36-4825301",
+  "email_main": "info.hddcr@gmail.com",
+  "animals": "Dogs, Cats",
+  "focus": "Urgent, older, sick and overlooked dogs and cats from rural shelters, including hospice placements",
+  "serves": "Michigan, with some animals pulled from Ohio and other states",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "included": [
+   "microchip"
+  ],
+  "sources": "Rural shelters in Michigan and Ohio with low adoption rates and high euthanasia rates",
+  "partner_locations": [
+   {
+    "name": "PetSmart Ann Arbor adoption event",
+    "city": "Ann Arbor",
+    "when": "Saturday 2026-12-12, 12 to 3pm"
+   }
+  ],
+  "events": [
+   {
+    "date": "2026-12-12",
+    "title": "Adoption event",
+    "place": "PetSmart, 2865 Oak Valley Dr, Ann Arbor, MI",
+    "url": "https://www.happydaysdogandcatrescue.org/info/events"
+   }
+  ],
+  "meet": "Animals live in foster homes and attend adoption events, such as the PetSmart event in Ann Arbor.",
+  "about": "Happy Days Dog and Cat Rescue in Livonia is an all-volunteer Michigan rescue that pulls dogs and cats from rural shelters where adoptions are rare and euthanasia rates are high, mostly in Michigan and sometimes in Ohio. It focuses on urgent-list animals and those overlooked because they are older, sick or less appealing, and is willing to place animals in hospice homes. All dogs and cats are microchipped before adoption. Adoptable animals and a medical fund are listed on its website, and adoption events are held at pet stores.",
+  "process": [
+   "Browse the dogs and cats on the website",
+   "Contact the rescue or meet animals at an adoption event",
+   "Complete an adoption application",
+   "Finalize the adoption; animals are microchipped first"
+  ],
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "org": "Happy Days Dog And Cat Rescue Incorporated",
+  "city": "Livonia"
  },
  {
   "org": "Together We Rescue Detroit Animals",
@@ -2932,15 +2982,6 @@
   "city": "Livonia",
   "state": "MI",
   "ein": "873710287",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "org": "Tail Waggers 1990",
-  "city": "Livonia",
-  "state": "MI",
-  "ein": "272932777",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -3063,13 +3104,38 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Midwest Schipperke Rescue Trust",
-  "city": "Lapeer",
-  "state": "MI",
   "ein": "203725380",
+  "url": "https://midwestschipperkerescue.org",
+  "adopt_url": "https://midwestschipperkerescue.org/schipperke-adoption-services/",
+  "volunteer_url": "https://midwestschipperkerescue.org/schipperke-rescue-volunteering/",
+  "donate_url": "https://www.paypal.com/donate?hosted_button_id=MCB5FZZ5YNALW",
+  "animals": "Dogs",
+  "focus": "Schipperkes, including seniors over 8 in its Purple Pillow Society",
+  "serves": "Upper Midwest, with some placements in Texas and Canada",
+  "nonprofit": "501(c)(3)",
+  "founded": 2005,
+  "meet": "Visits are by appointment only; contact the rescue by phone or email.",
+  "phone": "(248) 644-7876",
+  "email_main": "",
+  "zip": "",
+  "about": "Midwest Schipperke Rescue is a breed-specific dog rescue that takes in homeless Schipperkes, gives them retraining and medical care when needed, and places them in new homes across the Upper Midwest, with some placements in Texas and Canada. It has operated since 2005. Dogs over eight years old join the Purple Pillow Society, where they can be adopted in person or supported through a virtual adoption donation. Anyone looking to adopt a Schipperke can use the adoption form or call.",
+  "process": [
+   "Contact the rescue by phone or complete the online adoption form",
+   "Discuss the available Schipperkes and your household with the rescue",
+   "Arrange a visit, which is by appointment only",
+   "Complete the adoption once the rescue approves the match"
+  ],
+  "special": "Senior Schipperkes (over age 8) through the Purple Pillow Society, with virtual adoption sponsorship",
+  "services": [
+   "virtual adoption sponsorship",
+   "retraining"
+  ],
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "org": "Midwest Schipperke Rescue Trust",
+  "city": "Lapeer"
  },
  {
   "org": "Cats Cradle Feline Rescueincorporated",
@@ -3117,13 +3183,56 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Allies For Greyhounds",
-  "city": "Grandville",
-  "state": "MI",
   "ein": "205829361",
+  "url": "https://alliesforgreyhounds.org",
+  "adopt_url": "https://alliesforgreyhounds.org/hounds/",
+  "apply_url": "https://alliesforgreyhounds.org/apply/",
+  "foster_url": "https://alliesforgreyhounds.org/fostering/",
+  "donate_url": "https://alliesforgreyhounds.org/donate/",
+  "events_url": "https://alliesforgreyhounds.org/events/",
+  "animals": "Dogs",
+  "focus": "Retired racing greyhounds",
+  "serves": "Southwest Michigan and Northern Indiana, about a two hour radius of Grand Rapids",
+  "founded": 2006,
+  "placed": "Over 1,800 greyhounds since 2006",
+  "foster_based": true,
+  "fees": "Adoption fee $600",
+  "included": [
+   "spay/neuter",
+   "teeth cleaning",
+   "up-to-date shots",
+   "3 months of heartworm preventative",
+   "martingale collar",
+   "leash and muzzle"
+  ],
+  "adopt_area_rule": "Within about two hours of Grand Rapids; applications from farther away are usually referred to other greyhound groups",
+  "requirements": [
+   "minimum age 21",
+   "no children under 6 in the home",
+   "references and vet check",
+   "keep greyhound housed indoors and leashed outside a fenced area",
+   "homes with cats are usually declined from more than two hours away"
+  ],
+  "home_visit": true,
+  "meet": "Adoption visits happen at the adopter's home or an approved location and last 2 to 3 hours; the group brings three dogs matched to the adopter. Public meet and greets are held at pet supply stores.",
+  "about": "Allies for Greyhounds is an all-volunteer greyhound adoption group in West Michigan that places retired racing greyhounds with families in Southwest Michigan and Northern Indiana. It began in 2006 and has placed more than 1,800 dogs. The group runs an adoption kennel plus foster homes for newly retired racers. Adopters apply once for a greyhound in general, and volunteers bring three matched dogs to a home visit.",
+  "process": [
+   "Submit one online application for a greyhound in general",
+   "Volunteers check your references and vet, which takes about 2 to 4 weeks",
+   "Schedule a 2 to 3 hour visit where three matched greyhounds meet you",
+   "Choose one at the end of the visit and sign the adoption paperwork"
+  ],
+  "sources": "Retired racing greyhounds from the track",
+  "volunteer_roles": [
+   "foster home",
+   "meet and greet events"
+  ],
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "org": "Allies For Greyhounds",
+  "city": "Grandville"
  },
  {
   "org": "Forever Pets",
@@ -3171,13 +3280,38 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Animal Aid Of Branch County",
-  "city": "Coldwater",
-  "state": "MI",
   "ein": "261093226",
+  "url": "https://animalaidofbranchcounty.com",
+  "adopt_url": "https://animalaidofbranchcounty.com/adopt-cat-or-dog/",
+  "apply_url": "https://animalaidofbranchcounty.com/adoption-application/",
+  "foster_url": "https://animalaidofbranchcounty.com/foster-form/",
+  "volunteer_url": "https://animalaidofbranchcounty.com/volunteer-form/",
+  "donate_url": "https://animalaidofbranchcounty.com/sponsoring-pets-and-making-donations/",
+  "animals": "Dogs, Cats",
+  "serves": "Branch and Hillsdale counties, Michigan",
+  "founded": 2007,
+  "meet": "After you apply, you meet an adoption counselor; if you and a pet look like a match, the family interacts with the animal. Adoption events are held the 2nd Saturday of each month, 10am to 2pm, at Family Farm and Home in Coldwater.",
+  "hours": "Adoption event 2nd Saturday of each month, 10am-2pm",
+  "partner_locations": [
+   {
+    "name": "Family Farm and Home",
+    "city": "Coldwater",
+    "when": "2nd Saturday monthly, 10am-2pm"
+   }
+  ],
+  "about": "Animal Aid of Branch County re-homes dogs and cats in Branch and Hillsdale counties in southern Michigan and has helped animals since 2007. Adopters start with an online application, then talk with a trained adoption counselor about what they want in a pet so the group can match an animal to the household. If the family and pet seem a good match, they are asked to spend time together. The group also takes foster and volunteer applications and holds monthly adoption events in Coldwater.",
+  "process": [
+   "Complete the online adoption application",
+   "Meet a trained adoption counselor to talk about your expectations",
+   "Receive background on the pet you are interested in",
+   "Interact with the pet to confirm the match and complete the adoption"
+  ],
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "org": "Animal Aid Of Branch County",
+  "city": "Coldwater"
  },
  {
   "org": "Humane Society Of St Clair County Snap",
@@ -3189,13 +3323,44 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Mackenzies Foundation",
-  "city": "Lake Odessa",
-  "state": "MI",
   "ein": "261608548",
+  "url": "https://mackenzies.info/",
+  "adopt_url": "https://mackenzies.info/adopt/adoptable-dogs/",
+  "apply_url": "https://mackenzies.info/adopt/adoption-survey-application/",
+  "donate_url": "https://mackenzies.info/donate/",
+  "volunteer_url": "https://www.volgistics.com/ex/portal.dll/ap?ap=950925058",
+  "email_main": "info@mackenzies.info",
+  "animals": "Dogs",
+  "focus": "Dogs with medical or behavior needs, including seniors; on-site vet clinic and rehabilitation",
+  "serves": "Within 150 miles of Grand Rapids / Lake Odessa, Michigan",
+  "adopt_area_rule": "Adoptions limited to within 150 miles of Grand Rapids/Lake Odessa, MI",
+  "requirements": [
+   "fenced area at home for safety",
+   "at least two get-to-know-you visits at the sanctuary",
+   "possible home visit"
+  ],
+  "home_visit": true,
+  "meet": "Families visit the sanctuary in Lake Odessa for at least two get-to-know-you visits before adoption.",
+  "services": [
+   "on-site vet clinic",
+   "canine physical rehabilitation",
+   "Before You Surrender resources",
+   "dog enrichment programs"
+  ],
+  "about": "Mackenzie's Animal Sanctuary in Lake Odessa, Michigan is a dog sanctuary and rehoming program with kennels, an on-site vet clinic, a canine gym and physical rehabilitation. It adopts dogs only to homes within 150 miles of Grand Rapids and Lake Odessa and asks for a physical fenced area. Families visit at least twice for get-to-know-you visits, and a home visit may follow. The sanctuary also offers resources for owners thinking about surrendering a pet and guidance on anxiety medication for adopted dogs.",
+  "process": [
+   "Complete the adoption survey and application online",
+   "Visit the sanctuary for at least two get-to-know-you visits",
+   "Possible home visit to check the fenced area",
+   "Finalize the adoption once approved"
+  ],
+  "sources": "Owner surrenders and dogs in need",
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "org": "Mackenzies Foundation",
+  "city": "Lake Odessa"
  },
  {
   "org": "Heaven Can Wait Animal Haven",
@@ -4046,13 +4211,32 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "MI",
-  "org": "POET Animal Rescue",
-  "city": "Westland",
   "ein": "364746470",
+  "url": "https://www.poetanimalrescue.org/",
+  "apply_url": "https://www.poetanimalrescue.org/adoption-application",
+  "adopt_url": "https://www.petfinder.com/member/us/mi/garden-city/p-o-e-t-animal-rescue-mi935/",
+  "donate_url": "https://paypal.me/poetanimalrescue",
+  "email_main": "poetdogs@gmail.com",
+  "animals": "Dogs",
+  "focus": "Dogs and puppies from crowded shelters, with pet owner education",
+  "surrender": "Owner surrender request form on the website",
+  "services": [
+   "pet ownership education",
+   "spay/neuter education",
+   "free pet food events"
+  ],
+  "about": "P.O.E.T. Animal Rescue in Westland, Michigan rescues unwanted dogs and puppies that are crowding shelters and promotes pet ownership education to prevent future surrenders, including spay and neuter and responsible adoption. Adopters and fosters fill out one application, and the group says an application does not guarantee approval because it looks for the best home for each animal. The website also has an owner surrender request form and lists community events such as free pet food days.",
+  "process": [
+   "Fill out the adoption/foster application",
+   "The rescue reviews it and decides whether the home is a good fit",
+   "Sign the adoption agreement if approved"
+  ],
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "org": "POET Animal Rescue",
+  "city": "Westland"
  },
  {
   "state": "MI",
@@ -4073,13 +4257,45 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "MI",
-  "org": "WAG Animal Rescue",
-  "city": "Wyandotte",
   "ein": "382820050",
+  "url": "https://waganimalrescue.com",
+  "adopt_url": "https://waganimalrescue.com/adoptable-pets/",
+  "apply_url": "https://waganimalrescue.com/adoption-process/",
+  "donate_url": "https://waganimalrescue.com/donate/",
+  "mailing": "P.O. Box 222, Wyandotte, MI 48192-0222",
+  "zip": "48192",
+  "animals": "Dogs, Cats",
+  "serves": "Michigan",
+  "founded": 1988,
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "hours": "Adoption events Saturdays 11am-3pm",
+  "surrender": "Accepts animals from shelters and owner surrenders into its adoption program",
+  "partner_locations": [
+   {
+    "name": "PetSmart Livonia, 13150 Middlebelt Road",
+    "city": "Livonia",
+    "when": "Saturdays 11am-3pm"
+   }
+  ],
+  "meet": "There is no shelter building; all animals live with foster families and can be met at Saturday adoption events from 11am to 3pm, though a specific pet is not guaranteed to attend, so contact the group first.",
+  "about": "WAG Animal Rescue in Wyandotte is an all-volunteer rescue that has placed homeless dogs, cats, puppies and kittens in Michigan homes since 1988. It takes animals from shelters and owner surrenders and keeps them in foster homes because it has no shelter building. WAG pays for all veterinary care through local clinics and relies entirely on donations. Adopters complete an online application, one for dogs and one for cats, and can meet animals at Saturday adoption events at PetSmart.",
+  "process": [
+   "Browse adoptable pets on the website",
+   "Complete the online dog or cat adoption application",
+   "Contact WAG to arrange meeting the pet at a Saturday event or with its foster family",
+   "Finalize the adoption once approved"
+  ],
+  "volunteer_roles": [
+   "foster care",
+   "transport to vet and events"
+  ],
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "org": "WAG Animal Rescue",
+  "city": "Wyandotte"
  },
  {
   "state": "MI",
@@ -4172,13 +4388,48 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "MI",
-  "org": "Wishbone Pet Rescue",
-  "city": "Douglas",
   "ein": "263750768",
+  "url": "https://www.wishbonepetrescue.org/",
+  "adopt_url": "https://www.wishbonepetrescue.org/adopt/",
+  "apply_url": "https://www.wishbonepetrescue.org/dog-adoption-application/",
+  "foster_url": "https://www.wishbonepetrescue.org/foster-program/",
+  "volunteer_url": "https://www.wishbonepetrescue.org/volunteer/",
+  "donate_url": "https://form-renderer-app.donorperfect.io/give/wishbone-pet-rescue-alliance/donate",
+  "events_url": "https://www.wishbonepetrescue.org/events/",
+  "wishlist_url": "https://a.co/09trq74R",
+  "animals": "Dogs, Cats",
+  "serves": "Allegan County and West Michigan",
+  "phone": "(269) 686-5112",
+  "mailing": "",
+  "requirements": [
+   "adopter must be 21 or older with a stable home",
+   "positive referral from your veterinarian",
+   "current pets vaccinated and spayed or neutered",
+   "dogs must be licensed"
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations"
+  ],
+  "meet": "Meet and greets happen at the Allegan County Animal Shelter or at the Wishbone House resale store, after you apply or make an appointment.",
+  "services": [
+   "spay and neuter services",
+   "resale store",
+   "foster program"
+  ],
+  "about": "Wishbone Pet Rescue Alliance in the Saugatuck-Douglas area of West Michigan operates the Allegan County Animal Shelter and a resale store called Wishbone House. The group grew out of local concern after a dog named Chance survived severe abuse in 2008. It places kittens, cats, puppies and dogs, and sometimes rabbits and other animals, and runs a foster program and spay and neuter services. Adopters apply online for a dog or a cat and are checked by references before approval.",
+  "process": [
+   "Check that you meet the minimum criteria (age 21+, vet referral, pets vaccinated and fixed)",
+   "Complete the dog or cat adoption application",
+   "The adoptions coordinator calls your references, which takes 3 to 5 days",
+   "Meet the animal at the shelter or Wishbone House and complete the adoption"
+  ],
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "org": "Wishbone Pet Rescue",
+  "city": "Douglas"
  },
  {
   "state": "MI",
@@ -4271,13 +4522,50 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "MI",
-  "org": "Waggin Tails Dog Rescue Inc",
-  "city": "Northville",
   "ein": "320190165",
+  "url": "https://www.waggintailsdogrescue.org/",
+  "adopt_url": "https://www.waggintailsdogrescue.org/adoptable-dogs",
+  "apply_url": "https://www.waggintailsdogrescue.org/adoption-application",
+  "foster_url": "https://www.waggintailsdogrescue.org/foster",
+  "events_url": "https://www.waggintailsdogrescue.org/events",
+  "animals": "Dogs",
+  "serves": "Southeast Michigan (adoptions in Southeast Michigan only)",
+  "adopt_area_rule": "Southeast Michigan adoptions only",
+  "founded": 2007,
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "fees": "Adult dogs over 6 months $250 plus a $50 refundable training deposit, if applicable",
+  "included": [
+   "spay/neuter (age appropriate)",
+   "preventative vet care",
+   "microchip",
+   "ID tag"
+  ],
+  "home_visit": true,
+  "trial_adoption": "A trial adoption period may be considered based on circumstances",
+  "email_main": "WTDR@waggintailsdogrescue.org",
+  "mailing": "PO Box 438, Northville, MI 48167",
+  "zip": "48167",
+  "phone": "248-788-7050",
+  "meet": "Dogs live in foster homes; adopters meet the dog during a home visit with the whole family, including kids and other pets.",
+  "about": "Waggin' Tails Dog Rescue in Northville, Michigan has placed rescued dogs of all breeds, ages and sizes since 2007 and adopts only in Southeast Michigan. The dogs live in foster homes, so the number of adoptable dogs depends on how many foster families are available. Every adoption includes matching with the right home, foster home insights, preventative vet care, a microchip and ID tag, and spay or neuter. The group also lists resources on pet food pantries and pet-friendly housing.",
+  "process": [
+   "Complete the online adoption application",
+   "The adoption coordinator contacts you shortly after",
+   "Schedule a home visit so the family and other pets can meet the dog",
+   "Sign the final paperwork; adoption can take up to 5 days"
+  ],
+  "services": [
+   "pet food pantry resources",
+   "pet-friendly housing resources",
+   "behavior and training resources"
+  ],
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "org": "Waggin Tails Dog Rescue Inc",
+  "city": "Northville"
  },
  {
   "state": "MI",
@@ -4289,13 +4577,31 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "MI",
-  "org": "Sunrise Side Animal Rescue",
-  "city": "National City",
   "ein": "332288658",
+  "url": "https://www.sunrisesideanimalrescue.com/",
+  "adopt_url": "https://www.sunrisesideanimalrescue.com/adopt",
+  "apply_url": "https://www.sunrisesideanimalrescue.com/adopt-a-dog-puppy",
+  "foster_url": "https://www.sunrisesideanimalrescue.com/fosterprogram",
+  "volunteer_url": "https://www.sunrisesideanimalrescue.com/volunteerapplication",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "email_main": "sunrisesiderescue@gmail.com",
+  "phone": "(248) 880-3619",
+  "zip": "48748",
+  "foster_based": true,
+  "about": "Sunrise Side Animal Rescue is a volunteer-run Michigan nonprofit based in National City that rescues abandoned and stray dogs and cats, gives them medical care, food and shelter, and works to match each animal with a suitable family. Its motto is From Alone to a Home. People can apply separately to adopt a dog or puppy or a cat or kitten, and the group runs a foster program for both species. Adopting makes room for the rescue to take in another animal.",
+  "process": [
+   "Choose an adoptable dog or cat on the website",
+   "Complete the dog/puppy or cat/kitten adoption application",
+   "The rescue reviews the application and matches the animal to your family",
+   "Finalize the adoption once approved"
+  ],
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "org": "Sunrise Side Animal Rescue",
+  "city": "National City"
  },
  {
   "state": "MI",
@@ -4329,15 +4635,6 @@
   "org": "Providing For Paws",
   "city": "Redford",
   "ein": "371633668",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MI",
-  "org": "Smokey Acres",
-  "city": "Brighton",
-  "ein": "364800007",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -4553,36 +4850,9 @@
  },
  {
   "state": "MI",
-  "org": "Eaton County Humane Society",
-  "city": "Olivet",
-  "ein": "382209624",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MI",
-  "org": "K9 MedTech",
-  "city": "Dexter",
-  "ein": "331961375",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MI",
   "org": "Upper Peninsula Animal Welfare Shelter",
   "city": "Gwinn",
   "ein": "382228501",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "MI",
-  "org": "Animals Best Friend Fund Inc",
-  "city": "Oshtemo",
-  "ein": "382356433",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -4716,13 +4986,37 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "MI",
-  "org": "Sanilac Scoopers Inc",
-  "city": "Utica",
   "ein": "383380826",
+  "url": "https://www.sanilacscoopers.org/",
+  "adopt_url": "https://www.sanilacscoopers.org/",
+  "apply_url": "https://www.sanilacscoopers.org/forms/",
+  "events_url": "https://www.sanilacscoopers.org/info/events",
+  "donate_url": "https://www.sanilacscoopers.org/info/donate",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "org": "Sanilac Scoopers Inc (Making Miracles Animal Rescue)",
+  "events": [
+   {
+    "date": "2026-12-12",
+    "title": "Adoption event",
+    "place": "PetSmart Utica, 45050 Northpointe Blvd, Utica, MI 48315",
+    "url": "https://www.sanilacscoopers.org/info/events"
+   }
+  ],
+  "meet": "Adoptable dogs and cats attend adoption events such as PetSmart Utica; email to meet a specific pet.",
+  "about": "Sanilac Scoopers Inc does business as Making Miracles Animal Rescue, a foster-based Michigan nonprofit that rescues dogs and cats in need and prepares them for forever homes. Its tax-deductible donations cover medical care and food, and it asks supporters for dog and cat food, litter and supplies. Adopters start with an online application and can meet animals at adoption events held at PetSmart in Utica, Michigan.",
+  "process": [
+   "Browse the dogs and cats on the website",
+   "Complete the online adoption application",
+   "Meet the animal at an adoption event or by arrangement",
+   "Finalize the adoption once approved"
+  ],
+  "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "city": "Utica"
  },
  {
   "state": "MI",

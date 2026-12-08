@@ -241,7 +241,8 @@
    "guidestar.org",
    "adoptapet.com",
    "mapquest.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CATS CRADLE FELINE RESCUEINCORPORATED",
@@ -337,7 +338,8 @@
    "mapquest.com",
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CALHOUN COUNTY ANIMAL CENTER INC",
@@ -379,7 +381,8 @@
    "petfinder.com",
    "adoptapet.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "WHAT WE DO FOR THE LOVE OF PETS",
@@ -477,13 +480,15 @@
   "name": "AMAZING GRACE ANIMAL SHELTER INC",
   "city": "Grand Rapids",
   "ein": "261085065",
-  "status": "done",
+  "status": "not_rescue",
   "q": 4,
   "saw": [
    "michiganvolunteers.org",
    "chewy.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "site shows a fund that gives money to rescues and cats in crisis; no adoptions"
  },
  {
   "name": "ANIMAL AID OF BRANCH COUNTY",
@@ -495,7 +500,8 @@
    "petfinder.com",
    "bestfriends.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "HUMANE SOCIETY OF ST CLAIR COUNTY SNAP",
@@ -519,7 +525,8 @@
    "charitynavigator.org",
    "adoptapet.com",
    "501c3lookup.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "DOG SCOUTS OF AMERICA",
@@ -672,7 +679,8 @@
    "idealist.org",
    "bestfriends.org",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BEST BUDDY PET RESCUE",
@@ -883,13 +891,15 @@
   "name": "TAIL WAGGERS 1990",
   "city": "Livonia",
   "ein": "272932777",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "bestfriends.org",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true,
+  "note": "site shows a wellness clinic and pet food pantry, no adoptions"
  },
  {
   "name": "ANIMAL WELFARE AND PROTECTION COALITION FOR MONROE COUNTY",
@@ -1121,7 +1131,8 @@
    "adoptapet.com",
    "petfinder.com",
    "savearescue.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SPAY NEUTER ASSISTANCE PROGRAM OF MICHIGAN",
@@ -1157,13 +1168,15 @@
   "name": "LUNAS PAWPRINTS FOUNDATION",
   "city": "St Clr Shores",
   "ein": "320862922",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "adoptapet.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true,
+  "note": "site shows a charity giving financial help to pet owners; no adoptions"
  },
  {
   "name": "RABBIT & SMALL ANIMAL RESCUE",
@@ -1181,13 +1194,15 @@
   "name": "K9 MEDTECH",
   "city": "Dexter",
   "ein": "331961375",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "dogwatch.com",
    "bbb.org",
    "govly.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "site shows a group building medical simulators for working dogs; no adoptions"
  },
  {
   "name": "MICHIGAN SEARCH AND RESCUE K9",
@@ -1212,7 +1227,8 @@
    "adoptapet.com",
    "peta.org",
    "propublica.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SHARONS TLC RESCUE",
@@ -1402,7 +1418,8 @@
    "petfinder.com",
    "adoptapet.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "GOOD JUJU RESCUE FUND",
@@ -1426,13 +1443,15 @@
   "name": "SMOKEY ACRES",
   "city": "Brighton",
   "ein": "364800007",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "rescueme.org",
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true,
+  "note": "site describes a lifetime sanctuary for FeLV/FIV cats; no adoption process shown"
  },
  {
   "name": "HAPPY DAYS DOG AND CAT RESCUE INCORPORATED",
@@ -1444,7 +1463,8 @@
    "petfinder.com",
    "adoptapet.com",
    "werescue.pet"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "CASSIES KITTEN CRADLE",
@@ -1688,13 +1708,15 @@
   "name": "EATON COUNTY HUMANE SOCIETY",
   "city": "Olivet",
   "ein": "382209624",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "halepetdoor.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true,
+  "note": "site says no animals for adoption; spay/neuter and vet care clinic"
  },
  {
   "name": "UPPER PENINSULA ANIMAL WELFARE SHELTER INC",
@@ -1737,13 +1759,15 @@
   "name": "ANIMALS BEST FRIEND FUND INC",
   "city": "Oshtemo",
   "ein": "382356433",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "charitynavigator.org",
    "causeiq.com",
    "propublica.org"
-  ]
+  ],
+  "from_guess": true,
+  "note": "site shows a spay/neuter assistance fund, no adoptions"
  },
  {
   "name": "HURON HUMANE SOCIETY INC",
@@ -1840,7 +1864,8 @@
    "petfinder.com",
    "petcurious.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "MISSAUKEE HUMANE SOCIETY",
@@ -2100,7 +2125,8 @@
    "adoptapet.com",
    "zeffy.com",
    "propublica.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "SAFE HAVEN HUMANE SOCIETY",
