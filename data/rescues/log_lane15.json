@@ -456,5 +456,20 @@
   "searches_run": 0,
   "todo_left": 213,
   "note": "WA (only state marked 15 in search_lanes) has no todo left; worked TX via also_lanes. No TX todo group is in a pre-read part. WebSearch returned HTTP 429 on 3 attempts over ~5 minutes (07:50-07:55 UTC); stopped without marking any group."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 15,
+  "state": "TX",
+  "step": "3b search (also_lanes)",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "searches_run": 0,
+  "todo_left": 149,
+  "note": "WA (only state marked 15) has no todo left; worked TX via also_lanes. No TX todo group is in a pre-read part. WebSearch returned HTTP 429 on 3 attempts over ~5 minutes (08:50-08:56 UTC); stopped without marking any group."
  }
 ]
