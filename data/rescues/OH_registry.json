@@ -8091,7 +8091,7 @@
   "name": "SUGAR GLIDER FOUNDATION INC",
   "city": "Wakeman",
   "ein": "823298061",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "AUGLAIZE COUNTY HUMANE SOCIETY INC",
@@ -8224,7 +8224,13 @@
   "name": "PIKE PET PALS INC",
   "city": "Waverly",
   "ein": "113810950",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petsmartcharities.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "NATIONAL GERMAN WIREHAIRED POINTER RESCUE",
@@ -8236,7 +8242,13 @@
   "name": "THE BARKENROAD DOG REHABILITATION C ORP",
   "city": "Waynesville",
   "ein": "394166591",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "daytonlocal.com",
+   "adoptapet.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "FRIENDS OF LORAIN COUNTY DOG KENNEL INC",
@@ -8260,7 +8272,13 @@
   "name": "KATZ COVE",
   "city": "Wellston",
   "ein": "994861071",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "wikipedia.org",
+   "adoptapet.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "ARROWHEAD REPTILE RESCUE INC",
@@ -8284,8 +8302,14 @@
   "name": "PEACHES BULLY RESCUE",
   "city": "West Chester",
   "ein": "822616033",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "RUFF RESCUE",
@@ -8408,8 +8432,14 @@
   "name": "NORTH COAST GREYHOUND CONNECTION INC",
   "city": "Whitehouse",
   "ein": "203643241",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "halepetdoor.com",
+   "adopt-a-greyhound.org"
+  ]
  },
  {
   "name": "DOGGY PAWS RESCUE FOUNDATION",
@@ -8562,8 +8592,14 @@
   "name": "WAYNE COUNTY HUMANE SOCIETY INC",
   "city": "Wooster",
   "ein": "382016098",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "ANIMAL PROTECTION NETWORK",
@@ -8581,7 +8617,7 @@
   "name": "THE MEDVET CHARITABLE FOUNDATION",
   "city": "Worthington",
   "ein": "311671780",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "FREEDOM DEFENDERS",
