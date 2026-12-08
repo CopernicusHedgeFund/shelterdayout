@@ -722,13 +722,15 @@
   "name": "Concern For Animals",
   "city": "Olympia",
   "ein": "911135340",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "bestfriends.org",
    "benevity.org"
-  ]
+  ],
+  "note": "Pet food bank and veterinary-cost assistance; no adoptions.",
+  "from_guess": true
  },
  {
   "name": "Madres Mutts Dog Rescue",
@@ -803,7 +805,8 @@
   "saw": [
    "charitynavigator.org",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Animal Hospice End Of Life And Palliative Care Project",
@@ -867,7 +870,8 @@
   "saw": [
    "every.org",
    "jotform.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Eric And Linda Brownlee Foundation",
@@ -999,7 +1003,8 @@
   "saw": [
    "chewy.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Animal Project Buddies",
@@ -1060,12 +1065,14 @@
   "name": "Kodi Cares",
   "city": "Bremerton",
   "ein": "843044916",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "kitsapgreatgive.org",
    "gofundme.com"
-  ]
+  ],
+  "note": "Emergency pet care and food assistance; site shows no adoptions.",
+  "from_guess": true
  },
  {
   "name": "Pawprints Rescue",
@@ -1233,7 +1240,8 @@
    "adoptapet.com",
    "petfinder.com",
    "charitynavigator.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Animal Angels Refuge Of Central Washington",
@@ -1394,7 +1402,8 @@
    "petfinder.com",
    "adoptapet.com",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Rock On Animal Rescue",
@@ -1448,7 +1457,8 @@
    "adoptapet.com",
    "wagives.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Percy Tails",
@@ -1460,7 +1470,8 @@
    "bbb.org",
    "petsmart.com",
    "checkbook.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Purrrsons United For The Rescue Rehab And Relation Of Animals",
@@ -1510,13 +1521,15 @@
   "name": "Pethub Gives",
   "city": "North Bend",
   "ein": "932840000",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "charitynavigator.org",
    "greatnonprofits.org",
    "pethub.com"
-  ]
+  ],
+  "note": "Pet identification and lost-pet technology charity that grants to shelters; not an adopting rescue.",
+  "from_guess": true
  },
  {
   "name": "Upper Snoqualmie Valley Elk Management Group",

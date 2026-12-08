@@ -2964,15 +2964,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "911135340",
-  "state": "WA",
-  "org": "Concern For Animals",
-  "city": "Olympia",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "932147610",
   "state": "WA",
   "org": "Madres Mutts Dog Rescue",
@@ -3224,8 +3215,10 @@
   "org": "Alee Furry Buddy Foundation",
   "city": "Bellevue",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://aleefurrybuddyfoundation.org",
+  "animals": "Dogs, Cats"
  },
  {
   "ein": "823719712",
@@ -3260,8 +3253,11 @@
   "org": "Simon Says Foundation",
   "city": "Bellevue",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://simonsaysfoundation.org",
+  "email_main": "woof@simonsaysfoundation.org",
+  "animals": "Dogs"
  },
  {
   "ein": "264159715",
@@ -3305,8 +3301,47 @@
   "org": "Whisker Foundation",
   "city": "Everett",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://whiskerfoundation.org",
+  "adopt_url": "https://whiskerfoundation.org/adopt-a-cat-or-kitten/",
+  "apply_url": "https://whiskerfoundation.org/cat-adoption-questionnaire/",
+  "foster_url": "https://whiskerfoundation.org/foster/",
+  "donate_url": "https://whiskerfoundation.org/donate/",
+  "animals": "Cats",
+  "focus": "cats and kittens, including partner-rescue listings",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "serves": "Snohomish County and nearby: Everett, Lynnwood, Marysville, Seattle and Shoreline",
+  "requirements": [
+   "minimum age 21",
+   "photo ID",
+   "landlord approval for renters",
+   "vet contact",
+   "indoor-only cat",
+   "no declawing",
+   "photos of the home",
+   "possible in-home visit, virtual or in person"
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "deworming",
+   "flea treatment",
+   "age-appropriate vaccines"
+  ],
+  "home_visit": true,
+  "meet": "Approved applicants are contacted to schedule a meet-and-greet; many cats are in foster homes so appointments are required.",
+  "services": [
+   "lists adoptable cats from partner rescues"
+  ],
+  "about": "Whisker Foundation is a cat rescue in Everett, Washington that rescues vulnerable cats and kittens, helps them recover in foster homes and places them in indoor homes across Snohomish County and the nearby Puget Sound area. It also lists adoptable cats from partner rescues on its site. Kittens only appear once they are medically cleared after a 10 to 14 day quarantine and vaccinations. Anyone looking to adopt a cat in Everett completes the cat adoption questionnaire and, if approved, books a meet-and-greet.",
+  "process": [
+   "Browse the available cats and kittens on the site.",
+   "Complete the cat adoption questionnaire.",
+   "If approved, schedule a meet-and-greet at the foster home.",
+   "Sign the adoption agreement and take the cat home."
+  ]
  },
  {
   "ein": "424193950",
@@ -3330,15 +3365,6 @@
   "ein": "911660527",
   "state": "WA",
   "org": "Progressive Animal Welfare Society Of Bremerton",
-  "city": "Bremerton",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "843044916",
-  "state": "WA",
-  "org": "Kodi Cares",
   "city": "Bremerton",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -3440,8 +3466,33 @@
   "org": "Wet Noses Foster Paws",
   "city": "Tacoma",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.wetnosesfosterpaws.org/",
+  "adopt_url": "https://www.wetnosesfosterpaws.org/adoptabledogs",
+  "apply_url": "https://www.wetnosesfosterpaws.org/application",
+  "foster_url": "https://www.wetnosesfosterpaws.org/foster",
+  "animals": "Dogs",
+  "focus": "dogs from overcrowded and out-of-state shelters",
+  "nonprofit": "501(c)(3)",
+  "founded": 2019,
+  "email_main": "wetnosesfosterpaws@gmail.com",
+  "address": "411 Fawcett Ave, Tacoma, WA",
+  "hours": "Adoption events Saturdays 12-2pm in Tacoma and 2-4pm in Bremerton",
+  "trial_adoption": "7-day trial; no trial for puppies under 4 months",
+  "return_policy": "If the dog is not a good fit during the 7-day trial it can be returned to the Tacoma daycare.",
+  "sources": "Overburdened shelters and out-of-state partners, plus local owner rehoming",
+  "surrender": "Offers an alternative for local families who can no longer keep their pet.",
+  "meet": "Meet and greets are held by appointment at the Wet Noses Dry Paws doggie daycare in Tacoma, and at Saturday adoption events.",
+  "adopt_area_rule": "Meet and greets are in Tacoma and Bremerton",
+  "about": "Wet Noses Foster Paws is a no-kill dog rescue that has operated in Tacoma and Bremerton since 2019. It helps overcrowded shelters and out-of-state partners find adopters, and it gives local families a way to rehome a pet without a shelter surrender. With no shelter building, its dogs live at a partner doggie daycare in Tacoma and in foster homes. Weekly adoption events are held on Saturdays. Adopters get a seven-day trial before finalizing the adoption of a rescue dog in Tacoma.",
+  "process": [
+   "Apply for a dog through the online application; one approval covers future dogs.",
+   "Schedule a meet and greet at the Tacoma daycare or a Saturday adoption event.",
+   "Sign the contract by text link and pay the adoption donation, refundable during the 7-day trial.",
+   "Take the dog home for the 7-day trial and return it if it is not a fit."
+  ],
+  "home_visit": false
  },
  {
   "ein": "651223192",
@@ -3476,8 +3527,57 @@
   "org": "Red Waggin Rescue",
   "city": "Kirkland",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://redwagginrescue.org",
+  "adopt_url": "https://redwagginrescue.org/adopt",
+  "foster_url": "https://redwagginrescue.org/foster",
+  "volunteer_url": "https://redwagginrescue.org/volunteer",
+  "donate_url": "https://redwagginrescue.org/donate",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "founded": 2012,
+  "foster_based": true,
+  "email_main": "connellpetrescue@gmail.com",
+  "fees": "Dogs and puppies $600; cats and kittens $300; reduced rates may apply to animals over 6 years old",
+  "fee_table": [
+   {
+    "who": "Dog / puppy",
+    "fee": "$600"
+   },
+   {
+    "who": "Cat / kitten",
+    "fee": "$300"
+   }
+  ],
+  "included": [
+   "vaccinations",
+   "rabies",
+   "Bordetella (dogs)",
+   "dewormer",
+   "flea and tick treatment",
+   "spay/neuter",
+   "microchip and registration"
+  ],
+  "trial_adoption": "7-day money-back trial",
+  "home_visit": true,
+  "serves": "Franklin County and communities across Washington State",
+  "sources": "Strays and vulnerable animals in rural Franklin County, including animals found by sheriff's deputies, and a partnership with the City of Connell",
+  "meet": "Meet-and-greet with the pet and its foster, then a home visit.",
+  "volunteer_roles": [
+   "transport",
+   "adoption events",
+   "applications",
+   "home visits"
+  ],
+  "foster_terms": "Provides a starter supply kit and helps coordinate and cover approved veterinary care.",
+  "about": "Red Waggin' Rescue is a volunteer-run dog and cat rescue that began in 2012 after Connell, Washington, was euthanizing strays because it lacked resources. It now helps animals across rural Franklin County, where there is no county shelter, including animals found by sheriff's deputies. Every dog and cat lives in a foster home. Adopters apply, meet the pet and its foster, and get a home visit. Dogs cost $600 and cats $300, and each adoption includes a seven-day money-back trial.",
+  "process": [
+   "Browse the pets available and apply.",
+   "If the application is a good match, meet the pet and its foster.",
+   "Schedule a home visit.",
+   "Finalize the adoption and start the 7-day trial."
+  ]
  },
  {
   "ein": "425241211",
@@ -3524,8 +3624,38 @@
   "org": "Oakbrook Cat Rescue",
   "city": "Lakewood",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.oakbrookcatrescue.org/",
+  "adopt_url": "https://www.oakbrookcatrescue.org/adoptable-cats-in-foster/",
+  "foster_url": "https://www.oakbrookcatrescue.org/become-a-foster/",
+  "donate_url": "https://www.oakbrookcatrescue.org/donations/",
+  "animals": "Cats",
+  "nonprofit": "501(c)(3)",
+  "founded": 2014,
+  "foster_based": true,
+  "email_main": "oakbrookcatrescue@gmail.com",
+  "serves": "Pierce County, Washington",
+  "meet": "Cats can be met in foster homes and at partner locations Firehouse Pet Shop and Ziggy's Cat Lounge.",
+  "partner_locations": [
+   {
+    "name": "Firehouse Pet Shop"
+   },
+   {
+    "name": "Ziggy's Cat Lounge"
+   }
+  ],
+  "services": [
+   "spay/neuter and vaccine promotion",
+   "responsible pet ownership guidance"
+  ],
+  "about": "Oakbrook Cat Rescue is a no-kill, volunteer-run cat rescue in Pierce County, Washington, founded in 2014. Its kittens and cats live in foster homes rather than cages, and are also shown at partner locations, Firehouse Pet Shop and Ziggy's Cat Lounge. The group promotes spay, neuter and vaccines and gives guidance on responsible pet ownership. Adopters browse the cats in foster homes, listed through Shelterluv, and submit an adoption application to adopt a cat in Lakewood or elsewhere in Pierce County.",
+  "process": [
+   "Browse the adoptable cats and kittens in foster homes or at partner locations.",
+   "Submit an adoption application.",
+   "Meet the cat and finish the adoption."
+  ],
+  "foster_terms": "All veterinary care is provided; food and litter can be provided; fostering lasts a few days to a few weeks."
  },
  {
   "ein": "991313312",
@@ -3533,8 +3663,10 @@
   "org": "Percy Tails",
   "city": "Lakewood",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.percytails.com/",
+  "animals": "Dogs, Cats"
  },
  {
   "ein": "911901368",
@@ -3558,15 +3690,6 @@
   "ein": "422695513",
   "state": "WA",
   "org": "Northwest Rescue Collective",
-  "city": "North Bend",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "932840000",
-  "state": "WA",
-  "org": "Pethub Gives",
   "city": "North Bend",
   "source": "irs",
   "checked_on": "2026-12-07",
