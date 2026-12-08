@@ -515,20 +515,20 @@
   "run_tag": "2026-12-08-r3",
   "state": "AL",
   "step": "search method 3b",
-  "groups_checked": 32,
+  "groups_checked": 33,
   "searches_run": 99,
   "records_saved": 31,
   "with_page": 0,
   "name_only": 31,
   "existing": 0,
-  "skipped": 1,
+  "skipped": 2,
   "todo_left": {
    "SC": 0,
-   "AL": 22,
+   "AL": 21,
    "LA": 106,
    "CT": 17,
    "VT": 49
   },
-  "note": "Each group searched by name (q recorded per row); none had its own website found so far; page reader not needed."
+  "note": "AL only. 31 groups searched by name (3 WebSearch calls each, q/saw recorded) and saved name-only; no own website found for any. 2 marked not_rescue by name (black bear sanctuary, swine). WebSearch hit HTTP 429 after ~99 calls, two retries ~75s apart failed; stopped, remaining rows left todo."
  }
 ]
