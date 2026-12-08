@@ -300,7 +300,9 @@
   "name": "NEENAN CHARITABLE TR",
   "city": "Wilmington",
   "ein": "376447265",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "grant-making charitable trust (990-PF) in results, not a rescue",
+  "q": 3
  },
  {
   "name": "ROCKY HILL RESCUE & SANCTUARY FOUNDATION",
@@ -312,14 +314,27 @@
   "name": "VIANAE FOUNDATION",
   "city": "Newark",
   "ein": "392490051",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "imperigo.com",
+   "guidestar.org",
+   "causeiq.com"
+  ],
+  "note": "no result for the name"
  },
  {
   "name": "ALL CATS MATTER INC",
   "city": "Bear",
   "ein": "392716664",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ],
+  "note": "no own site; results showed other Bear DE groups only"
  },
  {
   "name": "LONE RANGER CAT RESCUE INC",
@@ -349,20 +364,40 @@
   "name": "CHAPTER NINE CAT RESCUE",
   "city": "Milford",
   "ein": "413647520",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "rescueme.org",
+   "petfinder.com"
+  ],
+  "note": "no result for the name"
  },
  {
   "name": "ABANDONED ANIMALS GROUP",
   "city": "Wilmington",
   "ein": "413804152",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "idealist.org",
+   "dhss.delaware.gov"
+  ],
+  "note": "no result for the name"
  },
  {
   "name": "SILVERS2NDCHANCE",
   "city": "Viola",
   "ein": "413953791",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "petsmartcharities.org",
+   "petfinder.com"
+  ],
+  "note": "only a Chewy donation listing for the name"
  },
  {
   "name": "RESPONSIBLY RAISED INSECTS INSTITUTE",
@@ -375,7 +410,14 @@
   "name": "ANIMAL WELFARE LEAGUE INTERNATIONAL INC",
   "city": "Newark",
   "ein": "415081562",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "dhss.delaware.gov"
+  ],
+  "note": "no result for the name; results were other animal welfare leagues"
  },
  {
   "name": "THE RESCUE FARM INCORPORATED",
@@ -387,14 +429,27 @@
   "name": "ADDORE CAT RESCUE INC",
   "city": "Greenwood",
   "ein": "423546574",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "sites.google.com"
+  ],
+  "note": "no confirmed result for the name"
  },
  {
   "name": "CARES4PETS INC",
   "city": "Wilmington",
   "ein": "450558977",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "idealist.org",
+   "savearescue.org",
+   "chewy.com"
+  ],
+  "note": "idealist/savearescue listing shows a Philadelphia address, unverified match; no own site"
  },
  {
   "name": "INDIAN RIVER CAT WELFARE ASSOCIATION",
