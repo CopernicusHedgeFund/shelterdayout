@@ -3,13 +3,25 @@
   "name": "AA PLACE FOR DOGS INC",
   "city": "Wichita",
   "ein": "871827740",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ngobase.org",
+   "petfinder.com",
+   "rover.com"
+  ]
  },
  {
   "name": "ANIMAL CARE COLLECTIVE INC",
   "city": "Wichita",
   "ein": "331419058",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "kshumane.org",
+   "adoptapet.com",
+   "causeiq.com"
+  ]
  },
  {
   "name": "BEAUTIES AND BEASTS INC",
@@ -28,7 +40,13 @@
   "name": "DANE CREW SANCTUARY",
   "city": "Wichita",
   "ein": "413897591",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "chewy.com",
+   "patreon.com"
+  ]
  },
  {
   "name": "FLUFFLEPUFF RABBIT RESCUE",
@@ -46,7 +64,8 @@
   "name": "KANSAS HUMANE SOCIETY OF WICHITA INC",
   "city": "Wichita",
   "ein": "480554339",
-  "status": "todo"
+  "status": "existing",
+  "note": "Kansas Humane Society Wichita (our shelter listing)"
  },
  {
   "name": "KANSAS K-9 RESQ INC",
