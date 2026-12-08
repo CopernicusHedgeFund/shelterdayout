@@ -139,13 +139,12 @@
   "name": "RED LAKE ROSIES RESCUE INC",
   "city": "Trail",
   "ein": "203917194",
-  "status": "done",
+  "status": "not_rescue",
   "q": 2,
   "saw": [
-   "own-site-mentioned: redlakerosie.blogspot.com",
-   "adoptapet.com",
-   "givemn.org"
-  ]
+   "own-site-mentioned: redlakerosie.org"
+  ],
+  "note": "Site redlakerosie.org says it has no adoption services; animals are transferred to partner rescues, and it runs spay/neuter clinics for Red Lake residents"
  },
  {
   "name": "MINNESOTA GREYHOUND RESCUE",
@@ -329,20 +328,38 @@
   "name": "FOREVER HOMES FOR ABANDONED PETS INC",
   "city": "Mankato",
   "ein": "271148164",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "adoptapet.com",
+   "givemn.org"
+  ]
  },
  {
   "name": "THE BOND BETWEEN PC",
   "city": "Minnetonka",
   "ein": "271296550",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "thebondbetween.org (found via search)",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "PAWS AND CLAWS ANIMAL SHELTER",
   "city": "Hackensack",
   "ein": "271970863",
-  "status": "todo",
-  "guess_rejected": true
+  "status": "done",
+  "guess_rejected": true,
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "leech-lake.com"
+  ]
  },
  {
   "name": "WASECA COUNTY ANIMAL HUMANE SOCIETY",
@@ -354,7 +371,13 @@
   "name": "RUFF START RESCUE INC",
   "city": "Princeton",
   "ein": "272545988",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "exploreminnesota.com"
+  ]
  },
  {
   "name": "CHICKEN RUN RESCUE",
@@ -367,7 +390,13 @@
   "name": "SAVE-A-BULL",
   "city": "Minneapolis",
   "ein": "273011035",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "PARROTHELP COM",
@@ -392,7 +421,14 @@
   "name": "MISFIT ACRES",
   "city": "Amboy",
   "ein": "300232976",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "mprnews.org",
+   "startribune.com",
+   "givemn.org"
+  ],
+  "note": "Misfit Acres Inc, Amboy: results (MPR, Star Tribune) describe an Amboy-area sanctuary for unwanted horses; not a dog or cat rescue"
  },
  {
   "name": "THE UNITED STATES POLICE CANINE ASSOCIATION REGION XII INC",
@@ -412,7 +448,8 @@
   "name": "WATONWAN COUNTY HUMANE SOCIETY",
   "city": "Saint James",
   "ein": "311524826",
-  "status": "todo"
+  "status": "existing",
+  "note": "Watonwan County Humane Society, St. James (already in our shelter listings)"
  },
  {
   "name": "HEADWATERS ANIMAL SHELTER",
@@ -425,7 +462,11 @@
   "name": "MINNESOTA HOOVED ANIMAL RESCUE FOUNDATION",
   "city": "Zimmerman",
   "ein": "311708503",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "mnhoovedanimalrescue.org"
+  ]
  },
  {
   "name": "CAMP COMPANION INC",
@@ -444,7 +485,13 @@
   "name": "HOMESTEAD ANIMAL SANCTUARY",
   "city": "Rochester",
   "ein": "331471728",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "nokillnetwork.org",
+   "companionhomestead.com (different group)"
+  ]
  },
  {
   "name": "DARCI DOG SANCTUARY",
@@ -456,7 +503,13 @@
   "name": "FIRM FOUNDATION RESCUE",
   "city": "Becker",
   "ein": "333022463",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "getholdings.com",
+   "adoptdont.shop",
+   "rescuenetworkmn.org"
+  ]
  },
  {
   "name": "LINUSS LEGACY",
@@ -481,25 +534,47 @@
   "name": "HOPEFUL TAILS",
   "city": "Saint Paul",
   "ein": "333954531",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "twincitiesrescues.org",
+   "animalallies.net",
+   "hopefultailsanimalrescue.org (Joliet IL, different group)"
+  ]
  },
  {
   "name": "PROMISE HILL RANCH",
   "city": "Finlayson",
   "ein": "334539296",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "taxexemptworld.com",
+   "getholdings.com"
+  ]
  },
  {
   "name": "HEROES K9 ODYSSEY ACADEMY",
   "city": "Waite Park",
   "ein": "334716397",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "saw": [
+   "heroesk9odysseyacademy.org"
+  ]
  },
  {
   "name": "WARM FUZZIES ANIMAL RESCUE INC",
   "city": "Duluth",
   "ein": "352402524",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "givemn.org",
+   "yelp.com",
+   "duluthnewstribune.com"
+  ]
  },
  {
   "name": "SMILEYS RESCUES",
@@ -556,7 +631,7 @@
   "name": "SECOND CHANCE DRAFTS CO",
   "city": "Braham",
   "ein": "394818948",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "WAGS N WHISKERS VETERINARY RELIEF F UND CORP",
@@ -569,19 +644,27 @@
   "name": "CITY KITTY RESCUE",
   "city": "Minneapolis",
   "ein": "395019510",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gofundme.com",
+   "kittyrevolution.org (different group)",
+   "kittycitycatrescue.com (different group)"
+  ]
  },
  {
   "name": "ANIMAL HUMANE SOCIETY",
   "city": "Minneapolis",
   "ein": "410693842",
-  "status": "todo"
+  "status": "existing",
+  "note": "Animal Humane Society (our listings: Animal Humane Society Coon Rapids, Golden Valley, Woodbury)"
  },
  {
   "name": "ANIMAL ALLIES HUMANE SOCIETY INC",
   "city": "Duluth",
   "ein": "410917362",
-  "status": "todo"
+  "status": "existing",
+  "note": "Animal Allies Humane Society, Duluth (already in our shelter listings)"
  },
  {
   "name": "MINNESOTA HUMANE SOCIETY",
@@ -593,7 +676,8 @@
   "name": "BLUE EARTH-NICOLLET COUNTY HUMANE SOCIETY INC",
   "city": "Mankato",
   "ein": "411236942",
-  "status": "todo"
+  "status": "existing",
+  "note": "Blue Earth Nicollet County Humane Society, Mankato (already in our shelter listings)"
  },
  {
   "name": "FRIENDS OF ANIMAL ADOPTIONS INC",
@@ -620,31 +704,46 @@
   "name": "THE HUMANE SOCIETY OF LYON COUNTY",
   "city": "Marshall",
   "ein": "411376044",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "animalshelter.net",
+   "findpawpal.com",
+   "localoffices.org"
+  ]
  },
  {
   "name": "OTTER TAIL COUNTY HUMANE SOCIETY",
   "city": "Fergus Falls",
   "ein": "411417930",
-  "status": "todo"
+  "status": "existing",
+  "note": "Humane Society of Otter Tail County, Fergus Falls (already in our shelter listings)"
  },
  {
   "name": "THE HUMANE SOCIETY OF POLK COUNTY INC",
   "city": "Crookston",
   "ein": "411433622",
-  "status": "todo"
+  "status": "existing",
+  "note": "Scruffy Tails Humane Society, Crookston (the Crookston group listed under the Humane Society of Polk County name; already in our shelter listings)"
  },
  {
   "name": "ISANTI COUNTY HUMANE SOCIETY INC",
   "city": "Cambridge",
   "ein": "411451874",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "countyoffice.org",
+   "getbuddy.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "RIVER BLUFF HUMANE SOCIETY INC",
   "city": "Red Wing",
   "ein": "411461895",
-  "status": "todo"
+  "status": "existing",
+  "note": "River Bluff Humane Society, Red Wing (already in our shelter listings)"
  },
  {
   "name": "BORDERLAND HUMANE SOCIETY",
@@ -663,7 +762,7 @@
   "name": "NORTHWESTERN STOCKMENS ASSOCIATION",
   "city": "Lancaster",
   "ein": "411476198",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "NORTHWOODS HUMANE SOCIETY",
@@ -676,25 +775,38 @@
   "name": "HUMANE SOCIETY OF KANDIYOHI COUNTY",
   "city": "Willmar",
   "ein": "411508862",
-  "status": "todo"
+  "status": "done",
+  "q": 1,
+  "saw": [
+   "thehskmc.com (found via search)",
+   "animalshelter.net",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "STALKER LAKE SPORTSMENS CLUB INC",
   "city": "Dalton",
   "ein": "411514098",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "MORRISON COUNTY ANIMAL HUMANE SOCIETY INC",
   "city": "Little Falls",
   "ein": "411519204",
-  "status": "todo"
+  "status": "existing",
+  "note": "Morrison County Animal Humane Society, Little Falls (already in our shelter listings)"
  },
  {
   "name": "LAST HOPE",
   "city": "Farmington",
   "ein": "411520897",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "last-hope.org (found via search)",
+   "yelp.com",
+   "instagram.com"
+  ]
  },
  {
   "name": "GREAT RIVER RESCUE",
