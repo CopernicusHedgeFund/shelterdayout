@@ -49,7 +49,8 @@
   "city": "Seattle",
   "ein": "832849475",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "Cl Boston Terrier Rescue Foundation",
@@ -1389,8 +1390,11 @@
   "name": "Mercer Island-Eastside Orphans And Waifs",
   "city": "Kirkland",
   "ein": "911743911",
-  "status": "done",
-  "q": 3
+  "status": "existing",
+  "q": 3,
+  "note": "Already one of our shelter listings: MEOW Cat Rescue, Kirkland.",
+  "from_guess": true,
+  "reread_done": true
  },
  {
   "name": "Red Waggin Rescue",
@@ -1911,7 +1915,8 @@
   "city": "Kingston",
   "ein": "912117424",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "reread_done": true
  },
  {
   "name": "Tonis Ponies",
@@ -2701,13 +2706,16 @@
   "name": "Okanogan County Animal Foster Care Association",
   "city": "Omak",
   "ein": "911290463",
-  "status": "done",
+  "status": "existing",
   "q": 2,
   "saw": [
    "petfinder.com",
    "benevity.org",
    "ok-humane.squarespace.com"
-  ]
+  ],
+  "note": "Already one of our shelter listings: Okanogan Regional Humane - Animal Foster Care Cat Shelter.",
+  "from_guess": true,
+  "reread_done": true
  },
  {
   "name": "Okanogan Regional Humane",
@@ -3331,7 +3339,8 @@
    "adoptapet.com",
    "paws.org",
    "idealist.org"
-  ]
+  ],
+  "reread_done": true
  },
  {
   "name": "Tails Of Mexico",

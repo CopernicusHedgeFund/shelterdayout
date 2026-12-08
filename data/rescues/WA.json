@@ -2535,10 +2535,71 @@
   "org": "Church of Pug",
   "city": "Seattle",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://churchofpug.com/",
-  "reread": true
+  "adopt_url": "https://churchofpug.com/dog-adoption/",
+  "apply_url": "https://churchofpug.com/dog-adoption/",
+  "foster_url": "https://churchofpug.com/dog-foster/",
+  "volunteer_url": "https://churchofpug.com/apply-to-volunteer/",
+  "events_url": "https://churchofpug.com/event-calendar/",
+  "animals": "Dogs",
+  "focus": "pugs and other brachycephalic breeds, plus small dogs and mixes",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "fees": "Pugs and similar breeds: puppies to 2 years $1,200-$2,000; 3-5 years $800-$1,200; 6-8 years $400-$650; 9 years to senior $100-$300; mixed breeds and other small dogs generally $100-$1,000",
+  "fee_table": [
+   {
+    "who": "Puppies to 2 years (pug-type breeds)",
+    "fee": "$1,200-$2,000"
+   },
+   {
+    "who": "3-5 years",
+    "fee": "$800-$1,200"
+   },
+   {
+    "who": "6-8 years",
+    "fee": "$400-$650"
+   },
+   {
+    "who": "9 years to senior",
+    "fee": "$100-$300"
+   }
+  ],
+  "app_fee": "$10 non-refundable application donation",
+  "included": [
+   "veterinary exam",
+   "rabies and DHPP vaccines",
+   "microchip",
+   "spay/neuter",
+   "dental cleaning if required",
+   "heartworm test or treatment for dogs from outside Washington"
+  ],
+  "requirements": [
+   "minimum age 21",
+   "spay/neuter contract for dogs under 1 year"
+  ],
+  "adopt_area_rule": "Adopts outside Washington, including Oregon and Canada, subject to conditions on its out-of-area page",
+  "hours": "Regular PetSmart adoption events, e.g. Woodinville PetSmart Saturday 12-3pm",
+  "partner_locations": [
+   {
+    "name": "PetSmart Woodinville",
+    "city": "Woodinville",
+    "when": "Adoption events"
+   }
+  ],
+  "surrender": "Application to surrender a dog and a page for people considering rehoming.",
+  "services": [
+   "mobility services to keep pugs with their families",
+   "events"
+  ],
+  "about": "Church of Pug is a Washington pug rescue that also takes in other brachycephalic breeds, small dogs and mixes, placing them through foster homes in Western Washington and into Oregon. It adopts to people outside Washington under set conditions, holds PetSmart adoption events and offers mobility services that help keep pugs with their families. Adopters apply with a small non-refundable application donation, and the team reviews each application to make a thoughtful match. People who want to adopt a pug in Seattle should expect a wait for the right dog.",
+  "process": [
+   "Apply to adopt; applicants must be 21 or older and give a $10 non-refundable application donation.",
+   "The adoption team reviews applications and calls applicants.",
+   "Match with a dog based on its background and your household.",
+   "Meet the dog, then complete the adoption and pay the adoption donation."
+  ]
  },
  {
   "ein": "824008906",
@@ -3598,18 +3659,6 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "ein": "911743911",
-  "state": "WA",
-  "org": "Mercer Island-Eastside Orphans And Waifs (MEOW Cat Rescue)",
-  "city": "Kirkland",
-  "source": "irs",
-  "url": "https://meowcatrescue.org/",
-  "animals": "Cats",
-  "reread": true,
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "ein": "833748893",
   "state": "WA",
   "org": "Horn Creek Rescue",
@@ -4367,10 +4416,21 @@
   "org": "Rescue Every Dog",
   "city": "Kingston",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "https://rescueeverydog.org",
-  "reread": true
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.rescueeverydog.com/",
+  "adopt_url": "https://www.rescueeverydog.com/adoption",
+  "apply_url": "https://www.rescueeverydog.com/adoption",
+  "donate_url": "https://www.rescueeverydog.com/donate",
+  "animals": "Dogs, Cats",
+  "focus": "exceptional animals referred from public shelters",
+  "sources": "Dogs and other companion animals referred by shelter workers, animal control officers and veterinary staff from public animal shelters",
+  "about": "R.E.D., short for Rescue Every Dog, is a Kingston, Washington support group for shelter workers and for exceptional animals in public animal shelters. It saves dogs and other companion animals that shelter workers, animal control officers or vet staff refer to it because of their special temperaments. Its site lists adoptable dogs and cats and has an adoption application. The group says it urgently needs donations to keep its program going.",
+  "process": [
+   "Browse the adoptable dogs and cats on the site.",
+   "Open the adoption application and answer the questions.",
+   "The group reviews your application and arranges the adoption."
+  ]
  },
  {
   "ein": "901020668",
@@ -4703,19 +4763,6 @@
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
- },
- {
-  "ein": "911290463",
-  "state": "WA",
-  "org": "Okanogan County Animal Foster Care Association",
-  "city": "Omak",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "https://www.animalfostercare.org/",
-  "reread": true,
-  "animals": "Cats",
-  "facebook_url": "https://www.facebook.com/afccats/"
  },
  {
   "ein": "922212538",
@@ -5231,10 +5278,35 @@
   "org": "Progressive Animal Welfare Society Inc",
   "city": "Lynnwood",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "https://paws.org/",
-  "reread": true
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.paws.org/",
+  "adopt_url": "https://www.paws.org/adopt/",
+  "foster_url": "https://www.paws.org/volunteer/foster-an-animal/",
+  "volunteer_url": "https://www.paws.org/volunteer/",
+  "donate_url": "https://www.paws.org/donate/",
+  "events_url": "https://www.paws.org/news-events/",
+  "animals": "Dogs, Cats",
+  "focus": "Lynnwood Companion Animal Shelter, plus a wildlife rehabilitation program",
+  "nonprofit": "501(c)(3)",
+  "founded": 1967,
+  "phone": "425-787-2500",
+  "mailing": "PO Box 1037, Lynnwood, WA 98046",
+  "zip": "98046",
+  "surrender": "Takes owned cats, kittens, dogs and puppies through its Re-homing Service, which may have a waiting period.",
+  "services": [
+   "wildlife rehabilitation",
+   "lost and found pet help",
+   "spay/neuter service referrals"
+  ],
+  "adopt_area_rule": "Shelter in Lynnwood, about 20 miles north of Seattle",
+  "meet": "Adoptions are by appointment only during roof construction at the Lynnwood shelter.",
+  "about": "Progressive Animal Welfare Society, known as PAWS, has run in Lynnwood, Washington since 1967. It operates the Lynnwood Companion Animal Shelter, which shelters and adopts out cats and dogs, and a wildlife rehabilitation program for orphaned and injured wild animals. Owners can rehome pets through its Re-homing Service, and it helps with lost and found pet reports. During roof work at the shelter adoptions are by appointment only. People looking for a shelter dog or cat near Lynnwood start on its adopt page.",
+  "process": [
+   "See the adoptable cats and dogs on the adopt page.",
+   "Book an adoption appointment while the shelter is under construction.",
+   "Meet the animal and complete the adoption at the Lynnwood shelter."
+  ]
  },
  {
   "ein": "842467042",
