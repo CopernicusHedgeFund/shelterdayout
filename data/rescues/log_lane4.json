@@ -1151,5 +1151,18 @@
   "skipped": 0,
   "todo_left": 130,
   "note": "Lane 4. WebSearch returned HTTP 429 rate limit on every call (retried over ~4 minutes); no group searched, none marked. No pre-read parts for CO todo groups."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "CO",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 452,
+  "note": "WebSearch rate-limited (HTTP 429) on every call for ~8 min; no pre-read parts pending for CO/FL; nothing marked without a search. CO todo 130, FL todo 322."
  }
 ]
