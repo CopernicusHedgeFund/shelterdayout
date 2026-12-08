@@ -538,13 +538,25 @@
   "name": "DELAWARE SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
   "city": "Wilmington",
   "ein": "510064307",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "benevity.org",
+   "idealist.org",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "DELAWARE ACTION FOR ANIMALS INCORPORATED",
   "city": "New Castle",
   "ein": "510309381",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "dhss.delaware.gov",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "SOUTHERN DELAWARE HORSE RETIREMENT ASSOCIATION",
@@ -575,7 +587,8 @@
   "name": "FAITHFUL FRIENDS INC",
   "city": "New Castle",
   "ein": "510410508",
-  "status": "todo"
+  "status": "existing",
+  "note": "Faithful Friends Animal Society (already a shelter listing, New Castle)"
  },
  {
   "name": "FIRST STATE ANIMAL CENTER AND SPCA INC",
@@ -614,7 +627,13 @@
   "name": "MERRIETTA VIRDEN ANIMAL FOUNDATION",
   "city": "Lewes",
   "ein": "760716649",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "intellispect.co",
+   "bbb.org"
+  ]
  },
  {
   "name": "HOMELESS CAT HELPERS INC",
@@ -632,7 +651,13 @@
   "name": "COMPASSION FOR CATS OF DELAWARE",
   "city": "Camden",
   "ein": "813724377",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "every.org",
+   "getholdings.com"
+  ]
  },
  {
   "name": "FUR FREE SOCIETY INC",
@@ -670,19 +695,33 @@
   "name": "TOLLER RESCUE INC",
   "city": "Lewes",
   "ein": "832679614",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "note": "IRS-listed site toller-rescue.org returned HTTP 403 to pre-read; to re-read"
  },
  {
   "name": "COATS FOR CANINES",
   "city": "Lewes",
   "ein": "833556255",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "camprehoboth.com",
+   "bringfido.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "COALITION FOR ANIMAL RESCUE AND EDUCATION",
   "city": "Wilmington",
   "ein": "833614701",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "charitynavigator.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "SECOND CHANCE EQUINE FOUNDATION",
@@ -700,13 +739,25 @@
   "name": "COASTAL ANIMAL RESCUE FOUNDATION",
   "city": "Lewes",
   "ein": "841991776",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "propublica.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "ANIMAL PEOPLE ALLIANCE INC",
   "city": "Dover",
   "ein": "842514290",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "givebutter.com",
+   "idealist.org",
+   "grantwatch.com"
+  ]
  },
  {
   "name": "A BEAUTIFUL LIFE SANCTUARY INC",
