@@ -594,5 +594,27 @@
    "SC": 0
   },
   "note": "LA rows Woman's Best Friend through Becky's Animal Rescue, 3 searches each (q/saw recorded); no own website in any result, all name-only. Search tool rate-limited (HTTP 429) repeatedly from Kountrys Kritters onward, including after two waits; stopped. Kountrys Kritters and One Tiny Seed had only partial searches, left todo. VT untouched."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 14,
+  "run_tag": "2026-12-08-r6",
+  "state": "LA",
+  "step": "search method 3b",
+  "groups_checked": 19,
+  "searches_run": 57,
+  "records_saved": 19,
+  "with_page": 0,
+  "name_only": 19,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "SC": 0,
+   "AL": 0,
+   "CT": 0,
+   "LA": 7,
+   "VT": 49
+  },
+  "note": "LA Kountrys Kritters through Lost Ball Canine Rescue, 3 searches each (q/saw recorded). Page-reader dispatch was denied by the auto-mode classifier, so it was not retried or worked around: Avoyelles Animal Welfare Society (sites.google.com/view/avoyellesanimalshelter) and Swampy Paws (swampypaws.blogspot.com, 2011 blog, unverified) saved with url and reread:true for a later read; Trampled Rose has an unverified squarespace result noted in saw only. Stopped at 19 groups because of working-context size, not because the search tool failed. VT untouched."
  }
 ]
