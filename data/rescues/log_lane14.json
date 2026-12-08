@@ -722,5 +722,26 @@
    "LA": 0
   },
   "note": "Re-read search_lanes (lane 14 = SC, CT, LA); no todo rows, no pending guessed or second-read items. Lane 14 done: no groups left."
+ },
+ {
+  "date": "2026-12-08-r12",
+  "lane": 14,
+  "state": "SC/AL/LA/CT/VT",
+  "step": "search method 3b",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "SC": 0,
+   "AL": 0,
+   "LA": 0,
+   "CT": 0,
+   "VT": 0
+  },
+  "note": "Re-read search_lanes (lane 14 = SC, AL, LA, CT, VT); no todo rows in any state. Lane 14 done: no groups left."
  }
 ]
