@@ -195,5 +195,20 @@
   "with_site": 0,
   "todo_left": 187,
   "note": "12 VA groups, 3 WebSearch calls each (q=3 on every row); results were only directories, charity databases, vdacs policy files, chewy, petsmartcharities, so saved name-only. 6 more (Fauquier SPCA, Wythe-Bland Animal Welfare League, Healing Hearts Animal Rescue, Rappahannock Animal Welfare League, Hanover Community Kats, Casey's House) got 1 search each and stay todo; Casey's House showed a blogspot blog (caseyshouseva.blogspot.com) worth a look next run. Stopped early to protect run context; MD done, MT/NH/AK not started this run. No pre-read or address pass per task prompt."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "VA",
+  "step": "3b search method (lane 19)",
+  "groups_checked": 26,
+  "searches": 77,
+  "records_saved": 26,
+  "with_page": 0,
+  "name_only": 26,
+  "with_url_to_reread": 1,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 26,
+  "note": "26 VA groups, 3 WebSearch calls each (2 for Casey's House). Result lists held only directories (petfinder, adoptapet, chewy, charity databases, vdacs policy files) so 25 saved name-only; Casey's House saved with its own blog url caseyshouseva.blogspot.com and reread=true. The page_reader workflow dispatch was DENIED by the auto-mode classifier, so no website could be read this run; not worked around. Stopped at about 26 groups to protect run context. MD done earlier; MT/NH/AK not started this run; 26 VA groups still todo."
  }
 ]
