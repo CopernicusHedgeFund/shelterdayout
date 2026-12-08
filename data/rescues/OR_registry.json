@@ -2557,13 +2557,14 @@
   "name": "ARRAY ANIMAL RESCUE",
   "city": "Portland",
   "ein": "991437461",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "chewy.com",
    "adoptapet.com",
    "petfinder.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "BAMM RESCUE",

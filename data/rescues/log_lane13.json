@@ -450,5 +450,16 @@
   "todo_left": 0,
   "note": "lane 13 done: no groups left (GA, OR, NC registries have no todo rows). No searches run.",
   "_run": "lane13-s33"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "GA/OR",
+  "step": "3a-0",
+  "groups_checked": 71,
+  "searches_run": 0,
+  "records_saved": 47,
+  "todo_left": 0,
+  "note": "No todo rows in GA, OR or NC. Did the 3a-0 guessed-site pass: read the pre-read pages for 71 GA groups saved name-only and wrote full records for 47 (about 14 thin ones flagged reread), marked 24 not_rescue or removed (horses, farm sanctuary, TNR-only, fundraisers, spay/neuter aid, service dogs, spam pages, transport-only). Checked 16 OR guessed groups: 1 moved to not_rescue (Array Animal Rescue), rest already correct.",
+  "_run": "lane13-s34"
  }
 ]
