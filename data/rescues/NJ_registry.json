@@ -1231,7 +1231,8 @@
    "causeiq.com",
    "petfinder.com"
   ],
-  "note": "Coalition for Animals is an advocacy group, no adoptions"
+  "note": "Coalition for Animals is an advocacy group, no adoptions",
+  "guess_rejected": true
  },
  {
   "name": "FELINE URBAN RESCUE & REHAB INC",
@@ -3570,7 +3571,8 @@
    "propublica.org",
    "causeiq.com"
   ],
-  "note": "Coalition for Animals is an advocacy group, no adoptions"
+  "note": "Coalition for Animals is an advocacy group, no adoptions",
+  "guess_rejected": true
  },
  {
   "name": "DONKEYOTE EQUINE ANIMAL RESCUE",
@@ -4270,7 +4272,8 @@
   "city": "Bedminster",
   "ein": "990935245",
   "status": "not_rescue",
-  "note": "aid for collies in Ukraine, not an adoption rescue"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "SOFT LANDING RESCUE",
@@ -4678,7 +4681,8 @@
   "city": "Hardwick",
   "ein": "204675891",
   "status": "not_rescue",
-  "note": "horse rescue"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "TURTLE RESCUE OF NEW JERSEY INC",
@@ -4885,7 +4889,8 @@
   "city": "Middlesex",
   "ein": "454265551",
   "status": "not_rescue",
-  "note": "Coalition for Animals is an advocacy group, no adoptions"
+  "note": "Coalition for Animals is an advocacy group, no adoptions",
+  "guess_rejected": true
  },
  {
   "name": "ISLAND PUPPY RESCUE",
@@ -4987,7 +4992,8 @@
   "city": "N Arlington",
   "ein": "862922467",
   "status": "not_rescue",
-  "note": "site is an editorial blog, not an adoption rescue"
+  "note": "site is an editorial blog, not an adoption rescue",
+  "guess_rejected": true
  },
  {
   "name": "WHO RESCUED WHO ANIMAL RESCUE INC",
@@ -5042,7 +5048,8 @@
   "city": "Newfoundland",
   "ein": "853983588",
   "status": "not_rescue",
-  "note": "farm/horse sanctuary, no adoptions"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "ANIMAL SURVIVIAL INC",
@@ -5235,7 +5242,8 @@
   "city": "Plainfield",
   "ein": "884383457",
   "status": "not_rescue",
-  "note": "Coalition for Animals is an advocacy group, no adoptions"
+  "note": "Coalition for Animals is an advocacy group, no adoptions",
+  "guess_rejected": true
  },
  {
   "name": "PLAINFIELD AREA HUMANE SOCIETY",
@@ -5428,7 +5436,8 @@
   "city": "Sayreville",
   "ein": "223749470",
   "status": "not_rescue",
-  "note": "TNR only, no fosters or adoptions"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "HEAVEN SENT ANIMAL RESCUE",
@@ -5525,7 +5534,8 @@
   "city": "Somerville",
   "ein": "223314202",
   "status": "not_rescue",
-  "note": "Coalition for Animals is an advocacy group, no adoptions"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "CSTAR ANIMAL CARE INC",
@@ -5859,7 +5869,8 @@
   "city": "Woodstown",
   "ein": "394441108",
   "status": "not_rescue",
-  "note": "horse rescue"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "NJ SOUTH HILLS PET RESCUE INC",
@@ -5902,7 +5913,8 @@
   "city": "Allendale",
   "ein": "831820261",
   "status": "not_rescue",
-  "note": "horse rescue"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "CAT ASSISTANCE NETWORK",
@@ -6562,7 +6574,8 @@
   "city": "Lakehurst",
   "ein": "334756734",
   "status": "not_rescue",
-  "note": "animal-assisted activities and pet pantry, no adoptions"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "NO MORE PAIN RESQ INC",
@@ -6759,7 +6772,8 @@
   "city": "Montague",
   "ein": "473566009",
   "status": "not_rescue",
-  "note": "farm animal sanctuary"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "NEW JERSEY ANIMAL RESCUE ALL COUNTY CHARITY",
@@ -7043,14 +7057,16 @@
   "city": "Port Murray",
   "ein": "743251619",
   "status": "not_rescue",
-  "note": "Coalition for Animals is an advocacy group, no adoptions"
+  "note": "Coalition for Animals is an advocacy group, no adoptions",
+  "guess_rejected": true
  },
  {
   "name": "COALITION FOR ANIMALS",
   "city": "Readington",
   "ein": "364652903",
   "status": "not_rescue",
-  "note": "Coalition for Animals is an advocacy group, no adoptions"
+  "note": "Coalition for Animals is an advocacy group, no adoptions",
+  "guess_rejected": true
  },
  {
   "name": "ANGEL WINGS RESCUE",
@@ -7109,8 +7125,9 @@
   "name": "ANIMAL PROTECTION AND WELFARE SOCIETY CORP",
   "city": "Robbinsville",
   "ein": "873681182",
-  "status": "not_rescue",
-  "note": "shelter is in Punjab, India; no NJ adoptions"
+  "status": "done",
+  "note": "shelter is in Punjab, India; no NJ adoptions",
+  "from_guess": true
  },
  {
   "name": "SEA ISLE CITY CATS INC",

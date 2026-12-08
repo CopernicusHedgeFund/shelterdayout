@@ -1392,5 +1392,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 8 done: no groups left (VA NJ MD MS KS NH WI all 0 todo; WI 15 pre-read parts done, 33 guessed handled, 6 without url all marked not_rescue or guess_rejected, reread list empty, no records missing addr_pass; 2 records with reread:true wait for their site to be read into a part)"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "VA NJ MD KS MS (guessed/second-read parts)",
+  "step": "3a-0",
+  "groups_checked": 36,
+  "records_saved": 1,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": "18 not_rescue, 1 gone, 7 guess_rejected, 2 records updated, 7 reader-failed rereads left",
+  "todo_left": 0,
+  "note": "no todo groups left in lane 8 states; no pre-read parts remain"
  }
 ]

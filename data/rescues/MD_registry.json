@@ -879,7 +879,8 @@
   "city": "Westminster",
   "ein": "393060232",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "BAYSIDE FELINE FRIENDS",
@@ -2413,8 +2414,9 @@
   "name": "RUDE RANCH ANIMAL RESCUE INC",
   "city": "Millersville",
   "ein": "522312763",
-  "status": "not_rescue",
-  "note": "site says foster and adoption programs currently inactive; sanctuary and spay/neuter clinic"
+  "status": "gone",
+  "note": "guessed site read 2026-12-08: adoption programs inactive",
+  "from_guess": true
  },
  {
   "name": "ANIMAL WELFARE LEAGUE OF FREDERICK COUNTY",
@@ -2583,7 +2585,8 @@
   "city": "Monrovia",
   "ein": "562393323",
   "status": "not_rescue",
-  "note": "small animals only (gerbils, guinea pigs, hamsters, mice, rats)"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "ALL CREATURES ANIMAL SANCUTARY AND FELLOWSHIP CHURCH",
@@ -2904,7 +2907,8 @@
   "city": "Mount Airy",
   "ein": "820720036",
   "status": "not_rescue",
-  "note": "wildlife rehabilitation and sanctuary"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "AFGHAN HOUND CLUB OF AMERICA RESCUE",
@@ -3725,7 +3729,8 @@
   "city": "Oakland",
   "ein": "881771857",
   "status": "not_rescue",
-  "note": "equines, livestock and farm animals"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "PARASDHAM USA INC",
@@ -3826,7 +3831,8 @@
   "city": "Tracys Lndg",
   "ein": "884289826",
   "status": "not_rescue",
-  "note": "farm and domestic animal retreat/sanctuary, visit-based"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "LONELY HEARTS ANIMAL RESCUE INC",
@@ -3937,7 +3943,8 @@
   "city": "Bethesda",
   "ein": "923173560",
   "status": "not_rescue",
-  "note": "funds street dog rescue in India; no US adoptions"
+  "note": "guessed site read 2026-12-08: not a dog/cat rescue that adopts to the public",
+  "from_guess": true
  },
  {
   "name": "CHESAPEAKE MARINE AQUARIA SOCIETY MARYLAND INC",
