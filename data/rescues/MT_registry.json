@@ -134,13 +134,20 @@
   "name": "THOMPSON RIVER ANIMAL CARE SHELTER",
   "city": "Thompson Fls",
   "ein": "205520480",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "rescueme.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "HEART OF THE VALLEY HUMANE SOCIETY INC",
   "city": "Bozeman",
   "ein": "237375919",
-  "status": "todo"
+  "status": "done",
+  "q": 3
  },
  {
   "name": "HORSE HAVEN MONTANA LLC",
@@ -153,19 +160,32 @@
   "name": "YELLOWSTONE VALLEY ANIMAL SHELTER INC",
   "city": "Billings",
   "ein": "261389957",
-  "status": "todo"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "PET PAW-SEE INC",
   "city": "Great Falls",
   "ein": "261973398",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "alleycat.org"
+  ]
  },
  {
   "name": "EUTOPIA CAT SANCTUARY",
   "city": "Helena",
   "ein": "261983477",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "ANIMAL WONDERS INC",
