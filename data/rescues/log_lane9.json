@@ -394,5 +394,24 @@
    "DC": 0
   },
   "note": "3 searches per group (Plainfield 4), directories only. 2 groups have a own-site candidate saved with reread:true (East Coast Paws N Claws url; Scales and Tails and DOGS of Vernon candidate_url, the latter looks like a dog-park club). page_reader.yml dispatch was denied by the permission classifier again, so no site was read; not worked around."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "NJ",
+  "step": "search method (lane 9), run 3",
+  "groups_checked": 45,
+  "searches": 117,
+  "records_saved": 38,
+  "with_page": 0,
+  "name_only": 38,
+  "existing": 0,
+  "skipped": 7,
+  "todo_left": {
+   "NJ": 72,
+   "IA": 0,
+   "DE": 54,
+   "DC": 0
+  },
+  "note": "3 searches per group, directories only; none of the 38 had its own site in results. 6 not_rescue by name (rabbit, pig, rooster, goat, bird groups), 1 out_of_state (Shar-Pei Rescue of Virginia, Onancock VA). Two NJ pre-read guesses (Bloomingdale, Summit) were other organisations: guess_rejected. DE pre-read part had only a Google sign-in page. Page reader not used (no own sites found; dispatch was denied last run). Stopped at 117 searches for this run, remaining groups left todo."
  }
 ]
