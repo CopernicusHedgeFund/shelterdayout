@@ -576,5 +576,16 @@
   "todo_left": 0,
   "note": "lane 12 done: no groups left. Re-read search_lanes (12 = OH, IL, MS, UT, WY); no todo rows in any registry. No unprocessed guessed parts; 9 reread records (4 OH, 5 IL) remain whose pre-read pages were empty, left as is. No searches run.",
   "_run": "lane12-s39"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "OH, IL, MS, UT, WY",
+  "step": "3b search method",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 12 done: no groups left. Re-read search_lanes (12 = OH, IL, MS, UT, WY); no todo rows. Checked guessed parts: every guessed group already has a full record. 9 reread records (4 OH, 5 IL) still wait on pre-read pages that were empty. No searches run.",
+  "_run": "lane12-s40"
  }
 ]
