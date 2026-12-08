@@ -15,6 +15,10 @@ on:
         description: "true = for groups with no website on record, try the web address their name suggests and read it when it is really theirs"
         required: false
         default: "false"
+      wide:
+        description: "true (with guess=true) = the wider second pass: numbers spelled out or as digits, and shorter name stems"
+        required: false
+        default: "false"
 permissions:
   contents: write
 jobs:
@@ -31,6 +35,7 @@ jobs:
           STATES: ${{ inputs.states }}
           RETRY: ${{ inputs.retry }}
           GUESS: ${{ inputs.guess }}
+          GUESS_V: ${{ inputs.wide == 'true' && '2' || '1' }}
         run: python3 -I tools/rescue_prefetch.py
       - name: Save
         if: always()

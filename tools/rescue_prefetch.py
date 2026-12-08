@@ -77,6 +77,30 @@ def guess_candidates(name):
     return [f"{s}.{tld}" for s in stems for tld in ("org", "com")][:6]
 
 
+_NUM = {"1": "ONE", "2": "TWO", "3": "THREE", "4": "FOUR", "5": "FIVE", "6": "SIX", "7": "SEVEN", "8": "EIGHT", "9": "NINE"}
+_WORD = {v: k for k, v in _NUM.items()}
+GUESS_V = os.environ.get("GUESS_V", "1")   # "2": the wider second pass (Dec 8 2026, after the audit missed fourpaws.org for 4 PAWS RESCUE TEAM)
+
+
+def guess_candidates2(name):
+    """Wider second pass: numbers spelled out or as digits, and shorter stems (4 PAWS RESCUE TEAM -> fourpaws.org, 4paws.org).
+    Only addresses the first pass did not already try."""
+    toks = [t for t in re.sub(r"[^A-Z0-9 ]", "", name.upper().replace("&", " AND ")).split()]
+    while toks and toks[-1] in LEGAL: toks.pop()
+    while toks and toks[0] in ("THE", "A"): toks.pop(0)
+    forms = [toks, [_NUM.get(t, t) for t in toks], [_WORD.get(t, t) for t in toks]]
+    stems = []
+    for f in forms:
+        cur = list(f)
+        while cur:
+            j = "".join(cur).lower()
+            if len(j) >= 8 and j not in stems: stems.append(j)
+            if len(cur) > 1 and cur[-1] in TAIL: cur = cur[:-1]
+            else: break
+    first = set(guess_candidates(name))
+    return [c for c in (f"{s}.{tld}" for s in stems for tld in ("org", "com")) if c not in first][:10]
+
+
 def guess_ok(g, text):
     """The page must be this group: most of its distinctive name words, its city or state, and pet words. A parked or unrelated page fails."""
     t = " " + re.sub(r"\s+", " ", text.lower()) + " "
@@ -93,7 +117,7 @@ def guess_ok(g, text):
 
 
 def guess_group(g):
-    for dom in guess_candidates(g["name"]):
+    for dom in (guess_candidates2(g["name"]) if GUESS_V == "2" else guess_candidates(g["name"])):
         r = pf.get("https://" + dom) or pf.get("https://www." + dom)
         if not r: continue
         if guess_ok(g, text_of(r[1])[:20000]):
@@ -114,7 +138,8 @@ def guess_state(st, d):
             if r.get("ein") and r.get("status") in ("todo", "done") and re.sub(r"\D", "", str(r["ein"])) not in has_url and not NOT.search(r["name"].upper())]
     try: old = json.load(urllib.request.urlopen(PAGES.format(st), timeout=120))
     except Exception: old = {"state": st, "read": 0, "parts": 0, "not_loaded": [], "part_of": {}}
-    want = [g for g in want if g["ein"] not in old["part_of"] and g["ein"] not in old.get("guess_tried", [])]
+    TR = "guess_tried2" if GUESS_V == "2" else "guess_tried"
+    want = [g for g in want if g["ein"] not in old["part_of"] and g["ein"] not in old.get(TR, [])]
     with cf.ThreadPoolExecutor(16) as ex:
         res = list(ex.map(guess_group, want))
     good = [r for r in res if r]
@@ -133,7 +158,7 @@ def guess_state(st, d):
         (d / f"part-{i:03d}.json").write_text(json.dumps(p, ensure_ascii=False))
         for r in p: old["part_of"][r["ein"]] = i
     old["guessed"] = dict(old.get("guessed", {}), **{r["ein"]: r["web"] for r in good if not r.get("reread")})
-    old["guess_tried"] = sorted(set(old.get("guess_tried", [])) | {g["ein"] for g in want})
+    old[TR] = sorted(set(old.get(TR, [])) | {g["ein"] for g in want})
     old["read"] = old.get("read", 0) + len(good); old["parts"] += len(parts)
     (d / "index.json").write_text(json.dumps(old, ensure_ascii=False))
     print(st, "guess tried", len(want), "found", len(good), "new parts", len(parts))
