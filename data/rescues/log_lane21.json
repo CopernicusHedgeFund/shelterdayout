@@ -268,6 +268,6 @@
   "skipped": 2,
   "todo_left": 36,
   "searches": 46,
-  "note": "Pre-read parts for NV/KS/ID/SD already finished. No own website found for any group (directory results only: petfinder, adoptapet, chewy, bestfriends). 1 grant-making trust and 1 TNR-only group marked not_rescue. Page reader not needed (no own sites found). Searches are very large; stopped when context ran low; KS 36, ID 54, SD 33 left todo."
+  "note": "Pre-read parts for NV/KS/ID/SD already finished. No own website found for any group (directory results only: petfinder, adoptapet, chewy, bestfriends). 1 grant-making trust and 1 TNR-only group marked not_rescue. Page reader not needed (no own sites found). Stopped when WebSearch returned HTTP 429 rate limit (retried once after 65s, still refused); KS 36, ID 54, SD 33 left todo."
  }
 ]
