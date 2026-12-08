@@ -1177,5 +1177,18 @@
   "skipped": 0,
   "todo_left": 413,
   "note": "Lane 4. WebSearch HTTP 429 on every call for ~7 min (6 tries); no group searched, none marked. No pre-read parts pending for CO/FL (guessed groups already handled). CO todo 130, FL todo 283."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "CO/FL",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 388,
+  "note": "Lane 4. WebSearch HTTP 429 on every call over ~8 min (3 tries with waits); no group searched, none marked. CO todo 130, FL todo 258."
  }
 ]
