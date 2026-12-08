@@ -452,5 +452,24 @@
    "DC": 0
   },
   "note": "NJ finished (7 groups: 5 name-only, 2 not_rescue foundations after 3 searches each). DE: 3 not_rescue by name without search (insects, ex-racehorses, stables), 14 groups searched 3 times each, all name-only (directories, donation pages only; no own websites found, no page reader batch needed). Stopped because search-result volume used up working context, not because the search tool stopped; remaining 37 DE groups left todo. IA and DC have no todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "DE",
+  "step": "search method (lane 9), run 6",
+  "groups_checked": 14,
+  "searches": 42,
+  "records_saved": 13,
+  "with_page": 0,
+  "name_only": 13,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": {
+   "NJ": 0,
+   "IA": 0,
+   "DE": 23,
+   "DC": 0
+  },
+  "note": "IA, NJ, DC already finished. DE: 14 groups, 3 searches each (42 searches), all results directories or donation pages, no own site address found, so no page reader batch. 1 not_rescue (Neenan Charitable Trust, a grant-making 990-PF trust). Stopped because search-result volume filled working context, not because the search tool stopped; remaining DE groups left todo."
  }
 ]
