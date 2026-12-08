@@ -297,5 +297,19 @@
   "todo_left": 123,
   "searches": 0,
   "note": "WebSearch returned HTTP 429 on 3 tries over ~5 minutes (waits of 75s and 2+ min); no group could be searched, so none marked. KS 36, ID 54, SD 33 left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "KS, ID",
+  "step": "3b search method (lane 21), run 4",
+  "groups_checked": 69,
+  "records_saved": 64,
+  "with_page": 0,
+  "name_only": 64,
+  "existing": 0,
+  "skipped": 5,
+  "todo_left": 54,
+  "searches": 198,
+  "note": "WebSearch answering again. KS finished (36 groups: 31 name-only, 5 not_rescue: pet-therapy program, grant-making foundation, 2 TNR-only groups, trade association). ID 33 groups name-only (directory results only, no own website seen; q=3 each). ID 21 left, SD 33 left todo. NV had none left. Stopped at ~200 searches as the run limit says. Page reader not needed (no own sites found). Un-resolved lead: Just Strays Animal Foundation (Boise) results included simplycats.org pages; not confirmed to be the same group, so left name-only."
  }
 ]
