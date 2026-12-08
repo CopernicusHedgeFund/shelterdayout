@@ -827,5 +827,26 @@
    "VT": 0
   },
   "note": "Re-read search_lanes (lane 14 = SC, AL, LA, CT, VT); no todo rows; guessed-site groups in LA/CT/VT already guess_checked and not_rescue; no pending rereads. Lane 14 done: no groups left."
+ },
+ {
+  "date": "2026-12-08-r14d",
+  "lane": 14,
+  "state": "SC/AL/LA/CT/VT",
+  "step": "backlog (guessed sites and second reads)",
+  "groups_checked": 49,
+  "searches_run": 1,
+  "records_saved": 8,
+  "with_page": 2,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 41,
+  "todo_left": {
+   "SC": 0,
+   "AL": 0,
+   "LA": 0,
+   "CT": 0,
+   "VT": 0
+  },
+  "note": "Backlog clear: 0 guessed and 0 second reads left in all five states. 49 groups read from rescue-pages parts; 38 marked not_rescue/out_of_state (rabbit, horse, TNR, spay/neuter, funding, sanctuary, event groups), 1 guess rejected (jewelry site), 8 records written or completed (Cats of the Boardwalk and Purrever Friends full; Swampy Paws, We Heart Dogs thin; Outrider Dogs, Gilleys Paws 4 Pals, By The Beach, Lumpkin Rescues flagged for a later read). No todo rows; no searching needed. Page reader not used."
  }
 ]

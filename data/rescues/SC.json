@@ -4239,7 +4239,8 @@
   "city": "Myrtle Beach",
   "url": "https://www.bythebeachanimalrescue.com/",
   "animals": "Dogs",
-  "reread": true
+  "reread_done": true,
+  "serves": "Myrtle Beach, South Carolina"
  },
  {
   "state": "SC",
@@ -4358,7 +4359,9 @@
   "url": "https://lumpkinrescues.com",
   "animals": "Dogs, Cats",
   "email_main": "lumpkinrescues@gmail.com",
-  "reread": true
+  "reread_done": true,
+  "serves": "Columbia, South Carolina and surrounding areas",
+  "nonprofit": "not-for-profit"
  },
  {
   "state": "SC",
@@ -5241,5 +5244,93 @@
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
+ },
+ {
+  "ein": "424280904",
+  "state": "SC",
+  "org": "Cats of the Boardwalk",
+  "city": "Myrtle Beach",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true,
+  "url": "https://www.catsoftheboardwalk.org/",
+  "adopt_url": "https://www.catsoftheboardwalk.org/adopt.html",
+  "volunteer_url": "https://www.catsoftheboardwalk.org/volunteer.html",
+  "animals": "Cats",
+  "focus": "boardwalk community cats; trap-neuter-return; occasional socialized kittens",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "phone": "843-977-2288",
+  "mailing": "PO Box 662, Myrtle Beach, SC 29578",
+  "zip": "29578",
+  "paused": "Adoption applications paused as of Dec 2026; rescued kittens go to Grand Strand Humane Society",
+  "adopt_area_rule": "Kittens are placed through the Grand Strand Humane Society application",
+  "requirements": [
+   "adopters at least 18",
+   "indoor companion cat, not outdoor-only, working or breeding",
+   "meet-and-greet before adoption",
+   "home visit or follow-up check if requested",
+   "keep the cat current on veterinary care"
+  ],
+  "included": [
+   "spay or neuter when age-appropriate",
+   "vaccinations",
+   "veterinary care"
+  ],
+  "return_policy": "Adopters agree to return the cat to Cats of the Boardwalk if the adoption does not work out.",
+  "about": "Cats of the Boardwalk is a Myrtle Beach, South Carolina cat rescue that manages the community cats living along the boardwalk. Most are trapped, vaccinated, spayed or neutered and returned to their colonies, so they are generally not up for adoption. Kittens young enough to be socialized are rescued, and the group says 95 cats have been helped in all. The site runs trap-neuter-return, public education and kitten adoption through partner shelters.",
+  "process": [
+   "Adoption applications to the group itself are paused, so check its Adopt page for the current status.",
+   "Rescued boardwalk kittens go to the Grand Strand Humane Society, where adopters fill out that shelter's adoption application.",
+   "Adopters agree to a meet-and-greet and, if asked, a home visit or follow-up check.",
+   "Every cat placed is vaccinated and spayed or neutered when old enough."
+  ]
+ },
+ {
+  "ein": "991673289",
+  "state": "SC",
+  "org": "Purrever Friends Rescue Inc",
+  "city": "Mauldin",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true,
+  "url": "https://www.purreverfriends.org/",
+  "adopt_url": "https://www.purreverfriends.org/adopt",
+  "volunteer_url": "https://www.purreverfriends.org/volunteer",
+  "donate_url": "https://www.purreverfriends.org/donate",
+  "animals": "Cats",
+  "focus": "trap-neuter-vaccinate-return of feral cats; socialized kittens and friendly strays; cats for seniors",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "founded": 2017,
+  "serves": "Greenville County, South Carolina",
+  "email_main": "purreverfriendsrescue@gmail.com",
+  "mailing": "PO Box 182, Mauldin, SC 29662",
+  "zip": "29662",
+  "fees": "An adoption fee is charged; the amount is not posted on the site.",
+  "trial_adoption": "Foster-to-adopt lets a household keep a cat temporarily before committing; the rescue gives guidance and covers veterinary care during the foster period.",
+  "return_policy": "A cat placed through Cats for Seniors is always welcomed back if the senior can no longer care for it.",
+  "included": [
+   "spay or neuter",
+   "vaccinations",
+   "veterinary health check"
+  ],
+  "placed": "close to 270 kittens and strays rehomed since 2017; close to 600 cats TNRed",
+  "foster_terms": "Fosters are the group's greatest need; the rescue supplies all food, litter and veterinary care.",
+  "volunteer_roles": [
+   "trapping for TNR",
+   "transport to spay/neuter appointments",
+   "fostering",
+   "fundraising"
+  ],
+  "about": "Purrever Friends Rescue is an all-volunteer cat rescue in Mauldin, South Carolina serving Greenville County. It started in 2017 and mainly runs trap-neuter-vaccinate-return for feral cats, with close to 600 cats fixed so far. Kittens and friendly strays that can be socialized are fostered and adopted out, and the group says it has found about 270 homes. Adopters can choose foster-to-adopt or the Cats for Seniors program. It does not take in cats that people have trapped.",
+  "process": [
+   "Browse the cats on the group's Adopt page and fill out its adoption application.",
+   "Ask about the foster-to-adopt program if you want to try a cat at home before committing.",
+   "Seniors can apply to the Cats for Seniors program, which matches hard-to-adopt cats by personality and lifestyle.",
+   "Pay the adoption fee; every cat is fixed, vaccinated and healthy before going home."
+  ]
  }
 ]

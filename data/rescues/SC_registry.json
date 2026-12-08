@@ -92,7 +92,8 @@
    "grantwatch.com"
   ],
   "from_guess": true,
-  "note": "guessed site is a wholesale jewelry business"
+  "note": "guessed site is a jewelry wholesaler, not this group",
+  "guess_rejected": true
  },
  {
   "name": "ANIMAL SAFE HAVEN",
@@ -640,7 +641,8 @@
    "gofundme.com"
   ],
   "from_guess": true,
-  "note": "spay/neuter and TNR only, no adoptions"
+  "note": "Bikini Beach Cat Rescue: low-cost spay/neuter clinics only, no adoptions on its site (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "SHELTERED PAWS 4 FRIENDS & NEIGHBORS INC",
@@ -894,7 +896,8 @@
    "petfinder.com"
   ],
   "from_guess": true,
-  "note": "rabbit sanctuary"
+  "note": "Riley's Moon Lit Acres: rabbit rescue (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "KATS SPECIAL KNEADS",
@@ -1106,7 +1109,8 @@
    "patch.com"
   ],
   "from_guess": true,
-  "note": "pet pantry / crisis assistance, no adoptions seen"
+  "note": "Yogie's Mission: pet food pantry and crisis assistance, no adoptions (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "PAWS AND PROMISE RESCUE",
@@ -1363,7 +1367,8 @@
    "idealist.org"
   ],
   "from_guess": true,
-  "reread_done": "page text empty on reread; record kept as is"
+  "reread_done": true,
+  "note": "second read returned only the page title (script-built site); record kept as name, site and what the title says"
  },
  {
   "name": "MEDUSAS SANCTUARY CO",
@@ -1389,7 +1394,8 @@
    "adoptapet.com"
   ],
   "from_guess": true,
-  "note": "TNVR only"
+  "note": "Sandhills Stray Solutions: trap-neuter-vaccinate-release only (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "NINE LIVES FOUNDATION",
@@ -1492,7 +1498,7 @@
   "name": "CATS OF THE BOARDWALK",
   "city": "Myrtle Beach",
   "ein": "424280904",
-  "status": "not_rescue",
+  "status": "done",
   "q": 3,
   "saw": [
    "alleycat.org",
@@ -1500,7 +1506,7 @@
    "yahoo.com"
   ],
   "from_guess": true,
-  "note": "TNR group; adoption applications paused, kittens go to Grand Strand Humane Society"
+  "note": "TNR group; kitten adoptions paused, placed through Grand Strand Humane Society"
  },
  {
   "name": "CEDAR CREEK CANINE RESCUE & REHAB",
@@ -2109,7 +2115,8 @@
    "alphapaw.com"
   ],
   "from_guess": true,
-  "reread_done": "page text empty on reread; record kept as is"
+  "reread_done": true,
+  "note": "second read returned only the page title (script-built site); record kept as name, site and what the title says"
  },
  {
   "name": "PAVED PAWS ANIMAL LEAGUE",
@@ -2585,7 +2592,8 @@
   "ein": "570921521",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "spay/neuter assistance program"
+  "note": "Animal Mission: spay/neuter vouchers and TNR, no adoptions (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "PETS INC OF THE MIDLANDS",
@@ -2882,7 +2890,8 @@
    "adoptapet.com"
   ],
   "from_guess": true,
-  "note": "TNR only"
+  "note": "Safe Cats Coalition: free TNR services only (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "BOYKIN SPANIEL RESCUE",
@@ -2971,7 +2980,8 @@
    "commitchange.com"
   ],
   "from_guess": true,
-  "note": "equine and farm animal sanctuary"
+  "note": "Big Oaks Rescue Farm: horses and farm animals (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "DOCHAS N GRA HOPE AND LOVE RESCUE",
@@ -3453,7 +3463,8 @@
    "adoptapet.com"
   ],
   "from_guess": true,
-  "note": "low-cost spay/neuter"
+  "note": "Clemson Paw Partners: low-cost spay/neuter clinic (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "HAPPYS PORCH",
@@ -3750,7 +3761,8 @@
    "petfinder.com"
   ],
   "from_guess": true,
-  "note": "horse rescue"
+  "note": "Hasty's Haven: horse rescue (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "COMMUNITY ORGANIZATION RESCUING ANIAMLS",
@@ -4143,7 +4155,8 @@
    "adoptapet.com"
   ],
   "from_guess": true,
-  "note": "horse rescue / decal fundraiser, not open yet"
+  "note": "Souls of Service Rescue: horse rescue and mental health program (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "DUSTY TAILS ANIMAL RESCUE",
@@ -4551,9 +4564,9 @@
    "chewy.com",
    "adoptapet.com"
   ],
-  "guess_rejected": false,
+  "guess_rejected": true,
   "from_guess": true,
-  "note": "senior/hospice cat sanctuary, no adoption program seen"
+  "note": "Golden Years Sanctuary: senior and hospice cat sanctuary, residents live out their lives there (guessed site read)"
  },
  {
   "name": "PAWS 4 ADOPTION",
@@ -5003,7 +5016,7 @@
   "name": "PURREVER FRIENDS RESCUE INC",
   "city": "Mauldin",
   "ein": "991673289",
-  "status": "not_rescue",
+  "status": "done",
   "q": 3,
   "saw": [
    "petfinder.com",
@@ -5067,7 +5080,8 @@
   "ein": "992790018",
   "status": "not_rescue",
   "from_guess": true,
-  "note": "grant-making group that funds rescues"
+  "note": "Dean's Dogs: funds other dog rescues, no adoptions of its own (guessed site read)",
+  "guess_rejected": true
  },
  {
   "name": "FOR PITS SAKE SOUTH CAROLINA",
