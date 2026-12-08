@@ -3512,7 +3512,6 @@
   "animals": "Dogs, Cats",
   "focus": "Rescue in Brantley County, with a boarding and grooming business that funds it",
   "serves": "Brantley County and Southeast Georgia",
-  "founded": 2011,
   "foster_based": false,
   "requirements": [
    "Online application with no application fee; apply once to see if you qualify",
@@ -3534,14 +3533,31 @@
   "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Tlc Pet Rescue Inc",
+  "org": "TLC Pet Rescue",
   "city": "Stockbridge",
+  "url": "https://www.tlcpetrescue.org/",
+  "animals": "Dogs",
+  "focus": "Community-driven dog rescue that grew from a small foster network",
+  "serves": "Georgia",
+  "foster_based": true,
+  "home_visit": true,
+  "requirements": [
+   "Detailed adoption application",
+   "Home check and updates if approved",
+   "Landlord contact if renting"
+  ],
+  "about": "TLC Pet Rescue in Stockbridge, Georgia is a community-driven rescue that grew from a small foster network into a full rescue for dogs. Its adoption path starts with a detailed preliminary application, which asks about work hours, yard, crating, landlord and current pets' vaccines, heartworm prevention and spay status, then a meet-and-greet. Approved adopters agree to a home check and follow-up updates, and the site says not having a fence or living in an apartment is not disqualifying.",
+  "process": [
+   "Fill out the detailed preliminary application",
+   "Application review and home check",
+   "Meet-and-greet with the dog",
+   "Complete the adoption"
+  ],
   "ein": "464384677",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "zip": "30281"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -3972,22 +3988,36 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
   "org": "Ozzie Albies Foundation",
   "city": "Marietta",
+  "url": "https://www.ozziealbiesfoundation.org/",
+  "animals": "Dogs",
+  "focus": "Foster-based dog rescue (Best Chance program) with sheltering, adoption, spay/neuter education and transport",
+  "serves": "Georgia",
+  "foster_based": true,
+  "volunteer_roles": [
+   "transport",
+   "home visits",
+   "grooming"
+  ],
+  "services": [
+   "spay/neuter promotion",
+   "community outreach",
+   "support for local shelters"
+  ],
+  "about": "The Ozzie Albies Foundation in Marietta, Georgia is an animal rescue nonprofit that shelters and rehomes dogs through foster homes, promotes spay and neuter, and supports local shelters. Adoptable dogs are listed on the site, and an adoption application link sits on each dog's profile. A small team reviews applications, manages medical records, supports fosters and adopters with behavior help, and coordinates foster, transport and adoption finalization. Volunteers help with transport, home visits and grooming.",
+  "process": [
+   "Pick a dog from the adoptable dogs list",
+   "Open the adoption application link on the dog's profile",
+   "Application review by the adoption coordinator",
+   "Meet and greet with behavior support",
+   "Adoption finalization"
+  ],
   "ein": "872692326",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "state": "GA",
-  "org": "Paws For Life Usa Inc",
-  "city": "Marietta",
-  "ein": "861094919",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -4159,15 +4189,6 @@
  },
  {
   "state": "GA",
-  "org": "Mythical Pet Project",
-  "city": "Savannah",
-  "ein": "392594294",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
   "org": "Red Clay Animal Rescue",
   "city": "Savannah",
   "ein": "822623747",
@@ -4269,13 +4290,36 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
   "org": "Georgia Heartland Humane Society",
   "city": "Newnan",
+  "url": "https://www.georgiaheartlandhumanesociety.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Foster-based humane society: rescue, adoption, spay/neuter assistance",
+  "serves": "Newnan and west Georgia",
+  "founded": 1995,
+  "foster_based": true,
+  "services": [
+   "spay/neuter assistance program",
+   "owner assistance",
+   "microchipping",
+   "community education"
+  ],
+  "included": [
+   "spay/neuter",
+   "up-to-date vaccinations for special fosters"
+  ],
+  "about": "Georgia Heartland Humane Society, founded in 1995, rescues abandoned, neglected and abused cats and dogs in the Newnan area. It is foster based with no building, and relies on volunteers and donations. Besides adoption it runs spay and neuter assistance, owner assistance, microchipping and community education. Adoptable cats and dogs are listed on its site and on PetStablished and Petfinder, where applicants fill out an application.",
+  "process": [
+   "Browse the adoptable cats and dogs on the website, PetStablished or Petfinder",
+   "Fill out an adoption application for your pick",
+   "Meet the pet through its foster",
+   "Complete the adoption"
+  ],
   "ein": "582236346",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -4793,13 +4837,41 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
   "org": "Wet Noses Animal Rescue",
   "city": "Blue Ridge",
+  "url": "https://wetnosesanimalrescue.org",
+  "animals": "Dogs, Cats",
+  "focus": "Foster-based rescue pulling animals from partner shelters in metro Atlanta before euthanasia",
+  "serves": "Blue Ridge and North Georgia",
+  "founded": 2020,
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "sources": "Partner shelters in metro Atlanta, pulled before they can be euthanized",
+  "transport": "Volunteers transport animals from partner shelters in metro Atlanta to Blue Ridge, to events and to foster homes",
+  "included": [
+   "vaccinations",
+   "heartworm test",
+   "microchip",
+   "spay/neuter",
+   "vet records, microchip and rabies tags",
+   "first month of heartworm and flea/tick prevention"
+  ],
+  "volunteer_roles": [
+   "transport",
+   "foster"
+  ],
+  "about": "Wet Noses Animal Rescue is a 501(c)(3) volunteer rescue headquartered in Blue Ridge, Georgia, founded in 2020. It pulls dogs and cats from partner shelters in metro Atlanta before they can be euthanized and places each in an approved foster home. Once fully vetted they are listed for adoption. The dog adoption fee covers vaccines, heartworm testing, microchip and spay or neuter, plus an adoption packet with vet records, tags and the first month of heartworm and flea/tick prevention.",
+  "process": [
+   "View the available dogs or cats on the website",
+   "Submit an adoption application",
+   "Meet the pet with its foster",
+   "Pay the adoption fee and receive the adoption packet"
+  ],
   "ein": "844775675",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -6687,13 +6759,25 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Remembering Ruthie Rescue Inc",
+  "org": "Remembering Ruthie Rescue",
   "city": "Martin",
+  "url": "https://www.rememberingruthierescue.org/",
+  "animals": "Dogs",
+  "focus": "Foster-based rescue of high-risk dogs, with a focus on senior dogs",
+  "serves": "Pulls dogs from shelters in South Carolina, North Carolina and Tennessee; main office in Georgia",
+  "founded": 2012,
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "active_fosters": "25 to 35 dogs in care at a time, all in foster homes",
+  "email_main": "rememberingruthierescue@gmail.com",
+  "sources": "High-risk dogs in shelters in South Carolina, North Carolina and Tennessee",
+  "about": "Remembering Ruthie Rescue is a 501(c)(3) founded in 2012 in memory of a rescue puppy named Ruthie, who died of parvo in foster care. Its main office is in Georgia, and it is a foster-based rescue pulling high-risk dogs from shelters in South Carolina, North Carolina and Tennessee. It keeps 25 to 35 dogs in care at a time, all in foster homes. People view the adoptable dogs and send an adoption application on the site, and can also apply to foster.",
+  "reread": true,
   "ein": "461080303",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -6768,13 +6852,20 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
   "org": "Axanar Animal Rescue",
   "city": "Monroe",
+  "url": "https://axanar.com/axanar-animal-rescue",
+  "animals": "Dogs, Cats",
+  "focus": "Cat and dog rescue run from Georgia",
+  "serves": "Georgia",
+  "nonprofit": "501(c)(3)",
+  "about": "Axanar Animal Rescue is a 501(c)(3) non-profit that rescues cats and dogs in need and operates out of Georgia, with a page on the Axanar Productions fan film website. The page says the rescue has helped hundreds of animals find homes. It gives no adoption steps or fees on the pages read, so the details need a second read.",
+  "reread": true,
   "ein": "990497841",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -6790,24 +6881,6 @@
   "org": "Save Our Strays Inc",
   "city": "Monroe",
   "ein": "043713691",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
-  "org": "Open Heart Animal Haven Inc",
-  "city": "Morganton",
-  "ein": "922714943",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
-  "org": "Wounded Fluffy Project Inc",
-  "city": "Mount Airy",
-  "ein": "882907171",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -6912,13 +6985,24 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Next Stepp Animal Rescue Incorporated",
+  "org": "Next Stepp Animal Rescue",
   "city": "Pine Mountain",
+  "url": "https://www.nextsteppanimalrescue.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Foster-supported rescue serving Harris County and the Columbus area, with spay/neuter vouchers",
+  "serves": "Harris County, Georgia",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "services": [
+   "spay/neuter vouchers"
+  ],
+  "about": "Next Stepp Animal Rescue is a 501(c)(3) animal rescue in Pine Mountain, Harris County, Georgia. It places dogs and cats and works with foster caregivers, who give shelter pets a break from kennel stress and help adopters see their personalities. The group reports that 92 percent of its 2025 spending went to animal services and supplies, and it links to a spay and neuter voucher program.",
+  "reread": true,
   "ein": "332896739",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -6939,22 +7023,79 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
   "org": "Southeast Corgi Rescue",
   "city": "Pooler",
+  "url": "https://southeastcorgirescue.com/",
+  "animals": "Dogs",
+  "focus": "Corgis and corgi mixes; foster-based",
+  "serves": "Georgia, South Carolina and North Carolina",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "breeds": [
+   "Corgi",
+   "corgi mixes"
+  ],
+  "email_main": "info@southeastcorgirescue.com",
+  "fees": "Vary by dog, age and medical costs",
+  "included": [
+   "spay/neuter",
+   "basic shots",
+   "heartworm test",
+   "monthly heartworm and flea/tick preventative"
+  ],
+  "paused": "Intake of new rescues paused from August 9, 2025, as seen on the site",
+  "about": "Southeast Corgi Rescue is an all-volunteer, foster-based nonprofit that finds homes for corgis and corgi mixes in Georgia, South Carolina and North Carolina. Dogs are evaluated in foster care and arrive spayed or neutered, vaccinated and heartworm tested; adoption fees vary with the dog's age and medical costs. The site said new intake was paused from August 2025 because about 30 foster and forever-foster dogs needed medical and rehabilitative care, and it asks for foster homes without other pets or young children.",
+  "process": [
+   "Submit an adoption application",
+   "The group reaches out to applicants when a fitting dog is available",
+   "Meet and greet with the best-fitted applicants",
+   "Pay the fee and complete the adoption"
+  ],
   "ein": "825372806",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
-  "state": "GA",
-  "org": "Pooler Paws Inc",
-  "city": "Port Wentwrth",
+  "org": "Pooler Paws",
+  "city": "Port Wentworth",
+  "url": "https://www.poolerpaws.org/",
+  "adopt_url": "https://www.poolerpaws.org/adopt",
+  "animals": "Cats",
+  "focus": "Cat adoption and rescue house, plus trap-neuter-return of feral cats",
+  "serves": "Pooler and Savannah area, Georgia",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "email_main": "poolerpaws2@gmail.com",
+  "phone": "912-665-7896",
+  "included": [
+   "spay/neuter at no extra cost for kittens under 6 months, as the group says"
+  ],
+  "partner_locations": [
+   {
+    "name": "Bentley's Pet Stuff",
+    "city": "Savannah",
+    "when": "Caturday adoption events, Dec 12, 2026 and Jan 9, 12-2pm"
+   }
+  ],
+  "services": [
+   "TNR",
+   "fostering",
+   "transport to vet visits"
+  ],
+  "about": "Pooler Paws is a local 501(c)(3) cat rescue near Savannah, Georgia that runs adoption events and a rescue house while working to trap, neuter and return feral cats. Some cats live in foster homes, so meet and greets are coordinated. Georgia law requires rescue kittens to be fixed by six months, and the adoption fee covers the surgery. Cats are listed on its site and on Petfinder, and the group holds Caturday events at Bentley's Pet Stuff in Savannah.",
+  "process": [
+   "Fill out the adoption application, or call or text 912-665-7896",
+   "Application reviewed and applicant contacted to talk it through",
+   "Schedule a meet and greet with the cat",
+   "Pay the adoption fee in full and complete the adoption"
+  ],
   "ein": "842710293",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -6975,13 +7116,35 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Kitty Angel Rescue Inc",
-  "city": "Powder Spgs",
+  "org": "Kitty Angel Rescue",
+  "city": "Powder Springs",
+  "url": "https://kittyangelrescue.org",
+  "animals": "Cats",
+  "focus": "All-breed, no-kill cat rescue; formerly Atlanta Persian and Siamese Rescue",
+  "serves": "Metro Atlanta, Georgia",
+  "founded": 2002,
+  "nonprofit": "501(c)(3)",
+  "foster_based": false,
+  "requirements": [
+   "Applicants must be 18 or older"
+  ],
+  "volunteer_roles": [
+   "general care and cage cleaning",
+   "adoption help",
+   "transports",
+   "kitten rescue"
+  ],
+  "about": "Kitty Angel Rescue is an all-breed, no-kill cat rescue and adoption organization near Atlanta, Georgia, formerly known as Atlanta Persian and Siamese Rescue and founded in 2002. It has an adoption center with posted hours where applicants can also apply in person. The online application asks about other pets' spay and neuter status and requires applicants to be 18 or older. Volunteers help with care, adoption days and transport.",
+  "process": [
+   "Fill out the cat adoption application online or in person at the adoption center",
+   "Rescue contacts you with next steps",
+   "Meet the cat and complete the adoption"
+  ],
   "ein": "432003957",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -7056,13 +7219,28 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Maggie And Me Animal Rescue Inc",
+  "org": "Maggie and Me Animal Rescue",
   "city": "Rockmart",
+  "url": "https://sites.google.com/maggieandmeanimalrescue.com/maggie-and-me-animal-rescue",
+  "animals": "Dogs, Cats",
+  "focus": "Foster-based rescue of at-risk cats and dogs, with a focus on Polk and Bartow Counties",
+  "serves": "North Georgia",
+  "foster_based": true,
+  "fees": "Dogs $150, cats $100, feral/barn cats free; larger dogs may cost more",
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "rabies vaccine",
+   "microchip"
+  ],
+  "email_main": "volunteer@maggieandmeanimalrescue.com",
+  "about": "Maggie and Me Animal Rescue is a foster-based rescue serving North Georgia with a focus on Polk and Bartow Counties. It saves at-risk cats and dogs and places them in foster homes until they find families. Dog adoptions are $150 and cat adoptions $100, with feral and barn cats free, and every adoption includes spay or neuter, vaccines, rabies vaccine and a microchip. The site invites people to foster, adopt, volunteer or donate.",
+  "reread": true,
   "ein": "422438594",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -7084,15 +7262,6 @@
  },
  {
   "state": "GA",
-  "org": "Rome For The Rescues Inc",
-  "city": "Rome",
-  "ein": "841829138",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
   "org": "Rome-Floyd County Humane Society Inc",
   "city": "Rome",
   "ein": "581203688",
@@ -7105,15 +7274,6 @@
   "org": "Emilys Friends",
   "city": "Rossville",
   "ein": "460632281",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "GA",
-  "org": "Kozy Farms Ministry Inc",
-  "city": "Rossville",
-  "ein": "873457014",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -7164,13 +7324,33 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Catz 4 Life Inc",
+  "org": "Catz 4 Life",
   "city": "Sandy Springs",
+  "url": "https://www.catz4life.org/",
+  "animals": "Cats",
+  "focus": "Foster-based rescue of sick and injured cats, pregnant mothers and orphaned bottle-fed kittens",
+  "serves": "Atlanta area, Georgia",
+  "foster_based": true,
+  "email_main": "catz4lifeinc@gmail.com",
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "microchip",
+   "medical care and rehabilitation"
+  ],
+  "special": "Sick, injured and orphaned kittens needing bottle feeding",
+  "about": "Catz 4 Life is a foster-based cat rescue in Sandy Springs, Georgia that focuses on sick and injured cats, pregnant mothers and orphaned bottle-fed kittens. Every cat is cared for in a private foster home, then spayed or neutered, vaccinated, microchipped and given needed medical care before adoption. Adopters start with an online application, then have an online interview, sign an adoption agreement, pay the fee and arrange a day to bring the cat home.",
+  "process": [
+   "Complete the adoption application",
+   "Online interview with the rescue",
+   "Sign the adoption agreement and pay the adoption fee",
+   "Arrange a day and time to bring your cat home"
+  ],
   "ein": "332994030",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -7200,13 +7380,32 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Amal Animal Rescue Foundation Inc",
+  "org": "Amal Animal Rescue Foundation",
   "city": "Shannon",
+  "url": "https://www.amalanimalrescuefoundation.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Foster-supported rescue holding Sunday adoption fairs",
+  "serves": "Northwest Georgia",
+  "foster_based": true,
+  "email_main": "Shirleybadawi@gmail.com",
+  "included": [
+   "spay/neuter or a signed spay/neuter contract",
+   "up-to-date vaccinations",
+   "microchip"
+  ],
+  "meet": "Fosters bring animals to adoption events on Sundays.",
+  "about": "Amal Animal Rescue Foundation in Shannon, Georgia finds homes for dogs and cats, listing adoptable animals such as senior small dogs and adult cats on its site. All animals are vaccinated and microchipped, and are either fixed or adopted with a signed contract to spay or neuter when old enough. Fosters give animals temporary homes and bring them to adoption events on Sundays. Adopters complete a dog or cat adoption form, and foster applications can be brought to an adoption fair.",
+  "process": [
+   "Fill out the dog or cat adoption form",
+   "Meet the animal at a Sunday adoption event",
+   "Sign the adoption contract, including spay/neuter if not yet done",
+   "Take your pet home"
+  ],
   "ein": "471146021",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -7236,13 +7435,23 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Little Nuggets Rescue Inc",
+  "org": "Little Nuggets Rescue",
   "city": "Snellville",
+  "url": "https://littlenuggetsrescue.com",
+  "animals": "Dogs",
+  "focus": "Small rescue with online application",
+  "serves": "Georgia",
+  "foster_based": true,
+  "mailing": "PO Box 391481, Snellville, GA 30039",
+  "zip": "30039",
+  "email_main": "info@littlenuggetsrescue.com",
+  "about": "Little Nuggets Rescue is a Snellville, Georgia rescue with a home page, an adoption application and a contact page. It takes mail at a PO Box in Snellville and email at its info address, and lists a Decatur animal hospital where donations for past surgeries can be sent. The site carries little else, so more detail needs a second read.",
+  "reread": true,
   "ein": "452562604",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -7584,13 +7793,32 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Tift Animal Rescue Inc",
+  "org": "Tift Animal Rescue",
   "city": "Tifton",
+  "url": "https://www.tiftanimalrescue.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Volunteer no-kill rescue using foster homes, with placements and rescue transports",
+  "serves": "Tifton and Tift County, Georgia",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "email_main": "tiftrescue@yahoo.com",
+  "phone": "229-382-7387",
+  "zip": "31794",
+  "included": [
+   "spay/neuter",
+   "appropriate veterinary care"
+  ],
+  "volunteer_roles": [
+   "transport"
+  ],
+  "transport": "Moves recovered animals to trusted rescue partners",
+  "about": "Tift Animal Rescue is a volunteer, no-kill 501(c)(3) in Tifton, Georgia. Animals in its care are spayed or neutered, get veterinary treatment and live in foster homes while waiting for permanent homes. Once recovered they are adopted locally or sent by transport to trusted rescue partners, and the group always needs drivers. Its site lists adoptable pets and has a contact form, phone and email for questions.",
+  "reread": true,
   "ein": "830771248",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -7602,13 +7830,39 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Rabun Paws 4 Life Inc",
+  "org": "Rabun Paws 4 Life",
   "city": "Tiger",
+  "url": "https://rabunpaws4life.com/",
+  "animals": "Dogs, Cats",
+  "focus": "Shelter in Rabun County with affordable spay/neuter program and foster program",
+  "serves": "Rabun County, Georgia",
+  "founded": 2012,
+  "foster_based": false,
+  "phone": "706-782-5422",
+  "fees": "Kittens $125, adult cats $100, senior cats $75; puppies $175, adult dogs $150, senior dogs $100; barn kitties $25 (adopted in pairs or colony)",
+  "included": [
+   "spay/neuter",
+   "heartworm or feline leukemia test",
+   "up-to-date vaccines",
+   "deworming",
+   "tag",
+   "microchip"
+  ],
+  "services": [
+   "affordable spay/neuter program",
+   "adoption at community events"
+  ],
+  "about": "Rabun Paws 4 Life opened its shelter doors in Tiger, Georgia on November 14, 2012 and works to end pet overpopulation with an affordable spay and neuter program. Fees run $125 for kittens, $100 for adult cats and $75 for seniors, $175 for puppies, $150 for adult dogs and $100 for senior dogs, plus $25 barn kitties adopted in pairs. Each includes spay or neuter, testing, vaccines, deworming, tag and microchip. Foster homes are needed, and animals can be brought to events.",
+  "process": [
+   "Browse the available dogs and cats on the website",
+   "Visit the shelter and meet the animal",
+   "Complete the adoption and pay the fee, which covers vetting and a microchip"
+  ],
   "ein": "460965707",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
@@ -7665,13 +7919,36 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "state": "GA",
-  "org": "Royal Animal Refuge Inc",
+  "org": "Royal Animal Refuge",
   "city": "Tyrone",
+  "url": "https://royalanimalrefuge.org",
+  "animals": "Dogs, Cats",
+  "focus": "Shelter rescuing adoptable pets from overcrowded municipal shelters, with a volunteer program and thrift store",
+  "serves": "Tyrone and Fayette County, Georgia",
+  "founded": 2017,
+  "nonprofit": "nonprofit",
+  "foster_based": false,
+  "address": "414 Jenkins Rd, Tyrone, GA 30290",
+  "zip": "30290",
+  "phone": "678-978-5890",
+  "sources": "Municipal shelter strays, owner surrenders, and neglect or abuse cases",
+  "services": [
+   "microchipping",
+   "volunteer platform and mobile app",
+   "on-site store (opening after renovations)"
+  ],
+  "about": "Royal Animal Refuge opened in 2017 to save adoptable pets from overcrowded municipal shelters and runs a shelter at 414 Jenkins Road in Tyrone, Georgia, between the fire station and Sandy Creek High School. Animals arrive as strays, owner surrenders or from neglect cases. It offers microchipping, a volunteer program with a mobile sign-up app and an on-site store being renovated. Adoption applicants should hear back within 48 hours, and popular pets draw multiple applications.",
+  "process": [
+   "Submit an adoption application for the pet you want",
+   "Expect a reply within 48 hours; popular pets may have several applicants",
+   "Meet the pet at the shelter",
+   "Complete the adoption"
+  ],
   "ein": "821049822",
+  "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "state": "GA",
