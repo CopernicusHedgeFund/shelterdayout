@@ -2173,8 +2173,13 @@
   "name": "BAJA RESCUE RANCH",
   "city": "Sacramento",
   "ein": "884026853",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "chewy.com",
+   "bbb.org"
+  ]
  },
  {
   "name": "CATS ABOUT TOWN SOCIETY",
@@ -2223,8 +2228,13 @@
   "name": "FLIP FOUNDATION FOR PETS AND PEOPLE",
   "city": "Sacramento",
   "ein": "424087572",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bigdayofgiving.org",
+   "foundanimals.org"
+  ]
  },
  {
   "name": "FOUNDATION OF THE SACRAMENTO HORSEMENS ASSOCIATION",
@@ -2490,8 +2500,13 @@
   "name": "TWO SHADOWS FOUNDATION",
   "city": "Sacramento",
   "ein": "424165879",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "gofundme.com"
+  ]
  },
  {
   "name": "VEGAN WORLD MISSION",
@@ -2649,8 +2664,13 @@
   "name": "DRUCILA KITTY CAT RESCUE",
   "city": "Bakersfield",
   "ein": "990560553",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "ELLE S HOUSE INC",
@@ -2687,8 +2707,13 @@
   "name": "FOSTER TALES",
   "city": "Bakersfield",
   "ein": "922785652",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "ngobase.org"
+  ]
  },
  {
   "name": "HELPING ANIMALS LIVE TOMORROW RESCUE",
@@ -2766,8 +2791,14 @@
   "name": "NO PAWS LEFT BEHIND",
   "city": "Bakersfield",
   "ein": "900669767",
-  "status": "todo",
-  "guess_rejected": true
+  "status": "done",
+  "guess_rejected": true,
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "gofundme.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "OCEANRAY RESCUE",
@@ -15467,7 +15498,8 @@
    "adoptapet.com",
    "dogtrekker.com"
   ],
-  "guess_rejected": true
+  "guess_rejected": true,
+  "from_guess": true
  },
  {
   "name": "MAGICAL FURRY TAILS",
