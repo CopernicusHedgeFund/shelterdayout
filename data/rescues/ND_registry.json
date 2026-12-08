@@ -17,7 +17,9 @@
   "name": "HUMANE SOCIETY OF GRAND FORKS",
   "city": "Grand Forks",
   "ein": "237367340",
-  "status": "todo"
+  "status": "existing",
+  "note": "Circle of Friends Humane Society, Grand Forks (our sweep listing; dba Circle of Friends Animal Shelter)",
+  "q": 3
  },
  {
   "name": "MICHIGAN CHAPTERS OF DELTAWATERFOWL FOUNDATION",
@@ -71,7 +73,14 @@
   "name": "JAZZY AND MUMBOS ANIMAL THRIFT STORE",
   "city": "Mapleton",
   "ein": "272752387",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 3,
+  "saw": [
+   "valleynewslive.com",
+   "thefmextra.com",
+   "waymarking.com"
+  ],
+  "note": "thrift store (Moorhead MN), news says closing Oct 2026; not an adopting rescue"
  },
  {
   "name": "NORTHEAST INDIANA CHAPTER OF DELTA WATERFOWL",
@@ -182,7 +191,13 @@
   "name": "NEW LEASH ON LIFE INC",
   "city": "Fargo",
   "ein": "392127123",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petsmartcharities.org",
+   "bestfriends.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "DELTA WATERFOWL FOUNDATION",
@@ -230,7 +245,13 @@
   "name": "GABBEYS GANG INC",
   "city": "Grafton",
   "ein": "392995619",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "bestfriends.org",
+   "rescueme.org"
+  ]
  },
  {
   "name": "DELTA WATERFOWL FOUNDATION",
@@ -390,7 +411,13 @@
   "name": "PARKERS PALS INC",
   "city": "West Fargo",
   "ein": "394873269",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bbb.org",
+   "issuu.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "DELTA WATERFOWL FOUNDATION",
@@ -473,7 +500,13 @@
   "name": "KHLOES KAT PROJECT",
   "city": "Hettinger",
   "ein": "413234751",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "valleynewslive.com",
+   "ideastream.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "DELTA WATERFOWL FOUNDATION",
@@ -640,7 +673,13 @@
   "name": "NORTH DAKOTA SAINTS AND ANGELS",
   "city": "Cooperstown",
   "ein": "415113185",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ai-analytics.org",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "HAVEN HILL ANIMAL SANCTUARY INC",
@@ -688,7 +727,9 @@
   "name": "SOURIS VALLEY HUMANE SOCIETY INC",
   "city": "Minot",
   "ein": "450345317",
-  "status": "todo"
+  "status": "existing",
+  "note": "Souris Valley Animal Shelter, Minot (our sweep listing; same EIN per CauseIQ)",
+  "q": 3
  },
  {
   "name": "CENTRAL DAKOTA HUMANE SOCIETY",
@@ -708,7 +749,9 @@
   "name": "MONDAK HUMANE SOCIETY",
   "city": "Williston",
   "ein": "450454107",
-  "status": "todo"
+  "status": "existing",
+  "note": "MonDak Animal Rescue, Williston (our sweep listing; Best Friends lists it as Mondak Humane Society)",
+  "q": 3
  },
  {
   "name": "SPAY AND NEUTER CENTER",
@@ -741,19 +784,37 @@
   "name": "NORTH DAKOTA ANIMALS IN NEED",
   "city": "Lincoln",
   "ein": "464753638",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "causeiq.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "DIAMOND IN THE RUFF PET RESCUE",
   "city": "Fargo",
   "ein": "464930698",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "ARRR RESCUE AND RETIREMENT RANCH INC",
   "city": "Williston",
   "ein": "471186873",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "guidestar.org",
+   "charitynavigator.org",
+   "mix951.com"
+  ]
  },
  {
   "name": "CRAZY CAT LADY REHOMING OF FARGO",
