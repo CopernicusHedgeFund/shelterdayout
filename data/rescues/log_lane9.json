@@ -337,5 +337,24 @@
    "DC": 0
   },
   "note": "Run 8 lane 9: NJ, 24 groups x 3 searches each (FOWA Rescue through Miss Pats Cats), only directories (adoptapet, petfinder, guidestar, gofundme, chewy, bestfriends), no own sites found; Kids4Horses marked not_rescue by name. Stopped for context length; the rest left todo."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "NJ",
+  "step": "3b search method (lane 9)",
+  "groups_checked": 18,
+  "records_saved": 15,
+  "with_page": 1,
+  "name_only": 14,
+  "existing": 0,
+  "skipped": 3,
+  "searches": 50,
+  "todo_left": {
+   "NJ": 187,
+   "IA": 0,
+   "DE": 54,
+   "DC": 0
+  },
+  "note": "Run 9 lane 9: NJ, 17 groups x 3 searches (3 farm sanctuaries marked not_rescue after 1 search each), 14 name-only (directories only), Monmouth County SPCA found its own site and got a full record via page reader. Purrfect Cat Catchers left todo (google site unverified, reader ok:false twice). Stopped for context size."
  }
 ]
