@@ -1515,7 +1515,11 @@
   "name": "THREE HAVENS INC",
   "city": "Waverly",
   "ein": "461212653",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "sos.ky.gov"
+  ]
  },
  {
   "name": "SEPHYS FERRET SANCTUARY",
@@ -1535,13 +1539,25 @@
   "name": "BLUEGRASS HUMANE SOCIETY OF KENTUCKY INC",
   "city": "Hartford",
   "ein": "462772625",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "SHELTER SUPPORTERS OF HANCOCK CO KY",
   "city": "Lewisport",
   "ein": "463328771",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "hancockclarion.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "HOPE FOR ANIMALS RESCUE TEAM INC",
@@ -1559,7 +1575,13 @@
   "name": "CHEYNOAH INC",
   "city": "Corydon",
   "ein": "463366732",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "causeiq.com",
+   "chewy.com",
+   "sos.ky.gov"
+  ]
  },
  {
   "name": "BLUEGRASS PUG RESCUE",
@@ -1590,7 +1612,13 @@
   "name": "FREYAS CAT RESCUE",
   "city": "Mckee",
   "ein": "464989716",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "doobert.com",
+   "gofundme.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "CHINS N FRIENDS INC",
@@ -1614,19 +1642,31 @@
   "name": "SAFE HAVEN INC",
   "city": "Princeton",
   "ein": "471089622",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "ANGELS REST INC",
   "city": "Smithfield",
   "ein": "471381516",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "sos.ky.gov",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "GA SANCTUARIES - US AIDERBICHL FOUNDATION INC",
   "city": "Lawrenceburg",
   "ein": "471393265",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "sanctuary by name (Gut Aiderbichl farm sanctuary)"
  },
  {
   "name": "HARLAN COUNTY FRIENDS OF THE SHELTER",
@@ -1658,13 +1698,25 @@
   "name": "HELPING ANIMALS LEFT ORPHANED INC",
   "city": "Campbellsvlle",
   "ein": "473169338",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "propublica.org",
+   "guidestar.org"
+  ]
  },
  {
   "name": "CATS MEOW FELINE FOSTERS",
   "city": "Morehead",
   "ein": "473196581",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "moreheadrowancountychamberofcommerce.growthzoneapp.com"
+  ]
  },
  {
   "name": "SECOND CHANCE DOG RESCUE",
@@ -1676,7 +1728,8 @@
   "name": "SECOND WIND THOROUGHBRED PROJECT INC",
   "city": "Stamping Grd",
   "ein": "473445193",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horses by name"
  },
  {
   "name": "LOVE OF PAWS INC",
@@ -1712,7 +1765,8 @@
   "name": "AMERICAN SADDLEBRED LEGACY FOUNDATION INC",
   "city": "Eminence",
   "ein": "475178497",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horses by name"
  },
  {
   "name": "PIT BULLS OF ST FRANCIS INC",
