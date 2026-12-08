@@ -1566,7 +1566,8 @@
    "adoptapet.com",
    "gudsy.org",
    "getholdings.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Pet Over Population Prevention",
@@ -1613,7 +1614,8 @@
    "adoptapet.com",
    "guidestar.org",
    "chewy.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Paws For Love",
@@ -1624,7 +1626,8 @@
   "saw": [
    "adoptapet.com",
    "bestfriends.org"
-  ]
+  ],
+  "guess_rejected": true
  },
  {
   "name": "Pet Savers",
@@ -1674,7 +1677,8 @@
    "petfinder.com",
    "adoptapet.com",
    "benevity.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Pronto Puppy Rescue",
@@ -1698,7 +1702,8 @@
    "petfinder.com",
    "adoptapet.com",
    "bonfire.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Barn Stars Animal Rescue",
@@ -1716,19 +1721,22 @@
    "adoptapet.com",
    "petfinder.com",
    "guidestar.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Canopy Cat Rescue",
   "city": "Woodinville",
   "ein": "813489446",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "komonews.com",
    "wagives.org",
    "charitynavigator.org"
-  ]
+  ],
+  "note": "Rescues cats stuck in trees and returns them to owners; no adoptions.",
+  "from_guess": true
  },
  {
   "name": "Greyhound Pets Inc",
@@ -1762,7 +1770,8 @@
    "petfinder.com",
    "chewy.com",
    "greatnonprofits.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Back Home -- Terrace Heights",
@@ -1790,13 +1799,15 @@
   "name": "Yakima Blind Cat Rescue",
   "city": "Yakima",
   "ein": "852958374",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "chewy.com",
    "adoptapet.com"
-  ]
+  ],
+  "note": "Site is a generic placeholder with no pets, adoption or contact details for the public.",
+  "from_guess": true
  },
  {
   "name": "Yakima Valley Pet Rescue And Adoption Center",

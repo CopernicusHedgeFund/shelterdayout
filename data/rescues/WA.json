@@ -3710,8 +3710,31 @@
   "org": "All Mutts Great And Small",
   "city": "Yakima",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.allmuttsgreatandsmall.org/",
+  "adopt_url": "https://www.allmuttsgreatandsmall.org/adoption",
+  "foster_url": "https://www.allmuttsgreatandsmall.org/foster",
+  "volunteer_url": "https://www.allmuttsgreatandsmall.org/volunteer-foster",
+  "donate_url": "https://www.allmuttsgreatandsmall.org/donate",
+  "events_url": "https://www.allmuttsgreatandsmall.org/events",
+  "animals": "Dogs",
+  "focus": "stray and abandoned dogs in the Yakima Valley",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "mailing": "PO Box 8322, Yakima, WA 98908",
+  "zip": "98908",
+  "sources": "Stray and abandoned dogs from the local community; does not import or transport dogs from out of state",
+  "trial_adoption": "Foster-to-adopt option, because puppies are not altered before six months",
+  "foster_terms": "Fosters provide the love and safety; the rescue pays for medical care and normal supplies.",
+  "serves": "Yakima Valley, south central Washington",
+  "about": "All Mutts Great and Small is an all-volunteer 501(c)(3) dog rescue in the Yakima Valley in south central Washington. It focuses on stray and abandoned dogs from its local community and does not bring in dogs from other states or countries. Young puppies are not altered before six months, so it offers foster-to-adopt: the foster family keeps the pup, then pays the adoption fee and signs the contract once the dog is altered. Adoptable dogs are listed on Petfinder, with an adoption application and agreement on the site.",
+  "process": [
+   "Find an adoptable dog on the Petfinder listing.",
+   "Complete the adoption application.",
+   "For young puppies, foster-to-adopt until the dog is altered.",
+   "Sign the adoption agreement and pay the fee."
+  ]
  },
  {
   "ein": "393980027",
@@ -3726,15 +3749,6 @@
   "ein": "270474880",
   "state": "WA",
   "org": "Wonder Pets Rescue",
-  "city": "Yakima",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "852958374",
-  "state": "WA",
-  "org": "Yakima Blind Cat Rescue",
   "city": "Yakima",
   "source": "irs",
   "checked_on": "2026-12-07",
@@ -3933,10 +3947,76 @@
   "ein": "911720757",
   "state": "WA",
   "org": "Partners For Pets",
-  "city": "Spokane Vly",
+  "city": "Millwood",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.partnersforpets.org/",
+  "adopt_url": "https://www.partnersforpets.org/meet-the-cats",
+  "apply_url": "https://www.partnersforpets.org/adopt",
+  "foster_url": "https://www.partnersforpets.org/foster",
+  "volunteer_url": "https://www.partnersforpets.org/volunteer",
+  "donate_url": "https://www.partnersforpets.org/donate",
+  "animals": "Cats",
+  "focus": "homeless cats and kittens in Spokane County",
+  "nonprofit": "501(c)(3)",
+  "founded": 1996,
+  "email_main": "info@partnersforpets.org",
+  "address": "8901 E Trent Ave, Suite 101, Millwood, WA 99212",
+  "zip": "99212",
+  "fees": "Cats 1 year+ $85; cats 6-12 months $95; kittens under 6 months $180; kitten pairs $310; seniors 8+ $65",
+  "fee_table": [
+   {
+    "who": "Cats 1 year and older",
+    "fee": "$85"
+   },
+   {
+    "who": "Cats 6-12 months",
+    "fee": "$95"
+   },
+   {
+    "who": "Kittens under 6 months",
+    "fee": "$180"
+   },
+   {
+    "who": "Kitten pairs",
+    "fee": "$310"
+   },
+   {
+    "who": "Senior cats 8+",
+    "fee": "$65"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "rabies vaccine",
+   "FVRCP core vaccines",
+   "deworming",
+   "vet health check",
+   "small bag of cat food",
+   "30 days of Trupanion pet insurance"
+  ],
+  "requirements": [
+   "indoor-only cats"
+  ],
+  "return_policy": "Takes cats back, even years later, if an adoption does not work out.",
+  "sources": "Animals legally relinquished from local shelters; does not accept pets from the public",
+  "surrender": "Does not take owner surrenders; only animals from shelters.",
+  "meet": "Cats can be met at the free-roaming Adoption Center in Millwood and at the Spokane Valley PetSmart on Broadway and Sullivan.",
+  "partner_locations": [
+   {
+    "name": "PetSmart Spokane Valley",
+    "city": "Spokane Valley"
+   }
+  ],
+  "serves": "Spokane County",
+  "about": "Partners for Pets is a cat-only rescue in Spokane County that started in 1996 and works with local shelters to move homeless cats and kittens into foster and adoption programs. Visitors meet 20 to 30 cats at its free-roaming adoption center in Millwood, or cats at the Spokane Valley PetSmart. It takes only cats legally relinquished by shelters, not pets from the public, and takes back adopted cats at any time. People looking for a cat to adopt in Spokane can often finish the adoption the same day.",
+  "process": [
+   "Meet the cats at the adoption center or the PetSmart location.",
+   "Fill out the adoption application, which takes up to 24 hours to process.",
+   "Sign the contract, pay the fee and take the cat home; same-day adoptions are common."
+  ]
  },
  {
   "ein": "994721419",
@@ -3944,8 +4024,8 @@
   "org": "Paws For Love",
   "city": "Spokane Vly",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
  },
  {
   "ein": "911962539",
@@ -3989,8 +4069,34 @@
   "org": "Mikeys Chance",
   "city": "West Richland",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.mikeyschance.com/",
+  "adopt_url": "https://www.mikeyschance.com/adoptable-dogs-1",
+  "apply_url": "https://www.mikeyschance.com/adoption-application",
+  "foster_url": "https://www.mikeyschance.com/become-a-foster",
+  "volunteer_url": "https://www.mikeyschance.com/volunteer",
+  "donate_url": "https://www.mikeyschance.com/donations",
+  "animals": "Dogs",
+  "foster_based": true,
+  "email_main": "mikeyschance@gmail.com",
+  "requirements": [
+   "current pets spayed or neutered, vaccinated and receiving routine vet care",
+   "fully fenced yard for large or high-energy dogs (no invisible fencing)",
+   "no children under 5 (rare exceptions)",
+   "references including vet and landlord",
+   "phone interviews with all decision-making adults"
+  ],
+  "home_visit": true,
+  "surrender": "Helps people who need to rehome a dog.",
+  "about": "Mikey's Chance Canine Rescue is a West Richland, Washington dog rescue named after a Labrador who was abandoned and lost in a crowded shelter. It gives dogs in difficult circumstances in the local area a safe place and rehomes them with families that fit each dog, and it also helps people who need to rehome a dog. Adoption is thorough: an application, reference and vet checks, phone interviews with every adult in the home and a home visit. Large or active dogs need a fully fenced yard.",
+  "process": [
+   "Submit the online adoption application.",
+   "Tell your references, including your vet and landlord, to expect a call.",
+   "Phone interviews with all decision-making adults in the home.",
+   "A volunteer visits your home to check for hazards.",
+   "Sign the adoption agreement once everything checks out."
+  ]
  },
  {
   "ein": "832122083",
@@ -4007,8 +4113,40 @@
   "org": "Tumbleweed Cat Rescue",
   "city": "West Richland",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://tumbleweedcatrescue.org",
+  "adopt_url": "https://tumbleweedcatrescue.org/adoption",
+  "foster_url": "https://tumbleweedcatrescue.org/foster",
+  "volunteer_url": "https://tumbleweedcatrescue.org/volunteer",
+  "donate_url": "https://tumbleweedcatrescue.org/donate",
+  "events_url": "https://tumbleweedcatrescue.org/events",
+  "animals": "Cats",
+  "foster_based": true,
+  "email_main": "tumbleweedcatrescue@gmail.com",
+  "hours": "Adoption events every other Sunday 11am-2pm at Paw's Natural Pet Emporium, Kennewick",
+  "partner_locations": [
+   {
+    "name": "Paw's Natural Pet Emporium",
+    "city": "Kennewick",
+    "when": "Every other Sunday 11am-2pm"
+   }
+  ],
+  "volunteer_roles": [
+   "fundraising",
+   "cleaning cat supplies",
+   "transport to vet appointments",
+   "delivering supplies to fosters",
+   "adoption events"
+  ],
+  "serves": "Tri-Cities area, Washington",
+  "meet": "Meet cats at adoption events in Kennewick every other Sunday.",
+  "about": "Tumbleweed Cat Rescue is a foster-based cat rescue in West Richland, Washington. Cats live in foster homes until adopted, and available cats are listed on Petfinder and Adopt-a-Pet. The rescue holds adoption events at Paw's Natural Pet Emporium in Kennewick every other Sunday from 11am to 2pm, where visitors can also ask about fostering and volunteering. Anyone who wants to adopt a cat in the Tri-Cities fills out the digital adoption inquiry form on the site. It relies on donations for medical bills and supplies.",
+  "process": [
+   "Browse available cats on the site, Petfinder or Adopt-a-Pet.",
+   "Fill out the digital adoption inquiry form.",
+   "Meet the cat at an adoption event or by arrangement."
+  ]
  },
  {
   "ein": "800916846",
@@ -4016,17 +4154,28 @@
   "org": "Bulldog Haven Nw",
   "city": "Woodinville",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "ein": "813489446",
-  "state": "WA",
-  "org": "Canopy Cat Rescue",
-  "city": "Woodinville",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://bulldoghavennw.org",
+  "adopt_url": "https://bulldoghavennw.org/fosterdogs/",
+  "apply_url": "https://bulldoghavennw.org/apply/",
+  "volunteer_url": "https://bulldoghavennw.org/volunteer/",
+  "donate_url": "https://bulldoghavennw.org/donate/",
+  "events_url": "https://bulldoghavennw.org/bhnw-events/",
+  "animals": "Dogs",
+  "focus": "English, Olde English and French Bulldogs, including hospice dogs",
+  "foster_based": true,
+  "email_main": "bhnwinfo@bulldoghavennw.org",
+  "app_fee": "$20 non-refundable application fee",
+  "adopt_area_rule": "Adopts only to families in Washington, Oregon, Idaho and British Columbia",
+  "surrender": "Takes owner-surrendered Bulldogs; separate surrender email on the site.",
+  "special": "medical rehabilitation and final-refuge hospice dogs",
+  "about": "Bulldog Haven NW is a volunteer-run Bulldog rescue near Woodinville that takes in English, Olde English and French Bulldogs, gives them medical and behavioral rehabilitation in foster homes, and places them in permanent homes. It runs without a shelter building, and it also keeps some dogs in a final refuge or hospice program. Adopters pay a non-refundable $20 application fee and must live in Washington, Oregon, Idaho or British Columbia. Anyone looking for a Bulldog rescue in Washington follows the adoption process on its site.",
+  "process": [
+   "Pay the $20 application fee and submit the online adoption application.",
+   "Rescue reviews the application and follows its adoption process.",
+   "Meet the Bulldog and complete the adoption."
+  ]
  },
  {
   "ein": "820434711",
@@ -4079,8 +4228,22 @@
   "org": "Paws And Claws Pet Rescue",
   "city": "Pasco",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.pawsandclawspetrescue.com/",
+  "adopt_url": "https://www.pawsandclawspetrescue.com/adopt",
+  "foster_url": "https://www.pawsandclawspetrescue.com/foster",
+  "volunteer_url": "https://www.pawsandclawspetrescue.com/volunteer",
+  "donate_url": "https://www.pawsandclawspetrescue.com/donate",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "founded": 2023,
+  "email_main": "info@pawsandclawspetrescue.com",
+  "mailing": "PO Box 4576, Pasco, WA 99301",
+  "zip": "99301",
+  "sources": "Shelters, owner surrenders and strays",
+  "surrender": "Has a surrender page on its site.",
+  "about": "Paws and Claws Pet Rescue is a Pasco, Washington nonprofit animal rescue founded in 2023. It takes in animals from shelters, owner surrenders and strays, and provides medical care, behavioral training and socialization before looking for permanent homes. Its site has pages to adopt, foster, volunteer and surrender, and a list of its current pets. It relies on donations and volunteers, and also aims to teach the community about responsible pet ownership."
  },
  {
   "ein": "911846733",
