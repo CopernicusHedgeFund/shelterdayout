@@ -1138,5 +1138,18 @@
   "skipped": 0,
   "todo_left": 130,
   "note": "Lane 4. 3 groups fully searched (3 searches each), directories only, saved name-only. 2 more (Second Chance ARF Lamar, Loma Cat House) had 2 searches each and stay todo. Run kept short: search results very long."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "CO",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 130,
+  "note": "Lane 4. WebSearch returned HTTP 429 rate limit on every call (retried over ~4 minutes); no group searched, none marked. No pre-read parts for CO todo groups."
  }
 ]
