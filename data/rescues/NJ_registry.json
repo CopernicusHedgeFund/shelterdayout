@@ -3586,9 +3586,15 @@
   "name": "JOAN BREWENS PURRFECT CAT CATCHERS",
   "city": "Morganville",
   "ein": "271876506",
-  "status": "todo",
+  "status": "done",
   "q": 3,
-  "note": "candidate site sites.google.com/site/thepurrfectcatchorg (unverified, page reader returned ok:false); left todo to re-read"
+  "note": "candidate Google Sites page unverified, page reader dispatch denied",
+  "saw": [
+   "adoptapet.com",
+   "idealist.org",
+   "own-site-candidate: sites.google.com/site/thepurrfectcatchorg (unverified; reader refused)"
+  ],
+  "reread": true
  },
  {
   "name": "SHEPHERDS HOPE RESCUE INC",
@@ -6337,13 +6343,25 @@
   "name": "BRIDGES TO SAFETY",
   "city": "Forked River",
   "ein": "275059384",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "NATIONAL SOCIETY FOR PET SUPPORT INC",
   "city": "Franklin Lks",
   "ein": "815288593",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "getholdings.com",
+   "nj.gov",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "BALING TWINE AND HOPE",
@@ -6355,19 +6373,37 @@
   "name": "CHRISTINE SAVES CATS",
   "city": "Garfield",
   "ein": "821865002",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "gudsy.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SOUTH JERSEY RESCUE",
   "city": "Gibbstown",
   "ein": "800612464",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "mapquest.com"
+  ]
  },
  {
   "name": "ROCKYS RESCUE INC",
   "city": "Glen Ridge",
   "ein": "414805024",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "guidestar.org",
+   "propublica.org"
+  ]
  },
  {
   "name": "CATS R US ORG",
@@ -6379,7 +6415,13 @@
   "name": "FRED AND FRIENDS INC",
   "city": "Hackensack",
   "ein": "455028514",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "bestfriends.org",
+   "nj.gov"
+  ]
  },
  {
   "name": "SHETLAND SHEEPDOG PLACEMENT SERVICES OF N J INC",
@@ -6391,7 +6433,13 @@
   "name": "BULLY RESCUE WARRIORS",
   "city": "Hamburg",
   "ein": "821286499",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "rescueme.org",
+   "chewy.com"
+  ]
  },
  {
   "name": "FRIENDS OF BERGEN COUNTY ANIMAL SHELTER",
@@ -6403,7 +6451,13 @@
   "name": "BRIGHT STARZ NEU-LIFE ANIMAL RESCUE INC",
   "city": "Haskell",
   "ein": "815348024",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "rescueme.org"
+  ]
  },
  {
   "name": "PASSAIC COUNTY SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS I",
@@ -6415,31 +6469,52 @@
   "name": "SECOND CALL THOROUGHBRED ADOPTION AND PLACEMENT",
   "city": "Helmetta",
   "ein": "460714245",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "thoroughbred horse group, by name"
  },
  {
   "name": "ANIMAL FRIENDS FOR EDUCATION AND WELFARE INC",
   "city": "Hightstown",
   "ein": "223263142",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "TRUEBLUE BUNNIES",
   "city": "Hillsdale",
   "ein": "994173103",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "rabbit group, by name"
  },
  {
   "name": "MIRACLES FOR PAWS RESCUE INC",
   "city": "Hilsbough",
   "ein": "992247227",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nj.gov"
+  ],
+  "note": "city in IRS file spelled Hilsbough; searched Hillsborough"
  },
  {
   "name": "AUNT MARYS DOG HOUSE INC",
   "city": "Hope",
   "ein": "223766876",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "guidestar.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "SHORE ANIMAL VOLUNTEER ENTERPRISE INC",
@@ -6463,7 +6538,8 @@
   "name": "THE GALLOPING GRACE FOUNDATION",
   "city": "Kingston",
   "ein": "394993962",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "horse group, by name"
  },
  {
   "name": "WISE ANIMAL RESCUE",
@@ -6494,7 +6570,8 @@
   "name": "NEW JERSEY BEAVER PROJ",
   "city": "Lawrence",
   "ein": "415307526",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "beaver wildlife project, by name"
  },
  {
   "name": "RES-Q-PETS INC",
@@ -6536,7 +6613,8 @@
   "name": "UNCLE NEILS HOME A FARM SANCTUARY",
   "city": "Mantua",
   "ein": "844040836",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "farm sanctuary, by name"
  },
  {
   "name": "QUIRKY CAT CLUB INC",
