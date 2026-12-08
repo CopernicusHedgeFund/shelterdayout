@@ -3313,8 +3313,8 @@
   "name": "A BETTER LIFE ANIMAL RESCUE INC",
   "city": "Morganton",
   "ein": "272346103",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "A TOUCH OF GRACE",
@@ -3353,8 +3353,8 @@
   "name": "FRIENDS FOR ANIMALS HUMANE SOCIETY OF BURKE COUNTY INC",
   "city": "Morganton",
   "ein": "562025054",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "HEARTS & HANDS FOR ANIMALS",
@@ -3437,8 +3437,9 @@
   "name": "HUMANE SOCIETY OF BEAUFORT COUNTY",
   "city": "Washington",
   "ein": "237410316",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "note": "site: spay/neuter assistance and community-cat support only; separate from county shelter",
+  "q": 2
  },
  {
   "name": "INNERBANKS CANINE RESCUE",
@@ -3534,8 +3535,9 @@
   "name": "GREAT DANE RESCUE OF THE CAROLINAS",
   "city": "Huntersville",
   "ein": "562211103",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 1,
+  "note": "site found by search; page reader failed twice"
  },
  {
   "name": "PAWSITIVELY PAMPERED PETS RESCUE",
@@ -4070,8 +4072,8 @@
   "name": "LANDON & ROGER LEGACY RESCUE",
   "city": "Candler",
   "ein": "414289013",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "MISSED PATH SANCTUARY LIMITED",
@@ -4083,8 +4085,8 @@
   "name": "MOUNTAIN PET RESCUE ASHEVILLE",
   "city": "Candler",
   "ein": "823039637",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "FACILITATE RESCUE INC",
@@ -4289,8 +4291,9 @@
   "name": "PAWS FOR YOUR HEART INC",
   "city": "High Point",
   "ein": "832769544",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 1,
+  "note": "site found by search; page reader failed twice"
  },
  {
   "name": "THE OLE DOG FARM RESCUE",
@@ -4606,8 +4609,9 @@
   "name": "ONSLOW COUNTY PARTNERS FOR ANIMAL WELFARE INC",
   "city": "Sneads Ferry",
   "ein": "273062637",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "note": "site: spay/neuter vouchers; rehoming liaison with no intake or facility",
+  "q": 1
  },
  {
   "name": "OPERATION TOPCAT",
@@ -4625,8 +4629,9 @@
   "name": "PAWS 4 PURPOSE",
   "city": "Sneads Ferry",
   "ein": "843795818",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "not_rescue",
+  "note": "site: spay/neuter vouchers, TNR and referral list to other rescues",
+  "q": 2
  },
  {
   "name": "CARING HEARTS FOR CANINES",
@@ -5950,8 +5955,9 @@
   "name": "CASTAWAYS RESCUE",
   "city": "Maysville",
   "ein": "834722524",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 1,
+  "note": "site found by search; page reader failed twice"
  },
  {
   "name": "COVEN66 INC",
