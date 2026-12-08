@@ -9821,15 +9821,6 @@
  },
  {
   "state": "PA",
-  "org": "Companimals Pet Rescue Inc",
-  "city": "Landenberg",
-  "ein": "262489504",
-  "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
- },
- {
-  "state": "PA",
   "org": "Animal Rescue Foundation Of Southeastern Pennsylvania",
   "city": "Media",
   "ein": "203469938",
@@ -10445,15 +10436,6 @@
   "org": "Abandoned Paws Rescue Project",
   "city": "Lehigh Valley",
   "ein": "414529903",
-  "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
- },
- {
-  "state": "PA",
-  "org": "Keeping the Faith Animal Shelter and Rescue Center Inc",
-  "city": "Lemont Furnace",
-  "ein": "834153940",
   "source": "irs",
   "checked_on": "2026-12-08",
   "addr_pass": "2026-12-08"
@@ -11094,6 +11076,87 @@
   "state": "PA",
   "ein": "870728506",
   "source": "irs",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
+ },
+ {
+  "state": "PA",
+  "org": "CompAnimals Pet Rescue",
+  "city": "Landenberg",
+  "ein": "262489504",
+  "source": "irs",
+  "foster_based": true,
+  "url": "https://companimals.org",
+  "adopt_url": "https://companimals.org/pet-category/dog-2/",
+  "apply_url": "https://companimals.org/adoption-application/dog-adoption-application/",
+  "foster_url": "https://companimals.org/adoption-application/foster-application/",
+  "volunteer_url": "https://companimals.org/adoption-application/volunteer-application/",
+  "events_url": "https://companimals.org/events/",
+  "animals": "Dogs, Cats, Critters",
+  "focus": "Dogs, cats and small critters placed through foster homes and an adoption center",
+  "serves": "Landenberg, Pennsylvania area (the site does not state an adoption radius)",
+  "meet": "Only approved applicants can visit; visits to the adoption center or to pets in foster homes are by appointment because the rescue is run by volunteers and has no visiting hours.",
+  "about": "CompAnimals Pet Rescue is a volunteer-run dog, cat and critter rescue in Landenberg, Pennsylvania. Its adoptable pets are listed on separate dog, cat and critter pages, and most live in foster homes, with an adoption center in Landenberg that people can visit by appointment once approved. Separate online applications cover dogs, cats, critters, fostering and volunteering. A completed dog application stays on file for a year, so an adopter does not have to reapply for each dog. A thrift shop selling pet supplies online also raises money for the animals.",
+  "process": [
+   "Pick a dog, cat or critter from the available pets pages",
+   "Fill in the matching adoption application completely; a confirmation email follows within 24 hours",
+   "Wait for the volunteers to process the application (follow up by phone if there is no reply in 7 days)",
+   "Once approved, arrange an appointment to meet the pet at the adoption center or its foster home"
+  ],
+  "requirements": [
+   "complete application required before any visit",
+   "visits only for approved applicants"
+  ],
+  "foster_terms": "The rescue pays for all vetting; supplies can be collected at the Landenberg adoption center. Fosters prepare the pet for adoption, send photos and updates and attend meet and greets. Fostering is not a trial adoption.",
+  "volunteer_roles": [
+   "pet care",
+   "events"
+  ],
+  "ages": "puppies to seniors listed",
+  "services": [
+   "online thrift shop of pet items"
+  ],
+  "email_main": "info@companimals.org",
+  "phone": "610-255-1614",
+  "address": "1497 Flint Hill Road, Landenberg, PA 19350",
+  "zip": "19350",
+  "hours": "By appointment only; no visiting hours",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
+ },
+ {
+  "state": "PA",
+  "org": "Keeping the Faith Animal Shelter & Rescue Center",
+  "city": "Lemont Furnace",
+  "ein": "834153940",
+  "source": "irs",
+  "foster_based": true,
+  "url": "https://keepingthefaithanimalshelter.com",
+  "adopt_url": "https://keepingthefaithanimalshelter.com/pets-for-adoption/",
+  "apply_url": "https://keepingthefaithanimalshelter.com/applications/",
+  "events_url": "https://keepingthefaithanimalshelter.com/events/",
+  "animals": "Dogs, Cats",
+  "focus": "Dogs, cats, birds, reptiles and pocket pets from overcrowded shelters",
+  "serves": "Fayette County, Pennsylvania and surrounding counties",
+  "nonprofit": "501(c)(3)",
+  "founded": 2018,
+  "meet": "The site does not give a visiting address; use the contact page or the application form to arrange meeting an animal.",
+  "sources": "Overcrowded shelters, animals facing convenience euthanasia, owner re-homing after disasters or deployments, transfers from shelters in other states, and referrals from police departments and vets.",
+  "about": "Keeping the Faith Animal Shelter and Rescue Center is a Christian, no-kill dog and cat rescue in Fayette County, Pennsylvania, founded in 2018 by four women. It takes animals from overcrowded shelters, convenience euthanasia and families who must re-home pets, and also moves animals in from shelters across the country to foster homes. Besides dogs and cats it takes birds, reptiles and pocket pets. It offers pet owners advice on behavior, spay/neuter and vet care so animals can stay home, and plans long-term boarding for people who lose a home or deploy.",
+  "process": [
+   "Browse the adoptable cats, dogs, kittens and puppies on the site",
+   "Complete the dog or cat application form",
+   "Wait for the shelter to review the application and contact you"
+  ],
+  "surrender": "Offers behavioral and medical resources to owners considering surrender, to keep pets in their homes.",
+  "services": [
+   "pet ownership resources",
+   "planned long-term boarding"
+  ],
+  "volunteer_roles": [],
+  "email_main": "keepingthefaithshelter@gmail.com",
+  "mailing": "P.O. Box 1161, Uniontown, PA 15401",
+  "zip": "15401",
   "checked_on": "2026-12-08",
   "addr_pass": "2026-12-08"
  }
