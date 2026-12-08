@@ -10,7 +10,13 @@
   "name": "PET PARTNERS OF CARBON COUNTY",
   "city": "Rawlins",
   "ein": "204807623",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "CASPER HUMANE SOCIETY",
@@ -37,7 +43,12 @@
   "name": "RESCUE RANGERS",
   "city": "Casper",
   "ein": "264245858",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "ngobase.org",
+   "causeiq.com"
+  ]
  },
  {
   "name": "SECOND CHANCE SHERIDAN CAT RESCUE",
@@ -62,7 +73,12 @@
   "name": "PAWS2HELP",
   "city": "Casper",
   "ein": "274396600",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 2,
+  "saw": [
+   "paws2help.blogspot.com (own blog, last post 2013)"
+  ],
+  "note": "Own blog describes a pet food pantry outreach; its pit bull affiliate says it is not a rescue facility, takes no surrenders and refers to other rescues."
  },
  {
   "name": "SADDIES MISCHIEF MAKERS FERRET SANCTURY",
@@ -88,13 +104,20 @@
   "name": "FRIENDS OF EVANSTON FERALS",
   "city": "Bear River",
   "ein": "352348505",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "TEMPORARY HOME ANIMAL RESCUE INC",
   "city": "Evansville",
   "ein": "364747865",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "jotform.com"
+  ]
  },
  {
   "name": "FEEDS THE STREETS",
@@ -113,19 +136,31 @@
   "name": "LIBERTY LEASH PROJECT",
   "city": "Sheridan",
   "ein": "392221764",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "benevity.org"
+  ]
  },
  {
   "name": "APOLLO FOUNDATION INC",
   "city": "Casper",
   "ein": "393073725",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "nonprofitscan.com",
+   "getholdings.com"
+  ]
  },
  {
   "name": "THE CAT S MARK INC",
   "city": "Cheyenne",
   "ein": "394052971",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "FAT COW FOUNDATION",
@@ -145,7 +180,8 @@
   "name": "MORNINGSTAR FAITH & LARGE ANIMAL RE HAB",
   "city": "Big Piney",
   "ein": "394608128",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Name says large animal rehab (farm animals/horses); not a dog or cat rescue."
  },
  {
   "name": "FELINE GUARDIANS",
@@ -164,13 +200,20 @@
   "name": "ALLEY CAT RESCUE NEWCASTLE WY",
   "city": "Newcastle",
   "ein": "414556530",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "saveacat.org (a different Alley Cat Rescue, Maryland)",
+   "adoptapet.com (Weston County Humane Society)"
+  ]
  },
  {
   "name": "FUREVER FOUND IN FREMONT INC",
   "city": "Riverton",
   "ein": "424680143",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": []
  },
  {
   "name": "ANIMAL HUMANE ASSOCIATION OF STAR VALLEY INC",
@@ -183,13 +226,18 @@
   "name": "FRIENDS OF A LEGACY-THE MCCULLOUGH PEAKS MUSTANGS",
   "city": "Cody",
   "ein": "432080446",
-  "status": "todo"
+  "status": "not_rescue",
+  "note": "Name says McCullough Peaks mustangs (wild horses); not a dog or cat rescue."
  },
  {
   "name": "HOPE4FUZIEFANIEZ",
   "city": "Carpenter",
   "ein": "450564823",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com"
+  ]
  },
  {
   "name": "FRIENDS OF GILLETTE ANIMAL SHELTER",
@@ -208,7 +256,13 @@
   "name": "HOME ON THE RANGE ANIMAL HAVEN",
   "city": "Laramie",
   "ein": "453275451",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "gofundme.com",
+   "kingfm.com"
+  ],
+  "note": "Results describe a farm animal sanctuary in Laramie, not a dog or cat adoption group."
  },
  {
   "name": "FUR KIDS FOUNDATION",
@@ -227,7 +281,13 @@
   "name": "DOG IS MY COPILOT",
   "city": "Jackson",
   "ein": "455441984",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "buckrail.com",
+   "creatures.com"
+  ],
+  "note": "Pilot group that flies rescue dogs between shelters (transport only); no public adoption program found."
  },
  {
   "name": "KINDRED HEARTS TRANSPORT CONNECTION INC",
@@ -303,7 +363,13 @@
   "name": "3 DOG RESCUE",
   "city": "Cody",
   "ein": "800789361",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "gofundme.com"
+  ]
  },
  {
   "name": "WYOMING PUG RESCUE",
@@ -377,7 +443,13 @@
   "name": "LARAMIE ANIMAL WELFARE SOCIETY",
   "city": "Laramie",
   "ein": "830323003",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "PRYOR MOUNTAIN WILD MUSTANG CENTER INC",
@@ -390,7 +462,14 @@
   "name": "PAWS - PROVIDING ANIMAL WELFARE SERVICES",
   "city": "Jackson",
   "ein": "830326768",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "bestfriends.org"
+  ],
+  "note": "Directory listings tie this name to PAWS of Jackson Hole / Teton Valley (Driggs, Idaho listing); no own website seen."
  },
  {
   "name": "WYOMING VETERINARY TECHNICIAN ASSOCIATION",
@@ -410,31 +489,60 @@
   "name": "PET PALS INC OF GOSHEN COUNTY",
   "city": "Hawk Springs",
   "ein": "830332827",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nokillnetwork.org",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "WYOMING BASSET HOUND RESCUE FOUNDATION",
   "city": "Cody",
   "ein": "830332899",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "doobert.com"
+  ]
  },
  {
   "name": "REST EASY MY FRIEND CANINE RESCUE & SANCTUARY",
   "city": "Gillette",
   "ein": "830746940",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "doobert.com"
+  ]
  },
  {
   "name": "WESTERN BORDER COLLIE RESCUE",
   "city": "Glenrock",
   "ein": "830950002",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "CASA VENTOSA RESCUE INC",
   "city": "Cheyenne",
   "ein": "831626183",
-  "status": "todo"
+  "status": "not_rescue",
+  "q": 1,
+  "saw": [
+   "chewy.com",
+   "unitedhorsecoalition.weblinkconnect.com"
+  ],
+  "note": "Listed with the United Horse Coalition; appears to be a horse rescue, not dog or cat."
  },
  {
   "name": "ANGELAS ARK",
@@ -446,7 +554,13 @@
   "name": "CARING FOR POWELL ANIMALS",
   "city": "Powell",
   "ein": "841395787",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "charitynavigator.org",
+   "intellispect.co"
+  ],
+  "note": "Not confirmed to be the same as Park County Animal Shelter; no own website seen."
  },
  {
   "name": "THE KINDNESS RANCH ANIMAL SANCTUARY",
@@ -459,7 +573,12 @@
   "name": "WESTERN FREMONT COUNTY HUMANE SOCIETY",
   "city": "Dubois",
   "ein": "841624049",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "charitynavigator.org"
+  ]
  },
  {
   "name": "WILD HORSE PRESERVATION SOCIETY",
@@ -472,7 +591,11 @@
   "name": "GUARDIANS OF FREE SOULS",
   "city": "Jackson",
   "ein": "853668957",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "getholdings.com"
+  ]
  },
  {
   "name": "LANDER SPAY AND NEUTER",
@@ -485,7 +608,12 @@
   "name": "HELPING HOUNDS",
   "city": "Sheridan",
   "ein": "863787058",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "JET STAR SADDLEBRED HORSE RESCUE",
@@ -498,7 +626,12 @@
   "name": "BUSTERS LIFELINE",
   "city": "Cheyenne",
   "ein": "874151308",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "give-freely.netlify.app"
+  ]
  },
  {
   "name": "J & J SECOND CHANCE SMALL HOLDINGS ORG",
