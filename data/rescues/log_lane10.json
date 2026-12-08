@@ -649,5 +649,19 @@
   "todo_left": 0,
   "searches": 108,
   "note": "All 36 remaining NE groups searched 3 times each. 33 name-only (no own site in results). 2 groups with own Google Sites pages (Helping Hand for Animals Inc; Foster Kitten Project) saved with url and reread:true because the page-reader dispatch was refused by the permission check (not retried, no workaround); they need a later read. Heartlands Promise Sanctuary marked not_rescue (horse sanctuary per United Horse Coalition listing)."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "PA, MI, ME, NE",
+  "step": "3a-0 guessed-site check; no todo left",
+  "groups_checked": 7,
+  "records_saved": 0,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 7,
+  "todo_left": 0,
+  "searches": 0,
+  "note": "Lane 10 done: no groups left. All four lane-10 states (PA, MI, ME, NE) have 0 todo rows. Checked the 7 pending website-guess pages (ME: Paws Until Home, Maine Lost Dog Recovery, New England Animal Sanctuary, Stray Safe Kerala; NE: Hidden Jewel Acres, ShelterMe Nebraska, Platte River NAVHDA): none adopts dogs or cats to the public (temporary crisis boarding, lost-dog recovery, farm/horse sanctuary, India stray programs, domestic-violence pet housing, hunting-dog club), so all stay not_rescue; rows marked guess_checked. No index.json reread entries pending. Records still flagged reread:true (PA 5, MI 3, NE 2) are waiting for the re-read job to put their sites into a part."
  }
 ]
