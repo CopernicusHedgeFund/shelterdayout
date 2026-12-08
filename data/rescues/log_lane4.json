@@ -1229,5 +1229,18 @@
   "skipped": 0,
   "todo_left": 130,
   "note": "WebSearch returned HTTP 429 (rate limit) on every call across ~6 minutes of retries; no groups searched, none marked. CO pre-read parts already finished; FL (shared with lane 2) not started."
+ },
+ {
+  "date": "2026-12-08",
+  "state": "CO",
+  "step": "3b",
+  "groups_checked": 16,
+  "records_saved": 15,
+  "with_page": 0,
+  "name_only": 15,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 114,
+  "note": "Run 2 of the day (search worked this time). Searches returned almost only directories (petfinder, adoptapet, chewy, bestfriends); no group's own website found in 3 searches each. Pepper's Senior Dog Sanctuary marked not_rescue (sanctuary, no public adoption). Stopped early to keep records accurate; FL (shared with lane 2) not started."
  }
 ]
