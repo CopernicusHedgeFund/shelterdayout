@@ -4146,8 +4146,14 @@
   "name": "NO KILL MARICOPA COUNTY",
   "city": "Cave Creek",
   "ein": "453620954",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "halepetdoor.com",
+   "nokillnetwork.org",
+   "maricopa.gov"
+  ]
  },
  {
   "name": "PAWS 4 A CAUSE",
@@ -4159,8 +4165,13 @@
   "name": "PUP-TEE INC",
   "city": "Cave Creek",
   "ein": "412440917",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "RANCHO TIERRA MADRA CORP",
@@ -4215,8 +4226,14 @@
   "name": "HEELING HEELERS HEART DOG RESCUE",
   "city": "Surprise",
   "ein": "473140087",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "doobert.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "MARIAS 1492 RESCUE INC",
@@ -4438,8 +4455,14 @@
   "name": "COCONINO COUNTY HUMANE ASSN",
   "city": "Flagstaff",
   "ein": "860176883",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "azgives.org",
+   "halepetdoor.com"
+  ]
  },
  {
   "name": "FYXX FOUNDATION",
@@ -4496,15 +4519,22 @@
   "name": "PAW PLACEMENT OF NORTHERN ARIZONA",
   "city": "Flagstaff",
   "ein": "452912962",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "existing",
+  "recheck": "2026-12-07",
+  "note": "High Country Humane (Paw Placement of Northern Arizona dba High Country Humane), Flagstaff",
+  "q": 3
  },
  {
   "name": "RIBSEYS REFUGEES",
   "city": "Flagstaff",
   "ein": "271187845",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "nonprofitscan.com"
+  ]
  },
  {
   "name": "ANGELS FOR PAWS RESCUE & SANCTUARY",
@@ -4675,7 +4705,13 @@
   "name": "FIONAS FAMILY",
   "city": "Goodyear",
   "ein": "834040610",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "chewy.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "FLUFFY PAWS FOUNDATION",
@@ -4865,7 +4901,13 @@
   "name": "SUNRISE SANCTUARY & RESCUE LLC",
   "city": "Prescott",
   "ein": "874424200",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "UNITED ANIMAL FRIENDS",
@@ -5417,7 +5459,13 @@
   "name": "SOUTH TEXAS RESCUE & NETWORK",
   "city": "Green Valley",
   "ein": "843609879",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "AMERICAS FREEDOM PAWS RESCUE INC",
@@ -5477,7 +5525,7 @@
   "name": "THUNDER ROAD DAIRY",
   "city": "Litchfield Pk",
   "ein": "831946374",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "BROKEN TO BELOVED ANIMAL RESCUE & S ANCTUARY",
@@ -5794,7 +5842,7 @@
   "name": "HORSEN AROUND RESCUE RANCH AND FOUNDATION INC",
   "city": "Hereford",
   "ein": "271823705",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "PATCHES HAPPY PASTURES RESCUE AND SANCTUARY INC",
@@ -5868,7 +5916,13 @@
   "name": "CROSS PAW FOUNDATION",
   "city": "Mayer",
   "ein": "260588155",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "grantedai.com",
+   "causeiq.com",
+   "propublica.org"
+  ]
  },
  {
   "name": "FRANCEN RANCH RESCUE INC",
@@ -5880,7 +5934,13 @@
   "name": "FUR PAWS HUSKY RESCUE INC",
   "city": "Mayer",
   "ein": "331842765",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petsmartcharities.org",
+   "adoptapet.com",
+   "guidestar.org"
+  ]
  },
  {
   "name": "AUSSIE AND FRIENDS RESCUE",
@@ -5910,7 +5970,7 @@
   "name": "COWGIRL SPIRIT RESCUE DRILL TEAM",
   "city": "Payson",
   "ein": "203454564",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "RIM COUNTRY FRIENDS OF FERALS",
@@ -5928,13 +5988,25 @@
   "name": "GOLDEN BONE RESCUE AND REHAB",
   "city": "Sedona",
   "ein": "203178708",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "azgives.org",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "HELPLESS CAT REFUGIUM TR",
   "city": "Sedona",
   "ein": "276110553",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "intellispect.co",
+   "petfinder.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "SONORAN REPTILES INC",
@@ -5970,7 +6042,7 @@
   "name": "RK BEAR RESCUE INC",
   "city": "Vail",
   "ein": "422591017",
-  "status": "todo"
+  "status": "not_rescue"
  },
  {
   "name": "REBELS MISFITS RESCUE INC",
