@@ -1216,7 +1216,9 @@
    "petfinder.com",
    "causeiq.com"
   ],
-  "from_guess": true
+  "guess_rejected": true,
+  "reread_done": true,
+  "note": "Guessed site was the Illinois group (rejected); 3 fresh searches found directories only; name-only"
  },
  {
   "name": "HOME FOR FRIENDLESS ANIMALS INC",
@@ -1553,7 +1555,8 @@
    "getholdings.com",
    "whitewaterpub.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "reread_done": true
  },
  {
   "name": "CENTRAL INDIANA LAB RESCUE AND ADOPTION INC",
@@ -1713,7 +1716,8 @@
   "ein": "352129894",
   "status": "done",
   "q": 3,
-  "note": "own site found in search; page reader dispatch was denied so not read yet"
+  "note": "own site found in search; page reader dispatch was denied so not read yet",
+  "reread_done": true
  },
  {
   "name": "LOW COST SPAY-NEUTER CLINIC INC",
@@ -2723,7 +2727,8 @@
    "benevity.org",
    "greatnonprofits.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "reread_done": true
  },
  {
   "name": "SAVE A DOG RESCUE",
@@ -4217,7 +4222,8 @@
    "pages.dev"
   ],
   "note": "no verifiable own site; a pages.dev mirror appeared, not used",
-  "from_guess": true
+  "from_guess": true,
+  "reread_done": true
  },
  {
   "name": "PAW STREET INC",

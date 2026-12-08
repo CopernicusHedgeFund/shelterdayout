@@ -87,13 +87,15 @@
   "name": "ANIMAL HUMANE ASSOCIATION OF NEW MEXICO INC",
   "city": "Albuquerque",
   "ein": "850207652",
-  "status": "done",
+  "status": "existing",
   "q": 4,
   "saw": [
    "animalhumanenm.org",
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "note": "Already our shelter listing: Animal Humane New Mexico (Albuquerque)",
+  "reread_done": true
  },
  {
   "name": "ANIMAL PROTECTION OF NEW MEXICO INC",
@@ -754,7 +756,8 @@
    "nmsiberianrescue.com",
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "reread_done": true
  },
  {
   "name": "FERAL CATS OF SANTA FE",

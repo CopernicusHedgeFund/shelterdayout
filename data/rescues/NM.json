@@ -722,17 +722,6 @@
  },
  {
   "state": "NM",
-  "org": "Animal Humane New Mexico",
-  "city": "Albuquerque",
-  "ein": "850207652",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "url": "https://animalhumanenm.org/",
-  "reread": true
- },
- {
-  "state": "NM",
   "org": "Cottonwood Cats Sanctuary",
   "city": "Albuquerque",
   "ein": "475165970",
@@ -1211,10 +1200,55 @@
   "city": "Cedar Crest",
   "ein": "854062671",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
   "url": "https://www.nmsiberianrescue.com/",
-  "reread": true
+  "animals": "Dogs",
+  "focus": "Siberian huskies and husky mixes",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 1998,
+  "serves": "Mostly New Mexico; occasionally takes or places dogs out of state",
+  "breeds": [
+   "Siberian Husky",
+   "Husky mix"
+  ],
+  "adopt_url": "https://www.nmsiberianrescue.com/animals/browse",
+  "apply_url": "https://www.nmsiberianrescue.com/forms/",
+  "foster_url": "https://www.nmsiberianrescue.com/info/display?PageID=20981",
+  "volunteer_url": "https://www.nmsiberianrescue.com/info/display?PageID=20981",
+  "donate_url": "https://www.nmsiberianrescue.com/info/donate",
+  "events_url": "https://www.nmsiberianrescue.com/info/events",
+  "fees": "Adoption fees start at $200 and rise for young dogs and dogs needing extra veterinary care",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "heartworm testing",
+   "microchip"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "Completed adoption application",
+   "Home check",
+   "Vet references",
+   "Signed adoption contract",
+   "Minimum 5 foot fence",
+   "Heartworm preventative at your vet's advice"
+  ],
+  "meet": "Dogs live in volunteer homes and foster homes; adopters meet the dog, or a meeting is arranged on neutral ground with the family and any other pets.",
+  "process": [
+   "Fill in the adoption application in detail",
+   "A volunteer contacts you to discuss it and a home check is done",
+   "Vet references are checked",
+   "Meet the dog, sign the adoption contract and pay the adoption donation"
+  ],
+  "sources": "Local shelters and pounds, plus owner-surrendered and abused huskies",
+  "volunteer_roles": [
+   "adoption days",
+   "other activities"
+  ],
+  "foster_terms": "Fosters provide a home, affection and socialization for dogs coming out of pounds; more foster homes are always needed",
+  "about": "Siberian Husky Rescue of New Mexico is an all-volunteer husky rescue based in Cedar Crest, near Albuquerque, started in 1998. It takes in Siberian huskies and husky mixes that were neglected, abused or unwanted, usually in New Mexico, and keeps them in volunteer and foster homes until a match is found. All dogs are spayed or neutered, vaccinated and microchipped. Adopters apply, pass a home check and vet references, and must have a fence at least 5 feet high."
  },
  {
   "state": "NM",
