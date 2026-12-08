@@ -2862,7 +2862,8 @@
    "adoptapet.com",
    "petsmartcharities.org",
    "bestfriends.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Feisty Felines",
@@ -2915,13 +2916,15 @@
   "name": "Sergey Foundation",
   "city": "Sedro Woolley",
   "ein": "680546692",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "charitynavigator.org",
    "gofundme.com",
    "propublica.org"
-  ]
+  ],
+  "note": "Animal sanctuary for neglected and senior animals; no adoptions shown.",
+  "from_guess": true
  },
  {
   "name": "Creature Comforts Animal Rescue",
@@ -3237,7 +3240,8 @@
    "adoptapet.com",
    "bestfriends.org",
    "greatnonprofits.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Pawesomebaby Rescue",
@@ -3577,7 +3581,8 @@
    "petfinder.com",
    "doobert.com",
    "docs.google.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Charlies Fund",
@@ -3685,12 +3690,14 @@
   "name": "Four Paws Lifeline",
   "city": "Tulalip",
   "ein": "472991797",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "mapquest.com",
    "causeiq.com"
-  ]
+  ],
+  "note": "Emergency veterinary financial assistance for pets; no adoptions.",
+  "from_guess": true
  },
  {
   "name": "Pet Heaven",
@@ -3839,7 +3846,8 @@
   "saw": [
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Snip Happens Services Fund",
@@ -3881,13 +3889,15 @@
   "name": "Camano Animal Shelter Association",
   "city": "Camano Island",
   "ein": "911913293",
-  "status": "done",
+  "status": "existing",
   "q": 3,
   "saw": [
    "petfinder.com",
    "camanoisland.org",
    "bestfriends.org"
-  ]
+  ],
+  "note": "Already one of our shelter listings: Camano Animal Shelter Association.",
+  "from_guess": true
  },
  {
   "name": "Special Bunny",
@@ -4414,7 +4424,8 @@
    "adoptapet.com",
    "guidestar.org",
    "petrescue.halepetdoor.com"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Animal Aid & Rescue Foundation",
@@ -4504,7 +4515,8 @@
    "petfinder.com",
    "adoptapet.com",
    "greatnonprofits.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "Pasados Safe Haven",
