@@ -171,47 +171,87 @@
   "name": "HEARTLAND ANIMAL RESCUE",
   "city": "Nisland",
   "ein": "413741569",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com",
+   "nokillnetwork.org"
+  ]
  },
  {
   "name": "MIDWEST PET WELLNESS FOUNDATION",
   "city": "Sioux Falls",
   "ein": "414107458",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "causeiq.com",
+   "siouxfalls.business"
+  ]
  },
  {
   "name": "THE ASLAN FOUNDATION",
   "city": "Brandon",
   "ein": "415363402",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "zeffy.com",
+   "grantexec.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "YELLOW BARK ROAD RESCUE",
   "city": "Rapid City",
   "ein": "425208102",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "pages.dev yhbr mirror (different name, not matched)",
+   "petfinder.com"
+  ]
  },
  {
   "name": "CREEKSIDE KITTEN RESCUE",
   "city": "Piedmont",
   "ein": "425234545",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "adoptapet.com",
+   "petfinder.com (different Creekside groups)",
+   "jotform.com (form, not matched)"
+  ]
  },
  {
   "name": "CHESTERS PLACE INC",
   "city": "Hermosa",
   "ein": "432102492",
-  "status": "todo"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com (Chesters Place Inc, New York - different group)",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "HOMEWARD BOUND PET RESCUE",
   "city": "Yankton",
   "ein": "451539344",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "bestfriends.org",
+   "adoptapet.com",
+   "midlandsgives.org (SC group)"
+  ]
  },
  {
   "name": "OGLALA PET PROJECT",
@@ -270,8 +310,14 @@
   "name": "HUMANE SOCIETY OF CUSTER AREA INC",
   "city": "Custer",
   "ein": "460431701",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "recheck": "2026-12-07",
+  "q": 3,
+  "saw": [
+   "thecountyoffice.com",
+   "causeiq.com",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "THE BROOKINGS REGIONAL HUMANE SOCIETY INC",
