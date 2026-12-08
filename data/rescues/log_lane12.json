@@ -484,5 +484,20 @@
   "todo_left": 0,
   "note": "No todo left in any lane 12 state (IL, MS, UT, WY). Nothing to search.",
   "_run": "lane12-s31"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "OH",
+  "step": "search method",
+  "groups_checked": 23,
+  "records_saved": 20,
+  "with_page": 0,
+  "name_only": 20,
+  "existing": 0,
+  "skipped": 3,
+  "searches": 63,
+  "todo_left": 0,
+  "note": "OH had 23 todo. 20 name-only records after 3 searches each (no own website seen in any result list). 1 disaster-response team marked not_rescue after 3 searches; sugar glider foundation and MedVet charitable foundation not_rescue by name. IL, MS, UT, WY already finished. No groups left in lane 12 states.",
+  "_run": "lane12-s32"
  }
 ]
