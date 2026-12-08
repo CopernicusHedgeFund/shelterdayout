@@ -1403,7 +1403,6 @@
   "checked_on": "2026-12-08",
   "addr_pass": "2026-12-08",
   "url": "https://www.spenserslegacy.org/",
-  "volunteer_url": "",
   "donate_url": "https://www.spenserslegacy.org/new_page_5.htm",
   "animals": "Cats, Dogs",
   "focus": "Lost, abandoned, sick, abused, feral and stray animals, including a permanent home for animals that cannot be adopted out",
@@ -1445,7 +1444,6 @@
   "donate_url": "https://hsgconline.org/how-to-help/donations/",
   "animals": "Dogs, Cats",
   "focus": "Stray, homeless and abandoned dogs and cats in Garland County, mostly larger dogs",
-  "nonprofit": "",
   "serves": "Hot Springs and Garland County, Arkansas",
   "about": "The Humane Society of Garland County is a Hot Springs, Arkansas nonprofit that provides a temporary refuge for stray, homeless and deserted dogs and cats and places them in good homes whenever practical. Its stated mission also covers educating residents about humane treatment and spay and neuter, preventing cruelty, caring for suffering animals and returning lost pets to owners within five days. It runs a thrift store, a feral and community cat program and takes volunteers for socializing animals, vet runs and office work. People who want to adopt a dog or cat start with an online application.",
   "requirements": [
@@ -1574,7 +1572,6 @@
    "guest relations"
   ],
   "surrender": "Has an I need to rehome my pet page",
-  "active_fosters": "",
   "special": "Works with the POA Animal Control as a no-kill partnership"
  },
  {
@@ -2803,13 +2800,35 @@
  {
   "org": "Almost Home Shelter and Rescue Inc",
   "url": "https://almosthomesheltervb.com/",
-  "reread": true,
   "ein": "813945119",
   "state": "AR",
   "source": "irs",
   "city": "Van Buren",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://almosthomesheltervb.com/adoptions",
+  "apply_url": "https://new.shelterluv.com/matchme/adopt/AHSR/Dog",
+  "foster_url": "https://new.shelterluv.com/matchme/foster/AHSR/Dog",
+  "volunteer_url": "https://new.shelterluv.com/form/volunteer/AHSR/2704-volunteer-application",
+  "animals": "Dogs",
+  "focus": "Dogs of all ages, mostly mixed breeds",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "about": "Almost Home Shelter and Rescue is a dog-only nonprofit in Van Buren, Arkansas. Its adoptable dogs, mostly mixed breeds that it calls just good dogs, are listed with ages from puppy up to senior. Fostering is described as an essential part of its rescue process, and adopters start with an online application that its adoption committee reviews. Applicants are asked to give a middle name because the group runs background checks on all potential adopters. Completing the application does not commit anyone to adopt.",
+  "process": [
+   "Browse the adoptable dogs list or message the shelter about a dog",
+   "Fill out the online adoption application, including middle name and a regularly checked email",
+   "Adoption committee reviews the application and runs a background check",
+   "Meet the dog and complete the adoption"
+  ],
+  "requirements": [
+   "Background check on all potential adopters",
+   "Application includes middle name"
+  ],
+  "ages": "Puppies up to 9 months, juveniles 9-18 months, adults 18 months and up, seniors 8 years (large) or 10 years (small)",
+  "volunteer_roles": [
+   "volunteers (online application)"
+  ]
  },
  {
   "org": "Gait Ways Training & Rescue",
@@ -2912,24 +2931,28 @@
  {
   "org": "NW Arkansas Animal Rescue Inc",
   "url": "https://nwaar.org/",
-  "reread": true,
   "ein": "202404185",
   "state": "AR",
   "source": "irs",
   "city": "Elm Springs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "org": "Sentry Shepherds Inc",
-  "url": "https://www.sentryshepherds.org/",
-  "reread": true,
-  "ein": "933958982",
-  "state": "AR",
-  "source": "irs",
-  "city": "Elm Springs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/?shelter_id%5B0%5D=AR429&sort%5B0%5D=recently_added",
+  "donate_url": "https://nwaar.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Foster-based dog and cat rescue in Northwest Arkansas",
+  "foster_based": true,
+  "serves": "Northwest Arkansas",
+  "about": "NW Arkansas Animal Rescue, Inc is a foster-based rescue for dogs and cats in Northwest Arkansas, based in Elm Springs. It has no public facility, so its animals live in foster homes and are listed on Petfinder. People who want to adopt request an application by emailing the group. It accepts in-kind donations such as dry and wet cat and dog food, puppy pads, pet beds, cat trees and blankets, and asks people to email for details.",
+  "process": [
+   "Look at adoptable pets on Petfinder",
+   "Email the rescue to request an adoption application",
+   "Complete the application and match with a foster-home pet"
+  ],
+  "email_main": "info@nwaar.org",
+  "services": [
+   "in-kind donations accepted"
+  ]
  },
  {
   "org": "Greenwood Animal Shelter",
@@ -2968,60 +2991,149 @@
   "addr_pass": "2026-12-07"
  },
  {
-  "org": "Bark 'N Paws",
-  "url": "https://barknpaws.org/",
-  "reread": true,
-  "verify_match": true,
-  "ein": "333565296",
-  "state": "AR",
-  "source": "irs",
-  "city": "Lonsdale",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
   "org": "Columbia County Animal Protection Society (CCAPS)",
   "url": "https://www.ccapspaws.com/",
-  "reread": true,
   "ein": "710792875",
   "state": "AR",
   "source": "irs",
   "city": "Magnolia",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.ccapspaws.com/adoptable-dogs.html",
+  "apply_url": "https://www.ccapspaws.com/adoption-applications.html",
+  "donate_url": "https://www.ccapspaws.com/membership--donations.html",
+  "events_url": "https://www.ccapspaws.com/monthly-events.html",
+  "animals": "Dogs, Cats",
+  "focus": "Stray, homeless, abandoned and neglected animals in Columbia County and South Arkansas",
+  "nonprofit": "501(c)(3)",
+  "serves": "Columbia County and South Arkansas",
+  "fees": "Adult dogs and puppies $100, pit bulls/mixes and guarding breeds $200, cats and kittens $90",
+  "fee_table": [
+   {
+    "who": "Adult dogs and puppies",
+    "fee": "$100"
+   },
+   {
+    "who": "Pit bulls/mixes and guarding breeds",
+    "fee": "$200"
+   },
+   {
+    "who": "Cats and kittens (all ages)",
+    "fee": "$90"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "worming",
+   "vet exam if needed",
+   "parasite treatment",
+   "vaccinations",
+   "heartworm test",
+   "FIV/FeLV test"
+  ],
+  "about": "Columbia County Animal Protection Society, or CCAPS, is a nonprofit animal shelter in Magnolia, Arkansas. It houses more than 100 dogs and cats and takes in over 1,000 unwanted animals a year, with no city, county, state or federal funding. Second Chances Thrift Store raises money to run the shelter. The shelter offers spay and neuter vouchers, a trap-neuter-return program for feral cats, and a Dogs Day Out program for volunteers. Adopters must qualify, and pit bulls and guarding breeds need a home inspection and vet references.",
+  "process": [
+   "Look at adoptable dogs and cats on the website or visit the shelter",
+   "Download and fill out the dog or cat adoption application and bring it with you",
+   "Qualify to adopt; pit bulls and guarding breeds need a home inspection, follow-up visits and vet references",
+   "Pay the adoption fee"
+  ],
+  "requirements": [
+   "Everyone must qualify to adopt",
+   "Home inspection, follow-up visits, local law compliance and vet references for pit bulls and guarding breeds",
+   "Shelter may refuse any adoption"
+  ],
+  "home_visit": true,
+  "hours": "Shelter Tue-Wed and Fri-Sat 11am-3pm, Thu 11am-12pm (temporary), closed Sun and Mon",
+  "address": "510 West Columbia, Magnolia, AR 71753",
+  "mailing": "PO Box 2003, Magnolia, AR 71754",
+  "zip": "71753",
+  "phone": "870-234-7297",
+  "facebook_url": "http://www.facebook.com/ccaps.shelter",
+  "services": [
+   "spay/neuter vouchers",
+   "trap-neuter-return",
+   "Dogs Day Out volunteer program",
+   "Second Chances Thrift Store at 1812 S. Jackson St."
+  ],
+  "placed": "takes in over 1,000 animals per year",
+  "volunteer_roles": [
+   "shelter volunteers",
+   "thrift store",
+   "Dogs Day Out"
+  ]
  },
  {
   "org": "H & P Animal Alliance",
   "url": "https://www.hpanimalalliance.org/",
-  "reread": true,
   "ein": "464120484",
   "state": "AR",
   "source": "irs",
   "city": "Magnolia",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "animals": "Dogs",
+  "focus": "Dogs from local pounds and shelters in south Arkansas; low-cost spay/neuter vouchers",
+  "foster_based": true,
+  "serves": "Columbia and Ouachita Counties; transports to sister rescues",
+  "about": "H and P Animal Alliance is a foster-based dog rescue in Magnolia, Arkansas that works with local pounds and shelters. It can only take in as many dogs as it has foster homes and resources for, and dogs are adopted locally or transported to sister rescues. The group buys vaccines, dewormer and supplies for local pounds that have no budget for them, and runs SNIP, a low-cost spay and neuter voucher program for low-income pet owners in Columbia and Ouachita Counties. It is funded by donations, fundraisers and grants.",
+  "transport": "Transports dogs to sister rescues",
+  "services": [
+   "SNIP low-cost spay/neuter voucher program",
+   "vaccines and supplies for local pounds"
+  ],
+  "email_main": "hpanimalalliance@gmail.com"
  },
  {
   "org": "Cuddle Babies Animal Rescue Inc",
   "url": "http://cuddlebabiesrescue.net/",
-  "reread": true,
   "ein": "923607171",
   "state": "AR",
   "source": "irs",
   "city": "Malvern",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "note": "Website read Dec 8 2026 returned only a privacy notice (page builds content with scripts); nothing to save."
  },
  {
   "org": "Pawzatively Canine Incorporation",
   "url": "https://pawzativelycanine.weebly.com/",
-  "reread": true,
   "ein": "474091302",
   "state": "AR",
   "source": "irs",
   "city": "Mulberry",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://pawzativelycanine.weebly.com/available.html",
+  "apply_url": "https://www.cognitoforms.com/PawzativelyCanineIncorporation/PawzativelyCanineAdoptionForm",
+  "foster_url": "https://www.cognitoforms.com/PawzativelyCanineIncorporation/PawzativelyCanineFosterApplication",
+  "volunteer_url": "https://form.jotform.com/62915912098160",
+  "events_url": "https://pawzativelycanine.weebly.com/events.html",
+  "animals": "Dogs",
+  "focus": "Abandoned, dumped, neglected or feral puppies and dogs from the Arkansas River Valley; some become canine companions for people with disabilities",
+  "foster_based": true,
+  "serves": "Arkansas River Valley; partners with northern rescues",
+  "fees": "Modest adoption fees; reduced or waived for military personnel and people with disabilities case by case",
+  "about": "Pawzatively Canine Incorporation is an all-volunteer, foster-based dog rescue in the Arkansas River Valley, based in Mulberry, Arkansas. It rescues abandoned, dumped, neglected or feral puppies and dogs, mostly from river bottoms, country roads and rural kennels, and places them in private foster homes before adoption. Dogs stay on medical hold until healthy and old enough, then go to approved local adopters or to northern partner rescues. It offers traditional, transport and foster-to-forever fostering, and raises money for its spay and neuter program.",
+  "process": [
+   "Check which dogs are currently available",
+   "Fill out the online adoption application",
+   "Be approved as an adopter",
+   "Take the dog home, or foster to adopt on a trial basis"
+  ],
+  "trial_adoption": "Foster to Forever: fostering trial period to see if the dog is a good fit",
+  "transport": "Partners with northern rescues and adoption centers for transport",
+  "foster_terms": "Traditional foster until adoption; transport foster until vetted and sent to a partner; foster to forever",
+  "volunteer_roles": [
+   "transport to vet appointments",
+   "fundraisers",
+   "local events"
+  ],
+  "facebook_url": "https://www.facebook.com/pawzativelycanine",
+  "special": "Some dogs trained as companions for people with disabilities",
+  "services": [
+   "spay/neuter program"
+  ]
  },
  {
   "org": "Hope Fur Paws Rescue",
@@ -3446,11 +3558,17 @@
   "org": "Warm Hearts Humane Society",
   "city": "Mount Ida",
   "url": "https://warmheartsofmontgomerycountyar.blogspot.com/",
-  "reread": true,
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "serves": "Montgomery County, Arkansas",
+  "focus": "Spay/neuter and foster homes for unwanted animals in a poor rural county with no shelter or animal control",
+  "email_main": "warmheartsmontgomerycoar@yahoo.com",
+  "about": "Warm Hearts Humane Society is a small charity in Montgomery County, Arkansas, one of the state's poorest counties, with a main focus on getting animals spayed or neutered. The county has no shelter or animal control, so the group looks for homes for unwanted animals and foster homes to keep them until permanent homes are found. Its blog's posts date from 2007, so current activity is unclear and adopters should contact the group directly.",
+  "note": "Blog read Dec 8 2026; posts are from 2007 and little current information is given."
  },
  {
   "ein": "882061124",
