@@ -645,8 +645,9 @@
   "city": "Guntersville",
   "ein": "332932687",
   "status": "not_rescue",
-  "note": "end-of-life dog sanctuary and future-care planning; does not adopt out to the public",
-  "from_guess": true
+  "note": "Paws of Peace: end-of-life dog care sanctuary, not a public adoption rescue (guessed site read)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "MOMENTUM RESCUE FOUNDATION",
@@ -846,17 +847,19 @@
   "name": "WE HEART DOGS INC",
   "city": "Huntsville",
   "ein": "393409014",
-  "status": "not_rescue",
-  "note": "canine welfare education and advocacy nonprofit; site shows no adoptable dogs",
-  "from_guess": true
+  "status": "done",
+  "note": "site read; thin (rescue operations and adoption events described, no adoption pages)",
+  "from_guess": true,
+  "q": 1
  },
  {
   "name": "GILLEYS PAWS 4 PALS RESCUE",
   "city": "Adamsville",
   "ein": "393695501",
-  "status": "not_rescue",
-  "note": "dog boarding/daycare business; no adoption program found",
-  "from_guess": true
+  "status": "done",
+  "note": "boarding and daycare business with a Rescue Center menu; rescue page not yet read (reread)",
+  "from_guess": true,
+  "q": 1
  },
  {
   "name": "JOHNSON MISFIT RESCUE",
@@ -893,8 +896,9 @@
   "city": "Huntsville",
   "ein": "394544113",
   "status": "not_rescue",
-  "note": "rabbit rescue only; no dogs or cats",
-  "from_guess": true
+  "note": "Huntsville House Rabbits: rabbit-only rescue (guessed site read)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "THE ANIMAL SANCTUARY AT LOLAS ACRES",
@@ -1383,8 +1387,9 @@
   "city": "Greensboro",
   "ein": "460892538",
   "status": "not_rescue",
-  "note": "friends-of group funding the Hale County Animal Shelter; does not adopt out",
-  "from_guess": true
+  "note": "Friends of Hale County Animals: fundraising friends group for the county shelter (guessed site read)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "4LEGS4JUSTICE ANIMAL ADVOCATE AND RESCUE",
@@ -1756,8 +1761,9 @@
   "city": "Homewood",
   "ein": "475109322",
   "status": "not_rescue",
-  "note": "medical scent-detection dog foundation; not an adoption rescue",
-  "from_guess": true
+  "note": "Sprout and Penny Canine Foundation: cancer scent-detection research (guessed site read)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "ALABAMA ANIMAL ADOPTION SOCIETY",
@@ -2440,8 +2446,9 @@
   "city": "Sterrett",
   "ein": "813269317",
   "status": "not_rescue",
-  "note": "support organization funding shelters and rescues; no adoptable animals found",
-  "from_guess": true
+  "note": "Support PAWS: volunteer group supporting shelters and fosters with supplies, no adoption program on its site (guessed site read)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "VIETNAM ANIMAL AID AND RESCUE- US",
@@ -2680,8 +2687,9 @@
   "city": "Gadsden",
   "ein": "831349495",
   "status": "not_rescue",
-  "note": "farm animal sanctuary (goats, pigs); not a dog or cat adoption rescue",
-  "from_guess": true
+  "note": "Serenity Woods Farm: permanent sanctuary for farm and rescued animals (guessed site read)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "PORT CITY HOPE ANIMAL RESCUE INC",
@@ -3648,8 +3656,9 @@
   "city": "Atmore",
   "ein": "934185341",
   "status": "not_rescue",
-  "note": "exotic reptile rescue; no dog or cat adoptions",
-  "from_guess": true
+  "note": "Feathers & Fangs: reptile and exotic pet rescue (guessed site read)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "GINGER CAT RESCUE",
