@@ -308,5 +308,22 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 19 done: no groups left"
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 19,
+  "states": [
+   "VA",
+   "MD",
+   "MT",
+   "NH",
+   "AK"
+  ],
+  "step": "3b",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 19 done: no groups left. All five search states have 0 todo (irs_order.json search_todo for VA/MD/MT/NH/AK is stale). No guessed or reread parts pending for rows with status done; 27 guessed sites belong to rows already not_rescue (left as is). Possible not_rescue rows worth a human look: VA Purr Kup Rescue Foundation (cat rescue, 415026162), MD Rude Ranch Animal Rescue (cats, adoption, 522312763), MD Soft Paws Sanctuary (senior cats, 394371688), VA Big Heart Animal Foundation (rescue and transport, 394536341)."
  }
 ]
