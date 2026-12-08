@@ -12707,28 +12707,6 @@
  },
  {
   "state": "CA",
-  "org": "Heritage Haven Inc",
-  "city": "Los Angeles",
-  "source": "irs",
-  "ein": "880861796",
-  "irs_since": "2022-03",
-  "zip": "90025",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
-  "org": "Crashcart Pet Haven",
-  "city": "San Diego",
-  "source": "irs",
-  "ein": "415265454",
-  "irs_since": "2026-04",
-  "zip": "92105",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
   "org": "Viva Los Gatos - Baja",
   "city": "San Diego",
   "source": "irs",
@@ -12825,44 +12803,37 @@
   "city": "San Diego",
   "ein": "842865698",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
-  "org": "Companion Pet Care Network",
-  "city": "Sacramento",
-  "ein": "424083940",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
-  "org": "Rancho Roben Rescues Inc",
-  "city": "San Jose",
-  "ein": "921389754",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
-  "org": "Fresno Furry Friends",
-  "city": "Fresno",
-  "ein": "810890383",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
- },
- {
-  "state": "CA",
-  "org": "Guardian Spca",
-  "city": "Riverside",
-  "ein": "842022558",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://www.surfersforstrays.org/",
+  "adopt_url": "https://www.surfersforstrays.org/adopt",
+  "foster_url": "https://www.surfersforstrays.org/foster-a-pet",
+  "volunteer_url": "https://www.surfersforstrays.org/get-involved/volunteer-remotely",
+  "donate_url": "https://www.surfersforstrays.org/donate",
+  "animals": "Dogs",
+  "focus": "Street dogs rescued in Mexico and placed in the U.S. and Canada",
+  "nonprofit": "501(c)(3)",
+  "founded": 2017,
+  "serves": "Priority to adopters in Washington, Oregon, California, Vancouver and Toronto; other areas depend on transport",
+  "adopt_area_rule": "Applications from Washington, Oregon, California, Vancouver and Toronto are prioritized; other areas considered case by case",
+  "meet": "Adopters near a foster home do a meet and greet with the dog and foster family; dogs still in Mexico are matched by the adoption team, who arrange transport and receiving.",
+  "about": "Surfers for Strays is an all-volunteer dog rescue based in San Diego that rescues street dogs in the Mexican states of Guerrero and Michoacan, with a headquarters in Troncones and a rescue center in Zihuatanejo. It pairs rescue and adoption with spay and neuter clinics and education for local communities. Dogs are placed through a foster and volunteer network across Mexico, the United States and Canada. The group says it has adopted out more than 600 dogs since 2020, so it is a good place to look for a rescue dog adoption from Mexico.",
+  "process": [
+   "Read the pet bios and submit the adoption application from a dog's profile, or use the Unlisted or Unknown Dog application",
+   "Adoption team reviews the application, then a phone interview and virtual home check",
+   "Meet and greet with the dog and foster family, or transport is arranged for a dog still in Mexico",
+   "Sign the adoption agreement and make the adoption donation to finalize"
+  ],
+  "home_visit": true,
+  "sources": "Street dogs rescued in Guerrero and Michoacan, Mexico",
+  "transport": "Coordinates transport and receiving for dogs still in Mexico; volunteer pet flight escorts",
+  "placed": "More than 600 dogs adopted out since 2020",
+  "services": [
+   "spay and neuter clinics in Mexico",
+   "education"
+  ],
+  "email_main": "contact@surfersforstrays.org",
+  "phone": "619-719-1182"
  },
  {
   "state": "CA",
@@ -12901,15 +12872,6 @@
    "spay/neuter funding",
    "rescue transport"
   ]
- },
- {
-  "state": "CA",
-  "org": "Animal Support Network",
-  "city": "San Francisco",
-  "ein": "333123777",
-  "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
  },
  {
   "state": "CA",
@@ -13437,15 +13399,6 @@
   "state": "CA",
   "city": "Beverly Hills",
   "ein": "332902948",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
-  "org": "Pet Keeper Project Inc",
-  "city": "Long Beach",
-  "ein": "423622640",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -14814,15 +14767,6 @@
   ],
   "phone": "(714) 381-4344",
   "foster_based": true
- },
- {
-  "state": "CA",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "org": "Diesels Footprint Inc",
-  "city": "San Jose",
-  "ein": "993466422"
  },
  {
   "state": "CA",
