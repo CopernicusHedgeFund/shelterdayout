@@ -240,7 +240,9 @@
   "ein": "270461322",
   "status": "not_rescue",
   "q": 0,
-  "note": "Lipizzan horses only; site shows horse rescue"
+  "note": "Lipizzan horses only; site shows horse rescue",
+  "guess_rejected": true,
+  "guess_note": "horse rescue"
  },
  {
   "name": "HUMANE NETWORK",
@@ -283,7 +285,9 @@
   "city": "Las Vegas",
   "ein": "271313645",
   "status": "not_rescue",
-  "note": "bird sanctuary focus"
+  "note": "bird sanctuary focus",
+  "guess_rejected": true,
+  "guess_note": "bird sanctuary"
  },
  {
   "name": "THOSE LEFT BEHIND FOUNDATION",
@@ -393,7 +397,9 @@
   "city": "Las Vegas",
   "ein": "332546176",
   "status": "out_of_state",
-  "note": "site says based in Greater Houston, incorporated in Las Vegas"
+  "note": "site says based in Greater Houston, incorporated in Las Vegas",
+  "guess_rejected": true,
+  "guess_note": "adopts cats/dogs but based in Greater Houston TX, not NV"
  },
  {
   "name": "ANIMANITY CLUB INC",
@@ -567,7 +573,9 @@
    "adoptapet.com",
    "chewy.com"
   ],
-  "note": "TNR community resource only"
+  "note": "TNR community resource only",
+  "guess_rejected": true,
+  "guess_note": "TNR only"
  },
  {
   "name": "HAPPY ACRE SANCTUARY INC",
@@ -721,7 +729,9 @@
   "city": "Las Vegas",
   "ein": "394087018",
   "status": "not_rescue",
-  "note": "farm animal sanctuary"
+  "note": "farm animal sanctuary",
+  "guess_rejected": true,
+  "guess_note": "farm animal sanctuary, no adoptions"
  },
  {
   "name": "CUTIE PAWS",
@@ -1861,7 +1871,9 @@
    "grantedai.com"
   ],
   "from_guess": true,
-  "note": "farmed animal sanctuary, no dog/cat adoption"
+  "note": "farmed animal sanctuary, no dog/cat adoption",
+  "guess_rejected": true,
+  "guess_note": "farmed animal sanctuary"
  },
  {
   "name": "CRAZY4PAWZ ANIMAL RESCUE",
@@ -1899,7 +1911,9 @@
   "city": "Las Vegas",
   "ein": "844090783",
   "status": "not_rescue",
-  "note": "animal sanctuary (sponsor an animal)"
+  "note": "animal sanctuary (sponsor an animal)",
+  "guess_rejected": true,
+  "guess_note": "chicken/duck sanctuary"
  },
  {
   "name": "TAHOE PAWS",
@@ -2138,7 +2152,9 @@
   "city": "Incline Vlg",
   "ein": "873044183",
   "status": "not_rescue",
-  "note": "grant-making foundation and affordable vet care"
+  "note": "grant-making foundation and affordable vet care",
+  "guess_rejected": true,
+  "guess_note": "grant/vet-care foundation, no adoptions"
  },
  {
   "name": "FERAL AT HEART",
@@ -2182,7 +2198,9 @@
   "city": "Zephyr Cove",
   "ein": "874804145",
   "status": "not_rescue",
-  "note": "youth care-farming program"
+  "note": "youth care-farming program",
+  "guess_rejected": true,
+  "guess_note": "youth care-farm program"
  },
  {
   "name": "4 PAWS SAKE PET RESCUE",
@@ -2299,7 +2317,9 @@
   "city": "Reno",
   "ein": "880481591",
   "status": "not_rescue",
-  "note": "ranch and dog boarding program"
+  "note": "ranch and dog boarding program",
+  "guess_rejected": true,
+  "guess_note": "dog boarding kennel business"
  },
  {
   "name": "BRISTLECONE ANIMAL AID RESCUE AND XPRESS",
@@ -2730,7 +2750,9 @@
   "city": "Reno",
   "ein": "942991026",
   "status": "not_rescue",
-  "note": "wildlife sanctuary (Animal Ark)"
+  "note": "wildlife sanctuary (Animal Ark)",
+  "guess_rejected": true,
+  "guess_note": "wildlife sanctuary"
  },
  {
   "name": "NEVADA OPERATION GAME THIEF CITIZENS BOARD",
@@ -2761,7 +2783,9 @@
   "city": "Pahrump",
   "ein": "991171109",
   "status": "not_rescue",
-  "note": "donkey sanctuary"
+  "note": "donkey sanctuary",
+  "guess_rejected": true,
+  "guess_note": "donkey sanctuary"
  },
  {
   "name": "HOUND N PUSSY RESCUE NETWORK",
@@ -2894,7 +2918,9 @@
   "city": "Las Vegas",
   "ein": "992945278",
   "status": "not_rescue",
-  "note": "TNR and spay/neuter fundraising"
+  "note": "TNR and spay/neuter fundraising",
+  "guess_rejected": true,
+  "guess_note": "TNR fundraising, states it does not adopt out"
  },
  {
   "name": "PAROWAN GAP DOG RESCUE SANCTUARY",
