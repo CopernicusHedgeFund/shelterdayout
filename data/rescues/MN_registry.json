@@ -903,7 +903,13 @@
   "name": "PET ADOPTION OF CANNON VALLEY INC",
   "city": "Cannon Falls",
   "ein": "411700470",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "petshelters.org",
+   "mapquest.com",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "FREEBORN COUNTY HUMANE SOCIETY",
@@ -1197,7 +1203,12 @@
   "name": "CASS COUNTY CATS & DOGS INC",
   "city": "Federal Dam",
   "ein": "412602143",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "mn.gov",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "PAWSITIVE FUTURE",
@@ -1282,7 +1293,8 @@
   "name": "CHARLIES RESCUE",
   "city": "Eveleth",
   "ein": "423118507",
-  "status": "todo"
+  "status": "done",
+  "q": 2
  },
  {
   "name": "FRESH START RESCUE",
@@ -1306,9 +1318,13 @@
   "name": "SAMPSONS SANCTUARY",
   "city": "Brainerd",
   "ein": "424126327",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "samsonssanctuary.org (other group)",
+   "sampsons-sanctuary.org (Alabama)",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "REDEMPTION RUN INC",
@@ -1411,9 +1427,13 @@
   "name": "TAKE THE LEAD ANIMAL RESCUE INC",
   "city": "Cedar",
   "ein": "454419721",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "adoptapet.com",
+   "ttlrescue.weebly.com (2013 site, location unverified)",
+   "getbuddy.com"
+  ]
  },
  {
   "name": "WILDLIFE INTENSIVE & CRITICAL CARE UNIT INC",
@@ -1776,7 +1796,8 @@
   "name": "ANGEL OF HOPE ANIMAL RESCUE",
   "city": "Dayton",
   "ein": "810572205",
-  "status": "todo"
+  "status": "done",
+  "q": 4
  },
  {
   "name": "LAZY J RANCH & HORSE RESCUE",
@@ -1827,7 +1848,13 @@
   "name": "BROKEN ROADS RANCH",
   "city": "Eden Valley",
   "ein": "813905043",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "givemn.org",
+   "gudsy.org",
+   "sanctuarydirectory.com"
+  ]
  },
  {
   "name": "HEART OF A BORDER COLLIE RESCUE INC",
@@ -1921,9 +1948,13 @@
   "name": "FREEDOM RIDE RESCUE INC",
   "city": "Chisholm",
   "ein": "821790034",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "freedom-ride.org (North Carolina group)",
+   "charitynavigator.org",
+   "adoptapet.com"
+  ]
  },
  {
   "name": "MINNESOTA BASSET RESCUE",
@@ -1961,9 +1992,8 @@
   "name": "AMERICAN ANIMAL RESCUE LEAGUE",
   "city": "Saint Paul",
   "ein": "822689210",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "WARRIOR DOG RESCUE",
@@ -2193,7 +2223,13 @@
   "name": "PEWC FOUNDATION INC",
   "city": "Center City",
   "ein": "843345815",
-  "status": "todo"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "getholdings.com",
+   "mapquest.com",
+   "greatnonprofits.org"
+  ]
  },
  {
   "name": "PIT SQUAD RESCUE MN INC",
@@ -2296,9 +2332,12 @@
   "name": "LOST K9",
   "city": "Cottage Grove",
   "ein": "852463220",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "givemn.org",
+   "idealist.org"
+  ]
  },
  {
   "name": "CAMP KITTEN",
@@ -2363,9 +2402,8 @@
   "name": "WE R FURR",
   "city": "Callaway",
   "ein": "873184815",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 1
  },
  {
   "name": "SPAY AND NEUTER IMPACT PROGRAM OF CENTRAL MINNESOTA",
@@ -2553,9 +2591,13 @@
   "name": "ANIMEOW CONTROL",
   "city": "Crystal",
   "ein": "934825501",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "givemn.org",
+   "twincitiesrescues.org",
+   "petfinder.com"
+  ]
  },
  {
   "name": "WARNER FAMILYHAVEN HUMANE SOCIETY I NC",
@@ -2647,9 +2689,13 @@
   "name": "FUREVER NORTH HAVEN",
   "city": "Cloquet",
   "ein": "993645428",
-  "status": "todo",
-  "q_unblocked": 3,
-  "note": "Searched 3x without blocking directory domains (own sites hide behind directories); redo with blocked_domains"
+  "status": "done",
+  "q": 2,
+  "saw": [
+   "sniffspot.com",
+   "adoptapet.com",
+   "chewy.com"
+  ]
  },
  {
   "name": "TEMPORARY PAWS PET REFUGE INC",

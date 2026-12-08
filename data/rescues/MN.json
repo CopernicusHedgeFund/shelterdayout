@@ -3486,16 +3486,49 @@
   "newsletter_url": "https://www.mwcr.org/newsletters",
   "about": "Minnesota Wisconsin Collie Rescue is a volunteer-run Burnsville group that rescues rough and smooth Collies who have lost their homes. Collies live in foster homes in Minnesota, Wisconsin and several other states while the group provides medical care, assesses their personalities and looks for the best adoptive match. Some Collies stay in long-term foster care. Placements have gone as far as New York, Texas, California and Canada.",
   "process": [
-   "View the available Collies",
-   "Submit the Collie adoption application",
-   "The rescue matches the Collie to your home using the foster family's assessment",
-   "Complete the adoption"
+   "Complete the MWCR adoption application ($25 fee)",
+   "MWCR checks personal and veterinary references and does a home visit",
+   "The adoption team finds a Collie match and arranges a meeting",
+   "Sign the adoption contract and pay the adoption fee"
   ],
   "state": "MN",
   "ein": "412021521",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "fees": "Collies under 1 year $400; 1-7 years $265; 8 years and up $140; $25 nonrefundable application fee, of which $10 goes toward the adoption fee; Minnesota sales tax applies",
+  "fee_table": [
+   {
+    "who": "Collies under 1 year",
+    "fee": "$400"
+   },
+   {
+    "who": "Collies 1-7 years",
+    "fee": "$265"
+   },
+   {
+    "who": "Collies 8 years and up",
+    "fee": "$140"
+   }
+  ],
+  "app_fee": "$25 nonrefundable; $10 applies to the adoption fee",
+  "included": [
+   "veterinary exam",
+   "vaccinations",
+   "spay/neuter",
+   "microchip registered to the adopter"
+  ],
+  "requirements": [
+   "Appropriate exercise area or fenced yard",
+   "Personal and veterinary references checked",
+   "Home visit",
+   "Treat the Collie as a family member"
+  ],
+  "home_visit": true,
+  "adopt_area_rule": "Accepts applications from anywhere in the U.S. and Canada; applicants outside the Midwest should expect to do most of the travel",
+  "meet": "No facility to visit; Collies live in volunteers' foster homes, and applicants complete the application before being put in touch with a foster home.",
+  "surrender": "Takes owner-surrendered Collies through a rescue line, an owner relinquishment form and vet records",
+  "special": "Senior (62+) adopter discount of $50 and a $75 voucher for adopters of Collies 8 and older"
  },
  {
   "org": "Rainbow Whiskers Kitten Rescue",
@@ -3518,7 +3551,17 @@
   "ein": "923605684",
   "source": "irs",
   "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "requirements": [
+   "Online application with two personal references, one a non-family member",
+   "Disclose household pets, allergies and housing"
+  ],
+  "included": [
+   "medical care",
+   "vaccinations",
+   "parasite control",
+   "altered before adoption if of age"
+  ]
  },
  {
   "state": "MN",
@@ -3677,6 +3720,180 @@
   "org": "Furever Friends Rescue",
   "city": "Marshall",
   "ein": "991645661",
+  "source": "irs",
+  "checked_on": "2026-12-08"
+ },
+ {
+  "org": "Angel of Hope Animal Rescue",
+  "city": "Dayton",
+  "url": "https://www.aohrescue.org/",
+  "adopt_url": "https://www.aohrescue.org/adopt",
+  "apply_url": "https://www.aohrescue.org/forms",
+  "foster_url": "https://www.aohrescue.org/foster",
+  "volunteer_url": "https://www.aohrescue.org/volunteer",
+  "donate_url": "https://www.aohrescue.org/donate",
+  "events_url": "https://www.aohrescue.org/adoption-events",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "focus": "Cats, kittens, dogs and puppies placed through foster homes, pet store adoption centers and adoption events",
+  "zip": "55327",
+  "phone": "763-445-0717",
+  "email_main": "questions@aohrescue.org",
+  "fees": "Kittens up to 1 year $275; cats 1 year and older $200; puppies $600 and up; dogs $300 and up; long-stay or special cases priced individually",
+  "fee_table": [
+   {
+    "who": "Kittens up to 1 year",
+    "fee": "$275"
+   },
+   {
+    "who": "Cats 1 year and older",
+    "fee": "$200"
+   },
+   {
+    "who": "Puppies",
+    "fee": "$600+"
+   },
+   {
+    "who": "Dogs",
+    "fee": "$300+"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccinations",
+   "deworming",
+   "FeLV test (cats)",
+   "heartworm test (dogs)",
+   "microchip",
+   "30 days of pet insurance"
+  ],
+  "meet": "Cats and kittens are shown at partner pet-store adoption centers and at scheduled adoption events; dogs and some cats are in foster homes where a meet and greet can be arranged after an application.",
+  "placed": "Cares for over 1,700 pets each year",
+  "surrender": "Takes owner surrenders by form when space allows, with priority to pets previously adopted from the group",
+  "return_policy": "A return form is available for pets adopted from the rescue",
+  "facebook_url": "https://facebook.com/AOHAnimalRescue",
+  "instagram_url": "https://instagram.com/aohanimalrescue/",
+  "about": "Angel of Hope Animal Rescue in Dayton, Minnesota places dogs, puppies, cats and kittens in homes, caring for more than 1,700 pets a year. Animals live in foster homes or at partner pet-store adoption centers, and the group holds regular adoption events in the northwest Twin Cities. Adopters apply online for a specific animal before a meet and greet. The fee covers spay or neuter, vaccines, deworming, a microchip and 30 days of pet insurance.",
+  "process": [
+   "Browse the available animals",
+   "Submit an online application for the specific animal",
+   "The rescue reviews it and sets up a meet and greet with the foster or at the store",
+   "Pay the adoption fee and take the pet home with its health record"
+  ],
+  "state": "MN",
+  "ein": "810572205",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Charlie's Rescue",
+  "city": "Eveleth",
+  "ein": "423118507",
+  "source": "irs",
+  "url": "https://charliesrescue.square.site/",
+  "reread": true,
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "We R Furr",
+  "city": "Callaway",
+  "ein": "873184815",
+  "source": "irs",
+  "url": "https://werfurr.org/",
+  "reread": true,
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "American Animal Rescue League",
+  "city": "Saint Paul",
+  "ein": "822689210",
+  "source": "irs",
+  "url": "https://aarl.dudaone.com/",
+  "reread": true,
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Sampsons Sanctuary",
+  "city": "Brainerd",
+  "ein": "424126327",
+  "source": "irs",
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Freedom Ride Rescue Inc",
+  "city": "Chisholm",
+  "ein": "821790034",
+  "source": "irs",
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Take The Lead Animal Rescue Inc",
+  "city": "Cedar",
+  "ein": "454419721",
+  "source": "irs",
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Pet Adoption Of Cannon Valley Inc",
+  "city": "Cannon Falls",
+  "ein": "411700470",
+  "source": "irs",
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Pewc Foundation Inc",
+  "city": "Center City",
+  "ein": "843345815",
+  "source": "irs",
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Furever North Haven",
+  "city": "Cloquet",
+  "ein": "993645428",
+  "source": "irs",
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Lost K9",
+  "city": "Cottage Grove",
+  "ein": "852463220",
+  "source": "irs",
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Animeow Control",
+  "city": "Crystal",
+  "ein": "934825501",
+  "source": "irs",
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Broken Roads Ranch",
+  "city": "Eden Valley",
+  "ein": "813905043",
+  "source": "irs",
+  "checked_on": "2026-12-08"
+ },
+ {
+  "state": "MN",
+  "org": "Cass County Cats & Dogs Inc",
+  "city": "Federal Dam",
+  "ein": "412602143",
   "source": "irs",
   "checked_on": "2026-12-08"
  }
