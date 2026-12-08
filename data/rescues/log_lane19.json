@@ -391,5 +391,16 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "0 todo in all lane 19 states. Guessed groups all already handled (guess_rejected); 7 second-read groups still have empty/navigation-only pre-read pages, unchanged since last run. No searches run."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 19,
+  "state": "VA/MD/MT/NH/AK",
+  "step": "3a-0 check; no todo rows",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "0 todo in all lane 19 states. Guessed groups already handled (not_rescue or guess_rejected); second-read groups unchanged (empty/navigation-only pre-read pages). No searches run; page reader not used."
  }
 ]
