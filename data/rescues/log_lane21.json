@@ -443,5 +443,21 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "lane 21 done: no groups left. No todo rows in NV, KS, ID, SD; no pending guessed or reread rows (guessed rows without a site are not_rescue/out_of_state)."
+ },
+ {
+  "date": "2026-12-08",
+  "lane": 21,
+  "states": [
+   "NV",
+   "KS",
+   "ID",
+   "SD"
+  ],
+  "step": "3a-0/3b",
+  "groups_checked": 1,
+  "searches": 0,
+  "records_saved": 1,
+  "todo_left": 0,
+  "note": "No todo rows in NV, KS, ID, SD. Completed guessed Crazy4Pawz (NV) from its pre-read part (page matched Henderson NV); other guessed groups there are not_rescue/out_of_state. No reread pending."
  }
 ]
