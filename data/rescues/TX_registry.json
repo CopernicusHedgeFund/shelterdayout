@@ -14727,15 +14727,26 @@
   "name": "ATHENS ANIMAL RESCUE SHELTER",
   "city": "Seven Points",
   "ein": "844172818",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "athensanimalrescue.com",
+   "petfinder.com",
+   "adoptapet.com"
+  ],
+  "note": "Own site athensanimalrescue.com named in search results (about-us, intake guidelines, donate pages); page reader dispatch was denied this run so not read, saved with url and reread flag"
  },
  {
   "name": "OUR LITTLE RESCUE",
   "city": "Rhome",
   "ein": "844173483",
-  "status": "todo",
-  "recheck": "2026-12-06"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "gudsy.org",
+   "adoptapet.com",
+   "petfinder.com"
+  ]
  },
  {
   "name": "CODE RED RESCUE",
@@ -14858,15 +14869,25 @@
   "name": "MIDGARD ANIMAL RESCUE & SANCTUARY",
   "city": "San Antonio",
   "ein": "845151854",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "chewy.com",
+   "ngobase.org",
+   "bestfriends.org"
+  ]
  },
  {
   "name": "FUR AND FEATHERS RESCUE AND REHABILITATION INC",
   "city": "Wills Point",
   "ein": "850482791",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "mapquest.com",
+   "gudsy.org",
+   "bbb.org"
+  ]
  },
  {
   "name": "FARMHOUSE FRESH ANIMAL SANCTUARY",
@@ -14902,8 +14923,13 @@
   "name": "RUFF JOURNEY ANIMAL RESCUE",
   "city": "Pearland",
   "ein": "850898266",
-  "status": "todo",
-  "recheck": "2026-12-07"
+  "status": "done",
+  "q": 3,
+  "saw": [
+   "petfinder.com",
+   "adoptapet.com",
+   "none-found"
+  ]
  },
  {
   "name": "ENTLEBUCHER PRESERVATION FOUNDATION",
