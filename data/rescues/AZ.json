@@ -1950,7 +1950,7 @@
   "focus": "Stray and unwanted cats and kittens across southeastern Arizona",
   "serves": "Graham, Greenlee, Cochise and Pima counties, including Tucson and Green Valley",
   "founded": 2016,
-  "meet": "Not open to the public. Cats are shown at partner adoption centers: El Jefe Cat Caf\u00e9, PetSmart Tucson Spectrum and Petco on E Broadway, Tucson.",
+  "meet": "Not open to the public. Cats are shown at partner adoption centers: El Jefe Cat Café, PetSmart Tucson Spectrum and Petco on E Broadway, Tucson.",
   "about": "Desert Cat Rescue & Sanctuary of Arizona has rescued stray and unwanted cats and kittens since 2016, taking them from owners in hard circumstances, crowded animal control facilities and the street. It is foster-based and has no public shelter; cats are shown at partner adoption centers in Tucson, where the partner staff handle adoptions. Each cat is vetted and microchipped, and the group also offers spay/neuter vouchers and a pet food pantry.",
   "process": [
    "Visit a partner adoption location and choose a cat",
@@ -1970,7 +1970,7 @@
   ],
   "partner_locations": [
    {
-    "name": "El Jefe Cat Caf\u00e9",
+    "name": "El Jefe Cat Café",
     "city": "Tucson"
    },
    {
@@ -5204,15 +5204,6 @@
  },
  {
   "state": "AZ",
-  "org": "Angels For Paws Rescue & Sanctuary",
-  "city": "Maricopa",
-  "ein": "334146420",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "AZ",
   "org": "Arf-Anage Dog Rescue",
   "city": "Maricopa",
   "ein": "474390147",
@@ -5400,24 +5391,6 @@
   "reread": true,
   "state": "AZ",
   "ein": "813173865",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "org": "United Animal Friends",
-  "city": "Prescott",
-  "url": "https://unitedanimalfriends.org/",
-  "reread": true,
-  "adopt_url": "https://unitedanimalfriends.org/adoptable-dogs/",
-  "foster_url": "https://unitedanimalfriends.org/fostering-a-pet/",
-  "volunteer_url": "https://unitedanimalfriends.org/become-a-volunteer/",
-  "donate_url": "https://unitedanimalfriends.org/donate/",
-  "events_url": "https://unitedanimalfriends.org/adoption-events/",
-  "serves": "Yavapai County, AZ",
-  "animals": "Dogs, Cats",
-  "state": "AZ",
-  "ein": "200360727",
   "source": "irs",
   "checked_on": "2026-12-06",
   "addr_pass": "2026-12-06"
@@ -9060,15 +9033,6 @@
  },
  {
   "state": "AZ",
-  "org": "K-9 Kaos Az",
-  "city": "Surprise",
-  "ein": "873473230",
-  "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
- },
- {
-  "state": "AZ",
   "org": "Animal Relief Fund Inc",
   "city": "Parker",
   "ein": "860710165",
@@ -9444,5 +9408,128 @@
   "source": "irs",
   "checked_on": "2026-12-08",
   "addr_pass": "2026-12-08"
+ },
+ {
+  "state": "AZ",
+  "org": "Angels for Paws Rescue & Sanctuary",
+  "city": "Maricopa",
+  "ein": "334146420",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true,
+  "nonprofit": "501(c)(3)",
+  "url": "https://www.angelsforpaws.org/",
+  "adopt_url": "https://www.angelsforpaws.org/adoptable-pets",
+  "apply_url": "https://www.angelsforpaws.org/adoption-application",
+  "foster_url": "https://www.angelsforpaws.org/foster",
+  "donate_url": "https://www.zeffy.com/en-US/donation-form/be-the-reason-they-get-a-second-chance",
+  "animals": "Dogs",
+  "focus": "Overlooked, shy or behavior-challenged dogs of any breed, with training and a lifetime sanctuary",
+  "home_visit": true,
+  "requirements": [
+   "phone interview",
+   "home check and reference check",
+   "second meet and greet if you already have dogs"
+  ],
+  "trial_adoption": "A trial adoption period before the adoption is final; its length depends on the dog and the adopter",
+  "process": [
+   "Fill out the adoption application",
+   "Complete a phone interview",
+   "Meet the dog in person (a second meet and greet if you have dogs)",
+   "Home check and reference check",
+   "Trial adoption period",
+   "Pay the adoption fee and finalize the adoption"
+  ],
+  "services": [
+   "Save a Surrender program for owners facing behavior problems",
+   "trap-neuter-vaccinate",
+   "professional dog training through a partner trainer",
+   "lifelong sanctuary care"
+  ],
+  "surrender": "A Save a Surrender program offers support to owners whose dogs have behavior problems, to help keep dogs in their homes",
+  "about": "Angels for Paws Rescue & Sanctuary is a dog rescue in Maricopa, Arizona, for dogs that shelters often overlook: ones that have waited months or years, fearful or shy dogs, and dogs whose behavior is hard to manage in a kennel. Each dog gets medical care, daily enrichment, structure and professional training through a partner trainer, and any dog that cannot be placed can stay at the sanctuary for life. People who want to adopt a rescue dog in Maricopa go through an application, a phone interview, meet and greets, home and reference checks and a trial period."
+ },
+ {
+  "org": "United Animal Friends",
+  "city": "Prescott",
+  "url": "https://unitedanimalfriends.org/",
+  "adopt_url": "https://unitedanimalfriends.org/adoptable-dogs/",
+  "foster_url": "https://unitedanimalfriends.org/fostering-a-pet/",
+  "volunteer_url": "https://unitedanimalfriends.org/become-a-volunteer/",
+  "donate_url": "https://unitedanimalfriends.org/donate/",
+  "events_url": "https://unitedanimalfriends.org/adoption-events/",
+  "serves": "Yavapai County, AZ",
+  "animals": "Dogs, Cats",
+  "state": "AZ",
+  "ein": "200360727",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2003,
+  "focus": "Dogs and cats at risk of euthanasia in overcrowded shelters, plus owned pets whose owners died or moved to assisted living",
+  "mailing": "PO Box 11133, Prescott, AZ 86304",
+  "zip": "86304",
+  "phone": "(928) 778-2924",
+  "home_visit": true,
+  "requirements": [
+   "current pets must be spayed or neutered",
+   "landlord approval for renters",
+   "home visit for dog adoptions",
+   "meet and greet with resident pets"
+  ],
+  "process": [
+   "Complete the adoption application under a pet's photo, or a general application",
+   "The rescue checks that your current pets are spayed or neutered and, for renters, confirms with your landlord",
+   "For dogs, a home visit and a meet and greet with your resident pets",
+   "Complete the adoption agreement and pay the adoption fee"
+  ],
+  "foster_terms": "UAF pays all veterinary expenses and can provide food, bedding, a crate, litter pan, toys and leash; volunteers can help with transport",
+  "volunteer_roles": [
+   "foster",
+   "dog adoption event handler",
+   "Kitty City cat adoption center helper",
+   "dog walking at the UAF Rescue Ranch",
+   "transport"
+  ],
+  "services": [
+   "low-cost spay/neuter certificate program",
+   "Snip n' Go spay/neuter clinic",
+   "community pet food bank",
+   "emergency medical program",
+   "community (feral) cat program",
+   "dog training program",
+   "courtesy listing program"
+  ],
+  "partner_locations": [
+   {
+    "name": "Petco Frontier Village (dogs)",
+    "city": "Prescott",
+    "when": "Saturdays 11:00 AM-1:00 PM"
+   },
+   {
+    "name": "Kitty City inside Petco Frontier Village (cats)",
+    "city": "Prescott",
+    "when": "Weekdays 9:00-10:30 AM and 4:00-5:30 PM; Saturdays 9:00-11:30 AM and 4:00-5:30 PM; Sundays 10:00-11:30 AM and 4:00-5:30 PM"
+   },
+   {
+    "name": "PetSmart, 277 N Walker Road (dogs)",
+    "city": "Prescott",
+    "when": "Last Saturday of the month 11:00 AM-1:00 PM"
+   },
+   {
+    "name": "Total Wine & More (dogs)",
+    "city": "Prescott",
+    "when": "3rd Saturday of the month 11:00 AM-1:00 PM"
+   },
+   {
+    "name": "Purrrfect Sip Prescott (cats)",
+    "city": "Prescott",
+    "when": "By appointment, Sun-Wed 10:30 AM-5:30 PM, Thu-Sat 10:30 AM-7:30 PM, closed Mondays"
+   }
+  ],
+  "about": "United Animal Friends is a volunteer-run, foster-based rescue in Prescott, Arizona, founded in 2003 and serving Yavapai County. It pulls dogs and cats at risk of euthanasia from overcrowded shelters and, when it has room, pets whose owners have died or moved into assisted living. Animals live in foster homes until adopted. The group also runs a low-cost spay/neuter certificate program, a Snip n' Go clinic, a pet food bank, an emergency medical fund and a feral cat program. Anyone looking to adopt a dog or cat in Prescott can meet animals at regular weekly adoption events."
  }
 ]

@@ -4558,7 +4558,8 @@
    "petfinder.com",
    "adoptapet.com",
    "idealist.org"
-  ]
+  ],
+  "from_guess": true
  },
  {
   "name": "ARF-ANAGE DOG RESCUE",
@@ -4944,7 +4945,8 @@
   "city": "Prescott",
   "ein": "200360727",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "ARIZONA WORKING PAWS",
@@ -7750,7 +7752,7 @@
   "name": "K-9 KAOS AZ",
   "city": "Surprise",
   "ein": "873473230",
-  "status": "done",
+  "status": "not_rescue",
   "recheck": "2026-12-07",
   "q": 3,
   "saw": [

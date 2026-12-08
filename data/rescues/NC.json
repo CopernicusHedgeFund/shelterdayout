@@ -5317,15 +5317,6 @@
  },
  {
   "state": "NC",
-  "org": "Cat Tails Cat Adoption Services",
-  "city": "Ocean Isle Beach",
-  "ein": "320116520",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "NC",
   "org": "A Pack at Heart",
   "city": "Oxford",
   "ein": "384331356",
@@ -11723,15 +11714,6 @@
   "addr_pass": "2026-12-08"
  },
  {
-  "ein": "922992533",
-  "source": "irs",
-  "state": "NC",
-  "org": "Westernncsr",
-  "city": "Vale",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
- },
- {
   "ein": "873873214",
   "source": "irs",
   "state": "NC",
@@ -11888,5 +11870,103 @@
   "checked_on": "2026-12-08",
   "addr_pass": "2026-12-08",
   "from_guess": true
+ },
+ {
+  "state": "NC",
+  "org": "Cat Tails",
+  "city": "Ocean Isle Beach",
+  "ein": "320116520",
+  "source": "irs",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "url": "https://cattails.org",
+  "adopt_url": "https://cattails.org/available/",
+  "volunteer_url": "https://cattails.org/volunteer/",
+  "donate_url": "https://cattails.org/donate/",
+  "events_url": "https://cattails.org/newsletter-events/",
+  "animals": "Cats",
+  "focus": "No-kill cats-only adoption center for cats and kittens",
+  "fees": "$100 for most cats and kittens; $120 for cats with long hair, short or no tail, extra toes, blue eyes, color points or other sought-after traits",
+  "fee_table": [
+   {
+    "who": "Most cats and kittens",
+    "fee": "$100"
+   },
+   {
+    "who": "Cats and kittens with long hair, short or no tail, extra toes, blue eyes, color points or similar traits",
+    "fee": "$120"
+   }
+  ],
+  "included": [
+   "tested for feline leukemia, FIV and feline heartworm",
+   "age-appropriate vaccinations",
+   "treated for fleas and worms",
+   "spay/neuter"
+  ],
+  "meet": "Visit the cats at the Ocean Isle Beach adoption center during posted visiting hours, or by appointment at other times.",
+  "hours": "Wednesdays 11 am-1 pm; Saturdays 11 am-3 pm; Sundays 11 am-3 pm; other times by appointment",
+  "address": "6622 Beach Drive, Ocean Isle Beach, NC 28469",
+  "zip": "28469",
+  "about": "Cat Tails is a no-kill, cats-only adoption center in Ocean Isle Beach, North Carolina. It takes in stray and unwanted cats and kittens, including ones surrendered to a kill facility, and finds them homes. Each cat is tested for feline leukemia, FIV and feline heartworm, vaccinated for its age, treated for worms and fleas, and spayed or neutered before adoption. The center is funded entirely by donations and adoption fees, and volunteers aged 16 and over help with daily cleaning and cat care. Anyone looking to adopt a cat or kitten in Brunswick County can visit during posted hours.",
+  "volunteer_roles": [
+   "cleaning floors, litter pans and walls",
+   "laundry and dishes",
+   "playing with the cats"
+  ],
+  "email_main": "cattails@atmc.net",
+  "phone": "(910) 575-4529"
+ },
+ {
+  "ein": "922992533",
+  "source": "irs",
+  "state": "NC",
+  "org": "Western North Carolina Sheltie Rescue",
+  "city": "Vale",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true,
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2023,
+  "url": "https://www.westernncsr.org/",
+  "adopt_url": "https://www.westernncsr.org/dogsforadoption",
+  "apply_url": "https://www.westernncsr.org/adoption-application",
+  "foster_url": "https://www.westernncsr.org/foster-care-application",
+  "volunteer_url": "https://www.westernncsr.org/volunteer-application",
+  "animals": "Dogs",
+  "focus": "Shetland Sheepdogs (Shelties), Sheltie mixes and other herding breeds",
+  "breeds": [
+   "Shetland Sheepdog",
+   "Australian Shepherd",
+   "Border Collie",
+   "Rough Collie",
+   "Cattle Dog mix"
+  ],
+  "serves": "North and South Carolina, upper Georgia and parts of eastern Tennessee",
+  "meet": "Dogs live in foster homes; approved adopters travel to meet the dog they are matched with.",
+  "requirements": [
+   "fully enclosed, secured 4-foot fenced yard attached to the house (no invisible fencing or dog lots; may be waived for older Shelties)",
+   "dogs must live indoors as part of the family",
+   "current pets spayed or neutered, vaccinated and on heartworm prevention, checked with the applicant's vet",
+   "home visit and yard check",
+   "signed adoption contract"
+  ],
+  "home_visit": true,
+  "process": [
+   "Fill out the online adoption application (it is for the rescue, not for one specific dog)",
+   "A volunteer calls your vet to confirm current pets are spayed or neutered, vaccinated and on heartworm prevention",
+   "Home visit and yard check are scheduled",
+   "The rescue matches you with a dog or puts you on a waiting list",
+   "Travel to meet the dog, then sign the adoption contract"
+  ],
+  "surrender": "Takes Shelties and Sheltie mixes from owners who can no longer keep them, through an online surrender form",
+  "volunteer_roles": [
+   "foster",
+   "pulls and transport",
+   "events and fundraisers"
+  ],
+  "special": "Works with dogs that have behavior issues as well as healthy dogs",
+  "email_main": "westernncsr@gmail.com",
+  "about": "Western North Carolina Sheltie Rescue is a foster-based dog rescue in Vale, North Carolina, started in 2023 by volunteers with decades of experience with Shetland Sheepdogs. It places Shelties first, and also takes Sheltie mixes and other herding dogs such as Australian Shepherds and Border Collies when they need a home. Dogs live in foster homes, and the rescue serves adopters across North and South Carolina, upper Georgia and parts of eastern Tennessee. Anyone wanting to adopt a Sheltie in the Carolinas applies online, then goes through a vet reference check and home visit before being matched."
  }
 ]
