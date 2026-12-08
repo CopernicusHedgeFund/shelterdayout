@@ -319,5 +319,20 @@
   "todo_left": 105,
   "note": "IL finished (all 32 todo rows searched q=3 each, none showed an own website, all name-only). UT: 4 groups (Utah Collie Rescue, Sheltie Rescue of Utah, Animal Rescue Center of Utah, Wasatch Animal Rescue) q=3 each, name-only. Pre-read parts and address pass skipped per task prompt. Stopped on context budget; search tool still answering.",
   "_run": "lane12-s20"
+ },
+ {
+  "date": "2026-12-08",
+  "state": "UT",
+  "step": "3b search method",
+  "groups_checked": 20,
+  "records_saved": 19,
+  "with_page": 0,
+  "name_only": 19,
+  "existing": 0,
+  "skipped": 1,
+  "searches": 60,
+  "todo_left": 45,
+  "note": "UT groups 1-20 of this run's todo list searched q=3 each (1 not_rescue: Cashmere Fund is an investment fund); no own websites found, all name-only. IL already finished; WY (40 todo) untouched. Stopped on context budget; search tool still answering.",
+  "_run": "lane12-s21"
  }
 ]
