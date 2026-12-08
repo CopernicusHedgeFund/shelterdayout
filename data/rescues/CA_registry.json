@@ -8822,7 +8822,8 @@
    "adoptapet.com",
    "petfinder.com"
   ],
-  "note": "lost pet recovery"
+  "note": "lost pet recovery",
+  "guess_rejected": true
  },
  {
   "name": "ANIMAL FOSTER NETWORK",
@@ -9106,7 +9107,8 @@
   "city": "Acton",
   "ein": "842665255",
   "status": "not_rescue",
-  "note": "dog training business"
+  "note": "dog training business",
+  "guess_rejected": true
  },
  {
   "name": "PILLOWS PET RESCUE",
@@ -9525,7 +9527,8 @@
    "adoptapet.com",
    "mapquest.com"
   ],
-  "note": "therapy dog visits"
+  "note": "therapy dog visits",
+  "guess_rejected": true
  },
  {
   "name": "RESCUE LYFE",
@@ -9629,7 +9632,8 @@
   "city": "Paso Robles",
   "ein": "414770760",
   "status": "not_rescue",
-  "note": "fundraising network"
+  "note": "fundraising network",
+  "guess_rejected": true
  },
  {
   "name": "UN ROBLE",
@@ -9647,7 +9651,8 @@
   "city": "Paso Robles",
   "ein": "392201914",
   "status": "not_rescue",
-  "note": "equine program"
+  "note": "equine program",
+  "guess_rejected": true
  },
  {
   "name": "WOLF HYBRID ADOPTION & RESCUE",
@@ -9776,7 +9781,8 @@
    "gofundme.com",
    "adoptapet.com"
   ],
-  "note": "placeholder page, no rescue activity"
+  "note": "placeholder page, no rescue activity",
+  "guess_rejected": true
  },
  {
   "name": "BIG SKY ANIMAL RESCUE",
@@ -10401,8 +10407,9 @@
   "city": "Garden Grove",
   "ein": "237297778",
   "status": "not_rescue",
-  "note": "low-cost veterinary clinic",
-  "from_guess": true
+  "note": "vet clinic, not adopting",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "M D CATS & FERALS",
@@ -10571,7 +10578,9 @@
   "name": "4 RESCUE PAWS",
   "city": "Orange",
   "ein": "301496771",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true,
+  "note": "K9 working-dog training funder"
  },
  {
   "name": "CALIFIA CAT RESCUE",
@@ -10799,7 +10808,9 @@
   "status": "not_rescue",
   "q": 3,
   "saw": [],
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "sanctuary merchandise shop"
  },
  {
   "name": "LUCKY DOG RESCUE INC",
@@ -11159,20 +11170,23 @@
    "chewy.com",
    "petfinder.com"
   ],
-  "note": "closed, on hiatus",
-  "from_guess": true
+  "note": "rescue closed, nonprofit on hiatus (site, Dec 2026)",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "ONCE UPON A KITTEN RESCUE",
   "city": "Simi Valley",
   "ein": "333996313",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "petfinder.com",
    "chewy.com"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "children's book site"
  },
  {
   "name": "PET STOP RESCUE",
@@ -11524,12 +11538,14 @@
   "name": "MISSION ANIMAL RESCUE",
   "city": "Carlsbad",
   "ein": "270440773",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "petfinder.com",
    "adoptapet.com"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "vet hospital (wrong org)"
  },
  {
   "name": "ONELOVE FOURPAWS",
@@ -11855,7 +11871,9 @@
   "name": "BIG HEART RANCH",
   "city": "Malibu",
   "ein": "562581354",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true,
+  "note": "farm animal sanctuary"
  },
  {
   "name": "BOOMERS BUDDIES RESCUE",
@@ -11928,12 +11946,14 @@
   "name": "ACME RESCUE",
   "city": "Palm Springs",
   "ein": "863840283",
-  "status": "done",
+  "status": "not_rescue",
   "q": 3,
   "saw": [
    "adoptapet.com",
    "bbb.org"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "rope rescue training (wrong org)"
  },
  {
   "name": "BRONCO BIJOU AND FRIENDS RESCUE RANCH INC",

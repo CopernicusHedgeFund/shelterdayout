@@ -18288,15 +18288,6 @@
  },
  {
   "state": "CA",
-  "org": "Once Upon a Kitten Rescue",
-  "city": "Simi Valley",
-  "ein": "333996313",
-  "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
- },
- {
-  "state": "CA",
   "org": "Pet Stop Rescue",
   "city": "Simi Valley",
   "ein": "770542318",
@@ -20215,15 +20206,6 @@
  },
  {
   "state": "CA",
-  "org": "Mission Animal Rescue",
-  "city": "Carlsbad",
-  "ein": "270440773",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "CA",
   "org": "My Angels",
   "city": "Antioch",
   "ein": "463539287",
@@ -20479,15 +20461,6 @@
   "org": "Where The Tide Turns Home Inc",
   "city": "Pacifica",
   "ein": "414259470",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
- },
- {
-  "state": "CA",
-  "org": "Acme Rescue",
-  "city": "Palm Springs",
-  "ein": "863840283",
   "source": "irs",
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07"
@@ -26471,74 +26444,116 @@
   "ein": "300636031",
   "org": "Marley's Mutts Dog Rescue",
   "city": "Tehachapi",
+  "state": "CA",
+  "source": "irs",
   "url": "https://marleysmutts.org",
   "adopt_url": "https://marleysmutts.org/adoptables/",
   "foster_url": "https://marleysmutts.org/foster/",
   "volunteer_url": "https://marleysmutts.org/volunteer/",
   "donate_url": "https://marleysmutts.org/donate/",
   "animals": "Dogs",
+  "foster_based": true,
   "nonprofit": "501(c)(3)",
+  "founded": 2009,
+  "serves": "Kern County, California shelter dogs",
   "email_main": "inquiries@marleysmutts.org",
-  "serves": "Kern County, CA",
-  "sources": "Kern County shelters; does not take strays off the street",
-  "about": "Marley's Mutts Dog Rescue is a 501(c)(3) nonprofit in Tehachapi dedicated to saving the lives of Kern County's overcrowded shelter dogs. It does not take strays from the street but offers resources for training, rehoming and networking. It has pages for adoptable dogs, an adoption process, fostering and volunteering. It is a Kern County dog rescue for adopters who want a shelter dog with training support.",
+  "about": "Marley's Mutts Dog Rescue is a dog rescue in Tehachapi, California, started in 2009. It pulls dogs from crowded Kern County shelters, rehabilitates them in foster homes and at its Rescue Ranch, and places them in new homes. It does not take strays off the street. Alongside adoption it runs a no-cost spay and neuter program, a transport program called Mutt Movers, and Pawsitive Change, which pairs incarcerated people with dogs for training.",
   "process": [
-   "Browse the adoptable dogs",
-   "Read the adoption process and apply",
-   "Meet the dog",
-   "Complete the adoption"
+   "Browse the adoptable dog profiles on the rescue's website.",
+   "Complete the individual application linked from the dog's profile.",
+   "The foster or ranch staff matches each dog to the right home.",
+   "Adopted dogs go home spayed or neutered, microchipped and with current shots."
   ],
-  "state": "CA",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "vaccines"
+  ],
+  "meet": "Many dogs live in foster homes and others at the Marley's Mutts Rescue Ranch; each dog has an online profile.",
+  "services": [
+   "no-cost spay/neuter initiative",
+   "dog transport"
+  ],
+  "volunteer_roles": [
+   "Rescue Ranch shifts",
+   "public education"
+  ],
+  "foster_terms": "Rescue covers all costs and supplies; short-term and weekend fostering welcome.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true
  },
  {
   "ein": "991076298",
   "org": "Blue Collar Dog Rescue",
   "city": "Berkeley",
+  "state": "CA",
+  "source": "irs",
   "url": "https://bluecollardogrescue.com",
   "adopt_url": "https://bluecollardogrescue.com/adoptable-dogs/",
   "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
   "email_main": "rescue@bluecollardogrescue.com",
   "phone": "415-580-5198",
-  "foster_based": true,
-  "about": "Blue Collar Dog Rescue in the Berkeley area rescues dogs from shelters and also works with stray and abandoned dogs, giving them medical care, sanctuary and advocacy. Its dogs live close with the rescue's volunteers, which helps them socialize with people and other dogs and lets the group learn their needs and temperament before adoption. It lists adoptable dogs on its site. It is a Bay Area dog rescue aiming to place dogs as cherished pets.",
+  "sources": "Over-crowded shelters, plus stray and abandoned dogs",
+  "about": "Blue Collar Dog Rescue is a dog rescue based in Berkeley, California. It takes adoptable dogs from over-crowded shelters and also works with stray and abandoned dogs, giving them medical care before placing them as companion pets. Dogs live in the volunteers' own homes, which helps the rescue learn each dog's temperament and socialize it with people and other dogs. Current dogs are shown on its adoptable dogs page, with an online adoption application.",
   "process": [
-   "View the adoptable dogs",
-   "Contact the rescue about a dog",
-   "Meet the dog",
-   "Complete the adoption"
+   "Read the dog profiles on the adoptable dogs page.",
+   "Submit the adoption application.",
+   "The rescue matches the dog's temperament to the home.",
+   "Contact rescue@bluecollardogrescue.com with questions."
   ],
-  "state": "CA",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "meet": "Dogs are fostered in the volunteers' homes; contact the rescue to arrange a meeting.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true
  },
  {
   "ein": "332820725",
   "org": "Elk Grove Cat Rescue Group",
   "city": "Elk Grove",
+  "state": "CA",
+  "source": "irs",
   "url": "https://www.elkgrovecatrescuegroup.com/",
   "adopt_url": "https://www.elkgrovecatrescuegroup.com/adoptable-pets",
   "apply_url": "https://www.elkgrovecatrescuegroup.com/applications",
+  "events_url": "https://www.elkgrovecatrescuegroup.com/event",
   "animals": "Cats",
   "email_main": "info@elkgrovecatrescuegroup.com",
-  "foster_based": true,
+  "fees": "Kittens under 6 months $150; cats 6 months and over $125",
+  "fee_table": [
+   {
+    "who": "Kittens under 6 months",
+    "fee": "$150"
+   },
+   {
+    "who": "Cats 6 months and over",
+    "fee": "$125"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "flea treatment",
+   "dewormer",
+   "rabies vaccine",
+   "FVRCP vaccine",
+   "microchip",
+   "FIV/FeLV test"
+  ],
   "services": [
-   "TNR"
+   "TNR (trap-neuter-return)"
   ],
-  "about": "Elk Grove Cat Rescue Group grew out of trap-neuter-return work when its founders found a friendly kitten who deserved an indoor home. It became a nonprofit that rescues cats and kittens and finds them homes in the Elk Grove area near Sacramento. The site lists adoptable pets, applications and events. It is a cat rescue in Elk Grove for adopters and fosters.",
+  "about": "Elk Grove Cat Rescue Group is a volunteer-run cat rescue in Elk Grove, California. It began with trap-neuter-return work, then became a nonprofit adopting out the cats and kittens it found. The group combines TNR with adoption to cut pet overpopulation and euthanasia. Its adoptable cats are listed on Petfinder and Adopt-a-Pet, and it takes online applications to adopt, foster or volunteer, including a Petco habitat orientation.",
   "process": [
-   "Browse the adoptable pets",
-   "Submit an application",
-   "Meet the cat",
-   "Complete the adoption"
+   "Find a cat on its Petfinder or Adopt-a-Pet listings.",
+   "Complete the online adoption application.",
+   "Pay the adoption fee online once approved."
   ],
-  "state": "CA",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "meet": "Cats are shown through the group's adoption listings and a Petco habitat; see its events page.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true
  },
  {
   "ein": "205123869",
@@ -26615,24 +26630,33 @@
   "ein": "833242771",
   "org": "Tonks Feline Foster",
   "city": "Garden Grove",
+  "state": "CA",
+  "source": "irs",
   "url": "https://www.tonksfelinefoster.org/",
-  "adopt_url": "https://www.petfinder.com/",
+  "adopt_url": "https://www.tonksfelinefoster.org/news",
   "foster_url": "https://www.tonksfelinefoster.org/foster",
   "donate_url": "https://www.tonksfelinefoster.org/donate",
   "animals": "Cats",
   "foster_based": true,
-  "serves": "Orange County, CA",
-  "about": "Tonks Feline Foster is a nonprofit that rescues, fosters and homes cats and kittens across Orange County, California. Cats are listed on Petfinder and met at adoption events, and the site invites people to follow its social media for event news. It also takes foster volunteers. It is an Orange County cat rescue for adopters who want to meet kittens at events.",
-  "process": [
-   "View the cats on Petfinder",
-   "Come to an adoption event or contact the rescue",
-   "Submit an application",
-   "Complete the adoption"
+  "nonprofit": "501(c)(3)",
+  "founded": 2019,
+  "serves": "Orange County, California",
+  "phone": "(714) 867-6475",
+  "zip": "92841",
+  "services": [
+   "TNR"
   ],
-  "state": "CA",
-  "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "about": "Tonks Feline Foster is a cat rescue in Garden Grove serving Orange County, California. Founded in 2019 and run by unpaid volunteers, it takes in cats and kittens, including ones pulled from county shelters at risk of euthanasia, and places them in foster homes for medical care and socializing until adoption. Adoptable cats are listed on Petfinder, and the group also runs trap-neuter-return work.",
+  "process": [
+   "Look at the adoptable animal profiles or the group's Petfinder listings.",
+   "Fill out the adoption application in advance.",
+   "Meet cats at an adoption event, or at a foster's home after the application is in.",
+   "Finalize the adoption."
+  ],
+  "meet": "Adoption events, or a meet and greet at the foster's home once an application is submitted.",
+  "checked_on": "2026-12-08",
+  "addr_pass": "2026-12-08",
+  "from_guess": true
  },
  {
   "ein": "872999653",
