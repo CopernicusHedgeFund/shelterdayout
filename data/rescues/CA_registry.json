@@ -11972,7 +11972,9 @@
   "saw": [
    "siviq.co",
    "nbcpalmsprings.com"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "fundraising foundation supporting shelters"
  },
  {
   "name": "KITTYLAND CAT AND KITTEN RESCUE INC",
@@ -12018,7 +12020,9 @@
   "name": "PETS IN RECOVERY",
   "city": "Palm Springs",
   "ein": "332565420",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "guess_rejected": true,
+  "note": "pet care for owners in addiction treatment, no adoptions"
  },
  {
   "name": "UNGROOMABLES",
@@ -12399,7 +12403,9 @@
    "guidestar.org",
    "causeiq.com",
    "grantable.co"
-  ]
+  ],
+  "guess_rejected": true,
+  "note": "horse and athlete programs"
  },
  {
   "name": "FREE TO LIVE FOUNDATION",
@@ -12676,7 +12682,9 @@
   "name": "SHELTER STREET DOGS",
   "city": "Whittier",
   "ein": "992732428",
-  "status": "done"
+  "status": "not_rescue",
+  "guess_rejected": true,
+  "note": "street dog fundraising, no adoption program on site"
  },
  {
   "name": "SOUTHERN CALIFORNIA ABYSSINIANRESCUE",
@@ -12827,7 +12835,9 @@
   "city": "Yucca Valley",
   "ein": "465205916",
   "status": "not_rescue",
-  "from_guess": true
+  "from_guess": true,
+  "guess_rejected": true,
+  "note": "horse rescue"
  },
  {
   "name": "LUNA SIBERIAN HUSKY RESCUE",
@@ -14321,7 +14331,8 @@
   "ein": "993855013",
   "status": "not_rescue",
   "recheck": "2026-12-06",
-  "note": "feral cat TNR and horse sanctuary, no adoptions"
+  "note": "feral cats and horses",
+  "guess_rejected": true
  },
  {
   "name": "SECOND CHANCE 4 PETS",
@@ -14447,7 +14458,8 @@
   "ein": "952095029",
   "status": "not_rescue",
   "recheck": "2026-12-06",
-  "note": "spay/neuter clinic"
+  "note": "veterinary clinic",
+  "guess_rejected": true
  },
  {
   "name": "SAMMY FOUNDATION INC",
@@ -14656,8 +14668,9 @@
    "adoptapet.com",
    "petfinder.com"
   ],
-  "note": "dog food support, not an adopting rescue",
-  "from_guess": true
+  "note": "dog food support",
+  "from_guess": true,
+  "guess_rejected": true
  },
  {
   "name": "SOUTHWESTERN ROTTWEILER CLUB OF SAN DIEGO",
