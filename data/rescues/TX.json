@@ -19237,7 +19237,7 @@
   "city": "Lakeway",
   "ein": "931861801",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Operation Barking Squirrel",
   "url": "https://operationbarkingsquirrel.org/",
@@ -19353,7 +19353,7 @@
   "city": "Livingston",
   "ein": "413715770",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Winnie's Warriors Sanctuary",
   "url": "https://www.winnies-warriors.org/",
@@ -19367,7 +19367,29 @@
   "animals": "Dogs",
   "focus": "Abused, abandoned and overlooked dogs, including seniors and big dogs",
   "sources": "Dogs from the Polk County Leggett pens, transported and fostered from there",
-  "special": "Sanctuary and rescue with no time limit for dogs awaiting a home"
+  "special": "Sanctuary and rescue with no time limit for dogs awaiting a home",
+  "about": "Winnie's Warriors Sanctuary in Livingston, Texas, is a dog rescue and sanctuary that takes in dogs of every size and age, including seniors and big dogs that others pass over. It began when its founder volunteered at a Polk County animal pound, fostering and transporting dogs. Adopters fill out an adoption application, waiver and, for puppies, a puppy contract, and the group attends PetSmart adoption events in Conroe and Willis.",
+  "foster_based": true,
+  "meet": "Meet dogs at adoption events at the Conroe and Willis PetSmart stores on the 1st and 3rd Saturdays, 9 to 3.",
+  "hours": "PetSmart adoption events, 1st and 3rd Saturdays 9am to 3pm",
+  "partner_locations": [
+   {
+    "name": "PetSmart Conroe",
+    "city": "Conroe",
+    "when": "1st and 3rd Saturdays 9-3"
+   },
+   {
+    "name": "PetSmart Willis",
+    "city": "Willis",
+    "when": "1st and 3rd Saturdays 9-3"
+   }
+  ],
+  "process": [
+   "Browse the Adopt A Warrior page",
+   "Fill out the adoption application",
+   "Sign the adoption waiver, plus a puppy contract for puppies",
+   "Meet the dog and take it home"
+  ]
  },
  {
   "state": "TX",
@@ -19518,7 +19540,7 @@
   "city": "Celina",
   "ein": "274295476",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Puppy Rescue Mission",
   "url": "https://puppyrescuemission.org/",
@@ -19535,7 +19557,14 @@
   "founded": 2010,
   "placed": "Over 5,500 rescued since 2010",
   "sources": "Dogs and cats rescued overseas by service members, including Romania and Kuwait",
-  "about": "Puppy Rescue Mission is a charitable organization based in Celina, Texas that helps military members bring home the dogs and cats they rescue while deployed overseas. It was founded in 2010 and says it has rescued over 5,500 animals, with requests arriving daily. The group also takes in animals from countries around the world, offers an adopt-from-us page for people who want a rescued pet, and asks for donations, volunteers and fundraising support."
+  "about": "Puppy Rescue Mission is a charitable organization based in Celina, Texas that helps military members bring home the dogs and cats they rescue while deployed overseas. It was founded in 2010 and says it has rescued over 5,500 animals, with requests arriving daily. The group also takes in animals from countries around the world, offers an adopt-from-us page for people who want a rescued pet, and asks for donations, volunteers and fundraising support.",
+  "process": [
+   "Contact the adoption team through the Adopt From Us page",
+   "Fill out an adoption application",
+   "Meet the dog or cat, many arriving from overseas through foster homes",
+   "Adopt"
+  ],
+  "foster_terms": "The group has no facility and relies on fosters to give dogs a start in the US, often before the soldier arrives."
  },
  {
   "state": "TX",
@@ -19656,19 +19685,26 @@
   "city": "George West",
   "ein": "874540528",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Fostered Out Inc",
   "url": "https://fosteredout.org/",
   "animals": "Dogs",
-  "focus": "Local dogs, health and socialization before placement",
+  "focus": "Local dogs in foster care, placed through rescue partners",
   "nonprofit": "501(c)(3)",
   "mailing": "PO Box 1708, George West, TX 78022",
   "zip": "78022",
   "donate_url": "https://www.paypal.com/us/fundraiser/charity/4596706",
   "instagram_url": "https://www.instagram.com/fosteredout/",
   "transport": "Dogs are moved to other rescues with the help of Muddy Paws Pet Transport",
-  "special": "Building a new kennel building planned for 14 to 20 kennels"
+  "special": "Building a new kennel building planned for 14 to 20 kennels",
+  "about": "Fostered Out Inc. in George West, Texas is a small dog rescue that starts local dogs on their journey to homes with health care and socialization in foster care. It works with partner rescues to place them, and its site lists the dogs it is fostering, including heartworm-positive dogs awaiting treatment. Donations fund vaccines, food, spay/neuter and specialty care.",
+  "foster_based": true,
+  "process": [
+   "See the dogs on the Our Fostered page",
+   "Contact the group about a dog",
+   "Placement is arranged through the group and its rescue partners"
+  ]
  },
  {
   "state": "TX",
@@ -19866,7 +19902,7 @@
   "city": "Huffman",
   "ein": "264180772",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "LMN Feline Rescue",
   "url": "https://lmnfelinerescue.com/",
@@ -19915,7 +19951,7 @@
   "city": "Helotes",
   "ein": "990754071",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Nala and Friends Dog Rescue",
   "url": "https://nalaandfriendsdogrescuetx.org/",
@@ -19927,14 +19963,20 @@
   "zip": "78023",
   "email_main": "nalaandfriendsdogrescue@gmail.com",
   "donate_url": "https://checkout.shelterluv.com/donate/naf",
-  "about": "Nala and Friends Dog Rescue is an in-home, foster-based dog rescue based in Helotes, Texas that takes in unwanted, neglected and stray dogs from San Antonio and nearby communities. Dogs stay in foster homes while they get medical care and time to learn to trust again, and are placed with adopters across the United States."
+  "about": "Nala and Friends Dog Rescue is an in-home, foster-based dog rescue based in Helotes, Texas that takes in unwanted, neglected and stray dogs from San Antonio and nearby communities. Dogs stay in foster homes while they get medical care and time to learn to trust again, and are placed with adopters across the United States.",
+  "process": [
+   "Look at the dogs on the website",
+   "Contact the rescue by email",
+   "Meet the foster family and dog",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
   "city": "Kirbyville",
   "ein": "874631518",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Hopeful Paws",
   "url": "https://hopefulpaws.us/",
@@ -19944,7 +19986,13 @@
   "animals": "Dogs",
   "focus": "Neglected and forgotten dogs",
   "volunteer_url": "https://form.jotform.com/222625035064145",
-  "about": "Hopeful Paws is a dog rescue in Kirbyville, Texas whose stated mission is to bring hope to neglected and forgotten dogs through compassion, education, outreach and help getting services, as a way to break the cycle of pet overpopulation."
+  "about": "Hopeful Paws is a dog rescue in Kirbyville, Texas whose stated mission is to bring hope to neglected and forgotten dogs through compassion, education, outreach and help getting services, as a way to break the cycle of pet overpopulation.",
+  "process": [
+   "View the adoptable dogs",
+   "Fill out the adoption application",
+   "Meet the dog",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
@@ -20078,13 +20126,25 @@
   "city": "Lone Oak",
   "ein": "461458143",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Sadie's Place Animal Rescue",
   "url": "https://sadiesplacerescue.org/",
   "animals": "Dogs, Cats",
   "facebook_url": "https://www.facebook.com/SadiesPlaceRescue",
-  "foster_based": true
+  "foster_based": true,
+  "about": "Sadie's Place Rescue in Lone Oak, Texas is a volunteer-run, foster-based rescue that cares for homeless dogs and cats until loving homes are found. It was named for a shelter dog the founders lost in 2012. The site lists adoptable dogs and cats and asks adopters to allow up to 7 days to process an application, noting an application may be approved for a different dog than the one applied for.",
+  "adopt_url": "https://sadiesplacerescue.org/?page_id=55",
+  "process": [
+   "Look at the adoptable dogs and cats pages",
+   "Submit an adoption application",
+   "Allow up to 7 days for the application to be processed",
+   "Get matched to the best fit and adopt"
+  ],
+  "volunteer_roles": [
+   "fostering",
+   "volunteering time and homes"
+  ]
  },
  {
   "state": "TX",
@@ -20238,7 +20298,7 @@
   "city": "Mount Vernon",
   "ein": "862935040",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "PAWS of Franklin County Texas",
   "url": "https://www.pawsfctx.org/",
@@ -20269,7 +20329,13 @@
    "pet pantries"
   ],
   "meet": "Animals can be seen at the Mount Vernon shelter; the group lists its available pets on the Mount Vernon shelter Facebook page.",
-  "about": "PAWS of Franklin County Texas is a nonprofit animal shelter and pet resource center in Mount Vernon, Texas serving Franklin County. Local residents formed it to give the county its own shelter, and it renovated a former veterinary clinic for the purpose. It opened in March 2025 and reports more than 286 animals adopted or fostered since then, all spayed or neutered, vaccinated and microchipped. It also helps ship animals out of the county and state, and relies on volunteers to keep the shelter at capacity."
+  "about": "PAWS of Franklin County Texas is a nonprofit animal shelter and pet resource center in Mount Vernon, Texas serving Franklin County. Local residents formed it to give the county its own shelter, and it renovated a former veterinary clinic for the purpose. It opened in March 2025 and reports more than 286 animals adopted or fostered since then, all spayed or neutered, vaccinated and microchipped. It also helps ship animals out of the county and state, and relies on volunteers to keep the shelter at capacity.",
+  "process": [
+   "Look at the animals on the Adopt page or the Mt Vernon shelter Facebook page",
+   "Contact the shelter",
+   "Meet the animal",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
