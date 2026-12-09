@@ -10766,10 +10766,10 @@
   "animals": "Dogs, Cats, Rabbits",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "serves": "El Paso, Do\u00f1a Ana County and nearby communities",
+  "serves": "El Paso, Doña Ana County and nearby communities",
   "phone": "+1 (915) 299-7112",
   "special": "Kitten nursery; takes bunnies when available",
-  "about": "Chihuahuan Desert Animal Shelter and Sanctuary is a no-kill, foster-based rescue in El Paso, Texas that takes in dogs, cats and bunnies, cares for them in foster homes and finds them new families. It serves El Paso, Do\u00f1a Ana County and nearby communities, runs a kitten nursery and accepts owner surrenders by request. Adoptable animals are profiled with age, fee and personality notes.",
+  "about": "Chihuahuan Desert Animal Shelter and Sanctuary is a no-kill, foster-based rescue in El Paso, Texas that takes in dogs, cats and bunnies, cares for them in foster homes and finds them new families. It serves El Paso, Doña Ana County and nearby communities, runs a kitten nursery and accepts owner surrenders by request. Adoptable animals are profiled with age, fee and personality notes.",
   "checked_on": "2026-12-09",
   "addr_pass": "2026-12-09",
   "focus": "No-kill rescue of dogs, cats and bunnies in foster homes, with a kitten nursery",
@@ -13198,18 +13198,18 @@
   "email_main": "admin@lonestarpawz.com",
   "transport": "runs transport to move foster animals, including to adopters in other states",
   "services": [
-   "CATf\u00e9",
+   "CATfé",
    "medical clinics",
    "foster program"
   ],
   "placed": "over 5,000 pets adopted",
   "facebook_url": "https://www.facebook.com/share/19NFuZ1wbw/",
   "instagram_url": "https://www.instagram.com/lsprescue/",
-  "about": "Lone Star PAWZ Rescue is a Pearland, Texas dog and cat rescue that offers adoption, fostering, volunteering and a cat cafe called the CATf\u00e9. Its site reports more than 5,000 pets adopted and several hundred adoptable pets listed, and it runs a transport program for fosters. People adopt through separate dog and cat applications, and the group takes owner surrenders of kittens and cats by form.",
+  "about": "Lone Star PAWZ Rescue is a Pearland, Texas dog and cat rescue that offers adoption, fostering, volunteering and a cat cafe called the CATfé. Its site reports more than 5,000 pets adopted and several hundred adoptable pets listed, and it runs a transport program for fosters. People adopt through separate dog and cat applications, and the group takes owner surrenders of kittens and cats by form.",
   "checked_on": "2026-12-09",
   "addr_pass": "2026-12-09",
   "foster_based": true,
-  "focus": "Dogs and cats with a CATf\u00e9 and transport program",
+  "focus": "Dogs and cats with a CATfé and transport program",
   "serves": "Pearland and the Houston area, Texas",
   "events_url": "https://www.lonestarpawz.org/event-list",
   "surrender": "Offers owner surrender for kittens and cats through a form.",
@@ -15148,8 +15148,33 @@
   "url": "https://www.angelsofthestreets.org/",
   "animals": "Dogs",
   "focus": "Senior dogs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "about": "Angels of the Streets is a registered nonprofit dog rescue and sanctuary in Livingston, Texas, focused on senior dogs. It describes its mission as ending needless euthanasia of shelter animals and placing dogs in permanent homes, and it lets dogs that cannot be placed live out their days in its care. Its adoptable dogs page lists mixed-breed dogs of many ages, with weights and notes such as heartworm treatment, and an adopted page shows past placements.",
+  "nonprofit": "501(c)(3)",
+  "adopt_url": "https://www.angelsofthestreets.org/adoption",
+  "apply_url": "https://www.angelsofthestreets.org/adoption",
+  "donate_url": "https://www.angelsofthestreets.org/donate",
+  "process": [
+   "Read the adoption requirements on the adoptable dogs page and agree to them",
+   "Fill out the adoption application",
+   "A representative visits your home to confirm proper confinement",
+   "The group checks your landlord's pet policy and your vet's records for current pets",
+   "Adopt, with a minimum 30-day adjustment period for the dog"
+  ],
+  "requirements": [
+   "Adopters must be at least 18",
+   "Dogs are kept indoors as family companions; continuous outdoor confinement or chaining is not accepted",
+   "Every adult in the household must agree to the chosen dog",
+   "Renters must verify pet policy; landlord is contacted",
+   "Home visit before adoption",
+   "Current pets must be vaccinated and spayed or neutered",
+   "Puppies under 6 months are not placed in homes where no one is home during the day",
+   "Dogs cannot be adopted as gifts or passed on to another person"
+  ],
+  "home_visit": true,
+  "return_policy": "Dogs must be returned to the group if the adopter can no longer care for them properly.",
+  "ages": "Seniors, plus some younger dogs"
  },
  {
   "state": "TX",
@@ -15159,8 +15184,28 @@
   "source": "irs",
   "url": "https://www.littlewomanhome.org/",
   "animals": "Dogs, Cats",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "about": "Little Woman Home for Animals is a no-kill haven and nature preserve in Huntsville, Texas, now in its third decade. It gives lifetime care to abandoned and unwanted dogs and cats, with on-site medical care for ill or aged animals, while also looking for adopters. Because its focus is older animals, most adoptable pets are mature, calmer animals. The group also supports spay/neuter education and trap-neuter-return for feral cats, including a program in Galveston.",
+  "focus": "Older dogs and cats, no-kill lifetime care",
+  "adopt_url": "https://www.littlewomanhome.org/other-help/adoption",
+  "apply_url": "https://www.littlewomanhome.org/other-help/adoption",
+  "donate_url": "https://www.littlewomanhome.org/support/monetary-donation",
+  "nonprofit": "501(c)(3)",
+  "process": [
+   "Read the adoption policy on the group's adoption page",
+   "Download the adoption form, fill it in by hand or type it, and sign it",
+   "Mail the completed form to the address on the form",
+   "The group reviews the application to make sure the animal goes to a loving home for life"
+  ],
+  "services": [
+   "TNR for feral cats",
+   "spay/neuter education",
+   "lifetime sanctuary care",
+   "on-site medical care"
+  ],
+  "special": "Senior and aged animals, lifetime care",
+  "zip": "77340"
  },
  {
   "org": "Brownsville Animal Defense",
@@ -15263,9 +15308,26 @@
   "state": "TX",
   "ein": "873484073",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "city": "College Sta"
+  "city": "College Sta",
+  "about": "Amy's Animal Action is a pet rescue based in the College Station area that says it rescues and rehomes dogs and cats across 12 counties in Central and East Texas, supporting each animal from first contact until adoption. The website's adopt page says rehoming is coming soon, so the group appears to be in a start-up phase. People can offer to foster or volunteer through an online form, and the site also carries a heartworm prevention and treatment guide for dog owners.",
+  "animals": "Dogs, Cats",
+  "serves": "12 counties in Central and East Texas",
+  "mailing": "P.O. Box 26, Wellborn, TX 77881",
+  "zip": "77881",
+  "adopt_url": "https://amysanimalrescue.com/adopt/",
+  "foster_url": "https://amysanimalrescue.com/foster-or-volunteer/",
+  "volunteer_url": "https://amysanimalrescue.com/foster-or-volunteer/",
+  "donate_url": "https://amysanimalrescue.com/ways-to-help/",
+  "services": [
+   "heartworm education"
+  ],
+  "process": [
+   "Watch the adopt page, which says adoptable pets are coming soon",
+   "Contact the group by email or phone with questions",
+   "Fill out the foster or volunteer form if you want to help before adoptions open"
+  ]
  },
  {
   "org": "Wilson County Adoption & Rescue Services",
@@ -15529,9 +15591,25 @@
   "state": "TX",
   "ein": "993106485",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "city": "Magnolia"
+  "city": "Magnolia",
+  "about": "Baseline Animal Welfare Foundation, based in Magnolia, Texas, funds and supports people who rescue neglected, injured and stray animals rather than running a shelter. It pays for vet exams, vaccines, spay/neuter, microchips and transport at partner clinics, loans humane traps for feral cat TNR, and helps fund fosters. It also takes adoption applications for dogs and cats it places; every animal adopted is already spayed or neutered.",
+  "animals": "Dogs, Cats",
+  "focus": "Funding for rescuers, TNR help and some adoptions",
+  "adopt_url": "https://www.baselineanimalwelfare.org/available-for-adoption",
+  "apply_url": "https://www.baselineanimalwelfare.org/resources",
+  "donate_url": "https://www.baselineanimalwelfare.org/donate",
+  "included": [
+   "spay/neuter",
+   "microchip"
+  ],
+  "process": [
+   "Check the available pets page",
+   "Fill out the dog or cat adoption application",
+   "Meet the group's adoption requirements",
+   "Adopt a pet that is already spayed or neutered"
+  ]
  },
  {
   "org": "H2M2 Nation",
@@ -15541,7 +15619,7 @@
   "focus": "Huskies, malamutes and other northern breeds",
   "serves": "Texas and New Mexico (state Husky Huddle and Malamute Mingle groups elsewhere)",
   "transport": "Began in 2016 as a transport network and now facilitates adoptions of northern breeds",
-  "about": "H2M2 Nation, short for Husky Huddle and Malamute Mingle, is a northern-breed rescue based in Waco, Texas. It started in March 2016 with transport and now helps place huskies, malamutes and northern-breed mixes, mainly in Texas and New Mexico, with breed-savvy adopters. State groups on Facebook support owners with breed education and awareness, and the group looks for transport and foster volunteers.",
+  "about": "H2M2 Nation grew out of the Husky Huddle and Malamute Mingle, a northern-breed group founded in 2008 in Littleton, Colorado, which now has state groups in 44 states and 5 countries. Its rescue arm began as a transport network in 2016 and now helps place huskies, malamutes and similar northern breeds, working through the state groups. The Waco-listed group serves Texas; contact is by email.",
   "process": [
    "Join the Husky Huddle and Malamute Mingle Facebook group for your state",
    "Express interest in adopting or fostering through the group"
@@ -15559,8 +15637,9 @@
   "state": "TX",
   "ein": "881833408",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "email_main": "Info@h2m2nation.com"
  },
  {
   "org": "Passion for Pooches",
@@ -15605,7 +15684,7 @@
   "apply_url": "https://texarkanahumanesociety.org/adoption-application.html",
   "animals": "Dogs, Cats",
   "serves": "Texarkana area",
-  "about": "Texarkana Humane Society is an all-volunteer nonprofit in Texarkana, Texas that re-homes orphaned dogs and cats and helps place abandoned, stray or injured animals. It also runs a low-cost spay and neuter program and teaches children and adults about responsible pet ownership and preventing pet overpopulation. Interested adopters can use the adoption application on its website or call the foster and adoption line.",
+  "about": "Texarkana Humane Society is a nonprofit animal welfare group serving the Texarkana area. Its website lists available pets, takes adoption applications online and runs a low-cost spay and neuter program that it presents as a way to cut the number of unwanted animals and shelter euthanasia in the area. The group also offers memberships, posts news and events, and accepts donations through an online form.",
   "process": [
    "Look at the available pets on the website",
    "Submit the online adoption application",
@@ -15620,7 +15699,7 @@
   "state": "TX",
   "ein": "751539974",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "city": "Texarkana"
  },
@@ -15632,14 +15711,27 @@
   "animals": "Dogs",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "about": "The Doghouse Foster & Adoption is a 501(c)(3) dog rescue in Texarkana, Texas that takes in abandoned and stray dogs and places them in foster homes before adoption. The founder started volunteering with the Texarkana Animal League in 2015 and has since rescued, fostered and rehabilitated dogs. Dogs on its adoptable list include strays found around the Texarkana area, with vaccination and spay or neuter details given for each one.",
+  "about": "The Doghouse Foster & Adoption is a foster-based dog rescue in Texarkana, Texas. It takes in abandoned and stray dogs, places them in foster homes and finds them adopters. Dogs on its adoptable page are described with age, size, temperament and vaccination or neuter status, for example strays found nearby that are waiting in foster homes with other dogs. The group says its founder began rescuing and fostering dogs in the Texarkana area in 2015.",
   "email_main": "admin@thedoghouserescue.org",
   "state": "TX",
   "ein": "412861896",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "city": "Texarkana"
+  "city": "Texarkana",
+  "focus": "Stray and abandoned dogs in foster care",
+  "founded": 2015,
+  "included": [
+   "vaccinations including rabies",
+   "neuter scheduled"
+  ],
+  "serves": "Texarkana area",
+  "process": [
+   "Browse the adoptable dogs on the website",
+   "Email the group at its contact address about a dog",
+   "The dog lives in a foster home until adopted"
+  ],
+  "special": "Shy or semi-feral dogs are taken in and socialized"
  },
  {
   "org": "Humane Society of Central Texas",
@@ -15837,7 +15929,7 @@
   "animals": "Dogs, Cats",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "about": "Devoted to Pets Rescue is a volunteer-run 501(c)(3) cat and dog rescue in Baytown, Texas, formed by the team that worked with A Life to Live before it closed. Animals come into foster homes in all conditions, including bottle babies, sick animals and seniors, and the team decides what each one needs before it is ready for adoption. The rescue is asking for more foster and volunteer help so it can take in more animals.",
+  "about": "Devoted to Pets Rescue is a volunteer-run, foster-based rescue in Baytown, Texas, that takes in dogs and cats, some of them bottle babies, sick or older animals, and works with each foster until the animal is ready for adoption. The group is a 501(c)(3) and says it needs more fosters and volunteers to take in animals. The adopt page lists cats and dogs and contact is by email or its P.O. Box.",
   "volunteer_roles": [
    "foster",
    "volunteer"
@@ -15848,9 +15940,15 @@
   "state": "TX",
   "ein": "920812822",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "city": "Baytown"
+  "city": "Baytown",
+  "process": [
+   "Browse the cats and dogs on the adopt page",
+   "Email the group about the animal you are interested in",
+   "The animal is placed from a foster home once it is adoptable"
+  ],
+  "foster_terms": "Fosters take in animals in varying condition, from bottle babies to sick or older pets, until they are adoptable."
  },
  {
   "org": "North Tarrant Animal Rescue",
@@ -15859,9 +15957,9 @@
   "volunteer_url": "https://northtarrantar.wixsite.com/northtarrantar/volunteer",
   "donate_url": "https://northtarrantar.wixsite.com/northtarrantar/donate",
   "animals": "Dogs, Cats",
-  "focus": "Shelter animals needing medical care",
+  "focus": "Injured and ill shelter animals needing medical care",
   "serves": "North Fort Worth, Keller and Saginaw area",
-  "about": "North Tarrant Animal Rescue is a volunteer rescue in the north Fort Worth, Keller and Saginaw area of Texas. It was set up by a veterinary hospital owner to treat shelter dogs and cats that need medical care, restore their health and then find them new homes. It shows a dog and a cat of the week and accepts volunteers only from the surrounding area, with training and mentoring provided.",
+  "about": "North Tarrant Animal Rescue is an all-volunteer nonprofit based in the North Fort Worth, Keller and Saginaw area that treats injured and ill shelter dogs and cats, restores their health and places them in new homes. It was set up by a local veterinarian whose animal hospital provides the medical care, and animals recover in foster homes. Its weekly featured pets include dogs and cats pulled from shelters after injuries such as embedded collars or broken legs.",
   "special": "Shelter animals needing medical treatment",
   "email_main": "NorthTarrantAnimalRescue@hotmail.com",
   "phone": "(682) 593-9480",
@@ -15870,9 +15968,26 @@
   "state": "TX",
   "ein": "471934597",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "city": "Bowie"
+  "city": "Bowie",
+  "foster_based": true,
+  "nonprofit": "private nonprofit, all-volunteer",
+  "foster_terms": "Fosters house and love the pet and drive it to vet visits; the group pays for veterinary care at its partner animal hospital.",
+  "volunteer_roles": [
+   "fostering",
+   "animal support at adoption events",
+   "adoption screening",
+   "fundraising",
+   "public relations",
+   "graphic design"
+  ],
+  "process": [
+   "Look at the animals on the adoptions page",
+   "Submit an adoption application",
+   "Volunteer adoption screeners review the application",
+   "Meet the animal at an adoption event or with its foster family"
+  ]
  },
  {
   "org": "Paws2Adopt Rescue",
@@ -15985,13 +16100,20 @@
   "url": "https://tenderpaws.weebly.com/",
   "animals": "Dogs, Cats",
   "focus": "All breeds, purebreds and mixes",
-  "about": "Tender Paws Rescue is a small animal rescue in Beaumont, Texas that finds homes for dogs, cats and a few other animals. It takes all breeds, both purebred and mixed, and keeps a waiting list for people who want a new pet when none is available. Adoption fees are small. The group also says it will try to help people who can no longer keep a pet, so dog rescue and cat adoption inquiries in the Beaumont area can start with a message.",
+  "about": "Tender Paws Rescue is a small rescue in Beaumont, Texas, that places dogs and cats and takes both purebreds and mixes. Its website lists available dogs, cats and other animals with breed and age, and notes that there are small adoption fees. People can ask to be put on a waiting list when no animals are available, and owners who can no longer keep a pet are asked to get in touch so the group can try to help.",
   "surrender": "Asks owners who can no longer keep a pet to contact the group and says it will try to help",
   "fees": "Small adoption fees (amounts not posted)",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "adopt_url": "https://tenderpaws.weebly.com/available-dogs.html",
+  "process": [
+   "Look at the available dogs and cats pages",
+   "Use the contact form and say which animal you are interested in",
+   "Ask to join the waiting list if none are available",
+   "Pay the small adoption fee at adoption"
+  ]
  },
  {
   "ein": "473294752",
@@ -20577,7 +20699,7 @@
   "adopt_url": "https://www.casualcatcharities.org/events",
   "donate_url": "https://www.casualcatcharities.org/donate",
   "animals": "Cats",
-  "focus": "Caf\u00e9 cat adoptions and vet bill help for cat owners",
+  "focus": "Café cat adoptions and vet bill help for cat owners",
   "serves": "Cats in The Casual Cat Cafe, Euless, Texas",
   "nonprofit": "501(c)(3)",
   "email_main": "casualcatcharities@gmail.com",
@@ -20587,7 +20709,7 @@
   "instagram_url": "https://instagram.com/thecasualcatcafe",
   "services": [
    "help with vet bills for other rescues and cat owners",
-   "onsite cat food for the caf\u00e9"
+   "onsite cat food for the café"
   ]
  },
  {
