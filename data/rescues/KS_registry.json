@@ -28,7 +28,8 @@
   "city": "Wichita",
   "ein": "471564729",
   "status": "done",
-  "preread": true
+  "preread": true,
+  "enrich_done": true
  },
  {
   "name": "BUNNY TNT INC",
@@ -252,7 +253,8 @@
   "status": "done",
   "recheck": "2026-12-07",
   "preread": true,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "DIVA PETS RESCUE",
@@ -538,7 +540,8 @@
   "name": "PURRECIOUS 9 LIVES RESCUE INC",
   "city": "Shawnee",
   "ein": "873797862",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PURRFECT PETS INC",
@@ -570,7 +573,8 @@
   "city": "Winfield",
   "ein": "481032990",
   "status": "done",
-  "preread": true
+  "preread": true,
+  "enrich_done": true
  },
  {
   "name": "DOUBLE G RESCUE AND REHABILITATION CORPORATION",
@@ -673,7 +677,8 @@
   "name": "CORGI CONNECTION OF KANSAS",
   "city": "Junction City",
   "ein": "271297161",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FRIENDS OF THE K9 VEST INC",
@@ -731,7 +736,8 @@
   "name": "KANSAS CITY SHELTIE RESCUE",
   "city": "Mission",
   "ein": "800385693",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "UNLEASHED PET RESCUE AND ADOPTION",
@@ -864,7 +870,8 @@
   "city": "Chanute",
   "ein": "201123971",
   "status": "done",
-  "preread": true
+  "preread": true,
+  "enrich_done": true
  },
  {
   "name": "CHANUTE BLT & SPUR SADDLE CLUB",
@@ -901,7 +908,8 @@
   "name": "PURRFECT PLACE",
   "city": "Fort Scott",
   "ein": "993064942",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SHIRLEY YEAGER ANIMAL FRIENDS FOUNDATION",
@@ -992,7 +1000,8 @@
   "city": "Lawrence",
   "ein": "480641821",
   "status": "done",
-  "preread": true
+  "preread": true,
+  "enrich_done": true
  },
  {
   "name": "SHY 38 INC",
@@ -1129,7 +1138,8 @@
   "name": "SAVING DEATH ROW DOGS INC",
   "city": "Tecumseh",
   "ein": "272809492",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "TEAM KITTEN",
@@ -1149,7 +1159,8 @@
   "name": "VALLEY CENTER ANIMAL LEAGUE INC",
   "city": "Valley Center",
   "ein": "271192871",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "COUNTRY CATS",
@@ -1168,7 +1179,8 @@
   "city": "Atchison",
   "ein": "481108369",
   "status": "done",
-  "preread": true
+  "preread": true,
+  "enrich_done": true
  },
  {
   "name": "BLUESTEM EQUINE AND LIVESTOCK INC",
@@ -1550,7 +1562,8 @@
   "name": "A DOGS LIFE RESCUE AND NETWORKING ASSOCIATION INC",
   "city": "Lincoln",
   "ein": "991734264",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "NATIONAL ANIMAL CONTROL ASSOCIATION",
@@ -1653,7 +1666,9 @@
   "name": "DIRT ROAD RESCUE INC",
   "city": "Mound City",
   "ein": "332993651",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Enrich: community outreach and partner-rescue placement; does not run a shelter or accept surrenders, so no adoption steps to add."
  },
  {
   "name": "CARING HANDS HUMANE SOCIETY",
@@ -1742,7 +1757,8 @@
   "name": "ALEXS HOUSE",
   "city": "Rosalia",
   "ein": "743255668",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "3 CORNERS CANINE RESCUE",

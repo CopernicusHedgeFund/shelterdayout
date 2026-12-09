@@ -114,15 +114,14 @@
   "founded": 2009,
   "foster_based": true,
   "serves": "Valley Center, Kansas area",
-  "meet": "Call or email the league to arrange a meeting with a dog or cat you see listed.",
+  "meet": "Meetings are set up by phone or email.",
   "about": "Valley Center Animal League is an all-volunteer dog and cat rescue in Valley Center, Kansas, founded in October 2009 when the town's shelter closed. It operates as a licensed group home shelter with foster homes. Animals arrive through animal control officers or as owner surrenders, get a vet exam and spay or neuter, then live with a foster until adopted. Dog and cat adoption applications are available to download.",
   "process": [
-   "See the dogs and cats on the adoption pages",
-   "Call or email to set up a meeting with the animal",
-   "Complete the dog or cat adoption application and agreement",
-   "Pay the adoption fee; it is non-refundable after seven days"
+   "Look over the dogs and cats on the adoption pages",
+   "Call or email the league to set up a meeting with the animal you like",
+   "Complete the adoption application and agreement and pay the adoption fee"
   ],
-  "fees": "Dogs $100; cats $75, non-refundable after seven days",
+  "fees": "Dogs $100, cats $75 (non-refundable after seven days)",
   "fee_table": [
    {
     "who": "Dogs",
@@ -138,7 +137,7 @@
    "spay/neuter"
   ],
   "sources": "Animal control and owner surrenders; cannot by law accept strays",
-  "surrender": "Takes owner surrenders and animals under animal control guidance",
+  "surrender": "Accepts animals through animal control or city officials, and owner surrenders",
   "volunteer_roles": [
    "fundraising",
    "administration",
@@ -146,8 +145,9 @@
   ],
   "state": "KS",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://vcanimalleague.com/adoption/"
  },
  {
   "ein": "271297161",
@@ -173,8 +173,11 @@
   ],
   "state": "KS",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "adopt_area_rule": "Adopts out of state, but will not fly dogs unless they can fly as passengers",
+  "foster_terms": "Foster homes wanted in Kansas only; most fosters get first option to adopt",
+  "special": "Does not take dogs with aggression, corgi mixes or senior corgis (as the site says)"
  },
  {
   "ein": "272090256",
@@ -200,8 +203,9 @@
   "animals": "Dogs",
   "state": "KS",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://savingdeathrowdogs.rescuegroups.org/info/adoption"
  },
  {
   "ein": "332890868",
@@ -247,16 +251,17 @@
   "foster_based": true,
   "serves": "Linn County and southeast Kansas",
   "about": "Dirt Road Rescue is a volunteer-run dog rescue in Mound City, Kansas that takes in abandoned, abused and neglected animals from rural eastern Kansas and places them in partner rescues, foster homes or forever homes. It is foster-based and supplies foster homes with the supplies and medical care they need. It does not run a shelter and cannot accept owner surrenders or strays, but it offers a pet food pantry and help with vet costs.",
-  "foster_terms": "Provides all supplies and medical needs to foster homes",
+  "foster_terms": "Provides all supplies and medical needs for fosters",
   "services": [
-   "Pet food pantry",
-   "Vetting assistance",
-   "Transport"
+   "pet food pantry",
+   "vetting assistance",
+   "transport",
+   "spay/neuter assistance"
   ],
   "surrender": "Does not accept owner surrenders or strays",
   "state": "KS",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -611,14 +616,19 @@
    "Contact the rescue by email or phone about a cat"
   ],
   "services": [
-   "TNVR help for outdoor cats",
-   "Cat care and behavior advice",
-   "Cat sitting"
+   "trap-neuter-vaccinate-return",
+   "cat care advice",
+   "cat sitting"
   ],
   "state": "KS",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "meet": "Cats are in foster homes; contact the rescue through its contact page.",
+  "sources": "abandoned, neglected and feral cats",
+  "included": [
+   "veterinary evaluation and care before adoption"
+  ]
  },
  {
   "ein": "990536412",
@@ -672,8 +682,12 @@
   "about": "A Dog's Life Rescue & Networking Association is a community-based rescue in Lincoln, Kansas that began in January 2024 when its founders fostered a litter of puppies pulled from euthanasia at Tulsa Animal Services. It saves dogs through rescue, networking and transport, and says every dog and cat deserves a loving home. The site lists staffed hours Monday to Friday and a Networking Travels page about moving animals.",
   "state": "KS",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "volunteer_roles": [
+   "transport",
+   "networking"
+  ]
  },
  {
   "ein": "993064942",
@@ -685,15 +699,15 @@
   "nonprofit": "501(c)(3)",
   "email_main": "purrfectplace@yahoo.com",
   "services": [
-   "Food, shots and spay/neuter for low-income families",
-   "TNR",
-   "Vet care for local pound dogs"
+   "pet food and vet help for low-income families",
+   "low-cost spay/neuter for strays"
   ],
   "about": "The Purrfect Place is a volunteer-run nonprofit in Fort Scott, Kansas that gives strays, unwanted and abandoned cats and dogs vet care, food and a chance at a loving home. It also helps low-income families keep their pets with occasional food and veterinary help, offers trap-neuter-return for community cats and helps local pound dogs get veterinary care.",
   "state": "KS",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "phone": "(620) 215-5230"
  },
  {
   "ein": "994992592",
@@ -722,8 +736,9 @@
   "email_main": "info@alexshouse.org",
   "phone": "(316) 321-1597",
   "zip": "67132",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "sources": "dogs scheduled to be euthanized"
  },
  {
   "org": "Beauties and Beasts Inc",
@@ -740,21 +755,29 @@
   "foster_based": true,
   "about": "Beauties and Beasts is a volunteer-run, state-licensed 501(c)(3) dog and cat rescue in Wichita, Kansas. It pulls animals listed for euthanasia from shelters and places them in foster homes until they are ready for adoption, without turning away animals for breed, age, medical or behavior issues. Its site lists adoptable puppies, dogs, kittens, cats and a small-critter page, and runs foster, volunteer and grooming programs.",
   "process": [
-   "Fill out the online adoption application",
-   "Volunteers email you within about a week and do a vet check that current pets are vaccinated and spayed or neutered",
-   "Schedule a home visit, virtual or in person, to check fencing, stairs and other needs",
-   "Arrange a meet-and-greet with the animal and finalize the adoption"
+   "Fill out the adoption application",
+   "The team replies by email within about a week",
+   "A vet check confirms your current pets are vaccinated and spayed/neutered",
+   "Home visit, virtual or in person, to check fit for the animal",
+   "Meet and greet, with a trainer helping dog-to-dog introductions",
+   "Sign the adoption contract and pay the fee"
   ],
   "requirements": [
    "current pets vaccinated and spayed/neutered",
-   "home visit (virtual or in person)"
+   "home visit",
+   "breed restrictions in your town or complex checked"
   ],
   "home_visit": true,
   "addr_pass": "2026-12-07",
   "state": "KS",
   "ein": "471564729",
   "source": "irs",
-  "checked_on": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "included": [
+   "required vaccinations",
+   "microchip",
+   "spay/neuter"
+  ]
  },
  {
   "org": "Purrfect Pets Inc",
@@ -833,8 +856,7 @@
   ],
   "included": [
    "spay/neuter",
-   "age-appropriate vaccinations",
-   "small bag of Science Diet"
+   "age-appropriate vaccinations"
   ],
   "about": "Cowley County Humane Society is an open-admission animal shelter in Winfield, Kansas that has operated since the early 2000s. It adopts out dogs and cats with spay/neuter, vaccines and a small bag of food included, lists its adoptable animals through Adopt-a-Pet, and also runs foster and volunteer programs, a lost-pets service, surrender intake and a spay/neuter clinic.",
   "process": [
@@ -851,7 +873,7 @@
   "state": "KS",
   "ein": "481032990",
   "source": "irs",
-  "checked_on": "2026-12-07"
+  "checked_on": "2026-12-09"
  },
  {
   "org": "Topeka Whisker Warriors Inc",
@@ -886,7 +908,7 @@
   "state": "KS",
   "ein": "201123971",
   "source": "irs",
-  "checked_on": "2026-12-07"
+  "checked_on": "2026-12-09"
  },
  {
   "org": "Humane Society of Atchison Inc",
@@ -912,7 +934,9 @@
   "state": "KS",
   "ein": "481108369",
   "source": "irs",
-  "checked_on": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "phone": "(913) 367-3647",
+  "hours": "Mon-Fri 10-5, Sat 10-2"
  },
  {
   "org": "Wichita Pug Rescue Inc",
