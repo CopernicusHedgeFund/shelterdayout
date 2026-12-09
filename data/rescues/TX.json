@@ -26536,12 +26536,19 @@
    "transport services",
    "dog sanctuary"
   ],
-  "about": "Lotta Dogs Rescue is a dog rescue and sanctuary serving the Houston, Texas area from Cleveland. Its site describes a sanctuary, a street feeding program for strays and transport services, and takes donations through an online page and an Amazon wish list.",
+  "about": "Lotta Dogs Rescue is a 501(c)(3) dog rescue and sanctuary in Cleveland, Texas, serving the Houston area. Dogs arrive after being abandoned, found on its street-feeding rounds in neighborhoods and rural roads, or pulled from euthanasia lists at high-kill shelters. They get food, shelter, medical care and rehabilitation; some heal and go to families, while others stay for life as sanctuary residents. The rescue is funded by donations and also runs a transport program.",
   "state": "TX",
   "ein": "334265537",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "nonprofit": "501(c)(3)",
+  "phone": "(832) 458-7117",
+  "serves": "Houston area and rural Texas",
+  "focus": "sanctuary and street-fed strays",
+  "sources": "Dogs abandoned by owners, strays met on its street-feeding rounds, and dogs pulled from euthanasia lists at high-kill shelters",
+  "transport": "Offers transport services (see its Transport Services page)",
+  "special": "Dogs too hurt or traumatized to place stay as permanent sanctuary residents; long-term residents can be sponsored"
  },
  {
   "org": "Canine Care Project Inc",
@@ -26550,13 +26557,28 @@
   "adopt_url": "https://www.caninecareproject.com/about-3",
   "animals": "Dogs",
   "phone": "469-885-0416",
-  "serves": "Dallas-Fort Worth, Texas",
-  "about": "Canine Care Project is a Dallas-Fort Worth dog rescue based in Frisco, Texas that rescues, rehabilitates and rehomes dogs. People who want to adopt, foster or volunteer are asked to email, text or call the number on its adoptable dogs page.",
+  "serves": "Dallas, Fort Worth and surrounding cities",
+  "about": "Canine Care Project is a dog rescue based in Frisco that rescues, rehabilitates and rehomes dogs across Dallas, Fort Worth and nearby cities. Each dog gets vaccinations, flea and heartworm prevention, a physical and dental exam, and a behavior assessment with a tailored training plan, using no pain- or fear-based tools. Dogs may live in a healing home or go to partner trainers for day training or board and train. Adopters get ongoing guidance after placement. To adopt, foster or volunteer, email, text or call.",
   "state": "TX",
   "ein": "335010385",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "email_main": "caninecareproject@gmail.com",
+  "focus": "medical care, behavior assessment and training",
+  "included": [
+   "vaccinations",
+   "flea and heartworm prevention",
+   "physical exam",
+   "dental exam"
+  ],
+  "meet": "Adoptable dogs are listed on its Adoptable Dogs page; adopters email, text or call to ask about a dog.",
+  "process": [
+   "Browse the adoptable dogs page",
+   "Email, text or call the rescue about a dog you like, or about fostering or volunteering",
+   "Meet the dog and work through placement with the rescue",
+   "Get ongoing support and guidance from the rescue after adoption"
+  ]
  },
  {
   "org": "Angie's Friends",
@@ -26569,12 +26591,39 @@
   "founded": 2008,
   "nonprofit": "501(c)(3)",
   "email_main": "angiesfriendsinfo@gmail.com",
-  "about": "Angie's Friends is a Dallas dog rescue established in 2008 to help neglected and abused dogs in economically disadvantaged communities. It lists adoptable dogs, runs an adoption process with an online application, and recruits foster homes.",
+  "about": "Angie's Friends is a 501(c)(3) dog rescue in Dallas, established in 2008 to help neglected and abused dogs in economically disadvantaged neighborhoods, with community outreach going back to 1999. Dogs are vetted, tested, spayed or neutered and microchipped before adoption. Adopters apply online, are approved, meet the animal, host a home visit, then try a sleepover of up to two weeks before finalizing with a $250 donation. The group also recruits foster homes and shares rescue stories and newsletters.",
   "state": "TX",
   "ein": "352326207",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "phone": "678-665-8671",
+  "fees": "$250 adoption fee",
+  "trial_adoption": "Sleepover trial of up to 2 weeks before the adoption is finalized",
+  "requirements": [
+   "Applicant at least 25 years old and maintaining a household (no full-time students)",
+   "Photo ID and proof of current address",
+   "Consent and knowledge of all adults in the household",
+   "Willing and able to pay for training, medical treatment and vet care",
+   "Indoor shelter for the pet",
+   "Home visit and reference checks",
+   "Renters need a copy of the pet deposit receipt from the landlord"
+  ],
+  "included": [
+   "vaccinations and testing",
+   "spay/neuter before adoption",
+   "microchip and registration",
+   "medical and chip records"
+  ],
+  "home_visit": true,
+  "process": [
+   "Complete the adoption application form",
+   "Rescue reviews and approves the application",
+   "Meet and greet with the dog or cat plus a home visit",
+   "Sleepover trial of up to 2 weeks",
+   "Finalize: receive medical and microchip records and pay the $250 adoption fee"
+  ],
+  "meet": "A meet and greet is scheduled after the application is approved; adoptable dogs are listed on its Adoptables page."
  },
  {
   "org": "Noble Hearts Dog Rescue",
