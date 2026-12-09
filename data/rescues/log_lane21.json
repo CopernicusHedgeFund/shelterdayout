@@ -637,5 +637,19 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 21 done: no groups left; backlog clear (0 guessed, 0 second reads, 0 enrich) in NV, KS, ID, SD"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "MI",
+  "step": "enrich pass",
+  "groups_checked": 0,
+  "records_saved": 39,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "searches": 0,
+  "note": "no todo groups left in MI, NV, KS, ID, SD; 39 MI enrich rows worked from saved pages (most records already as full as their pages allow; notes on rows that could not be improved); no web searches needed"
  }
 ]

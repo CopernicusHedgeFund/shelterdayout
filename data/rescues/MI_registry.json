@@ -9,7 +9,8 @@
   "name": "MICHIGAN CAT RESCUE INC",
   "city": "St Clr Shores",
   "ein": "043753442",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "WHITE RIVER WATERSHED PARTNERSHIP",
@@ -296,13 +297,15 @@
   "name": "GALGO RESCUE INTERNATIONAL NETWORK",
   "city": "Nashville",
   "ein": "205010150",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "GRACE GREYHOUND RETIREMENT ADOPTION CARE & EDUCATION",
   "city": "Belleville",
   "ein": "205460937",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "MIDWEST MINIATURE PINSCHER RESCUE",
@@ -369,7 +372,8 @@
   "name": "RETRO DOGGY RESCUE",
   "city": "Commerce Twp",
   "ein": "208723939",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LAST DAY DOG RESCUE INC",
@@ -474,7 +478,8 @@
   "name": "PET ADOPTION ALTERNATIVE OF WARREN",
   "city": "W Bloomfield",
   "ein": "260854420",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "AMAZING GRACE ANIMAL SHELTER INC",
@@ -633,7 +638,8 @@
   "name": "A REJOYCEFUL ANIMAL RESCUE",
   "city": "Mount Clemens",
   "ein": "262963082",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "TAKE MY PAW RESCUE",
@@ -688,7 +694,8 @@
   "name": "BEST BUDDY PET RESCUE",
   "city": "Lake Orion",
   "ein": "263833322",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "GRAND RIVER ROVER RESCUE",
@@ -909,7 +916,8 @@
   "name": "ANIMAL WELFARE AND PROTECTION COALITION FOR MONROE COUNTY",
   "city": "Dundee",
   "ein": "272973026",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PAWS CLINIC",
@@ -971,7 +979,8 @@
   "name": "SEVEN STAR SANCTUARY & RESCUE INC",
   "city": "Watervliet",
   "ein": "273998469",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HELPING OWNERS WITH PET EXPENSES INC",
@@ -1009,7 +1018,8 @@
   "name": "LOS GATOS FOSTER ANIMALS",
   "city": "Davison",
   "ein": "275399735",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HEART OF MICHIGAN ANIMAL RESCUE",
@@ -1293,7 +1303,8 @@
   "name": "BRAVE HEARTS RESCUE",
   "city": "Grand Rapids",
   "ein": "333097352",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HOPES REACH EQUINE RESCUE NPC",
@@ -1318,7 +1329,8 @@
   "name": "SNAGGLETOOTH CAT RESCUE INC",
   "city": "Lansing",
   "ein": "334114383",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PET A PAWLOOZA",
@@ -1338,7 +1350,9 @@
   "name": "BAXTERVILLE HOME",
   "city": "Manchester",
   "ein": "334612873",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Site says its cats are a lifetime group home and are not suited for adoption; not an adoption rescue"
  },
  {
   "name": "CAMBODIA HUMANE SOCIETY",
@@ -1482,7 +1496,8 @@
   "name": "CASSIES KITTEN CRADLE",
   "city": "Cadillac",
   "ein": "365169190",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "CHEBOYGAN COUNTY YOUTH LIVESTOCK PROGRAM",
@@ -1708,7 +1723,8 @@
   "name": "BARRY COUNTY HUMANE SOCIETY",
   "city": "Hastings",
   "ein": "382141449",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ADOPT-A-PET INC",
@@ -1857,7 +1873,8 @@
   "name": "TRI-COUNTY COLLIE RESCUE",
   "city": "Oak Park",
   "ein": "382733396",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "IOSCO COUNTY HUMANE SOCIETY",
@@ -1985,7 +2002,9 @@
    "chewy.com",
    "nokillnetwork.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Saved pages have no adoption page text; steps not stated"
  },
  {
   "name": "K-9 STRAY RESCUE LEAGUE",
@@ -2331,7 +2350,9 @@
   "name": "GUARDIAN ANGEL ANIMAL RESCUE",
   "city": "Livonia",
   "ein": "383556241",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Saved page held no readable text; nothing to add"
  },
  {
   "name": "MICHIGAN BORDER COLLIE RESCUE INC",
@@ -3177,7 +3198,9 @@
    "givebutter.com",
    "bestfriends.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Saved pages cover events and mission only; no adoption steps or fees stated"
  },
  {
   "name": "THUMB SPAY NEUTER ALLIANCE",
@@ -3630,7 +3653,8 @@
   "name": "HAPPY HEARTS FELINE SANCTUARY",
   "city": "Manchester",
   "ein": "461645517",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "CAT AMBASSADOR INC",
@@ -4202,7 +4226,9 @@
    "adoptapet.com",
    "intellispect.co"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Saved pages give no adoption steps; only mission and contact detail"
  },
  {
   "name": "COMMUNITY CATS OF BENZIE COUNTY",
@@ -4880,7 +4906,8 @@
   "name": "HOUSE OF HOUNDS RESCUE",
   "city": "Clinton",
   "ein": "824867371",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FELLINLOVE FARM",
@@ -4904,7 +4931,8 @@
   "name": "FURRY FRIENDS RESCUE INC",
   "city": "Brighton",
   "ein": "830435573",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "CAT TAIL ACRES ANIMAL SANCTUARY",
@@ -5017,7 +5045,9 @@
   "name": "CHIHAVEN OF MICHIGAN",
   "city": "Rockwood",
   "ein": "831986338",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Saved page has only a short mission line, no adoption details"
  },
  {
   "name": "PAWSITIVE CAUSE",
@@ -5173,7 +5203,8 @@
   "name": "J9S RESCUE INC",
   "city": "Detroit",
   "ein": "834411652",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PIPERS PALACE",
@@ -5328,7 +5359,9 @@
   "name": "SAVED BY A VET TECH RESCUE INC",
   "city": "Lincoln Park",
   "ein": "844283626",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Saved pages give no adoption steps, fees or contact"
  },
  {
   "name": "KELLYS KRITTERS",
@@ -5401,7 +5434,9 @@
   "name": "MALINOIS AND DUTCH SHEPHERD RESCUE INC",
   "city": "Imlay City",
   "ein": "851104462",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Saved home page gives no more detail than already recorded; no physical location"
  },
  {
   "name": "PEACE LOVE AND PAWS RESCUE LLC",
@@ -5517,7 +5552,8 @@
   "name": "JOANNES ARK RESCUE",
   "city": "East Leroy",
   "ein": "853711472",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "RUFF LIFE RESCUE",
@@ -5542,7 +5578,8 @@
   "name": "AGAINST ALL ODDS CAT RESCUE",
   "city": "Lansing",
   "ein": "854173849",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ANIMAL PROTECTION AND WELLNESS SERVICES APAWS",
@@ -5645,7 +5682,9 @@
    "zeffy.com",
    "chewy.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Saved pages give no adoption steps or fees (adoptions run through its listing service)"
  },
  {
   "name": "NURTURING SOULS ANIMAL HAVEN",
@@ -5735,7 +5774,9 @@
    "petfinder.com",
    "chewy.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Site says closed for intake until further notice; no adoption steps stated"
  },
  {
   "name": "DETROIT ALLEY CATS INC",
@@ -5782,7 +5823,9 @@
   "name": "UPSYDOGSY CANINE RESCUE",
   "city": "Mount Clemens",
   "ein": "872339002",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Saved pages give only a PDF application and a mission; no fees or steps beyond the existing ones"
  },
  {
   "name": "CAT TRAP FEVER INC",
@@ -5801,7 +5844,9 @@
    "chewy.com",
    "adoptapet.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Saved pages give no adoption steps or fees"
  },
  {
   "name": "NEXT CHAPTER PET RESCUE",
@@ -6316,7 +6361,9 @@
   "name": "ANGEL PAWS PET RESCUE",
   "city": "Milford",
   "ein": "921163849",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Saved pages give no fees or other detail beyond what is recorded"
  },
  {
   "name": "INTERNATIONAL COALITION FOR ANIMAL PROTECTION INC",
@@ -6424,7 +6471,9 @@
   "name": "STEPPING STONES CAT RESCUE",
   "city": "Weidman",
   "ein": "923465116",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Saved pages mention only an adoption form; no further steps stated"
  },
  {
   "name": "PATCHED HEARTS FARM SANCTUARY",
@@ -6565,7 +6614,8 @@
   "name": "BLACK CAT SOCIETY",
   "city": "Lake Orion",
   "ein": "932874340",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "BIJOUX S FOSTER PAWS FOREVER ANIMAL SANCTUARY",
@@ -6583,7 +6633,8 @@
   "name": "ROSCOE RESCUE",
   "city": "Roscommon",
   "ein": "933096099",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "KITTEN AID - KITTEN FOSTERING AND ADOPTIONS INC",
@@ -7081,7 +7132,9 @@
    "adoptapet.com",
    "givebutter.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Saved pages give an application link only; no further steps or fees stated"
  },
  {
   "name": "BUNNIES-R-US RESCUE INC",

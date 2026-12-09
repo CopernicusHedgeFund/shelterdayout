@@ -19,8 +19,22 @@
   ],
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "mailing": "PO Box 806371, Saint Clair Shores, MI 48080",
+  "zip": "48080",
+  "founded": 2003,
+  "donate_url": "https://micatrescue.wixsite.com/micatrescue/donate",
+  "sources": "Cats from high-kill shelters and cats found abandoned, abused or neglected",
+  "included": [
+   "veterinary care",
+   "fully vetted and cleared before adoption"
+  ],
+  "volunteer_roles": [
+   "sharing adoptable cats on social media",
+   "event set-up and tear-down"
+  ],
+  "special": "No-kill; all cats live in foster homes"
  },
  {
   "org": "Refurbished Pets of Southern Michigan",
@@ -130,8 +144,15 @@
   "about": "Galgo Rescue International Network is an all-volunteer 501(c)(3) animal welfare group, based in Nashville, Michigan, that links animal shelters in Spain with animal lovers in the United States and elsewhere. It works to rehome Spanish galgos and podencos in the US and to change how these sighthounds are treated by sharing information through blogs and media. The site lists galgos and podencos available and offers a Just One More grant for organizations helping them.",
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "galgorescue@galgorescue.org",
+  "placed": "hundreds of dogs rehomed since 2006",
+  "services": [
+   "supplies and funding for shelters in Spain",
+   "public education about galgo and podenco treatment"
+  ],
+  "special": "Spanish hunting dogs (galgos and podencos) brought in from Spain"
  },
  {
   "org": "GRACE Greyhound Retirement Adoption Care and Education",
@@ -149,8 +170,38 @@
   "about": "G.R.A.C.E., the Greyhound Retirement Adoption Care and Education group in Belleville, Michigan, places retired greyhounds in homes. Its website lists available retirees, an archive of hounds adopted since 2006, an apply-now page for adopters and one for foster parents, a frequently asked questions page and photos from events such as PetSmart adopt-a-thons and greyhound gatherings. Adopters are invited to ask themselves whether a greyhound is right for them before applying.",
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "phone": "734-558-4218",
+  "mailing": "PO Box 761, Belleville, MI 48112-0761",
+  "zip": "48112",
+  "fees": "$650 for greyhounds 7 and younger, $350 for greyhounds 8 and older",
+  "fee_table": [
+   {
+    "who": "Greyhounds 7 and younger",
+    "fee": "$650"
+   },
+   {
+    "who": "Greyhounds 8 and older",
+    "fee": "$350"
+   }
+  ],
+  "requirements": [
+   "fenced yard for families with children aged 3 to 5",
+   "minimum age of children is 3",
+   "video of the home and yard",
+   "references checked"
+  ],
+  "home_visit": true,
+  "placed": "about 90 greyhounds a year",
+  "process": [
+   "Complete the online application",
+   "Answer the emails sent about the racing industry",
+   "Send a video of your home and yard",
+   "Volunteers schedule a home visit with one or two hounds and check references",
+   "Choose a greyhound together with the adoption volunteers"
+  ],
+  "special": "Retired racing greyhounds"
  },
  {
   "org": "Retro Doggy Rescue",
@@ -164,8 +215,23 @@
   "about": "Retro Doggy Rescue, formerly PetRealtorz, is a 501(c)(3) rescue in Commerce Township, Michigan devoted to finding homes for abandoned and lost animals, mainly dogs. Each animal that comes in goes straight to the vet for a complete check up and is brought up to date on care before adoption. The group also supports other rescue organizations when it can, and lists its adoptable pets on Petfinder with a contact page for questions.",
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "From $175, not negotiable; varies with vet bills and care given",
+  "requirements": [
+   "adoption fee",
+   "home check",
+   "vet references",
+   "all adopted pets spayed or neutered"
+  ],
+  "home_visit": true,
+  "process": [
+   "Email the rescue to ask about a dog (no phone calls for applications)",
+   "Complete an application",
+   "Home check and vet references are reviewed",
+   "Pay the adoption fee and have the pet spayed or neutered"
+  ],
+  "foster_terms": "Seeks short and long term foster homes; contact the rescue"
  },
  {
   "org": "Pet Adoption Alternative of Warren",
@@ -187,8 +253,42 @@
   "nonprofit": "501(c)(3)",
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "Dogs: puppies under 1 year $375, standard dogs $275, small/toy and special breeds $375 and up; cats: kittens $175, adult cats $150; senior and special-needs discounts listed",
+  "fee_table": [
+   {
+    "who": "Puppies under 1 year",
+    "fee": "$375"
+   },
+   {
+    "who": "Dogs (standard)",
+    "fee": "$275"
+   },
+   {
+    "who": "Kittens under 1 year",
+    "fee": "$175"
+   },
+   {
+    "who": "Adult cats",
+    "fee": "$150"
+   },
+   {
+    "who": "Senior cats (10 or older)",
+    "fee": "$100"
+   }
+  ],
+  "serves": "Within a 2 hour drive of Detroit, Michigan",
+  "adopt_area_rule": "Does not adopt outside a 2 hour driving distance of Detroit",
+  "meet": "Cats can be viewed in permanent enclosures at the Petco stores in Troy and Warren during store hours; dogs are seen by appointment, with weekly adoption events posted on its Facebook page.",
+  "home_visit": true,
+  "foster_based": true,
+  "process": [
+   "Complete the online adoption application",
+   "Home and yard inspection before placement",
+   "Pay the adoption fee online",
+   "Meet the animal at a Petco location or by appointment"
+  ]
  },
  {
   "org": "Hairy Houdini Siberian Husky Rescue",
@@ -235,8 +335,38 @@
   "about": "A ReJoyceful Animal Rescue is a 501(c)(3) rescue in Mount Clemens, Michigan that specializes in dog and cat rescue in southeastern Michigan. Its website has pages to adopt, apply for adoption, volunteer to foster, surrender an animal, see upcoming events and read FAQs, and it takes donations through PayPal, Venmo and Zeffy. Adoptable animals are also listed on Petfinder, and the office can be reached at 586-329-4404.",
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "$450 for dogs, $200 for cats",
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$450"
+   },
+   {
+    "who": "Cats",
+    "fee": "$200"
+   }
+  ],
+  "home_visit": true,
+  "foster_based": true,
+  "focus": "Pulls dogs and cats from high-kill shelters, including sick, abused and neglected animals",
+  "sources": "High-kill shelters, plus sick, unwanted, abandoned and neglected animals",
+  "volunteer_roles": [
+   "adoption events",
+   "fundraisers",
+   "cat condos"
+  ],
+  "foster_terms": "The rescue covers medical care, food and toys while an animal is in a foster home",
+  "process": [
+   "Fill out the online adoption application",
+   "Rescue completes a home check and a vet check",
+   "Pay the adoption fee ($450 dogs, $200 cats)"
+  ],
+  "services": [
+   "community outreach for chained dogs and stray or feral cats",
+   "TNR"
+  ]
  },
  {
   "org": "Best Buddy Pet Rescue",
@@ -266,8 +396,14 @@
   ],
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "founded": 2008,
+  "meet": "Adoption events are held at Petco in Lake Orion most weekends; the rescue has no facility and animals live in foster homes.",
+  "mailing": "P.O. Box 62, Lake Orion, MI 48361",
+  "zip": "48361",
+  "placed": "over 4,000 cats and dogs",
+  "foster_based": true
  },
  {
   "org": "Little Mews Rescue",
@@ -343,8 +479,28 @@
   ],
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "Dogs and puppies $200, cats and kittens $85",
+  "fee_table": [
+   {
+    "who": "Dogs and puppies",
+    "fee": "$200"
+   },
+   {
+    "who": "Cats and kittens",
+    "fee": "$85"
+   }
+  ],
+  "included": [
+   "health evaluation",
+   "spay or neuter surgery",
+   "current vaccinations",
+   "deworming",
+   "heartworm test (6 months and older)",
+   "microchip with lifetime registration"
+  ],
+  "meet": "Cats and kittens can be met at the adoption center in Dundee, Michigan, Tuesday through Saturday during regular hours; dogs and fostered cats by appointment."
  },
  {
   "org": "Cat Tail Kitties",
@@ -430,8 +586,34 @@
   "about": "Los Gatos Foster Animals is a 501(c)(3) cat rescue serving the Flint, Michigan area that rescues and adopts out cats and kittens from foster homes. It provides medical care and socialization and lists adoptable cats on its site and on Petfinder. Volunteers are most needed for the Kitty City room at the Flint PetSmart, covering weekly or monthly clean and cuddle days, and people interested in fostering are asked to call the office phone. An adoption application is available online.",
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Submit the adoption application",
+   "A volunteer reaches out within 24 to 72 hours",
+   "Meet the cat at the weekend adoption event at PetSmart in Flint or through the foster home",
+   "Pay the $150 adoption fee"
+  ],
+  "fees": "$150 per cat",
+  "included": [
+   "spay or neuter",
+   "vaccinations",
+   "FIV/FeLV testing",
+   "microchip",
+   "flea prevention",
+   "deworming"
+  ],
+  "hours": "Adoption events every weekend (excluding some holidays), 12pm-5pm at PetSmart Flint",
+  "meet": "Weekend adoption events at the Flint PetSmart, including the Kitty City in-store cat room.",
+  "email_main": "losgatosfosteranimals@gmail.com",
+  "phone": "810-658-7917",
+  "mailing": "PO Box 441, Davison, MI 48423",
+  "zip": "48423",
+  "volunteer_url": "https://www.losgatosfosteranimals.org/foster-volunteer",
+  "foster_terms": "Fosters house cats at home; the rescue pays all vetting expenses",
+  "volunteer_roles": [
+   "clean and cuddle days in the Kitty City room"
+  ]
  },
  {
   "org": "Brave Hearts Rescue",
@@ -447,8 +629,15 @@
   "about": "Brave Hearts Rescue is a 501(c)(3) animal rescue in Grand Rapids, Michigan whose mission is to save homeless and at-risk pets by giving them safety, compassionate care and a path to loving forever homes. Adoptable dogs are listed through Shelterluv, and the adoptions page links to adoption and foster applications and shows a long list of adopted animals. People who want to foster a dog or a cat fill out the foster application.",
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "BraveHeartsRescueUSA@gmail.com",
+  "donate_url": "https://www.braveheartsrescue.org/donate",
+  "services": [
+   "spay and neuter initiatives",
+   "community education",
+   "long-term care for special needs pets"
+  ]
  },
  {
   "org": "Snaggletooth Cat Rescue",
@@ -458,13 +647,28 @@
   "adopt_url": "https://www.snaggletoothcatrescue.com/adopt-a-cat",
   "apply_url": "https://www.snaggletoothcatrescue.com/adopt-a-cat",
   "animals": "Cats",
-  "serves": "Ingham County, Michigan and beyond",
+  "serves": "Ingham County, Michigan and a 20-mile radius around Lansing",
   "foster_based": true,
   "about": "Snaggletooth Cat Rescue is a not-for-profit cat rescue in Lansing, Michigan serving Ingham County and beyond. Its foster kitties and adoptable cats and kittens are listed on its adopt page, which also lays out a step-by-step adoption process and an online application. The group takes donations by PayPal and Venmo and asks supporters for items from its Amazon and Chewy wishlists to send straight to its foster cats.",
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Submit the online adoption application",
+   "An admin calls to talk and sets up a meet-and-greet",
+   "Meet the cat with your household; if it is a match you can take the cat home that day or arrange delivery",
+   "Finalize paperwork; the rescue follows up at two and four weeks"
+  ],
+  "fees": "$170",
+  "included": [
+   "spay or neuter",
+   "vaccinations",
+   "full medical records"
+  ],
+  "founded": 2025,
+  "donate_url": "https://www.snaggletoothcatrescue.com/donate",
+  "sources": "High-risk, high-kill shelters"
  },
  {
   "org": "Cassie's Kitten Cradle",
@@ -491,8 +695,23 @@
   ],
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "$100",
+  "included": [
+   "spay or neuter",
+   "age-appropriate vaccinations",
+   "microchip"
+  ],
+  "focus": "Cats and kittens, fostered and rehomed in Northern Michigan",
+  "serves": "Northern Michigan",
+  "volunteer_roles": [
+   "adoption events at Petco",
+   "fostering",
+   "sharing adoptable cats on social media"
+  ],
+  "foster_url": "https://cassieskittencradle.org/",
+  "volunteer_url": "https://cassieskittencradle.org/"
  },
  {
   "org": "Barry County Humane Society",
@@ -516,8 +735,11 @@
   ],
   "state": "MI",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.barrycountyhumane.org/adoption-form",
+  "fees": "Typically $100 to $150 per cat",
+  "donate_url": "https://www.barrycountyhumane.org/donate"
  },
  {
   "org": "Heaven's Half Acre Rescue and Sanctuary",
@@ -567,10 +789,25 @@
   ],
   "ein": "382733396",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2014-03",
-  "zip": "48237"
+  "zip": "48237",
+  "process": [
+   "Submit the online adoption application",
+   "TCCR reviews and approves applicants",
+   "Approved applicants get first chance at dogs as they finish evaluation and medical care",
+   "Meet the dog; adopters in Michigan or the Toledo area with chain link or privacy fencing"
+  ],
+  "founded": 1986,
+  "included": [
+   "exam",
+   "updated shots",
+   "heartworm testing and treatment when needed",
+   "spay or neuter",
+   "microchip"
+  ],
+  "adopt_area_rule": "Michigan and the Toledo, Ohio area"
  },
  {
   "state": "MI",
@@ -1178,9 +1415,10 @@
   ],
   "ein": "461645517",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
-  "irs_since": "2013-03"
+  "irs_since": "2013-03",
+  "apply_url": "https://www.happyheartsfelinesanctuary.org/adoptable-cats.html"
  },
  {
   "state": "MI",
@@ -1484,9 +1722,16 @@
   ],
   "ein": "824867371",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
-  "irs_since": "2021-02"
+  "irs_since": "2021-02",
+  "meet": "After the vet check, the rescue sets up a meet and greet where the whole household meets the animal, followed by a home visit.",
+  "home_visit": true,
+  "requirements": [
+   "vet check of current and past animals' care",
+   "meet and greet with the whole household",
+   "home visit"
+  ]
  },
  {
   "state": "MI",
@@ -1508,10 +1753,20 @@
   ],
   "ein": "830435573",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2015-10",
-  "zip": "48116"
+  "zip": "48116",
+  "meet": "Cats can be seen at the Petco cat adoption center at Green Oak Mall, with occasional adoption events at Pet Supplies Plus in South Lyon.",
+  "focus": "Cats and dogs from Michigan-based shelters, placed through foster homes",
+  "mailing": "PO Box 1034, Brighton, MI 48116",
+  "included": [
+   "spay or neuter",
+   "vaccinations",
+   "FeLV/FIV test for cats",
+   "heartworm negative and on prevention for dogs",
+   "microchip"
+  ]
  },
  {
   "state": "MI",
@@ -1671,10 +1926,11 @@
   ],
   "ein": "834411652",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2019-05",
-  "zip": "48202"
+  "zip": "48202",
+  "donate_url": "https://www.paypal.com/donate/?hosted_button_id=TLRHCLS2C62AW"
  },
  {
   "state": "MI",
@@ -1919,10 +2175,15 @@
   "about": "Joanne's Ark Rescue is a 501(c)(3) in East Leroy, Michigan that takes in abandoned, abused, neglected and unwanted cats and kittens. Animals get their medical needs met, including spay or neuter, vaccinations and flea preventatives, before adoption. The site says the group saved 87 dogs and cats in 2025 and now focuses solely on felines. People who want to adopt a cat near East Leroy can start from the adopt page.",
   "ein": "853711472",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2024-07",
-  "zip": "49051"
+  "zip": "49051",
+  "process": [
+   "Contact the rescue about its current cats and kittens",
+   "The rescue screens applicants for pre-adoption (foster) or permanent homes"
+  ],
+  "special": "Cats and kittens that were abused or abandoned; pre-adoption (foster) option offered"
  },
  {
   "state": "MI",
@@ -1945,17 +2206,20 @@
   ],
   "about": "Against All Odds Cat Rescue in Lansing, Michigan is a foster-based 501(c)(3) that rescues disabled cats, cats with injuries or medical ailments, and senior cats that might otherwise be euthanized in a standard shelter. It vets, treats and socializes each cat before adoption, then interviews adopters and matches on personality and needs, teaching them any daily care a cat requires. The group runs on donations and volunteers, and its adoptable cats are also listed on Petfinder.",
   "process": [
-   "Look at the adoption-ready cats on the adopt page or Petfinder",
-   "Apply and interview with the rescue",
-   "The rescue matches by personality, needs and special requests",
-   "Learn any special care the cat needs before it goes home"
+   "Complete the adoption survey on the website",
+   "A volunteer reaches out with questions and answers about the cat",
+   "Meet the cat and its foster at a local pet store",
+   "Adopt the cat at that meeting if it is a match"
   ],
   "ein": "854173849",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2021-03",
-  "zip": "48908"
+  "zip": "48908",
+  "apply_url": "https://www.aaocatrescue.com/adopt",
+  "paused": "Temporarily closed to new intakes since 07/01/2026 due to low funds (seen on site 2026-12-09)",
+  "meet": "After the adoption survey, a volunteer arranges a meet with the foster cat at a local pet store, and most people adopt at that meeting."
  },
  {
   "state": "MI",
@@ -2293,10 +2557,16 @@
   "about": "Black Cat Society is a 501(c)(3) in Lake Orion, Michigan responsible for the care, health and adoption of the adoptable cats living at the Black Cat Beanery cat cafe, working with its rescue partner Pawsitive Cause. Visitors can book a session to spend time with the cats, and anyone wanting to adopt tells the staff, who walk them through an application. The group does not take in owner-surrendered cats and has no intake facilities.",
   "ein": "932874340",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2023-09",
-  "zip": "48360"
+  "zip": "48360",
+  "process": [
+   "Tell any staff member at Black Cat Beanery that you want to adopt one of the cats",
+   "Staff give you the adoption application",
+   "Staff walk you through the rest of the adoption process"
+  ],
+  "special": "Cats live in the Black Cat Beanery cat cafe and are provided by approved rescue partners; the cafe does not take in cats"
  },
  {
   "state": "MI",
@@ -2320,10 +2590,26 @@
   "about": "Roscoe Rescue in Roscommon County, Michigan is a 501(c)(3) cat rescue that cares for homeless cats and kittens through trapping, spay and neuter, vaccinations and rehabilitation in foster homes, with the goal of reducing stray and feral cats. Its adoptable cats are fully vetted, and the adoption fee is $100. The site highlights long-term residents that have waited a year or more, and fosters get all vet care, food, litter and supplies from the rescue.",
   "ein": "933096099",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2024-08",
-  "zip": "48653"
+  "zip": "48653",
+  "phone": "989-889-5776",
+  "fee_table": [
+   {
+    "who": "Adult cats",
+    "fee": "$75"
+   },
+   {
+    "who": "Kittens",
+    "fee": "$100"
+   },
+   {
+    "who": "Cats (standard fee)",
+    "fee": "$100"
+   }
+  ],
+  "special": "Occasionally takes in dogs; adoption fees for dogs vary"
  },
  {
   "state": "MI",
