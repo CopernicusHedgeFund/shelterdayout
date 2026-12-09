@@ -5293,8 +5293,16 @@
   "ein": "812005486",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Grand Prairie Cat Crew has helped cats in Grand Prairie, Texas since 2015. Its volunteers foster animals for adoption, give veterinary support to at-risk and stray animals, and run a monthly food program with shelters and water for outdoor cat colonies. The site also explains trap-neuter-return through Grand Prairie Animal Services, where cats are ear-tipped, spayed or neutered and given a rabies vaccine at no cost to city residents.",
+  "focus": "outdoor cats, TNR support, foster for adoption",
+  "adopt_url": "https://www.petfinder.com/member/us/tx/grand-prairie/grand-prairie-cat-crew-tx2201/",
+  "services": [
+   "trap-neuter-return help",
+   "colony feeding program",
+   "veterinary support for stray cats"
+  ]
  },
  {
   "org": "The Animal Cause",
@@ -5443,12 +5451,16 @@
   "animals": "Dogs, Cats",
   "serves": "Killeen and Harker Heights, Texas",
   "nonprofit": "501(c)(3)",
-  "transport": "Primary goal is transporting animals from shelters and fosters to rescues or adoptive homes",
+  "transport": "moves animals from shelters and foster homes to rescues or adoptive homes",
   "ein": "813505832",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Helping Every Animal Rescue and Transport of Texas, known as HEART of TX, is a 501(c)(3) in the Killeen and Harker Heights area. Its main work is transport: moving domestic animals from shelters and fosters to rescues or adoptive homes to ease shelter crowding. It also does some rescue and says it wants to build a state and national outreach program and teach responsible ownership.",
+  "focus": "animal transport from shelters to rescues and adopters",
+  "email_main": "transports@heartoftx.org",
+  "facebook_url": ""
  },
  {
   "org": "Wendy's Misfits Animal Rescue",
@@ -5457,18 +5469,21 @@
   "adopt_url": "https://wendysmisfitsanimalrescue.com/adoptable-pets",
   "foster_url": "https://wendysmisfitsanimalrescue.com/foster",
   "volunteer_url": "https://wendysmisfitsanimalrescue.com/volunteer",
-  "phone": "(936) 225-0773",
+  "phone": "936-225-0773",
   "animals": "Dogs, Cats",
   "nonprofit": "501(c)(3)",
-  "serves": "Lufkin area, Texas",
+  "serves": "Lufkin and Angelina County, Texas",
   "services": [
-   "Spay/neuter assistance"
+   "spay/neuter help",
+   "community education"
   ],
   "ein": "813544232",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Wendy's Misfits Animal Rescue is a nonprofit in Lufkin, Texas working to end abandoned, abused and neglected animals and cat and dog overpopulation in its county. The group runs fundraisers, community events and public education, lists adoptable pets and posts downloadable adoption and foster applications. Completing an adoption application is the first step to adopting.",
+  "focus": "abandoned and neglected dogs and cats, spay/neuter help"
  },
  {
   "org": "Day of the Dogs",
@@ -5603,8 +5618,34 @@
   "ein": "820929238",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "TAGG Rescue, short for Tornado Alley Gentle Giants, is a volunteer-run, foster-based rescue for large-breed dogs in Willow Park, Texas. It pulls dogs from high-kill shelters across Texas, gives them medical treatment and behavior support, and matches each with a vetted adopter or foster. Its website lists available dogs, adoption and foster applications and a FAQ.",
+  "focus": "large-breed dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Texas and surrounding regions",
+  "sources": "high-kill shelters across Texas",
+  "email_main": "info@taggrescue.org",
+  "adopt_url": "https://taggrescue.org/dogs",
+  "apply_url": "https://taggrescue.org/adopt",
+  "foster_url": "https://taggrescue.org/foster",
+  "volunteer_url": "https://taggrescue.org/volunteer",
+  "requirements": [
+   "minimum age 21",
+   "stable living situation",
+   "able to provide veterinary care",
+   "time for training and exercise",
+   "agree to a home visit",
+   "commit to the dog for life"
+  ],
+  "home_visit": true,
+  "foster_terms": "TAGG covers medical expenses and provides food, supplies and 24/7 support; flexible time commitment",
+  "process": [
+   "Browse the available dogs",
+   "Fill out the online adoption application, or print one and email it",
+   "Agree to a home visit"
+  ]
  },
  {
   "org": "Weatherford Whiskers",
@@ -5755,14 +5796,19 @@
   "apply_url": "https://harleysangelssanctuary.org/adoption-form-1",
   "foster_url": "https://harleysangelssanctuary.org/fostering",
   "volunteer_url": "https://harleysangelssanctuary.org/volunteer-1",
-  "animals": "Dogs",
+  "animals": "Dogs, Cats",
   "foster_terms": "Short-term or forever fostering; all financial responsibility stays with Harley's",
-  "special": "Overbred and neglected dogs; some forever fosters",
+  "special": "lifelong residence for animals that cannot be adopted",
   "ein": "822197323",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Harley's Angels Sanctuary in Florence, Texas gives homeless dogs and cats care in climate-controlled cottages with play yards, hoping each finds a foster or forever home. Unlike a typical rescue it also gives lifelong residence to animals that cannot be fostered or adopted, many of them seniors. It offers urgent medical care, a raw meal plan, training and socialization, and is funded entirely by individual donations. The site has an adoption form and a fostering page.",
+  "focus": "sanctuary with lifelong care, senior animals, medical cases",
+  "donate_url": "https://harleysangelssanctuary.org/donate-now-1",
+  "events_url": "https://harleysangelssanctuary.org/events-1",
+  "sources": "animal control and homeless animals in the community and from across Texas"
  },
  {
   "org": "Sweet Barks Senior Sanctuary",
@@ -5770,15 +5816,17 @@
   "url": "https://sweetbarksseniors.com",
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
-  "phone": "817 473 2244",
+  "phone": "817-473-2244",
   "email_main": "Sweet.Barks@yahoo.com",
-  "special": "Senior and special needs pets with high medical expenses",
+  "special": "high medical needs and limited time",
   "zip": "76063",
   "ein": "822114535",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Sweet Barks Senior Sanctuary is a 501(c)(3) in Mansfield, Texas that cares for old and special-needs dogs most rescues turn away, including those with high medical costs and limited time. It describes itself as a retirement home that aims to give each animal a healthy, happy life. The website is being updated and gives a phone number and email for contact.",
+  "focus": "senior and special-needs dogs, sanctuary"
  },
  {
   "org": "Easthaven Dog Rescue",
@@ -6001,7 +6049,7 @@
  },
  {
   "org": "Animal Rescue Crusaders of Texas",
-  "city": "Parker",
+  "city": "Plano",
   "url": "https://arcrescuetx.org/",
   "adopt_url": "https://arcrescuetx.org/adoptable-cats",
   "apply_url": "https://arcrescuetx.org/adopt",
@@ -6009,12 +6057,29 @@
   "animals": "Cats",
   "foster_based": true,
   "email_main": "arcrescuetx@gmail.com",
-  "serves": "Dallas-Fort Worth",
+  "serves": "Dallas metroplex adoptions",
   "state": "TX",
   "ein": "824855733",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Animal Rescue Crusaders of Texas, or ARC, is an all-volunteer cat rescue in Plano serving the Dallas-Fort Worth area. It takes in abandoned, surrendered and at-risk cats from anywhere in Texas, and every cat is examined, vaccinated, spayed or neutered, microchipped and fostered in a home, since the group has no shelter building. ARC reports 284 animals rescued in 2025 and adopts only in the Dallas metroplex.",
+  "focus": "cats from across Texas, foster-based",
+  "nonprofit": "501(c)(3)",
+  "placed": "284 animals rescued in 2025",
+  "adopt_area_rule": "adoptions only in the Dallas metroplex",
+  "volunteer_url": "https://arcrescuetx.org/volunteer",
+  "included": [
+   "exam",
+   "vaccines",
+   "spay/neuter",
+   "microchip"
+  ],
+  "foster_terms": "vet care, guidance, and supplies when available; fosters give a safe indoor space, daily care and transport to vet visits",
+  "process": [
+   "Browse the adoptable cats",
+   "Submit a no-obligation adoption application"
+  ]
  },
  {
   "org": "Endless Pawsabilities",
