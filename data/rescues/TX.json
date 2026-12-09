@@ -12113,9 +12113,23 @@
   "donate_url": "https://pawsitiveplacerescue.com/donate",
   "animals": "Dogs",
   "phone": "(903) 805-4880",
-  "about": "Pawsitive Place Rescue is a newly formed nonprofit based in Tyler, Texas that rescues, rehabilitates and rehomes dogs that have experienced neglect, abuse or abandonment. Its site lists available dogs, an adoption process page, foster and volunteer sign-ups, resources and tips for adopters, and donation levels such as $40 for vaccinations and $100 for spay or neuter surgery. The group says it stays in contact with adopters after adoption to assist with the new pet.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "Pawsitive Place Rescue is a Texas nonprofit and 501(c)(3) public charity based in Tyler that rescues, rehabilitates and rehomes dogs who have faced neglect, abuse or abandonment. Dogs are made healthy and socialized before adoption, and the site posts available dogs with an online adoption application and a gallery of recent adoptions, with more than nine dogs adopted in the last three weeks of November 2026. It also takes foster and volunteer applications and raises funds with a 5K event.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Dogs that have faced neglect, abuse or abandonment",
+  "serves": "Tyler and East Texas",
+  "nonprofit": "501(c)(3)",
+  "adopt_url": "https://pawsitiveplacerescue.com/adopt",
+  "apply_url": "https://pawsitiveplacerescue.com/adoption-application-form?id=170",
+  "foster_url": "https://pawsitiveplacerescue.com/foster",
+  "volunteer_url": "https://pawsitiveplacerescue.com/volunteer",
+  "process": [
+   "Browse the available dogs and choose one",
+   "Fill out the online adoption application thoroughly and honestly",
+   "The rescue reviews it to match the dog to a suitable home",
+   "Complete the adoption"
+  ],
+  "placed": "nine dogs adopted in the last three weeks of November 2026"
  },
  {
   "state": "TX",
@@ -12167,16 +12181,26 @@
   "irs_since": "2015-03",
   "zip": "75075",
   "url": "https://www.dfwpurebredrescue.org/",
-  "adopt_url": "https://www.dfwpurebredrescue.org/",
-  "apply_url": "https://www.dfwpurebredrescue.org/",
-  "foster_url": "https://www.dfwpurebredrescue.org/",
+  "adopt_url": "https://www.petfinder.com/search/cats-for-adoption/?shelter_id%5B0%5D=TX990&sort%5B0%5D=recently_added",
+  "apply_url": "https://www.dfwpurebredrescue.org/adopt.html",
+  "foster_url": "https://www.dfwpurebredrescue.org/volunteer.html",
   "animals": "Cats",
   "foster_based": true,
   "email_main": "rescue@dfwpurebredrescue.org",
   "foster_terms": "Rescue teaches fosters and supplies food, litter, equipment and all medications",
-  "about": "DFW Purebred & Domestic Cat Rescue rescues cats and kittens every day, from registered purebreds to former alley cats, and places them through an online adoption application. Because demand is high there is always a waiting list for purebred cats and kittens. The group relies on foster volunteers, whom it trains and supplies with food, litter, equipment and medication, and it accepts supply donations at the East Plano PetSmart and online through wish lists. A surrender page and a Seniors for Seniors program are also listed.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "DFW Purebred & Domestic Cat Rescue is an all-volunteer cat rescue in the Dallas-Fort Worth area, listed in Plano, that places everything from registered purebreds to former alley cats and tiny orphan kittens. Its available cats are listed on its own Petfinder page, and applicants fill out a detailed online adoption application; because there is always a waiting list for purebred cats and kittens, it advises applying early. It also recruits foster homes and volunteers for its adoption locations.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Registered purebred cats and domestic cats and kittens",
+  "serves": "Dallas-Fort Worth, Texas",
+  "volunteer_url": "https://www.dfwpurebredrescue.org/volunteer.html",
+  "special": "Senior cats listed separately; waiting list for purebred cats and kittens",
+  "process": [
+   "Look at available cats and kittens on its Petfinder listing",
+   "Complete the detailed online adoption application",
+   "Wait for volunteers to review it, which can take a few days",
+   "Be matched with a cat or join the waiting list for purebreds"
+  ]
  },
  {
   "state": "TX",
@@ -12186,20 +12210,32 @@
   "source": "irs",
   "irs_since": "1998-04",
   "url": "https://www.dalpal.com/",
-  "apply_url": "https://dalpal.com/contact-us.html",
+  "apply_url": "https://www.dalpal.com/contact-us.html",
   "animals": "Dogs",
-  "focus": "Dalmatians",
+  "focus": "Dalmatians from shelters and pounds",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "mailing": "P.O. Box 866081, Plano, TX 75086-6081",
+  "mailing": "P. O. Box 866081, Plano, TX 75086-6081",
   "zip": "75086",
-  "phone": "(972) 250-3257",
+  "phone": "972-250-3257",
   "email_main": "adoptme@dalpal.com",
-  "sources": "Area animal shelters",
+  "sources": "area animal shelters and pounds, abandoned and stray Dalmatians",
   "special": "Reports $300 to $800 needed per dog to rehabilitate and rehome",
-  "about": "Dalmatian Rescue of North Texas is an all-volunteer 501(c)(3) that rescues hundreds of Dalmatians a year from area animal shelters and relies on volunteers for foster homes, exercise, food and veterinary care. The group says it costs $300 to $800 per dog to rehabilitate and rehome each one. People interested in adopting can call, email or fill out the application form, and the rescue says it will help match a dog to the adopter personality and lifestyle.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "Dalmatian Rescue of North Texas is an all-volunteer 501(c)(3) that rescues abandoned and stray Dalmatians from shelters and pounds, with foster homes caring for the hundreds it rescues each year. The group says it takes $300 to $800 per dog to rehabilitate and rehome each one, and its site lists current Dalmatians by age and temperament. Adopters call or fill out an application, and the group helps match a dog to their personality and lifestyle.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "breeds": [
+   "Dalmatian"
+  ],
+  "serves": "North Texas",
+  "adopt_url": "https://www.dalpal.com/",
+  "placed": "hundreds of Dalmatians a year",
+  "process": [
+   "Read the available Dalmatians on the home page",
+   "Call or email, or fill out the Dalmatian Rescue application form",
+   "The rescue answers questions and helps match a dog to your lifestyle",
+   "Complete the adoption"
+  ]
  },
  {
   "state": "TX",
@@ -12208,19 +12244,44 @@
   "ein": "300642726",
   "source": "irs",
   "irs_since": "2011-08",
-  "zip": "79424",
+  "zip": "79381",
   "url": "https://www.savinggracelbk.org/",
   "adopt_url": "https://www.savinggracelbk.org/adoptable-dogs",
-  "animals": "Dogs",
+  "animals": "Dogs, Cats",
   "founded": 2009,
-  "focus": "Pit Bulls and bully breeds, though it helps every breed",
+  "focus": "Dogs and cats at a rescue facility near Lubbock, with transport adoptions",
   "services": [
-   "spay/neuter, microchip and vaccination education",
-   "assists the Lubbock city shelter"
+   "education program (Paws & Think)"
   ],
-  "about": "Saving Grace Rescue LBK in Lubbock, Texas was founded by a group of friends in 2009 to advocate for Pit Bulls and now helps dogs of every breed. Its stated aims are to relieve suffering through rescue and adoption into stable forever homes, to assist the Lubbock city shelter and shelters in surrounding communities, and to educate the public about spay and neuter, microchipping, vaccination and breed perception. The site lists adoptable dogs and cats, found dogs and happy endings.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "Saving Grace Rescue LBK is a dog and cat rescue with a facility at Wilson, Texas near Lubbock that treats rescue as ending only when each animal finds a stable forever home. It lists adoptable dogs and cats and found dogs, with separate dog and cat applications. Texas adoptions cost $225 for dogs and $125 for cats, and out-of-state adopters pay a $500 to $600 transport fee and meet the animal by video interview.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "serves": "Texas, with transport to out-of-state adopters",
+  "address": "1030 County Road 1, Wilson, TX 79381",
+  "hours": "By appointment Mon-Sat 9:00 am to 12:00 pm",
+  "fees": "Texas adoption fee $225 for dogs and $125 for cats; transport adoption fee $500 to $600",
+  "fee_table": [
+   {
+    "who": "Dog (Texas)",
+    "fee": "$225"
+   },
+   {
+    "who": "Cat (Texas)",
+    "fee": "$125"
+   },
+   {
+    "who": "Transport adoption",
+    "fee": "$500-600"
+   }
+  ],
+  "transport": "Out-of-state adopters go through Project Freedom Ride transport.",
+  "meet": "Local adopters are contacted to arrange a meet and greet; out-of-state adopters get a video interview.",
+  "process": [
+   "Fill out the dog or cat adoption application",
+   "Local adopters are contacted to arrange a meet and greet; out-of-state adopters get a video interview",
+   "Pay the Texas fee or the transport adoption fee",
+   "Transport through Project Freedom Ride for out-of-state adopters"
+  ]
  },
  {
   "state": "TX",
@@ -12244,8 +12305,23 @@
   "irs_since": "2024-12",
   "zip": "76016",
   "url": "https://www.mommasfriendsrescue.org/",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs",
+  "foster_based": true,
+  "focus": "Neglected dogs in the DFW area",
+  "serves": "Dallas-Fort Worth area, Texas",
+  "nonprofit": "501(c)(3)",
+  "adopt_url": "https://www.mommasfriendsrescue.org/available-animals",
+  "apply_url": "https://www.mommasfriendsrescue.org/adopt",
+  "foster_url": "https://www.mommasfriendsrescue.org/foster",
+  "donate_url": "https://www.mommasfriendsrescue.org/donate",
+  "about": "Momma & Friends Rescue is a small registered 501(c)(3) rescue helping place neglected dogs in the DFW area, listed in Arlington, Texas. Its mission is to protect and advocate for animals in need and build a community where animals are treated with respect and kindness. The site lists available animals, takes adoption and foster applications, and is currently looking for dedicated foster homes. Donations of supplies can go through its Amazon wishlist.",
+  "process": [
+   "Look at the available animals",
+   "Submit the adoption application",
+   "The rescue reviews it and arranges the adoption"
+  ]
  },
  {
   "state": "TX",
@@ -12282,8 +12358,22 @@
   "zip": "75712",
   "url": "https://lonestartransportdogs.godaddysites.com/",
   "animals": "Dogs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "focus": "Homeless, abused and unwanted dogs and puppies from East Texas, adopted through a New Jersey partner rescue",
+  "serves": "East Texas dogs transported to New Jersey for adoption",
+  "nonprofit": "501(c)(3)",
+  "transport": "Dogs make the journey from East Texas to a partner rescue in New Jersey, where they are adopted.",
+  "foster_terms": "Fosters receive all veterinary care, food and puppy pads from the rescue.",
+  "adopt_url": "https://lonestartransportdogs.godaddysites.com/about-us",
+  "about": "Lone Star Transport Dogs is a foster-based-only dog rescue in East Texas that became a 501(c)(3) on August 17, 2018. It rescues and rehabilitates homeless, abused and unwanted puppies and dogs in East Texas and cares for them in foster homes, then sends them by transport to a partner rescue in New Jersey, where they are adopted into forever homes. The rescue provides all vet care and supplies to its fosters.",
+  "process": [
+   "Dogs are rescued and rehabilitated in East Texas foster homes",
+   "When ready, they are transported to the partner rescue in New Jersey",
+   "Adoption is completed through the partner rescue"
+  ],
+  "founded": 2018
  },
  {
   "state": "TX",
@@ -12385,7 +12475,7 @@
   "url": "http://www.tristatekeeshondrescue.org/",
   "animals": "Dogs",
   "focus": "Keeshonden",
-  "serves": "Texas, Oklahoma, Arkansas and Louisiana region",
+  "serves": "Texas, Oklahoma, Arkansas and Louisiana",
   "home_visit": true,
   "sources": "animal shelters, puppy mills, backyard breeders and families who can no longer keep the dog",
   "transport": "volunteer relay transports called Railroads move Keeshonden between foster homes and rescue groups",
@@ -12397,15 +12487,16 @@
    "a named veterinarian",
    "information on previous dogs"
   ],
-  "about": "Tri-State Keeshond Rescue, based in Conroe, Texas, rescues, rehabilitates and rehomes Keeshond dogs across Texas, Oklahoma, Arkansas and Louisiana. Dogs come from shelters, puppy mills, backyard breeders and families whose situation has changed. Each dog goes into a foster home for evaluation and socialization, gets veterinary care for problems such as heartworm, and is then offered for adoption. The group also arranges relay transport, called Railroads, to move dogs to distant foster homes or other rescues.",
+  "about": "Tri-State Keeshond Rescue rescues, rehabilitates and rehomes Keeshond dogs across Texas, Oklahoma, Arkansas and Louisiana, and is listed in Conroe, Texas. Dogs come from shelters, puppy mills, backyard breeders and families whose circumstances changed, and each goes to a foster home for evaluation and socialization so the group can judge its temperament and health. Donors can help through Kroger Community Rewards and product partners.",
   "process": [
-   "Fill out the adoption form for an available Keeshond",
-   "Provide references, your vet and your history with past dogs",
-   "The rescue does a home visit to check the home is safe",
-   "The dog is adopted after medical and social needs are addressed"
+   "Contact the rescue by email about a Keeshond",
+   "Each dog is evaluated and socialized in a foster home",
+   "Match the dog to a suitable adopter and complete the adoption"
   ],
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "email_main": "TSKRescue@gmail.com",
+  "donate_url": "http://www.tristatekeeshondrescue.org/page14.html"
  },
  {
   "state": "TX",
@@ -12593,17 +12684,24 @@
   "adopt_url": "https://wilmasdogs.com/pets/",
   "donate_url": "https://wilmasdogs.com/donate/",
   "animals": "Dogs, Cats",
-  "focus": "no-kill halfway house for dogs and cats",
+  "focus": "Dogs and cats in need, including special-needs pets",
   "nonprofit": "501(c)(3)",
-  "phone": "936-714-1547",
+  "phone": "+1 (832) 352-0114",
   "email_main": "mrkspetrescue@yahoo.com",
   "transport": "offers transport services for dogs and cats",
   "services": [
-   "pet sitting",
-   "partner foster program"
+   "pet sitting"
   ],
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "serves": "Cleveland, Texas area",
+  "apply_url": "http://zlw.ivg.temporary.site/website_7f382962/online_adoption_form.pdf",
+  "about": "Mr. K's Pet Shelter is a 501(c)(3) not-for-profit dog and cat shelter in Cleveland, Texas, named for a mange-ridden dog a mother and daughter rescued over twenty years ago. The site lists adoptable dogs and cats by size and needs and features a pet of the month and a spokesdog, Chopper, a Schnauzer who lost the use of his back legs. It offers an adoption form, a wish list, a donation page and a pet sitting service.",
+  "process": [
+   "Browse the adoptable dogs and cats",
+   "Fill out the adoption form",
+   "The shelter contacts you to arrange the adoption"
+  ]
  },
  {
   "state": "TX",
@@ -12614,21 +12712,34 @@
   "irs_since": "2026-06",
   "zip": "79705",
   "url": "https://www.pilarofgrace.com/",
-  "adopt_url": "https://www.pilarofgrace.com/adopt",
+  "adopt_url": "https://www.pilarofgrace.com/available-pets",
   "foster_url": "https://www.pilarofgrace.com/foster",
   "volunteer_url": "https://www.pilarofgrace.com/volunteer",
   "donate_url": "https://www.pilarofgrace.com/donate",
   "nonprofit": "501(c)(3)",
-  "serves": "Permian Basin",
+  "serves": "Midland and the Permian Basin, Texas",
   "facebook_url": "https://www.facebook.com/share/19EiaMaakt/",
   "instagram_url": "http://instagram.com/pilarofgraceanimalrescue",
   "services": [
-   "rescue/surrender intake",
-   "rehabilitation",
-   "sponsorship"
+   "animal intake requests"
   ],
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "focus": "Animals in crisis in the Permian Basin",
+  "included": [
+   "medical care",
+   "vaccinations",
+   "rehabilitation",
+   "behavioral support"
+  ],
+  "about": "Pilar of Grace Animal Rescue and Recovery is a 501(c)(3) rescue in Midland serving the Permian Basin that saves animals who have been abandoned, neglected, injured or left without care. Animals receive medical care, vaccinations, rehabilitation and behavioral support before adoption, and the site lists available pets with an intake page and foster and volunteer programs. It was started to give animals a place to recover before finding homes.",
+  "process": [
+   "Browse the available pets",
+   "Submit an adoption application",
+   "The rescue reviews the application and arranges the adoption of the vetted animal"
+  ]
  },
  {
   "state": "TX",
@@ -12644,7 +12755,7 @@
   "services": [
    "pet food help for elderly, disabled and low-income owners"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05"
  },
  {
