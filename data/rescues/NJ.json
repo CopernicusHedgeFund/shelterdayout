@@ -6111,7 +6111,7 @@
   "city": "Hewitt",
   "ein": "990782558",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.bestfrienddogrescue.com/",
   "adopt_url": "https://www.bestfrienddogrescue.com/adopt",
@@ -6124,7 +6124,49 @@
    "Adopters must be 21 or older"
   ],
   "email_main": "bestfrienddogrescuenj@gmail.com",
-  "phone": "973-464-5592"
+  "phone": "973-464-5592",
+  "about": "Best Friend Dog Rescue is a foster-based 501(c)(3) dog rescue in New Jersey, listed in Hewitt. It was founded in response to unwanted dogs and puppies being euthanized or abandoned, and says it has rescued and rehomed thousands of dogs. It is not a shelter; dogs live in foster homes. Fees depend on age, with discounts for military, veterans, law enforcement, first responders and seniors, and adopters must be 21 or older.",
+  "fees": "Seniors 8+ $200; 6-7 years $250; 4-5 years $350; 3 years $450; 1-2 years $525; puppies 2-11 months $550",
+  "fee_table": [
+   {
+    "who": "Seniors 8 and older",
+    "fee": "$200"
+   },
+   {
+    "who": "Adults 6 to 7 years",
+    "fee": "$250"
+   },
+   {
+    "who": "Dogs 4 to 5 years",
+    "fee": "$350"
+   },
+   {
+    "who": "Dogs 3 years",
+    "fee": "$450"
+   },
+   {
+    "who": "Young dogs 1 to 2 years",
+    "fee": "$525"
+   },
+   {
+    "who": "Puppies 2 to 11 months",
+    "fee": "$550"
+   }
+  ],
+  "hold_deposit": "$100 refundable deposit for puppies too young to be spayed or neutered, returned on proof of surgery",
+  "apply_url": "https://www.bestfrienddogrescue.com/adopt",
+  "process": [
+   "Fill in the online adoption application naming the dog (adopters must be 21 or older)",
+   "Rescue reviews the application",
+   "Meet the dog and adopt"
+  ],
+  "partner_locations": [
+   {
+    "name": "PetSmart adoption events",
+    "city": "Union",
+    "when": "periodic Saturdays"
+   }
+  ]
  },
  {
   "state": "NJ",
@@ -6132,7 +6174,7 @@
   "city": "Oakland",
   "ein": "814743943",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.realdogrescue.org/",
   "adopt_url": "https://www.realdogrescue.org/adopt",
@@ -6141,7 +6183,19 @@
   "donate_url": "https://www.realdogrescue.org/donate",
   "animals": "Dogs",
   "foster_based": true,
-  "serves": "Foster homes sought in NJ, NY, CT and PA"
+  "serves": "Foster homes sought in NJ, NY, CT and PA",
+  "about": "Real Dog Rescue is a 100% donor-funded, foster-based dog rescue in Oakland, New Jersey. It rescues, rehabilitates and rehomes dogs regardless of age, breed or medical condition through foster homes, veterinary care and volunteers, and is looking for fosters in New Jersey, New York, Connecticut and Pennsylvania. Its adoptable dogs are posted on Adopt a Pet and Petfinder, and adopters apply through an online adoption application.",
+  "volunteer_roles": [
+   "adoption events and fundraisers",
+   "transport",
+   "photography",
+   "fundraising"
+  ],
+  "process": [
+   "Read the adoption page and fill in the adoption application",
+   "Find dogs on Adopt a Pet and Petfinder",
+   "Rescue matches you with a dog"
+  ]
  },
  {
   "state": "NJ",
@@ -6149,7 +6203,7 @@
   "city": "Allentown",
   "ein": "832800048",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://luckylivescatrescue.com/",
   "adopt_url": "https://luckylivescatrescue.com/adoptable-pets/",
@@ -6157,7 +6211,32 @@
   "foster_url": "https://luckylivescatrescue.com/foster-application/",
   "animals": "Cats",
   "serves": "Monmouth County, NJ",
-  "email_main": "luckylivesrescue@gmail.com"
+  "email_main": "luckylivesrescue@gmail.com",
+  "about": "Lucky Lives Cat Rescue is a 501(c)(3) in Monmouth County, New Jersey, listed in Allentown, started in 2019 for homeless cats and kittens. Its cats and kittens are not caged but kept in foster homes. Adoption fees are $150 for kittens too young to be fixed and $225 for cats and kittens it has spayed or neutered, and a spay/neuter contract is required. A volunteer reviews each application and checks references.",
+  "nonprofit": "501(c)(3)",
+  "founded": 2019,
+  "foster_based": true,
+  "fees": "$150 for kittens not yet old enough to be spayed or neutered; $225 for cats and kittens already fixed; discounts for pairs",
+  "fee_table": [
+   {
+    "who": "Kittens too young to be spayed/neutered",
+    "fee": "$150"
+   },
+   {
+    "who": "Cats and kittens spayed or neutered by the rescue",
+    "fee": "$225"
+   }
+  ],
+  "requirements": [
+   "Spay/neuter at the right age, under a contract",
+   "Vet references"
+  ],
+  "process": [
+   "Fill out the adoption application on the website",
+   "A team member reviews it and checks vet and personal references",
+   "Volunteer replies within 24 to 48 hours",
+   "Sign the contract and adopt"
+  ]
  },
  {
   "state": "NJ",
@@ -6165,7 +6244,7 @@
   "city": "Berlin",
   "ein": "471644465",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.4pawsnj.org/",
   "adopt_url": "https://www.4pawsnj.org/adoptable-dogs",
@@ -6184,7 +6263,8 @@
   ],
   "sources": "Stray dogs, owner surrenders and dogs from over-crowded shelters",
   "email_main": "info@4pawsnj.org",
-  "phone": "856-359-4729"
+  "phone": "856-359-4729",
+  "about": "4 Paws Dog Rescue of NJ, in Berlin, has rescued dogs since 2014. It evaluates and takes in dogs from local shelters, stray dogs and owner surrenders, gives them medical care and behavior training in foster homes, and matches them with adopters. Non-senior dogs are $550 and include microchip, spay or neuter, core vaccines, heartworm preventative, a free in-home training session and a welcome gift basket."
  },
  {
   "state": "NJ",
@@ -6192,15 +6272,36 @@
   "city": "Berlin",
   "ein": "332335097",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.allmuttsmatterrescue.org/",
   "adopt_url": "https://www.allmuttsmatterrescue.org/adopting",
   "apply_url": "http://Tinyurl.com/ammradoptapp",
-  "foster_url": "https://www.allmuttsmatterrescue.org/fostering",
-  "volunteer_url": "https://www.allmuttsmatterrescue.org/volunteering",
+  "foster_url": "https://tinyurl.com/ammrfosterapp",
+  "volunteer_url": "https://tinyurl.com/ammrvolunteer",
   "donate_url": "https://www.allmuttsmatterrescue.org/make-a-donation",
-  "animals": "Dogs"
+  "animals": "Dogs",
+  "about": "All Mutts Matter Rescue is a volunteer-run 501(c)(3) dog rescue in Berlin, South Jersey. It pulls dogs of all breeds from overcrowded southern shelters and keeps them in foster homes until adopted, and says it had rescued 434 dogs and adopted out 401 as of May 2026. It places dogs within a three-hour radius of Berlin, NJ. Dogs are up to date on age-appropriate vaccines, and fosters get supplies, food, vet care and a crate.",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "sources": "Overcrowded shelters in the South",
+  "adopt_area_rule": "Within a three-hour radius of Berlin, NJ",
+  "serves": "South Jersey, within 3 hours of Berlin NJ",
+  "placed": "401 dogs adopted of 434 rescued, as of May 2026",
+  "included": [
+   "age-appropriate vaccinations"
+  ],
+  "foster_terms": "Most fosters last 2 to 3 weeks; rescue provides supplies, food, vet care and a crate or pen",
+  "volunteer_roles": [
+   "transport driver",
+   "adoption event help"
+  ],
+  "process": [
+   "Complete the adoption application in full",
+   "Application is reviewed and approved",
+   "Meet-and-greet with family, any resident dogs and the dog",
+   "Adopt a dog that is up to date on vaccines"
+  ]
  },
  {
   "state": "NJ",
@@ -6208,14 +6309,32 @@
   "city": "Farmingdale",
   "ein": "464211411",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.homefreeanimalrescue.com/",
   "adopt_url": "https://www.homefreeanimalrescue.com/adopt.html",
   "volunteer_url": "https://www.homefreeanimalrescue.com/volunteer.html",
   "donate_url": "https://www.homefreeanimalrescue.com/donate.html",
   "animals": "Dogs",
-  "foster_based": true
+  "foster_based": true,
+  "about": "Home Free Animal Rescue in Farmingdale, New Jersey is a 100% foster-based, donation-funded dog rescue. It helps dogs from abandonment, kill shelters and the streets, giving vet care that includes spay or neuter, vaccines and microchipping, and places each dog in a foster home to learn its personality before adoption. It says its adoption process is meant to be simple and affordable. Adoptable dogs are on Petfinder.",
+  "mailing": "P.O. Box 20, Farmingdale, NJ 07727",
+  "zip": "07727",
+  "email_main": "HomeFreeAnimalRescue@gmail.com",
+  "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScczPOWUoaNxJaa0AGOkVxuzBZVODb0VjNKoAQmitrEFkOm2g/viewform",
+  "foster_url": "https://docs.google.com/forms/d/1wFx7CuF6Vu5t2FMfRE7ba8gsjj4zlVURXHw_AjDrcmU/edit",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip"
+  ],
+  "meet": "Email the rescue to set up a meet and greet; it has no public facility.",
+  "foster_terms": "Rescue provides all supplies; fosters help evaluate dogs and transport to vet visits",
+  "process": [
+   "Fill in the adoption application",
+   "View adoptable dogs on Petfinder",
+   "Email to set up a meet and greet with the dog"
+  ]
  },
  {
   "state": "NJ",
@@ -6223,11 +6342,26 @@
   "city": "Farmingdale",
   "ein": "872687524",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.shoresaves.com/",
   "adopt_url": "https://www.petfinder.com/member/us/nj/farmingdale/shore-saves-nj997/",
-  "email_main": "shoresaves@gmail.com"
+  "email_main": "shoresaves@gmail.com",
+  "about": "Shore Saves is a 100% volunteer-run 501(c)(3) dog rescue founded in 2021, based in the Freehold and Farmingdale area of New Jersey. It rescues, rehabilitates and rehomes at-risk local dogs regardless of breed, age or medical needs, and works for spay/neuter and responsible adoption. Adopters submit an online, non-binding application for a specific dog before meeting it, and a volunteer replies within 48 hours.",
+  "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2021,
+  "serves": "Local New Jersey communities",
+  "phone": "848-863-9059",
+  "apply_url": "https://www.shoresaves.com/adopt/adoption-application",
+  "foster_url": "https://docs.google.com/forms/d/e/1FAIpQLSeRZj7fWSULKwT-KrN7g2YHmT4ser2UVgugEaVpbTTDaAjTZg/viewform",
+  "process": [
+   "Submit the online adoption application for a dog",
+   "A volunteer replies within 48 hours to introduce themselves",
+   "Meet the dog in person",
+   "Finish the adoption"
+  ]
  },
  {
   "state": "NJ",
@@ -6235,7 +6369,7 @@
   "city": "Hamilton",
   "ein": "522157757",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.petrescueofmercer.org/",
   "adopt_url": "https://www.petrescueofmercer.org/portfolio",
@@ -6251,7 +6385,24 @@
     "when": "Saturdays 11am-1pm"
    }
   ],
-  "email_main": "PetRescueOfMercer@Gmail.com"
+  "email_main": "PetRescueOfMercer@Gmail.com",
+  "about": "Pet Rescue of Mercer is an all-volunteer rescue in Hamilton, New Jersey for dogs, cats and bunnies. It holds an adoption event every Saturday at the Hamilton Marketplace PetSmart, and offers private meets by email. Adopters fill in an online application with vet references (or two non-family personal references), and volunteers answer by email within a few days. It also runs a foster-your-own-pet program for owners in a crisis.",
+  "foster_based": true,
+  "requirements": [
+   "Vet references, or 2 personal non-family references"
+  ],
+  "volunteer_roles": [
+   "all roles are volunteer; no salaries"
+  ],
+  "process": [
+   "Complete the online adoption application with references",
+   "Volunteers review it and reply by email, which can take a few days",
+   "Meet the animal at the Hamilton PetSmart adoption day, another store or a local park",
+   "Complete the adoption"
+  ],
+  "services": [
+   "foster your own pet program"
+  ]
  },
  {
   "state": "NJ",
@@ -6259,12 +6410,31 @@
   "city": "Manahawkin",
   "ein": "332704038",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.jaysangelshavenofhope.org/",
   "adopt_url": "https://www.jaysangelshavenofhope.org/adopt",
   "volunteer_url": "https://www.jaysangelshavenofhope.org/volunteerfoster",
-  "events_url": "https://www.jaysangelshavenofhope.org/events"
+  "events_url": "https://www.jaysangelshavenofhope.org/events",
+  "about": "Jay's Angels Haven of Hope is a no-kill, all-volunteer rescue in Manahawkin, New Jersey for cats and dogs from overcrowded shelters and owner surrenders. Animals live in foster homes until adopted, and the group sponsors training, medical care and transport for animals that need it. Adopters fill in an adoption application and email it to the rescue; volunteers also do adoption counseling, home and vet checks.",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "email_main": "jaysangels1010@comcast.net",
+  "donate_url": "https://www.jaysangelshavenofhope.org/donate",
+  "sources": "Overcrowded kill-shelters and owner surrenders",
+  "volunteer_roles": [
+   "transport",
+   "adoption counseling and home checks",
+   "event support",
+   "fundraising"
+  ],
+  "foster_terms": "Rescue supplies everything but the love; fosters for medical recovery, moms and litters, shy animals and seniors",
+  "process": [
+   "Pick a dog or cat on the adopt page",
+   "Fill out the adoption application and email it to the rescue",
+   "Application, vet and home checks",
+   "Sign the adoption contract if approved"
+  ]
  },
  {
   "state": "NJ",
@@ -6272,11 +6442,15 @@
   "city": "Sewell",
   "ein": "931993461",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://pawsondeathrow.org",
-  "focus": "Animals pulled from shelters",
-  "donate_url": "https://pawsondeathrow.org/donate/"
+  "focus": "Shelter supply donations and support",
+  "donate_url": "https://pawsondeathrow.org/donate/",
+  "about": "Paws on Death Row is a 501(c)(3) in Sewell, New Jersey that collects food, toys, bedding and supplies and delivers them to shelters across the country. It also sponsors animals, pays for medical care and helps connect pets with homes, and says it is finishing a rescue sanctuary. Its site does not describe an adoption process of its own.",
+  "mailing": "288 Egg Harbor Rd. Ste. 9, Sewell, NJ 08080",
+  "zip": "08080",
+  "phone": "609-293-3479"
  },
  {
   "state": "NJ",
@@ -6284,14 +6458,39 @@
   "city": "Shrewsbury",
   "ein": "452806083",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://pickyourpaw.org/",
   "adopt_url": "https://pickyourpaw.org/adopt/",
   "foster_url": "https://pickyourpaw.org/foster/",
   "events_url": "https://pickyourpaw.org/events/",
   "animals": "Dogs",
-  "founded": 2009
+  "founded": 2009,
+  "about": "Pick Your Paw Animal Rescue is a small volunteer network based in Shrewsbury, New Jersey, active since 2009, that rescues dogs from kill shelters, owner surrenders and transports. It provides spay/neuter, medical treatment, foster homes, training and socialization before placing dogs. It runs an adoption center in the Freehold Raceway Mall with posted weekend hours, and asks adopters to complete a detailed application.",
+  "foster_based": true,
+  "sources": "Kill shelters, owner surrenders and transport vehicles",
+  "address": "Freehold Raceway Mall, lower level below Primark, Freehold, NJ",
+  "mailing": "450 Shrewsbury Plaza #129, Shrewsbury, NJ 07702",
+  "zip": "07702",
+  "hours": "Adoption center: Friday 12-4pm; Saturday and Sunday 12-5pm",
+  "phone": "732-252-9686",
+  "email_main": "pickyourpaw@gmail.com",
+  "volunteer_url": "https://pickyourpaw.org/volunteer/",
+  "donate_url": "https://pickyourpaw.org/donate/",
+  "meet": "At the Pick Your Paw adoption center in the Freehold Raceway Mall, lower level next to Freehold Athletic Club, during posted hours.",
+  "included": [
+   "spay/neuter",
+   "medical treatment"
+  ],
+  "process": [
+   "See a dog and contact the rescue, or ask it to help you find a dog",
+   "Complete the application",
+   "Meet and greet the dogs",
+   "Personal and vet references are checked",
+   "Home check",
+   "Sign the adoption contract"
+  ],
+  "home_visit": true
  },
  {
   "state": "NJ",
@@ -6299,7 +6498,7 @@
   "city": "Westfield",
   "ein": "853265151",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.lovinghandscatrescue.com/",
   "adopt_url": "https://www.petfinder.com/member/us/nj/south-river/loving-hands-cat-rescue-nj999/",
@@ -6309,7 +6508,30 @@
   "phone": "732-554-1482",
   "email_main": "lovinghandscatrescue@gmail.com",
   "hours": "Mon-Fri 9am-8pm, Sat 9am-4pm, by appointment",
-  "meet": "Visits by appointment"
+  "meet": "Visits by appointment",
+  "about": "Loving Hands Cat Rescue runs a cat and kitten shelter at South River, New Jersey, with a Westfield listing, and places cats in homes after screening adopters. Every cat is vet checked, FIV/FeLV tested and vaccinated, and volunteers socialize each cat and evaluate its temperament to match it with the right home. Visits are by appointment, and adoptable cats are on Petfinder. It raises money through events such as a Tricky Tray.",
+  "address": "69A Whitehead Ave, South River, NJ 08882",
+  "zip": "08882",
+  "serves": "South River, NJ and neighboring areas on request",
+  "included": [
+   "vet check",
+   "FIV/FeLV test",
+   "vaccinations"
+  ],
+  "volunteer_roles": [
+   "feeding",
+   "socializing",
+   "cleaning",
+   "fundraising"
+  ],
+  "requirements": [
+   "Volunteers 18+"
+  ],
+  "process": [
+   "Look at adoptable cats on Petfinder",
+   "Schedule a visit by appointment",
+   "Adopters are screened to match cat and home"
+  ]
  },
  {
   "state": "NJ",
@@ -6317,7 +6539,7 @@
   "city": "Bridgeton",
   "ein": "463312344",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.sarama.org/",
   "adopt_url": "https://www.sarama.org/adopt",
@@ -6328,7 +6550,16 @@
   "animals": "Dogs, Cats",
   "foster_based": true,
   "serves": "New Jersey, Philadelphia and New York areas",
-  "email_main": "adopt@sarama.org"
+  "email_main": "adopt@sarama.org",
+  "about": "Sarama Animal Rescue is a 100% foster-based rescue for dogs and cats in the New Jersey, Philadelphia and New York areas, listed in Bridgeton. Its adoption process is a short application and, if selected, a meet-and-greet, followed by an adoption contract. Applications are processed in order, and the rescue shares behavioral information and works to match each applicant with a suitable animal. Fosters get supplies, and the rescue covers vet care.",
+  "foster_terms": "Rescue provides food, crate, leash, treats and other items, and is responsible for all vet care in foster",
+  "adopt_area_rule": "New Jersey, Philadelphia and New York areas",
+  "phone": "",
+  "process": [
+   "Submit the short adoption application",
+   "If selected, meet and greet the animal",
+   "Sign the adoption contract"
+  ]
  },
  {
   "state": "NJ",
@@ -6336,14 +6567,52 @@
   "city": "Bridgeton",
   "ein": "843334680",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.tailsuppawsdownrescue.org/",
-  "adopt_url": "https://www.petfinder.com/member/us/nj/bridgeton/tails-up-paws-down-rescue-nj948/",
+  "adopt_url": "https://www.tailsuppawsdownrescue.org/adoptables",
   "foster_url": "https://www.tailsuppawsdownrescue.org/foster",
   "volunteer_url": "https://www.tailsuppawsdownrescue.org/volunteer",
   "donate_url": "https://www.tailsuppawsdownrescue.org/donations",
-  "email_main": "info@tailsuppawsdownrescue.org"
+  "email_main": "info@tailsuppawsdownrescue.org",
+  "about": "Tails Up Paws Down Rescue is a foster-based 501(c)(3) dog rescue founded in 2019 in Cumberland County, New Jersey, listed in Bridgeton. It is not a shelter. Adoptable dogs are on Petfinder but applications go only through its own website. Approved applicants must travel to Cumberland County to meet the dog, with all family members and resident pets present. Fees run from $350 to $550 by age.",
+  "animals": "Dogs",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2019,
+  "serves": "Cumberland County, New Jersey",
+  "fees": "Puppy to 2 years $550; 2 to 9 years $450; 10+ years $350",
+  "fee_table": [
+   {
+    "who": "Puppy to 2 years",
+    "fee": "$550"
+   },
+   {
+    "who": "Dogs 2 to 9 years",
+    "fee": "$450"
+   },
+   {
+    "who": "Dogs 10+ years",
+    "fee": "$350"
+   }
+  ],
+  "adopt_area_rule": "Applicant must travel to Cumberland County, NJ to meet the dog",
+  "requirements": [
+   "All family members and resident pets present at the meet and greet",
+   "Apply on the rescue's website, not through Petfinder"
+  ],
+  "volunteer_roles": [
+   "transport from shelter to foster home",
+   "transport to vet",
+   "home checks"
+  ],
+  "process": [
+   "Find a dog on Petfinder",
+   "Submit the application on the rescue's website only",
+   "If approved, travel to Cumberland County to meet the dog with the whole household",
+   "Complete the adoption"
+  ],
+  "apply_url": "https://www.tailsuppawsdownrescue.org/adoptables"
  },
  {
   "state": "NJ",
@@ -6351,12 +6620,30 @@
   "city": "Browns Mills",
   "ein": "463468884",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.oneloveanimalrescue.org/",
   "adopt_url": "https://www.oneloveanimalrescue.org/adoptable-pets",
   "apply_url": "https://www.oneloveanimalrescue.org/adoption-application",
-  "foster_url": "https://www.oneloveanimalrescue.org/foster"
+  "foster_url": "https://www.oneloveanimalrescue.org/foster",
+  "about": "One Love Animal Rescue Group is a registered 501(c)(3) network of foster homes and volunteers in New Jersey, with a Browns Mills listing. Its adoptable pets live in foster homes and are brought up to date on age-appropriate vaccines, spayed or neutered and microchipped before adoption. People are encouraged to browse the pets online and meet them at adoption events. It also promotes responsible pet ownership.",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "included": [
+   "age-appropriate vaccinations",
+   "spay/neuter",
+   "microchip"
+  ],
+  "mailing": "P.O. Box 1732, Mt. Laurel, NJ 08054",
+  "zip": "08054",
+  "phone": "856-347-0840",
+  "email_main": "oneloveanimalrescuenj@gmail.com",
+  "events_url": "https://www.oneloveanimalrescue.org/",
+  "process": [
+   "Browse the adoptable pets on the website",
+   "Meet the pet at an adoption event",
+   "Submit the adoption application"
+  ]
  },
  {
   "state": "NJ",
@@ -6364,13 +6651,14 @@
   "city": "Columbia",
   "ein": "861757740",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://bluelinebloodhoundrescue.com",
   "animals": "Dogs",
   "focus": "Bloodhounds",
   "email_main": "bluelinebhr@yahoo.com",
-  "phone": "908-319-6111"
+  "phone": "908-319-6111",
+  "about": "Blue Line Bloodhound Rescue is a 501(c)(3) in Columbia, New Jersey that takes in surrendered young Bloodhounds, evaluates them and gives basic tracking and trailing training for placement with law enforcement and search and rescue teams."
  },
  {
   "state": "NJ",
@@ -6393,11 +6681,18 @@
   "city": "Pompton Plains",
   "ein": "394660959",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.allforthepawsanimalrescue.org/",
   "events_url": "https://www.allforthepawsanimalrescue.org/events",
-  "email_main": "allforthepawsanimalrescue@gmail.com"
+  "email_main": "allforthepawsanimalrescue@gmail.com",
+  "about": "All For The Paws Animal Rescue is an all-volunteer 501(c)(3) in Pompton Plains, in northern New Jersey, that rescues, heals and rehomes animals. Its site lists upcoming events, including a first annual Tricky Tray, plus wishlists and a volunteer sign-up, but it shows no adoptable animals, application or fees.",
+  "nonprofit": "501(c)(3)",
+  "phone": "201-315-5749",
+  "zip": "07444",
+  "volunteer_roles": [
+   "volunteer pack"
+  ]
  },
  {
   "state": "NJ",
@@ -6405,13 +6700,28 @@
   "city": "Warren",
   "ein": "223822370",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://rawhiderescue.org",
   "apply_url": "https://rawhiderescue.org/dog-adoption-form/",
   "animals": "Dogs",
   "phone": "908-420-8780",
-  "email_main": "rawhiderescue@hotmail.com"
+  "email_main": "rawhiderescue@hotmail.com",
+  "about": "Rawhide Rescue was formed in 2001 and is run by unpaid volunteers with no shelter building, serving central New Jersey and parts of New York. It places dogs in foster homes and finds adopters through an online dog adoption form and scheduled adoption days, which run every other Saturday in its 2026 calendar. It is a 501(c)(3) and accepts food, crates, beds and blankets as well as donations.",
+  "founded": 2001,
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Central New Jersey and parts of New York",
+  "mailing": "16 Mt. Bethel Road, #360, Warren, NJ 07059",
+  "zip": "07059",
+  "adopt_url": "https://rawhiderescue.org/",
+  "events_url": "https://rawhiderescue.org/adoption-day-schedule/",
+  "meet": "At scheduled adoption days, about every two weeks on Saturdays in 2026; see the adoption day schedule page.",
+  "process": [
+   "Complete the dog adoption form for the dog you like",
+   "The rescue reviews your form",
+   "Meet the dog at an adoption day or by arrangement"
+  ]
  },
  {
   "state": "NJ",
@@ -8295,13 +8605,21 @@
   "city": "Riverdale",
   "ein": "651167291",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "url": "https://purrsnpupsanimalrescue.blogspot.com/",
   "adopt_url": "https://purrsnpupsanimalrescue.blogspot.com/p/adoption.html",
   "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdgN4wouVq-8_5I3F0jZcXY8rHfxI11zHr20c-bU_OsiWPV-g/viewform",
-  "reread": true,
   "addr_pass": "2026-12-08",
-  "email_main": "pnp.fundraising@yahoo.com"
+  "email_main": "pnp.fundraising@yahoo.com",
+  "about": "Purrs N' Pups Animal Rescue Team is a 501(c)(3) volunteer charity founded in 2003 in Riverdale, New Jersey. It keeps most of its dogs and cats in foster homes, brings dogs up from the South, and asks adopters to apply through an online adoption application. Its blog is old, with most posts from 2012, so adoptable animals and events should be checked with the group.",
+  "nonprofit": "501(c)(3)",
+  "founded": 2003,
+  "foster_based": true,
+  "animals": "Dogs, Cats",
+  "process": [
+   "Fill in the adoption application",
+   "The rescue reviews it and follows up"
+  ]
  },
  {
   "state": "NJ",
