@@ -29,8 +29,12 @@
   ],
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "services": [
+   "owner surrenders accepted through a Surrender A Dog page",
+   "routine veterinary care before adoption"
+  ]
  },
  {
   "ein": "260286974",
@@ -560,8 +564,13 @@
   "about": "Tuff Start Rescue in Becker, Minnesota is a nonprofit, foster-based rescue for dogs and cats that would otherwise be euthanized because of full pounds, health problems, financial constraints, or for being strays or ferals. It has rescued and adopted hundreds of animals and relies on donations. Animals wait in foster homes, and fostering is free, with food and supplies provided. A forever foster program keeps animals with chronic medical needs, hospice seniors and some behavior cases in their foster homes for life rather than adopting them out.",
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "founded": 2011,
+  "process": [
+   "View the animals on the Available for Adoption page",
+   "Fill out the adoption application (paper copies available on request)"
+  ]
  },
  {
   "ein": "510659082",
@@ -769,8 +778,30 @@
   "about": "Rescue Crew is a Minnesota animal rescue based in Andover that places dogs and cats with adopters. Its site lists adoptable dogs and cats, a Purrfect Match program, and barn and business cat placements, and it offers a foster-to-adopt option so people can try a pet at home. Adopters start from an Adoption Basics guide and application, and the group also recruits foster homes and volunteers. This Minnesota dog and cat rescue accepts donations online.",
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Browse the adoptable dogs and cats and pick up to three to meet",
+   "Submit the Adoption Inquiry Form",
+   "A volunteer reviews background, vet and rental checks, usually within 48 hours",
+   "The pet's foster reviews your inquiry and, if it looks like a match, arranges a meet and greet",
+   "Complete the paperwork and pay the fee electronically",
+   "Arrange with the foster to bring your new pet home"
+  ],
+  "fees": "Variable fee by age, breed and size; seniors, special-needs and hospice pets cost less (hospice dog $79, hospice cat $29); sales tax and card processing fees added; non-refundable",
+  "included": [
+   "medical exam",
+   "spay/neuter",
+   "core vaccinations",
+   "flea/tick and parasite control",
+   "microchip and registration",
+   "heartworm test and prevention (dogs)",
+   "FIV/FeLV test (cats)"
+  ],
+  "adopt_area_rule": "Most adoptions are within a 2 to 4 hour radius of the Twin Cities; others may contact the rescue",
+  "sources": "Shelters and impounds, tribal communities, owner surrenders, strays and adoption returns",
+  "trial_adoption": "No trial adoptions except through the Foster-to-Adopt program",
+  "return_policy": "Lifetime safety net: if you ever need to rehome the pet, the rescue works to take it back into its network"
  },
  {
   "ein": "824449895",
@@ -904,8 +935,14 @@
   "about": "Dogue de Bordeaux Rescue is a foster-based 501(c)(3) rescue for Dogue de Bordeaux in the United States and Canada, based in Welch, Minnesota. It began in 1997 when a stray female was found in New York, and later grew from a Dogue de Bordeaux Society of America program into its own corporation. It places stray, abandoned and surrendered Dogues in homes with a high level of care. Adoption fees depend on age and health and include vaccinations and a microchip; dogs stay property of the rescue while fostered.",
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Complete the adoption application",
+   "Reference and home check",
+   "Adoption agreement signed; fee paid",
+   "Spay/neuter done at adopter expense within a set time frame for puppies"
+  ]
  },
  {
   "ein": "841926724",
@@ -974,8 +1011,26 @@
   "about": "Rescue Network is a Minnesota dog and cat rescue based in Buffalo that places animals in homes across the Twin Cities metro and surrounding towns. Its site lists adoptable dogs and cats, an adoption process page and a foster-to-adopt option. The group runs programs beyond adoption, including Southern Paws to Midwest Homes, Paws Against Parvo, support for people and pets on tribal lands, puppy parties, pet food shelves and resource pages for low-cost spay and neuter, financial help and community cats.",
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Submit an adoption application from the animal's profile",
+   "The foster reviews it and arranges a meet and greet at a home or public place",
+   "Once approved, receive an online contract and pay the fee electronically",
+   "The foster arranges pickup or drop-off; vet records are emailed within about a week"
+  ],
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccinations",
+   "heartworm and flea/tick preventatives",
+   "heartworm test (dogs over 9 months)",
+   "FIV/FeLV test (cats, one per litter)",
+   "deworming",
+   "microchip with registration"
+  ],
+  "trial_adoption": "Foster to Adopt program gives a trial period before committing",
+  "fees": "Adult cats $250 and kittens $300",
+  "meet": "Dogs and most cats live in volunteer foster homes; meet through a scheduled meet-and-greet with the foster. Some cats can be visited at PetSmart cat condos whenever the store is open."
  },
  {
   "ein": "853268730",
@@ -991,8 +1046,12 @@
   "about": "Camp Kitten is a small rescue in the northern suburbs of Minneapolis, based in Andover, that helps save and find homes for cats and dogs and also provides a sanctuary for chickens. Its mission is to give animals in need fast essential medical care and then place them in safe, loving lifelong homes. The founder, who has vet tech and marketing experience, began by fostering more than 70 cats and kittens and volunteering at Minneapolis Animal Care and Control. Donations pay for food, litter, vaccines, deworming, diagnostics and sterilization.",
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Browse the adoptable felines page",
+   "Submit the adoption application"
+  ]
  },
  {
   "ein": "881315962",
@@ -1016,8 +1075,16 @@
   "about": "Carlton County Animal Rescue serves Carlton County, Minnesota from Cloquet. Its site lists adoptable pets and has separate adoption and barn cat applications, a foster program, and a form to surrender an animal or report a stray. It also runs a trap-neuter-return program and winter cat shelters and publishes resource pages on topics such as low-cost spay and neuter, emergency vet services, parvo and ringworm. A dog and cat rescue in northern Minnesota.",
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "Fee range depends on the age, size and species of the pet",
+  "included": [
+   "sterilization",
+   "age-appropriate vaccinations",
+   "microchip",
+   "flea and tick treatment",
+   "dewormer"
+  ]
  },
  {
   "ein": "931471457",
@@ -1270,8 +1337,17 @@
   ],
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "fees": "Cats and kittens $150, or $250 for two adopted together; dogs $200",
+  "included": [
+   "spay/neuter",
+   "wellness exam",
+   "microchip",
+   "vaccinations",
+   "deworming",
+   "flea, tick and heartworm prevention"
+  ]
  },
  {
   "ein": "392241526",
@@ -1791,8 +1867,9 @@
   ],
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://savingtails.org/adopt"
  },
  {
   "ein": "475085171",
@@ -1895,22 +1972,22 @@
   ],
   "requirements": [
    "Two personal references",
-   "Veterinary reference if you have or had other animals",
-   "Know your municipality's pet limits"
+   "Veterinary reference if you have or have had other animals",
+   "Know your municipality's pet limit ordinances"
   ],
   "focus": "No-kill shelter and foster rescue for dogs and cats serving La Crosse and Houston counties",
   "about": "La Crescent Animal Rescue is an all-volunteer, no-kill 501(c)(3) dog and cat rescue with a shelter at 523 S Chestnut Street in La Crescent, Minnesota. Cats live free-range rather than in cages, and most dogs wait in foster homes. Adopters fill out an application with two personal references and a veterinary reference, and processing usually takes three to five business days. Fees are $120 for cats and $100 to $300 for dogs, and approved applications stay on file for a year.",
   "process": [
-   "Fill out the adoption application with living situation, household and pets",
-   "Provide two personal references and a vet reference if you have had animals",
-   "Wait 3 to 5 business days for review",
-   "Be told the decision for the animal you applied for",
-   "Pay the adoption fee and complete the agreement"
+   "Fill out the adoption application (living situation, household members, other pets)",
+   "Provide two personal references and a veterinary reference if you have had other animals",
+   "Wait 3 to 5 business days for the application to be processed and receive the decision",
+   "Pay the adoption fee and take the animal home"
   ],
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://www.lacrescentanimalrescue.com/adoption"
  },
  {
   "ein": "812774441",
@@ -1987,14 +2064,13 @@
   "meet": "Holds adoptions on Saturdays at various PetSmart locations around the Twin Cities.",
   "about": "New Leash Rescue is a volunteer-run 501(c)(3) in Lindstrom, Minnesota, founded in 2018. It takes dogs and cats from shelters, impounds and owner surrenders, gives them veterinary and behavioral support, and places them in permanent homes. Adoption events are held on Saturdays at PetSmart stores around the Twin Cities. Adopters apply for a dog or cat, and all pets in the home must be spayed or neutered and current on vaccinations. Animals go home as indoor pets only.",
   "process": [
-   "Choose a dog or cat and submit the dog or cat adoption application",
-   "Application review, including vet history for current pets",
-   "Meet the animal, often at a Saturday PetSmart adoption event",
-   "Complete the adoption as an indoor-only pet"
+   "Read the adoption guidelines",
+   "Apply online to adopt a dog or cat",
+   "Meet the animal at a Saturday adoption event"
   ],
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
@@ -4646,14 +4722,18 @@
   "state": "MN",
   "ein": "455302065",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "animals": "Dogs, Cats",
   "focus": "Senior dogs and cats; rehoming service",
   "nonprofit": "501(c)(3)",
   "apply_url": "https://www.blueskyrescue.org/apply",
   "surrender": "Rehoming service for people who can keep their pets until a permanent home is found; pets must be up to date on vetting with records and are spayed or neutered before placement",
-  "about": "Blue Sky Rescue of Minnesota is a 501(c)(3) rescue based in Wayzata that rehomes dogs and cats, many of them seniors. Besides adopting out animals it runs a rehoming service: owners who can keep a pet until a good home turns up fill out a rehoming application, provide vet records and disclose health and behavior history, and the group can sometimes help pay required vetting. Animals are spayed or neutered before placement. Adopters apply online for a dog or cat adoption."
+  "about": "Blue Sky Rescue of Minnesota is a 501(c)(3) rescue based in Wayzata that rehomes dogs and cats, many of them seniors. Besides adopting out animals it runs a rehoming service: owners who can keep a pet until a good home turns up fill out a rehoming application, provide vet records and disclose health and behavior history, and the group can sometimes help pay required vetting. Animals are spayed or neutered before placement. Adopters apply online for a dog or cat adoption.",
+  "process": [
+   "Fill out the appropriate application",
+   "The rescue gets back to you"
+  ]
  },
  {
   "org": "Canine Carroll Rescue",

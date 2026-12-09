@@ -1515,5 +1515,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 4 done: no groups left; CA has 0 todo and 0 guessed/reread/enrich; lane 4 holds no other search states"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "MN",
+  "step": "enrich pass, lane 4",
+  "groups_checked": 22,
+  "records_saved": 13,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 9,
+  "todo_left": 0,
+  "note": "22 enrich rows marked enrich_done; 13 records improved from saved pages, 9 had nothing more in their saved pages; MN has 0 todo, script prints 0 for guessed/reread/enrich"
  }
 ]
