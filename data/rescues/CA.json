@@ -3905,7 +3905,7 @@
   "city": "Encino",
   "url": "https://www.savingk9livesplus.org",
   "adopt_url": "https://www.savingk9livesplus.org/adoptabledogs",
-  "apply_url": "http://www.emailmeform.com/builder/form/dL5d3tdUTgfy2",
+  "apply_url": "https://www.savingk9livesplus.org/adopt-a-pet",
   "animals": "Dogs",
   "focus": "Special-needs dogs",
   "foster_based": true,
@@ -3913,8 +3913,12 @@
   "nonprofit": "501(c)(3)",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "donate_url": "https://www.savingk9livesplus.org/donations",
+  "special": "Special needs dogs",
+  "surrender": "Owner surrender form available",
+  "about": "Saving K9 Lives Plus is a foster-based dog rescue in Encino, California, serving the Los Angeles area as a 501(c)(3) charity. It seeks local foster homes, takes dogs from owners through a surrender form, and lists adoptable dogs with a pet adoption application. A special needs section covers dogs needing extra care, and donations are accepted online and by Venmo."
  },
  {
   "ein": "453728198",
@@ -3967,11 +3971,35 @@
   "adopt_url": "https://www.wagsandwalks.org/adopt-la",
   "apply_url": "https://www.wagsandwalks.org/la-adoption-application",
   "animals": "Dogs",
-  "serves": "Los Angeles (also Nashville and New York)",
+  "serves": "Los Angeles, Nashville and New York",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Dogs rescued and placed in Los Angeles, Nashville and New York",
+  "foster_based": true,
+  "founded": 2011,
+  "placed": "10,330+ dogs in the LA area since 2011",
+  "fees": "Adults (7 months to 8 years) $500, seniors over 8 years $450, puppies 6 months and under $650 including a $50 refundable training deposit.",
+  "fee_table": [
+   {
+    "who": "Adult (7 months to 8 years)",
+    "fee": "$500"
+   },
+   {
+    "who": "Senior (over 8 years)",
+    "fee": "$450"
+   },
+   {
+    "who": "Puppy (6 months and under)",
+    "fee": "$650 incl. $50 refundable training deposit"
+   }
+  ],
+  "requirements": [
+   "applicants must be 21 or older"
+  ],
+  "about": "Wags and Walks is a dog rescue in Los Angeles, California, that since 2011 has rescued more than 10,330 dogs in the LA area and matched them with homes. It also works in Nashville and brings adoptable dogs to New York in summer to ease Southern shelter overcrowding. Many dogs live in foster homes, and adopters apply online by location and must be 21 or older.",
+  "transport": "Moves adoptable dogs from overcrowded Southern shelters to New York in summer"
  },
  {
   "ein": "453778118",
@@ -4683,8 +4711,17 @@
   "url": "https://passionforpitties.com/",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs",
+  "focus": "Pit bulls and bully breeds",
+  "breeds": [
+   "Pit bull",
+   "Bully breeds"
+  ],
+  "nonprofit": "501(c)(3)",
+  "placed": "500+ dogs saved",
+  "about": "Passion for Pitties is a no-kill pit bull rescue in San Diego, California, and a 501(c)(3) charity, working to end the stigma against bully breeds through rescue, education and care. Its site says it has saved more than 500 dogs and has pages to adopt, foster, donate, find events and contact the rescue."
  },
  {
   "ein": "461282359",
@@ -14274,8 +14311,8 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "org": "North County Paws Cause",
   "city": "Paso Robles",
   "ein": "455263409",
@@ -14283,11 +14320,11 @@
   "foster_url": "https://www.northcounty-pawscause.org/our-services",
   "donate_url": "https://www.northcounty-pawscause.org/donate-here",
   "animals": "Cats",
-  "focus": "Cats and kittens, trap-neuter-return, barn cats",
-  "serves": "Northern San Luis Obispo County, California",
+  "focus": "Cats and kittens of Northern San Luis Obispo County, with trap-neuter-return",
+  "serves": "Northern San Luis Obispo County",
   "nonprofit": "501(c)(3)",
   "foster_based": true,
-  "about": "North County Paws Cause is an all-volunteer cat group in Paso Robles working for cats in northern San Luis Obispo County. It traps, neuters and returns feral cats, works with county animal services to move at-risk community cats out of the shelter, and takes in over 100 cats and kittens a year into foster homes. Adoptable cats are spayed or neutered, vaccinated, FeLV/FIV tested and treated for fleas and worms, and each adoption comes with a voucher for a free vet exam. It also places working barn cats and helps people re-home pets.",
+  "about": "North County Paws Cause is an all-volunteer 501(c)(3) cat rescue serving northern San Luis Obispo County, California, based in Paso Robles. It rescues cats and kittens, offers trap-neuter-return services and holds cat and kitten adoptions at a Petco in Paso Robles. Donations are accepted online and at local drop-off sites, and an Amazon wish list is available.",
   "included": [
    "Spay or neuter",
    "Age-appropriate vaccines",
@@ -14297,7 +14334,7 @@
   ],
   "meet": "Cat and kitten adoptions are held at Petco, 2155 Theatre Dr, Paso Robles.",
   "mailing": "PO Box 263, Paso Robles, CA 93447",
-  "zip": "93447",
+  "zip": "93446",
   "phone": "(805) 674-8664",
   "email_main": "northcountypawscause@gmail.com",
   "partner_locations": [
@@ -14307,14 +14344,14 @@
    }
   ],
   "services": [
-   "Trap-neuter-return",
-   "Barn cat program",
-   "Shelter-neuter-return",
-   "Owner re-homing help"
+   "trap-neuter-return",
+   "spay/neuter assistance"
   ],
   "instagram_url": "https://instagram.com/northcountypaws",
   "facebook_url": "https://facebook.com/northcountypawscause/",
-  "surrender": "Helps re-home cats and kittens when owners' circumstances change"
+  "surrender": "Helps re-home cats and kittens when owners' circumstances change",
+  "adopt_url": "https://www.adoptapet.com/shelter/108794-north-county-paws-cause-paso-robles-california",
+  "address": "Cat and kitten adoptions at Petco, 2155 Theatre Dr., Paso Robles, CA 93446"
  },
  {
   "state": "CA",
@@ -16986,7 +17023,7 @@
   "donate_url": "https://www.jjwoofinpaws.com/donate/",
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
-  "serves": "Southern California only",
+  "serves": "Southern California",
   "facebook_url": "https://www.facebook.com/jjwoofinpawsrescue",
   "included": [
    "spay/neuter",
@@ -16994,13 +17031,14 @@
    "deworming",
    "microchip"
   ],
-  "foster_based": false,
+  "foster_based": true,
   "sources": "High-kill Los Angeles shelters and owner surrenders",
-  "about": "J.J. Woofin' Paws Rescue Agency is a 100 percent volunteer, no-kill dog rescue in Southern California. It mainly rescues and rehomes dogs from high-kill Los Angeles shelters and dogs abandoned or surrendered by owners, matching each dog to a family by breed, temperament, personality and physical needs. Every adoptable dog is spayed or neutered, vaccinated including rabies, dewormed and microchipped. The group currently does not adopt dogs out of the Southern California area.",
+  "about": "J.J. Woofin' Paws Rescue Agency is a 100% volunteer dog rescue in Woodland Hills, California, run as a 501(c)(3) and California public benefit corporation. It focuses on carefully matching people with the right dog to adopt, lists adoptable pets in Southern California and shares adoption and foster applications on request. The site also has happy tails, testimonials and resources, and relies on donations to rescue and care for dogs.",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "email_main": "jj@jjwoofinpaws.com"
  },
  {
   "ein": "990967311",
@@ -23213,10 +23251,16 @@
   "email_main": "waggintrailsrescue@gmail.com",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "org": "Waggin Trails Rescue Foundation",
-  "city": "Yountville"
+  "city": "Yountville",
+  "animals": "Dogs, Cats",
+  "focus": "At-risk companion animals from overcrowded California shelters",
+  "nonprofit": "501(c)(3)",
+  "events_url": "https://www.waggintrailsrescue.com/events",
+  "donate_url": "https://www.waggintrailsrescue.com/checkout/donate?donatePageId=65e941c547d08372c5365a91",
+  "about": "Waggin' Trails Rescue Foundation is a 501(c)(3) rescue in Yountville, California, that saves at-risk companion animals from overcrowded California shelters and abandonment situations. It rehomes animals locally and with out-of-state partners, and funds its work through events such as an annual wine and dine fundraiser. Visitors can contact the rescue by phone or its contact page."
  },
  {
   "ein": "392508356",
