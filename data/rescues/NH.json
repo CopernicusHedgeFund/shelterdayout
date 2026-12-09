@@ -416,8 +416,11 @@
   "nonprofit": "501(c)(3)",
   "state": "NH",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs, Cats",
+  "focus": "Dogs and cats placed through adoption events",
+  "about": "White Knight Animal Rescue, a 501(c)(3) in Hollis, New Hampshire, says its mission is to save the lives of animals while enriching people's lives. Its site has separate cat and dog pages for adoptable animals, a volunteer and events page and a donation page. Volunteers help with adoptions and events at places such as pet stores, and the group says adoption is the best way to help it find homes for its animals."
  },
  {
   "ein": "834019441",
@@ -561,8 +564,8 @@
   "state": "NH",
   "ein": "423534724",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09"
  },
  {
   "org": "Mary's Dogs Rescue & Adoption",
@@ -679,12 +682,34 @@
   "focus": "service dogs for veterans; dogs not placed as service dogs may be adopted",
   "email_main": "info@operationdeltadog.org",
   "adopt_url": "https://www.petfinder.com/member/us/nh/hollis/operation-delta-dog-inc-nh166/",
-  "about": "Operation Delta Dog is a Hollis, New Hampshire nonprofit that rescues dogs and trains them as service dogs for veterans with PTSD, military sexual trauma or traumatic brain injury. Its site also has an adoption application and a foster page for Delta Dogs.",
+  "about": "Operation Delta Dog, founded in 2010 and based in Hollis, New Hampshire, rescues dogs from shelters across the country and trains them as psychiatric service dogs for veterans with PTSD, traumatic brain injury or military sexual trauma. The program is free to veterans and takes twelve to eighteen months, with the veteran helping train the dog. Dogs that are not placed as service dogs are listed for public adoption through its Petfinder page and an online adoption application, which asks whether the applicant is a veteran or first responder but is open to everyone aged 18 or older.",
   "state": "NH",
   "ein": "461236244",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_url": "https://operationdeltadog.org/foster/",
+  "volunteer_url": "https://operationdeltadog.org/current-volunteer-opportunities/",
+  "events_url": "https://operationdeltadog.org/our-events/",
+  "donate_url": "https://operationdeltadog.org/rescue2serve/",
+  "phone": "603-921-5253",
+  "nonprofit": "501(c)(3)",
+  "founded": 2010,
+  "foster_based": true,
+  "process": [
+   "Look at the Delta Dogs listed on the group's Petfinder page",
+   "Fill out the online adoption application naming the dog you are interested in",
+   "Wait for the rescue to follow up on your application"
+  ],
+  "requirements": [
+   "applicants must be 18 or older",
+   "veteran or first responder status is not required to adopt"
+  ],
+  "volunteer_roles": [
+   "foster",
+   "events"
+  ],
+  "special": "Rescue dogs trained as service dogs for veterans"
  },
  {
   "org": "603 Canine Rescue",
@@ -787,8 +812,8 @@
   "state": "NH",
   "ein": "612080007",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09"
  },
  {
   "org": "Spicy Cats Rescue",
