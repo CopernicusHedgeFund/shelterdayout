@@ -1697,5 +1697,18 @@
   "skipped": "",
   "todo_left": 0,
   "note": "lane 2 done: no groups left; CA (only shared state for lane 2) has 0 todo, 0 guessed, 0 second reads, 0 enrich"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "OK",
+  "step": "enrich pass (backlog)",
+  "groups_checked": 18,
+  "records_saved": 18,
+  "with_page": 16,
+  "name_only": 2,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "backlog clear for OK; 2 records left thin (site text empty or unrelated)"
  }
 ]

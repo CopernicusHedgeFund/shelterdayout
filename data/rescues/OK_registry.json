@@ -104,7 +104,9 @@
    "adoptapet.com",
    "bestfriends.org"
   ],
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "enrich: site text is only the group name; nothing more to add"
  },
  {
   "name": "OKLAHOMA WESTIE RESCUE FOUNDATION",
@@ -294,7 +296,9 @@
    "petfinder.com",
    "adoptapet.com",
    "own-site-found: arcshawnee-a746.pages.dev"
-  ]
+  ],
+  "enrich_done": true,
+  "note": "enrich: part read a different site (a daycare), not this group; left name-only"
  },
  {
   "name": "DOGS AS FAMILY INC",
@@ -419,7 +423,8 @@
   "name": "CLEVELAND AREA POUND PALS INC",
   "city": "Cleveland",
   "ein": "274626172",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PITESSENTIALS RESCUE INC",
@@ -614,7 +619,8 @@
   "name": "CHAPMAN HOMESTEAD AND ANIMAL SANCTUARY OF ELMORE",
   "city": "Elmore City",
   "ein": "332706978",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "JOSHUA BLAKE SHARP FOUNDATION",
@@ -662,7 +668,9 @@
   "city": "Sand Springs",
   "ein": "333353971",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: site looks template-like with placeholder text; kept as is"
  },
  {
   "name": "TAILS TAKING ACTING AND INTERVENTION FOR LOST & STRAYS",
@@ -709,7 +717,8 @@
   "name": "WILBERS RESCUE FOUNDATION INC",
   "city": "Colcord",
   "ein": "334161922",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "VALKYRIE RISING K9 TRAINING AND RESCUE INC",
@@ -877,7 +886,8 @@
   "name": "NOAHS BARK INCORPORATED",
   "city": "Guthrie",
   "ein": "394095223",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HOPE FOR EVERY TAIL FOUNDATION",
@@ -904,7 +914,8 @@
   "name": "FAIRY DOGMOTHER RESCUE INC",
   "city": "Yukon",
   "ein": "394415255",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LIVING GRACE CANINE HOSPICE SANCTUA RY FOUNDATION",
@@ -977,7 +988,8 @@
   "city": "Haskell",
   "ein": "412817393",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "HOPE REDEEMED",
@@ -1611,7 +1623,8 @@
   "name": "DONT CAGE ME IN ANIMAL RESCUE INC",
   "city": "Tulsa",
   "ein": "471422788",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FORGOTTEN TREASURES ANIMAL RESCUE INC",
@@ -1671,7 +1684,8 @@
   "city": "Mcloud",
   "ein": "473854005",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "CORDELL ANIMAL SHELTER PROJECT",
@@ -2329,7 +2343,8 @@
    "idealist.org",
    "newson6.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "FETCH FIDO A FLIGHT INC",
@@ -2440,7 +2455,8 @@
   "name": "GRACE ANIMAL REHABILITATION CENTER INC",
   "city": "Sapulpa",
   "ein": "822458374",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "DAKODA PROJECT INC",
@@ -2794,7 +2810,8 @@
   "name": "MERCY SAKES 2ND CHANCE DOGS",
   "city": "Tulsa",
   "ein": "843515696",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "WATONGA COMMUNITY CAT FOUNDATION",
@@ -3150,7 +3167,8 @@
   "name": "OKLAHOMA RUFF REFUGE INC",
   "city": "Bixby",
   "ein": "882153303",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "WILLIAM A DUTTON MEMORIAL FOUNDATION INC",
@@ -3222,7 +3240,8 @@
   "name": "LUPA LEGACY LLC",
   "city": "Noble",
   "ein": "884020041",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LITTLE WING ANIMAL RESCUE INC",
@@ -3381,7 +3400,8 @@
   "city": "Tuttle",
   "ein": "932800915",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "DOLLYS CAT SANCTUARY AND RESCUE",
@@ -3490,7 +3510,8 @@
   "city": "Tishomingo",
   "ein": "991338897",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "HOGZ-N-DOGZ HUNTING",

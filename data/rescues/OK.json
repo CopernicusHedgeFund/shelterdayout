@@ -120,10 +120,11 @@
   ],
   "about": "Cleveland Area Pound Pals is a dog and cat rescue in Cleveland, Oklahoma. Its adoptable animals are spayed or neutered, current on vaccinations and heartworm tested if old enough before they go home. Any pets already in the adopter's home must be vaccinated and fixed unless a vet note gives a medical reason. The site lists adoptable dogs and cats, with some cats in foster homes, and has an online application that asks about housing, landlord, yard and your vet.",
   "process": [
-   "Browse the adoptable dogs and cats on the site",
-   "Fill out the online adoption application with home, landlord and vet details",
-   "The group reviews it; current pets must be vaccinated and fixed",
-   "Take the vetted animal home"
+   "Find a dog or cat you are interested in on the adoptable pages",
+   "Fill out the online adoption application with home, landlord, vet and reference details",
+   "The adoption coordinator reviews it and does any needed reference checks and home visits",
+   "If approved, arrange a time to pick up your new pet",
+   "Pay the adoption fee and sign the adoption contract at pickup"
   ],
   "requirements": [
    "current pets vaccinated and spayed/neutered",
@@ -135,8 +136,14 @@
   "zip": "74020",
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "fees": "Dogs are normally $100 to adopt unless stated otherwise; some dogs may require a fence",
+  "foster_url": "https://www.clevelandareapoundpals.com/foster",
+  "donate_url": "https://www.clevelandareapoundpals.com/donate",
+  "home_visit": true
  },
  {
   "ein": "274675184",
@@ -181,11 +188,13 @@
   "donate_url": "https://chasedogrescue.org/donate",
   "animals": "Dogs",
   "fees": "Typically $30 to $60; reduced fees may be available when overcrowded",
-  "about": "CHASE Dog Rescue, run by Chapman Homestead and Animal Sanctuary of Elmore, is a dog rescue in Elmore City, Oklahoma, started by Amy and Jacob Chapman after seeing how many local strays and surrendered dogs had nowhere to go. Adoption fees typically run $30 to $60, and the site says each dog comes with veterinary care worth far more. It posts adoptable dogs, takes volunteers and donated supplies, and invites people to report dogs in need through its contact page.",
+  "about": "CHASE Dog Rescue, run under Chapman Homestead and Animal Sanctuary of Elmore, is a family-operated dog rescue in Elmore City, Oklahoma, started after its founders saw how many local strays and surrendered dogs had nowhere to go. Adoption fees typically run $30 to $60, and the site says each dog comes with veterinary care worth far more. It posts adoptable dogs, takes volunteers and donated supplies, and invites people to report dogs in need through its contact page.",
   "process": [
-   "View the adoptable dogs on the site",
-   "Contact the rescue about the dog you want",
-   "Pay the adoption fee, typically $30 to $60"
+   "View the adoptable dogs and read about the one that interests you",
+   "Submit an adoption application",
+   "The rescue reviews it and contacts references if needed",
+   "Schedule a meet and greet by appointment",
+   "If approved, sign the adoption agreement and take the dog home"
   ],
   "volunteer_roles": [
    "volunteering",
@@ -193,8 +202,14 @@
   ],
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "CHASEDogRescue@gmail.com",
+  "phone": "405-445-4729",
+  "facebook_url": "https://www.facebook.com/CHASEDogRescue",
+  "nonprofit": "501(c)(3)",
+  "adopt_area_rule": "Qualified adopters considered regardless of location; dogs have gone to homes across Oklahoma and other states",
+  "meet": "By appointment at the rescue or in a public area, or by virtual meet and greet, after an application is submitted."
  },
  {
   "ein": "334161922",
@@ -205,8 +220,10 @@
   "focus": "Prevention of pet surrenders, rescue and rehoming",
   "about": "Wilber's Rescue Foundation is a support-driven animal rescue in Colcord, Oklahoma that puts prevention first: it aims to prevent pet surrenders and unwanted litters, then rescues cats and dogs facing abandonment, neglect or medical need. Animals go into foster homes to stabilize, receive veterinary care and good food, and are rehomed with a family matched to their needs. The group also runs education and community outreach programs and takes volunteers.",
   "process": [
-   "Contact the foundation about animals ready for rehoming",
-   "Be matched with an animal that fits your home"
+   "Read about the rescue, rehabilitate and rehome approach on the Adopted page",
+   "Follow the link to the adoptable animals list and pick an animal",
+   "Contact the foundation by email or phone about the animal",
+   "Be matched with an animal whose needs fit your home"
   ],
   "email_main": "Info@WilbersRescue.Org",
   "phone": "479-770-9933",
@@ -216,8 +233,17 @@
   ],
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "serves": "Northwest Arkansas and the Colcord, Oklahoma area, as the site describes its rescue work",
+  "nonprofit": "501(c)(3)",
+  "donate_url": "https://www.wilbersrescue.org/donate",
+  "adopt_url": "https://www.wilbersrescue.org/general-clean",
+  "included": [
+   "foster care",
+   "veterinary care",
+   "nutrition"
+  ]
  },
  {
   "ein": "394008388",
@@ -268,19 +294,35 @@
   "donate_url": "https://www.noahsbarkinc.com/donate",
   "foster_url": "https://www.noahsbarkinc.com/volunteer",
   "animals": "Dogs",
-  "nonprofit": "Nonprofit",
+  "nonprofit": "501(c)(3)",
   "about": "Noah's Bark Incorporated is a dog rescue founded in Guthrie, Oklahoma that rescues, rehabilitates and rehomes dogs that have been abandoned, abused or neglected. It also does education and outreach on responsible pet ownership. Foster homes receive supplies, veterinary care and support from a foster coordination team, and volunteers help with transport and other tasks. The group says it operates as a nonprofit, pays no directors or officers, and uses donations only for its mission.",
   "process": [
-   "Contact the rescue about adopting a dog",
-   "Complete screening with the rescue",
-   "Adopt the dog into a stable home"
+   "Submit an adoption application",
+   "Meet and greet with the dog",
+   "Home check or virtual home review",
+   "Finalize the adoption and bring your dog home"
   ],
   "foster_terms": "Supplies, veterinary care and foster coordination support provided",
   "email_main": "noahsbarkincorporated@gmail.com",
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "adopt_url": "https://www.noahsbarkinc.com",
+  "foster_based": true,
+  "included": [
+   "vaccinations",
+   "spay/neuter (when age-appropriate)",
+   "microchip",
+   "medical records"
+  ],
+  "volunteer_roles": [
+   "transport dogs",
+   "assist at adoption events",
+   "fundraising",
+   "administrative support",
+   "support foster families"
+  ]
  },
  {
   "ein": "394415255",
@@ -292,18 +334,29 @@
   "focus": "Dogs pulled from municipal shelters",
   "about": "Fairy Dogmother Rescue is a foster-based nonprofit in Yukon, Oklahoma that provides homes for homeless dogs until they are adopted. It rescues dogs from municipal shelters across the state. To adopt, people complete an application and submit it as described on the site; once approved, the rescue sets up a one-on-one meet and greet with the dog they are interested in.",
   "process": [
-   "Complete the adoption application",
-   "Submit it as the site describes and wait for review",
+   "Email the adoption application text from the site for the dog you want",
+   "Wait at least 48 hours for a volunteer reply and review",
    "Once approved, meet the dog one on one",
-   "Finalize the adoption"
+   "Pay the adoption fee and agree to the adoption terms"
   ],
   "meet": "Approved adopters get a one-on-one meet and greet with the dog.",
   "sources": "Municipal shelters across Oklahoma",
   "email_main": "FairyDogmotherRescueOK@gmail.com",
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.fairydogmotherrescue.com/",
+  "fees": "$235 adoption fee (non-refundable); vetting for each dog costs about $210 before extras",
+  "nonprofit": "501(c)(3)",
+  "requirements": [
+   "keep the dog as an indoor family pet",
+   "provide routine and emergency veterinary care",
+   "return the dog to the rescue if you can no longer keep it",
+   "may be checked after adoption by home visit, phone call or vet records"
+  ],
+  "return_policy": "Adopters must return the dog to the rescue if they can no longer care for it; dogs may not be sold, given away or transferred to another rescue",
+  "home_visit": true
  },
  {
   "ein": "471422788",
@@ -317,7 +370,8 @@
   "about": "Don't Cage Me In Animal Rescue is a cage-free rescue and sanctuary in Tulsa, Oklahoma. It rescues dogs of every kind, from easy family dogs to complex behavioral or medical cases, and also takes cats. Friendly, adoptable pets are matched to homes, while dogs that are not safe to place receive lifelong cage-free care at the sanctuary. The group says it will not keep dogs long term in cages and does not euthanize for space or time.",
   "process": [
    "See the adoptable dogs and cats listed on the site",
-   "Contact the rescue about a pet",
+   "Download or print the adoption application and email it back or bring it in person",
+   "Contact the rescue about the pet you want to meet",
    "Be matched if the pet fits your home"
   ],
   "services": [
@@ -326,8 +380,12 @@
   "zip": "74101",
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_url": "https://dcmi.page/forms/foster-application.html",
+  "volunteer_url": "https://www.dontcagemein.org/articles/volunteer-roles",
+  "meet": "Ask by email or phone about current adoptable dogs and cats, or about visiting a sanctuary dog with staff.",
+  "nonprofit": "501(c)(3)"
  },
  {
   "ein": "471823565",
@@ -528,13 +586,28 @@
   "animals": "Dogs, Cats",
   "phone": "918-264-8744",
   "services": [
-   "spay/neuter assist program"
+   "spay/neuter assistance program",
+   "foster training"
   ],
   "focus": "Medical rehabilitation with holistic treatment",
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "mailing": "PO Box 1451, Sapulpa, OK 74067",
+  "zip": "74067",
+  "nonprofit": "501(c)(3)",
+  "about": "Grace Animal Rehab Center is a dog and cat rescue in Sapulpa, Oklahoma that takes in abandoned and homeless animals, including cats with conditions such as FIV, and places them in homes. It lists adoptable dogs and cats on its site, runs a foster program with foster training, and offers a spay/neuter assistance program that gives priority to Creek County residents. A volunteer board governs the group, and it takes volunteers and donations.",
+  "process": [
+   "Browse the adoptable dogs and cats on the site",
+   "Fill out the online pet application",
+   "Call the center to schedule a time to see the dogs or cats",
+   "Meet the animal and complete the adoption"
+  ],
+  "foster_url": "https://garcok.org/volunteer-animal-rehab/pets-foster-a-cat-or-dog/",
+  "volunteer_url": "https://garcok.org/volunteer-animal-rehab/",
+  "donate_url": "https://garcok.org/donate-to-help-homeless-animals/",
+  "serves": "Sapulpa and Creek County, Oklahoma"
  },
  {
   "ein": "832389998",
@@ -585,9 +658,9 @@
   "url": "https://www.mercysakes2ndchancerescue.com/",
   "adopt_url": "https://www.mercysakes2ndchancerescue.com/adoptable-dogs",
   "animals": "Dogs",
-  "focus": "Less adoptable dogs needing training or extra veterinary care",
+  "focus": "Less adoptable dogs needing behavioral training or extra veterinary care",
   "founded": 2019,
-  "paused": "Intake hold, not accepting surrenders (seen 2026-12-04)",
+  "paused": "Intake hold, not accepting surrenders (seen 2026-12-09)",
   "about": "Mercy Sakes 2nd Chance Dogs is a nonprofit, volunteer dog rescue in Tulsa, Oklahoma, active since 2019. Its mission is to rescue less adoptable dogs, including those that need behavioral training or extra veterinary care and dogs that may not catch every adopter's eye. Current dogs are listed on its Petfinder page, and it takes foster and volunteer applications. At the time of this check the rescue was on an intake hold and not accepting surrenders.",
   "process": [
    "View the adoptable dogs",
@@ -596,8 +669,11 @@
   ],
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "volunteer_url": "https://www.mercysakes2ndchancerescue.com/volunteer",
+  "donate_url": "https://linktr.ee/MercySakesDogsRescue",
+  "nonprofit": "501(c)(3)"
  },
  {
   "ein": "854369910",
@@ -647,16 +723,20 @@
   "focus": "Dogs from high-kill rural shelters",
   "about": "Oklahoma Ruff Refuge is a 501(c)(3) K-9 refuge and sanctuary in Bixby, Oklahoma that rescues homeless dogs from high-kill rural shelters, including dogs that have faced abuse, neglect or indifference. People who want to adopt a rescue dog in the Tulsa area start with an online application that helps the group learn about their household and lifestyle, so it can match the right dog. An adoption FAQ explains the process, and there is a program called For The Love Of Harvey.",
   "process": [
-   "Look at the adoptable dogs",
-   "Submit the adoption application",
-   "The refuge reviews your household and lifestyle to match a dog",
-   "Adopt the dog"
+   "View the adoptable dogs and choose one",
+   "Submit the online adoption application",
+   "A volunteer adoption counselor reviews it, usually within 48 hours",
+   "Arrange a meet and greet with the dog",
+   "Finalize the adoption if the dog is a good match for your home"
   ],
-  "sources": "High-kill rural shelters",
+  "sources": "Rural high-kill shelters with proper transfer paperwork; owner surrenders considered case by case",
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "volunteer_url": "https://www.okruff.com/volunteer",
+  "donate_url": "https://www.okruff.com/donate",
+  "meet": "After an application is reviewed, a volunteer adoption counselor arranges a meet and greet; dogs can also be met at adoption events."
  },
  {
   "ein": "884020041",
@@ -679,8 +759,14 @@
   ],
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "volunteer_roles": [
+   "social media content",
+   "driving pets to vet appointments",
+   "socializing animals"
+  ],
+  "foster_terms": "Foster homes care for animals too young, sick or scared to be adopted yet"
  },
  {
   "ein": "922266265",
@@ -1714,8 +1800,14 @@
   "ein": "333353971",
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Open the Adopt page and choose a dog",
+   "Contact the rescue by email or phone about the dog",
+   "Complete the rescue screening and bring the dog home"
+  ],
+  "foster_terms": "Foster network gives rescued dogs temporary homes while they wait for adoption"
  },
  {
   "org": "Dog Folk Rescue",
@@ -1733,8 +1825,13 @@
   "ein": "412817393",
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Look at the dogs listed on the site under Meet Our Dogs",
+   "Contact the rescue by email or phone about adopting, fostering or volunteering",
+   "The rescue places the dog with a foster or adoptive family"
+  ]
  },
  {
   "org": "Sapulpa Furry Friends",
@@ -1822,8 +1919,9 @@
   "ein": "473854005",
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://www.countryroadsanimalrescue.com/adopt-a-dog.html"
  },
  {
   "org": "Chouteau Pound Pals",
@@ -2268,8 +2366,9 @@
   "donate_url": "https://www.tickletoeacres.com/",
   "about": "Tickle-Toe Acres is an animal rescue in Tuttle, Oklahoma that cares for animals in need and keeps some permanent residents with medical issues or age. Available animals change almost daily, so the group asks people to check its Facebook page or email for photos and bios, and sends an adoption application by email on request.",
   "process": [
-   "Check the Facebook page or email for available pets",
-   "Email the rescue to request an adoption application"
+   "Check the rescue Facebook page or email to ask which pets are available",
+   "Email the rescue to request an adoption application and pet photos and bios",
+   "Complete the application and arrange to meet the pet"
   ],
   "email_main": "tickletoeacres@yahoo.com",
   "zip": "73089",
@@ -2277,7 +2376,7 @@
   "ein": "932800915",
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
@@ -2291,18 +2390,20 @@
   "founded": 2023,
   "about": "Lucky Paws Doghouse is a 501(c)(3) dog rescue in Tishomingo, Oklahoma, begun after its founder volunteered at the local animal shelter in November 2023 and bonded with an anxious dog. The group features adoptable dogs on its website, takes donations, promotes events and shares happy tails from adopters. Dogs are listed through a Petfinder application link.",
   "process": [
-   "Browse the adoptable dogs on the Adopt a Dog page",
-   "Submit the adoption application through the Petfinder link"
+   "Browse the adoptable dogs through the Adopt a Dog page",
+   "Submit the adoption application linked there",
+   "Contact the rescue by phone or email to arrange the adoption"
   ],
   "email_main": "luckypawsdoghouse@gmail.com",
   "phone": "580-257-0622",
-  "zip": "73446",
+  "zip": "73460",
   "events": [],
   "ein": "991338897",
   "state": "OK",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "transport": "Uses transport partnerships to place dogs with families across the country"
  },
  {
   "org": "A New Leash On Life Inc",
@@ -2542,12 +2643,34 @@
   "included": [
    "puppy vaccinations at the group's local vet"
   ],
-  "events": [],
+  "events": [
+   {
+    "date": "2026-12-12",
+    "title": "Adoption event",
+    "place": "Puppy Haven home event location, Bixby, OK",
+    "url": "https://puppyhavenrescue.com/events/"
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Annual Christmas Donation Drive and Adoption Event",
+    "place": "Puppy Haven home event location, Bixby, OK",
+    "url": "https://puppyhavenrescue.com/events/"
+   },
+   {
+    "date": "2026-12-26",
+    "title": "Adoption event",
+    "place": "Pumpkin Town Farms, Tulsa, OK",
+    "url": "https://puppyhavenrescue.com/events/"
+   }
+  ],
   "state": "OK",
   "ein": "814749950",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://puppyhavenrescue.com/adopt/",
+  "nonprofit": "501(c)(3)",
+  "foster_terms": "Fosters are supplied with a crate or pen, potty training pads, toys and food"
  },
  {
   "org": "Miller's Cause Animal Rescue",
@@ -2962,7 +3085,7 @@
   "city": "Stillwater",
   "ein": "202636365",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "http://tinypawsok.org",
   "animals": "Cats",
@@ -3137,7 +3260,7 @@
   "city": "Mcloud",
   "ein": "263958474",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "url": "https://arcshawnee-a746.pages.dev",
   "reread": true
  },
