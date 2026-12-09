@@ -603,5 +603,16 @@
   "todo_left": 0,
   "note": "lane 13 done: no groups left. GA/OR 0 todo. Enrich-pass rows remain in guess_left output but are outside this lane's search-method assignment.",
   "_run": "lane13-s46"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "GA/OR",
+  "step": "search",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 13 done: no groups left. GA/OR 0 todo, no rows lacking q; audit finished. Second reads (GA 7, OR 4) and enrich rows remain but are outside this lane's search-method assignment.",
+  "_run": "lane13-s47"
  }
 ]
