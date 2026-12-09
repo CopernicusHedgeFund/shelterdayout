@@ -311,14 +311,18 @@
   "source": "irs",
   "url": "http://petpartnersrescuehome.com/",
   "animals": "Dogs, Cats",
-  "about": "Pet Partners Rescue Home is a Miami group that takes cats and dogs from local shelters, gives them care and rehabilitation through volunteers, and offers them for adoption.",
+  "about": "Pet Partners Rescue Home in Miami works with local Miami shelters to rescue dogs and cats, has volunteers provide care and rehabilitation, and offers adoption services and support to new families. Its home page lists these services and a contact phone number; no adoption steps or fees appear on the pages read.",
   "email_main": "rescuemypet@aol.com",
   "phone": "305-226-3636",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "address": "9555 Southwest 42nd St, Miami, FL 33165",
   "hours": "Mon-Sun 9 am - 7 pm",
   "zip": "33165",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "sources": "Local Miami shelters",
+  "services": [
+   "animal rehabilitation"
+  ]
  },
  {
   "state": "FL",
@@ -1186,11 +1190,14 @@
   "donate_url": "https://doglandofoundation.com/donate",
   "events_url": "https://doglandofoundation.com/events",
   "animals": "Dogs",
-  "focus": "Pregnant dogs and their puppies, kept together for at least 20 weeks",
+  "focus": "Pregnant dogs and puppies kept with their mothers (Puppy B.R.E.A.T.H.)",
   "nonprofit": "501(c)(3)",
-  "about": "Doglando Foundation is an Orlando nonprofit that rescues pregnant, unwanted dogs and unwanted puppies. Unlike most rescues, it keeps each mother with her litter for at least 20 weeks, so the puppies have time for training, socialization and learning from one another before they are adopted. The foundation reports 138 dogs rescued and puts the cost of raising one puppy at about $1,400. People who want to adopt a rescue puppy in Orlando can see current and past litters on its website and apply there.",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "about": "Doglando Foundation is a 501(c)(3) in Orlando whose Puppy B.R.E.A.T.H. program rescues pregnant and unwanted dogs and keeps each mother with her litter for as long as needed, at least 20 weeks. During that time the puppies get potty training, socialization, basic manners and confidence building before adoption. The site lists adoptable dogs and litters, an adoption application, a foster-a-puppy page and volunteer sign-up.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_based": true,
+  "ages": "Puppies and their mothers",
+  "special": "Pregnant dogs and litters kept together at least 20 weeks"
  },
  {
   "state": "FL",
@@ -1210,10 +1217,28 @@
     "url": "https://www.kindnessforcats.org/info/contact"
    }
   ],
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "mailing": "PO Box 141088, Orlando, FL 32814",
-  "zip": "32814",
-  "addr_pass": "2026-12-04"
+  "zip": "32803",
+  "addr_pass": "2026-12-04",
+  "about": "Kindness for Cats in Orlando is a 501(c)(3) volunteer group whose cats and kittens are foster animals from Orange County Animal Services. Adopters talk with the foster parent about any listed pet, must interact with the animal first, and complete the adoption through the Orange County Animal Services shelter office. It holds kitten and cat adoption events at pet stores such as Pet Supplies Plus in Winter Park.",
+  "nonprofit": "501(c)(3)",
+  "focus": "Foster cats and kittens from Orange County Animal Services",
+  "adopt_url": "https://www.kindnessforcats.org/info/adoption",
+  "email_main": "kindnessforcats@yahoo.com",
+  "sources": "Orange County Animal Services (Orlando)",
+  "process": [
+   "Find a cat or kitten on the site and contact its foster parent",
+   "Meet and interact with the cat",
+   "Complete the adoption through the Orange County Animal Services shelter office"
+  ],
+  "partner_locations": [
+   {
+    "name": "Pet Supplies Plus",
+    "city": "Winter Park",
+    "when": "Adoption events (e.g. Saturday December 12 at noon)"
+   }
+  ]
  },
  {
   "state": "FL",
@@ -2179,11 +2204,22 @@
   "adopt_url": "https://mprescues.org/adoption/",
   "donate_url": "https://mprescues.org/donate/",
   "nonprofit": "501(c)(3)",
-  "phone": "(305) 453-1315",
+  "phone": "305-453-1315",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "MarrVelous Pet Rescues is a volunteer-operated 501(c)(3) in Key Largo that provides care, medical treatment and shelter for animals until they are adopted. It has no shelter and relies on a network of foster homes. The site also offers lost and found pet advice, a first-Thursday monthly Yappy Hour for well-socialized, vaccinated leashed dogs, and information on spay/neuter, microchipping and training.",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "email_main": "info@marrvelouspetrescues.org",
+  "services": [
+   "lost and found pet help",
+   "monthly Yappy Hour dog social"
+  ],
+  "volunteer_roles": [
+   "foster home"
+  ]
  },
  {
   "ein": "261935516",
@@ -7304,25 +7340,41 @@
   "zip": "33405",
   "address": "5115 South Dixie Highway, West Palm Beach, FL 33405",
   "url": "https://www.animalrescueforce.org/",
-  "adopt_url": "https://www.animalrescueforce.org/animals/browse",
-  "animals": "Dogs, Cats",
-  "phone": "(561) 586-2126",
+  "adopt_url": "https://www.animalrescueforce.org/info/adoption",
+  "animals": "Cats",
+  "phone": "561-586-2126",
   "email_main": "info@animalrescueforce.org",
-  "hours": "Adoption center open by appointment, subject to volunteer availability",
+  "hours": "Adoption center open by appointment only, subject to volunteer availability",
   "foster_based": true,
   "partner_locations": [
    {
-    "name": "PetSmart Linton Blvd",
+    "name": "PetSmart Delray Beach",
     "city": "Delray Beach",
-    "when": "cats on display"
+    "when": "Saturday and Sunday adoption events"
    }
   ],
   "meet": "The adoption center in West Palm Beach is open by appointment; most cats are in foster homes or at the PetSmart on Linton Blvd in Delray Beach.",
-  "about": "Animal Rescue Force of South Florida, known as A.R.F., is a West Palm Beach rescue that incorporated in 2005 and traces its roots to a 1974 adoption day in New Jersey. Most of its available cats live in foster homes or at a PetSmart in Delray Beach, with some at its adoption center on South Dixie Highway, which is open by appointment. The site lists dogs and cats, applications, events, volunteer and foster pages, and happy tails.",
+  "about": "Animal Rescue Force of South Florida is a volunteer-run cat rescue in West Palm Beach, incorporated in 2005 and descended from an animal rescue group founded in New Jersey in 1974. Most of its cats live in foster homes until adopted, and others are at its adoption center or at weekend adoption events at the PetSmart in Delray Beach. It pays for food and medical care for fosters and encourages adopting two cats together.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "founded": 2005,
+  "focus": "Volunteer-run cat rescue, special needs cats",
+  "apply_url": "https://www.animalrescueforce.org/forms/",
+  "events_url": "https://www.animalrescueforce.org/info/events",
+  "process": [
+   "Fill out an adoption application (it does not obligate you to adopt) and name the cat you like",
+   "An adoption counselor calls you",
+   "Meet the cat at the adoption center, a PetSmart event or its foster home",
+   "Choose the cat that fits your home; consider adopting two together"
+  ],
+  "foster_terms": "The group pays for the cat's food and medical care; fosters socialize the cat and help with vet and event transport",
+  "volunteer_roles": [
+   "event volunteer",
+   "foster home",
+   "foster coordinator"
+  ]
  },
  {
   "ein": "274231019",
@@ -7418,17 +7470,25 @@
   "zip": "33328",
   "address": "5195 S University Dr, Davie, FL 33328",
   "url": "https://www.glimmeroflife.org/",
-  "adopt_url": "https://www.glimmeroflife.org/",
+  "adopt_url": "https://www.glimmeroflife.org/small-dogs-for-adoption",
   "animals": "Dogs",
-  "focus": "small dogs, including sick and injured dogs needing medical treatment",
+  "focus": "Small dogs needing medical treatment",
   "nonprofit": "501(c)(3)",
   "phone": "(954) 436-2910",
   "email_main": "glimmeroflife@aol.com",
-  "about": "Glimmer of Life Foundation is a 501(c)(3) small dog rescue in Davie, Florida that saves sick and injured animals needing lifesaving medical treatment. It was started by the owners of a pet boutique and operates as a separate nonprofit from space inside that shop on S University Drive. Its site features available small dogs such as Yorkies, terriers and schnauzers, plus donate and gallery pages.",
+  "about": "Glimmer of Life Foundation is a 501(c)(3) small dog rescue in Davie, Florida that takes in sick, neglected and injured small dogs facing euthanasia and pays for their medical care. Its adoptable list has Yorkies, Schnauzers, Pomeranians, Maltese and similar puppies and adults, and adopters send in an adoption application. The group is located inside a puppy boutique on S. University Drive in Davie.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "donate_url": "https://www.glimmeroflife.org/donate",
+  "special": "Sick and injured small dogs",
+  "breeds": [
+   "Yorkie",
+   "Schnauzer",
+   "Pomeranian",
+   "Maltese"
+  ]
  },
  {
   "ein": "204590807",
@@ -7439,8 +7499,18 @@
   "url": "https://www.nopawleftbehind.org/",
   "paused": "Site says the group currently supports previously adopted returned pets and is not taking new adoptions (seen 2026-12-05)",
   "email_main": "nopawleftbehind@gmail.com",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "about": "No Paw Left Behind of the United States is a small South Florida rescue group that has operated since 2005 and says it is committed at the moment to providing for previously adopted pets that were returned to it. It is also working to fund an Emergency Community Cat Care program and low-cost or free vaccines for pets through neighboring organizations. A new website was being launched in 2026.",
+  "foster_based": true,
+  "founded": 2005,
+  "focus": "Lifetime support for returned pets; emergency community cat care",
+  "mailing": "11352 W SR 84 #33, Davie, FL 33325",
+  "zip": "33325",
+  "services": [
+   "emergency community cat care",
+   "vaccine support"
+  ]
  },
  {
   "ein": "813114373",
@@ -8011,15 +8081,29 @@
   "city": "Jupiter",
   "url": "https://www.palmbeachpurrs.org/",
   "animals": "Cats",
-  "focus": "homeless kittens and cats",
+  "focus": "Vulnerable young kittens",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "about": "Palm Beach Purrs is a foster-based cat and kitten rescue in Jupiter, Florida. Local volunteer foster families care for kittens and cats alongside veterinary partners, and pet store volunteers then work in a local PetSmart adoption center to find them homes. The group says it saves well over 300 homeless cats a year, mainly kittens, working with animal care and control facilities and trap-neuter-vaccinate-return volunteers.",
+  "about": "Palm Beach Purrs is a 501(c)(3), entirely foster-based kitten and cat rescue in Jupiter, Florida that focuses on vulnerable young kittens. Foster families and veterinary partners prepare the kittens, and pet store volunteers run a PetSmart adoption center in Palm Beach Gardens where most adoptable kittens are placed. Adopters apply through an online application, and the site recruits fosters and PetSmart store volunteers.",
   "placed": "well over 300 cats a year",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "adopt_url": "https://www.palmbeachpurrs.org/adopt",
+  "foster_url": "https://www.palmbeachpurrs.org/fostervolunteer",
+  "volunteer_url": "https://www.palmbeachpurrs.org/fostervolunteer",
+  "partner_locations": [
+   {
+    "name": "PetSmart Adoption Center",
+    "city": "Palm Beach Gardens",
+    "when": ""
+   }
+  ],
+  "volunteer_roles": [
+   "foster home",
+   "pet store volunteer (feeding, litter, cleaning, health monitoring)"
+  ]
  },
  {
   "ein": "650057419",
@@ -8651,7 +8735,7 @@
   "url": "https://www.nalasrescue.org/",
   "adopt_url": "https://www.nalasrescue.org/",
   "apply_url": "https://www.nalasrescue.org/adoption-application/",
-  "volunteer_url": "https://www.nalasrescue.org/volunteer/",
+  "volunteer_url": "https://www.nalasrescue.org/volunteer-application/",
   "donate_url": "https://www.nalasrescue.org/donate/",
   "events_url": "https://www.nalasrescue.org/events/",
   "email_main": "Nalasrescue@gmail.com",
@@ -8674,11 +8758,12 @@
    "foster"
   ],
   "foster_terms": "Rescue supplies food for the foster animal; fosters provide care and attention",
-  "about": "Nala's New Life Rescue is a no-kill dog and cat rescue in Palm City, Florida, that takes in abandoned animals, often pulled from animal control. It lists dogs, cats and rabbits for adoption, and keeps a separate group of sanctuary dogs that stay at its ranch. Adoption events are usually held at a local pet supply store, and the group has sent dogs on transports to northern rescues. Visits are by appointment. Adopters start with the online application, and volunteers help at the ranch, at events and as fosters.",
+  "about": "Nala's New Life Rescue in Palm City, Florida places dogs, cats and rabbits and also keeps a group of sanctuary dogs. Its site has separate pages for dogs, cats, rabbits and sanctuary dogs, an adoption application, a volunteer application, events and a list of adopted pets. Adopters apply online and the team works to find the best family for each animal.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "special": "Sanctuary dogs"
  },
  {
   "ein": "680626628",
@@ -9386,11 +9471,19 @@
   "animals": "Dogs",
   "foster_based": false,
   "hours": "Tours and adoptions by appointment only",
-  "about": "Doggie Dude Ranch is a family-run working ranch on County Road 136 West in Live Oak, Florida that offers dog boarding, daycare and training and uses boarding income to fund a nonprofit dog rescue. The owners say they rescued about 280 dogs in under a year after opening in late 2024. Tours and adoptions are by appointment only, which keeps the ranch from being overrun, and dogs are cared for by the two owners on site every day. The site has a rescue page, an FAQ and a gallery.",
+  "about": "Doggie Rescue Ranch is the rescue arm of Doggie Dude Ranch, a family-run working ranch in Live Oak, Florida that offers boarding, daycare and training, with boarding income funding dog rescue. The site says tours and adoptions are by appointment only. It describes rescuing around 280 dogs in under a year after opening in late 2024.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "focus": "Dog rescue funded by a boarding and daycare ranch",
+  "placed": "About 280 dogs rescued in under a year (site statement)",
+  "founded": 2024,
+  "services": [
+   "boarding",
+   "daycare",
+   "training"
+  ]
  },
  {
   "ein": "113686021",
