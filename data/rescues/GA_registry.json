@@ -5801,7 +5801,8 @@
    "adoptapet.com",
    "idealist.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "FANCY FELINE RESCUE OF THE SOUTH LLC",
@@ -5846,7 +5847,8 @@
    "mapquest.com",
    "chewy.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "KRUSTY & STOKES RESCUE",
@@ -5975,7 +5977,9 @@
    "petfinder.com",
    "bbb.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Enrich pass: only the home page was saved; no adoption steps are given there"
  },
  {
   "name": "ANIMAL DISASTER RELIEF EMERGENCY ASSISTANCE AND MORE INC",
@@ -6200,7 +6204,8 @@
    "bestfriends.org",
    "dogdog.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "FIXGEORGIAPETS INC",
@@ -6389,7 +6394,8 @@
    "nokillnetwork.org",
    "petfinder.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "BRITEEZKITTEEZ INC",
@@ -6457,7 +6463,9 @@
    "petfinder.com"
   ],
   "from_guess": true,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "Enrich pass: the saved pages (home page empty, contact page only) give no adoption steps or fees beyond the application form"
  },
  {
   "name": "OLD CAT LADY COLLECTIVE",
@@ -6908,7 +6916,9 @@
    "adoptapet.com"
   ],
   "from_guess": true,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "Enrich pass: the adoptions page is empty in the saved copy and no adoption steps or fees are given; contact is a home-style address so none saved"
  },
  {
   "name": "HABITAT FOR HOUNDS CORP",
@@ -7036,7 +7046,8 @@
    "greatnonprofits.org",
    "causeiq.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "FOR THE LOVE OF ANIMALS RESCUE INC",

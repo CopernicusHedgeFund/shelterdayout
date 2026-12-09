@@ -7722,8 +7722,29 @@
   "ein": "842710293",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://www.poolerpaws.org/adopt",
+  "foster_url": "https://www.poolerpaws.org/volunteer",
+  "volunteer_url": "https://www.poolerpaws.org/volunteer",
+  "events_url": "https://www.poolerpaws.org/events",
+  "donate_url": "https://www.poolerpaws.org/donate",
+  "fees": "$125 adoption fee covering spay/neuter, pain medication, rabies shot, the first FVRCP shot and deworming and flea treatment",
+  "fee_table": [
+   {
+    "who": "Cats and kittens",
+    "fee": "$125"
+   }
+  ],
+  "hours": "Adoptions by appointment only; events such as Caturday 12-2pm",
+  "volunteer_roles": [
+   "cat house care",
+   "feeding feral colonies",
+   "fundraising",
+   "fostering",
+   "transport to spay/neuter and vet appointments"
+  ],
+  "meet": "Adoptions are by appointment, or at a Caturday adoption event at a Savannah pet store."
  },
  {
   "state": "GA",
@@ -7754,7 +7775,10 @@
   "nonprofit": "501(c)(3)",
   "foster_based": false,
   "requirements": [
-   "Applicants must be 18 or older"
+   "Applicants must be 18 or older",
+   "No declawing",
+   "Landlord permission if renting",
+   "Applicants commit to caring for the cat for 15 to 20 years"
   ],
   "volunteer_roles": [
    "general care and cage cleaning",
@@ -7771,8 +7795,26 @@
   "ein": "432003957",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://kittyangelrescue.org/adopt",
+  "apply_url": "https://kittyangelrescue.org/adoption-signup",
+  "volunteer_url": "https://kittyangelrescue.org/volunteer",
+  "events_url": "https://kittyangelrescue.org/events",
+  "donate_url": "https://www.paypal.com/donate/?hosted_button_id=4PPFEBH6B95QW",
+  "hours": "Adoption centers inside PetSmart Kennesaw and Hiram: Wed-Fri 4-8pm (Kennesaw), Fri 4-8pm (Hiram), Sat 11am-5pm, Sun 12-5pm, other days by appointment",
+  "partner_locations": [
+   {
+    "name": "PetSmart adoption center, 860 Cobb Place Blvd NW",
+    "city": "Kennesaw",
+    "when": "Wed-Fri 4-8pm, Sat 11am-5pm, Sun 12-5pm; Mon-Tue by appointment"
+   },
+   {
+    "name": "PetSmart adoption center, 4794 Jimmy Lee Smith Parkway",
+    "city": "Hiram",
+    "when": "Fri 4-8pm, Sat 11am-5pm, Sun 12-5pm; Mon-Thu by appointment"
+   }
+  ]
  },
  {
   "state": "GA",
@@ -7863,12 +7905,34 @@
   ],
   "email_main": "volunteer@maggieandmeanimalrescue.com",
   "about": "Maggie and Me Animal Rescue is a foster-based rescue serving North Georgia with a focus on Polk and Bartow Counties. It saves at-risk cats and dogs and places them in foster homes until they find families. Dog adoptions are $150 and cat adoptions $100, with feral and barn cats free, and every adoption includes spay or neuter, vaccines, rabies vaccine and a microchip. The site invites people to foster, adopt, volunteer or donate.",
-  "reread": true,
   "ein": "422438594",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://sites.google.com/maggieandmeanimalrescue.com/maggie-and-me-animal-rescue/foster-adopt-volunteer",
+  "foster_url": "https://sites.google.com/maggieandmeanimalrescue.com/maggie-and-me-animal-rescue/foster-adopt-volunteer",
+  "volunteer_url": "https://sites.google.com/maggieandmeanimalrescue.com/maggie-and-me-animal-rescue/foster-adopt-volunteer",
+  "donate_url": "https://sites.google.com/maggieandmeanimalrescue.com/maggie-and-me-animal-rescue/donate",
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$150 (larger dogs may cost more)"
+   },
+   {
+    "who": "Cats",
+    "fee": "$100"
+   },
+   {
+    "who": "Feral and barn cats",
+    "fee": "Free"
+   }
+  ],
+  "volunteer_roles": [
+   "helping from home",
+   "transport",
+   "events"
+  ]
  },
  {
   "state": "GA",
@@ -7977,8 +8041,16 @@
   "ein": "332994030",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://forms.gle/E1h48YpS1z6cpU7j8",
+  "adopt_url": "https://www.catz4life.org/our-cats",
+  "donate_url": "https://www.catz4life.org/donate",
+  "ages": "Cats, kittens, and orphaned bottle-fed kittens",
+  "requirements": [
+   "Online interview",
+   "Signed adoption agreement"
+  ]
  },
  {
   "state": "GA",
@@ -8006,7 +8078,6 @@
   "focus": "Foster-supported rescue holding Sunday adoption fairs",
   "serves": "Northwest Georgia",
   "foster_based": true,
-  "email_main": "Shirleybadawi@gmail.com",
   "included": [
    "spay/neuter or a signed spay/neuter contract",
    "up-to-date vaccinations",
@@ -8023,8 +8094,16 @@
   "ein": "471146021",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://www.amalanimalrescuefoundation.org/dog-adoptions",
+  "adopt_url": "https://www.amalanimalrescuefoundation.org/adoptions",
+  "foster_url": "https://www.amalanimalrescuefoundation.org/foster",
+  "volunteer_url": "https://www.amalanimalrescuefoundation.org/volunteer",
+  "donate_url": "https://www.amalanimalrescuefoundation.org/donate",
+  "hours": "Adoption fairs on Sundays",
+  "foster_terms": "Food and most supplies are provided by the rescue; fosters house a cat or dog and bring it to Sunday adoption events",
+  "sources": "Animals from Floyd County, Georgia shelters; adoption events held in Atlanta"
  },
  {
   "state": "GA",
@@ -8068,7 +8147,7 @@
   "ein": "452562604",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "apply_url": "https://forms.gle/szkDnjDri8fqLHZ4A",
   "process": [
@@ -8439,7 +8518,7 @@
   "ein": "830771248",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "adopt_url": "https://www.tiftanimalrescue.org/adoptions",
   "volunteer_url": "https://www.tiftanimalrescue.org/volunteer",
@@ -8572,8 +8651,26 @@
   "ein": "821049822",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://royalanimalrefuge.org/available-dogs/",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/RARR/Dog",
+  "foster_url": "https://www.shelterluv.com/matchme/foster/RARR/Dog",
+  "volunteer_url": "https://royalanimalrefuge.org/volunteer/",
+  "events_url": "https://royalanimalrefuge.org/calendar/",
+  "donate_url": "https://royalanimalrefuge.org/donate/",
+  "volunteer_roles": [
+   "shelter help",
+   "community outreach",
+   "fundraising",
+   "special events",
+   "grant writing",
+   "marketing"
+  ],
+  "requirements": [
+   "Volunteers 16 or older (kids 6 and up may come along with a volunteer)"
+  ],
+  "meet": "Approved applicants meet the pet at the shelter at 414 Jenkins Rd in Tyrone."
  },
  {
   "state": "GA",

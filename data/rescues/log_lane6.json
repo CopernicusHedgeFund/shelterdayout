@@ -1472,5 +1472,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 6 done: no groups left; no todo rows or unread pre-read parts; backlog clear (0 guessed, 0 reread, 0 enrich in all 7 states)"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "GA",
+  "step": "enrich pass (last enrich rows)",
+  "groups_checked": 31,
+  "records_saved": 31,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "FL: nothing left; GA enrich rows all done (31); 6 rows marked enrich_done with a note because the saved pages add nothing; removed two personal-name emails (Barkville, Amal)"
  }
 ]
