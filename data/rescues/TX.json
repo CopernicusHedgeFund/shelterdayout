@@ -11167,8 +11167,26 @@
   "animals": "Dogs",
   "focus": "Chesapeake Bay Retrievers",
   "email_main": "info@cbrrescue.org",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "about": "Chesapeake Bay Retriever Relief and Rescue is an all-volunteer, nationwide 501(c)(3) that rescues Chesapeake Bay Retrievers, a breed-specific dog rescue. Volunteers evaluate each dog, treat medical problems, and foster and socialize it until it goes to a vetted home. The group has been running for more than 27 years and works through regional volunteers, so adopters across the country can apply for a rescued Chessie online.",
+  "nonprofit": "501(c)(3)",
+  "adopt_url": "https://cbrrescue.org/adopt/available-rescue-dogs/",
+  "apply_url": "https://cbrrescue.org/adopt/the-adoption-process/",
+  "foster_url": "https://cbrrescue.org/volunteer/foster-application/",
+  "volunteer_url": "https://cbrrescue.org/volunteer/member-application/",
+  "donate_url": "https://secure.givelively.org/donate/chesapeake-bay-retriever-relief-and-rescue-inc",
+  "process": [
+   "Complete the online adoption application (the application fee is currently waived)",
+   "A volunteer contacts you when you are considered for a dog and arranges a home visit, in person or virtual, plus a vet reference check",
+   "The rescue's regional directors match the dog to your home and approve the application",
+   "Sign the adoption contract and pay the adoption fee when the match is made"
+  ],
+  "sources": "Chesapeake Bay Retrievers taken in across the country, evaluated, fostered and vetted by volunteers",
+  "home_visit": true,
+  "adopt_area_rule": "Adopts nationwide through regional volunteers",
+  "surrender": "Takes owner surrenders of Chesapeake Bay Retrievers through an online surrender process",
+  "foster_based": true
  },
  {
   "state": "TX",
@@ -11201,8 +11219,37 @@
   "phone": "(817) 719-0227",
   "email_main": "heartypawsgreatdanerescue@gmail.com",
   "about": "Hearty Paws Great Dane Rescue is a 100 percent foster-based rescue established in 2024 to support Great Danes in need. It currently serves the Dallas-Fort Worth area and Washington state and describes its aim as building a community that rescues, shares knowledge, lends resources and helps with transport for the breed. The site lists adoptable dogs, an adoption process page, foster and rehoming programs, breed care guides on topics such as bloat and senior Danes, and volunteer teams. It is a registered 501(c)(3).",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "adopt_url": "https://www.heartypawsgreatdanerescue.org/adopt",
+  "foster_url": "https://www.heartypawsgreatdanerescue.org/foster-1",
+  "volunteer_url": "https://www.heartypawsgreatdanerescue.org/volunteer",
+  "donate_url": "https://www.heartypawsgreatdanerescue.org/donate",
+  "events_url": "https://www.heartypawsgreatdanerescue.org/team-4",
+  "process": [
+   "Submit the adoption application",
+   "The team reviews the application, checks references and does a home check",
+   "Once approved, you are matched with a Great Dane that suits your home, family and activity level",
+   "Pay the adoption donation, which covers vaccines, spay/neuter and other medical care"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "references checked",
+   "home check",
+   "dogs 9 months or older are altered before adoption"
+  ],
+  "included": [
+   "vaccines",
+   "spay/neuter",
+   "preventatives",
+   "other required medical care"
+  ],
+  "foster_terms": "Fosters complete an application; the rescue pays for vetting and can help with supplies. Fosters get first option to adopt their foster dog.",
+  "volunteer_roles": [
+   "fundraising",
+   "vetting coordination",
+   "intakes and placements"
+  ]
  },
  {
   "state": "TX",
@@ -11259,8 +11306,48 @@
   "mailing": "PO Box 14477, Arlington, TX 76094",
   "zip": "76094",
   "email_main": "adoptions@purrfectcats.org",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "about": "Purrfect Cats is a volunteer-run 501(c)(3) cat rescue in Arlington, Texas that finds permanent homes for cats and kittens. Every cat is spayed or neutered, tested for FIV and leukemia and current on vaccinations before adoption. Cats can be met at a PetSmart in Arlington on weekends, and adopters receive a coupon book and goodie bag with the pet.",
+  "nonprofit": "501(c)(3)",
+  "donate_url": "https://www.purrfectcats.org/info/donate",
+  "fees": "Kittens under 1 year 50, adult cats 1 to 4 years 25, cats 5 and up 00",
+  "fee_table": [
+   {
+    "who": "Kittens under 1 year",
+    "fee": "$150"
+   },
+   {
+    "who": "Cats 1 to 4 years",
+    "fee": "$125"
+   },
+   {
+    "who": "Cats 5 years and up",
+    "fee": "$100"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "FIV/leukemia test",
+   "vaccinations",
+   "coupon book and goodie bag"
+  ],
+  "meet": "Meet adoptable cats at the Highlands PetSmart in Arlington on Saturdays 12 to 3 pm and Sundays 1 to 3 pm.",
+  "hours": "Saturdays 12-3pm and Sundays 1-3pm at PetSmart",
+  "partner_locations": [
+   {
+    "name": "PetSmart (The Highlands)",
+    "city": "Arlington",
+    "when": "Saturdays 12-3pm, Sundays 1-3pm"
+   }
+  ],
+  "process": [
+   "Browse the available cats on the website",
+   "Fill out the online adoption application",
+   "Meet the cat at the weekend PetSmart adoption hours",
+   "Pay the adoption fee and take your cat home"
+  ],
+  "phone": ""
  },
  {
   "state": "TX",
@@ -11290,15 +11377,29 @@
   "irs_since": "2025-01",
   "zip": "75704",
   "url": "https://www.unleashthepaws.com/",
-  "adopt_url": "https://www.unleashthepaws.com/see-available-cats",
+  "adopt_url": "https://www.unleashthepaws.com/adopt",
   "donate_url": "https://www.unleashthepaws.com/donate-now",
   "animals": "Dogs, Cats",
   "foster_based": true,
   "transport": "Runs transports with drop-off locations listed on the site",
   "sources": "Euthanasia lists at Fort Worth Animal Control and stray animals found along roads",
   "about": "Unleash the Paws is a Texas dog and cat rescue run by two founders from their own property after they began pulling dogs from the euthanasia list at Fort Worth Animal Control and rescuing abandoned strays. The group raised about $8,000 from its community in 2024 to cover medical care for roughly 20 pets and hopes eventually to open a sanctuary for animals that cannot be adopted. Its site lists available dogs and cats, transport drop-off locations, rescue stories and ways to donate or give monthly.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "apply_url": "https://www.unleashthepaws.com/adopt",
+  "foster_url": "https://www.unleashthepaws.com/foster",
+  "email_main": "info@unleashthepaws.com",
+  "phone": "(903) 279-6115",
+  "process": [
+   "Browse the available dogs and cats and complete the dog or cat adoption application",
+   "The rescue reviews the application to find a thoughtful match for you and the pet",
+   "Optionally try a foster-to-adopt stay of up to seven days to see if the pet fits",
+   "Finalize the adoption"
+  ],
+  "trial_adoption": "Foster-to-adopt program lets you bring a pet home for up to seven days before deciding",
+  "placed": "156 animals saved so far",
+  "special": "Takes sick, injured, neglected, heartworm-positive and parvo pets other rescues often cannot",
+  "foster_terms": "Foster families get full support from the rescue and any medical care for the pet; same-day fostering is offered"
  },
  {
   "state": "TX",
