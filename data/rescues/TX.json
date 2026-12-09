@@ -7416,11 +7416,15 @@
   "ein": "880822168",
   "org": "Wonky Whiskers Rescue",
   "city": "Woodway",
-  "url": "https://fixinferals.com",
+  "url": "https://fixinferals.com/",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Wonky Whiskers is a cat rescue based in Waco, Texas that grew from one litter of kittens found by a mail carrier into a full rescue. Its website lists adoptable cats through Adopt-a-Pet pages and has donation options. The group describes its aim as turning strays into cats that stay in a home.",
+  "animals": "Cats",
+  "focus": "stray cats in the Waco area",
+  "serves": "Waco, Texas"
  },
  {
   "ein": "881065220",
@@ -7430,15 +7434,23 @@
   "adopt_url": "https://healingheartrehab.com/see-available-dogs",
   "apply_url": "https://healingheartrehab.com/adoption-application",
   "volunteer_url": "https://healingheartrehab.com/volunteer-info",
-  "donate_url": "https://healingheartrehab.com/ways-to-donate",
+  "donate_url": "https://www.aplos.com/aws/give/HealingHeartRehab/Donation",
   "email_main": "debra@healingheartrehab.com",
   "animals": "Dogs",
-  "serves": "Central Texas, with adoptions across the US",
-  "adopt_area_rule": "Out-of-state adoptions available",
+  "serves": "Central Texas and out of state",
+  "adopt_area_rule": "out-of-state adoptions available",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Healing Heart Rehab is a dog rescue serving Central Texas from locations in Thornton and Temple. It posts its available dogs with their stories and health status, such as fully vetted and heartworm negative, and offers an online adoption application and adoption contract. It does out-of-state adoptions, and is still building out its rescue facility.",
+  "focus": "neglected and surrendered dogs in Central Texas",
+  "fees": "Adoption fee $150",
+  "process": [
+   "Choose a dog from the available dogs page",
+   "Complete the online adoption application",
+   "Sign the adoption contract"
+  ]
  },
  {
   "ein": "881884700",
@@ -7477,8 +7489,10 @@
   "animals": "Cats",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Third Coast Pets Alive is a rescue based in Willis, Texas with a PO Box mailing address. Its website has a browse page of available animals, mostly cats, with each animal's breed, sex and a short description, and a page of adoption successes.",
+  "focus": "adoptable cats and other pets"
  },
  {
   "ein": "883666109",
@@ -7647,8 +7661,17 @@
   "serves": "South Texas",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Good Catch Dog Rescue is a 501(c)(3) foster-based dog rescue in Marion, Texas, in the South Texas area. Dogs live in foster homes with daily outdoor exercise, are exposed to livestock and cats, and are spayed or neutered. The site lists adult dogs and puppies through its adoption software and has an adoption application, a foster fund and an Amazon wish list.",
+  "focus": "adult dogs and puppies, foster-based",
+  "foster_based": true,
+  "adopt_url": "https://www.shelterluv.com/matchme/adopt/GCDR/Dog",
+  "donate_url": "https://checkout.shelterluv.com/donate/gcdr",
+  "included": [
+   "spay/neuter"
+  ],
+  "meet": "Dogs are fostered in homes with livestock and cats so the rescue can learn what each dog needs in a permanent home."
  },
  {
   "ein": "922185774",
@@ -7661,8 +7684,16 @@
   "nonprofit": "501(c)(3)",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "L'il Purr Cat Rescue in Irving, Texas has rescued abused, abandoned and neglected cats for about 20 years, vetting them and fostering them until they find homes. Its focus is pulling cats from high-kill shelters. Adopters use a cat adoption form that can be emailed or printed and mailed, and the adopt page shows cats and bonded pairs with their vaccination and spay status.",
+  "focus": "cats from high-kill shelters, bonded pairs",
+  "foster_based": true,
+  "process": [
+   "Download the cat adoption form",
+   "Email the completed form to the rescue or print it and mail it"
+  ],
+  "sources": "high-kill shelters"
  },
  {
   "ein": "922725017",
@@ -7672,11 +7703,19 @@
   "foster_url": "https://www.arffloydada.org/volunteer-foster",
   "email_main": "ARFFloydada@gmail.com",
   "nonprofit": "501(c)(3)",
-  "about": "Animal Rescue Friends of Floydada is an all-volunteer, no-kill 501(c)(3) in Floydada, Texas working to reduce animal overpopulation, abuse and neglect. It encourages adoption and fostering of homeless pets, promotes responsible pet ownership and teaches the community about animal welfare.",
+  "about": "Animal Rescue Friends of Floydada is a no-kill 501(c)(3) run entirely by volunteers in Floydada, Texas. It works to reduce pet overpopulation, abuse and neglect, encourages spaying and neutering, places unwanted animals in new homes and offers education on basic animal care. It takes foster applications online.",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Pets",
+  "focus": "no-kill, Floydada community",
+  "facebook_url": "https://www.facebook.com/ARFFloydada",
+  "serves": "Floydada, Texas",
+  "services": [
+   "spay/neuter encouragement",
+   "animal care education"
+  ]
  },
  {
   "ein": "923001206",
@@ -7692,8 +7731,11 @@
   "serves": "Houston area",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Sunnyside Street Dogs is a Houston foster-based dog rescue and 501(c)(3) that saves abandoned, abused and neglected street dogs. It provides medical care, rehabilitation, foster placement and adoption, and holds adoption meetups and fundraising events around Houston. Its donate page lists typical costs of spay, neuter, vaccines and preventatives for each dog.",
+  "focus": "Houston street dogs, foster-based",
+  "meet": "Meet adoptable dogs at its adoption events and meetups around Houston."
  },
  {
   "ein": "922951683",
@@ -7702,8 +7744,20 @@
   "url": "https://www.clawsandtoebeans.org",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Claws and Toe Beans is a Texas cat rescue in Cleburne that supports Johnson County and other high-need, rural areas where low-cost veterinary care is scarce. Besides adoption it offers FIP treatment support, vaccine and neuter vouchers, a kitten corner and community resources. Adoptions are open while intake is currently closed, and it takes foster applications.",
+  "animals": "Cats",
+  "focus": "rural Texas cats, FIP support, community help",
+  "email_main": "ClawsAndToeBeans@gmail.com",
+  "adopt_url": "https://www.clawsandtoebeans.org/adoption",
+  "serves": "Johnson County and rural North Texas",
+  "services": [
+   "FIP treatment support",
+   "vaccine and neuter vouchers",
+   "community resources"
+  ],
+  "paused": "intake closed (seen 2026-12-09)"
  },
  {
   "ein": "923691875",
