@@ -152,8 +152,15 @@
   "email_main": "huskerweimrescue@gmail.com",
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Husker Weim Rescue is a nonprofit Weimaraner rescue in Columbus, Nebraska. It handles rescue, adoption, rehoming and fostering of Weimaraners and also supports other dog breeds that need safe homes. People who want to adopt a rescue dog, foster or hand over a dog use the three downloadable forms on its website, and the group answers questions by email.",
+  "services": [
+   "dog rehoming",
+   "owner surrenders"
+  ],
+  "surrender": "Offers a surrender form on its website.",
+  "apply_url": "https://huskerweimrescue.com/contact-us"
  },
  {
   "ein": "431869710",
@@ -532,8 +539,19 @@
   ],
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Irish Capital Feline Foundation is a volunteer-run cat rescue in O'Neill, Nebraska, whose main work is trap-neuter-return of community cats in O'Neill, Inman, Page, Emmet and Atkinson. Kittens and friendly cats that cannot go back outdoors go to foster homes, since the group has no shelter, and are then adopted out. It reports trapping and caring for more than 10,000 cats.",
+  "placed": "over 10,000 stray cats trapped and cared for through its TNR work",
+  "included": [
+   "spay/neuter voucher",
+   "rabies vaccination voucher"
+  ],
+  "requirements": [
+   "Adopters without the partner clinic voucher must show proof of spay/neuter and rabies vaccination within the required time"
+  ],
+  "foster_terms": "Foster homes keep cats indoors and provide daily care and socialization; the group pays for veterinary care, spay/neuter, rabies and vaccines, medications, and supplies when available.",
+  "sources": "Kittens and cats found during its trap-neuter-return work that cannot safely return outdoors"
  },
  {
   "ein": "943433163",
