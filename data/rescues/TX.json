@@ -27164,12 +27164,18 @@
   "animals": "Dogs, Cats",
   "email_main": "hsk@hctc.net",
   "phone": "830-367-7722",
-  "about": "The Kathleen C. Cailloux Humane Society of Kerrville is a no-kill shelter in Kerrville, Texas that lists dogs and cats available for adoption on its website.",
+  "about": "The Kathleen C. Cailloux Humane Society of Kerrville is a no-kill shelter for dogs and cats at 2900 Junction Highway in Kerrville, Texas. Nine local women founded it in 1985 to help stray and injured animals. People are asked to call or visit in person during weekday hours to meet the dogs, cats and kittens listed on its website.",
   "state": "TX",
   "ein": "742388500",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "founded": 1985,
+  "address": "2900 Junction Hwy, Kerrville, TX",
+  "zip": "78028",
+  "hours": "Monday to Friday 10am-12pm and 1pm-4pm",
+  "meet": "Call or visit the shelter in person during open hours.",
+  "focus": "No-kill shelter for dogs and cats"
  },
  {
   "org": "Gold Ribbon Rescue",
@@ -27178,14 +27184,45 @@
   "apply_url": "https://grr-tx.com/dog-adoption/",
   "adopt_url": "https://grr-tx.com/adoption-process/",
   "animals": "Dogs",
-  "focus": "Golden retrievers",
+  "focus": "Golden Retrievers",
   "phone": "512-659-4653",
-  "about": "Gold Ribbon Rescue rescues Golden Retrievers in the Austin, Texas area and publishes a full set of adoption pages: thinking about adopting, how dogs are prepared, the adoption process, eligibility and requirements, fees, and dog adoption and foster applications. It also runs a hotline.",
+  "about": "Gold Ribbon Rescue is an Austin, Texas rescue that takes in Golden Retrievers and places them with families in the Austin and San Antonio areas. Each dog gets a vet exam, vaccines, heartworm testing and treatment, spay or neuter, and at least three weeks in a foster home before adoption. It also takes on dogs with expensive medical needs, including heartworm-positive Goldens.",
   "state": "TX",
   "ein": "742897409",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "breeds": [
+   "Golden Retriever"
+  ],
+  "serves": "Austin, San Antonio and surrounding areas",
+  "adopt_area_rule": "Austin and San Antonio areas only, because of volunteer travel distance",
+  "requirements": [
+   "applicants at least 25 years old",
+   "spouses or partners listed as co-applicants",
+   "fenced yard attached to the home, at least 4 feet high; invisible fences not accepted"
+  ],
+  "included": [
+   "vet exam",
+   "vaccinations",
+   "heartworm test and treatment",
+   "heartworm preventative",
+   "deworming",
+   "flea and tick preventative",
+   "spay/neuter",
+   "minimum three weeks of foster care",
+   "temperament evaluation"
+  ],
+  "process": [
+   "Read the adoption eligibility policies and submit the dog adoption application",
+   "The rescue reviews the application and matches a dog to your household and background",
+   "Meet the dog and complete the adoption"
+  ],
+  "special": "Heartworm-positive and other medical cases",
+  "email_main": "events@grr-tx.com",
+  "volunteer_url": "https://grr-tx.com/apply-to-volunteer/",
+  "foster_url": "https://grr-tx.com/dog-foster/"
  },
  {
   "org": "Alpine Humane Society",
@@ -27196,12 +27233,27 @@
   "donate_url": "https://alpinehumanesociety.org/donate/",
   "animals": "Dogs, Cats",
   "phone": "(432) 837-2532",
-  "about": "Alpine Humane Society in Alpine, Texas runs an adoption program, a thrift store and community programs, with volunteer and donation pages on its website.",
+  "about": "Alpine Humane Society has served Alpine, Texas and the Big Bend region since 1982. It supports adoption of dogs and cats, medical care and education, funds spay and neuter surgeries across West Texas, and runs a thrift store. Volunteers walk dogs, care for cats, foster from home and work in the store.",
   "state": "TX",
   "ein": "752070318",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "founded": 1982,
+  "nonprofit": "501(c)(3)",
+  "serves": "Alpine and the Big Bend region of West Texas",
+  "services": [
+   "spay/neuter funding",
+   "thrift store",
+   "education"
+  ],
+  "volunteer_roles": [
+   "walk dogs",
+   "care for cats",
+   "foster from home",
+   "thrift store"
+  ],
+  "focus": "Community shelter and spay/neuter funding"
  },
  {
   "org": "Pet Rescue Society Inc",
@@ -27231,12 +27283,55 @@
   "foster_url": "https://www.richardsonhumanesociety.org/foster/",
   "animals": "Dogs, Cats",
   "email_main": "applications@richardsonhumanesociety.org",
-  "about": "Richardson Humane Society is an animal adoption organization in Richardson, Texas. Its website has adoptable pets, an online adoption application, foster signup, volunteer, events and FAQ pages.",
+  "about": "Richardson Humane Society is an all-volunteer 501(c)(3) chartered in Texas in 2000 that rescues and rehomes dogs and cats in the Richardson area. Pets live in foster homes and are shown at weekly Meet the Pets events on Saturdays. It reports more than 3,000 pets rescued and rehomed as of 2024 and also promotes spay/neuter and humane education.",
   "state": "TX",
   "ein": "752895799",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2000,
+  "placed": "Over 3,000 pets rescued and re-homed as of 2024",
+  "fees": "Adult dogs $250; puppies under 1 year $300; cats $125; senior discounts available",
+  "fee_table": [
+   {
+    "who": "Adult dogs",
+    "fee": "$250"
+   },
+   {
+    "who": "Puppies under 1 year",
+    "fee": "$300"
+   },
+   {
+    "who": "Cats",
+    "fee": "$125"
+   }
+  ],
+  "requirements": [
+   "at least 21 years old",
+   "live within 60 miles of Richardson, Texas",
+   "vet records for current pets and pets owned in the last five years",
+   "all pets in the home spayed or neutered",
+   "renters need proof pets are allowed",
+   "phone interview and home visit"
+  ],
+  "adopt_area_rule": "Within a 60-mile radius of Richardson, Texas",
+  "home_visit": true,
+  "process": [
+   "Meet the adoption criteria",
+   "Apply online or at a Meet the Pets event",
+   "Phone interview with an adoption counselor",
+   "Home visit, ideally with the foster parent present",
+   "Sign the adoption contract and pay the fee at a Meet the Pets event or off-site location"
+  ],
+  "meet": "Weekly Saturday Meet the Pets (MTP) events.",
+  "serves": "Richardson, Texas and a 60-mile radius",
+  "volunteer_roles": [
+   "foster homes",
+   "events"
+  ],
+  "events_url": "https://www.richardsonhumanesociety.org/events/"
  },
  {
   "org": "East Lake Pet Orphanage",
@@ -27247,12 +27342,35 @@
   "phone": "214-342-3100",
   "email_main": "elpo@welovepets.net",
   "surrender": "Pet admission forms for dogs, puppies, cats and kittens",
-  "about": "East Lake Pet Orphanage in Dallas places dogs, puppies, cats and kittens, and also lists pigs, pocket pets and special needs pets for adoption. Separate application pages cover adopting a dog or cat and admitting a pet.",
+  "about": "East Lake Pet Orphanage is a no-kill rescue in Dallas that has placed dogs, puppies, cats, kittens and other pets since 2001. Pets get medical evaluations, surgery where needed and vaccines before being matched with permanent homes. It also lists pigs, pocket pets and special-needs animals and takes pet admission applications from owners.",
   "state": "TX",
   "ein": "752905418",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "founded": 2001,
+  "fees": "Dogs and puppies $225 one-time, a non-refundable donation",
+  "fee_table": [
+   {
+    "who": "Dogs and puppies",
+    "fee": "$225"
+   }
+  ],
+  "return_policy": "A pet may be returned within 30 days, no questions asked",
+  "included": [
+   "veterinary examination",
+   "health, nutrition and behavior assessment",
+   "vaccinations",
+   "spay/neuter"
+  ],
+  "process": [
+   "Browse the dogs, cats and other pets on the site",
+   "Submit the adoption application for a dog or cat",
+   "The rescue reviews it and matches you with a pet",
+   "Pay the adoption fee and take the pet home"
+  ],
+  "special": "Special-needs pets, pigs and pocket pets",
+  "focus": "No-kill rescue with medical care"
  },
  {
   "org": "Let the Fur Fly",
@@ -27281,12 +27399,25 @@
   "url": "https://rociosrescues.org",
   "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/?shelter_id%5B0%5D=TX2389",
   "animals": "Dogs, Cats",
-  "about": "Rocio's Rescues is a very small, volunteer-run dog and cat rescue in Houston, Texas whose volunteers work full-time jobs alongside rescue. Its adoptable animals are listed on Petfinder.",
+  "about": "Rocio's Rescues is a small all-volunteer dog and cat rescue in Houston, Texas that says it has rescued and fostered pets for 15 years. Volunteers pull animals from the streets, neglect cases, owner surrenders and shelters, vet and foster them, and match them with adopters. Dogs often travel by professional pet transport to adopters in the Massachusetts and Connecticut area, with adoptions finalized 2 to 3 weeks after arrival.",
   "state": "TX",
   "ein": "810919061",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "transport": "Professional pet transport from Texas fosters to adopters, with pickup in East Hartford, Connecticut",
+  "serves": "Texas, with transport to the Massachusetts and Connecticut area",
+  "sources": "Streets, neglect situations, owner surrenders and shelters",
+  "process": [
+   "Fill out the dog or cat adoption application",
+   "Phone call with the rescue",
+   "FaceTime call with the pet and adopters",
+   "Dog travels by transport to the adopter; the adoption is finalized after 2 to 3 weeks"
+  ],
+  "trial_adoption": "Foster-to-adopt: adoption is finalized 2 to 3 weeks after the dog arrives",
+  "email_main": "RociosRescues@yahoo.com",
+  "founded": 2011
  },
  {
   "org": "Saving Shelter Strays Inc",
@@ -27315,12 +27446,37 @@
   "apply_url": "https://doodlerockrescue.org/adopt/doodle-rock-rescue-adoption-application/",
   "animals": "Dogs",
   "focus": "doodles and doodle mixes",
-  "about": "Doodle Rock Rescue is a Dallas dog rescue with pages for available dogs, upcoming dogs, upcoming medical cases, an online adoption application, alumni and FAQs.",
+  "about": "Doodle Rock Rescue is a Dallas, Texas 501(c)(3) founded in March 2017 to rescue, rehabilitate and rehome abused, neglected and abandoned doodles and doodle mixes. It is 100% volunteer and donation funded, and dogs stay in foster homes while they get medical and behavior work, from 2 weeks to over 6 months, before they are listed. A separate application is required for each dog.",
   "state": "TX",
   "ein": "815169762",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2017,
+  "breeds": [
+   "Doodles",
+   "Doodle mixes"
+  ],
+  "process": [
+   "Choose an available dog and read its bio",
+   "Submit a separate adoption application for that dog",
+   "The adoption team contacts selected applicants",
+   "Home visit to check the home suits the dog",
+   "Sign the adoption contract, pay the fee and meet the foster for pickup"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "one application per dog",
+   "applications only for dogs listed as available",
+   "no gift or surprise adoptions",
+   "the adopting family completes its own application"
+  ],
+  "special": "Extended foster program for severe medical cases",
+  "foster_url": "https://doodlerockrescue.org/how-to-help/foster/foster-application/",
+  "volunteer_url": "https://doodlerockrescue.org/how-to-help/volunteer/volunteer-application/",
+  "events_url": "https://doodlerockrescue.org/events/"
  },
  {
   "org": "New Hope Animal Rescue NFP",
