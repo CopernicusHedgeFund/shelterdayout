@@ -693,5 +693,19 @@
   "todo_left": 0,
   "searches": 0,
   "note": "No todo rows in my states, so no searches. Enrich pass finished: IN 38, KY 21, NM 13 reviewed; 47 records updated from their saved pages, 25 flagged enrich_done with no change because the pages did not give the missing detail. Backlog clear (0 guessed, 0 rereads). HOLD left in place."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "IN, KY, NM, ND",
+  "step": "check",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "searches": 0,
+  "note": "lane 16 done: no groups left. No todo rows in IN, KY, NM, ND; guessed/reread/enrich all 0. HOLD left in place (other lanes' states may still have work)."
  }
 ]
