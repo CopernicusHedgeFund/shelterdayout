@@ -1324,5 +1324,18 @@
   "skipped": 8,
   "todo_left": 0,
   "note": "browser-pass parts 58-64 (7 parts); 8 left unchanged and marked render_done with a note (not a dog or cat adoption rescue, parked site, or too little text); NC already clear; 219 TX second reads and 75 TX enrich records still to do; ran past the 10-minute shared-state cap because the task asked for 6+ parts"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "TX",
+  "step": "3a second reads (shared state)",
+  "groups_checked": 60,
+  "records_saved": 55,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 5,
+  "todo_left": 0,
+  "note": "second-read parts 65-70 (60 groups): 55 full records written from pre-read pages, 5 left unchanged with a note or only organisation contact added (spay/neuter group, sanctuary, wrong-state website, no adoption details); 159 TX second reads and 75 thin records still to do; NC, TN, CT, LA, ID, DC clear, WY 2 thin; ran past the 10-minute shared-state cap because the task asked for 6+ parts"
  }
 ]
