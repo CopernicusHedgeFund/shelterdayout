@@ -460,8 +460,11 @@
    "Browse the adoptable cats on the group's Petfinder page",
    "Contact the group so it can arrange a meeting with the cat's foster home"
   ],
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "felinefriendsorg@gmail.com",
+  "mailing": "PO Box 802260, Chicago, IL 60680",
+  "zip": "60680"
  },
  {
   "state": "IL",
@@ -631,8 +634,13 @@
   "email_main": "info@porknbeansanimalrescue.org",
   "phone": "(847) 648-2278",
   "about": "Pork N Beans Animal Rescue is a not-for-profit rescue and sanctuary near Amboy, Illinois that takes in domestic and farm animals from abuse, neglect and desperate situations. The founders are still renovating a new rescue farm. The group says it hopes never to turn an animal away and will help owners find another organization when it cannot take a pet. It runs an adoption program and also offers sponsorship of animals that stay.",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Look at the adoptable pets on the group's Petfinder page",
+   "Fill out the adoption form linked from the Our Animals page",
+   "Use the contact form to ask about an animal or to arrange a visit"
+  ]
  },
  {
   "state": "IL",
@@ -1418,8 +1426,24 @@
   "focus": "English bulldogs, including owner surrenders",
   "nonprofit": "501(c)(3)",
   "about": "Illinois English Bulldog Rescue is a Chicago-based 501(c)(3) rescue for English bulldogs that depends on donations from supporters. It lists adoptable bulldogs on its website and asks adopters to read eight points before applying, since bulldogs need constant company, can be destructive when left alone, may chew for life and should never be left unattended in a backyard. The group looks for volunteers to help with fostering, interviews and transport, and owners who can no longer keep a bulldog can ask about surrendering one.",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "founded": 2009,
+  "surrender": "Accepts bulldogs from owners who can no longer keep them; see the surrender page",
+  "process": [
+   "Read the group's considerations for adopting a bulldog",
+   "Fill out the online adoption application",
+   "Complete a phone interview and a home interview with volunteers",
+   "Meet and adopt the bulldog"
+  ],
+  "volunteer_roles": [
+   "Foster",
+   "Transport",
+   "Events",
+   "Phone interviews",
+   "Home interviews"
+  ],
+  "sources": "Shelters, puppy mills and owner surrenders"
  },
  {
   "state": "IL",
@@ -1432,8 +1456,17 @@
   "focus": "Adoptable cats plus trap-neuter-return for feral cats",
   "email_main": "adopt@whiskersandtailsfoundation.org",
   "about": "Whiskers & Tails Rescue Foundation is a Chicago cat rescue with two goals: to rescue cats in need and find them loving homes, and to run trap-neuter-return programs for feral cats in its community. It rescues homeless, abandoned and neglected cats, gives them medical care and rehabilitation, and looks for safe permanent homes. The group also promotes responsible pet ownership and has separate email addresses for adoption, foster and donation questions.",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "mailing": "PO Box 47082, Chicago, IL 60647",
+  "zip": "60647",
+  "process": [
+   "Browse the cats featured on the group's site",
+   "Email the adoptions address to ask about a cat or to apply"
+  ],
+  "services": [
+   "Trap-neuter-return for feral cats"
+  ]
  },
  {
   "state": "IL",
@@ -1686,8 +1719,24 @@
   "about": "Bark of an Angel Dog Rescue is a 100 percent volunteer, completely foster-based dog rescue in Lake in the Hills, Illinois, founded in 2018 by a married couple who had fostered for a local rescue that closed. It aims to put dogs, puppies and its foster homes first. Its adoptables page describes each available dog with notes on age, energy, whether it lives well with children, other dogs or cats, and whether it is spayed, chipped and vaccinated. The group also welcomes volunteers and foster homes.",
   "email_main": "barkofanangeldogrescue@barkofanangeldogrescue.org",
   "phone": "(847) 238-2722",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Look at the dogs on the adoptables page",
+   "Contact the rescue about a dog",
+   "Meet the dog at a private meet and greet by appointment at the rescue office in Lake in the Hills, or at an event",
+   "Complete the adoption"
+  ],
+  "included": [
+   "Spay/neuter",
+   "Vaccines",
+   "Deworming"
+  ],
+  "meet": "Meet and greets are by appointment at the rescue office in Lake in the Hills, Illinois, or at events.",
+  "volunteer_roles": [
+   "Events",
+   "Fostering"
+  ]
  },
  {
   "state": "IL",
@@ -1880,8 +1929,50 @@
   "about": "Cavalier Rescue Midwest is a Cavalier King Charles Spaniel rescue based in Earlville, Illinois. The site describes it as a holistically based dog rescue that feeds a fresh or frozen raw, balanced diet, uses natural flea and tick prevention and gives only the vaccines it considers necessary. Its adoption gallery lists dogs in care, including dogs not yet ready for adoption and bonded pairs, and it uses foster applications, a foster personality profile and a home visit report as part of placing dogs.",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "adopt_area_rule": "Adopts in IL, IN, IA, WI, MI, MN, MO and OH; adopters must be willing to travel to meet the dog",
+  "requirements": [
+   "All dogs in the home must follow the group's holistic regime: fresh or frozen raw diet, natural flea and tick prevention, minimal vaccines",
+   "Adopter is responsible for medical costs if the dog bites or scratches",
+   "Adoption donations are non-refundable after 3 days"
+  ],
+  "fee_table": [
+   {
+    "who": "Up to 2 years",
+    "fee": "$1,355"
+   },
+   {
+    "who": "3 to 5 years",
+    "fee": "$1,245"
+   },
+   {
+    "who": "6 to 9 years",
+    "fee": "$1,140"
+   },
+   {
+    "who": "10 to 13 years",
+    "fee": "$975"
+   },
+   {
+    "who": "14 years and older",
+    "fee": "$850"
+   }
+  ],
+  "fees": "Up to 2 years $1,355, 3 to 5 years $1,245, 6 to 9 years $1,140, 10 to 13 years $975, 14 and older $850; seniors 10+ adopted by someone 75 or older $850; sliding scale for dogs with extensive health needs",
+  "process": [
+   "Fill out the online adoption application",
+   "Agree to feed raw and use natural flea and tick prevention for every dog in the home",
+   "Travel to meet the dog",
+   "Pay the adoption donation and sign the adoption agreement"
+  ],
+  "sources": "Referrals from breeders, owners, other rescues and shelters; does not go to dog auctions",
+  "foster_terms": "Foster homes are mainly in Illinois and Wisconsin",
+  "breeds": [
+   "Cavalier King Charles Spaniel",
+   "English Toy Spaniel",
+   "Cavalier blends"
+  ]
  },
  {
   "org": "Border Tails Rescue",
@@ -2071,8 +2162,9 @@
   "nonprofit": "501(c)(3)",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.serendipittys.org/adopt"
  },
  {
   "org": "Spencer Pet Rescue",
@@ -2159,8 +2251,43 @@
   "about": "Moore's Rescue Ranch is a Champaign, Illinois rescue for cats and dogs, including animals with disabilities and special needs. A retiree founded it in 2021 on family land held since 1865, and it is raising money for a permanent building. Its Kitty Crib location at 3113 N Market St in Champaign shows adoptable cats, and the site lists available dogs and cats with profiles. Visitors can browse the pets online and contact the rescue to apply.",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "home_visit": true,
+  "fee_table": [
+   {
+    "who": "Cats over 1 year",
+    "fee": "$100"
+   },
+   {
+    "who": "Kittens up to 1 year",
+    "fee": "$150"
+   },
+   {
+    "who": "Dogs over 1 year",
+    "fee": "$250"
+   },
+   {
+    "who": "Puppies up to 1 year",
+    "fee": "$300"
+   }
+  ],
+  "fees": "Cats over 1 year $100, kittens $150, dogs over 1 year $250, puppies $300",
+  "included": [
+   "Spay/neuter"
+  ],
+  "surrender": "Does not take owner surrenders; pulls only from animal control and euthanasia lists",
+  "sources": "Animal control facilities and euthanasia lists",
+  "process": [
+   "Browse the adoptable dogs and cats",
+   "Reference checks and a home visit are part of the screening",
+   "Work one-on-one with the rescue to confirm the match",
+   "Adopt a pet that is already spayed or neutered"
+  ],
+  "services": [
+   "Cat cafe (The Kitty Crib) in Champaign-Urbana with paid online reservations"
+  ],
+  "events_url": "https://mooresrescueranch.org/calendar/"
  },
  {
   "org": "XL Canine Rescue",
@@ -2173,8 +2300,38 @@
   "about": "XL Canine Rescue in Albany, Illinois is a 501(c)(3) rescue for homeless, abandoned and neglected XL breed dogs nationwide. Its stated mission is to foster, rehabilitate and place each dog in a well matched forever home, and it relies on donations and volunteers. The site has an adoption process page and links to an online adoption application on Petstablished.",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Fill out the adoption application",
+   "Complete an adoption interview with the application team, which can take up to 2 weeks",
+   "Once approved, schedule a meet and greet",
+   "Take home your new dog if it is a good fit"
+  ],
+  "fee_table": [
+   {
+    "who": "0 to 12 months",
+    "fee": "$575"
+   },
+   {
+    "who": "1 to 3 years",
+    "fee": "$500"
+   },
+   {
+    "who": "4 to 6 years",
+    "fee": "$450"
+   },
+   {
+    "who": "7 years and older",
+    "fee": "$300"
+   }
+  ],
+  "fees": "0 to 12 months $575, 1 to 3 years $500, 4 to 6 years $450, 7 and older $300",
+  "included": [
+   "Age-appropriate vaccines",
+   "Spay/neuter",
+   "Microchip"
+  ]
  },
  {
   "org": "Mystery Meadows",
@@ -2231,8 +2388,9 @@
   ],
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.kittenville.org/adopt.php"
  },
  {
   "org": "Love You More Animal Rescue",
@@ -2254,8 +2412,12 @@
   ],
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "services": [
+   "Sponsor an adoption program"
+  ],
+  "meet": "Visits to meet dogs are scheduled through the Schedule a Visit page on the group's site."
  },
  {
   "org": "Ricky's Rascals Animal Rescue and Adoption",
@@ -2277,8 +2439,21 @@
   ],
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "Adoption fees start at $300 and go up with the medical care invested in the animal",
+  "hours": "Monday to Saturday 10am-6pm, Sunday 10am-4pm",
+  "meet": "Meet the animal in person at the rescue at 101 N. State Street, Marengo; same-day adoption may be possible when everything checks out.",
+  "requirements": [
+   "Valid photo ID",
+   "Soft criminal background check and possible social media review",
+   "Lease or landlord documentation for renters",
+   "Vet and personal references may be contacted",
+   "Adopter buys the food the animal is currently eating",
+   "Person whose name is on the credit card must be present to pay"
+  ],
+  "home_visit": false,
+  "events_url": "https://www.rickys-rascals.org/"
  },
  {
   "org": "Freedom Ride Animal Rescue",
@@ -2373,8 +2548,9 @@
   ],
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "http://www.cbbr.org/adoption---foster.html"
  },
  {
   "org": "Fierce Animal Rescue",
@@ -2456,8 +2632,17 @@
   "nonprofit": "501(c)(3)",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "No set fee; suggested cost share of spay/neuter $125 (female) or $100 (male), rabies $18, FVRCP $44, flea and dewormer $15",
+  "foster_url": "https://littlecatrescueofillinois.com/foster/",
+  "events_url": "https://littlecatrescueofillinois.com/events/",
+  "included": [
+   "Spay/neuter",
+   "Rabies shot",
+   "FVRCP vaccine",
+   "Flea treatment and dewormer"
+  ]
  },
  {
   "org": "Cuddly Do Right Rescue",
@@ -2525,8 +2710,13 @@
   "about": "Happy Acres Pet Rescue is a 501(c)(3) animal welfare group in Decatur, Illinois, founded in 2023 on ten acres by a longtime foster. It helps at-risk shelter dogs and cats, mostly from Macon County Animal Control and Care Center, by moving them into a lower-stress setting with more attention and socialization before adoption. Until its building is finished the animals are fostered in homes, so it is not open to the public. How to adopt is posted with each pet.",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "See the pet's post on the group's Facebook page, which gives how to adopt that animal",
+   "Complete the adoption form of the facility the animal came from; for Macon County Animal Control & Care Center, return the PDF form by email or in person"
+  ],
+  "meet": "The rescue is not open to the public; animals are fostered in volunteers' homes until its building is finished."
  },
  {
   "org": "Chicago Rescue Authority",
