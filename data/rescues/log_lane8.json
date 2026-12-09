@@ -1586,5 +1586,18 @@
   "skipped": 4,
   "todo_left": 0,
   "note": "lane 8: 9 HI enrich rows read from parts 1,2,5,6; 5 records extended, 4 had nothing more in pages; all marked enrich_done; WI and HI now 0 todo, 0 guessed, 0 reread, 0 enrich; no pre-read parts left in WI or HI"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "WI, HI (search); VA NJ MD MS KS NH (pre-read)",
+  "step": "lane 8 done: no groups left, backlog clear",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": null,
+  "name_only": null,
+  "existing": null,
+  "skipped": null,
+  "todo_left": 0,
+  "note": "All states in irs_order.json have 0 todo, 0 guessed/reread/enrich. HOLD left in place: removal needs build.py, which this lane's prompt forbids."
  }
 ]
