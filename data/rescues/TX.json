@@ -8032,14 +8032,17 @@
   "url": "https://www.jacksonsbpr.org",
   "adopt_url": "https://www.jacksonsbpr.org/available-dogs",
   "volunteer_url": "https://www.jacksonsbpr.org/volunteer",
-  "donate_url": "https://www.jacksonsbpr.org/donate",
+  "donate_url": "https://www.paypal.com/donate/?hosted_button_id=FVMN2AUCP4PF",
   "animals": "Dogs",
   "serves": "LaSalle and Frio Counties, South Texas",
-  "focus": "dogs of all breeds and sizes via partner rescues",
+  "focus": "all breeds and sizes, out-of-state placement",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Jackson's Brush Puppy Rescue is a dog rescue in Pearsall, Texas serving LaSalle and Frio Counties in South Texas' Brush Country. It rescues and rehabilitates dogs of all breeds and sizes and partners with rescues around the US that transport the dogs out of Texas, where almost all of them are adopted, so it collects little in adoption fees. It also hopes to find local homes, and the site has adoption, foster and volunteer pages.",
+  "transport": "partner rescues across the US transport the dogs out of Texas",
+  "apply_url": "https://www.jacksonsbpr.org/general-7"
  },
  {
   "ein": "933908397",
@@ -8085,25 +8088,65 @@
   "animals": "Cats",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Cats Are Life in Jasper, Texas began in September 2020 when Hurricane Laura threatened the area and its founders started rescuing cats and kittens. Each rescued cat goes to the vet right away for a wellness check, vaccination and spay or neuter before going on. The site has an adoptions page, a financials page and information on cat-related laws.",
+  "focus": "cats and kittens in the Jasper area",
+  "founded": 2020,
+  "included": [
+   "wellness check",
+   "vaccination",
+   "spay/neuter"
+  ],
+  "serves": "Jasper, Texas"
  },
  {
   "ein": "934248055",
   "org": "Mutts N Such Rescue",
   "city": "Keller",
   "url": "https://www.muttsnsuch.com/",
-  "adopt_url": "https://www.muttsnsuch.com/pagenotvalid",
+  "adopt_url": "http://mns.petfinder.com",
   "volunteer_url": "https://www.muttsnsuch.com/volunteer",
   "events_url": "https://www.muttsnsuch.com/events",
   "donate_url": "https://www.muttsnsuch.com/donate",
   "email_main": "muttsnsuch23@gmail.com",
   "animals": "Dogs, Cats",
-  "fees": "Dog or puppy $350, dog or puppy transport fee $300, single cat or kitten $250",
+  "fees": "Dog or puppy $350; cat or kitten $250, or $450 for a pair",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Mutts N Such Rescue is a foster-based nonprofit in Keller that places dogs and cats of all ages, breeds and medical conditions across Texas, including animals that were abandoned, surrendered or ill. Its adopter page lists fees and transport options, including van or flight transport for cats. The site also has foster resources, a sponsor-a-pet program, events and a volunteer page.",
+  "focus": "foster-based dogs and cats of all ages and conditions",
+  "foster_based": true,
+  "fee_table": [
+   {
+    "who": "Dog or puppy",
+    "fee": "$350"
+   },
+   {
+    "who": "Dog or puppy transport",
+    "fee": "$300"
+   },
+   {
+    "who": "Cat or kitten (single)",
+    "fee": "$250"
+   },
+   {
+    "who": "Cat or kitten (pair)",
+    "fee": "$450"
+   },
+   {
+    "who": "Cat transport by van (single)",
+    "fee": "$200"
+   },
+   {
+    "who": "Cat transport by flight (single)",
+    "fee": "$300"
+   }
+  ],
+  "transport": "cats can travel by van or flight for an added fee; dogs transported for $300",
+  "serves": "Texas, with transport to out-of-state adopters"
  },
  {
   "ein": "934479494",
@@ -8116,8 +8159,25 @@
   "animals": "Dogs, Cats",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Friends Fur Life Rescue is an all-volunteer 501(c)(3) in San Antonio that rescues dogs and some cats in South Texas and places them in homes, with transporters bringing animals to adopters in the Northeast, Midwest and Pacific Northwest. All animals are spayed or neutered, vaccinated, heartworm-free, dewormed and microchipped. Adopters apply online for a dog or cat, and applying carries no obligation.",
+  "focus": "South Texas dogs with transport to northern states",
+  "nonprofit": "501(c)(3)",
+  "email_main": "FriendsFurLifeDogRescue@yahoo.com",
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "heartworm test",
+   "dewormer",
+   "microchip"
+  ],
+  "serves": "South Texas; adopters in the Northeast, Midwest and Pacific Northwest via transport",
+  "transport": "transporters bring animals to adopters in the Northeast, Midwest and Pacific Northwest",
+  "process": [
+   "Complete the online adoption application for a dog or cat (no obligation)",
+   "The rescue checks whether the animal in foster care fits your home"
+  ]
  },
  {
   "ein": "934681631",
@@ -8126,8 +8186,12 @@
   "url": "https://www.thegatheringplacerescue.com/",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "The Gathering Place Animal Rescue, Sanctuary and Ministry in Kemp, Texas describes itself as a rescue and sanctuary committed to helping animals and people in need. It says its sanctuary is at capacity and asks for donations to rescue, heal and rehome animals. The adopt and donate pages are marked coming soon.",
+  "animals": "Dogs, Cats",
+  "focus": "rescue and sanctuary with a ministry",
+  "special": "sanctuary at capacity (seen 2026-12-09)"
  },
  {
   "ein": "934800349",
@@ -8138,8 +8202,12 @@
   "nonprofit": "501(c)(3)",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Bertram's Yard is an all-volunteer 501(c)(3) nonprofit in Wills Point, Texas providing rescue, rehabilitation and lifetime care for animals that have been abandoned, mistreated or injured. It focuses on animals with special medical or care needs, large and small, and has no public shelter facility.",
+  "animals": "Dogs, Cats",
+  "focus": "special medical and care needs, lifetime care",
+  "special": "special medical or care needs"
  },
  {
   "ein": "943375044",
@@ -8148,11 +8216,16 @@
   "url": "https://www.reunionrescue.com",
   "adopt_url": "https://www.reunionrescue.com/adopt",
   "animals": "Dogs",
-  "focus": "pit bulls, raw-fed and holistic care, no-kill",
+  "focus": "pit bulls, raw-fed and holistic care",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Reunion Rescue in Austin is a no-kill pit bull rescue that has worked for over 20 years to reduce the number of unwanted pit bulls in high-kill shelters. It uses a raw-feeding, holistic approach with a detox vaccine protocol, organic raw diet and positive training, and its website is full of training and health resources for pet owners. The site has adopt, sign-up and found-a-pit-bull pages.",
+  "breeds": [
+   "pit bull"
+  ],
+  "special": "raw diet, holistic care and positive training"
  },
  {
   "ein": "991184971",
@@ -8164,21 +8237,30 @@
   "volunteer_url": "https://www.pyrspitsandpastures.com/volunteer",
   "donate_url": "https://www.pyrspitsandpastures.com/donate",
   "animals": "Dogs",
-  "focus": "Great Pyrenees and pit bulls",
+  "focus": "pit bulls, Great Pyrenees and livestock breeds",
   "nonprofit": "501(c)(3)",
   "included": [
-   "vaccinations",
+   "vaccines",
    "microchip",
-   "spay/neuter"
+   "spay/neuter",
+   "tags",
+   "vet records",
+   "behavior and temperament notes"
   ],
   "requirements": [
-   "adopter must be 18 or older",
-   "government-issued ID"
+   "adopter must be 18",
+   "physical driver's license or government photo ID with the application and at pickup"
   ],
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Pyrs Pits and Pastures Rescue and Sanctuary in Kosse, Texas is a 501(c)(3) rescue and sanctuary with a focus on pit bulls, Great Pyrenees and livestock breeds, and a refuge for animals that might not find a home elsewhere. Adopted animals are vaccinated, microchipped and spayed or neutered, and come with temperament notes and vet records. Adopters must be 18 and show photo ID.",
+  "breeds": [
+   "pit bull",
+   "Great Pyrenees"
+  ],
+  "adopt_url": "https://www.pyrspitsandpastures.com/copy-of-adoption-application"
  },
  {
   "ein": "991244776",
@@ -8188,11 +8270,20 @@
   "donate_url": "https://www.pawsforbighearts.org/donate",
   "email_main": "pawsforbighearts@gmail.com",
   "animals": "Dogs",
-  "focus": "veteran-founded dog rescue",
+  "focus": "foster-based, owner surrenders and shelter pulls, veteran outreach",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Paws for Big Hearts is a foster-based dog rescue in San Antonio founded by a disabled veteran after a deaf dog was nearly euthanized for not listening. It takes in owner surrenders and dumped dogs, pulls from local shelters and offers veteran outreach. Dogs get individual care and medical support, and adopters can apply online, including from other states.",
+  "foster_based": true,
+  "apply_url": "https://fosterling.io/apply/pawsforbighearts/adoption",
+  "volunteer_url": "https://fosterling.io/apply/pawsforbighearts/volunteer",
+  "adopt_url": "https://fosterling.io/site/pawsforbighearts",
+  "sources": "owner surrenders, dumped dogs and local shelters",
+  "services": [
+   "veteran outreach"
+  ]
  },
  {
   "ein": "991954966",
@@ -8202,8 +8293,13 @@
   "email_main": "Info@alphasfriendsorg.com",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Alpha's Friends is a 501(c)(3) animal welfare nonprofit based in Kingwood, Texas. Its site shows rescued animals, an impact page and donation options, and it was started after the founders took in a homeless cat.",
+  "animals": "Dogs, Cats",
+  "focus": "animal welfare, rescued animals",
+  "nonprofit": "501(c)(3)",
+  "phone": "346-819-3737"
  },
  {
   "ein": "992027565",
