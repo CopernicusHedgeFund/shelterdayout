@@ -6849,17 +6849,27 @@
   "ein": "812190809",
   "source": "irs",
   "url": "https://savingpawsrescuefl.com/",
-  "foster_url": "https://savingpawsrescuefl.com/?page_id=3176",
-  "volunteer_url": "https://savingpawsrescuefl.com/?page_id=3177",
+  "foster_url": "https://savingpawsrescuefl.com/foster/",
+  "volunteer_url": "https://savingpawsrescuefl.com/volunteer/",
   "events_url": "https://savingpawsrescuefl.com/events/",
   "animals": "Dogs, Cats",
-  "focus": "Feral colony cats, medical cases",
+  "focus": "Dogs and cats needing urgent medical care, especially cats from feral colonies",
   "nonprofit": "501(c)(3)",
   "serves": "Polk County, Florida",
-  "foster_terms": "Provides food, basic supplies and veterinary care for foster pets",
-  "about": "Saving Paws Rescue of Florida is a non-profit dog and cat rescue in Lakeland that rescues and rehomes abandoned, abused or neglected animals, with a particular focus on cats from feral colonies. It gives animals medical care, food and socialization, and takes part in trap-neuter-vaccinate-return work with the Street Cats Project to control stray cats in Polk County.",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "foster_terms": "Rescue covers food, basic supplies and veterinary care; fosters provide the home; commitment from a week to longer",
+  "about": "Saving Paws Rescue of Florida is a Lakeland dog and cat rescue that takes in abandoned, abused and neglected animals, especially cats from feral colonies, and gives them treatment, food and shelter before adoption. It works in Polk County and takes part in trap-neuter-vaccinate-return with a community partner to help control the stray cat population. Foster families get food, supplies and veterinary care covered, and the site has pages for adopting, fostering, volunteering and events.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "adopt_url": "https://savingpawsrescuefl.com/adopt-me/",
+  "volunteer_roles": [
+   "adoption counselors",
+   "kennelers",
+   "fundraising"
+  ],
+  "services": [
+   "trap-neuter-vaccinate-return with a partner group"
+  ]
  },
  {
   "ein": "134338264",
@@ -7255,13 +7265,23 @@
   "ein": "753062410",
   "org": "Rescuing Unwanted Friendly Fidos (R.U.F.F.)",
   "city": "Brooksville",
-  "url": "http://ruffrescuefl.org",
+  "url": "http://ruffrescuefl.org/",
   "adopt_url": "http://www.petfinder.com/pet-search?shelterid=FL209",
   "animals": "Dogs",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "zip": "34601",
+  "focus": "Puppies and dogs of all shapes and sizes",
+  "included": [
+   "spay/neuter",
+   "vaccines"
+  ],
+  "services": [
+   "spay/neuter fund"
+  ],
+  "about": "Rescuing Unwanted Friendly Fidos, known as R.U.F.F., is a dog rescue in Brooksville that finds homes for puppies and dogs of all shapes and sizes. Its home page features a pet list of adoptable dogs, asks for monthly donations to pay for vaccines, puppy food and medicine, and runs a spay and neuter fund because those costs have risen. It says it keeps adoption fees from rising by raising money for spay and neuter."
  },
  {
   "ein": "760704698",
@@ -7541,15 +7561,20 @@
   "donate_url": "https://www.valiantlightanimalrescue.org/get-involved",
   "volunteer_url": "https://www.valiantlightanimalrescue.org/work-with-us",
   "animals": "Dogs, Cats",
-  "focus": "abandoned and mistreated companion animals",
+  "focus": "Abandoned and unwanted companion animals rescued from abuse and euthanasia",
   "email_main": "valiantlightanimalrescue@gmail.com",
   "facebook_url": "https://www.facebook.com/Valiant-Light-Animal-Rescue-and-Sanctuary-2188205164749856/",
   "instagram_url": "https://www.instagram.com/valiantlightanimalrescue/",
-  "about": "Valiant Light Animal Rescue and Sanctuary rescues animals from unhealthy environments and mistreatment in the Miami area and provides care, rehabilitation and homes where suitable ones can be found. Some animals stay at its sanctuary. The group also promotes spay and neuter and community education about treating animals well, and is funded by donations and fundraisers. Its rescue stories describe dogs found on the street and brought in for veterinary care.",
+  "about": "Valiant Light Animal Rescue and Sanctuary in Homestead rescues abandoned and unwanted companion animals from abuse and euthanasia, rehabilitates them and looks for suitable homes where possible. It also shelters animals in a safe place until a home is found and teaches the community about ethical treatment and the benefits of spay and neuter. The site has an Available for Adoption page, rescue stories, a shop and a Get Involved section, and questions go to its public email.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "adopt_url": "https://www.valiantlightanimalrescue.org/blank-page",
+  "services": [
+   "sanctuary",
+   "spay/neuter education"
+  ]
  },
  {
   "ein": "455619451",
@@ -7575,8 +7600,17 @@
   "state": "FL",
   "source": "irs",
   "url": "https://www.melissabellsrescue.org/",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Cats",
+  "apply_url": "https://www.melissabellsrescue.org/forms/adoption-application",
+  "donate_url": "https://www.melissabellsrescue.org/donate",
+  "focus": "Cats and kittens, affordable spay and neuter, trap-neuter-return",
+  "services": [
+   "low-cost spay/neuter",
+   "trap-neuter-return"
+  ],
+  "about": "Melissa Bell's Rescue in Ocala puts cats and kittens at the center of its work, offering affordable spay and neuter and a trap-neuter-return program for community cats. Its TNR page walks people through contacting the group, filing a request form, getting the cats ready for trapping and returning them. The site also has an online adoption application, forms page and ways to donate or support the rescue."
  },
  {
   "ein": "650655473",
@@ -7673,27 +7707,32 @@
   "adopt_url": "https://iheartanimalrescue.pet/available-dogs/",
   "apply_url": "https://iheartanimalrescue.pet/dog-adoption/",
   "foster_url": "https://iheartanimalrescue.pet/dog-foster/",
-  "volunteer_url": "https://iheartanimalrescue.pet/volunteer-with-us/",
+  "volunteer_url": "https://iheartanimalrescue.pet/apply-to-volunteer/",
   "donate_url": "https://iheartanimalrescue.pet/donate/",
   "animals": "Dogs, Cats",
-  "focus": "dogs and cats pulled from local shelters or surrendered, including medical cases",
-  "phone": "(954) 501-0636",
+  "focus": "All breeds; medical cases such as accident victims and broken limbs",
+  "phone": "954.501.0636",
   "facebook_url": "https://www.facebook.com/iHeartAnimalRescue/",
   "instagram_url": "https://www.instagram.com/iheartanimalrescue",
   "nonprofit": "501(c)(3)",
   "foster_based": true,
-  "about": "i Heart Animal Rescue is a foster-based dog and cat rescue in Fort Lauderdale serving South Florida. It takes in animals found on the street or surrendered, treats strays and accident cases that need medical help, and pulls animals from local shelters that are about to be euthanized, but only when a foster home is lined up. Staff match each animal and adopter for compatibility and a safe home. The site lists available, recovery room, forever foster and happy tails pages for both dogs and cats, plus separate dog and cat adoption and foster applications.",
-  "surrender": "Offers a surrender / rehome-your-pet page",
-  "sources": "strays, owner surrenders and local animal shelters, when a foster is available",
+  "about": "i Heart Animal Rescue is a Fort Lauderdale dog and cat rescue that finds forever homes for animals found on the street or surrendered, and tries to match each animal with a compatible, safe home. It pulls animals from local shelters who are about to be euthanized, but only when a foster is lined up, and takes about one animal a month with a medical problem. The site has separate dog and cat adoption and foster applications, a volunteer application and an adoption guide.",
+  "surrender": "Has a Surrender Your Pet page on the website",
+  "sources": "Strays, owner surrenders and local shelter animals pulled when a foster is lined up",
   "services": [
-   "emergency medical help for stray and injured animals",
-   "pet rehoming help"
+   "emergency medical help for strays and accident cases",
+   "shelter pulls"
   ],
   "special": "medical cases",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "process": [
+   "Read the So You Want to Adopt guide",
+   "Fill out the dog or cat adoption application",
+   "The rescue reviews compatibility and the safety of the home"
+  ]
  },
  {
   "ein": "395022613",
@@ -7737,16 +7776,26 @@
   "url": "https://www.adoptarescuedpet.com/",
   "phone": "(352) 795-9550",
   "animals": "Dogs",
-  "focus": "small to medium dogs, all-breed no-kill",
-  "serves": "Citrus County",
+  "focus": "Small to medium size dogs; all breeds",
+  "serves": "Citrus County, Florida",
   "founded": 2004,
   "nonprofit": "501(c)(3)",
   "hours": "Adoption events Saturdays 10 AM to 12 PM at Petsense, 3545 N Lecanto Hwy, Beverly Hills, FL",
-  "about": "Adopt A Rescued Pet is an all-volunteer, all-breed no-kill dog rescue founded in 2004 to save animals in Citrus County, Florida, specializing in small to medium dogs. Dogs are posted on the group's site and Petfinder, and volunteers return calls left about a dog. Adoption events run Saturday mornings at a Petsense store in Beverly Hills. The group also offers foster and volunteer pages and helps re-home small dogs.",
+  "about": "Adopt A Rescued Pet is an all-volunteer, no-kill dog rescue in Citrus County, founded in 2004 and specializing in small to medium size dogs of all breeds. It has no kennel, so every dog lives with a foster volunteer who also drives the dog to events, vet visits, home visits and adoptions. Many adult and older dogs need surgeries, dental work or heartworm treatment. A donation is requested for each adoption to help cover costs.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "adopt_url": "https://www.adoptarescuedpet.com/available.html",
+  "volunteer_url": "https://www.adoptarescuedpet.com/volunteer.html",
+  "donate_url": "https://www.adoptarescuedpet.com/donate.html",
+  "fees": "A donation is requested for each pet adopted",
+  "process": [
+   "Look at available dogs on the group's Petfinder listing",
+   "Call the phone number and leave a message about the dog you want",
+   "A volunteer calls you back"
+  ]
  },
  {
   "ein": "651157578",
@@ -7784,17 +7833,22 @@
   "animals": "Dogs, Cats",
   "instagram_url": "https://www.instagram.com/wcmrescue/",
   "email_main": "wecaremorerescue@gmail.com",
-  "focus": "dogs and cats placed through foster homes, including senior dogs",
-  "foster_terms": "Fosters complete a form, pass a background check and a home check before taking an animal.",
+  "focus": "Dogs and cats, including senior dogs",
+  "foster_terms": "Download the foster form, email it to the rescue, then pass a background check and a house check",
   "requirements": [
-   "foster applicants: background check and home check"
+   "Foster applicants complete a form, pass a background check and a house check"
   ],
   "home_visit": true,
-  "about": "We Care More Animal Rescue is a nonprofit dog and cat rescue headquartered in Fort Lauderdale, Florida. Animals are placed in foster homes until a permanent family is found, and the group asks fosters to submit a form, pass a background check and accept a home check. It runs separate dog and cat adoption forms, hosts fundraising events and sells merchandise, and publishes articles about senior dog adoption and fostering while working full time. Donations of food and blankets can be dropped at its headquarters.",
+  "about": "We Care More Animal Rescue in Fort Lauderdale places dogs and cats in homes and uses foster homes while animals wait. Its adoptions page has separate dog and cat adoption forms, though the page said the form was closed when it was read. Foster applicants download a form, email it to the rescue, and are then background-checked and given a house check. The group holds adoption events such as dog adoption expos and publishes blog posts on senior dog adoption and fostering.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "process": [
+   "Complete the dog or cat adoption form on the adoptions page when it is open",
+   "The rescue reviews the application"
+  ]
  },
  {
   "ein": "844886545",
@@ -7802,17 +7856,26 @@
   "city": "Sarasota",
   "zip": "34231",
   "url": "https://www.fureverhomerescue.dog/",
-  "adopt_url": "https://www.fureverhomerescue.dog/animals/",
+  "adopt_url": "https://www.fureverhomerescue.dog/info/adoption",
   "apply_url": "https://www.fureverhomerescue.dog/info/adoption",
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
   "email_main": "FureverHomeRescueDog@gmail.com",
   "mailing": "Sarasota, FL 34231",
-  "about": "Furever Home Rescue is a 501(c)(3) dog rescue in Sarasota, Florida. Its adoption page asks applicants to read a list of responsibilities first, including a 10 to 15 year commitment and realistic yearly costs for vet care, food and preventatives. The group says each adoption saves two lives, because the adopted dog frees a space for another rescue, and it takes time to review each applicant for a suitable forever home. Available dogs are listed on its animal pages and adopters pay the fee online.",
+  "about": "Furever Home Rescue is a Sarasota dog rescue that takes dogs no longer wanted or abandoned at area shelters, gives them veterinary care and rehabilitation, and places them in homes. It leans toward working and herding breeds but is not breed specific. Dogs live in foster and volunteer homes and are seen by appointment. New dogs are tested for heartworm and parasites, vaccinated and altered before they are listed. Adopters read a list of responsibilities and complete an application, and adoption fees are paid online.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "focus": "Dogs left at shelters; specializes in working and herding groups but is not breed specific",
+  "fees": "Adoption fees range from $200 to $450",
+  "meet": "Dogs live in volunteers' homes and can only be seen by appointment",
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "heartworm and parasite testing"
+  ]
  },
  {
   "ein": "994829970",
@@ -7913,8 +7976,19 @@
   "state": "FL",
   "source": "irs",
   "url": "https://www.greyhoundsupporttransport.org/",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs",
+  "nonprofit": "501(c)(3)",
+  "zip": "33417",
+  "email_main": "greyhoundsupporttransport@gmail.com",
+  "adopt_url": "https://www.greyhoundsupporttransport.org/available-dogs",
+  "focus": "Retired racing greyhounds, including dogs brought from the UK",
+  "breeds": [
+   "Greyhound"
+  ],
+  "transport": "Brings healthy retired racers from the UK to the US in partnership with racing adoption groups",
+  "about": "Greyhound Support Transport is a Florida nonprofit in West Palm Beach that rehomes retired racing greyhounds. After racing ended in Florida it began working with pro-racing adoption groups to find homes for healthy retired racers arriving from the UK. Its site lists available dogs, adopted dogs and a volunteer application, and people interested in adopting a greyhound are asked to fill out the application form or email the group."
  },
  {
   "ein": "263682066",
@@ -7964,24 +8038,36 @@
   "org": "Homeward Bound Animal Rescue Inc",
   "city": "Davie",
   "url": "https://www.homewardboundanimalrescueinc.com/",
-  "adopt_url": "https://www.homewardboundanimalrescueinc.com/",
-  "foster_url": "https://www.homewardboundanimalrescueinc.com/",
+  "adopt_url": "https://www.homewardboundanimalrescueinc.com/adopt-or-foster",
+  "foster_url": "https://www.homewardboundanimalrescueinc.com/contact-8",
   "animals": "Dogs, Cats",
   "foster_based": true,
   "serves": "Broward, Miami-Dade and Palm Beach counties",
   "nonprofit": "501(c)(3)",
-  "focus": "seniors, special needs, rehomed and abandoned pets from the street",
+  "focus": "Seniors, special-needs, rehomed and abandoned pets; community cat TNR and feeding",
   "services": [
-   "community cat TNR and feeding",
-   "medical funding for seniors and special needs pets"
+   "community cat TNR",
+   "community cat feeding"
   ],
   "placed": "47+ pets adopted in 2023",
   "meet": "Meet and greets are set up through the site, with pets living in foster homes.",
-  "about": "Homeward Bound Animal Rescue is a foster-based dog and cat rescue based in Davie, Florida with no physical shelter, serving Broward, Miami-Dade and Palm Beach counties. Its Off-the-Streets initiative takes in underserved animals at risk on the street, including seniors, special-needs pets, rehomes and abandoned animals, and funds their medical care. Volunteers also support community cat wellness through trap-neuter-return, feeding and ongoing care. The group reports more than 47 pets adopted into lasting homes in 2023.",
+  "about": "Homeward Bound Animal Rescue is a Davie nonprofit with no physical shelter: its dogs and cats live in foster homes across Broward, Miami-Dade and Palm Beach counties. Its Off-the-Streets program takes in underserved animals such as seniors, special-needs pets, rehomes and abandoned animals, and volunteers also support community cats with TNR and feeding. It adopted out more than 47 pets in 2023. Adopters browse its Petfinder listings and text the rescue.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "email_main": "homewardboundanimalrescueinc@aol.com",
+  "phone": "772-245-0444",
+  "volunteer_url": "https://www.homewardboundanimalrescueinc.com/contact-8",
+  "events_url": "https://www.homewardboundanimalrescueinc.com/services-1",
+  "home_visit": true,
+  "process": [
+   "Check available pets on the rescue's Petfinder page",
+   "Text the rescue; a quick phone call follows",
+   "Set up a meet-and-greet day",
+   "Fill out the application",
+   "Home check as the final step"
+  ]
  },
  {
   "ein": "261377567",
@@ -8172,16 +8258,37 @@
   "focus": "home-and-shelter environment with animal training programs",
   "founded": 2010,
   "services": [
-   "scent detection dog training",
-   "statewide transportation",
-   "doggie day care",
-   "feral to friendly program"
+   "feral cat colony trapping, spay/neuter and release",
+   "taming of kittens up to six months",
+   "doggy day care",
+   "certification training in an animal field"
   ],
-  "about": "AHHHHA in Gainesville, Florida describes itself as a combined home and animal shelter environment that provides structure and certification training in animal-related fields, serving Gainesville since 2010. Its site lists animals for adoption, adopted dogs and cats, and adoption stories, along with scent detection dog training, statewide transportation, a feral to friendly program and a doggie day care.",
+  "about": "AHHHHA, short for Animals Helping Humans and Humans Helping Animals, is a Gainesville group serving the area since 2010 that combines a home and animal shelter with structured training toward certification in an animal-related field. Dogs and cats come spayed or neutered, dewormed and with first vaccinations. Cats are $100 and come with supplies. Applicants fill out an application and agree to a home visit before taking a pet. It also runs a Feral to Friendly program.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "adopt_url": "https://www.ahhhha.com/animals-for-adoption",
+  "donate_url": "https://www.ahhhha.com/donate",
+  "fees": "Cats $100, payable by cash, PayPal, credit card or money order",
+  "included": [
+   "spay/neuter",
+   "first vaccinations",
+   "deworming",
+   "flea medication",
+   "litter box and supplies"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "Application",
+   "Home visit before you receive your pet"
+  ],
+  "process": [
+   "Look at the animals on the animals for adoption page",
+   "Fill out an adoption application",
+   "Agree to a home visit",
+   "Pay the adoption fee and take your pet home"
+  ]
  },
  {
   "ein": "993089138",
@@ -8304,16 +8411,32 @@
   "url": "https://www.greenacresrescueinc.org/",
   "adopt_url": "https://www.greenacresrescueinc.org/adoptable-dogs",
   "animals": "Dogs",
-  "focus": "stray, abandoned and homeless dogs in Escambia County",
+  "focus": "Stray, abandoned and homeless dogs",
   "serves": "Escambia County, Florida",
   "founded": 2023,
   "nonprofit": "501(c)(3)",
   "email_main": "GreenAcresRescueInc@gmail.com",
-  "about": "Green Acres Rescue Inc is a 501(c)(3) dog rescue in Pensacola, Florida that began operating in October 2023 to give stray, abandoned and homeless dogs in Escambia County a safe place until adoption. It keeps a small shelter in the Beulah area of Pensacola for a limited number of dogs and says it urgently needs foster homes and volunteers so it can take in more. Its site has adoptable dogs, a FAQ, a gallery and ways to support the rescue.",
+  "about": "Green Acres Rescue is a Pensacola dog rescue that began operating in October 2023 to give stray, abandoned and homeless dogs in Escambia County a safe place to stay until adoption. It runs a small shelter in the Beulah area with a limited number of dogs and asks for foster homes and volunteers to take in more. Every rescued dog gets medical care, spay or neuter and vaccinations. There are no regular public hours; people meet dogs by appointment.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "mailing": "1449 West Nine Mile Rd Ste 13 PMB 1075, Pensacola, FL 32534",
+  "zip": "32534",
+  "donate_url": "https://www.greenacresrescueinc.org/support-us",
+  "hours": "By appointment only, weekdays after 4:30pm and weekends 10am-4pm",
+  "meet": "Appointments to meet dogs at the small shelter in the Beulah area of Pensacola, or at a more convenient location; fill out an application first",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "medical care"
+  ],
+  "process": [
+   "Look at the adoptable dogs on the website",
+   "Fill out an adoption application",
+   "Email the rescue to schedule an appointment",
+   "Meet the dog at the shelter or a more convenient location"
+  ]
  },
  {
   "ein": "593042656",
@@ -8323,20 +8446,23 @@
   "address": "2191 Bush Street, Pensacola, FL 32534",
   "url": "https://rowesorphanageforcatskittens.weebly.com/",
   "animals": "Cats",
-  "focus": "no-kill shelter for abandoned, neglected and abused cats and kittens",
-  "hours": "9am-5pm Monday to Saturday (Central Time)",
+  "focus": "Abandoned, abused and neglected cats and kittens",
+  "hours": "9am-5pm Monday-Saturday (Central Time)",
   "nonprofit": "501(c)(3)",
   "founded": 1992,
   "placed": "Houses an average of 50+ cats and kittens year round",
   "services": [
-   "thrift store (Rowe's Classy Cat Thrift Store) funds the shelter",
-   "feral cat vet bill fund"
+   "no-kill cat shelter",
+   "thrift store that funds the animals",
+   "feral cat veterinary fund"
   ],
-  "about": "Rowe's Orphanage for Cats and Kittens is a no-kill cat shelter in Pensacola, Florida. A couple began rescuing cats in Miami in 1977 and moved to Pensacola in 1987, building seven buildings on an acre where an average of more than 50 cats and kittens live year round. It became a Florida nonprofit in 1992 and aims to adopt out as many animals as possible. A thrift store and aluminum can drive help pay for food and care, and a fund helps with vet bills for feral cats.",
+  "about": "Rowe's Orphanage for Cats and Kittens is a no-kill cat shelter in Pensacola, started by a couple who began rescuing cats in Miami in 1977 and moved to Pensacola in 1987 to open the orphanage on an acre of land. Today seven buildings, several air conditioned, house the animals. The group also runs a thrift store whose proceeds feed and care for the cats, collects aluminum cans for the animals, and raises money for veterinary bills for feral cats.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "email_main": "RowesOrphanage@hotmail.com",
+  "donate_url": "https://rowesorphanageforcatskittens.weebly.com/support-us--donate.html"
  },
  {
   "ein": "273682720",
@@ -8363,17 +8489,22 @@
   "city": "Pensacola",
   "url": "https://emeraldshoreshumane.org/",
   "animals": "Dogs, Cats",
-  "focus": "animal cruelty investigations and safe haven for cruelty victims",
-  "serves": "Escambia, Santa Rosa, Okaloosa and Walton counties",
+  "focus": "Cruelty and neglect victims",
+  "serves": "Northwest Florida: Escambia, Santa Rosa, Okaloosa and Walton counties",
   "services": [
    "animal cruelty investigations",
-   "humane education classes"
+   "animal welfare classes",
+   "safe haven for cruelty victims"
   ],
-  "about": "Emerald Shores Humane Society is a Northwest Florida animal welfare group in the Pensacola area. It runs animal cruelty investigations in Escambia, Santa Rosa, Okaloosa and Walton counties through investigators appointed by the First Judicial Circuit, gives safe haven to victims of cruelty and neglect while cases proceed, and teaches animal welfare classes. It was founded after a 2016 case involving a beaten dog named Blue and lists adopt, volunteer and donate pages.",
+  "about": "Emerald Shores Humane Society is a Northwest Florida animal welfare organization in Pensacola that investigates animal cruelty in Escambia, Santa Rosa, Okaloosa and Walton counties, provides safe haven and care for animals in need, and connects homeless animals with responsible homes. It also teaches animal welfare classes and helps pet owners facing hardship. Donors can give to a general fund, a catio fund or a dog kennel fund, and volunteers help care for animals and welcome adopters.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "address": "9105 Gulf Beach Highway, Pensacola, FL",
+  "volunteer_url": "https://emeraldshoreshumane.org/volunteer/",
+  "donate_url": "https://emeraldshoreshumane.org/donate/",
+  "founded": 2016
  },
  {
   "ein": "263307436",
@@ -8547,15 +8678,16 @@
   "phone": "239-462-3310",
   "email_main": "Baileyswayrescue@gmail.com",
   "animals": "Dogs, Cats",
-  "focus": "abandoned, neglected or abused animals and those out of time at public shelters",
-  "serves": "Fort Myers and Tampa Bay areas, statewide when able",
+  "focus": "Abandoned, neglected or abused dogs and cats, and animals who ran out of time at public shelters",
+  "serves": "Fort Myers and Tampa Bay areas; the whole state when able",
   "nonprofit": "501(c)(3)",
   "foster_based": true,
-  "about": "Bailey's Way Rescue is a small, foster-based dog and cat rescue incorporated in Florida with a strong presence in the Fort Myers and Tampa Bay areas, and it serves the whole state when it can. Volunteers take in abandoned, neglected or abused dogs and cats and animals that have run out of time at public shelters. People who want to adopt, foster, volunteer or transport are asked to email the rescue.",
+  "about": "Bailey's Way Rescue is a small, foster-based nonprofit run by volunteers, with a strong presence in Fort Myers and the Tampa Bay area and adoptions across Florida when it can. It rescues abandoned, neglected or abused dogs and cats and animals running out of time at public shelters, and matches them with people. Adoption and foster applications are available on its site, and volunteers, transporters and fosters can email the group.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "sources": "Public shelters, abandoned, neglected and abused animals"
  },
  {
   "ein": "824278594",
@@ -8565,19 +8697,19 @@
   "adopt_url": "https://www.angelstouchrescue.com/adoptions",
   "phone": "239-285-6259",
   "email_main": "angelstouchrescueinc@gmail.com",
-  "animals": "Dogs",
-  "focus": "rescue from kill shelters, special-needs and senior dogs",
+  "animals": "Dogs, Cats, birds",
+  "focus": "Neglected or abused dogs, cats and birds from kill shelters, humane agents and factory farms",
   "nonprofit": "501(c)(3)",
-  "about": "Angels Touch Rescue is a nonprofit dog rescue listing Bonita Springs on its website. It rescues and rehomes animals from kill shelters and puppy mills, and it keeps a senior dog sanctuary for dogs that are unadoptable or have special needs. Its other work includes spay and neuter help, trap-neuter-return for feral cats, supplies for pets facing medical hardship, and help for the dogs of veterans with PTSD. Adoptable animals are trained and vetted first.",
+  "about": "Angels Touch Rescue is a Bonita Springs nonprofit that rescues, rehabilitates and rehomes dogs, cats and birds surrendered at shelters, seized by humane agents or saved from factory farms. It also pays for spay and neuter, runs trap-neuter-release for feral cats, helps pets of owners facing medical hardship and dogs of veterans with PTSD, and educates the public about puppy mills. Adoptable animals get basic training and full vetting, and adopters complete an application and a home visit.",
   "process": [
-   "Request and email the adoption application to the rescue",
-   "The rescue arranges a home visit",
-   "Pay the adoption fee once the adoption is finalized"
+   "Request and submit the adoption application by email",
+   "A home visit to check the fit",
+   "Pay the non-refundable adoption fee when the adoption is finalized"
   ],
-  "fees": "$100 to $600 depending on vet bills and medical needs",
+  "fees": "$100 to $600, non-refundable, set by each animal's vet bills",
   "requirements": [
-   "application",
-   "home visit"
+   "Adoption application",
+   "Home visit"
   ],
   "home_visit": true,
   "included": [
@@ -8586,14 +8718,17 @@
   ],
   "special": "senior dog sanctuary for unadoptable and special-needs dogs",
   "services": [
-   "spay and neuter programs",
-   "trap-neuter-return for feral cats",
-   "help for pets of owners in medical hardship"
+   "spay/neuter programs",
+   "trap-neuter-release of feral cats",
+   "puppy mill rescue and disaster relief",
+   "help for pets of people with medical hardship",
+   "help for dogs of veterans with PTSD"
   ],
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "donate_url": "https://www.angelstouchrescue.com/sponsors"
  },
  {
   "ein": "320630837",
@@ -8869,7 +9004,7 @@
   "org": "Green Dog Rescue",
   "city": "Boynton Beach",
   "url": "https://www.greendogrescuefl.org/",
-  "adopt_url": "https://www.adoptapet.com/shelter/93091/available-pets/dogs",
+  "adopt_url": "https://www.greendogrescuefl.org/adoptioninquiry",
   "apply_url": "https://www.greendogrescuefl.org/adoptioninquiry",
   "foster_url": "https://www.greendogrescuefl.org/_files/ugd/9b4bb1_20939b94be6c48ccb0829012b6fd1319.pdf",
   "donate_url": "https://www.greendogrescuefl.org/donate",
@@ -8878,8 +9013,8 @@
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
   "foster_based": true,
-  "about": "Green Dog Rescue is a foster-based dog rescue in Boynton Beach, Florida, that grew from a one-person effort into an organization that says it has saved hundreds of dogs. It looks for foster homes through an online application, takes adoption inquiries through a form on its site, and shows its adoptable dogs at adoption events such as one held at Boynton Pet Supermarket at Woolbright Road and Federal Highway.",
-  "meet": "Adoption events, for example at Boynton Pet Supermarket (Woolbright and Federal Hwy), dates posted on its Facebook page",
+  "about": "Green Dog Rescue is a foster-based dog rescue in Boynton Beach, Florida, that began as a one-person effort and has placed hundreds of dogs. It aims to find the right home for each dog, based on that dog's personality and needs, so the criteria differ for every dog. Interested adopters submit an adoption inquiry that asks about their home, yard and daily schedule, and the group holds adoption events at local pet stores.",
+  "meet": "Adoption events at a Boynton Beach pet store, announced on its Facebook page",
   "partner_locations": [
    {
     "name": "Boynton Pet Supermarket",
@@ -8889,8 +9024,17 @@
   ],
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "requirements": [
+   "Each dog has its own adopter criteria, usually posted on the rescue's Facebook page",
+   "Home type, fenced yard, smoking in the home and hours the dog is left alone are asked on the inquiry form"
+  ],
+  "process": [
+   "Pick a dog and read its adopter criteria",
+   "Submit the adoption inquiry form",
+   "If you meet the criteria for that dog, the rescue calls you"
+  ]
  },
  {
   "ein": "471934556",
@@ -8902,13 +9046,13 @@
   "donate_url": "https://barkypinesanimalrescue.com/donate/",
   "phone": "561-402-1451",
   "email_main": "barkypines@gmail.com",
-  "animals": "Dogs",
-  "focus": "homeless, special-needs and senior dogs from Palm Beach County Animal Care and Control",
-  "serves": "Palm Beach County",
+  "animals": "Dogs, farm animals",
+  "focus": "Homeless, unwanted, special needs and senior dogs and farm animals",
+  "serves": "Palm Beach County, Florida",
   "nonprofit": "501(c)(3)",
-  "about": "Barky Pines Animal Rescue and Sanctuary is a no-kill dog rescue in Loxahatchee that takes in homeless, unwanted, special-needs and senior dogs, mainly from Palm Beach County Animal Care and Control, and also farm animals. Dogs are rehabilitated through behavioral training in a home-style setting, and severely disabled or elderly animals can stay as sanctuary residents. It also offers low-cost veterinary care and spay and neuter help for at-risk dogs, and works on trap-neuter-vaccinate-return for community cats.",
-  "sources": "Palm Beach County Animal Care and Control, and urgent owner surrenders when possible",
-  "special": "senior and special-needs dogs, sanctuary for severely disabled and elderly animals",
+  "about": "Barky Pines Animal Rescue and Sanctuary is a no-kill rescue shelter in Loxahatchee that takes in homeless, unwanted, special-needs and senior dogs and farm animals, mostly from Palm Beach County Animal Control. It also helps with urgent owner surrenders when it can and teaches young people about responsible pet care. Adopters complete an application; pets not yet old enough to be fixed may go home under an early release agreement requiring spay or neuter, and local animal control is notified.",
+  "sources": "Mostly Palm Beach County Animal Control, plus urgent owner surrenders when possible",
+  "special": "Senior and special-needs pets",
   "services": [
    "low-cost veterinary care",
    "spay and neuter for at-risk dogs",
@@ -8917,8 +9061,16 @@
   "surrender": "Takes urgent owner surrenders when possible",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "address": "6521 Carol St., Loxahatchee, FL 33470",
+  "adopt_url": "https://barkypinesanimalrescue.com/our-animals/",
+  "fees": "Adoption donation requested; it often does not cover vaccines, medical care and spay/neuter",
+  "process": [
+   "Choose a pet from the Our Animals page",
+   "Complete the adoption application",
+   "Sign an early release agreement if the pet is not yet spayed or neutered"
+  ]
  },
  {
   "ein": "933018495",
@@ -8928,20 +9080,28 @@
   "apply_url": "https://bigmacsk9rescue.com/apply-to-adopt",
   "donate_url": "https://givebutter.com/bigmacsk9rescue",
   "animals": "Dogs",
-  "focus": "working dogs such as German Shepherds, Belgian Malinois and Dutch Shepherds",
+  "focus": "Working dogs such as German Shepherds, Belgian Malinois and Dutch Shepherds",
   "founded": 2023,
   "foster_based": true,
   "breeds": [
    "German Shepherd",
    "Belgian Malinois",
-   "Dutch Shepherd"
+   "Dutch Shepherd",
+   "Rottweiler"
   ],
-  "about": "Big Mac's K9 Rescue was officially started in July 2023 and focuses on working-breed dogs that are about to be euthanized in pounds and shelters, including German Shepherds, Belgian Malinois and Dutch Shepherds. The founders have law enforcement backgrounds. They take dogs from shelters such as the Miami-Dade pound, rehabilitate and train them in foster care, and rehome them with families who understand how much work these breeds need.",
+  "about": "Big Mac's K9 Rescue in Loxahatchee started officially in July 2023 and rescues working-breed dogs, including German Shepherds, Belgian Malinois and Dutch Shepherds, that are close to being euthanized in pounds and shelters. It rescues, trains and rehabilitates them, and visits shelters to give other dogs and cats play time so adopters can see them outside their kennels. Its adopted page shows dogs placed each month in 2026. Applicants email for the adoption application.",
   "sources": "county pounds and shelters including Miami-Dade",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "email_main": "BIGMACSK9RESCUE@GMAIL.COM",
+  "adopt_url": "https://bigmacsk9rescue.com/",
+  "placed": "More than 25 dogs adopted between January and November 2026",
+  "process": [
+   "Email the rescue or download the application document",
+   "Complete and return the adoption application"
+  ]
  },
  {
   "ein": "273365006",
@@ -8960,8 +9120,56 @@
   "url": "https://floridahumanesociety.org/",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs, Cats",
+  "zip": "33073",
+  "address": "3870 North Powerline Road, Pompano Beach, FL 33073",
+  "hours": "Visitation and adoption Thursday-Sunday 12-4 PM; closed Monday-Wednesday",
+  "phone": "954-974-6152",
+  "email_main": "info@FloridaHumaneSociety.org",
+  "nonprofit": "501(c)(3)",
+  "serves": "Broward and Palm Beach Counties and South Florida",
+  "adopt_url": "https://floridahumanesociety.org/adopt/dogs",
+  "events_url": "https://floridahumanesociety.org/events",
+  "volunteer_url": "https://floridahumanesociety.org/volunteer",
+  "requirements": [
+   "Must be 25 years old to adopt a dog",
+   "Pre-adoption form"
+  ],
+  "included": [
+   "spay/neuter",
+   "first immunizations",
+   "infectious disease testing",
+   "deworming",
+   "flea treatment",
+   "first 2-week veterinary service",
+   "microchip"
+  ],
+  "partner_locations": [
+   {
+    "name": "PetSmart Coral Springs",
+    "city": "Coral Springs",
+    "when": "Call 954-974-6152"
+   },
+   {
+    "name": "PetSmart Pompano Beach",
+    "city": "Pompano Beach",
+    "when": "Call 954-974-6152"
+   }
+  ],
+  "services": [
+   "spay/neuter mobile clinic on site",
+   "community education"
+  ],
+  "sources": "Animal control and owner surrenders",
+  "about": "The Florida Humane Society is a no-kill nonprofit shelter in Pompano Beach serving Broward and Palm Beach Counties and all of South Florida. It rescues dogs and cats from animal control and owner surrenders, treats and rehomes them, and has run for more than 30 years without government funding. The shelter is open for visits and adoptions Thursday through Sunday, and some cats can be seen at two PetSmart stores. A spay and neuter mobile clinic operates on its property.",
+  "process": [
+   "Browse the dogs and cats online or visit the shelter",
+   "Download and complete the pre-adoption form",
+   "Meet the animal at the shelter or a PetSmart location",
+   "Finish the adoption; dog adopters must be 25 or older"
+  ]
  },
  {
   "ein": "471280914",
@@ -9004,48 +9212,59 @@
   "phone": "(941) 301-8308",
   "email_main": "hello@gsalinc.org",
   "animals": "Cats",
-  "focus": "cats and kittens, feral colony management",
-  "serves": "Manatee County",
+  "focus": "Cats and kittens; barn cats; trap-neuter-return of feral colonies",
+  "serves": "Manatee County, Florida",
   "foster_based": true,
-  "about": "Gulf Shore Animal League is a volunteer-driven cat rescue in Bradenton serving Manatee County. It fosters adoptable cats and kittens until they are adopted, and runs a trap-neuter-return program that traps feral cats, neuters them and returns them to their colonies. Adoptable cats can be seen at two Pet Supermarket stores in Bradenton, by individual appointment, and barn cats are available for people who need mousers.",
+  "about": "Gulf Shore Animal League is an all-volunteer Manatee County cat rescue in Bradenton that works toward a no-kill community by expanding trap-neuter-return for feral colonies. Volunteers also foster adoptable cats and kittens, some of which can be seen at two Pet Supermarket stores in Bradenton, and spayed, neutered and vaccinated barn cats are placed with people who need mousers. Adopters can fill out an online application or call the adoption counselor line for an individual appointment.",
   "meet": "Cats are shown at Pet Supermarket stores in West Bradenton (7208 Manatee Avenue and 4315 26th Street West); individual appointments by phone",
   "hours": "Pet Supermarket locations open daily 9am-8pm",
   "partner_locations": [
    {
-    "name": "Pet Supermarket",
-    "city": "West Bradenton",
-    "when": "7208 Manatee Avenue"
+    "name": "Pet Supermarket 7208 Manatee Avenue West",
+    "city": "Bradenton",
+    "when": "Daily 9am-8pm"
    },
    {
-    "name": "Pet Supermarket",
-    "city": "West Bradenton",
-    "when": "4315 26th Street West"
+    "name": "Pet Supermarket 4315 26th Street West",
+    "city": "Bradenton",
+    "when": "Daily 9am-8pm"
    }
   ],
   "services": [
-   "trap-neuter-return for feral cats",
+   "trap-neuter-return",
    "free and low-cost spay/neuter applications at events",
    "barn cat placement"
   ],
   "special": "barn cats, spayed/neutered/vaccinated",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "nonprofit": "501(c)(3)",
+  "process": [
+   "Complete the online adoption application",
+   "See cats at a Pet Supermarket location or call for an individual appointment"
+  ]
  },
  {
   "ein": "832916704",
   "org": "AHA Animal Rescue",
   "city": "Delray Beach",
   "url": "https://ahaanimalrescue.com/",
-  "donate_url": "https://paypal.me/ahaanimalrescue",
+  "donate_url": "https://ahaanimalrescue.com/",
   "animals": "Dogs, Cats",
   "nonprofit": "501(c)(3)",
-  "about": "AHA Animal Rescue is a nonprofit in Delray Beach that rescues, rehabilitates and rehomes animals in need and also networks the animals at its local open-admission shelter to help them find homes. It describes its work as medical care, behavioral training and community outreach for homeless, abandoned and abused animals, and its site shows a gallery of animals it has helped place in homes.",
+  "about": "AHA Animal Rescue in Delray Beach rescues, rehabilitates and rehomes homeless, abandoned and abused animals and helps network the animals at its local open admission shelter. It describes its work as comprehensive medical care, behavioral training and community outreach to reduce animal suffering and promote responsible pet ownership. Its website has a gallery of animals it has helped, a connect page and a PayPal donation option, and it shares updates on social media.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Homeless, abandoned and abused animals; networks animals at the local open admission shelter",
+  "services": [
+   "medical care",
+   "behavioral training",
+   "community outreach"
+  ]
  },
  {
   "ein": "394275023",
