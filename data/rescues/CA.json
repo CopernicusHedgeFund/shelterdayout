@@ -5101,8 +5101,10 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "phone": "(877) 307-2747",
+  "zip": "94062"
  },
  {
   "ein": "462960895",
@@ -5229,8 +5231,10 @@
   "sources": "Streets, owner surrender and public shelters",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "donate_url": "https://www.ddbcr.com/donate",
+  "wishlist_url": "https://www.ddbcr.com/donate"
  },
  {
   "ein": "463507564",
@@ -5346,8 +5350,19 @@
   "about": "Hounds and Heroes is a Marina Del Rey, California nonprofit that rescues shelter dogs and pairs them with veterans living with PTSD, traumatic brain injury and combat-related injuries. Its programs include veteran service dogs, equine therapy retreats, disaster relief and a rescue and adoption program that finds loving homes for animals in need. The site says more than 1,500 animals have been rescued. Foster and adoption applications and contracts are posted online.",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "process": [
+   "Complete the online adoption application from the Apply page",
+   "Sign the adoption contract",
+   "Upload the completed application PDF through the Contact page or submit the online form"
+  ],
+  "services": [
+   "veteran service dogs",
+   "equine therapy retreats for veterans",
+   "disaster relief"
+  ],
+  "donate_url": "https://www.houndsandheroes.org/donate"
  },
  {
   "ein": "464805576",
@@ -5495,7 +5510,7 @@
   "about": "The Tygenhof Animal Refuge in Fullerton is run by a husband and wife who partner with local animal shelters to rescue stray, abandoned and injured dogs and cats. It focuses on the animals most at risk of being euthanized and gives them safe housing until forever homes are found. All its animals come through the public shelter system, and it does not accept animals from private individuals. The site reports 311 cats and dogs fostered in total.",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05"
  },
  {
@@ -5522,7 +5537,7 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05"
  },
  {
@@ -5532,7 +5547,7 @@
   "url": "https://underdogrescue.org",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05"
  },
  {
@@ -5704,7 +5719,7 @@
   "org": "Paddington Station Foundation",
   "city": "Felton",
   "url": "https://www.paddingtonstation.us/",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
   "addr_pass": "2026-12-05"
@@ -5760,10 +5775,23 @@
    "Submit the adoption application",
    "Complete the adoption with the rescue"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "fees": "Adoption fee $150-250",
+  "requirements": [
+   "minimum age 18",
+   "home visit may be required",
+   "proof that dogs are allowed where you live",
+   "sign a pet adoption agreement"
+  ],
+  "included": [
+   "spay/neuter",
+   "up-to-date vaccinations",
+   "microchip"
+  ],
+  "foster_terms": "One month minimum foster commitment; Halo supplies fosters with what they need"
  },
  {
   "ein": "472341876",
@@ -5916,10 +5944,14 @@
   "mailing": "6442 Platt Ave #578, West Hills, CA 91307",
   "zip": "91307",
   "about": "Canine Rescue Connection is a small beagle rescue in West Hills, California. Beagles are its breed of choice, and it takes in owner surrenders and easy-to-place dogs from shelters, as well as transporting beagles that are then adopted through other rescues. The website lists success stories of rehomed dogs and offers training articles and workshops for dog and cat owners.",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "phone": "818-516-3701",
+  "donate_url": "https://www.caninerescueconnection.org/donate/",
+  "sources": "Mainly transport of beagles; occasional owner surrenders and easy-to-place beagles from shelters",
+  "transport": "Transport is its primary function, moving dogs by rescue van to other rescues and adopters"
  },
  {
   "ein": "473066321",
@@ -12124,7 +12156,7 @@
   "animals": "Cats",
   "focus": "cats and kittens",
   "foster_based": true,
-  "about": "Happy Strays Rescue is a cat rescue in La Cañada Flintridge, California that shows its cats at adoption events where fosters and volunteers answer questions. Every cat shown has been vaccinated, spayed or neutered, microchipped and tested for FIV and FeLV. The group asks for an adoption donation to cover vetting costs and looks for kitten fosters during kitten season, when it neutered 30 kittens in a single month.",
+  "about": "Happy Strays Rescue is a cat rescue in La Ca\u00f1ada Flintridge, California that shows its cats at adoption events where fosters and volunteers answer questions. Every cat shown has been vaccinated, spayed or neutered, microchipped and tested for FIV and FeLV. The group asks for an adoption donation to cover vetting costs and looks for kitten fosters during kitten season, when it neutered 30 kittens in a single month.",
   "process": [
    "Meet the cats at an adoption event",
    "Pick the cat you want and fill out the adoption contract",
@@ -26061,7 +26093,7 @@
  },
  {
   "ein": "331929453",
-  "org": "Floëf Society",
+  "org": "Flo\u00ebf Society",
   "city": "Santa Monica",
   "url": "https://www.floefsociety.com/",
   "adopt_url": "https://www.floefsociety.com/adopt",
@@ -26077,7 +26109,7 @@
    "reliable transportation",
    "single kittens go only to homes that already have a cat"
   ],
-  "about": "Floëf Society is a Santa Monica cat and kitten rescue that works with homeless, stray and euthanasia-listed animals, mostly cats and dogs, in Los Angeles and the surrounding area. Its kittens live in foster homes around Los Angeles and are usually placed in bonded pairs, with single kittens going to homes that already have a cat. Besides adoptions it funds medical care and teaches responsible pet practices such as spay and neuter. People who want to adopt a rescue kitten in Los Angeles apply online first and are asked to live within eight hours' drive.",
+  "about": "Flo\u00ebf Society is a Santa Monica cat and kitten rescue that works with homeless, stray and euthanasia-listed animals, mostly cats and dogs, in Los Angeles and the surrounding area. Its kittens live in foster homes around Los Angeles and are usually placed in bonded pairs, with single kittens going to homes that already have a cat. Besides adoptions it funds medical care and teaches responsible pet practices such as spay and neuter. People who want to adopt a rescue kitten in Los Angeles apply online first and are asked to live within eight hours' drive.",
   "process": [
    "Read the adoption information and confirm you live within 8 hours' drive of Santa Monica",
    "Submit the online adoption application",
