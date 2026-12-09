@@ -27758,12 +27758,25 @@
   "nonprofit": "501(c)(3)",
   "serves": "USA and Canada",
   "email_main": "info@rescuefrenchbulldogs.org",
-  "about": "Rescue French Bulldogs is a 501(c)(3) in Houston that re-homes French Bulldogs to adopters across the USA and Canada. It keeps an adoption mailing list people can join and a French Bulldog gallery and health resources.",
+  "about": "Rescue French Bulldogs is a 501(c)(3) incorporated in Texas in 2020 that runs a foster-based network rehoming French Bulldogs across the United States and Canada. Surrendered dogs go to experienced Texas foster homes for intensive care, including puppies, fluffy and blue Frenchies and special-needs dogs. People can browse available dogs and join an adoption mailing list for new arrivals.",
   "state": "TX",
   "ein": "844704649",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "founded": 2020,
+  "breeds": [
+   "French Bulldog"
+  ],
+  "special": "Special-needs French Bulldogs",
+  "adopt_area_rule": "Adopters across the USA and Canada",
+  "sources": "Owner surrenders placed with Texas foster homes",
+  "process": [
+   "Join the adoption mailing list or browse the available Frenchies",
+   "Contact the rescue about a dog you want to adopt",
+   "The rescue matches the dog with an approved home"
+  ]
  },
  {
   "org": "Living Grace Canine Ranch",
@@ -27790,12 +27803,35 @@
   "volunteer_url": "https://www.elgatocharities.org/volunteer",
   "donate_url": "https://www.elgatocharities.org/make-a-donation",
   "animals": "Cats",
-  "about": "El Gato Charities is a Houston cat charity with adoption, volunteer, get-help and donation pages and an in-person visit page on its website.",
+  "about": "El Gato Charities is a Houston 501(c)(3) formed in July 2020 to work alongside El Gato Coffeehouse, the city's cat cafe, fostering and finding homes for rescue cats from the Houston area. Adopters meet resident cats and kittens in a living-room-style setting and apply only after a visit, which helps cut returns. Volunteers must apply, complete an online orientation and help at least monthly.",
   "state": "TX",
   "ein": "851767391",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2020,
+  "meet": "Book a session to meet resident cats and kittens in a living-room-style space at the cafe.",
+  "process": [
+   "Book a visit session to meet the resident cats",
+   "Choose a cat or kitten you bond with",
+   "Submit the adoption application (allowed in advance if a session is booked)",
+   "Complete the adoption"
+  ],
+  "requirements": [
+   "applications processed only for people who have visited and chosen a cat"
+  ],
+  "volunteer_roles": [
+   "cat care"
+  ],
+  "foster_url": "https://www.elgatocharities.org/volunteer",
+  "partner_locations": [
+   {
+    "name": "El Gato Coffeehouse",
+    "city": "Houston"
+   }
+  ]
  },
  {
   "org": "After Artemis",
@@ -27807,12 +27843,15 @@
    "community cats",
    "FIP fund and education"
   ],
-  "about": "After Artemis is an Amarillo, Texas cat rescue that lists adoptable cats, supports community cats and runs an FIP fund and education page for the cat disease feline infectious peritonitis.",
+  "about": "After Artemis is a foster-based cat rescue in Amarillo, Texas whose stated mission is to foster, adopt, educate and collaborate with the community so cats get the best possible outcome. It follows the Five Freedoms of Animal Welfare for cats in its care, supports community cats and runs an FIP fund and education page for feline infectious peritonitis.",
   "state": "TX",
   "ein": "852409828",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "focus": "Cats, community cats and FIP support",
+  "adopt_url": "https://www.afterartemis.org/"
  },
  {
   "org": "Great Pyrenees Advocates of Texas Inc",
@@ -27826,12 +27865,28 @@
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "serves": "Texas",
-  "about": "Great Pyrenees Advocates of Texas (GPAT) is a foster-based 501(c)(3) rescue operating throughout Texas for Great Pyrenees. Its site has an adoption information and process page, volunteer and foster pages and donation options.",
+  "about": "Great Pyrenees Advocates of Texas is a foster-based 501(c)(3) rescue operating throughout Texas for at-risk Great Pyrenees and Pyr mixes. It pulls dogs from streets and overcrowded shelters, depends on foster homes for each rescue, and also does community outreach and education. Adopters apply online and a team member follows up.",
   "state": "TX",
   "ein": "861402092",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "breeds": [
+   "Great Pyrenees",
+   "Great Pyrenees mixes"
+  ],
+  "sources": "Streets and overcrowded Texas shelters",
+  "process": [
+   "Fill out the online adoption application completely",
+   "A member of the GPAT team contacts you",
+   "Meet the dog and complete the adoption"
+  ],
+  "apply_url": "https://www.greatpyreneesadvocatesoftexas.org/info/adoption",
+  "email_main": "contact@gpatpyrs.org",
+  "phone": "1-833-588-7977",
+  "mailing": "5318 Weslayan #518, Houston, TX 77005",
+  "zip": "77005",
+  "foster_url": "https://www.greatpyreneesadvocatesoftexas.org/info/display?PageID=20922"
  },
  {
   "org": "Rahr to the Rescue",
@@ -27842,12 +27897,21 @@
   "animals": "Dogs",
   "serves": "Dallas-Fort Worth",
   "email_main": "info@rahrtotherescue.org",
-  "about": "Rahr to the Rescue is a Dallas and Fort Worth dog rescue that lists dogs for adoption and holds dog events.",
+  "about": "Rahr to the Rescue is a Dallas-Fort Worth dog rescue organization founded in 2021 in partnership with Rahr & Sons Brewery in Fort Worth. It partners with local shelters and sanctuaries to find homes for dogs and pay for medical care, promotes adoption and raises awareness of pet overpopulation. Its website lists dogs available for adoption or receiving medical help and holds community events.",
   "state": "TX",
   "ein": "861449676",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "founded": 2021,
+  "sources": "Partner shelters and sanctuaries in Dallas and Fort Worth",
+  "focus": "Dogs needing homes or medical care in partnership with shelters",
+  "partner_locations": [
+   {
+    "name": "Rahr & Sons Brewery",
+    "city": "Fort Worth"
+   }
+  ]
  },
  {
   "org": "Homebound Babies Ranch",
@@ -27856,12 +27920,17 @@
   "adopt_url": "https://homeboundbabiesranch.org/adoptable-babies/",
   "animals": "Dogs, Cats",
   "phone": "210-803-6492",
-  "about": "Homebound Babies Ranch in San Antonio, Texas rescues and rehomes dogs and cats and lists adoptable animals on its website.",
+  "about": "Homebound Babies Ranch is a San Antonio, Texas rescue for neglected and abandoned dogs and cats, and it also takes in other animals such as chickens. It says it has rescued, vaccinated, spayed or neutered and rehomed more than 1,000 animals. Adoptable animals are listed on its Adoptable Babies page, and people reach it by phone or contact form.",
   "state": "TX",
   "ein": "862263154",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "placed": "More than 1,000 animals rescued and rehomed",
+  "services": [
+   "advocacy",
+   "public education"
+  ]
  },
  {
   "org": "Scout's Honor Rescue",
@@ -27872,12 +27941,45 @@
   "foster_url": "https://scoutshonor.org/take-action/foster/foster-application",
   "animals": "Dogs, Cats",
   "email_main": "info@scoutshonor.org",
-  "about": "Scout's Honor Rescue gives Houston's dogs and cats a second chance. Its site lists dogs and cats, a happy tails page, an online adoption application, a foster application and a calendar of events.",
+  "about": "Scout's Honor Rescue is a Houston, Texas 501(c)(3) that has rescued, rehabilitated and rehomed homeless, neglected and abused dogs and cats since May 2006. Adoptions are limited to Houston residents and the immediate area, and animals are matched to the most compatible family rather than first come, first served. A home visit is required before a pet goes home.",
   "state": "TX",
   "ein": "870773073",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "nonprofit": "501(c)(3)",
+  "founded": 2006,
+  "fees": "Dogs $150; cats $85",
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$150"
+   },
+   {
+    "who": "Cats",
+    "fee": "$85"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip",
+   "other veterinary care while in rescue care"
+  ],
+  "process": [
+   "Submit the adoption application before meeting the animal",
+   "Application review, including a vet reference check, takes 24 to 48 hours",
+   "Meet your potential pet once approved",
+   "Home visit, then adoption"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "applicants at least 23 years old",
+   "Houston residents or the immediate area",
+   "home visit"
+  ],
+  "adopt_area_rule": "Local adoptions only: Houston and the immediate area",
+  "serves": "Houston and the immediate area"
  },
  {
   "org": "Helotes Cat Rescue",
@@ -27886,12 +27988,25 @@
   "adopt_url": "https://helotescatrescue.org/adoption/",
   "volunteer_url": "https://helotescatrescue.org/be-a-volunteer/",
   "animals": "Cats",
-  "about": "Helotes Cat Rescue in Helotes, Texas rescues stray cats, gives them food and care and helps them find homes. Its site has a meet-the-cats page, an adoption page, volunteer signup and a blog.",
+  "about": "Helotes Cat Rescue is a 501(c)(3) cat rescue in Helotes, Texas that cares for stray cats with vet care, spay and neuter, food and socialization. It built a 2,000 square foot outdoor catio sanctuary with an insulated shed where cats live until they are adopted, and has helped mother cats and their kittens. Volunteers feed, clean litter boxes, drive strays to vet visits and foster kittens.",
   "state": "TX",
   "ein": "873424462",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "nonprofit": "501(c)(3)",
+  "volunteer_roles": [
+   "feeding",
+   "litter box cleanup",
+   "driving strays to vet appointments",
+   "fostering kittens"
+  ],
+  "meet": "Cats live in a catio sanctuary until adopted; see the Meet the Cats page.",
+  "special": "Mother cats with kittens",
+  "services": [
+   "spay/neuter",
+   "vet care for strays"
+  ]
  },
  {
   "org": "For The Love Of Cats Rescue",
