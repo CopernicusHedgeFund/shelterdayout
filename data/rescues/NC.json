@@ -2997,10 +2997,68 @@
   "city": "Asheville",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://www.binxshomeforblackcats.com",
-  "animals": "Cats"
+  "animals": "Cats",
+  "about": "Binx's Home for Black Cats is a foster-based cat rescue in Asheville, North Carolina that takes in only black and mostly black cats and kittens, including tuxedos and tortoiseshells. It has no shelter building; each cat lives in a foster home until adopted. Most cats are pulled from local shelters, and the group also does trap-neuter-return in and around Buncombe County. Its site lists adoptable cats with status labels such as bonded pair or special needs, and it follows a two-kitten policy for young cats.",
+  "foster_based": true,
+  "focus": "black cats and kittens, bonded pairs, special needs",
+  "nonprofit": "501(c)(3)",
+  "serves": "Adopters within 8 hours of Western North Carolina; fosters within 1 hour of Asheville",
+  "adopt_url": "https://www.binxshomeforblackcats.com/adoptable-cats",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/BHBC/Cat",
+  "foster_url": "https://www.shelterluv.com/matchme/foster/BHBC/Cat",
+  "volunteer_url": "https://new.shelterluv.com/form/volunteer/BHBC/30591-volunteer-application",
+  "donate_url": "https://www.binxshomeforblackcats.com/donate-today",
+  "email_main": "binxhomeforblackcats@gmail.com",
+  "phone": "(828) 633-3080",
+  "mailing": "2 Wall St., Suite 111, Asheville, NC 28801",
+  "zip": "28801",
+  "process": [
+   "Browse the adoptable cats page and submit an adoption application",
+   "A phone interview is scheduled within 24 to 48 hours",
+   "If approved you get an email, then pay the adoption fee and sign the adoption agreement online",
+   "Pick up the cat in Asheville, or meet the cat at a monthly adoption event after pre-approval; you receive the medical records"
+  ],
+  "fee_table": [
+   {
+    "who": "Kitten",
+    "fee": "$125 ($225 for two)"
+   },
+   {
+    "who": "Adult",
+    "fee": "$95 ($175 for two)"
+   },
+   {
+    "who": "Senior",
+    "fee": "$75"
+   }
+  ],
+  "fees": "Kitten $125 ($225 for two), adult $95 ($175 for two), senior $75",
+  "included": [
+   "FVRCP vaccines",
+   "1-year rabies vaccine",
+   "parasite treatment",
+   "FeLV/FIV test",
+   "microchip",
+   "spay/neuter"
+  ],
+  "requirements": [
+   "Kittens must go to a home with another young cat or be adopted as a pair; single adopters apply for a cat over 1 year old",
+   "Phone interview and approved application before pick-up"
+  ],
+  "adopt_area_rule": "Applications accepted from anyone within 8 hours of Western North Carolina",
+  "meet": "Meet-and-greets by appointment once an application is approved; cat lounge at House of Black Cat Magic in West Asheville (entry fee, free for pre-approved adopters); monthly adoption events",
+  "transport": "Will meet up to an hour from Asheville for an extra $50",
+  "surrender": "Does not usually take owner surrenders; case-by-case",
+  "sources": "Mainly cats and kittens pulled from local shelters",
+  "services": [
+   "trap-neuter-return",
+   "low-cost male cat neuter clinic"
+  ],
+  "foster_terms": "Fosters must live within 1 hour of Asheville and drive foster cats to vet appointments",
+  "special": "Special-needs cats, bonded pairs"
  },
  {
   "ein": "854058378",
@@ -3200,13 +3258,42 @@
   "city": "Clyde",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://www.misfitmountainnc.org",
   "adopt_url": "https://www.misfitmountainnc.org/adoptable-pets",
   "foster_url": "https://www.misfitmountainnc.org/foster",
   "email_main": "bark@misfitmountainnc.org",
-  "events_url": "https://www.misfitmountainnc.org/events"
+  "events_url": "https://www.misfitmountainnc.org/events",
+  "about": "Misfit Mountain is a foster-based, no-kill animal rescue in Clyde, near Asheville, North Carolina. It places dogs, cats, pigs, chickens and other small animals, working across Buncombe, Haywood and Jackson counties. Adopters apply for a specific animal, are interviewed and meet the animal before paperwork is finalized. The group also runs a Summer Camp program that fosters pets for owners facing homelessness, domestic violence, addiction or health problems, giving them time to recover.",
+  "foster_based": true,
+  "animals": "Dogs, Cats, other animals",
+  "focus": "dogs, cats, pigs, chickens and small animals; Summer Camp temporary foster program",
+  "nonprofit": "501(c)(3)",
+  "serves": "Western North Carolina: Buncombe, Haywood and Jackson counties",
+  "phone": "(828) 549-8633",
+  "zip": "28721",
+  "apply_url": "https://www.misfitmountainnc.org/adopt",
+  "volunteer_url": "https://www.misfitmountainnc.org/volunteer",
+  "donate_url": "https://www.misfitmountainnc.org/donations-wishlist",
+  "process": [
+   "Browse the adoptable animals and fill out an adoption application for the animal you like",
+   "The group reviews it and replies by email",
+   "If it looks like a good match, an interview and meet-and-greet with the animal is scheduled",
+   "Medical records and paperwork are reviewed and the adoption is finalized"
+  ],
+  "services": [
+   "Summer Camp temporary foster program for owners in crisis"
+  ],
+  "surrender": "Summer Camp intake application for owners facing temporary homelessness, domestic violence, addiction, mental or physical health issues",
+  "events": [
+   {
+    "date": "2026-12-12",
+    "title": "Misfit Mountain's 5th Birthday Party",
+    "place": "Frog Level Brewing, Waynesville, NC",
+    "url": "https://www.misfitmountainnc.org/events"
+   }
+  ]
  },
  {
   "ein": "873725003",
@@ -3214,11 +3301,20 @@
   "city": "Fayetteville",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://www.carolinacatcastle.org/",
   "adopt_url": "https://www.carolinacatcastle.org/adoptable-cats",
-  "animals": "Cats"
+  "animals": "Cats",
+  "about": "Carolina Cat Castle is a startup 501(c)(3) cat rescue in Fayetteville, North Carolina whose site still says coming soon. It plans to be a haven for sick, injured and behaviorally challenged cats taken in from shelters and the public in communities east of Raleigh, and to give cats that are not adopted a permanent home on its property. It also intends to run trap-neuter-return to manage stray cats, working with a local veterinary clinic. Its site has an adopt page but no adoption steps or fees yet.",
+  "focus": "sick, injured and behaviorally challenged cats; TNR",
+  "nonprofit": "501(c)(3)",
+  "serves": "Communities east of Raleigh, North Carolina",
+  "donate_url": "https://www.carolinacatcastle.org/donate",
+  "services": [
+   "trap-neuter-return (planned)"
+  ],
+  "special": "Sick, injured and behaviorally challenged cats; sanctuary for cats not adopted"
  },
  {
   "ein": "880792229",
@@ -3252,11 +3348,22 @@
   "city": "Waxhaw",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://nothingmuttloverescue.net",
   "adopt_url": "https://nothingmuttloverescue.net/available-pets",
-  "email_main": "nothingmlrescue@gmail.com"
+  "email_main": "nothingmlrescue@gmail.com",
+  "about": "Nothing Mutt Love Rescue is a dog rescue in Waxhaw, North Carolina that focuses on small and large breed puppies and adult dogs. Every dog is vaccinated, dewormed, spayed or neutered and microchipped before adoption, and dogs live in foster homes that the group supplies with food, pee pads, blankets and cleaning supplies. The site has an available pets page and an FAQ covering the adoption process, the fee, home visits and deposits.",
+  "foster_based": true,
+  "animals": "Dogs",
+  "focus": "puppies and adult dogs, small and large breeds",
+  "donate_url": "https://nothingmuttloverescue.net/donate",
+  "included": [
+   "vaccines",
+   "deworming",
+   "spay/neuter",
+   "microchip"
+  ]
  },
  {
   "ein": "912148764",
@@ -3264,11 +3371,61 @@
   "city": "Youngsville",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://triangleshelties.com",
   "animals": "Dogs",
-  "focus": "Shetland Sheepdogs"
+  "focus": "Shetland Sheepdogs (Shelties)",
+  "about": "Triangle Sheltie Rescue of North Carolina is a breed rescue for Shetland Sheepdogs, based in Youngsville. Every dog gets a vet exam, vaccines, spay or neuter, heartworm testing and any treatment it needs before adoption. Only North Carolina residents are being considered. The process is strict, with a vet check on the applicant's current pets, a consultation, a home visit for first-time adopters and a fence inspection. The group also brings Shelties in from other states, such as a van trip of seventeen dogs.",
+  "nonprofit": "501(c)(3)",
+  "serves": "North Carolina residents only",
+  "mailing": "PO Box 426, Youngsville, NC 27596",
+  "zip": "27596",
+  "adopt_url": "https://triangleshelties.com/content/adoption/available_shelties.asp",
+  "events_url": "https://triangleshelties.com/content/events/default.asp",
+  "volunteer_url": "https://triangleshelties.com/content/volunteer/default.asp",
+  "fees": "Dogs 0 to 2 years $600; over 2 to 7 years $450; over 7 years $375. Cash or check; non-negotiable; no payment plans",
+  "fee_table": [
+   {
+    "who": "Dogs 0 to 2 years",
+    "fee": "$600"
+   },
+   {
+    "who": "Dogs over 2 to 7 years",
+    "fee": "$450"
+   },
+   {
+    "who": "Dogs over 7 years",
+    "fee": "$375"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip",
+   "heartworm test and preventive",
+   "grooming",
+   "dental cleaning when needed"
+  ],
+  "process": [
+   "Submit the adoption application",
+   "The group contacts your veterinarian to check your current pets' vaccines and preventives",
+   "A consultation call to discuss expectations",
+   "A home visit for first-time applicants, including a fence inspection",
+   "Review by a volunteer not involved in screening, then matching with a dog or a waiting list spot",
+   "Sign an adoption contract at placement"
+  ],
+  "requirements": [
+   "Applicant at least 21 years old",
+   "Spayed or neutered current pets, up to date on vaccines and heartworm preventive",
+   "Fenced yard at least 4 feet high; no invisible electric fence",
+   "Dog lives indoors, not as an outside dog",
+   "No gift or surprise adoptions"
+  ],
+  "home_visit": true,
+  "adopt_area_rule": "North Carolina residents only",
+  "sources": "Shelties from North Carolina and other states, including transport trips from out of state",
+  "transport": "Volunteer travel teams bring Shelties in from other states"
  },
  {
   "ein": "920422108",
@@ -3324,12 +3481,32 @@
   "city": "New Bern",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://helpingcats.org/",
   "animals": "Cats",
   "foster_url": "https://helpingcats.org/foster/",
-  "volunteer_url": "https://helpingcats.org/volunteer/"
+  "volunteer_url": "https://helpingcats.org/volunteer/",
+  "about": "Helping Cats is an all-volunteer 501(c)(3) in New Bern, North Carolina that looks after homeless cats living in local colonies. Its main method is trap-neuter-return: cats are trapped, neutered and vaccinated by a veterinarian, then returned to their colonies. Volunteers also foster street kittens, including bottle-feeding orphans, until they are socialized and ready for adoption, and drive cats and kittens to the vet and to adoption partners in other states.",
+  "focus": "feral and community cats, TNR, street kittens",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "email_main": "info@helpingcats.org",
+  "donate_url": "https://helpingcats.org/donate/",
+  "events_url": "https://helpingcats.org/events/",
+  "services": [
+   "trap-neuter-return",
+   "kitten fostering",
+   "colony feeding"
+  ],
+  "volunteer_roles": [
+   "feeding feral colonies",
+   "fostering kittens including bottle feeding",
+   "transport to the vet",
+   "transport to interstate adoption facilities"
+  ],
+  "foster_terms": "No experience needed; fosters range from bottle-feeding orphaned kittens to housing adult cats recovering from spay/neuter; team counsels fosters; apply with the foster form",
+  "transport": "Volunteers transport animals to interstate adoption facilities"
  },
  {
   "ein": "932180261",
@@ -3378,10 +3555,22 @@
   "city": "Greensboro",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://kaylastinytoebeans.org/",
-  "animals": "Cats"
+  "animals": "Cats",
+  "about": "Kayla's Tiny Toe Beans Kitten Rescue is an all-volunteer 501(c)(3) in Greensboro, North Carolina that focuses on orphaned kittens. Volunteers pull kittens from local municipal shelters, give them round-the-clock care, and make sure they get veterinary care as needed, spay or neuter, microchips and vaccines. The group then finds foster and permanent homes for them, and raises money through donations, T-shirts and fundraisers for kittens with medical needs.",
+  "focus": "orphaned kittens",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "sources": "Orphaned kittens pulled from local municipal shelters",
+  "included": [
+   "vet care as needed",
+   "spay/neuter",
+   "microchip",
+   "vaccines"
+  ],
+  "donate_url": "https://www.zeffy.com/en-US/donation-form/306fb7f6-4dce-4ada-90f1-f31ba7cb6313"
  },
  {
   "ein": "934579847",
@@ -3425,11 +3614,25 @@
   "city": "Greensboro",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://roseswish.org",
   "apply_url": "https://roseswish.org/adoption-form/",
-  "foster_url": "https://roseswish.org/foster-application/"
+  "foster_url": "https://roseswish.org/foster-application/",
+  "about": "Rose's Wish is an all-volunteer animal rescue in Greensboro, North Carolina, named for a dog whose story is told on its site. All donations go to helping animals in need, since the people running it are volunteers. It takes adoption applications and foster applications online. The adoption form asks for ID, housing details, landlord contact for renters, household members and allergies, and prior adoption history.",
+  "animals": "Dogs",
+  "donate_url": "https://paypal.me/RosesWishRescue",
+  "requirements": [
+   "at least 18 years old",
+   "all adults in the home agree to the pet",
+   "valid identification with current address",
+   "landlord name and phone if renting",
+   "household members and allergies disclosed"
+  ],
+  "process": [
+   "Complete the online adoption form for the pet you want",
+   "Application is reviewed using the household details provided"
+  ]
  },
  {
   "ein": "990836517",
@@ -3548,10 +3751,16 @@
   "city": "Salisbury",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://journeyofacatsmeow.carrd.co",
-  "animals": "Cats"
+  "animals": "Cats",
+  "about": "Journey of a Cat's Meow is a new cat rescue in Salisbury, North Carolina that says it is still in the early stages of organizing and is looking for adopters and volunteers. Its single page has an adoption application, a volunteer and foster application, a way to surrender a cat and a barn cats option.",
+  "email_main": "journeyofacatsmeow@gmail.com",
+  "services": [
+   "barn cats program"
+  ],
+  "surrender": "Has a form to surrender a cat"
  },
  {
   "ein": "994181809",
