@@ -1848,29 +1848,6 @@
   "addr_pass": "2026-12-04"
  },
  {
-  "org": "Sporting Dog Rescue International",
-  "city": "Gloucester",
-  "foster_based": true,
-  "url": "https://www.sportingdog.org",
-  "adopt_url": "https://www.sportingdog.org/programs",
-  "animals": "Dogs",
-  "focus": "Hunting dogs rescued in Europe, such as Brittanies, brought to the U.S. or placed locally",
-  "email_main": "info@sportingdog.org",
-  "about": "Sporting Dog Rescue International rescues hunting and sporting dogs from abandonment and kill shelters in Europe, especially Spain, and places them in homes either in their home country or in the United States. Dogs receive veterinary care, vaccinations, deworming, heartworm treatment when needed and spay or neuter surgery, and meet the health certificate and customs requirements for travel to the U.S. Dogs arrive and go to foster-to-adopt homes. Its site lists current and adopted dogs, some placed through partner Florida Brittany Rescue.",
-  "process": [
-   "Read the profiles of the available dogs",
-   "Contact the rescue about a dog",
-   "Dogs arrive from Europe and may go on a foster-to-adopt placement"
-  ],
-  "sources": "Streets and kill shelters in Spain and elsewhere in Europe",
-  "transport": "Brings dogs to the U.S. with the required health certificates",
-  "state": "VA",
-  "ein": "834562775",
-  "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
- },
- {
   "org": "Doe Eyes Animal Sanctuary and Rescue",
   "city": "Woodstock",
   "foster_based": true,
@@ -1954,14 +1931,21 @@
   ],
   "requirements": [
    "Experience with Malinois or similar dogs is asked about",
-   "Who will train and care for the dog"
+   "Who will train and care for the dog",
+   "Hours the dog would be alone each day",
+   "Home type and whether the yard is fenced"
   ],
   "sources": "Dogs saved from the Asian dog meat trade and other cases",
   "state": "VA",
   "ein": "843002323",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "founded": 2019,
+  "nonprofit": "501(c)(3)",
+  "serves": "Homes in the USA and Canada",
+  "adopt_area_rule": "Places dogs in the USA and Canada",
+  "special": "Dogs rescued from the Asian dog meat trade; also Dutch Shepherds, Belgian Shepherds, German Shepherds, Dobermans and Rottweilers"
  },
  {
   "org": "The Adoption Cottage (Adoption and Rehoming Cottage Inc)",
@@ -2084,8 +2068,19 @@
   "state": "VA",
   "ein": "853981161",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "mailing": "PO Box 141, Lackey, VA 23694",
+  "zip": "23694",
+  "nonprofit": "501(c)(3)",
+  "donate_url": "https://villagedogresource.com/how-to-donate-or-help/",
+  "included": [
+   "Vaccines",
+   "Veterinary care",
+   "Spay or neuter",
+   "Training help"
+  ],
+  "meet": "Dogs live in volunteer family homes, not a shelter; adopters work with the rescue on matchmaking."
  },
  {
   "org": "Westie Rescue USA",
@@ -2110,8 +2105,13 @@
   "state": "VA",
   "ein": "861935078",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "volunteer_url": "https://westierescue.com/i-want-to/apply-to-volunteer.html",
+  "adopt_area_rule": "Adopters pick their state on the form, which is sent to the closest Westie rescue",
+  "volunteer_roles": [
+   "Volunteer with Westie Rescue USA or a local Westie rescue, chosen by state"
+  ]
  },
  {
   "org": "NoVa Cats Rest Assured",
@@ -2135,20 +2135,20 @@
    "Provide a veterinarian the group can call to verify pet history"
   ],
   "requirements": [
-   "Minimum age 21 with photo ID and proof of address",
-   "Lease showing pets permitted for renters, verification of ownership for owners",
-   "A veterinarian who can verify pet history, including for out-of-state adopters",
-   "Annual vet visits and care for the cat's lifetime"
+   "Adopter must be at least 21 with current photo ID and proof of address",
+   "Renters provide a copy of their lease"
   ],
   "adopt_area_rule": "Qualified out-of-state adopters accepted",
   "services": [
-   "Future-care plan for owners' cats"
+   "Future-care plan for owners, with complimentary boarding",
+   "Rehoming of enrolled cats"
   ],
   "state": "VA",
   "ein": "863075567",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "meet": "Meet a cat in person after submitting an adoption application."
  },
  {
   "org": "Anna Rescues Kittens",
@@ -2298,7 +2298,7 @@
    "Contact the rescue about a dog that interests you",
    "The rescue matches the dog with an adopter"
   ],
-  "special": "Seniors and special medical needs",
+  "special": "Seniors and dogs with special medical needs",
   "breeds": [
    "Cavalier King Charles Spaniel"
   ],
@@ -2308,8 +2308,12 @@
   "state": "VA",
   "ein": "881180973",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "founded": 2022,
+  "apply_url": "https://form.jotform.com/241455560451150",
+  "foster_url": "https://form.jotform.com/241607265171150",
+  "donate_url": "https://www.cavalierrescuecoalition.org/donate"
  },
  {
   "org": "LiFELINE R&R",
@@ -2329,21 +2333,24 @@
    "Meet and adopt a matching cat or kitten"
   ],
   "volunteer_roles": [
-   "fostering",
-   "daily cleaning and feeding at the facility",
-   "transport to appointments",
-   "fundraising",
-   "marketing",
-   "adoption help"
+   "Foster kittens, adult cats or neonatal kittens",
+   "Socialize cats at the facility",
+   "Daily cleaning and feeding",
+   "Transport to appointments",
+   "Fundraising",
+   "Help with adoptions"
   ],
   "services": [
-   "Requests for assistance for families in need"
+   "Trap-neuter-return",
+   "Crisis care and pet sitting for families in hardship"
   ],
   "state": "VA",
   "ein": "881617218",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "donate_url": "https://www.lifelinerr.com/donate",
+  "ages": "Kittens, young cats, adults and seniors"
  },
  {
   "org": "East Coast Bengal Rescue",
