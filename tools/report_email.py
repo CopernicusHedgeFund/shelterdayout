@@ -16,7 +16,7 @@ from matplotlib.ticker import MaxNLocator
 SRC, OUT = sys.argv[1], sys.argv[2]
 os.makedirs(OUT, exist_ok=True)
 d = json.load(open(SRC))
-SITES = [("shelterdayout.com", "ShelterDayOut"), ("shelteradoption.com", "ShelterAdoption")]
+SITES = [("shelterdayout.com", "ShelterDayOut"), ("shelteradoption.com", "ShelterAdoption"), ("petrescuenearme.com", "PetRescueNearMe")]
 TEAL, ORANGE, PURPLE, PINK, GOLD, GREEN, GRAY = "#1f9e89", "#f28e2b", "#7b61ff", "#e15779", "#e8b100", "#4caf50", "#9aa5b1"
 plt.rcParams.update({"font.size": 11, "axes.spines.top": False, "axes.spines.right": False,
                      "axes.titleweight": "bold", "axes.titlesize": 13, "figure.dpi": 110})

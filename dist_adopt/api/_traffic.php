@@ -4,7 +4,7 @@ function sdo_traffic_summary(): array {
     @set_time_limit(120);
     $SE = '/(^|\.)(google|bing|duckduckgo|yahoo|ecosia|brave|startpage|yandex|baidu|kagi|perplexity|chatgpt|openai)\./';
     $out = ['generated' => gmdate('c'), 'timezone' => 'America/Denver', 'sites' => []];
-    foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com'] as $key => $host) {
+    foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com', 'rescue' => 'petrescuenearme.com'] as $key => $host) {
         $days = []; $pages = []; $refs = [];
         $d7 = (new DateTime('now', new DateTimeZone('America/Denver')))->modify('-6 days')->format('Y-m-d');
         foreach (['hits', 'hits_people'] as $sub) {
@@ -34,7 +34,7 @@ function sdo_traffic_summary(): array {
     $out['impact'] = sdo_impact_summary();
     $of = dirname(__DIR__) . '/forms/_outreach.php';
     if (is_file($of)) { try { require_once $of; $out['outreach'] = outreach_summary(); } catch (Throwable $e) {} }
-    foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com'] as $k => $h) { $out['sites'][$h]['people_sources'] = sdo_sources($k); $out['sites'][$h]['scraper_probe'] = sdo_scraper_probe($h); $out['sites'][$h]['diag'] = sdo_diag($k); }
+    foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com', 'rescue' => 'petrescuenearme.com'] as $k => $h) { $out['sites'][$h]['people_sources'] = sdo_sources($k); $out['sites'][$h]['scraper_probe'] = sdo_scraper_probe($h); $out['sites'][$h]['diag'] = sdo_diag($k); }
     return $out;
 }
 

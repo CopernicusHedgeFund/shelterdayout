@@ -1525,20 +1525,65 @@ def build_static():
 <h2>Remove a listing</h2><p>Ask from your rescue's email address and we will take the page down.</p>
 <p class="small">We cannot help with adopting or surrendering an animal. Please contact a rescue directly.</p></div>"""
     write("/contact/", page(f"Contact {BRAND}: Fix, Add or Remove a Rescue Listing", f"Contact {BRAND} to correct, add or remove a rescue listing. Rescues can send updates from their own email address and we change the page within days.", contact, "/contact/"))
-    privacy = f"""<div class="crumbs"><a href="/">Home</a> / Privacy</div><h1>Privacy</h1><div class="prose">
-<p>{esc(BRAND)} has no accounts and asks for no personal information to browse.</p>
-<h2>What we record</h2><p>We count page views to learn which pages are useful: the page, the time, the referring site and the kind of device and browser. We do not use advertising trackers and we do not sell or share visitor data. One exception protects the directory from being copied: when a visit looks like an automated scraper pretending to be a person, we note the network range it came from (never the full address) so we can block it.</p>
-<h2>Email and the contact form</h2><p>If you email us or use the contact form, we use your address and message only to reply and to correct the directory. The form keeps a daily count of messages per sender as a scrambled code, never the address itself, so it cannot be used to flood us.</p>
-<h2>Rescue contact details</h2><p>Phone numbers and email addresses shown on rescue pages are the ones each rescue publishes on its own website for the public. We do not list personal names, home addresses or personal phone numbers. A rescue can ask us to change or remove its details at any time: see <a href="/contact/">contact</a>.</p>
-<h2>Links</h2><p>Links to rescue and state websites take you to sites we do not control.</p></div>"""
+    upd = date.today().strftime('%B %-d, %Y')
+    org, addr, mail = "Charity Good", "121 South Tejon Street, Suite 900, Colorado Springs, CO 80903", f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
+    privacy = f"""<div class="crumbs"><a href="/">Home</a> / Privacy</div><h1>Privacy policy</h1><div class="prose">
+<p>Last updated {upd}.</p>
+<p>{esc(BRAND)} is a free program of {org} (charitygood.org), a nonprofit. This policy explains what we collect and how we use it.</p>
+<h2>What we collect</h2>
+<p>You can browse {esc(BRAND)} without an account and without giving us any personal information. If you use the contact form or email us, we collect what you send: your email address, the rescue you name and your message.</p>
+<p>Our web host keeps standard server logs (such as IP address, browser and pages requested) for security and troubleshooting. To count visits we use our own cookie-free counter: it records the page, the site you came from, your device type and browser family, and a daily anonymous code that can't be traced back to you. It stores no IP address and sets no cookies. One exception protects the directory from being copied: when a visit looks like an automated scraper pretending to be a person, we note the network range it came from (never the full address) so we can block it. The site sets no tracking cookies and uses no advertising trackers.</p>
+<p>When you follow a link from a rescue's page to that rescue's website, application or phone number, we count the click (the page it came from and where it went) so we can show that the directory sends people to rescues. The count is not tied to you.</p>
+<h2>How we use and share it</h2>
+<p>We use what you send only to reply to you, keep listings accurate and run the site. We don't sell, rent or trade personal information, and we don't share it with advertisers. The contact form keeps a daily count of messages per sender as a scrambled code, never the address itself, so it can't be used to flood our mailbox.</p>
+<h2>Rescue contact details</h2>
+<p>Listings show organizations' public contact details (website, main phone and public email) as published on their own websites or in government records. We do not list personal names, home addresses or personal phone numbers; a rescue run from a home is shown by city only. To correct or remove a listing's details, use the <a href="/contact/">contact page</a> or email {mail}.</p>
+<h2>Other websites</h2>
+<p>Links to rescues, state agencies, stores, insurance information and our donation page take you to other sites with their own privacy policies. Donations are processed by a payment provider; we never see your card number.</p>
+<h2>Keeping and deleting</h2>
+<p>We keep messages for up to 24 months and server logs for as long as our host keeps them, then delete them. To see, correct or delete what you sent us, email {mail} and we'll respond within 30 days, whatever state you live in.</p>
+<h2>Security</h2>
+<p>The site uses HTTPS, and messages and visit counts are stored outside the public website. No method of storage or transmission is completely secure.</p>
+<h2>Children</h2>
+<p>The site isn't directed to children under 13, and we don't knowingly collect their information.</p>
+<h2>Changes and contact</h2>
+<p>We'll post any changes here with a new date. Questions: {mail}. Mail: {org}, {addr}.</p></div>"""
     write("/privacy/", page(f"Privacy Policy | {BRAND}", f"What {BRAND} records about visits (no accounts, no ad tracking) and how the contact details rescues publish are handled.", privacy, "/privacy/"))
     terms = f"""<div class="crumbs"><a href="/">Home</a> / Terms</div><h1>Terms of use</h1><div class="prose">
-<p>{esc(BRAND)} is a free information directory. By using it you agree to these terms.</p>
-<h2>Information only</h2><p>Listings are gathered from government records and rescues' own websites and can be out of date or wrong. Confirm everything with the rescue before you rely on it. A listing is not an endorsement, and a state license is not a guarantee of how a rescue operates.</p>
-<h2>No part in adoptions</h2><p>We do not arrange, approve or take part in adoptions, fostering or surrenders. Any agreement is between you and the rescue.</p>
-<h2>No scraping or copying</h2><p>You may not copy, scrape or republish this directory or a substantial part of it, by hand or by automated means, without written permission. Ordinary linking and brief quotation with credit are welcome.</p>
-<h2>No warranty</h2><p>The site is provided as is, without warranties of any kind, and we are not liable for loss arising from its use, to the extent the law allows.</p>
-<h2>Changes</h2><p>We may update these terms; the current version is always on this page.</p></div>"""
+<p>Last updated {upd}.</p>
+<p>{esc(BRAND)} is a free program of {org} (charitygood.org), a Colorado nonprofit corporation and 501(c)(3) public charity ("{org}", "we", "us"). By using {esc(BRAND)} (the "site") you agree to these terms. If you don't agree, please don't use the site.</p>
+<h2>A free directory, not a rescue</h2>
+<p>{esc(BRAND)} is an information directory. We list independent dog and cat rescue groups. We are not a rescue or a shelter, we hold no animals, and we do not arrange, approve or take part in adoptions, fostering, transport, rehoming or surrenders. Each rescue decides whom it works with and sets its own applications, fees, contracts, home checks and return policies, and any agreement is only between you and that rescue. Listing a rescue doesn't mean the rescue endorses us or that we endorse it, and we're not affiliated with any listed organization.</p>
+<h2>Where the information comes from</h2>
+<p>Listings are factual information (names, cities, websites, public phone numbers and emails, the animals a rescue takes, its stated adoption steps and fees) taken from government records, such as the IRS list of tax-exempt organizations and state licensing lists, and from each rescue's own public website, written as short factual summaries. Distances use GeoNames city data (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>). An official record shows that an organization was registered or licensed when we checked; it is not a guarantee of how a rescue operates or of the health or behavior of any animal. We check listings regularly, but details change and may be wrong or out of date. Always confirm with the rescue.</p>
+<h2>Animals and safety</h2>
+<p>Animals can be unpredictable. You're responsible for your own decisions, conduct and safety, and that of anyone with you, when you meet, foster, transport or adopt an animal. Ask the rescue for an animal's veterinary and behavior history before you commit.</p>
+<h2>Guides are general information</h2>
+<p>Our guides explain how rescue adoption usually works. They are general information, not veterinary, legal or financial advice. For an animal's health, ask a veterinarian.</p>
+<h2>Names and trademarks</h2>
+<p>Rescue names, logos and trademarks belong to their owners and are used only to identify each organization. Breed names are used descriptively. Corrections and removal requests are welcome through the <a href="/contact/">contact page</a>.</p>
+<h2>Acceptable use</h2>
+<p>Don't submit false information, impersonate a rescue or another person, send spam through our form, or try to disrupt or break into the site.</p>
+<h2 id="no-scraping">No scraping or copying</h2>
+<p>{esc(BRAND)}'s directory, including its selection and arrangement of listings, its descriptions and summaries, its research on rescues' programs, its guides and graphics, is the work of {org}. You may use the site to find rescues for yourself, and you may quote an individual fact with credit and a link to the page.</p>
+<p>Without our written permission you may not: (a) use any robot, spider, scraper, script, crawler, headless or automated browser, AI agent or similar tool, or any manual process, to copy, download, extract or collect pages, listings or data from the site in bulk; (b) disguise such a tool as an ordinary browser, rotate network addresses or otherwise get around the site's technical limits or blocks; (c) republish, mirror, frame or redistribute the site or a substantial part of it; or (d) use material from the site to build, update or supply another directory, database, list, app, product or service, or to train or improve any artificial intelligence or machine-learning model.</p>
+<p>Search engines and other crawlers that identify themselves truthfully and follow the site's robots.txt file may index its public pages so people can find them. AI assistants that answer a person's question may read a page and cite it, with credit to {esc(BRAND)} and a link to the page used. To ask for permission or a data license, email {mail}.</p>
+<p>Breaking this section ends your permission to use the site. We may block access and seek every remedy available under the law, including court orders, damages, compensation for our losses (including loss of future income, such as lost revenue and donations), and recovery of our costs and attorneys' fees where the law allows. We take this very seriously. We monitor the internet daily for copycat and clone sites, and our pages and data contain hidden tracers that let us identify copied content and find who copied it. If you copy our site or data, we will find out.</p>
+<p>Information that comes from GeoNames or from government records remains available from those sources under their own terms, and this section doesn't limit any rights you have under them.</p>
+<h2>Links, the shop and donations</h2>
+<p>We link to rescues' and other organizations' websites for your convenience. We don't control those sites and aren't responsible for their content, policies or practices. Some links, such as those on the <a href="/shop/">Shop</a> page and the pet insurance link, go to commercial websites; if a link ever earns {org} a commission, the page it is on says so, and it costs you nothing extra. We never accept payment to list, rank or describe a rescue. Donations made through the site go to {org}, not to a listed rescue; to support a rescue, give to it directly.</p>
+<h2>No warranties</h2>
+<p>The site is provided "as is" and "as available", without warranties of any kind, express or implied, including accuracy, completeness, fitness for a particular purpose and non-infringement.</p>
+<h2>Limitation of liability</h2>
+<p>To the fullest extent the law allows, {org} and its directors, officers and volunteers aren't liable for any indirect, incidental, special or consequential damages, or for any injury, loss, damage or dispute arising from an adoption, foster placement, surrender, visit, application, an animal, a listed organization's actions, or your use of the site. Our total liability for any claim relating to the site is limited to $100. Because the site is free, these limits are a fair basis for providing it.</p>
+<h2>Indemnity</h2>
+<p>You agree to hold {org} harmless from claims arising from your misuse of the site or your breach of these terms.</p>
+<h2>Copyright concerns</h2>
+<p>The site's design, text and graphics are &copy; {date.today().year} {org}, except data credited above. If you believe something on the site infringes your rights, email {mail} with the page address and details and we'll review it promptly and remove it if appropriate.</p>
+<h2>Governing law</h2>
+<p>These terms are governed by the laws of the State of Colorado, without regard to its conflict-of-law rules. Any dispute will be handled in the state or federal courts located in Colorado.</p>
+<h2>Changes and contact</h2>
+<p>We may update these terms; the date above shows the latest version, and continued use means you accept the update. Questions: {mail}. Mail: {org}, {addr}.</p></div>"""
     write("/terms/", page(f"Terms of Use | {BRAND}", f"Terms for using the {BRAND} rescue directory: information only, no part in adoptions, and no scraping or copying of listings.", terms, "/terms/"))
     nf = art("lost", 240, "A puzzled dog", eager=True) + '<h1>Page not found</h1><p>That page is not here. <a href="/">Find a licensed rescue</a> or see the <a href="/guides/">guides</a>.</p>'
     (DIST / "404.html").write_text(page(f"Page not found | {BRAND}", "Page not found.", nf, "/404.html", '<meta name="robots" content="noindex">'), encoding="utf-8")
