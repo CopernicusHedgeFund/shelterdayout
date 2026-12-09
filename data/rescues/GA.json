@@ -3227,8 +3227,38 @@
   "ein": "331166905",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://atlantalabrescue.com/adopt-info/",
+  "foster_url": "https://atlantalabrescue.com/foster/",
+  "volunteer_url": "https://atlantalabrescue.com/volunteer/",
+  "donate_url": "https://atlantalabrescue.com/donate/",
+  "app_fee": "$25 non-refundable application fee, good for one year and any dog",
+  "fee_table": [
+   {
+    "who": "Puppies (0-12 months)",
+    "fee": "$400"
+   },
+   {
+    "who": "Young and adult dogs (1-7 years)",
+    "fee": "$375"
+   },
+   {
+    "who": "Senior dogs (7-9 years)",
+    "fee": "$275"
+   }
+  ],
+  "fees": "Adoption donation: puppies $400, young and adult dogs $375, seniors 7-9 years $275, dogs over 9 determined at adoption",
+  "home_visit": true,
+  "requirements": [
+   "Dog kept primarily indoors and never chained or left unattended in a yard",
+   "Home check",
+   "Phone interview with an adoption coordinator",
+   "Age and young-children household situations are weighed case by case"
+  ],
+  "adopt_area_rule": "Will consider adopting out of state but cannot provide transport; adopters are encouraged to come to Atlanta to meet the dog",
+  "foster_terms": "Foster for a minimum of 7 days; ALR provides prescription food, fosters supply a 42-inch crate, food and a non-retractable leash; a 7-day foster-to-adopt option exists",
+  "trial_adoption": "7-day foster-to-adopt grace period before deciding"
  },
  {
   "state": "GA",
@@ -3718,8 +3748,20 @@
   "ein": "464384677",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://www.tlcpetrescue.org/adopt",
+  "adopt_url": "https://tlcpetrescuega.rescueme.org",
+  "volunteer_url": "https://www.tlcpetrescue.org/contact",
+  "donate_url": "https://www.tlcpetrescue.org/donate-page",
+  "email_main": "TLCpetrescue@gmail.com",
+  "zip": "30281",
+  "volunteer_roles": [
+   "daily animal care",
+   "adoption events",
+   "administrative tasks"
+  ],
+  "meet": "A meet-and-greet with the dog follows the application, before the home check and final adoption."
  },
  {
   "state": "GA",
@@ -3808,8 +3850,12 @@
   "ein": "394398189",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://forms.gle/XSXRbbzZ5bHK9fcd7",
+  "donate_url": "https://www.zeffy.com/en-US/donation-form/whiskers-and-waggers-giving-abandoned-pets-a-second-chance",
+  "special": "Long-term sanctuary care for animals who cannot be placed because of age, trauma or medical needs",
+  "surrender": "Accepts pet surrender requests"
  },
  {
   "state": "GA",
@@ -4219,8 +4265,19 @@
   "ein": "872692326",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "email_main": "info@ozziealbiesfoundation.org",
+  "mailing": "P.O. Box 680276, Marietta, GA 30068",
+  "zip": "30068",
+  "donate_url": "https://secure.qgiv.com/for/ozziealbiesfoundation",
+  "adopt_url": "https://www.mirrorimagek9.com/bestchanceprogram",
+  "nonprofit": "501(c)(3)",
+  "founded": 2022,
+  "included": [
+   "Help with veterinary care for adopters",
+   "Sponsored professional training sessions"
+  ]
  },
  {
   "state": "GA",
@@ -4325,8 +4382,23 @@
   "ein": "461357554",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://www.releashedrescue.com/releashed-rescue-adoption-information",
+  "adopt_url": "https://www.releashedrescue.com/adoptables",
+  "foster_url": "https://www.releashedrescue.com/fosterapplication",
+  "volunteer_url": "https://www.releashedrescue.com/volunteering-fostering",
+  "events_url": "https://www.releashedrescue.com/news-and-events",
+  "donate_url": "https://www.releashedrescue.com/donations",
+  "trial_adoption": "14-day trial period with the dog in your home",
+  "nonprofit": "501(c)(3)",
+  "foster_terms": "Releashed Rescue covers medical costs for foster dogs; fosters pick a dog from the program or a shelter with the area coordinator; short-term fosters also needed",
+  "fee_table": [
+   {
+    "who": "All dogs and puppies",
+    "fee": "$100"
+   }
+  ]
  },
  {
   "org": "Southern Cross German Shepherd Rescue",
@@ -4401,8 +4473,15 @@
   "ein": "832778898",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.wagsandwigglesdogrescue.org/adoptable-dogs",
+  "apply_url": "https://www.wagsandwigglesdogrescue.org/adopt-application",
+  "foster_url": "https://www.wagsandwigglesdogrescue.org/foster",
+  "volunteer_url": "https://www.wagsandwigglesdogrescue.org/volunteer",
+  "events_url": "https://www.wagsandwigglesdogrescue.org/events",
+  "donate_url": "https://www.wagsandwigglesdogrescue.org/donate",
+  "foster_terms": "The rescue provides all preventives and vetting for foster dogs; fosters sign a foster agreement and keep their own pets current on vaccines and heartworm prevention"
  },
  {
   "state": "GA",
@@ -4544,8 +4623,25 @@
   "ein": "582236346",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.georgiaheartlandhumanesociety.org/adopt",
+  "foster_url": "https://www.georgiaheartlandhumanesociety.org/foster",
+  "volunteer_url": "https://www.georgiaheartlandhumanesociety.org/volunteer",
+  "events_url": "https://www.georgiaheartlandhumanesociety.org/events",
+  "donate_url": "https://www.georgiaheartlandhumanesociety.org/donate",
+  "nonprofit": "501(c)(3)",
+  "foster_terms": "Provides all medication and medical care, food and litter, bed, leash, collar and crate or pen, plus guidance on caring for the foster animal",
+  "volunteer_roles": [
+   "fostering",
+   "event booths and fundraising",
+   "adoption events",
+   "animal care",
+   "photography"
+  ],
+  "requirements": [
+   "Volunteers must be 18 or older and give about 6 hours a month"
+  ]
  },
  {
   "state": "GA",
@@ -4879,7 +4975,7 @@
   "ein": "581627436",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08"
  },
  {
@@ -4972,8 +5068,29 @@
   "ein": "821009067",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.meowornever.org/adopt",
+  "apply_url": "https://www.meowornever.org/adopt",
+  "volunteer_url": "https://www.meowornever.org/volunteer",
+  "donate_url": "https://www.meowornever.org/donate",
+  "volunteer_roles": [
+   "setting and monitoring traps",
+   "transporting cats to and from the clinic",
+   "housing cats recovering from surgery or illness"
+  ],
+  "surrender": "Does not accept owner surrenders",
+  "ages": "Kittens and adult cats",
+  "fee_table": [
+   {
+    "who": "Kittens",
+    "fee": "$125"
+   },
+   {
+    "who": "Adult cats",
+    "fee": "$95"
+   }
+  ]
  },
  {
   "state": "GA",
@@ -5031,8 +5148,32 @@
   "ein": "582147881",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "volunteer_url": "https://www.bigcanoeanimalrescue.org/volunteer-forms/",
+  "donate_url": "https://www.bigcanoeanimalrescue.org/donations/",
+  "mailing": "10676 Big Canoe, Big Canoe, GA 30143",
+  "nonprofit": "501(c)(3)",
+  "fee_table": [
+   {
+    "who": "Un-altered dogs",
+    "fee": "$300"
+   },
+   {
+    "who": "Dogs",
+    "fee": "$200"
+   },
+   {
+    "who": "Cats",
+    "fee": "$100"
+   }
+  ],
+  "fees": "Un-altered dogs $300, dogs $200, cats $100",
+  "volunteer_roles": [
+   "kennel care",
+   "field training dog walks",
+   "feline care team"
+  ]
  },
  {
   "state": "GA",
@@ -5095,8 +5236,14 @@
   "ein": "844775675",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://wetnosesanimalrescue.org/dog-adoption/",
+  "foster_url": "https://wetnosesanimalrescue.org/foster/",
+  "volunteer_url": "https://wetnosesanimalrescue.org/volunteer/",
+  "donate_url": "https://wetnosesanimalrescue.org/donate/",
+  "special": "Focus on senior, special needs and small dogs, and puppies",
+  "foster_terms": "Foster commitment includes making room at home and taking foster pets to vet appointments and adoption days; placements run from a few days to several months"
  },
  {
   "state": "GA",
@@ -5146,9 +5293,18 @@
   "ein": "414540205",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
-  "foster_based": false
+  "foster_based": false,
+  "volunteer_url": "https://www.taskforcetailwag.org/volunteer",
+  "donate_url": "https://www.taskforcetailwag.org/donate",
+  "events_url": "https://www.taskforcetailwag.org/events-2-1",
+  "nonprofit": "501(c)(3)",
+  "volunteer_roles": [
+   "walking dogs for adoption events",
+   "keeping kennels clean",
+   "offsite events"
+  ]
  },
  {
   "state": "GA",
@@ -5385,7 +5541,7 @@
   "ein": "453221292",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "zip": "30117"
  },
@@ -5756,8 +5912,53 @@
   "ein": "586074088",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.pawsatlanta.org/adopt/adopt",
+  "foster_url": "https://www.pawsatlanta.org/adopt/foster",
+  "hours": "10:00am-5:00pm daily",
+  "fee_table": [
+   {
+    "who": "Kittens under 1 year",
+    "fee": "$150"
+   },
+   {
+    "who": "Cats 1 year and up",
+    "fee": "$125"
+   },
+   {
+    "who": "Cats 7 years and up",
+    "fee": "$100"
+   },
+   {
+    "who": "Dogs under 1 year",
+    "fee": "$275"
+   },
+   {
+    "who": "Dogs over 1 year",
+    "fee": "$250"
+   },
+   {
+    "who": "Dogs 7 years and up",
+    "fee": "$175"
+   }
+  ],
+  "fees": "Kittens $150, cats $125 (seniors 7+ $100); puppies under 1 year $275, dogs $250 (seniors 7+ $175); 15% discount for seniors 65+, active or retired military and first responders",
+  "included": [
+   "healthy",
+   "spay/neuter",
+   "fully vaccinated",
+   "microchip"
+  ],
+  "requirements": [
+   "Approved online application before meeting animals",
+   "Foster parents must be over 21"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "foster_terms": "All supplies and medical costs are covered by PAWS Atlanta; Unicorn Foster Program places long-term dogs in foster for at least six months",
+  "adopt_area_rule": "Walk-ins welcome after application approval; pets cannot be held"
  },
  {
   "state": "GA",
@@ -5968,7 +6169,7 @@
    "Kittens under 6 months adopted with a littermate or into a home with another cat",
    "Cats must never be surrendered to other organizations or shelters"
   ],
-  "trial_adoption": "Selective foster-to-adopt trials for kittens too young to be fixed, at the adoption team's discretion",
+  "trial_adoption": "Selective 3-week foster-to-adopt trial for kittens too young to be fixed",
   "partner_locations": [
    {
     "name": "Pet Supermarket Midtown",
@@ -5993,8 +6194,21 @@
   "ein": "990702314",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://furballscatrescue.org/pages/adopt",
+  "apply_url": "https://furballscatrescue.org/pages/adopt",
+  "foster_url": "https://furballscatrescue.org/pages/foster",
+  "volunteer_url": "https://furballscatrescue.org/pages/volunteer",
+  "events_url": "https://furballscatrescue.org/pages/events",
+  "donate_url": "https://furballscatrescue.org/pages/donate",
+  "return_policy": "Contact the rescue first if an adoption does not work out; it accepts its prior cats back no matter how long ago",
+  "services": [
+   "drive-up pet pantry",
+   "TNR",
+   "rehoming help",
+   "affordable vet care and spay/neuter resources"
+  ]
  },
  {
   "state": "GA",
@@ -6016,8 +6230,10 @@
   "home_visit": true,
   "requirements": [
    "Approved application before adopting",
-   "Co-applicant or backup caregiver required",
-   "Home visit or photos of your home in some cases"
+   "Interview with an adoption counselor",
+   "Current photo ID",
+   "Co-applicant or backup caregiver",
+   "Home visit in some cases"
   ],
   "about": "Sherry Saving Discarded Dogs is a rescue in Ellijay, Georgia that places dogs, puppies and kittens through an online application. The team receives the application within 24 hours and the review can take several days, with pictures of your home or a home visit. Applicants must name a co-applicant or backup caregiver, a single dog can have several applicants, and the fee is paid by cash or card on adoption.",
   "process": [
@@ -6029,8 +6245,28 @@
   "ein": "414855920",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.sherrysavingdiscardeddogs.com/available-dogs",
+  "foster_url": "https://www.sherrysavingdiscardeddogs.com/become-a-foster",
+  "volunteer_url": "https://www.sherrysavingdiscardeddogs.com/volunteer",
+  "donate_url": "https://www.sherrysavingdiscardeddogs.com/donate",
+  "sources": "County animal control facilities across Georgia",
+  "included": [
+   "exam by a licensed veterinarian",
+   "age-appropriate vaccinations",
+   "spay/neuter",
+   "microchip",
+   "deworming",
+   "heartworm test (6 months and up) and prevention",
+   "flea treatment"
+  ],
+  "volunteer_roles": [
+   "transportation",
+   "adoption events"
+  ],
+  "nonprofit": "501(c)(3)",
+  "meet": "After an approved application and interview with an adoption counselor, adopters can usually take the pet home the same day."
  },
  {
   "state": "GA",
@@ -6186,8 +6422,20 @@
   "ein": "571236932",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://angeldogrescue.com/applications",
+  "donate_url": "https://angeldogrescue.com/donate",
+  "email_main": "angeldogrescue.ga@gmail.com",
+  "phone": "321-914-3510",
+  "zip": "39854",
+  "nonprofit": "501(c)(3)",
+  "sources": "Abandoned, sick or injured dogs in South Georgia and Alabama",
+  "requirements": [
+   "Adoption application screening",
+   "Adoption contract",
+   "Adopter agrees to sterilize the pet if it is adopted before it is old enough, using a voucher toward the cost"
+  ]
  },
  {
   "org": "Dirt Road Doggies Rescue",
@@ -6195,7 +6443,7 @@
   "url": "https://dirtroaddoggiesrescue.org",
   "animals": "Dogs",
   "focus": "Foster-based dog rescue with a stringent adoption process",
-  "serves": "Georgia",
+  "serves": "Hall, Banks, Jackson and Gwinnett counties in Northeast Georgia",
   "foster_based": true,
   "email_main": "contact.drdr@gmail.com",
   "home_visit": true,
@@ -6215,8 +6463,17 @@
   "ein": "475058771",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://dirtroaddoggiesrescue.org/adoptable-doggies/",
+  "apply_url": "https://dirtroaddoggiesrescue.org/how-to-adopt/",
+  "foster_url": "https://dirtroaddoggiesrescue.org/how-to-foster/",
+  "events_url": "https://dirtroaddoggiesrescue.org/upcoming-events/",
+  "donate_url": "https://dirtroaddoggiesrescue.org/donate/",
+  "nonprofit": "501(c)(3)",
+  "sources": "Dogs pulled from or in cooperation with local animal control shelters or code enforcement, plus some owner surrenders",
+  "foster_terms": "The rescue covers medical expenses; fosters cover food and training, and the foster family gets final approval on adoption requests for their dog",
+  "special": "Takes dogs regardless of breed, health or age"
  },
  {
   "state": "GA",
@@ -6559,7 +6816,7 @@
   "serves": "Georgia",
   "founded": 2016,
   "foster_based": true,
-  "email_main": "Tracy@barkvilledogrescue.org",
+  "email_main": "Info@BarkVilleDogRescue.org",
   "phone": "470-610-3703",
   "included": [
    "spay/neuter",
@@ -6585,8 +6842,15 @@
   "ein": "812919918",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.barkvilledogrescue.org/adoptabledogs",
+  "apply_url": "https://www.barkvilledogrescue.org/applications",
+  "foster_url": "https://www.barkvilledogrescue.org/foster",
+  "volunteer_url": "https://www.barkvilledogrescue.org/volunteerapplication",
+  "events_url": "https://www.barkvilledogrescue.org/general-7",
+  "special": "Older dogs, dogs with medical needs and Pit Bull Terrier types",
+  "foster_terms": "BarkVille pays for foster dogs' care"
  },
  {
   "org": "Pickens Animal Rescue",
@@ -6620,8 +6884,19 @@
   "ein": "582341670",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "address": "401 Old White Stone Rd W, Talking Rock, GA 30175",
+  "mailing": "P.O. Box 45, Jasper, GA 30143",
+  "zip": "30175",
+  "phone": "706-253-5383",
+  "hours": "By appointment; call to make an adoption appointment",
+  "adopt_url": "https://www.pickensanimalrescue.org/adopt-a-pet/",
+  "volunteer_url": "https://www.pickensanimalrescue.org/volunteer/",
+  "events_url": "https://www.pickensanimalrescue.org/events/",
+  "donate_url": "https://www.pickensanimalrescue.org/more-ways-you-can-help/",
+  "founded": 1997,
+  "nonprofit": "501(c)(3)"
  },
  {
   "state": "GA",
@@ -6774,7 +7049,7 @@
   "animals": "Dogs, Cats",
   "focus": "Nonprofit shelter serving Franklin and Hart Counties with a rescue transport program",
   "serves": "Franklin and Hart Counties, Georgia",
-  "nonprofit": "non-profit corporation",
+  "nonprofit": "501(c)(3)",
   "foster_based": false,
   "fees": "Cats and kittens $75; adult dogs $100; puppies under 6 months $150",
   "included": [
@@ -6800,8 +7075,28 @@
   "ein": "581777784",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "address": "870 Bear Creek Road, Lavonia, GA 30553",
+  "zip": "30553",
+  "phone": "706-356-5363",
+  "email_main": "administration@negas.org",
+  "adopt_url": "https://www.negas.org/adoptions",
+  "hours": "Adoption Center is the first building on the right inside the gate; the Intake Center is the second",
+  "fee_table": [
+   {
+    "who": "Cats and kittens",
+    "fee": "$75"
+   },
+   {
+    "who": "Adult dogs",
+    "fee": "$100"
+   },
+   {
+    "who": "Puppies under 6 months",
+    "fee": "$150"
+   }
+  ]
  },
  {
   "state": "GA",
@@ -7169,7 +7464,7 @@
   "ein": "990497841",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08"
  },
  {
@@ -7382,8 +7677,13 @@
   "ein": "825372806",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://southeastcorgirescue.com/in-our-care/dogs-available-for-adoption/",
+  "apply_url": "https://southeastcorgirescue.com/help-us-help-them/adopt/",
+  "ages": "Corgis and corgi mixes of all ages",
+  "adopt_area_rule": "Decisions are case by case, not first-come, first-served; adopters join a waiting list and are contacted when a fitting dog is available",
+  "special": "Forever Foster program for dogs who stay in care long term; dogs in foster are in homes across NC, SC and GA"
  },
  {
   "org": "Pooler Paws",
