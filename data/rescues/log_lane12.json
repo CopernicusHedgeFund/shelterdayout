@@ -689,5 +689,22 @@
   "records_saved": 3,
   "todo_left": 0,
   "note": "no todo rows in any lane 12 state, so no searches; MS second reads all cleared (NBAR and PopFix written, Hope for Paws, Simpson County and Homeward Bound noted); about 40 reread (OH, IL, UT) and 90 enrich rows remain"
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 12,
+  "states": [
+   "OH",
+   "IL",
+   "MS",
+   "UT",
+   "WY"
+  ],
+  "step": "search method",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 12 done: no todo groups left in OH, IL, MS, UT, WY; backlog (second reads / enrich) untouched this run: OH 15 reread/37 enrich, IL 25/30, UT 3/16, WY 0/2"
  }
 ]
