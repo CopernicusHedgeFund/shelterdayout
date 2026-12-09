@@ -148,7 +148,7 @@ _CAT = ('<path d="M{l} {t}l6-30 22 18z" fill="#8d99a6"/><path d="M{r} {t}l-6-30-
         '<path d="M{l2} {t2}l4-16 11 10z" fill="#f4b6c0"/><path d="M{r2} {t2}l-4-16-11 10z" fill="#f4b6c0"/>'
         '<ellipse class="ey c" cx="{e1}" cy="{ey}" rx="4.500" ry="6" fill="#2f6f4f"/><ellipse class="ey c" cx="{e2}" cy="{ey}" rx="4.500" ry="6" fill="#2f6f4f"/><ellipse class="ey c" cx="{e1}" cy="{ey}" rx="1.500" ry="5" fill="#16241c"/><ellipse class="ey c" cx="{e2}" cy="{ey}" rx="1.500" ry="5" fill="#16241c"/>'
         '<path d="M{n1} {ny}h8l-4 5z" fill="#ef6f7c"/><path d="M{x} {n3}c-3 5-9 5-11 1m11-1c3 5 9 5 11 1" stroke="#3a4650" stroke-width="2" fill="none" stroke-linecap="round"/>'
-        '<path d="M{w1} {wy}h-20m20 6l-19 5m{wd} -11h20m-20 6l19 5" stroke="#3a4650" stroke-width="1.500" stroke-linecap="round"/>')
+        '<path d="M{w1} {wy}h-20M{w1} {wy2}l-19 5M{w2} {wy}h20M{w2} {wy2}l19 5" stroke="#3a4650" stroke-width="1.500" stroke-linecap="round"/>')
 
 
 def _dog(x, y):
@@ -157,7 +157,7 @@ def _dog(x, y):
 
 def _cat(x, y):
     return _CAT.format(x=x, y=y, l=x - 30, r=x + 30, t=y - 10, l2=x - 25, r2=x + 25, t2=y - 15, e1=x - 12, e2=x + 12, ey=y - 3, n1=x - 4, ny=y + 7, n3=y + 12,
-                       w1=x - 16, wy=y + 9, wd=32)
+                       w1=x - 16, w2=x + 16, wy=y + 9, wy2=y + 15)
 
 
 def _paw(x, y, s=1.0, c="#0f766e", rot=0):
