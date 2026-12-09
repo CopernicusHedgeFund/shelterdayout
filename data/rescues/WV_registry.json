@@ -269,7 +269,8 @@
   "name": "PENDLETON ANIMAL WELFARE SHELTER",
   "city": "Franklin",
   "ein": "320154460",
-  "status": "existing"
+  "status": "existing",
+  "enrich_done": true
  },
  {
   "name": "PUPSAVERS RESCUE INC",
@@ -317,7 +318,8 @@
   "name": "MISTY MORNING CAT RESCUE",
   "city": "Kearneysville",
   "ein": "332407509",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "CUTER CAT ANIMAL RESCUE INC",
@@ -396,7 +398,8 @@
   "name": "MOUNTAINEERS FOR MUTTS CORP",
   "city": "Dellslow",
   "ein": "364778907",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "NELSON ANIMAL RETREAT INC",
@@ -746,7 +749,8 @@
   "name": "PITIFUL PAWS RESCUE INC",
   "city": "Ona",
   "ein": "464072978",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LUV 4 ANIMALS INC",
@@ -908,7 +912,8 @@
    "causeiq.com",
    "petfinder.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "GREYHOUND RESCUE INC",
@@ -932,7 +937,8 @@
   "name": "NATIONAL HUMANE EDUCATION SOCIETY",
   "city": "Charles Town",
   "ein": "541807596",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HUMANE SOCIETY OF PARKERSBURG W VA",
@@ -1423,7 +1429,9 @@
    "adoptapet.com",
    "guidestar.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Enrich pass 2026-12-09: adopt and foster pages are empty on the saved pages (Facebook links only); no steps stated; record left as is."
  },
  {
   "name": "AARONS HOPE FOR PAWS INC",
@@ -1501,7 +1509,8 @@
   "name": "FRIENDS OF FELINES AND FERALS",
   "city": "Keyser",
   "ein": "843285050",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SWVWL",
@@ -1517,13 +1526,15 @@
   "name": "CATS VOICE WV",
   "city": "Inwood",
   "ein": "843833754",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "DAVIS CREW KITTENS INC",
   "city": "Morgantown",
   "ein": "845003757",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SOARING HOPE ANIMAL RESCUE PARTNERS SHARP",
@@ -1605,7 +1616,8 @@
   "name": "A LITTLE TLC",
   "city": "Martinsburg",
   "ein": "872606145",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "OF CATS & PREY RESCUE",
@@ -1730,7 +1742,9 @@
   "name": "ALMOST HEAVEN ANIMAL RESCUE",
   "city": "Mathias",
   "ein": "932067993",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Enrich pass 2026-12-09: pages give only an online adoption form (Google Sites embed), no further steps; record left as is."
  },
  {
   "name": "RADHAS WILD AND WONDERFUL CAT AND ANIMAL HAVEN INC",
@@ -1816,7 +1830,9 @@
   "city": "Talcott",
   "ein": "991076352",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Enrich pass 2026-12-09: pages give no organisation email or phone (contact via application forms); record left as is."
  },
  {
   "name": "A TAILS WAG INC",
@@ -1882,7 +1898,9 @@
   "name": "GARF FOUNDATION INC",
   "city": "Davisville",
   "ein": "994774286",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Enrich pass 2026-12-09: site states it is NOT a rescue facility and cannot take cats (adoption support, education, advocacy); record left as is."
  },
  {
   "name": "PUPSAVERS",
