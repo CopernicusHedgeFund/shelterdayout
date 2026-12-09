@@ -702,5 +702,16 @@
   "records_enriched": 15,
   "todo_left": 0,
   "note": "lane 15: no todo in WA or OR. Enrich pass on 18 OR records from saved pages: 15 enriched with page-supported fields, 3 marked done with a note (empty pages, no adoption steps on site, or part was a different business). guessed, reread and enrich now 0 in WA and OR."
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 15,
+  "state": "WA, OR",
+  "step": "search method 3b",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 15 done: no groups left (WA and OR registries have no todo rows)"
  }
 ]
