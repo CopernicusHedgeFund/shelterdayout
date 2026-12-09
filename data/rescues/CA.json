@@ -2681,8 +2681,16 @@
   "nonprofit": "501(c)(3)",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Dog and cat rescue alongside legal help, a faith community and a pet food pantry",
+  "foster_based": true,
+  "email_main": "board@htwi.net",
+  "services": [
+   "pet food pantry for families in hardship",
+   "fiscal sponsorship"
+  ],
+  "about": "Heal the World Initiative is a 501(c)(3) nonprofit on California's central coast that runs dog and cat rescue, foster care and adoption alongside a pet food pantry, legal help, an LGBTQ+ faith community and fiscal sponsorship. It is governed by a volunteer board. People can reach the group through its contact form or board email about adoption, pet food or giving."
  },
  {
   "ein": "333708064",
@@ -17046,15 +17054,17 @@
   "city": "Manhattan Beach",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://www.treasuredpup.org",
   "animals": "Dogs",
   "foster_based": true,
   "founded": 2025,
   "foster_url": "https://www.treasuredpup.org/foster-application",
   "volunteer_url": "https://www.treasuredpup.org/volunteer-application",
-  "events_url": "https://www.treasuredpup.org/upcoming-events"
+  "events_url": "https://www.treasuredpup.org/upcoming-events",
+  "serves": "Southern California",
+  "about": "Treasured Pup Rescue is a dog rescue based in Manhattan Beach, California, established in 2025 and serving Southern California. Its website recruits foster parents and volunteers through online applications, lists upcoming events and takes donations by PayPal and Venmo."
  },
  {
   "ein": "263185739",
@@ -17110,11 +17120,19 @@
   "focus": "Beagles",
   "foster_based": true,
   "serves": "Southern California",
-  "about": "Bean's Beagles Rescue is a Beagle-only rescue that rescues, rehabilitates and rehomes Beagles across Southern California, with its dogs living in foster homes. The group is named for Bean, a Beagle relinquished by her family of ten years in 2011 who settled into a foster home full of Beagles. Its site lists available dogs, foster and adoption applications, events and donations, and sells a yearly Beagle calendar to support the rescue.",
+  "about": "Bean's Beagles Rescue is a beagle rescue in Costa Mesa, California, focused on rescue, rehabilitation and rehoming of beagles across Southern California. People can browse available dogs, submit an adoption or foster application, and the group connects with applicants after that. Its biggest expense is medical bills, covered by donations, events and a yearly calendar of current dogs and alumni.",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "breeds": [
+   "Beagle"
+  ],
+  "adopt_url": "https://beans-beagles.org/adopt-and-foster/",
+  "apply_url": "https://beans-beagles.org/adoption-application/",
+  "foster_url": "https://beans-beagles.org/foster-application/",
+  "events_url": "https://beans-beagles.org/events/",
+  "donate_url": "https://beans-beagles.org/donation/"
  },
  {
   "ein": "813117817",
@@ -24402,8 +24420,18 @@
   "from_guess": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Community cats in Barrio Logan: feeding, trap-neuter-vaccinate-return, rehabilitation and rehoming",
+  "serves": "Barrio Logan, San Diego",
+  "nonprofit": "501(c)(3)",
+  "services": [
+   "feeding routes",
+   "TNVR",
+   "medical care",
+   "rehoming"
+  ],
+  "about": "Los Gatos de Barrio Logan is a 501(c)(3) cat rescue in San Diego's Barrio Logan neighborhood. It runs daily feeding routes, trap-neuter-vaccinate-return, medical care and rehabilitation for community cats and rehomes cats where it can, keeping families of cats together. Donations are taken by Venmo and the site carries field notes from its routes."
  },
  {
   "ein": "333126098",
