@@ -2982,8 +2982,21 @@
   "url": "https://meowness.com/",
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Cats",
+  "focus": "Cat adoption with matchmaking questionnaire",
+  "email_main": "live.love.meow@gmail.com",
+  "adopt_url": "http://www.adoptapet.com/shelter69453-cats.html",
+  "about": "MEOWness Cat Adoptions is a cat rescue in Miami, Arizona, run under the name Noah's Ark Animal Rescue. Its website says tax-deductible donations pay for homeless cats to be spayed or neutered, tested, vaccinated and placed in carefully screened permanent homes. The site lists adoptable cats, offers a matchmaking questionnaire to pair adopters with a cat, and shares guides on acclimating a new cat and on cat behavior. Anyone wanting to adopt a rescue cat in Arizona can email the group.",
+  "included": [
+   "spay/neuter",
+   "testing",
+   "vaccines"
+  ],
+  "requirements": [
+   "adopters are screened"
+  ]
  },
  {
   "ein": "861903307",
@@ -3055,8 +3068,15 @@
   "url": "https://lhcrescue.org",
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs",
+  "focus": "Dog rescue in Lake Havasu City",
+  "mailing": "PO Box 626, Lake Havasu City, AZ 86405",
+  "zip": "86405",
+  "paused": "Not accepting owner surrenders (site note seen 2026-12-09)",
+  "volunteer_url": "https://lhcrescue.org/contact-us",
+  "about": "Lake Havasu City Canine Rescue is a nonprofit dog rescue in Lake Havasu City, Arizona, run by regular and part-time volunteers. Its site says it formed to support local animals with community-driven programs, and that it is growing those programs. It is not accepting owner surrenders at this time. People who want to help can use the contact page to ask about volunteering, events and other ways to support the dogs, and donations are taken through PayPal."
  },
  {
   "ein": "871478338",
@@ -3065,8 +3085,28 @@
   "url": "https://www.soulanimalshelter.org",
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "focus": "Foster network started by veterinary students",
+  "email_main": "info@soulanimalshelter.org",
+  "adopt_url": "https://www.soulanimalshelter.org/adopt",
+  "foster_url": "https://www.soulanimalshelter.org/foster-portal",
+  "events_url": "https://www.soulanimalshelter.org/s/appointments",
+  "volunteer_url": "https://www.soulanimalshelter.org/how-to-help",
+  "founded": 2021,
+  "nonprofit": "501(c)(3)",
+  "about": "SOUL, short for Shelter for Outcasts, Unusuals and the Lost, is a foster-based animal rescue operating in Phoenix, Arizona and nearby cities. It grew out of a Midwestern University veterinary student foster network begun in 2019 and became a stand-alone nonprofit in 2021. Volunteers and fosters, many of them veterinary students, care for unwanted, lost or abused animals, and the group also runs trap-neuter-return work and a volunteer street medicine team. Adoption meetings are booked as event appointments.",
+  "meet": "Adoption event appointments are booked through the group's website.",
+  "services": [
+   "trap-neuter-return",
+   "volunteer veterinary street medicine (VetCORE)"
+  ],
+  "volunteer_roles": [
+   "foster",
+   "volunteer"
+  ]
  },
  {
   "ein": "871834208",
@@ -3134,8 +3174,40 @@
   "url": "https://fureverheaven.org",
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Cats",
+  "focus": "Urban cats and kittens, trap-neuter-return",
+  "phone": "(714) 357-0320",
+  "email_main": "volunteer@fureverheaven.org",
+  "fees": "One kitty $225, two kitties $425, three kitties $625",
+  "fee_table": [
+   {
+    "who": "1 kitty",
+    "fee": "$225"
+   },
+   {
+    "who": "2 kitties",
+    "fee": "$425"
+   },
+   {
+    "who": "3 kitties",
+    "fee": "$625"
+   }
+  ],
+  "donate_url": "https://www.paypal.com/donate/?hosted_button_id=CJTF4ZU9VPWFE",
+  "services": [
+   "trap-neuter-return",
+   "environmental enrichment, catios and cat trees"
+  ],
+  "about": "Furever Heaven Foundation is a cat-focused nonprofit with its administrative base in Mesa, Arizona and field work in Costa Mesa, California. Founded in 2013 to cut kitten adoption returns at Mesa rescues, it now concentrates on urban cat rescue, trapping and spaying feral mothers and returning them while finding homes for kittens. It screens adopters, delivers cats to their new homes, and promotes enrichment such as catios to help cats settle in.",
+  "transport": "Personally delivers adopted cats to their new homes",
+  "process": [
+   "Apply and be screened as an adopter",
+   "Cat is delivered to the new home and the adopter is coached on cat needs",
+   "Pay the adoption fee through the site's payment portal"
+  ],
+  "founded": 2013
  },
  {
   "ein": "873957469",
@@ -3249,8 +3321,26 @@
   "url": "https://catterrificrescue.org/",
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Cats",
+  "focus": "Community cats and TNR in Colorado City, AZ and Hildale, UT",
+  "serves": "Colorado City, Centennial Park and Cane Beds, AZ and Hildale, UT",
+  "volunteer_url": "https://catterrificrescue.org/",
+  "services": [
+   "trap-neuter-return",
+   "resources for cat owners in need"
+  ],
+  "volunteer_roles": [
+   "winter cat shelter build",
+   "kitty condos",
+   "transport to spay/neuter and vet appointments",
+   "fostering",
+   "adoption events",
+   "fundraising"
+  ],
+  "about": "CatTerrific Rescue is a small cat rescue serving Colorado City, Centennial Park and Cane Beds in Arizona and Hildale, Utah. It cares for about 30 cats onsite, traps stray and feral cats for spay, neuter and vaccination before returning them, and shares donated food and supplies with local cat owners. The group says it cannot take in more cats right now, and asks volunteers to help with a winter cat house, transport, fostering and adoption events.",
+  "paused": "Says it cannot take in more cats (seen 2026-12-09)"
  },
  {
   "ein": "900433546",
@@ -3472,8 +3562,13 @@
   "email_main": "info@tinypawsrescuecaz.com",
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "mailing": "PO Box 4305, Camp Verde, AZ 86322",
+  "zip": "86322",
+  "phone": "(928) 821-1969",
+  "nonprofit": "501(c)(3)",
+  "about": "Tiny Paws Rescue of Central Arizona is a 501(c)(3) cat rescue based in Camp Verde, Arizona. Its stated mission is cat trap-neuter-release, kitten rescue, foster and adoption, and paying for cat and kitten medical needs. The group can be reached by email, phone or the contact form on its website, and it takes tax-deductible donations online."
  },
  {
   "ein": "923984261",
