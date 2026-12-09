@@ -83,10 +83,12 @@
   "sources": "Abandoned, lost, mistreated or unwanted Shelties",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2005-01",
-  "zip": "38017"
+  "zip": "38017",
+  "meet": "Shelties live in volunteer foster homes around the mid-south; the rescue has no shelter facility.",
+  "adopt_area_rule": "Placed in the Memphis, TN area and surrounding states, including Georgia, Virginia, Missouri and Alaska"
  },
  {
   "ein": "201683439",
@@ -351,10 +353,12 @@
   "about": "SENC Rescue is the rescue program of the Southeastern Newfoundland Club, based in Corryton, Tennessee. The program exists to rescue unwanted or homeless Newfoundland dogs and place them in good homes, following the guidelines of the Newfoundland Club of America's rescue committee.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2015-01",
-  "zip": "37721"
+  "zip": "37721",
+  "email_main": "gowolfpack93@mac.com",
+  "donate_url": "https://www.cognitoforms.com/SoutheasternNewfoundlandClub1/Donation"
  },
  {
   "ein": "270260550",
@@ -582,9 +586,23 @@
   "about": "Almost Home Animal Rescue is an all-volunteer dog and cat rescue in Maryville, Tennessee. Its stated purpose is to rescue mistreated or homeless animals and place them in loving homes, working with local and national rescue groups to place animals with foster families until permanent homes are found. It promotes spaying and neutering through partner veterinarians and rescue programs, and lists adoptable dogs and cats on its site. It asks for foster homes, volunteers, transport help and donations.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
-  "irs_since": "2013-12"
+  "irs_since": "2013-12",
+  "adopt_url": "https://www.almosthometn.org/dogs.htm",
+  "events_url": "https://www.almosthometn.org/Calendar.htm",
+  "nonprofit": "501(c)(3)",
+  "process": [
+   "Browse the adoptable dogs and cats pages",
+   "Download and fill out the adoption application",
+   "Return it to the rescue and the adoption contact follows up"
+  ],
+  "volunteer_roles": [
+   "foster homes",
+   "transport",
+   "general volunteers"
+  ],
+  "special": "Also takes some other animals; see its Other Animals page"
  },
  {
   "ein": "333011120",
@@ -646,10 +664,17 @@
   "about": "Fighting For The Bullys is a foster-based pit bull rescue in Knoxville, Tennessee, with no facility or shelter and no government funding. It pulls bully breed dogs from overcrowded shelters where they face euthanasia and places them in adoptive homes, relying on donations and a Tennessee specialty license plate fundraiser. The group also focuses on educating the public about pit bull type dogs, which are among the most euthanized dogs in shelters.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2015-04",
-  "zip": "37922"
+  "zip": "37922",
+  "adopt_url": "https://www.petfinder.com/member/us/tn/knoxville/fighting-for-the-bullys-pit-bull-rescue-tn690/",
+  "process": [
+   "Look over the available dogs on the rescue's Petfinder page",
+   "Submit the online adoption application"
+  ],
+  "foster_terms": "The rescue supplies everything needed to care for a foster dog.",
+  "events_url": "https://fightingforthebullys.org/"
  },
  {
   "ein": "393046289",
@@ -754,10 +779,17 @@
   "about": "Middle Tennessee German Shepherd Rescue is a volunteer, foster-based rescue founded in September 2012 in the Nashville area. It focuses on full-blooded German Shepherds and also takes Belgian Malinois, other herding breeds and shepherd mixes. Most dogs are pulled from city and county shelters where they face euthanasia for space. The group uses advanced training and behavior experience to evaluate dogs, recommend compatible families and support adopters afterward, and says it has placed well over 500 German Shepherds.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2015-09",
-  "zip": "37205"
+  "zip": "37205",
+  "included": [
+   "spay/neuter",
+   "current vaccinations",
+   "heartworm and flea/tick preventative",
+   "microchip"
+  ],
+  "special": "Offers ongoing support and guidance to adopters after adoption"
  },
  {
   "ein": "462323624",
@@ -817,10 +849,14 @@
   "about": "Patches Place Cat Rescue is an all-volunteer cat rescue in Fayetteville, Tennessee that takes in abandoned, abused, injured and stray cats and kittens. Cats get medical care, vaccines, spay or neuter and a microchip before being offered for adoption. Applicants print and fill out the adoption application and bring it to a visit. The group also schedules and transports cats to the North Alabama Spay Neuter Clinic and loans traps and provides trap-neuter-return for Lincoln County residents.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2014-05",
-  "zip": "37334"
+  "zip": "37334",
+  "process": [
+   "Print and fill out the adoption application (PDF or Word version on the site)",
+   "Bring the completed application when you visit the cat"
+  ]
  },
  {
   "ein": "463553373",
@@ -874,13 +910,35 @@
   "city": "Nashville",
   "url": "https://www.fluffnashville.org",
   "animals": "Cats",
-  "about": "FLUFF is a Nashville, Tennessee cat rescue whose website shows a rotating list of adoptable cats with individual profiles and a page of success stories. Supporters can link a Kroger rewards card so the group receives a donation with each purchase.",
+  "about": "FLUFF is a foster-based cat rescue in Nashville, Tennessee. Its cats live in foster homes around Nashville and Franklin rather than in a shelter, and are listed on its website and on Petfinder and Adopt-a-Pet. Adoption fees cover testing, vaccines, deworming, microchip and spay or neuter, and many cats also get extra medical care such as dentals or surgery. Out-of-area adopters are considered. Anyone looking to adopt a rescue cat in Nashville starts with the online application.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2014-09",
-  "zip": "37215"
+  "zip": "37215",
+  "foster_based": true,
+  "adopt_url": "https://www.fluffnashville.org/info/adoption",
+  "donate_url": "https://www.fluffnashville.org/info/donate",
+  "nonprofit": "501(c)(3)",
+  "serves": "Nashville and Franklin, TN foster homes; out-of-area adoptions considered, adopter arranges transport",
+  "process": [
+   "Submit the FLUFF adoption application online; applications are kept on file for later cats",
+   "Staff review applications and phone applicants who look like a match for a particular cat",
+   "Talk with the cat's foster family",
+   "Meet the cat at a meet-and-greet arranged with the foster home",
+   "Pay the adoption fee and sign the contract"
+  ],
+  "fees": "Kittens are often $250; purebred cats generally $300 to $400; discounts sometimes offered for adopting more than one cat",
+  "included": [
+   "FIV/FeLV test",
+   "age-appropriate vaccinations",
+   "deworming",
+   "microchip",
+   "spay/neuter surgery"
+  ],
+  "meet": "There is no shelter location; meet-and-greets are set up with the cat's foster family once the application is done.",
+  "adopt_area_rule": "Out-of-area adoptions considered; adopter pays for transport and cats flying must travel in the cabin"
  },
  {
   "ein": "465195978",
@@ -1078,7 +1136,7 @@
   "about": "JoJo's DogHouse is a nonprofit dog rescue in Gallatin, Tennessee that works through a network of foster families to help neglected and abused dogs. Its website lists its adoptable dogs on an Our Dogs page and offers a contact form for questions.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2015-06",
   "zip": "37066"
@@ -1161,9 +1219,10 @@
   "meet": "Visit the cats at the Yates Road location during posted hours.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
-  "irs_since": "2000-10"
+  "irs_since": "2000-10",
+  "paused": "Site notice seen 2026-12-09: closed temporarily for two weeks"
  },
  {
   "ein": "621856141",
@@ -1257,10 +1316,20 @@
   "about": "Unity for Animals is a Memphis, Tennessee nonprofit founded in 2016 that provides a foster home for dogs and cats until they can move to rescues or permanent adopters. It works with the community and other rescues to give animals a safe place as they transition between shelters, and recruits volunteers to help with animal care and adoption and fundraising events.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2017-05",
-  "zip": "38117"
+  "zip": "38117",
+  "email_main": "unityforanimals1@gmail.com",
+  "phone": "901-237-0672",
+  "hours": "By appointment only",
+  "services": [
+   "pet surrender alternatives",
+   "accessible spay and neuter information",
+   "accessible pet vaccine information",
+   "pet care education"
+  ],
+  "special": "Fosters dogs and cats from shelters until they can move to another shelter or rescue"
  },
  {
   "ein": "822358444",
@@ -1485,10 +1554,11 @@
   "about": "Saving Stevie is a foster-based cat rescue in Dickson, Middle Tennessee with no physical location. It aims to help cats through education, trap-neuter-return and adopting spayed or neutered cats into loving homes. Applicants submit an online adoption application, and the group also recruits foster homes through an online foster form.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2022-12",
-  "zip": "37055"
+  "zip": "37055",
+  "mailing": "PO Box 215, Charlotte, TN 37036"
  },
  {
   "ein": "871264249",
@@ -1503,7 +1573,7 @@
   "about": "Krazy for K9s Animal Rescue is a foster-based dog rescue in Oak Ridge, Tennessee. Its website lists adoptable dogs, a foster application, foster testimonials, success stories and pet care blog posts, including a series on heartworms.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2022-08",
   "zip": "37830"
@@ -1708,9 +1778,13 @@
   "about": "East Tennessee Friends of Animals is a small volunteer rescue in Oak Ridge that pulls cats directly from East Tennessee public shelters to reduce euthanasia for space. It does not take animals from the general public. The group grew out of Loudon County Friends of Animals, started in 2010, and was re-formed under its current name in 2024. Its adoptable listings were being updated and applicants were asked to email for a current application.",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
-  "irs_since": "2024-09"
+  "irs_since": "2024-09",
+  "process": [
+   "Check the Adoptable Animals page for current listings",
+   "Email the rescue to request a current application"
+  ]
  },
  {
   "ein": "473982900",
@@ -1894,8 +1968,13 @@
   "url": "https://althausranch.com/",
   "state": "TN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_url": "https://petstablished.com/foster_form/70523/generic",
+  "surrender": "Owner surrender form on its website",
+  "email_main": "adopt@althausranch.com",
+  "phone": "931-378-1638",
+  "about": "Althaus Ranch & Rescue in Clarksville, Tennessee says it takes in abandoned, neglected and at-risk animals and gives them food, medical care, training and a safe place to heal. It places animals in adoptive homes and gives lifelong sanctuary to those who cannot be adopted. The ranch also runs a farm store, takes owner surrender and foster applications online, and welcomes volunteers."
  },
  {
   "ein": "680596803",
@@ -5548,8 +5627,13 @@
   "state": "TN",
   "ein": "990511429",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_url": "https://form.jotform.com/261546048936162",
+  "process": [
+   "Browse the adoptable dogs listed with the rescue",
+   "Submit the online adoption application"
+  ]
  },
  {
   "org": "Hearts of Gold Pit Rescue",
@@ -5600,8 +5684,17 @@
   "state": "TN",
   "ein": "061798475",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "included": [
+   "vaccines",
+   "heartworm test",
+   "spay/neuter"
+  ],
+  "process": [
+   "Submit an adoption application, which can be sent ahead of an event to try for pre-approval",
+   "Meet the dogs at the rescue's regular adoption events"
+  ]
  },
  {
   "org": "Gale Loves Dogs Inc",
@@ -5688,8 +5781,20 @@
   "state": "TN",
   "ein": "993043889",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Complete the full adoption application",
+   "Provide three non-family references, contact details for every adult in the home, vet information and landlord contact if renting",
+   "After the checks, take part in a phone interview"
+  ],
+  "requirements": [
+   "three non-family references",
+   "contact information for every adult in the household",
+   "vet information",
+   "landlord contact information if applicable"
+  ],
+  "adopt_area_rule": "Adopts in East Tennessee, North Georgia and Northern Alabama, and through a transport partner to VA, MD, PA, NY, NJ, RI, CT, OH, IN, MI, IL and WI"
  },
  {
   "org": "Rutherford County Cat Rescue",
@@ -5713,8 +5818,9 @@
   "state": "TN",
   "ein": "472782002",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "adopt_url": "https://linktr.ee/RCCR_TN"
  },
  {
   "org": "Tennessee Whiskers",
@@ -5786,8 +5892,13 @@
   "state": "TN",
   "ein": "854001160",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Complete the adoption application",
+   "Application review, usually 1 to 3 days",
+   "Meet and greet between the adopter and the foster cat(s)"
+  ]
  },
  {
   "org": "Puurrrfect Paws Rescue",
@@ -5930,8 +6041,9 @@
   "state": "TN",
   "ein": "845161581",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/TRU/Dog"
  },
  {
   "org": "Critter Cavalry Rescue",
@@ -5992,8 +6104,14 @@
   "state": "TN",
   "ein": "770666406",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "requirements": [
+   "No same-day adoptions; adoptions are not first come, first served",
+   "Adoption applications are submitted in person only",
+   "Applying does not guarantee approval"
+  ],
+  "meet": "Visit the shelter in Gallatin during visiting hours to meet the animals and submit an application."
  },
  {
   "org": "Huffaker Hounds Inc",
@@ -6015,8 +6133,17 @@
   "state": "TN",
   "ein": "412385629",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "included": [
+   "spay/neuter (scheduled around 6 months of age)",
+   "DAPPv vaccines",
+   "rabies vaccine",
+   "heartworm test when age-appropriate",
+   "microchip",
+   "deworming"
+  ],
+  "trial_adoption": "A meet and greet with the dog and its foster comes first, then a trial; the contract and fee follow if the trial is successful."
  },
  {
   "org": "Paws of Valor Animal Rescue Inc",
@@ -6057,8 +6184,15 @@
   "state": "TN",
   "ein": "475428244",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "phone": "901-870-4921",
+  "mailing": "PO Box 384, Arlington, TN 38002",
+  "apply_url": "https://www.all4srescue.com/adopt",
+  "process": [
+   "Complete the adoption application on the Adopt page",
+   "Browse the available dogs, all in foster homes"
+  ]
  },
  {
   "org": "WAGS of Bledsoe",
@@ -6074,8 +6208,10 @@
   "state": "TN",
   "ein": "413913955",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://www.wagsofbledsoe.org/adoption",
+  "fees": "Adoption fees vary"
  },
  {
   "org": "Giles County Humane Association",
