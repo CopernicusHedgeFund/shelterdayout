@@ -5699,8 +5699,10 @@
   "state": "FL",
   "ein": "844000640",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "donate_url": "https://purplepassionanimalsanctuary.org/donate/",
+  "focus": "Animals that might otherwise be put down, abandoned or in emergency situations; mostly owner surrenders"
  },
  {
   "org": "CH Lives Matter Rescue",
@@ -5725,8 +5727,9 @@
   "state": "FL",
   "ein": "844403674",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "donate_url": "https://www.chlivesmatterrescue.com/donate.html"
  },
  {
   "org": "Purrapy",
@@ -5935,8 +5938,15 @@
   "state": "FL",
   "ein": "863609322",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Download the adoption application from the website",
+   "Complete it and send it in through the website's contact form with the application attached",
+   "The rescue contacts you about the dog"
+  ],
+  "adopt_url": "https://openhandsanimalrescue.org/contact",
+  "donate_url": ""
  },
  {
   "org": "Skyway Cats",
@@ -6075,8 +6085,17 @@
   "state": "FL",
   "ein": "872426291",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "donate_url": "https://www.feraltofriendlyfelinerescue.org/donate",
+  "focus": "Homeless cats in South Florida; feral cats are trapped, neutered and returned, friendly ones rehomed",
+  "requirements": [
+   "application",
+   "reference check",
+   "vet check",
+   "home check"
+  ],
+  "home_visit": true
  },
  {
   "org": "Off The Streetz Bully Rescue",
@@ -6254,8 +6273,10 @@
   "state": "FL",
   "ein": "884122595",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://champschance.org/adopt.php",
+  "donate_url": "https://champschance.org/donate.php"
  },
  {
   "org": "Little Beans Hope Rescue",
@@ -6292,8 +6313,10 @@
   "state": "FL",
   "ein": "920565486",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://littlebeanshoperescue.org/adopt/",
+  "donate_url": "https://littlebeanshoperescue.org/donate/"
  },
  {
   "org": "Miss Kitty's Cat Rescue",
@@ -6310,8 +6333,10 @@
   "state": "FL",
   "ein": "920680545",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "misskittyscatrescue@gmail.com",
+  "donate_url": "https://misskittyscatrescue.org/donate/"
  },
  {
   "org": "Three Stooges Rescue",
@@ -6468,8 +6493,14 @@
   "state": "FL",
   "ein": "932285012",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Complete the online adoption application",
+   "The rescue reaches out for a virtual home visit",
+   "Schedule a meet-and-greet with the dog",
+   "Take your dog home"
+  ]
  },
  {
   "org": "Valhalla Rescue Center",
@@ -6556,8 +6587,21 @@
   "state": "FL",
   "ein": "932398980",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Fill out the adoption form for the cat you are interested in",
+   "List two people who know you and your pets as references",
+   "Agree to a home check by a volunteer before and after adoption",
+   "Pay the adoption fee, which is non-refundable"
+  ],
+  "apply_url": "https://www.matildaspetsanctuary.org/copy-of-contact-us",
+  "donate_url": "https://www.matildaspetsanctuary.org/donate",
+  "home_visit": true,
+  "requirements": [
+   "two references",
+   "home check before and after adoption"
+  ]
  },
  {
   "org": "Feline Fine Animal Rescue",
@@ -6577,8 +6621,11 @@
   "state": "FL",
   "ein": "932428482",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "meet": "A meet and greet is scheduled once the application is reviewed; visits are by appointment.",
+  "hours": "By appointment",
+  "nonprofit": "501(c)(3)"
  },
  {
   "org": "Passion 4 Paws",
