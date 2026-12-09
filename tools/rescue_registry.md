@@ -356,3 +356,20 @@ up in `python3 tools/rescue_guess_left.py <ST> --list` as `reread <ein> part <n>
 4. Either way put `"render_done": true` on the registry row, so the count goes down.
 Never a person's name, personal phone or home address. 60 or more a run is expected; save and push after every 10. This comes
 before anything else until the script prints 0 for all your states.
+
+
+## ENRICH PASS (added Dec 8 2026, evening; every lane, AFTER the guessed, reread and browser-pass lines are at 0)
+`python3 tools/rescue_guess_left.py <ST> --list` also prints `enrich <ein> part <n> missing: <reason>`. These records were written
+from their pre-read pages but are still too thin to get their own page, and a check found that for about half of them the
+missing detail IS in the saved pages. For each one, open its part, read ALL its pages again with the missing thing in mind, and
+fill in whatever the pages really say:
+- "adoption steps missing": `process` needs two or more steps (application, meet, home visit, reference or vet check, contract,
+  fee). Look on the adopt, apply, FAQ and about pages. A sentence like "fill out an application and we will contact you to
+  arrange a meeting" is two steps.
+- "no way to contact or apply": an organisation email (`email_main`) or phone from the part's `mailto` / `tel` lists or the
+  page text, or `apply_url` from the part's `links` / `offsite` lists. Never a person's own phone or a personal-looking contact.
+- "only N of the detail fields": fill any of fees, requirements, included, meet, foster_terms, volunteer_roles, serves, special,
+  services, events_url, foster_url, volunteer_url, adopt_url that the pages support.
+- "no city": the city the rescue gives for itself.
+Do not invent anything to get a record over the line: if the pages do not say it, leave it out. Then set `"enrich_done": true`
+on the registry row either way, and `checked_on` to today if you changed the record. Save and push after every 10.
