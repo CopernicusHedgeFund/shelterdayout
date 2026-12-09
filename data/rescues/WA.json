@@ -207,7 +207,7 @@
   "ein": "262802981",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2009-03",
   "zip": "98287",
@@ -227,21 +227,25 @@
   "serves": "Snohomish County, Washington",
   "about": "Save-A-Mutt is a Snohomish County dog rescue in Silvana that has been giving vulnerable dogs a second chance since 2014. Its foster-first program places puppies, adults and senior dogs in foster homes before adoption, and its last litter program lets mother dogs raise one final litter before being spayed. The group says it has saved over 4,500 dogs and cats and covers food and veterinary care for fosters.",
   "process": [
-   "Browse the adoptable and senior dogs on the Adopt and Foster page",
-   "Contact the group about the dog you like",
-   "Dogs are adopted from foster homes after approval"
+   "Find a dog on Petfinder or Facebook and fill out the online adoption application",
+   "The rescue reviews it and emails or calls your references",
+   "A volunteer holds a phone interview with follow-up questions",
+   "If approved, sign the adoption contract and pay the adoption donation"
   ],
   "placed": "over 4,500 dogs and cats",
   "foster_terms": "Save-A-Mutt covers food and veterinary care; fosters need a landlord check if renting",
   "requirements": [
-   "landlord approval for renters"
+   "landlord approval for renters",
+   "references checked"
   ],
   "volunteer_roles": [
    "fostering",
    "events"
   ],
   "sources": "at-risk communities and shelters, last-litter program",
-  "special": "senior dogs, medical cases"
+  "special": "senior dogs, medical cases",
+  "email_main": "events@save-a-mutt.org",
+  "apply_url": "https://www.save-a-mutt.org/herodogs/"
  },
  {
   "ein": "262879525",
@@ -419,7 +423,7 @@
   "ein": "270950705",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2010-04",
   "zip": "98372",
@@ -437,8 +441,11 @@
    "Fill out the online adoption application",
    "Email the rescue with questions or to set up an appointment to visit a dog"
   ],
-  "placed": "over 4,000 dogs over 25 years",
-  "meet": "By appointment only; not a shelter"
+  "placed": "Over 4,000 dogs placed by its founder in the Seattle area over 25 years",
+  "meet": "Dogs can be visited by appointment only; the rescue is not a shelter.",
+  "requirements": [
+   "signed adoption agreement"
+  ]
  },
  {
   "ein": "271422625",
@@ -666,7 +673,7 @@
   "ein": "392575817",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2025-07",
   "zip": "98502",
@@ -684,14 +691,15 @@
    "Contact the rescue about a dog you like",
    "Meet the dog in its foster home and complete adoption"
   ],
-  "foster_terms": "Benny's Best provides supplies and covers all medical bills; fosters provide a home",
-  "sources": "strays, abandoned pets and partner rescues"
+  "foster_terms": "Fosters are matched to a pet and the rescue supplies items and covers all medical bills",
+  "sources": "Stray and abandoned pets, plus animals from partner rescues needing housing",
+  "special": "Dogs needing rehabilitation before adoption"
  },
  {
   "ein": "392859977",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2025-08",
   "zip": "98260",
@@ -716,13 +724,15 @@
    "home checks",
    "transport",
    "education"
-  ]
+  ],
+  "email_main": "secretary@actfordandies.org",
+  "sources": "Abandoned or homeless Dandie Dinmont Terriers, with referrals through the breed club"
  },
  {
   "ein": "412584542",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2025-11",
   "zip": "98531",
@@ -774,7 +784,8 @@
    "Pay the age-based adoption fee at adoption"
   ],
   "surrender": "Surrender request form on the contact page",
-  "foster_terms": "Rescue works with foster homes; contact forms for fostering and volunteering"
+  "foster_terms": "Rescue works with foster homes; contact forms for fostering and volunteering",
+  "apply_url": "https://www.lewiscountycaninecompany.com/contact-resources"
  },
  {
   "ein": "452277970",
@@ -1008,7 +1019,7 @@
   "ein": "463790033",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2016-09",
   "zip": "98296",
@@ -1026,7 +1037,15 @@
    "The rescue reviews the application",
    "Sign the adoption contract that covers spay or neuter and return terms"
   ],
-  "sources": "strays and abandoned animals, local rescue referrals"
+  "sources": "strays and abandoned animals, local rescue referrals",
+  "requirements": [
+   "adopter must be 21 or older",
+   "landlord consent if renting"
+  ],
+  "focus": "Dogs from county shelter death rows, especially pit bulls and black dogs",
+  "breeds": [
+   "Pit Bull"
+  ]
  },
  {
   "ein": "465288055",
