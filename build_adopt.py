@@ -241,6 +241,16 @@ HOME_FAQ = [
 ]
 
 
+
+# "Looking for a specific breed?" box (Ward, Dec 6 2026: ShelterAdoption only, once the rescue site is up). Links to the breed
+# rescue pages on PetRescueNearMe; this is the only link from this site to that one.
+RESCUE_SITE = "https://petrescuenearme.com"
+BREEDS = ['australian-shepherd', 'basset-hound', 'beagle', 'border-collie', 'boston-terrier', 'boxer', 'bulldog', 'chihuahua', 'cocker-spaniel', 'collie-sheltie', 'dachshund', 'doberman', 'german-shepherd', 'golden-retriever', 'great-dane', 'great-pyrenees', 'greyhound', 'husky', 'labrador', 'mastiff', 'pit-bull', 'poodle-doodle', 'pug', 'rottweiler', 'senior-pet', 'shih-tzu', 'small-dog']
+BREED_BOX = ('<h2>Looking for a specific breed?</h2><p>Most shelter dogs are mixed breeds. If your heart is set on one breed, a breed rescue group is the place to look: '
+             'they take in that breed, know it well and adopt nationwide or by region. PetRescueNearMe lists them by breed.</p><p class="animal" style="line-height:2">'
+             + " &middot; ".join(f'<a href="{RESCUE_SITE}/breeds/{b}-rescues/" rel="noopener">{b.replace("-", " ").title()} rescues</a>' for b in BREEDS)
+             + f' &middot; <a href="{RESCUE_SITE}/breeds/" rel="noopener"><b>All breed rescues</b></a></p>')
+
 def build_home(rows):
     by = {}
     for r in rows:
@@ -271,7 +281,7 @@ def build_home(rows):
 <div><b>{n_states}</b><span>states{" + DC" if "DC" in by else ""} covered</span></div>
 <div><b>Monthly</b><span>updated {date.today().strftime("%B %Y")}</span></div>
 </div>
-<p id="impact" hidden style="text-align:center;margin:-12px 0 26px;font-weight:700;color:var(--muted)">🐾 Our impact: <b id="impact-n" style="font-family:Fredoka,sans-serif;font-size:1.35rem;color:var(--accent)"></b> people used our site to find a shelter, and counting</p>
+<p id="impact" hidden style="text-align:center;margin:-12px 0 26px;font-weight:700;color:var(--muted)">🐾 Impact from all our sites: <b id="impact-n" style="font-family:Fredoka,sans-serif;font-size:1.35rem;color:var(--accent)"></b> people used them to reach a shelter or rescue group, and counting</p>
 <p style="text-align:center;margin:-14px auto 26px;max-width:640px;color:var(--muted)">💛 This site is free to use, but it needs your support. <a href="https://71f9a67c-ffd4-4eb1-b8d5-8a871022e9d6.paylinks.godaddy.com" rel="noopener" style="font-weight:700">Please donate to help keep it running</a>. Gifts go to Charity Good, the 501(c)(3) nonprofit behind it.</p>
 <script>fetch('/api/impact.php').then(function(r){{return r.json()}}).then(function(d){{if(d&&d.n>0){{document.getElementById('impact-n').textContent=d.n.toLocaleString('en-US');document.getElementById('impact').hidden=false}}}}).catch(function(){{}});</script>
 <section id="find">
@@ -294,6 +304,7 @@ def build_home(rows):
 <div class="card"><img class="ic" src="/assets/art/home.svg" alt="" width="64" height="64"><h3><a href="{SDO}/" rel="noopener">Take a dog out first</a></h3>Many shelters let you borrow a dog for a day or a sleepover. ShelterDayOut lists them.</div>
 </div>
 <p><a href="/guides/">See all adoption guides</a></p>
+{BREED_BOX}
 <h2>Questions people ask</h2>
 {faq_html}
 {sdo.NEAR_JS}{SEARCH_JS}"""

@@ -1,0 +1,41 @@
+name: Rescue site weekly rebuild
+
+# PetRescueNearMe: once a week, rebuild so the next 25 waiting rescues get their pages (the weekly limit lives in
+# rescue_site.py and data/rescues/rescue_live.json) and data fixes saved during the week go live. No model, no cost.
+# Commits only when something changed. The server copies dist_rescue at :52 every hour.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 9 * * 2"     # Tuesdays 2:23 am Mountain
+    - cron: "53 11 * * 2"    # second try: GitHub sometimes skips a scheduled run; a no-change build commits nothing
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build, check and publish
+        run: |
+          git config user.name shelterdayout-bot && git config user.email hello@shelterdayout.com
+          for i in 1 2 3 4; do
+            python3 rescue_site.py | tail -1
+            python3 tools/site_check.py dist_rescue petrescuenearme.com | tee /tmp/check.txt
+            grep -q "^broken internal links 0" /tmp/check.txt && grep -q "^duplicate titles 0" /tmp/check.txt || { echo "audit failed: nothing published"; exit 1; }
+            git add dist_rescue data/rescues/rescue_live.json
+            git diff --cached --quiet && break
+            git commit -qm "Rescue site weekly rebuild $(date -u +%F)"
+            git pull -q --rebase -X theirs origin main || { git rebase --abort; git reset -q --hard origin/main; continue; }
+            git push -q origin HEAD:main && break
+            sleep 15
+          done
