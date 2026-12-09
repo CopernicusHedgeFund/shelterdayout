@@ -17870,12 +17870,11 @@
   "city": "Lauderhill",
   "ein": "274621513",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://angelicocatrescue.com",
   "apply_url": "https://angelicocatrescue.com/adoption-application",
   "animals": "Cats",
-  "email_main": "tammybrzezniak@att.net",
   "trial_adoption": "Foster-to-adopt agreement lets approved adopters take a pet home before its spay/neuter surgery, then complete the application after surgery",
   "about": "Angelico Cat Rescue in Lauderhill, Florida started when its founder met a colony of homeless cats in her community and set out to learn about cat care. The group's site offers an online adoption application and agreement, a foster-at-home application, a foster-to-adopt agreement and a volunteer application, and lists its cats through Petfinder.",
   "process": [
@@ -17883,7 +17882,10 @@
    "Sign the adoption agreement",
    "Take the cat home on a foster-to-adopt agreement if it is not yet spayed or neutered",
    "Finalize the adoption after surgery"
-  ]
+  ],
+  "adopt_url": "https://angelicocatrescue.com/adoption-main",
+  "foster_url": "https://angelicocatrescue.com/inhome-foster-care",
+  "volunteer_url": "https://angelicocatrescue.com/volunteer-application"
  },
  {
   "state": "FL",
@@ -17955,7 +17957,7 @@
   "city": "Pompano Beach",
   "ein": "413294222",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.happilyfureverafter.com/",
   "animals": "Dogs, Cats",
@@ -17970,7 +17972,8 @@
    "Look at the adoptable pets on the group's Petfinder page",
    "Complete the online adoption application",
    "The team reviews it and contacts you about next steps"
-  ]
+  ],
+  "focus": "Feral cat TNR and colony care plus foster-based pet adoption"
  },
  {
   "state": "FL",
@@ -17978,7 +17981,7 @@
   "city": "Sebring",
   "ein": "413938063",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.heartlandpetrescue.org/",
   "animals": "Dogs",
@@ -17997,7 +18000,10 @@
    "Fill out the pre-adoption application",
    "Meet the dog at an adoption event or by arrangement"
   ],
-  "special": "Veterans discount: 25% off adoption fees in November"
+  "special": "Veterans discount: 25% off adoption fees in November",
+  "donate_url": "https://www.heartlandpetrescue.org/help-give-dogs-a-new-beginning",
+  "events_url": "https://www.heartlandpetrescue.org/blank",
+  "focus": "All-foster, in-home dog rescue"
  },
  {
   "state": "FL",
@@ -18024,7 +18030,7 @@
   "city": "Miami",
   "ein": "421834161",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://losmichisdemiami.org/en",
   "adopt_url": "https://losmichisdemiami.org/pages/adopta",
@@ -18044,7 +18050,8 @@
   "process": [
    "Fill out the adoption form on the site",
    "The group contacts you to guide you through the adoption process"
-  ]
+  ],
+  "focus": "Stray cat colonies in Miami: daily feeding, veterinary care and adoption"
  },
  {
   "state": "FL",
@@ -18124,7 +18131,7 @@
   "city": "Tallahassee",
   "ein": "451222140",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://lasthoperescue.org",
   "adopt_url": "https://lasthoperescue.org/adopt-pet/available-dogs/",
@@ -18152,7 +18159,8 @@
     "fee": "$125"
    }
   ],
-  "surrender": "Courtesy posting to help owners rehome a pet when the rescue is full"
+  "surrender": "Courtesy posting to help owners rehome a pet when the rescue is full",
+  "foster_url": "https://lasthoperescue.org/get-involved/foster-dog-save-life/"
  },
  {
   "state": "FL",
@@ -18195,7 +18203,7 @@
   "city": "Palmetto",
   "ein": "454468199",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://allkittykorner.com",
   "adopt_url": "https://allkittykorner.com/available-pets.html",
@@ -18222,7 +18230,8 @@
   ],
   "requirements": [
    "apartment or rental lease or landlord letter when renting"
-  ]
+  ],
+  "fees": "Adult cats $125; kittens $150 unless otherwise noted"
  },
  {
   "state": "FL",
@@ -18244,11 +18253,17 @@
   "city": "St. Petersburg",
   "ein": "460570300",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://newhorizondogrescue.org",
   "apply_url": "https://newhorizondogrescue.org/application/",
-  "animals": "Dogs"
+  "animals": "Dogs",
+  "about": "New Horizon Dog Rescue is a foster-based dog rescue run from foster homes in Pinellas, Hillsborough and Pasco counties around St. Petersburg. It places dogs only with families in Pinellas, Hillsborough, Pasco, Manatee and northern Sarasota counties. People who want to adopt a rescue dog in the Tampa Bay area start with the application on its website and can browse the dogs on its adoptables page.",
+  "serves": "Pinellas, Hillsborough, Pasco, Manatee and northern Sarasota counties, Florida",
+  "adopt_area_rule": "Adopts only within Pinellas, Hillsborough, Pasco, Manatee and northern Sarasota counties",
+  "mailing": "PO Box 531905, St Petersburg, FL 33747",
+  "zip": "33747",
+  "foster_based": true
  },
  {
   "state": "FL",
@@ -18445,7 +18460,7 @@
   "city": "Cape Coral",
   "ein": "475341363",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://teammooserescue.org",
   "adopt_url": "https://teammooserescue.org/adoption/",
@@ -18458,7 +18473,14 @@
   "process": [
    "See adoptable pets on the adoption page",
    "Fill out an adoption application"
-  ]
+  ],
+  "apply_url": "https://teammooserescue.org/adoption/",
+  "donate_url": "https://teammooserescue.org/donations/",
+  "requirements": [
+   "adoption fee",
+   "home check"
+  ],
+  "home_visit": true
  },
  {
   "state": "FL",
@@ -18466,7 +18488,7 @@
   "city": "St. Petersburg",
   "ein": "592156540",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.friendsofstrays.org/",
   "adopt_url": "https://www.friendsofstrays.org/adopt",
@@ -18493,7 +18515,8 @@
    "Visit the adoption center during its hours to meet the pet",
    "Adopt in person; pets go home with medical history",
    "Cats leave in a carrier and adult dogs on a leash"
-  ]
+  ],
+  "focus": "Animal shelter and rescue with intake, foster, community cat and TNVR programs"
  },
  {
   "state": "FL",
@@ -18554,7 +18577,7 @@
   "city": "Clearwater",
   "ein": "593609184",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.secondchanceforstrays.com/",
   "adopt_url": "https://www.secondchanceforstrays.com/cats-for-adoption/",
@@ -18570,7 +18593,8 @@
   ],
   "included": [
    "spay/neuter"
-  ]
+  ],
+  "donate_url": "http://www.secondchanceforstrays.com/donate/"
  },
  {
   "state": "FL",
@@ -18578,7 +18602,7 @@
   "city": "Auburndale",
   "ein": "593622646",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.suncoastbassetrescue.org/",
   "adopt_url": "https://www.suncoastbassetrescue.org/our-bassets/adoptable/",
@@ -18595,7 +18619,11 @@
    "Be matched with a basset in a foster home",
    "Adopt, often through foster-to-adopt"
   ],
-  "special": "Takes bassets of any age or medical condition"
+  "special": "Takes bassets of any age or medical condition",
+  "apply_url": "https://www.suncoastbassetrescue.org/adopt/",
+  "phone": "(352) 371-8082",
+  "mailing": "855 State Road 559, #144, Auburndale, FL 33823",
+  "zip": "33823"
  },
  {
   "state": "FL",
@@ -18603,7 +18631,7 @@
   "city": "Palm City",
   "ein": "650118134",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://dogsandcatsforever.com",
   "apply_url": "https://dogsandcatsforever.com/adoption-application/",
@@ -18623,7 +18651,11 @@
    "Fill out the dog, cat or foster application",
    "The shelter reviews and approves the application",
    "Visit and meet the animal during open hours"
-  ]
+  ],
+  "events_url": "http://dogsandcatsforever.com/special-events/",
+  "volunteer_url": "https://dogsandcatsforever.com/volunteer/",
+  "donate_url": "https://dogsandcatsforever.com/donate/",
+  "return_policy": "The contract requires the shelter to take back an adopted pet if the adopter can ever no longer keep it"
  },
  {
   "state": "FL",
