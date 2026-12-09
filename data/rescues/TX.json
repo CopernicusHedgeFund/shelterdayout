@@ -6928,8 +6928,23 @@
   "state": "TX",
   "ein": "852519848",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Complete the online adoption application",
+   "Application review, which may include a phone interview and vet and personal reference checks",
+   "Home check, virtual or in person depending on location",
+   "Meet and greet with the dog at a foster home, adoption event or neutral location; all household members attend when possible",
+   "Sign the adoption agreement and pay the adoption fee",
+   "Take your dog home; the rescue stays available for support"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "Vet and personal references",
+   "Home check",
+   "All household members meet the dog",
+   "Experienced, active and structured home for Malinois and Shepherds"
+  ]
  },
  {
   "org": "Lifeline of Galveston County",
@@ -6983,8 +6998,9 @@
   "state": "TX",
   "ein": "853196079",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "adopt_url": "https://rescuepac.com/collections/adoptables"
  },
  {
   "org": "Love and Paws Rescue",
@@ -7002,15 +7018,14 @@
   "sources": "Strays, owner surrenders and shelters",
   "paused": "Intake closed (site note, seen Dec 2026)",
   "process": [
-   "Browse available dogs on the rescue's Petfinder list",
-   "Submit an application for a specific dog",
-   "Application is reviewed; approval may be for a different dog"
+   "Pick a dog from the adoptable dogs page and submit the adoption application",
+   "Allow up to 7 days for processing; an application may be approved for a different dog than the one you applied for"
   ],
   "about": "Love and Paws Rescue is a small, foster-based dog rescue in Fort Worth, founded in 2019 as a volunteer-run 501(c)(3). It works with at-risk dogs, whether strays, owner surrenders or shelter dogs, and says it puts quality of care ahead of numbers by giving dogs time to be rehabilitated and fully treated. Adoptable dogs are listed on Petfinder and applicants apply for a particular dog, though an application may be approved for a different dog. Intake is currently closed. Foster homes are added to a group where dogs in need are posted.",
   "state": "TX",
   "ein": "853519984",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -7118,8 +7133,10 @@
   "state": "TX",
   "ein": "863182115",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "meet": "Adopters local to Texas get a meet and greet with any existing animals that will be in the home.",
+  "adopt_area_rule": "Local Texas adopters meet in person; others per the adopt page"
  },
  {
   "org": "All Kind Animal Initiative",
@@ -7196,8 +7213,12 @@
   "about": "Lucky Penny Rescue Network is a foster-based animal rescue network in Laredo, Texas. It works with other 501(c)(3) rescue groups, veterinarians and volunteers to tag animals at risk of euthanasia in high-kill city shelters so they can be pulled into rescue. The group also lists trap-neuter-return among its services, pays medical costs for animals in its care through donations, and has no public facility for visitors.",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "services": [
+   "Trap-neuter-return",
+   "Foster-based rescue network"
+  ]
  },
  {
   "ein": "872045151",
@@ -7595,8 +7616,12 @@
   ],
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "info@destinationrescue.org",
+  "requirements": [
+   "Home check before adoption"
+  ]
  },
  {
   "ein": "883125110",
@@ -8823,23 +8848,31 @@
   "placed": "More than 3,200 cats since 2016",
   "partner_locations": [
    {
-    "name": "PetSmart Rockwall",
-    "city": "Rockwall"
+    "name": "Rowlett Animal Shelter",
+    "city": "Rowlett",
+    "when": "Tuesday through Saturday 10am-5pm"
    },
    {
-    "name": "PetSmart Rowlett",
-    "city": "Rowlett"
+    "name": "Garland Animal Shelter",
+    "city": "Garland",
+    "when": ""
    },
    {
-    "name": "PetSmart Wylie",
-    "city": "Wylie"
+    "name": "Richardson Animal Shelter",
+    "city": "Richardson",
+    "when": ""
+   },
+   {
+    "name": "Sachse Animal Shelter",
+    "city": "Sachse",
+    "when": ""
    }
   ],
   "state": "TX",
   "source": "irs",
   "irs_since": "2005-06",
   "zip": "75030",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05"
  },
  {
@@ -8931,8 +8964,9 @@
   "transport": "Transport outside San Antonio available for an additional $200 plus the adoption fee, which covers transport and health certification",
   "paused": "Intake limited to case-by-case because of few fosters (2026)",
   "services": [
-   "Free spay/neuter programme referrals",
-   "Humane education"
+   "Free spay/neuter through mobile clinics (over 1,500 surgeries sponsored)",
+   "Humane education in schools",
+   "Medical help for community-owned pets"
   ],
   "surrender": "Not accepting surrenders at the time of reading; suggests contacting San Antonio Humane Society or Austin Pets Alive",
   "adopt_area_rule": "Adopts in San Antonio and, with transport, to homes outside the city",
@@ -8940,8 +8974,11 @@
   "source": "irs",
   "irs_since": "2013-08",
   "zip": "78248",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "requirements": [
+   "Meet and greets are scheduled with the pet's foster after an application"
+  ]
  },
  {
   "ein": "462527183",
@@ -9163,8 +9200,13 @@
   "source": "irs",
   "irs_since": "2018-04",
   "zip": "77905",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "included": [
+   "Spayed or neutered",
+   "Microchipped",
+   "Fully vaccinated"
+  ]
  },
  {
   "ein": "842344372",
@@ -26329,8 +26371,11 @@
   "state": "TX",
   "ein": "813016208",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "services": [
+   "Community TNR and spay/neuter with North Texas clinics (Dallas and Collin County)"
+  ]
  },
  {
   "org": "Miss Fannie's Friends",
@@ -26415,7 +26460,7 @@
   "mailing": "PO Box 142, La Feria, TX 78559",
   "zip": "78559",
   "serves": "Rio Grande Valley dogs; adopters in Texas and eligible northern states",
-  "transport": "Fostered dogs can be transported to eligible northern states; adoption fee covers transport",
+  "transport": "Adoption fee covers transport; a dog can be transported to eligible northern states at no further expense",
   "included": [
    "health check-up",
    "spay/neuter (age appropriate)",
@@ -26435,8 +26480,9 @@
   "state": "TX",
   "ein": "823699914",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "meet": "No meet and greets before adoption for northern-state adopters because there are no foster homes there."
  },
  {
   "org": "Holly Lake Dog Shelter Group",
@@ -26453,8 +26499,9 @@
   "state": "TX",
   "ein": "920777751",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "volunteer_url": "https://hollylakedogshelter.org/volunteer-portal.html"
  },
  {
   "org": "The Flying Dog Animal Rescue",
@@ -26505,8 +26552,14 @@
   "state": "TX",
   "ein": "991465222",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Complete the adoption application",
+   "An adoption coordinator reaches out to discuss next steps and the match",
+   "Meet your dog at a designated public pickup location rather than delivery to your home"
+  ],
+  "meet": "Families meet the rescue at designated public pickup locations."
  },
  {
   "org": "Darling Dog Rescue",
@@ -26532,16 +26585,16 @@
   ],
   "about": "Darling Dog Rescue is a foster-based dog rescue in San Antonio, Texas for neglected, abused and abandoned dogs. It has no physical shelter; each dog lives in a foster home for individual care and socialization. Adopters browse dogs, submit an application reviewed within a few days, and meet the dog if approved. The fee includes a vet exam, microchip, spay or neuter, vaccines and a heartworm test.",
   "process": [
-   "Browse adoptable dogs and submit an adoption application",
-   "Application is reviewed within 24 to 78 hours",
-   "If approved, arrange a meet and greet with the dog",
-   "Pay the adoption fee and take the dog home"
+   "Browse adoptable pets and submit an adoption application",
+   "Applications are reviewed within 24-78 hours, as the site states",
+   "If approved, arrange a meet and greet with the pet"
   ],
   "state": "TX",
   "ein": "992922399",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "fees": "Primary adoption fee $300; ambassador adoption fee $500; fees vary by pet"
  },
  {
   "org": "Lucy's Lost Loved Ones",
@@ -26561,8 +26614,12 @@
   "state": "TX",
   "ein": "010951898",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "requirements": [
+   "Current or previous vet references with permission to release medical records",
+   "Listing of all current pets and whether they are spayed or neutered"
+  ]
  },
  {
   "org": "Furry Friendzy",
@@ -26606,8 +26663,14 @@
   "state": "TX",
   "ein": "208267990",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "adopt_area_rule": "Applications from outside the Austin area can only be processed if a volunteer in the area can do a home visit",
+  "home_visit": true,
+  "requirements": [
+   "Read the adoption policies before applying",
+   "Home visit"
+  ]
  },
  {
   "org": "Always Rescue Inc",
@@ -26642,8 +26705,19 @@
   "state": "TX",
   "ein": "320083721",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "home_visit": true,
+  "requirements": [
+   "Online application completed in full",
+   "Vet and personal references",
+   "Personal interview",
+   "Home visit"
+  ],
+  "included": [
+   "Spay/neuter if medically appropriate",
+   "Heartworm negative"
+  ]
  },
  {
   "org": "Lotta Dogs Rescue Inc",
@@ -26828,8 +26902,23 @@
   "state": "TX",
   "ein": "413819138",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Fill out the adoption application",
+   "A team member emails you and contacts your references",
+   "Home visit, in person or virtual",
+   "Adoption once matched; adopting two kittens together is encouraged"
+  ],
+  "home_visit": true,
+  "included": [
+   "Vaccinations",
+   "Deworming",
+   "Spay/neuter",
+   "Testing",
+   "Preventatives",
+   "Health evaluation"
+  ]
  },
  {
   "org": "Alley Cats Rescue Odessa",
@@ -27087,8 +27176,13 @@
   "state": "TX",
   "ein": "423041982",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Apply to adopt a dog from the adoptable page",
+   "Talk with the rescue about your home so the right match is made",
+   "Pay the adoption fee online"
+  ]
  },
  {
   "org": "Texas Humane Society",
@@ -28573,8 +28667,9 @@
   "nonprofit": "501(c)(3)",
   "foster_terms": "Provides all vet care; fosters take cats to vet visits and usually supply food and litter, which the group can provide if needed.",
   "services": [
-   "trap-neuter-return training and help",
-   "TNR requests"
+   "Trap-neuter-return",
+   "One-on-one TNR training when available",
+   "TNR project help in the Greater Heights area"
   ],
   "volunteer_roles": [
    "cat recovery space"
@@ -28590,7 +28685,7 @@
   "state": "TX",
   "ein": "872423281",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
