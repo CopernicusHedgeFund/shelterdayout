@@ -338,3 +338,21 @@ removed". If any state still has work, leave HOLD alone. Do not remove it for an
 Never write a person's name into any field: no founder, director, owner, vet or contact person, even when the rescue's own site
 names them. Write "its founder", "a volunteer", "the director". A rescue named after a person keeps its name. This applies to
 every record you write or complete from now on.
+
+
+## BROWSER PASS (added Dec 8 2026, evening; EVERY lane, with the backlog above, FIRST thing every run)
+About 1,500 records have a website but nothing else, because the site draws its text with JavaScript and the plain reader saw
+an empty page, or because the website was found by search and never read. A browser job has now read those sites. They show
+up in `python3 tools/rescue_guess_left.py <ST> --list` as `reread <ein> part <n>`, the same as second reads. For each one:
+1. Open the part file on the `rescue-pages` branch and find the group by EIN. Its pages hold the visible text of the home page
+   and up to six inner pages (adopt, apply, fees, about, foster, volunteer, contact).
+2. Write the FULL record from that text, exactly as in step 3a: `about` in your own words (50 words or more when the site
+   supports it), `animals`, `focus`, `process` (the adoption steps, two or more), fees, requirements, foster and volunteer
+   details, `adopt_url`, `apply_url`, `foster_url`, `volunteer_url`, `events_url`, `email_main` and `phone` when the site
+   publishes an organisation one, `city` if it is missing. Only what the pages say. Keep everything already in the record that
+   the pages do not contradict. Set `checked_on` to today.
+3. If the pages show it is not a dog or cat adoption rescue (a clinic, a horse rescue, an advocacy group), leave the record as
+   it is and say why in the registry row's `note`.
+4. Either way put `"render_done": true` on the registry row, so the count goes down.
+Never a person's name, personal phone or home address. 60 or more a run is expected; save and push after every 10. This comes
+before anything else until the script prints 0 for all your states.

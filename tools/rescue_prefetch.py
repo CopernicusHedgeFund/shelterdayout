@@ -168,6 +168,12 @@ def main():
     states = (sys.argv[1:] or os.environ.get("STATES", "").split())
     for st in states:
         st = st.upper()
+        if os.environ.get("RENDER") == "true":   # browser pass for sites the plain reader saw as empty (tools/rescue_render.py)
+            import rescue_render
+            d = Path("out") / st; d.mkdir(parents=True, exist_ok=True)
+            try: rescue_render.render_state(st, d)
+            except Exception as e: print(st, "browser read skipped:", repr(e)[:200]); d.rmdir() if not any(d.iterdir()) else None
+            continue
         if os.environ.get("GUESS") == "true":
             d = Path("out") / st; d.mkdir(parents=True, exist_ok=True)
             try: guess_state(st, d)

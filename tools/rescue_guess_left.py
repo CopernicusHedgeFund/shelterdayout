@@ -13,6 +13,8 @@ def left(st):
     rows = {d(r.get("ein")): r for r in json.load(open(f"data/rescues/{st}_registry.json"))}
     g = [e for e in ix.get("guessed", {}) if not recs.get(e, {}).get("url") and not rows.get(e, {}).get("guess_rejected")]
     r = [e for e in ix.get("reread", []) if recs.get(e, {}).get("reread")]
+    # browser pass (tools/rescue_render.py): a page the plain reader saw as empty has now been read; waiting until the row says render_done
+    r += [e for e in ix.get("rendered", []) if e in recs and not rows.get(e, {}).get("render_done") and e not in r]
     return g, r, ix.get("part_of", {})
 
 if __name__ == "__main__":
