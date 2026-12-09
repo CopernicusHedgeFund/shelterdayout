@@ -2040,8 +2040,19 @@
   "zip": "17022",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "2nd Chance 4 Life Rescue in Elizabethtown, Pennsylvania aims to give homeless and abandoned dogs a second chance. Its website lists adoptable dogs and cats, with separate dog and cat adoption applications, an adoption contract, and foster and volunteer applications. Adoption fees cover spay or neuter, a microchip and rabies vaccination, and approved adopters come to meet the animals at the rescue.",
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "rabies vaccine"
+  ],
+  "foster_based": true,
+  "apply_url": "https://2ndchance4liferescue.org/dog-adoption-application/",
+  "foster_url": "https://2ndchance4liferescue.org/foster-application-2/",
+  "volunteer_url": "https://2ndchance4liferescue.org/volunteer-application/",
+  "meet": "Preapproved adopters visit the rescue to meet the animals."
  },
  {
   "ein": "332016402",
@@ -6388,8 +6399,24 @@
   "foster_based": true,
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "about": "Precious Paws Animal Rescue in Franklin, Pennsylvania is a not-for-profit foster-based animal rescue that places pets through a screened adoption process. Adopters apply by email, are matched to an animal based on its needs, and may be asked about a fenced yard or other pets. The group follows up after adoption and offers conditional adoptions with a fee refund if the animal does not work out. It also supports spay and neuter through a clinic partner.",
+  "services": [
+   "spay/neuter clinic referral"
+  ],
+  "return_policy": "Conditional adoptions for all adoptions, with the adoption fee refunded if the animal does not work out.",
+  "adopt_url": "https://www.pparfranklin.com/wordpress/adopt/",
+  "foster_url": "https://www.pparfranklin.com/wordpress/foster/",
+  "volunteer_url": "https://www.pparfranklin.com/wordpress/volunteer/",
+  "donate_url": "https://www.pparfranklin.com/donate",
+  "events_url": "https://www.pparfranklin.com/wordpress/ppar-events/",
+  "process": [
+   "Send a completed adoption application by email",
+   "The rescue reviews it and interviews you, with home requirements based on the animal's needs",
+   "Meet your new pet",
+   "Adoption counselors follow up to check the animal is adjusting"
+  ]
  },
  {
   "ein": "300629093",
@@ -6399,8 +6426,24 @@
   "animals": "Dogs",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "about": "Sugar Mutts Rescue is a 501(c)(3) dog rescue founded in 2007 in Brooklyn, New York, and based in the Pocono Mountains of eastern Pennsylvania since 2018. It rescues dogs of all breeds, sizes and ages, with a soft spot for those most often passed over or with a rough start. The group also runs a 35-acre farm sanctuary and offers dog boarding. Adopters download the dog adoption application and email it back.",
+  "nonprofit": "501(c)(3)",
+  "founded": 2007,
+  "focus": "all breeds and sizes; dogs most discriminated against",
+  "email_main": "sugarmuttsrescue@gmail.com",
+  "apply_url": "https://www.sugarmuttsrescue.com/sugar-mutts-rescue/how-to-adopt/",
+  "adopt_url": "https://www.sugarmuttsrescue.com/sugar-mutts-rescue/our-dogs",
+  "services": [
+   "farm sanctuary",
+   "dog boarding"
+  ],
+  "process": [
+   "Download the dog adoption application from the How to Adopt page",
+   "Email the completed application to the rescue",
+   "The rescue follows up about the dog you want and your match"
+  ]
  },
  {
   "ein": "251433810",

@@ -766,5 +766,19 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 10 done: no groups left; 0 todo rows in MI PA NE ME, 0 guessed and 0 second reads pending; enrich pass not run (thin records: PA 45, MI 45, NE 19, ME 9)"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "MI,PA,NE,ME",
+  "step": "browser pass",
+  "groups_checked": 21,
+  "searches": 0,
+  "records_saved": 21,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "0 todo rows to search. Browser-pass rereads completed from pre-read pages: NE 3, MI 6, ME 1, PA 11 (21 total, 4 left as-is with a note). Still pending: PA 61 rereads; enrich pass PA 33, MI 39, NE 17, ME 8. Stopped to keep each record honest, not for lack of tools."
  }
 ]
