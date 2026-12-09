@@ -77,7 +77,7 @@
   "org": "Safe Haven Rescue Kennel (Build A Rescue Kennel)",
   "city": "Yerington",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2008-03",
   "url": "https://safehavenkennel.com",
@@ -92,7 +92,15 @@
    "Browse the dogs on Petfinder or the sanctuary page",
    "Fill out the online adoption application",
    "Contact the kennel to meet the dog"
-  ]
+  ],
+  "fees": "Adult dogs $100",
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "current vaccinations"
+  ],
+  "apply_url": "https://safehavenkennel.com/adopt",
+  "volunteer_url": "https://safehavenkennel.com/contact-us"
  },
  {
   "ein": "263448493",
@@ -116,13 +124,20 @@
   "org": "Paws 4 Love Pet Rescue",
   "city": "Las Vegas",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2009-08",
   "url": "https://paws4love.net",
   "adopt_url": "https://paws4love.net/for-adoption",
   "animals": "Cats",
-  "about": "Paws 4 Love Pet Rescue is a cat rescue and adoption group in Las Vegas, Nevada. Its website lists cats available for adoption, such as a six-month-old diluted tortie and adult cats, and keeps year-by-year pages of its adopted cats going back to 2016, with a rainbow bridge page and a surrender page. It also says its goal is to educate the community about caring for animals properly."
+  "about": "Paws 4 Love Pet Rescue is a cat rescue and adoption group in Las Vegas, Nevada. Its website lists cats available for adoption, such as a six-month-old diluted tortie and adult cats, and keeps year-by-year pages of its adopted cats going back to 2016, with a rainbow bridge page and a surrender page. It also says its goal is to educate the community about caring for animals properly.",
+  "phone": "702-622-3092",
+  "foster_based": true,
+  "process": [
+   "Look over the cats and kittens on the For Adoption page",
+   "Call the rescue to schedule an appointment to meet the cat in its foster home"
+  ],
+  "meet": "Cats live in foster homes; meetings are by appointment arranged by phone."
  },
  {
   "ein": "272365618",
@@ -130,7 +145,7 @@
   "org": "Those Left Behind Foundation",
   "city": "Las Vegas",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2010-08",
   "url": "https://www.tlbfoundation.org",
@@ -146,6 +161,17 @@
    "Browse the available dogs on the adopt page or Petfinder",
    "Click Apply to Adopt and submit the application",
    "The rescue reviews it and arranges to meet the dog"
+  ],
+  "special": "Pups, Prisoners & Patriots (3P) program for dogs who struggle in busy adoption events",
+  "partner_locations": [
+   {
+    "name": "Petco adoption days",
+    "city": "Las Vegas"
+   }
+  ],
+  "services": [
+   "3P dog program",
+   "public adoption events at Petco"
   ]
  },
  {
@@ -184,7 +210,7 @@
   "org": "Animal Rescue Group of Northern Nevada (ARGONN)",
   "city": "Fernley",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2011-01",
   "url": "https://argonn.org/",
@@ -195,7 +221,34 @@
   "services": [
    "TNR"
   ],
-  "about": "Animal Rescue Group of Northern Nevada, known as ARGONN, is a volunteer rescue founded in 2010 and based in Fernley, Nevada. It serves Lyon and Pershing counties, where its FAQ says there are no no-kill shelters. The site lists adoptable animals, forms, a trap-neuter-return page and a page on how to help, and it points visitors to its Facebook page for current events."
+  "about": "Animal Rescue Group of Northern Nevada, known as ARGONN, is a volunteer rescue founded in 2010 and based in Fernley, Nevada. It serves Lyon and Pershing counties, where its FAQ says there are no no-kill shelters. The site lists adoptable animals, forms, a trap-neuter-return page and a page on how to help, and it points visitors to its Facebook page for current events.",
+  "animals": "Cats",
+  "foster_based": true,
+  "process": [
+   "Look over the adoptable kittens and cats on the Adoptables page",
+   "Submit the online adoption application, or print and email the form",
+   "The rescue puts you in touch with the foster parent for a meet and greet",
+   "Finalize the adoption"
+  ],
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccinations",
+   "microchip"
+  ],
+  "phone": "(775) 229-3708",
+  "email_main": "argonn.org@gmail.com",
+  "zip": "89408",
+  "partner_locations": [
+   {
+    "name": "PetSmart (cats on display)",
+    "city": "Reno"
+   },
+   {
+    "name": "Petco Northtowne Avenue",
+    "city": "Reno"
+   }
+  ],
+  "apply_url": "https://argonnforms.wufoo.com/forms/adoption-application/"
  },
  {
   "ein": "332205957",
@@ -263,7 +316,7 @@
   "org": "Chihuahua Rescue of Truckee Meadows",
   "city": "Reno",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2012-05",
   "url": "https://www.chirescuetruckeemeadows.com",
@@ -276,7 +329,20 @@
   "breeds": [
    "Chihuahua"
   ],
-  "about": "Chihuahua Rescue of Truckee Meadows is a rescue in Reno, Nevada that focuses on Chihuahuas. Its website lists available dogs, dogs coming soon, a how-to-adopt page, a schedule of adoption events, a team page and a memorial page, and it takes donations online. People interested in a dog can email the rescue; adoption steps and fees are on its how-to-adopt page."
+  "about": "Chihuahua Rescue of Truckee Meadows is a rescue in Reno, Nevada that focuses on Chihuahuas. Its website lists available dogs, dogs coming soon, a how-to-adopt page, a schedule of adoption events, a team page and a memorial page, and it takes donations online. People interested in a dog can email the rescue; adoption steps and fees are on its how-to-adopt page.",
+  "foster_based": true,
+  "process": [
+   "Meet available dogs at an adoption event, since all dogs are in foster homes",
+   "Email the rescue to request an application, or complete one at an event",
+   "The rescue reviews the application and matches you with a dog"
+  ],
+  "included": [
+   "medical care",
+   "vaccinations",
+   "spay/neuter"
+  ],
+  "surrender": "Posts courtesy listings for owners; takes a dog only when a foster home is free; wants photos and vaccination and spay/neuter status",
+  "meet": "Dogs are in foster homes; meet them at adoption events (adoption trailer and play yard at a PetSmart)."
  },
  {
   "ein": "452570597",
@@ -400,10 +466,9 @@
   "meet": "After an interest form, the dog's foster parent contacts the adopter to arrange a meet and greet and a home check.",
   "about": "Connor and Millie's Dog Rescue, called CMDR, is a Las Vegas dog rescue for small-breed senior dogs and dogs with medical needs that have little hope elsewhere. Dogs come from shelters, owner surrenders, legal seizures and commercial breeders and live in foster homes, with all medical care paid by the rescue. Fosters get tutorials and emergency support. Adopters submit an interest form, then meet the dog and have a home check. The rescue places the right dog with the right home.",
   "process": [
-   "Submit the interest form for the dog you want",
-   "The dog's foster parent contacts you",
-   "Meet and greet with the dog",
-   "Home check before the adoption is approved"
+   "Pick a dog on the available dogs page",
+   "Submit the interest form listed with that dog",
+   "The dog's foster parent contacts you to arrange the next steps"
   ],
   "requirements": [
    "adopters must be at least 21 years old",
@@ -411,14 +476,14 @@
   ],
   "home_visit": true,
   "foster_based": true,
-  "sources": "shelters, owner surrenders, legal seizures and commercial breeders",
+  "sources": "shelters, owner surrenders, legal seizures",
   "special": "senior and medical-needs small breeds",
-  "foster_terms": "Rescue pays all medical care and offers tutorials and emergency support; fosters must be 21+, adults with their own home and transport, with landlord letter for renters",
+  "foster_terms": "Fosters must be adults at least 21 with their own home and transportation; experienced fosters sought for small senior dogs and medical cases",
   "mailing": "9030 West Sahara #384, Las Vegas, NV 89117",
   "zip": "89117",
   "state": "NV",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -438,11 +503,11 @@
    "pet food assistance",
    "pet rehoming"
   ],
-  "foster_terms": "Amor Peludo covers food, supplies and medical care for foster pets; fosters provide a safe indoor home",
+  "foster_terms": "Rescue covers all expenses for foster pets, including food and medical care",
   "about": "Amor Peludo is a Las Vegas animal welfare group working in lower-income neighborhoods. Its main programs are trap-neuter-return for community cats, affordable spay and neuter, pet food help and education, with the goal of fewer owner surrenders. Adoptable cats that are trapped go to its own foster homes or partner rescues, and it also helps stray and abandoned dogs. Its adoptable dogs and cats are listed through Shelterluv, and the group pays for foster pets' care.",
   "state": "NV",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -620,8 +685,9 @@
   "about": "Forgotten Dogs Animal Rescue is a volunteer-run dog rescue in Las Vegas that takes in unwanted, neglected and abandoned dogs, including harder-to-place ones other rescues overlook. Each dog lives in a foster home where the rescue pays for food and medical care until a carefully chosen family is found. Dogs are shown at adoption events across the Las Vegas Valley, and Las Vegas honored the group with a city proclamation in March 2024.",
   "state": "NV",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "sources": "unwanted, neglected and abandoned dogs placed in foster homes"
  },
  {
   "ein": "843730531",
@@ -649,7 +715,7 @@
   "adopt_url": "https://hoperescueandrecovery.org/adopt-a-dog/",
   "donate_url": "https://hoperescueandrecovery.org/donate/",
   "animals": "Dogs",
-  "focus": "dogs needing vet care and rehabilitation",
+  "focus": "Dogs; pairs dogs with people in recovery",
   "foster_based": true,
   "meet": "Meet and greets and home checks are scheduled for chosen applicants.",
   "home_visit": true,
@@ -657,15 +723,13 @@
   "zip": "89133",
   "about": "Hope Rescue and Recovery is a foster-based dog rescue in Las Vegas started by three friends in recovery from substance and alcohol abuse. Its mission is to help dogs that need vet care, rehabilitation and extra love on the way to a forever home, and its founders hope one day to combine a dog rescue with a sober living facility. Adopters start with an online interest form, and the group picks a home after meet and greets and home checks.",
   "process": [
-   "Fill out the online interest form; the group may not reply to every form",
-   "If chosen, complete the adoption application",
-   "Meet and greet and home check are scheduled",
-   "The group decides which home fits the dog best",
-   "Sign the adoption contract and pay the adoption donation"
+   "Fill out the online interest form (not every form gets a reply)",
+   "If the group wants to go ahead, it sends you the adoption application to complete and return",
+   "After reviewing the application, it schedules a meet and greet and home check"
   ],
   "state": "NV",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -680,10 +744,10 @@
   "foster_based": true,
   "home_visit": true,
   "hours": "Adoption events every weekend; call or text 8am-6pm",
-  "phone": "702-321-0730",
+  "phone": "(702) 321-0730",
   "requirements": [
-   "home check is required",
-   "application fees are not refundable"
+   "home check required as part of adoption",
+   "adoption contract"
   ],
   "surrender": "Has a surrender form on its site",
   "volunteer_roles": [
@@ -702,7 +766,7 @@
   "zip": "89179",
   "state": "NV",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -1662,7 +1726,7 @@
   "state": "NV",
   "ein": "911606075",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
@@ -1837,7 +1901,7 @@
   "state": "NV",
   "ein": "934131253",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
@@ -1856,7 +1920,7 @@
   "state": "NV",
   "ein": "993387595",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "donate_url": "https://www.misfitranch.org/support"
  },
@@ -2005,7 +2069,7 @@
   "state": "NV",
   "ein": "263350070",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "volunteer_url": "https://www.lvcr.org/volunteer-information",
   "donate_url": "https://www.lvcr.org/donations-and-benefactors",
@@ -2820,7 +2884,7 @@
   "sources": "Pulls dogs from The Animal Foundation",
   "email_main": "Info@Crazy4Pawz.org",
   "phone": "(702) 266-0636",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "from_guess": true
  },

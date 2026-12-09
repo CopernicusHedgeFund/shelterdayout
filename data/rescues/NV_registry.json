@@ -111,7 +111,8 @@
   "name": "FRIENDS FOR LIFE HUMANE SOCIETY",
   "city": "Las Vegas",
   "ein": "205819337",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "BARBARA JEANNE MITCHELL TRUST",
@@ -180,7 +181,8 @@
   "name": "BUILD A RESCUE KENNEL INC",
   "city": "Yerington",
   "ein": "261759463",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FORECLOSED UPON PETS INC",
@@ -196,13 +198,15 @@
   "status": "done",
   "q": 1,
   "note": "own site found, reader dispatch denied",
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "RES-QUE LTD",
   "city": "Reno",
   "ein": "263448493",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "VEGASPIGPETS",
@@ -232,7 +236,8 @@
   "name": "PAWS 4 LOVE PET RESCUE INC",
   "city": "Las Vegas",
   "ein": "270400440",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LIPIZZAN RESCUE FOUNDATION",
@@ -293,13 +298,15 @@
   "name": "THOSE LEFT BEHIND FOUNDATION",
   "city": "Las Vegas",
   "ein": "272365618",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FELINE CHARITY",
   "city": "Pahrump",
   "ein": "273058316",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "A HOME 4 SPOT ANIMAL RESCUE",
@@ -311,7 +318,8 @@
   "name": "ANIMAL RESCUE GROUP OF NORTHERN NEVADA INC",
   "city": "Fernley",
   "ein": "273980418",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FURGOTTEN FRIENDS DOG RESCUE INC",
@@ -689,7 +697,8 @@
   "name": "DESERT WHISKERS RESCUE",
   "city": "Las Vegas",
   "ein": "393345236",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HANDS ON PAWS LOVE",
@@ -1053,7 +1062,8 @@
   "name": "CHIHUAHUA RESCUE TRUCKEE MEADOWS INC",
   "city": "Reno",
   "ein": "452380152",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "THE WILD SPIRIT HORSE INC",
@@ -1065,7 +1075,8 @@
   "name": "ANIMAL HELP ALLIANCE",
   "city": "Las Vegas",
   "ein": "452570597",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SOUTHERN NEVADA BEAGLE RESCUE FOUNDATION",
@@ -1513,7 +1524,8 @@
   "name": "CONNOR AND MILLIES DOG RESCUE CMDR",
   "city": "Las Vegas",
   "ein": "812196016",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "EJW CHARITABLE FOUNDATION",
@@ -1544,7 +1556,8 @@
   "name": "AMOR PELUDO",
   "city": "Henderson",
   "ein": "814777578",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "DESERT DREAMS ANIMAL SANCTUARY INC",
@@ -1890,19 +1903,22 @@
    "adoptapet.com",
    "mapquest.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "FORGOTTEN DOGS ANIMAL RESCUE",
   "city": "Las Vegas",
   "ein": "843306208",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "AARF - ANIMAL ANGELS RESCUE FOUNDATION",
   "city": "Henderson",
   "ein": "843730531",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "MACAW RESCUE INC",
@@ -2061,7 +2077,8 @@
   "name": "HOPE RESCUE AND RECOVERY",
   "city": "Las Vegas",
   "ein": "854150838",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "I LOVE LUCY DOG RESCUE RESOURCES",
@@ -2111,7 +2128,8 @@
   "name": "HOUSE OF SECOND CHANCES ANIMAL RESCUE",
   "city": "Las Vegas",
   "ein": "862786568",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SOUTHERN NEVADA BOSTON TERRIER RESCUE",
@@ -2164,7 +2182,8 @@
   "name": "FERAL AT HEART",
   "city": "Reno",
   "ein": "873461545",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "4 PAWS FOR POLICE FOUNDATION",
@@ -2391,7 +2410,8 @@
   "status": "done",
   "recheck": "2026-12-07",
   "preread": true,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "RELIEF4NOSES2TAILS",
@@ -2427,7 +2447,8 @@
   "city": "Las Vegas",
   "ein": "911606075",
   "status": "done",
-  "note": "pre-read; TNR-focused, no adoption steps on site"
+  "note": "pre-read; TNR-focused, no adoption steps on site",
+  "enrich_done": true
  },
  {
   "name": "REPUGLICKIN PUG RESCUE",
@@ -2667,7 +2688,8 @@
   "ein": "933258605",
   "status": "done",
   "recheck": "2026-12-07",
-  "preread": true
+  "preread": true,
+  "enrich_done": true
  },
  {
   "name": "SUNRISE RESCUE",
@@ -2714,7 +2736,8 @@
   "city": "Las Vegas",
   "ein": "934131253",
   "status": "done",
-  "note": "pre-read; mostly lost-dog search and rescue"
+  "note": "pre-read; mostly lost-dog search and rescue",
+  "enrich_done": true
  },
  {
   "name": "MAGIC PAW WORLD",
@@ -2839,7 +2862,8 @@
   "name": "A CAUSE 4 PAWS RESCUE",
   "city": "Las Vegas",
   "ein": "991929470",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SOUTHERN NEVADA TRAPPING TEAM AND RESCUE",
@@ -2952,7 +2976,8 @@
   "ein": "993387595",
   "status": "done",
   "note": "pre-read; adoption page not loaded",
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "MILLIE JEAN RIVERA FOUNDATION",
@@ -2970,7 +2995,8 @@
   "city": "Reno",
   "ein": "993591567",
   "status": "done",
-  "note": "pre-read; sanctuary with adoptable dog program"
+  "note": "pre-read; sanctuary with adoptable dog program",
+  "enrich_done": true
  },
  {
   "name": "SIERRA SKIES SANCTUARY FOR ANIMALS",
