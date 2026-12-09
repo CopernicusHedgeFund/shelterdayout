@@ -21997,7 +21997,7 @@
   "city": "Dalhart",
   "ein": "412090530",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Dalhart Animal Wellness Group and Sanctuary (DAWGS)",
   "url": "https://dawgsntexas.com/",
@@ -22043,7 +22043,7 @@
   "city": "Murchison",
   "ein": "854115972",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Rancho Kitty",
   "url": "https://ranchokitty.org/",
@@ -22053,20 +22053,34 @@
   "nonprofit": "501(c)(3)",
   "founded": 2020,
   "focus": "Unwanted, abused and hard-to-place animals; no-kill sanctuary",
-  "about": "Rancho Kitty is a no-kill animal sanctuary and rescue in East Texas that opened in 2020. It gives a forever home to unwanted, abused and hard-to-place dogs, cats and small animals, and lists adoption and volunteer options on its website. The animals live on two properties, the original Murchison location where cats and some mellow dogs share space and a second ranch near Athens where most of the dogs have fenced yards."
+  "about": "Rancho Kitty is a 501(c)(3) no-kill shelter on two East Texas properties that gives forever homes to unwanted, abused and hard-to-place dogs, cats and other small animals. It opened in 2020 and cares for close to a hundred animals, with most dogs at its Athens location. People can volunteer or adopt through its site and contact the group through a form.",
+  "process": [
+   "Read about the animals on the Volunteer or Adopt page",
+   "Use the contact form to ask about an animal",
+   "Visit and meet the animal",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
   "city": "Lake Kiowa",
   "ein": "464351840",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Muttley Farms",
   "url": "https://muttleyfarms.org/",
   "apply_url": "https://img1.wsimg.com/blobby/go/de5718c9-3374-498c-b8db-7bf5e499f5f3/downloads/Muttley_Farms_Adoption_Application.docx?ver=1727544525016",
   "nonprofit": "501(c)(3)",
-  "animals": "Dogs"
+  "animals": "Dogs",
+  "about": "Muttley Farms is a small dog rescue in Lake Kiowa, Texas run by a couple who say they have rescued for nearly 20 years and who also keep pet cows. The group received its 501(c)(3) status in 2013. Its website offers a downloadable adoption application and a PayPal donation link, with news posted on Facebook.",
+  "focus": "Dogs",
+  "process": [
+   "Download the Muttley Farms adoption application",
+   "Fill it out and return it to the group",
+   "The group contacts you to meet a dog",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
@@ -22088,27 +22102,44 @@
   "city": "Sheridan",
   "ein": "475152505",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Hooves and Hounds Rescue and Rehab Sanctuary",
   "zip": "77475",
   "url": "https://www.hoovesandhoundsrescue.com/",
   "animals": "Dogs, Cats, Horses",
   "nonprofit": "501(c)(3)",
-  "mailing": "P.O. Box 336, Sheridan, TX 77475",
+  "mailing": "1090 Isam Lane, P.O. Box 336, Sheridan, TX 77475",
   "email_main": "hoovesandhounds@gmail.com",
-  "about": "Hooves and Hounds Rescue and Rehab Sanctuary is a privately run rescue in Sheridan, Texas that takes in dogs, cats and horses and lists each group of animals separately on its website for adoption. It is a 501(c)(3) charity supported entirely by private donations, and it also accepts foster applications and sells merchandise to raise funds. The site encourages adopting a rescue dog instead of buying from puppy mills."
+  "about": "Hooves and Hounds Rescue and Rehab Sanctuary is a privately run rescue in Sheridan, Texas that takes in dogs, cats and horses and lists each group of animals separately on its website for adoption. It is a 501(c)(3) charity supported entirely by private donations, and it also accepts foster applications and sells merchandise to raise funds. The site encourages adopting a rescue dog instead of buying from puppy mills.",
+  "adopt_url": "https://www.hoovesandhoundsrescue.com/adoption",
+  "apply_url": "https://www.hoovesandhoundsrescue.com/adoption",
+  "foster_url": "https://www.hoovesandhoundsrescue.com/foster",
+  "volunteer_url": "https://www.hoovesandhoundsrescue.com/volunteer",
+  "home_visit": false,
+  "requirements": [
+   "Detailed application and interview",
+   "Vet is called to confirm current and past pets are vaccinated and spayed or neutered",
+   "Adopters commit to keeping the animal for life"
+  ],
+  "process": [
+   "Fill out the detailed adoption application",
+   "Interview with the rescue",
+   "Vet reference check",
+   "Meet the animal",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
   "city": "Danbury",
   "ein": "562499143",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Noah's Ark Bayou Sanctuary",
   "url": "https://www.nabstx.com/",
-  "adopt_url": "https://www.nabstx.com/",
+  "adopt_url": "https://www.nabstx.com/ready-to-adopt.html",
   "donate_url": "https://www.nabstx.com/",
   "animals": "Dogs",
   "focus": "Dogs rescued from kill shelters that use gas euthanasia",
@@ -22118,7 +22149,13 @@
    "Dog sponsorship",
    "Service dog training program"
   ],
-  "about": "Noah's Ark Bayou Sanctuary, known as NABS, rescues dogs from kill shelters that use inhumane euthanasia methods such as gas and works to place them in loving homes. The dogs live in outdoor enclosures on a 330-acre site in Danbury, Texas, about 45 minutes south of Houston, which also shelters horses, donkeys and cows. The group offers an adopt-a-dog information section, monthly dog sponsorship, and publishes success stories from adopters."
+  "about": "Noah's Ark Bayou Sanctuary, known as NABS, rescues dogs from kill shelters that use inhumane euthanasia methods such as gas and works to place them in loving homes. The dogs live in outdoor enclosures on a 330-acre site in Danbury, Texas, about 45 minutes south of Houston, which also shelters horses, donkeys and cows. The group offers an adopt-a-dog information section, monthly dog sponsorship, and publishes success stories from adopters.",
+  "process": [
+   "Read the adopt a dog information and consider the 10 to 15 year commitment",
+   "Look at the available dogs on Petfinder",
+   "Contact the sanctuary about a dog",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
@@ -22689,20 +22726,20 @@
   "city": "Orange",
   "url": "http://www.savingninelives.org/",
   "animals": "Cats",
-  "focus": "spay/neuter, trap-neuter-return and transfer of adoptable cats to adoption centers",
+  "focus": "Spay/neuter and TNR for cats",
   "nonprofit": "501(c)(3)",
   "email_main": "contact@savingninelives.org",
   "services": [
-   "spay/neuter",
-   "trap-neuter-return",
-   "help for low-income and elderly pet owners"
+   "spay/neuter assistance",
+   "trap-neuter-return advocacy"
   ],
   "placed": "over 3,000 cats spayed or neutered",
   "state": "TX",
   "ein": "274688691",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "about": "Saving Nine Lives in Orange, Texas works to reduce the number of cats killed in animal control facilities. It offers spay and neuter help for neighborhood cats and low-income and elderly pet owners, and advocates for humane, low-cost and effective trap-neuter-return programs. Its site explains why it needs donations and gives an email contact."
  },
  {
   "org": "Katy's Dog Place",
@@ -23929,14 +23966,20 @@
   "org": "West Texas Diamonds in the RuFF",
   "ein": "472010599",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "city": "Odessa",
   "url": "https://dedesother.wixsite.com/diruff",
   "adopt_url": "https://dedesother.wixsite.com/diruff/adoptables",
   "animals": "Dogs, Cats, Livestock and exotics",
   "serves": "West Texas",
-  "about": "West Texas Diamonds in the RuFF is an animal rescue group serving West Texas. It takes in animals that are hurt, sick, lost, found or abandoned, helps reunite pets with owners, and pays for vet care, spay or neuter and vaccinations. Its website lists adoptable dogs and puppies, cats and kittens, and livestock and exotic animals, and shares pet-health notes on vaccines and spaying."
+  "about": "West Texas Diamonds in the RuFF is an animal rescue group serving West Texas. It takes in animals that are hurt, sick, lost, found or abandoned, helps reunite pets with owners, and pays for vet care, spay or neuter and vaccinations. Its website lists adoptable dogs and puppies, cats and kittens, and livestock and exotic animals, and shares pet-health notes on vaccines and spaying.",
+  "process": [
+   "Look through the adoptable dogs, cats and livestock pages",
+   "Click a photo to read the animal's temperament and needs",
+   "Contact the group",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
@@ -26230,8 +26273,13 @@
   "state": "TX",
   "ein": "822477226",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Contact the rescue by email about a dog or cat",
+   "Meet the animal",
+   "Adopt"
+  ]
  },
  {
   "org": "Ana's Safe Haven Rescue",
@@ -26303,15 +26351,24 @@
   "url": "https://www.streetdogsoftulecreek.com/",
   "adopt_url": "https://www.streetdogsoftulecreek.com/available-dogs-for-adoption",
   "animals": "Dogs",
-  "phone": "806-729-9882",
+  "phone": "(806) 729-9882",
   "email_main": "office@streetdogsoftulecreek.com",
   "zip": "79088",
   "about": "Street Dogs of Tule Creek is a dog rescue in Tulia, Texas that rescues, rehabilitates and rehomes abandoned and stray dogs. It also advocates for laws that hold people accountable for abandonment and irresponsible surrender, and recruits foster homes for dogs in its care.",
   "state": "TX",
   "ein": "932009567",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "View the available dogs page",
+   "Email the office about a dog",
+   "Apply to foster or adopt",
+   "Meet the dog and adopt"
+  ],
+  "volunteer_roles": [
+   "fostering"
+  ]
  },
  {
   "org": "Texas Animal Rescue Rehab",
@@ -26401,8 +26458,15 @@
   "state": "TX",
   "ein": "201502600",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "meet": "Meet dogs at adoption events at Hollywood Feed stores in Dallas.",
+  "process": [
+   "Complete the online application",
+   "An adoption counselor is assigned to answer your questions",
+   "Meet the dog at an event or from foster",
+   "Adopt"
+  ]
  },
  {
   "org": "Small Chance Rescue",

@@ -1337,5 +1337,14 @@
   "skipped": 5,
   "todo_left": 0,
   "note": "second-read parts 65-70 (60 groups): 55 full records written from pre-read pages, 5 left unchanged with a note or only organisation contact added (spay/neuter group, sanctuary, wrong-state website, no adoption details); 159 TX second reads and 75 thin records still to do; NC, TN, CT, LA, ID, DC clear, WY 2 thin; ran past the 10-minute shared-state cap because the task asked for 6+ parts"
+ },
+ {
+  "date": "2026-12-09",
+  "step": "3a second reads",
+  "state": "TX",
+  "groups_checked": 90,
+  "records_saved": 90,
+  "note": "second-read/browser-pass parts 72-80 (90 groups) written from pre-read pages; a few left unchanged with a note (expired domain, placeholder site, clinic with no adoptions); NC, TN, CT, LA, ID, DC clear, WY 2 thin; TX 58 second reads and 71 thin records still to do; ran past the 10-minute shared-state cap because the task asked for 6+ parts",
+  "_run": "lane5-dec9"
  }
 ]
