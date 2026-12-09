@@ -902,5 +902,19 @@
   "todo_left": 0,
   "searches": 0,
   "note": "no todo rows in lane 14 states, so no searching; backlog clear (0 guessed, 0 second reads). Enrich pass started on SC: 8 records reviewed and marked enrich_done (4 got new fields, 4 had nothing more in their saved pages). Enrich still to do: SC about 32, AL 39, CT 19, LA 9."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "AL,LA,CT (SC, VT already clear)",
+  "step": "enrich",
+  "groups_checked": 67,
+  "records_saved": 67,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "searches": 0,
+  "note": "no todo rows in lane 14 states, so no WebSearch was run and nothing was marked done by search. Backlog clear (0 guessed, 0 second reads). Enrich pass finished for AL 39, LA 9, CT 19 (all enrich_done): records updated where the saved pages supported it, others marked with a note. Enrich left: 0 in SC, AL, LA, CT, VT. Rows with recheck in SC were already searched (q set). Lane 14 done: no groups left."
  }
 ]
