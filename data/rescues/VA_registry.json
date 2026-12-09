@@ -86,7 +86,9 @@
   "city": "Virginia Bch",
   "ein": "030394737",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: saved pages hold only footer text for inner pages; no adoption steps available"
  },
  {
   "name": "ISLAND DOG RESCUE ADOPTION NETWORK",
@@ -370,7 +372,9 @@
    "givebutter.com (donation page)",
    "chewy.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "SWANSBORO CATS RVA",
@@ -438,7 +442,8 @@
   "name": "MARLEES MISFITS",
   "city": "Alexandria",
   "ein": "993487876",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "MOTHER OF KITTENS",
@@ -534,7 +539,8 @@
   "city": "Alexandria",
   "ein": "471100639",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "UNIQUE FOUNDATION INC",
@@ -1249,7 +1255,9 @@
    "adoptapet.com",
    "bestfriends.org"
   ],
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "enrich: only a blog from 2015-2016 saved; no adoption steps"
  },
  {
   "name": "SAVING ANIMALS FROM EUTHANISIA",
@@ -2082,7 +2090,9 @@
   "city": "N Chesterfld",
   "ein": "453570841",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "RICHMOND ANIMAL LEAGUE INC",
@@ -2166,7 +2176,8 @@
   "city": "Newport News",
   "ein": "451806861",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "OLD DOMINION RETRIEVER CLUB INC",
@@ -3589,7 +3600,8 @@
   "city": "Ashland",
   "ein": "541383931",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "TNRVA INC",
@@ -3824,7 +3836,8 @@
    "bestfriends.org",
    "wset.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "PURA PRIDE PRESERVE INC",
@@ -5484,7 +5497,8 @@
    "chewy.com",
    "nokillnetwork.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "BROOK HILL RETIREMENT CENTER FOR HORSES INC",
@@ -5537,7 +5551,9 @@
    "bestfriends.org",
    "adoptapet.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "HOMELESS ANIMALS RESCUE TEAM INC",
@@ -5907,7 +5923,8 @@
    "zeffy.com",
    "vdacs.virginia.gov"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "NORTHERN ACCOMACK COMMUNITY CATS",

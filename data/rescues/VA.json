@@ -2636,8 +2636,21 @@
   "state": "VA",
   "ein": "993487876",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "address": "109 South Alfred Street, Alexandria, VA 22314",
+  "zip": "22314",
+  "hours": "Mon 12-6, Tue closed, Wed-Fri 12-8, Sat 11-9, Sun 12-6",
+  "apply_url": "https://new.shelterluv.com/matchme/adopt/MPCC/Cat",
+  "foster_url": "https://new.shelterluv.com/matchme/foster/MPCC/Cat",
+  "donate_url": "https://www.mtpurrnoncatcafe.com/donation",
+  "process": [
+   "Visit the cat cafe lounge or the adopt page to meet the adoptable cats",
+   "Check which adoption application the cat you like requires",
+   "Submit that adoption application online"
+  ],
+  "sources": "High-risk shelters, owner surrenders and overcrowded cat rescues",
+  "special": "Cats considered less adoptable because of age, illness or injury"
  },
  {
   "org": "Tucker WRLD",
@@ -5727,8 +5740,18 @@
   "state": "VA",
   "ein": "205995074",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "address": "1314 Rugby Road, Mouth of Wilson, VA 24363",
+  "sources": "Dogs pulled from rural kill shelters",
+  "transport": "Quarantines dogs, then transports them to higher-population areas up north for adoption",
+  "process": [
+   "Submit the adoption or foster application on the website",
+   "Contact the rescue or schedule a tour to meet the animals"
+  ],
+  "volunteer_roles": [
+   "Volunteer-run by its board and volunteers"
+  ]
  },
  {
   "org": "Chesapeake Humane Society",
@@ -6045,7 +6068,7 @@
    "deworming",
    "flea treatment"
   ],
-  "meet": "All kittens live in foster homes; there are no kittens at the clinic and people are asked not to stop by for kitten information.",
+  "meet": "Kittens live in foster homes; meet one by appointment after your application is approved.",
   "email_main": "ctknadoptions@gmail.com",
   "services": [
    "low-cost spay/neuter clinic for non-profit rescues and feral cats",
@@ -6056,8 +6079,17 @@
   "state": "VA",
   "ein": "451806861",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Email the adoptions address; do not call or stop by the clinic about kittens",
+   "Fill out an adoption application",
+   "Once approved, set up a visit to meet a kitten",
+   "Take the kitten home when it is fixed, or the same day for some kittens"
+  ],
+  "requirements": [
+   "Application must be approved before meeting a kitten"
+  ]
  },
  {
   "org": "Pugs U Gotta Save (P.U.G.S.)",
@@ -6149,8 +6181,18 @@
   "state": "VA",
   "ein": "471100639",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "phone": "(202) 350-1149",
+  "mailing": "PO Box 7084, Alexandria, VA 22307",
+  "zip": "22307",
+  "events_url": "https://www.trainingrescuedogs.org/info/events",
+  "foster_url": "https://www.trainingrescuedogs.org/info/",
+  "requirements": [
+   "Training is required under the adoption contract, with one of the rescue's approved trainers"
+  ],
+  "foster_terms": "Fosters are paired with an experienced trainer or behaviorist who builds an individualized training plan for the dog",
+  "special": "Shepherds passed over by other organizations, matched to adopters individually"
  },
  {
   "org": "Saver of Souls Pet Rescue",
@@ -6314,7 +6356,8 @@
   "hold_deposit": "$35 deposit for unaltered pets",
   "services": [
    "low-cost vet clinic",
-   "humane education programs"
+   "humane education programs",
+   "spay and neuter clinic"
   ],
   "about": "Lynchburg Humane Society is a nonprofit animal shelter at 1211 Old Graves Mill Road in Lynchburg, Virginia that adopts out dogs, cats and small animals. Adoptions include spay or neuter surgery, a microchip, an engraved ID tag, initial vaccines and a free or discounted vet wellness visit, and unaltered pets carry a $35 deposit. The shelter is open every day, with later hours on weekdays. It also runs a vet clinic, humane education programs for children and volunteer opportunities for people 16 and older.",
   "process": [
@@ -6325,8 +6368,10 @@
   "state": "VA",
   "ein": "540570901",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "meet": "Visit the adoption center during posted hours to meet the dogs, cats and small animals.",
+  "special": "Multiple-pet discount: 20% off the second dog when adopting two dogs (not during adoption specials)"
  },
  {
   "org": "Hanover Humane Society",
@@ -6355,8 +6400,48 @@
   "state": "VA",
   "ein": "541383931",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Complete the online, animal-specific adoption application",
+   "Rental verification: volunteers may contact your landlord",
+   "Veterinary check on current and past pets",
+   "Personal reference check (non-relatives)",
+   "A volunteer contacts you within 7 days to arrange a no-obligation meet-and-greet",
+   "Pay the adoption fee and take the pet home"
+  ],
+  "fees": "Adoption fees start at $125 for cats and $175 for dogs",
+  "fee_table": [
+   {
+    "who": "Cats",
+    "fee": "from $125"
+   },
+   {
+    "who": "Dogs",
+    "fee": "from $175"
+   }
+  ],
+  "included": [
+   "Spay or neuter",
+   "Microchip",
+   "Health screening and heartworm test (dogs) or FeLV/FIV test (cats)",
+   "Rabies and age-appropriate vaccines",
+   "Flea and parasite treatment",
+   "One month of pet insurance"
+  ],
+  "requirements": [
+   "Landlord verification for renters",
+   "Pets in the home must be spayed/neutered and current on vaccines and heartworm prevention",
+   "Vet records show annual care",
+   "Personal references who are not relatives"
+  ],
+  "home_visit": true,
+  "email_main": "info@hanoverhumanesociety.org",
+  "volunteer_roles": [
+   "Dog care",
+   "Cat care at the PetSmart adoption center",
+   "Foster care"
+  ]
  },
  {
   "org": "Caring For Creatures Foundation",
@@ -6425,15 +6510,16 @@
   "nonprofit": "501(c)(3)",
   "about": "League for Animal Protection is an all-volunteer, no-kill rescue based out of Fincastle, Virginia that saves and rehomes dogs and cats for the Roanoke Valley. Its site lists adoptable pets with personality, coat, health and household-compatibility notes. People interested in a pet send the contact form naming the animal, and the group says it will call within one business day. It takes donations by mail to its PO Box or through PayPal.",
   "process": [
-   "Browse the current adoptable dogs and cats on the site",
-   "Use the contact form naming the animal you want to adopt",
-   "A volunteer calls you within one business day"
+   "Browse the adoptable pets on the site",
+   "Call, or use the contact form and name the animal you are interested in",
+   "The rescue responds to your inquiry"
   ],
   "state": "VA",
   "ein": "541677579",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "special": "All-volunteer, no-kill group serving the Roanoke Valley"
  },
  {
   "org": "Fancy Cats & Dogs Rescue Team",
