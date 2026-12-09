@@ -1482,5 +1482,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 8 done: no groups left. WI 0 todo/guessed/rereads/enrich. Pre-read states VA NJ MD KS MS NH have 0 todo; their remaining reread/enrich items belong to search lanes 19, 9, 21, 12, so not touched."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "MS",
+  "step": "enrich pass",
+  "groups_checked": 9,
+  "records_saved": 9,
+  "with_page": null,
+  "name_only": null,
+  "existing": 8,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "lane 8: 0 todo in WI/VA/NJ/MD/KS/MS/NH, no pre-read parts left. Only backlog found was 9 thin MS records (MS is search lane 12's state, touched anyway since it is in lane 8's pre-read list); all 9 marked enrich_done, 0 enrich left. Some pages gave no adoption steps/contact (For Pet's Sake, Roadside), left as is."
  }
 ]

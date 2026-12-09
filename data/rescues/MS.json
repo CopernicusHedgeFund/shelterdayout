@@ -334,8 +334,13 @@
   ],
   "state": "MS",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "http://form.jotform.com/213568528071156",
+  "foster_url": "http://form.jotform.com/213570586391158",
+  "volunteer_url": "https://hopefulheartsanimalrescue.org/contact-us",
+  "foster_based": true,
+  "meet": "After the application is submitted, the rescue sets up an adoption meeting."
  },
  {
   "ein": "872424389",
@@ -582,7 +587,7 @@
   "state": "MS",
   "org": "Riff Raff Sanctuary",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://riffraffsanctuary.com",
   "adopt_url": "https://riffraffsanctuary.com/adoptable-animals",
@@ -590,7 +595,8 @@
   "animals": "Dogs, other",
   "focus": "senior and special-needs animals with lifetime placement",
   "founded": 2020,
-  "about": "Riff Raff Sanctuary is a nonprofit animal sanctuary for unwanted and hard-to-place animals that began as a South Carolina rescue in 2020 and moved to Mississippi in 2025. It now works as a limited sanctuary: dogs and horses can be adopted, and those who cannot be responsibly placed stay as permanent residents. Intake is limited to surrenders or animal control seizures so every animal keeps its place."
+  "about": "Riff Raff Sanctuary is a nonprofit animal sanctuary for unwanted and hard-to-place animals that began as a South Carolina rescue in 2020 and moved to Mississippi in 2025. It now works as a limited sanctuary: dogs and horses can be adopted, and those who cannot be responsibly placed stay as permanent residents. Intake is limited to surrenders or animal control seizures so every animal keeps its place.",
+  "city": "Jackson"
  },
  {
   "ein": "472396939",
@@ -598,7 +604,7 @@
   "org": "Big River Animal Society",
   "city": "Olive Branch",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.bigriveranimalsociety.com/",
   "apply_url": "https://www.bigriveranimalsociety.com/adoption-application/",
@@ -608,7 +614,19 @@
   "nonprofit": "501(c)(3)",
   "email_main": "bigriveranimalsociety@gmail.com",
   "phone": "901-491-7474",
-  "about": "Big River Animal Society in Olive Branch, Mississippi runs Southern Akita Rescue Alliance and is working toward a permanent sanctuary modelled on Best Friends Animal Society, seeking at least 100 acres in northwest Mississippi or southwest Tennessee. It aims to give temporary refuge and rehabilitation to animals and a lasting home to those seen as unadoptable because of age or disability. Adopters apply through a multi-step online application."
+  "about": "Big River Animal Society in Olive Branch, Mississippi runs Southern Akita Rescue Alliance and is working toward a permanent sanctuary modelled on Best Friends Animal Society, seeking at least 100 acres in northwest Mississippi or southwest Tennessee. It aims to give temporary refuge and rehabilitation to animals and a lasting home to those seen as unadoptable because of age or disability. Adopters apply through a multi-step online application.",
+  "process": [
+   "Complete the multi-step online adoption application, which covers your household, home and pets",
+   "Give your veterinarian's details and three personal references",
+   "Read and agree to the adoption application agreement",
+   "Wait for Big River Animal Society to review the application and be in touch"
+  ],
+  "requirements": [
+   "three references",
+   "veterinarian information",
+   "landlord allows pets if renting",
+   "describe yard, fencing and where the pet will stay day and night"
+  ]
  },
  {
   "ein": "274875144",
@@ -643,7 +661,7 @@
   "org": "Southern Jewel Dog Rescue",
   "city": "Olive Branch",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.southernjeweldogrescue.com/",
   "adopt_url": "https://www.southernjeweldogrescue.com/adoptable-pets",
@@ -657,7 +675,18 @@
   "sources": "shelters, pounds, strays and owner surrenders",
   "transport": "Dogs are placed locally and in the northeastern states.",
   "surrender": "Takes dogs from individuals who wish to surrender them",
-  "serves": "Mississippi, Tennessee and the northeastern states"
+  "serves": "Mississippi, Tennessee and the northeastern states",
+  "process": [
+   "Look through the adoptable dogs on the website",
+   "Send in the pet application",
+   "Talk with the rescue by phone so it can match you with the right dog",
+   "Adopt a dog that has been vetted and spayed or neutered"
+  ],
+  "mailing": "PO Box 1909, Olive Branch, MS 38654",
+  "zip": "38654",
+  "volunteer_roles": [
+   "fostering"
+  ]
  },
  {
   "ein": "454809806",
@@ -787,7 +816,7 @@
   "org": "Tired Dog Rescue",
   "city": "Gulfport",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://tireddogrescue.org",
   "adopt_url": "https://tireddogrescue.org/adopt-a-dog/",
@@ -821,7 +850,8 @@
    "fecal test",
    "spay/neuter",
    "microchip"
-  ]
+  ],
+  "apply_url": "https://tireddogrescue.org/adopt-a-dog/"
  },
  {
   "ein": "273075716",
@@ -916,7 +946,7 @@
   "org": "Erin Regan Animal Sanctuary and Rescue",
   "city": "Picayune",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.erinregananimalsanctuary.com/",
   "adopt_url": "https://www.erinregananimalsanctuary.com/adopt.html",
@@ -937,7 +967,11 @@
   "requirements": [
    "documented veterinary history",
    "not first-time pet owners"
-  ]
+  ],
+  "mailing": "PO Box 1012, Picayune, MS 39466",
+  "zip": "39466",
+  "apply_url": "https://www.erinregananimalsanctuary.com/adopt.html",
+  "surrender": "Usually unable to take owner surrenders; accepts animals case by case, prioritizing abandoned, injured, abused or neglected animals"
  },
  {
   "ein": "832157886",
@@ -1124,7 +1158,7 @@
   "volunteer_url": "https://roadsiderescuenetwork.org/?page_id=180",
   "donate_url": "https://roadsiderescuenetwork.org/donate",
   "events_url": "https://roadsiderescuenetwork.org/?page_id=2785",
-  "animals": "Dogs",
+  "animals": "Dogs, Cats",
   "focus": "Volunteer rescue of roadside and stray dogs, with transfers to northern rescues",
   "foster_based": true,
   "about": "Roadside Rescue Network is a volunteer group in Mississippi that rescues animals in need, mostly dogs. The site reports about 544 dogs and 8 cats rescued in 2022 and 388 dogs, 28 cats and 1 rabbit in 2023, plus more than 1,300 animals helped through networking and assisting community members. Dogs stay in foster homes for a few weeks to a few months while partner rescues find homes, and drivers move animals to northern rescues.",
@@ -1145,7 +1179,11 @@
   "addr_pass": "2026-12-07",
   "state": "MS",
   "source": "irs",
-  "checked_on": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "serves": "Lauderdale, Newton, Clarke and Neshoba counties, Mississippi",
+  "mailing": "PO Box 921, Marion, MS 39342",
+  "zip": "39342",
+  "foster_url": "https://roadsiderescuenetwork.org/?page_id=180"
  },
  {
   "ein": "415015290",
@@ -1169,7 +1207,12 @@
   "addr_pass": "2026-12-07",
   "state": "MS",
   "source": "irs",
-  "checked_on": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "process": [
+   "Look through the adoptable dogs shown on the website",
+   "Email the rescue with questions about adopting"
+  ],
+  "adopt_url": "https://rscaninerescue.org"
  },
  {
   "ein": "451990103",
