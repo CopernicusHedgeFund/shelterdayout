@@ -609,5 +609,16 @@
   "todo_left": 0,
   "note": "No todo rows in any lane-12 state. 7 second reads remain (IL 5: Riverbend Humane Society, Animal Rescue of Southern Illinois, Hope Pet Rescue, Friends of Petraits, Edgar County Humane Association; OH 2: Animal Adoption Foundation, BARK Animal Rescue). Their pre-read pages are empty or wrong. One search each showed only directories (Petfinder, Adopt a Pet, etc.), never the group's own site, so under the rule that only addresses seen in this run's search results may be opened, none was read. Records left unchanged with reread:true. Nothing saved from directories.",
   "_run": "lane12-s42"
+ },
+ {
+  "date": "2026-12-09",
+  "states": "OH IL MS UT WY",
+  "step": "backlog",
+  "groups_checked": 0,
+  "searches": 7,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "No todo rows in any lane-12 state. 7 second reads remain (IL 5, OH 2); their pre-read pages are empty (JS sites or wrong site). Searched each again by name: results were Petfinder, Adopt a Pet, GuideStar, Charity Navigator, nOkill only, no own-site address in any result, so nothing was opened or saved. Records left with reread:true.",
+  "_run": "lane12-s43"
  }
 ]
