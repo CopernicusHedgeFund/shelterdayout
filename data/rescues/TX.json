@@ -2226,10 +2226,11 @@
   "state": "TX",
   "ein": "332115274",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "mailing": "PO Box 15, Bagwell, TX 75412",
   "zip": "75412",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "special": "Focuses on Texas horse surrenders and livestock guardian dogs"
  },
  {
   "org": "Big Floof Foundation",
@@ -2259,14 +2260,19 @@
   "org": "RescuePawz, Inc.",
   "city": "San Antonio",
   "url": "https://rescuepawz.org",
-  "animals": "Cats",
+  "animals": "Cats, Dogs",
   "focus": "Colony cats",
   "state": "TX",
   "ein": "332801071",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "phone": "210-610-5515",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "services": [
+   "care for a colony of elderly and disabled cats",
+   "adopt-a-colony-cat contributions"
+  ],
+  "about": "RescuePawz is a San Antonio, Texas, animal rescue whose mission is compassionate care and shelter for animals in need. It lists cats and dogs for adoption and cares for a colony of elderly, disabled and medically fragile cats, with a program that lets supporters contribute toward the colony's food and veterinary care."
  },
  {
   "org": "Ghosts Mission Rescue",
@@ -2328,8 +2334,10 @@
   "state": "TX",
   "ein": "333465360",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_based": true,
+  "about": "That Crazy Dog Lady is a nonprofit puppy rescue in Kilgore, Texas, built on a network of foster homes, transport volunteers and community support. It works in areas with little or no access to animal control or shelters, getting vulnerable puppies veterinary care, foster placement and safe transport to trusted rescue partners, and is funded by donations."
  },
  {
   "org": "Magnolia Animal Rescue",
@@ -2357,9 +2365,13 @@
   "state": "TX",
   "ein": "334027240",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "phone": "512-694-1369",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "services": [
+   "rescue and boarding",
+   "transport of adopted animals"
+  ]
  },
  {
   "org": "Casa Xolo Foundation",
@@ -2379,8 +2391,15 @@
   "state": "TX",
   "ein": "334033366",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "founded": 2025,
+  "volunteer_roles": [
+   "community events and pop-ups",
+   "program committees",
+   "hands-on projects at its future rescue space"
+  ],
+  "special": "Preparing to open its first physical animal rescue space in San Antonio"
  },
  {
   "org": "Dreaming of Furever Animal Rescue",
@@ -2400,8 +2419,9 @@
   "state": "TX",
   "ein": "334040656",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "nonprofit": "501(c)(3)"
  },
  {
   "org": "Ashley's Animal Haven Rescue and Sanctuary",
