@@ -8311,8 +8311,14 @@
   "animals": "Dogs",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Rags To Tags Rescue and Sanctuary is a 501(c)(3) in Richmond, Texas working in Fort Bend County on the problem of dumped dogs. It finds forever homes for dogs and also keeps a sanctuary for harder-to-place dogs and those needing long-term care. The site lists dogs, a calendar of fundraising events and ways to help.",
+  "focus": "dumped dogs in Fort Bend County, sanctuary for hard-to-place dogs",
+  "nonprofit": "501(c)(3)",
+  "email_main": "info@ragstotagsrescue.com",
+  "serves": "Fort Bend County, Texas",
+  "special": "long-term care and hard-to-place dogs"
  },
  {
   "ein": "992076640",
@@ -8322,24 +8328,59 @@
   "donate_url": "https://www.sylviaspromiserescue.org/donate",
   "volunteer_url": "https://www.sylviaspromiserescue.org/volunteer",
   "animals": "Dogs",
-  "serves": "Adopts across 13 states from Texas and Pennsylvania",
+  "serves": "13 states",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Sylvia's Promise Rescue is a dog rescue based in Texas and Pennsylvania that adopts to people in 13 states and says it has rescued over 2,500 dogs. Its site shows available dogs with age, breed and temperament notes, and has adopt, donate and volunteer-and-foster pages with rescue stories.",
+  "focus": "dogs adopted across 13 states",
+  "placed": "over 2,500 dogs rescued",
+  "adopt_area_rule": "adopts in 13 states",
+  "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/?shelterR"
  },
  {
   "ein": "992407816",
   "org": "Paws for Progress",
   "city": "Ladonia",
   "url": "https://pawsforprogressladonia.org",
-  "adopt_url": "https://pawsforprogressladonia.org/adoption-process",
+  "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/us/tx/lad",
   "email_main": "pawsladonia@gmail.com",
-  "phone": "(214) 924-4059",
+  "phone": "214-924-4059",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Paws for Progress in Ladonia, Texas is a foster-based 501(c)(3) rescue for dogs and cats, providing medical care, food, training and socialization before adoption. Its adoption page lists fees for in-state and out-of-state adopters, with transport included for out-of-state fees, and an online questionnaire for dogs and one for cats.",
+  "animals": "Dogs, Cats",
+  "focus": "foster-based dogs and cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "fees": "Dog $225 in Texas, $425 outside Texas; cat $125 in Texas, $295 outside Texas (outside fees include transport)",
+  "fee_table": [
+   {
+    "who": "Dog, in Texas",
+    "fee": "$225"
+   },
+   {
+    "who": "Dog, outside Texas (with transport)",
+    "fee": "$425"
+   },
+   {
+    "who": "Cat, in Texas",
+    "fee": "$125"
+   },
+   {
+    "who": "Cat, outside Texas (with transport)",
+    "fee": "$295"
+   }
+  ],
+  "apply_url": "https://pawsforprogressladonia.org/adoption-process",
+  "transport": "transport included in out-of-state adoption fees",
+  "process": [
+   "Complete the adopter questionnaire for a dog or a cat",
+   "The rescue contacts you to answer questions about the process and the pet"
+  ]
  },
  {
   "ein": "992463363",
@@ -8349,12 +8390,30 @@
   "adopt_url": "https://centraltexaslittledogrescue.org/available-dogs/",
   "apply_url": "https://centraltexaslittledogrescue.org/how-to-adopt/",
   "animals": "Dogs",
-  "focus": "small dogs",
+  "focus": "small dogs under 25 pounds",
   "nonprofit": "501(c)(3)",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Central Texas Little Dog Rescue is a volunteer-run 501(c)(3) in Round Rock started to serve the North Austin area's smallest dogs, mostly those under 25 pounds. It spays or neuters and microchips every animal, and adopts to adults 21 and older within about 50 miles of Austin. Matches are first-come, best-fit, beginning with an adoption application.",
+  "requirements": [
+   "adopter 21 years or older"
+  ],
+  "adopt_area_rule": "generally within 50 miles of Austin, Texas",
+  "included": [
+   "vaccines as needed",
+   "spay/neuter",
+   "dental if needed",
+   "heartworm test",
+   "deworming",
+   "microchip"
+  ],
+  "serves": "Central Texas, within about 50 miles of Austin",
+  "process": [
+   "Submit an adoption application",
+   "Matches are made first-come, best-fit for the dog and your family"
+  ]
  },
  {
   "ein": "992747032",
@@ -8364,8 +8423,12 @@
   "phone": "(917) 612-5908",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Blueberry Hill Farm and Rescue in Dallas is a registered 501(c)(3) rescue and sanctuary for abandoned, abused and neglected animals. Its mission is to rescue, rehabilitate and rehome animals and to advocate for their well-being. The site is still being filled in.",
+  "animals": "Dogs, Cats",
+  "focus": "rescue and sanctuary for abused and neglected animals",
+  "nonprofit": "501(c)(3)"
  },
  {
   "ein": "993518899",
@@ -8378,11 +8441,26 @@
   "email_main": "rescueatxdogs@gmail.com",
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
-  "focus": "dogs from shelters and streets",
+  "focus": "shelter and street dogs, foster-based",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Rescue ATX Dogs is a registered 501(c)(3) in Austin that helps dogs from shelters and the street, relying on foster homes. Adopters apply through its Petfinder listing, then go through a call with a director, reference checks and a home check. The site also has foster, volunteer and matchmaking pages.",
+  "foster_based": true,
+  "volunteer_url": "https://www.rescueatxdogs.org/volunteer",
+  "home_visit": true,
+  "requirements": [
+   "vet reference from adopters who have pets",
+   "resident pets spayed or neutered, vaccinated, on preventatives and microchipped",
+   "home check with all household members"
+  ],
+  "process": [
+   "Fill out the adoption interest form",
+   "Have an initial call with a director",
+   "Vet and personal references are checked",
+   "A director does an in-person or virtual home check"
+  ]
  },
  {
   "ein": "993663251",
@@ -8392,8 +8470,17 @@
   "animals": "Cats",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Spicy Whiskers Rescue in Fort Worth is a cat rescue that lists adoptable cats and foster opportunities through Shelterluv. Beyond adoption it runs trap-neuter-return and a vaccine clinic, and its FAQ covers location, surrenders and medical care.",
+  "focus": "cats, TNR and vaccine clinic",
+  "adopt_url": "https://www.shelterluv.com/matchme/adopt/SWCR/Cat",
+  "foster_url": "https://www.shelterluv.com/matchme/foster/SWCR/Cat",
+  "services": [
+   "trap-neuter-return",
+   "vaccine clinic"
+  ],
+  "serves": "Fort Worth, Texas"
  },
  {
   "ein": "994598379",
@@ -8402,12 +8489,27 @@
   "url": "https://workdogrescue.org",
   "adopt_url": "https://workdogrescue.org/animal-category/dogs/",
   "apply_url": "https://workdogrescue.org/ready-to-adopt/",
-  "foster_url": "https://workdogrescue.org/foster/",
+  "foster_url": "https://new.shelterluv.com/matchme/foster/WKDG/Dog",
   "animals": "Dogs",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "WRK Dog Rescue and Rehabilitation, also called Work Dog Rescue, is a foster-dependent dog rescue in Lockhart, Texas that lists about 22 dogs and puppies and asks for foster help because of limited space. Adopters must be 21, accept a home visit and show their pets are vaccinated and fixed. The local adoption fee is $350.",
+  "focus": "foster-dependent dog rescue",
+  "foster_based": true,
+  "fees": "Local adoption fee $350",
+  "requirements": [
+   "at least 21 years old with stable rental history",
+   "home visit, in person or virtual",
+   "all pets indoor",
+   "current pets up to date on vaccines and preventatives and spayed or neutered",
+   "proof that dogs are allowed where you live"
+  ],
+  "home_visit": true,
+  "volunteer_url": "https://workdogrescue.org/volunteer/",
+  "donate_url": "https://checkout.shelterluv.com/donate/WKDG",
+  "serves": "Lockhart and Central Texas"
  },
  {
   "ein": "994775999",
@@ -8422,22 +8524,58 @@
   "animals": "Dogs, Cats",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Cafe House Animal Rescue in Boerne, Texas is an appointment-based rescue that lists available dogs, cats and special animals and has a foster program. Adopters must be 18, apply with one form per animal, and an application does not guarantee approval.",
+  "focus": "dogs, cats and special animals",
+  "phone": "830-446-3374",
+  "zip": "78006",
+  "hours": "appointment based",
+  "requirements": [
+   "adopter must be 18 or older",
+   "one application per animal"
+  ]
  },
  {
   "ein": "995074088",
   "org": "Frankie's House Animal Rescue",
   "city": "Waxahachie",
   "url": "https://frankieshouse.org/",
-  "adopt_url": "https://frankieshouse.org/dog-adoption/",
-  "apply_url": "https://frankieshouse.org/adoption-process/",
+  "adopt_url": "https://frankieshouse.org/adoption-process/",
+  "apply_url": "https://frankieshouse.org/dog-adoption/",
   "foster_url": "https://frankieshouse.org/dog-foster/",
   "animals": "Dogs, Cats",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Frankie's House Animal Rescue in Waxahachie, Texas rescues, rehabilitates and rehomes dogs and cats. Its site lists featured dogs and cats and has pages for adoption fees, the adoption process, and separate dog and cat adoption and foster applications. Dog fees run from $100 for dogs aged nine and up to $225 for the youngest puppies.",
+  "focus": "dogs and cats",
+  "fees": "Dogs $100 to $225 depending on age",
+  "fee_table": [
+   {
+    "who": "Puppies 0 to 2 months",
+    "fee": "$225"
+   },
+   {
+    "who": "Puppies 3 months to 2 years",
+    "fee": "$200"
+   },
+   {
+    "who": "Dogs 2 to 5 years",
+    "fee": "$175"
+   },
+   {
+    "who": "Dogs 5 to 9 years",
+    "fee": "$150"
+   },
+   {
+    "who": "Dogs 9 years and up",
+    "fee": "$100"
+   }
+  ],
+  "volunteer_url": "https://frankieshouse.org/apply-to-volunteer/",
+  "serves": "Waxahachie and North Texas"
  },
  {
   "state": "TX",
