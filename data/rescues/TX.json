@@ -3469,15 +3469,15 @@
   "serves": "Texas only; does not adopt out of state",
   "about": "Sally's Rescue in Southlake, Texas typically rescues small dogs, pure or mixed breed, one year or older and weighing 25 pounds or less. Its dogs are chosen from two high-kill shelters in Southern California, then boarded, fully vetted, given a clean bill of health and groomed before they are offered for adoption. The group does not adopt to people outside Texas. Anyone hoping to adopt a small rescue dog in the Dallas Fort Worth area can request an application by email and see the group's FAQs.",
   "process": [
-   "Look at the dogs posted on the website or social pages",
-   "Email the rescue to request an adoption application",
-   "Return the application for review",
-   "Adopt the dog once approved (Texas adopters only)"
+   "Follow the rescue on Instagram and Facebook to see each dog as it is pulled from a shelter",
+   "Email the rescue to ask for an adoption application",
+   "Dogs are mostly adopted out through rescue-only pet shops that partner with the group",
+   "Texas adopters only; the group does not adopt out of state"
   ],
   "email_main": "sallysrescuelosangeles@gmail.com",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -3615,18 +3615,18 @@
   "wishlist_url": "https://www.h3rdogrescue.org/donate",
   "about": "H3R Dog Rescue, also known as Heeler Houla House Rescue, is a foster-home-based dog rescue in the Dallas-Fort Worth area of Texas. It focuses on herding breed dogs, and sometimes helps other animals as well. Many dogs come out of shelters and go straight into volunteer foster homes, where they get vet care before adoption. Adopters apply, go through vet and home checks, meet the dog, and sign a contract; the group may check in after adoption.",
   "process": [
-   "Choose a dog and fill out the adoption application",
-   "Team reviews it, calls your vet and does a home check",
-   "One-on-one meet and greet once the board approves",
-   "Sign the adoption contract and pay the dog's adoption donation",
-   "The rescue may check in after adoption"
+   "Pick a dog and fill out the adoption application",
+   "The team calls your current vet for a reference and does a home check",
+   "Once the board approves, meet the dog one-on-one, usually along with the home check",
+   "Sign the adoption contract and complete the adoption"
   ],
   "foster_terms": "Foster application, vet reference and home check; the rescue arranges vet visits and can supply items as needed",
   "ein": "462945240",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.h3rdogrescue.org/adoption"
  },
  {
   "org": "Furry Friends Animal Rescue",
@@ -3845,8 +3845,10 @@
   "ein": "464747911",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "adopt_url": "http://www.petfinder.com/pet-search?shelter_id=TX1900",
+  "sources": "Works with other non-profits, rescues and shelters; includes dogs from a hoarding case in Llano, Texas"
  },
  {
   "org": "Comanche All Pets Alive (CAPA)",
@@ -4176,7 +4178,7 @@
   "adopt_url": "https://www.catnipcasa.org/adopt-foster/adopted/",
   "animals": "Cats",
   "focus": "Pet respite care and special needs and senior cats",
-  "special": "Special needs and senior cats; feral cats that may never be tame",
+  "special": "Special needs and senior cats; feral cats that may never be tame; pet respite care",
   "services": [
    "Pet respite care",
    "Trap-neuter-return"
@@ -4189,8 +4191,10 @@
   "ein": "474973006",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "paused": "Notice on site (seen 2026-12-09): as of Nov 26, 2026 it is no longer a Texas nonprofit corporation and will no longer be a 501(c)(3) on or before Dec 31, 2026; foster homes still care for the listed cats and asks not to be contacted about taking cats",
+  "surrender": "Does not take owner surrenders; recommends Rehome"
  },
  {
   "org": "El Paso Pug Rescue",
@@ -4408,8 +4412,26 @@
   "ein": "612116703",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Fill out the adoption application listed with the dog you want (one application only, even for several dogs)",
+   "The rescue checks your references",
+   "A volunteer completes a home inspection",
+   "Matches are based on fit, not first come first served; expect 3 to 4 weeks for processing"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "Reference checks",
+   "Home inspection by a volunteer",
+   "One application per household"
+  ],
+  "included": [
+   "Heartworm tested",
+   "Spayed or neutered",
+   "Up to date vaccines",
+   "Microchipped"
+  ]
  },
  {
   "org": "Animal Rescue Connections",
@@ -4472,8 +4494,17 @@
   "ein": "742183658",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Read about greyhounds and lurchers and the site's FAQ to see if the breed suits you",
+   "Submit the online adoption application",
+   "The director contacts each applicant; a home visit or virtual home visit follows",
+   "Once approved, travel to Lubbock to meet and pick up your dog"
+  ],
+  "fees": "Adoption fee $200",
+  "home_visit": true,
+  "adopt_area_rule": "Out-of-area applicants get a virtual home visit but usually travel to Lubbock to pick up the dog"
  },
  {
   "org": "Charlyne's Pound Puppies",
@@ -4487,8 +4518,9 @@
   "ein": "742729721",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "nonprofit": "501(c)(3)"
  },
  {
   "org": "North American Shar-Pei Rescue (NASPR)",
@@ -4556,8 +4588,12 @@
   "ein": "742982817",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "surrender": "Has a How to Surrender Your Dog page on its site",
+  "requirements": [
+   "Complete an adoption application (online form, PDF, Word or printable); APAC may deny any application"
+  ]
  },
  {
   "org": "Helping Hands Basset Rescue",
@@ -4702,8 +4738,17 @@
   "ein": "752722188",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "included": [
+   "Worming",
+   "Booster shot",
+   "Heartworm testing and treatment if required",
+   "FeLV/FIV testing",
+   "Rabies booster",
+   "Spay or neuter",
+   "Flea treatment"
+  ]
  },
  {
   "org": "Animal Allies of Texas",
@@ -5130,8 +5175,12 @@
   "ein": "800385916",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Look through the adoptable dogs on the site",
+   "Complete the adoption application (a separate Seniors for Seniors application exists)"
+  ]
  },
  {
   "org": "New Beginnings Animal Rescue",
@@ -5151,7 +5200,7 @@
   "ein": "800593630",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -5323,8 +5372,9 @@
   "ein": "812377110",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "volunteer_url": "https://www.animalcause.org/volunteer"
  },
  {
   "org": "Help Meowt C.A.R.E.S",
@@ -5500,7 +5550,7 @@
   "url": "https://dayofthedogs.org/",
   "adopt_url": "https://dayofthedogs.org/adopt/",
   "apply_url": "https://dayofthedogs.org/adoption-application/",
-  "foster_url": "https://dayofthedogs.org/foster-application/",
+  "foster_url": "https://dayofthedogs.org/foster/",
   "animals": "Dogs",
   "phone": "346-800-7387",
   "founded": 2016,
@@ -5514,7 +5564,7 @@
   "ein": "813592289",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -5616,8 +5666,19 @@
   "ein": "814222127",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Meet adoptable cats and kittens at the rescue's PetSmart adoption location in Plano",
+   "Download and complete the Awwdoption application"
+  ],
+  "partner_locations": [
+   {
+    "name": "PetSmart Plano",
+    "city": "Plano",
+    "when": "Feline adoptions every day"
+   }
+  ]
  },
  {
   "org": "TAGG Rescue (Texas Animal Guardian Group)",
@@ -5864,7 +5925,7 @@
   "state": "TX",
   "ein": "811274369",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -5875,7 +5936,7 @@
   "animals": "Dogs, Cats",
   "address": "1825 Airport Road, Rockwall, TX 75087",
   "zip": "75087",
-  "phone": "(972) 771-7750",
+  "phone": "972-771-7750",
   "email_main": "info@RockwallAdoptions.com",
   "hours": "Monday-Friday 9am-6pm, Saturday 9am-5pm, closed Sunday",
   "facebook_url": "https://facebook.com/RockwallAdoptions",
@@ -5896,7 +5957,7 @@
   "state": "TX",
   "ein": "813859689",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -5981,7 +6042,7 @@
   "adopt_url": "https://letlove.live/adopt/",
   "foster_url": "https://letlove.live/foster/",
   "animals": "Dogs, Cats",
-  "fees": "Kittens under 6 months $60-$100 plus $50 alter deposit if not fixed; cats over 6 months $90-$150, fixed and vaccinated",
+  "fees": "Kittens under 6 months $60-$100 plus $50 alter deposit if not fixed; cats over 6 months $90-$150 fixed and fully vaccinated",
   "founded": 2018,
   "placed": "over 3000 adoptions",
   "serves": "East Texas",
@@ -5994,7 +6055,7 @@
   "state": "TX",
   "ein": "824248565",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -6005,16 +6066,15 @@
   "foster_url": "https://whiskers-tails.org/foster/",
   "animals": "Dogs, Cats",
   "foster_based": true,
-  "fees": "$100 adoption fee",
+  "fees": "Adoption fee $100",
   "included": [
-   "spay/neuter",
-   "age-appropriate core vaccinations",
-   "microchip with registration",
-   "deworming",
-   "flea and tick prevention",
-   "30 days of behavior support"
+   "Spay/neuter",
+   "Age-appropriate core vaccinations",
+   "Microchip with registration",
+   "Deworming",
+   "Flea and tick prevention"
   ],
-  "email_main": "admin@whiskers-tails.org",
+  "email_main": "info@whiskers-tails.org",
   "phone": "432-279-0990",
   "services": [
    "low-cost spay/neuter clinic",
@@ -6023,16 +6083,18 @@
    "transport"
   ],
   "process": [
-   "Browse adoptable dogs and cats",
-   "Complete the adoption application",
-   "Meet your match and pay the adoption fee"
+   "Choose a pet from the adoptable dogs or cats pages",
+   "Fill out the application questionnaire for that pet",
+   "Staff contact you to schedule a meet and greet and review medical and behavior information",
+   "Take home your pet with an adoption packet of paperwork, medical records, microchip information and training tips"
   ],
   "about": "Whiskers and Tails is a foster-based dog and cat rescue in Midland that also runs a low-cost spay/neuter clinic for West Texas. Its stated aim is to cut pet overpopulation through affordable surgery, rescue, foster care and adoption. Adopting costs $100 and includes spay or neuter, core vaccines, a registered microchip, deworming, flea and tick prevention and 30 days of behavior support. The site also covers trap-neuter-return, owner surrender, a foster program and volunteering.",
   "state": "TX",
   "ein": "824437195",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "volunteer_url": "https://whiskers-tails.org/volunteer/"
  },
  {
   "org": "Guardians for the Animals",
@@ -6045,16 +6107,17 @@
   "email_main": "info@guardiansfortheanimals.org",
   "founded": 2018,
   "services": [
-   "community TNR",
-   "spay/neuter assistance",
-   "owner surrender requests"
+   "Free trap-neuter-return for the public",
+   "Spay/neuter request program",
+   "Owner surrender request form"
   ],
   "about": "Guardians for the Animals is a small foster-based cat rescue in Vidor serving Southeast Texas. It became official in 2018 and says it helps the underdogs of rescue, including cats it calls spicy, plus litters and orphaned kittens. Its programs include a maternity ward for mothers and kittens, kitten kindergarten, charm school for socializing, community TNR and spay and neuter services, and a medical program for sick cats.",
   "state": "TX",
   "ein": "824542106",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "surrender": "Has an owner surrender request form on its site"
  },
  {
   "org": "Animal Rescue Crusaders of Texas",
@@ -6286,8 +6349,14 @@
   "state": "TX",
   "ein": "831688416",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "meet": "Schedule a meet and greet by calling or texting the rescue's phone number.",
+  "included": [
+   "Spay/neuter",
+   "Current vaccinations",
+   "Microchip"
+  ]
  },
  {
   "org": "Texas Airedale Rescue Team",
@@ -6376,8 +6445,10 @@
   "state": "TX",
   "ein": "833389075",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "Spayed/neutered dogs $100",
+  "surrender": "Contact the foundation with the pet's age, gender, altered status, personality, weight, vaccination history, reason for surrender and pictures"
  },
  {
   "org": "Coastal Bend Cat Rescue",
@@ -6421,7 +6492,9 @@
   "nonprofit": "501(c)(3)",
   "email_main": "info@ntxcorgiconnection.org",
   "services": [
-   "assistance program for corgi owners with medical or spay/neuter costs"
+   "Rehome program",
+   "Spay/neuter assistance",
+   "Medical assistance for fosters and owners in need"
   ],
   "process": [
    "Email an adoption application to the rescue",
@@ -6432,7 +6505,7 @@
   "state": "TX",
   "ein": "833719537",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -6444,17 +6517,15 @@
   "animals": "Dogs, Cats",
   "serves": "North Texas",
   "process": [
-   "Look at the adoptable pets page",
-   "Fill in the adoption application, which is personalized for the adopter and pet",
-   "Talk with the rescue about that particular pet",
-   "Meet the pet and complete the adoption"
+   "Fill out the application for the pet you are interested in and chat with the rescue about that pet",
+   "Contact the rescue and set up a meet if possible"
   ],
   "surrender": "Contracts with owners to take their pets when the owner dies or moves to assisted living or hospice",
   "about": "Dreya's Place is a pet haven in Mansfield that contracts with owners to care for their pets when they die or move into assisted living, nursing care or hospice. Pets in its care, including former street dogs it has treated for heartworm, are listed as adoptable or almost adoptable. Adoption applications are tailored to the adopter and the pet, and the group asks applicants to talk with it about the particular animal. Applications for fostering and meeting pets are on its applications page.",
   "state": "TX",
   "ein": "833902204",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -6480,8 +6551,19 @@
   "state": "TX",
   "ein": "833928485",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "Adoption fee $300 in state; $550 out of state to cover transport",
+  "included": [
+   "Microchip",
+   "Up-to-date vaccinations",
+   "Spay/neuter (unless underage or medically unable)"
+  ],
+  "requirements": [
+   "Home visit by a team member",
+   "Spay/neuter contract within a year for dogs not yet fixed, with no litters"
+  ],
+  "transport": "Adult dogs are not transported out of Texas before being spayed or neutered"
  },
  {
   "org": "Lucky Two Times Animal Sanctuary and Advocacy Programs",
@@ -6496,7 +6578,7 @@
   "state": "TX",
   "ein": "841852647",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -6513,7 +6595,7 @@
   "state": "TX",
   "ein": "842183692",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -6531,8 +6613,15 @@
   "state": "TX",
   "ein": "842233611",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_url": "https://kitteryrescue.org/foster-agreement/",
+  "included": [
+   "Worming",
+   "Age-appropriate FVRCP vaccinations",
+   "Microchip",
+   "Spay/neuter and rabies vaccine for kittens at 4 months"
+  ]
  },
  {
   "org": "The Baum Shelter",
@@ -6543,15 +6632,22 @@
   "animals": "Dogs, Cats",
   "special": "Most animals have special needs",
   "process": [
-   "Fill in an adoption application",
-   "Application is approved case by case"
+   "Fill out the adoption application (a PDF is on the site)",
+   "The application must be approved for every adoption",
+   "Provide veterinary references and a state-issued ID",
+   "Pay the adoption fee, which varies with the animal's needs"
   ],
   "about": "The Baum Shelter is an animal rescue, sanctuary and shelter in Alba, Texas that says it does not turn away animals that need it. Most of its animals have special needs that need daily attention, so many stay for life at the sanctuary. Adoption is handled case by case: every adoption requires an application that is filled out and approved. It relies on gifts and sponsorship programs for food, veterinary care and shelter.",
   "state": "TX",
   "ein": "842409555",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "requirements": [
+   "Veterinary references",
+   "State-issued ID",
+   "Approved adoption application"
+  ]
  },
  {
   "org": "Hyperhound",
@@ -6568,12 +6664,12 @@
   "city": "Dallas",
   "url": "https://www.poochsavers.com/",
   "apply_url": "https://www.poochsavers.com/application",
-  "foster_url": "https://www.poochsavers.com/copy-of-adoption-process-fees",
+  "foster_url": "https://www.poochsavers.com/application",
   "animals": "Dogs",
   "foster_based": true,
   "email_main": "poochsavers@gmail.com",
   "phone": "(940) 268-3789",
-  "placed": "over 3,000 dogs",
+  "placed": "Over 3,000 dogs saved",
   "requirements": [
    "adopters must be at least 25 years old",
    "complete every question on the application"
@@ -6589,8 +6685,17 @@
   "state": "TX",
   "ein": "842814985",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "partner_locations": [
+   {
+    "name": "PetSmart Plano",
+    "city": "Plano",
+    "when": "Saturdays and Sundays 1-5pm"
+   }
+  ],
+  "adopt_url": "https://www.poochsavers.com/copy-of-adoption-process-fees",
+  "foster_terms": "Free to foster; the rescue provides everything"
  },
  {
   "org": "Big Love Rescue",
@@ -6655,11 +6760,12 @@
   "zip": "78415",
   "hours": "Tuesday-Sunday 12:00 PM-6:00 PM, closed Mondays",
   "included": [
-   "spay/neuter",
+   "Spay/neuter",
    "FVRCP vaccines",
-   "rabies vaccine for kittens over 3 months",
-   "microchip",
-   "dewormer"
+   "Rabies vaccine if over 3 months",
+   "Microchip",
+   "Dewormer",
+   "Flea control"
   ],
   "partner_locations": [
    {
@@ -6677,16 +6783,17 @@
   ],
   "special": "Medical ward, nursery for moms and kittens, neonatal bottle feeding",
   "process": [
-   "Visit the adoption center or a partner Petco",
-   "Fill in an application, usually processed in minutes",
-   "Pay the adoption fee and take your cat home"
+   "Apply online for the cat you want; applications are usually approved within minutes",
+   "Take your cat home once approved"
   ],
   "about": "Edgar and Ivy Cat Sanctuary is a no-kill nonprofit cat shelter and adoption center on FM 2292 in Corpus Christi. Cats are adopted from the center and from two Petco stores in the city, and applications are usually processed within minutes. The building has a medical ward for sick cats, a nursery for mothers with kittens, incubators for neonates and a free-roam playroom. The group also does trap-neuter-return, runs a Bridge Home program that gives temporary care for cats while owners are in crisis, and takes fosters. Intake is by appointment only.",
   "state": "TX",
   "ein": "843347374",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "Adoption fee $75",
+  "volunteer_url": "https://www.edgarandivy.com/volunteer"
  },
  {
   "org": "Jake's House of Animal Rescue",
@@ -6709,7 +6816,7 @@
   "state": "TX",
   "ein": "843401011",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -6763,16 +6870,21 @@
    "lost and found reunification"
   ],
   "process": [
-   "Open a dog's page and read its needs",
-   "Apply to adopt that dog through the form on its page",
-   "Contact the rescue to discuss the dog's personality and household fit"
+   "Submit an application about your household, current animals and experience",
+   "Talk with the rescue about the animal and your expectations",
+   "Meet and greet, generally at Lions Park in Temple",
+   "After the deposit, a home visit and gradual visits if needed",
+   "24-hour overnight trial",
+   "Complete the fee and contract, then stay in touch during the 3-3-3 adjustment period"
   ],
   "about": "A Time 2 Remember Rescue is a small dog rescue in Temple, Texas. Its site says intakes are closed and it cannot accept owner surrenders, but it still offers free microchip scanning and helps reunite lost or found animals with their families in Temple, Rogers, Troy, Harker Heights and nearby areas. Adoptable dogs each have their own page describing temperament and needs, such as a shy dog that needs gradual visits or a home without cats, with an application form on each page.",
   "state": "TX",
   "ein": "851436799",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "home_visit": true,
+  "trial_adoption": "24-hour overnight stay before finalizing"
  },
  {
   "org": "Pearl's Place",
