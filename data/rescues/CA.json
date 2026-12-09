@@ -14462,7 +14462,7 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Ohlone Humane Society",
   "city": "Fremont",
@@ -14713,7 +14713,7 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Urban Panthers Rescue",
   "city": "Garden Grove",
@@ -14723,33 +14723,35 @@
   "foster_url": "https://www.urbanpanthersrescue.org/adopt",
   "donate_url": "https://www.urbanpanthersrescue.org/donate",
   "animals": "Cats",
-  "focus": "Emergency animal rescue plus cat adoption and fostering",
+  "focus": "emergency rescues of cats and kittens",
   "founded": 2022,
   "nonprofit": "501(c)(3)",
   "serves": "Southern California",
-  "about": "Urban Panthers Rescue was founded in 2022 to do emergency rescues of pets in life-threatening spots, such as animals stuck in trees, storm drains or freeway hazards, free of charge when animal control is stretched. It uses thermal cameras, night vision, drones and snake cameras, and offers emergency transport for animals such as goats, pigs and chickens. It also runs a cat adoption and foster program with an adoption application and a foster application, and a low-cost pet microchip service in Garden Grove.",
+  "about": "Urban Panthers Rescue in Garden Grove, California began in 2022 to handle emergency rescues of pets in life-threatening spots such as trees, storm drains and freeways, free of charge, because animal control is often stretched thin. It is a 501(c)(3) that also adopts out cats and kittens through an online adoptable list and an adoption application. It does not take owner surrenders.",
   "process": [
-   "Browse the adoptable kitties list",
-   "Complete the adoption application"
+   "Browse the adoptable kitties linked on the adopt page",
+   "Fill out the adoption application",
+   "The rescue contacts you about the cat you chose"
   ],
   "services": [
    "Emergency animal rescue",
    "Low-cost pet microchip"
   ],
   "instagram_url": "https://www.instagram.com/urbanpanthersrescue/",
-  "facebook_url": "https://www.facebook.com/urbanpanthersrescue"
+  "facebook_url": "https://www.facebook.com/urbanpanthersrescue",
+  "surrender": "Does not accept owner surrenders or rehoming; contact a local shelter."
  },
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Yolo County SPCA",
   "city": "Davis",
   "ein": "942464798",
   "url": "https://www.yolospca.org/",
   "adopt_url": "https://www.yolospca.org/adopt.html",
-  "apply_url": "https://form.jotform.com/52328506444151",
+  "apply_url": "https://www.yolospca.org/adopt.html",
   "volunteer_url": "https://www.yolospca.org/volunteerfoster.html",
   "donate_url": "https://www.yolospca.org/donate.html",
   "animals": "Dogs, Cats",
@@ -14764,7 +14766,16 @@
   ],
   "instagram_url": "https://www.instagram.com/yolo_spca/",
   "facebook_url": "https://www.facebook.com/YoloCountySPCA",
-  "mailing": "PO Box 510, Davis, CA"
+  "mailing": "PO Box 510, Davis, CA",
+  "founded": 1974,
+  "foster_based": true,
+  "email_main": "info@yolospca.org",
+  "about": "Yolo County SPCA in Davis, California was founded in 1974 and is a foster-based group with no physical shelter. It places dogs and cats through its adoption program, public education and outreach, and promotion of spay and neuter. Adopters fill out a separate online application for cats or dogs, and volunteers can help at adoption and outreach events.",
+  "process": [
+   "Fill out the cat or dog adoption application on the adopt page",
+   "The SPCA reviews it and arranges a meeting with the animal",
+   "Complete the adoption"
+  ]
  },
  {
   "state": "CA",
@@ -14794,20 +14805,20 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "PURRfect Partners",
   "city": "Torrance",
   "ein": "954751658",
   "url": "https://purrfectpartners4cats.com/",
-  "adopt_url": "https://purrfectpartners4cats.com/",
+  "adopt_url": "https://purrfectpartners4cats.com/adopt/",
   "nonprofit": "501(c)(3)",
   "animals": "Cats",
-  "focus": "Kittens and cats, special-needs cats, trap-neuter-return",
+  "focus": "cats and kittens, seniors and medical-need cats",
   "founded": 1998,
   "foster_based": true,
-  "serves": "South Bay of Los Angeles County: Redondo Beach, Torrance, Gardena, Manhattan Beach, Hermosa Beach, Palos Verdes, Carson",
-  "about": "PURRfect Partners is an all-volunteer cat rescue and adoption group in Redondo Beach, formed in 1998. Volunteers keep about 50 cats in foster homes at a time, including newborns, kittens, cats with disabilities and seniors, and use trap-neuter-return for feral colonies. It adopted over 100 cats and kittens in 2024 and runs free spay/neuter clinics and help for seniors with costs. Its cat adoption in the South Bay covers Redondo Beach, Torrance, Gardena and nearby towns. Foster homes were full at the last update, so it advised on adoption and spay/neuter instead of taking in more cats.",
+  "serves": "South Bay area of Los Angeles County: Redondo Beach, Torrance, Gardena, Manhattan Beach, Hermosa Beach, Palos Verdes, Carson",
+  "about": "PURRfect Partners is a volunteer cat rescue formed in 1998 and based in Torrance, California. It finds homes for cats and kittens across the South Bay of Los Angeles County, including bottle-fed kittens, seniors and cats with medical needs. Every adoptable cat is spayed or neutered, dewormed, vaccinated, tested for FIV and feline leukemia, given monthly flea preventative and microchipped before adoption.",
   "placed": "Over 100 cats and kittens adopted in 2024",
   "active_fosters": "About 50 cats in foster at any time",
   "hours": "Adoption center Sundays 12-3pm and some Saturdays",
@@ -14824,7 +14835,24 @@
    "Trap-neuter-return",
    "Senior spay/neuter help"
   ],
-  "paused": "Foster homes full, not taking more cats (seen Dec 2026)"
+  "paused": "Foster homes full, not taking more cats (seen Dec 2026)",
+  "apply_url": "https://purrfectpartners4cats.com/adoption-application/",
+  "events_url": "https://purrfectpartners4cats.com/news-events/",
+  "donate_url": "https://purrfectpartners4cats.com/donation-2/",
+  "included": [
+   "spay/neuter",
+   "deworming",
+   "vaccines",
+   "FIV/FeLV test",
+   "monthly flea preventative",
+   "microchip"
+  ],
+  "process": [
+   "Read about the cats on the adopt page",
+   "Complete the adoption application",
+   "Meet the cat at the weekly adoption center or by contacting the group",
+   "Finalize the adoption"
+  ]
  },
  {
   "state": "CA",
@@ -14892,7 +14920,7 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "People and Cats Together (PACT)",
   "city": "Redondo Beach",
@@ -14904,8 +14932,25 @@
   "email_main": "pactcats@gmail.com",
   "facebook_url": "https://www.facebook.com/PeopleAndCatsTogether/",
   "instagram_url": "https://www.instagram.com/peopleandcatstogether/",
-  "meet": "Adoptions are by appointment; weekly adoptions at Petco have ended.",
-  "paused": "No weekly Petco adoptions (seen Dec 2026)"
+  "meet": "Adoptions are by appointment; weekly Petco adoptions are no longer held.",
+  "paused": "No weekly Petco adoptions (seen Dec 2026)",
+  "adopt_url": "https://www.peopleandcats.com/adopting-from-pact/",
+  "volunteer_url": "https://www.peopleandcats.com/volunteer/",
+  "fees": "Adoption donation $100 (cat or kitten)",
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "combo test",
+   "deworming",
+   "flea treatment"
+  ],
+  "return_policy": "30-day money back refund if the cat or kitten is returned for any reason",
+  "about": "People and Cats Together (PACT) in Redondo Beach, California places cats and kittens by appointment and also helps people in need keep their cats in their homes. The adoption donation is $100 and covers spay or neuter, age-appropriate vaccines, a combo test, worming, flea treatment, a 30-day refund and lifetime free advice. Volunteers drive cats to the vet and help counsel people who need to rehome.",
+  "process": [
+   "Contact PACT about adopting a cat or kitten",
+   "Set up an adoption appointment",
+   "Pay the $100 adoption donation and take the cat home"
+  ]
  },
  {
   "state": "CA",
@@ -15030,7 +15075,7 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "QTee Rescue",
   "city": "Fullerton",
@@ -15038,10 +15083,10 @@
   "url": "https://www.qteerescue.org/",
   "adopt_url": "https://www.qteerescue.org/cats",
   "animals": "Cats",
-  "focus": "Stray kittens and cats",
+  "focus": "stray kittens and cats",
   "nonprofit": "501(c)(3)",
   "serves": "Orange County and neighboring cities",
-  "about": "QTee Rescue is a Fullerton nonprofit that takes in stray kittens and cats and works to find them homes. It gives vaccinations, spay and neuter surgery, microchipping and medical care, and its volunteers socialize cats before adoption. The group serves Orange County and nearby cities and has an adoption center page, an adoptables page and a way to surrender a pet. Anyone looking for cat adoption in Fullerton can start with its adoptable cats list.",
+  "about": "QTee Rescue in Fullerton, California takes in stray kittens and cats, gives them vaccinations and spay or neuter care, and finds them homes. Its website lists around twenty adoptable cats with age, sex and breed type, and adopters submit an adoption form first. It also keeps an adoption center for meeting cats and lists a contact phone and email.",
   "email_main": "qteerescue@gmail.com",
   "included": [
    "Vaccinations",
@@ -15051,7 +15096,18 @@
   ],
   "facebook_url": "https://www.facebook.com/qteerescue",
   "instagram_url": "https://www.instagram.com/qteerescue/",
-  "surrender": "Has a Surrender a Pet page"
+  "surrender": "Has a Surrender a Pet page",
+  "donate_url": "https://www.qteerescue.org/donate",
+  "services": [
+   "vaccinations",
+   "spay/neuter"
+  ],
+  "process": [
+   "Look through the adoptable cats on the website",
+   "Submit the adoption form",
+   "Meet the cat at the adoption center",
+   "Complete the adoption"
+  ]
  },
  {
   "state": "CA",
