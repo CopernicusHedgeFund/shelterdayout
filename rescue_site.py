@@ -392,7 +392,7 @@ def detail(r, kind=None, foster=False):
             f'<p>{esc(excerpt(r.get("about")))}</p>' + "".join(f'<p class="small">{b}</p>' for b in bits) + f'<p>{" &middot; ".join(links)}</p></li>')
 
 
-_LOWER_START = re.compile(r"^(Within|All|The|Most|Mainly|Primarily|Mostly|Local|Statewide|Nationwide|Parts|Much|Anywhere|Adopts|Adopters|Adoptions|Based|Areas?|Counties|Communities|Surrounding|Any|Both|Several|Many|About|Up|Around|Throughout|Across|Homes|Only|No|Not)\\b")
+_LOWER_START = re.compile(r"^(Within|All|The|Most|Mainly|Primarily|Mostly|Local|Statewide|Nationwide|Parts|Much|Anywhere|Adopts|Adopters|Adoptions|Based|Areas?|Counties|Communities|Surrounding|Any|Both|Several|Many|About|Up|Around|Throughout|Across|Homes|Only|No|Not)\b")
 
 
 def in_sentence(text):
