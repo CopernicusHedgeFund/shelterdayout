@@ -778,9 +778,27 @@
   "source": "irs",
   "url": "https://www.muddypawssecondchancerescue.com/",
   "note_site": "Shares website with Muddy Paws Second Chance Rescue",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "facebook_url": "https://www.facebook.com/muddypawssecondchancerescue/",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "about": "Muddy Paws Last Chance Rescue, formed in 2023 in Council Bluffs, Iowa, is a sister 501(c)(3) of Muddy Paws Second Chance Rescue and shares its website. It is an all-species, no-kill rescue that provides foster homes, helps owners keep their pets with training advice and vet-cost help, and runs a pet food pantry. Adopters complete an application, and the rescue checks vet and personal references and does a home visit.",
+  "foster_based": true,
+  "focus": "All-species rescue, owner support and pet food pantry",
+  "serves": "Omaha and Council Bluffs area and the Midwest",
+  "adopt_url": "https://www.muddypawssecondchancerescue.com/adoptions",
+  "foster_url": "https://www.petstablished.com/adoption_form/1966/generic",
+  "services": [
+   "pet food pantry",
+   "owner behavior training help",
+   "vet expense assistance for qualified owners"
+  ],
+  "home_visit": true,
+  "process": [
+   "Complete and submit the adoption application",
+   "Volunteer contacts your vet to confirm current pets are vaccinated",
+   "Personal references are contacted",
+   "A volunteer visits your home before the adoption is approved"
+  ]
  },
  {
   "state": "IA",
@@ -959,8 +977,14 @@
   "source": "irs",
   "url": "https://www.funkypawsanimalrescue.com/",
   "adopt_url": "https://www.funkypawsanimalrescue.com/available-animals",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "about": "Funky Paws Animal Rescue of Buchanan County, in Walker, Iowa, takes in homeless animals from its area, gives them medical care and places them in permanent indoor homes. It describes a small setting with individual attention for each animal so it can match them with the right family. Its site has an adoption inquiry form, a list of available animals and pages to volunteer, donate and sponsor an animal.",
+  "serves": "Buchanan County, Iowa area",
+  "requirements": [
+   "Adopted animals live indoors"
+  ],
+  "focus": "Local homeless animals, small setting with individual care"
  },
  {
   "state": "IA",
@@ -1019,7 +1043,40 @@
   "zip": "50701",
   "facebook_url": "https://www.facebook.com/CedarValleyPitBullRescue/",
   "addr_pass": "2026-12-05",
-  "checked_on": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "about": "Cedar Valley Pit Bull Rescue is a 501(c)(3) in Waterloo, Iowa that finds homes for displaced pit bulls and some cats, kept in foster homes across central Iowa. Adopters must be 21 or older, other pets must be vaccinated and fixed, and renters need a landlord approval letter. The rescue adopts up to three hours away and runs background checks on every applicant.",
+  "fees": "Puppies $350; adults and seniors over one year $300; cats of all ages $80",
+  "fee_table": [
+   {
+    "who": "Puppies",
+    "fee": "$350"
+   },
+   {
+    "who": "Dogs over one year",
+    "fee": "$300"
+   },
+   {
+    "who": "Cats of all ages",
+    "fee": "$80"
+   }
+  ],
+  "requirements": [
+   "Adopter or foster must be 21 or older",
+   "Other pets up to date on vaccinations and fixed",
+   "Renters need a landlord approval letter",
+   "Background check on all applicants",
+   "Complete every section of the application"
+  ],
+  "adopt_area_rule": "Adopts up to 3 hours from Waterloo",
+  "adopt_url": "https://www.cvpbr.org/info/adoption",
+  "events_url": "https://www.cvpbr.org/info/events",
+  "donate_url": "https://www.cvpbr.org/info/donate",
+  "process": [
+   "Complete the dog or cat adoption application in full",
+   "Renters give a landlord approval letter; the rescue contacts the landlord",
+   "Background check and review",
+   "Meet the animal in its foster home and adopt"
+  ]
  },
  {
   "state": "IA",
@@ -1028,13 +1085,23 @@
   "ein": "471705594",
   "source": "irs",
   "url": "http://www.adoptdiamonds.org/",
-  "apply_url": "http://www.adoptdiamonds.org/applications-1.html",
+  "apply_url": "http://form.jotform.us/form/41788307078161",
   "donate_url": "http://www.adoptdiamonds.org/donate-.html",
   "email_main": "diamondintheruffrescue@hotmail.com",
   "phone": "515-808-2275",
   "mailing": "PO Box 1715, Marshalltown, IA",
   "addr_pass": "2026-12-05",
-  "checked_on": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "about": "Diamond in the Ruff Rescue in Marshalltown, Iowa was started after a pit bull named Diamond was dumped at a Louisiana kill shelter in 2014, and it still rescues dogs from kill shelters. Current adoptable animals are listed on RescueMe.org. People fill out one online application to adopt or to become a volunteer foster home, and the site also has pages for owner surrender and animal control resources.",
+  "animals": "Dogs",
+  "foster_based": true,
+  "adopt_url": "http://adoptdiamonds.rescueme.org/",
+  "process": [
+   "Browse current adoptable dogs on RescueMe.org",
+   "Fill out the online adopt or volunteer-home application",
+   "The rescue contacts you"
+  ],
+  "surrender": "Has an owner network and surrender page"
  },
  {
   "state": "IA",
@@ -1057,13 +1124,17 @@
   "city": "Clarion",
   "ein": "200206369",
   "source": "irs",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05",
   "url": "https://humanesociety72.godaddysites.com/",
   "animals": "Dogs, Cats",
   "email_main": "wrightcountydogs@gmail.com",
   "facebook_url": "https://www.facebook.com/p/The-Humane-Society-of-Wright-County-Iowa-100079659243000/",
-  "instagram_url": "https://www.instagram.com/humane.society.wright.countyia/"
+  "instagram_url": "https://www.instagram.com/humane.society.wright.countyia/",
+  "about": "The Humane Society of Wright County, Iowa, in Clarion, cares for and rehomes surrendered, abandoned and community animals from its local area, with dogs and cats of all ages and breeds. Its site lists adoptable animals with health notes, such as a hound mix on thyroid medication, and fundraising events including a Howl-o-ween gala and a Lap the Lake run. People are asked to contact it through its Facebook page or email.",
+  "serves": "Wright County, Iowa",
+  "events_url": "https://humanesociety72.godaddysites.com/",
+  "donate_url": "https://www.paypal.com/paypalme/wrightcountydogs"
  },
  {
   "state": "IA",
@@ -1335,12 +1406,19 @@
   "phone": "(712) 253-8394",
   "zip": "51103",
   "facebook_url": "https://www.facebook.com/NoahsHopeAnimalRescue",
-  "about": "Noah's Hope Animal Rescue is a foster-based animal rescue in Sioux City, Iowa. Its animals live in foster homes throughout the Siouxland area, and meet-and-greets with adoptable pets are by appointment only. The group holds adoption events, takes volunteers for events, daily operations and animal care, and runs on donations that pay for food and medical care.",
+  "about": "Noah's Hope Animal Rescue is a 501(c)(3) volunteer rescue in Sioux City, Iowa that rescues, rehabilitates and rehomes dogs and cats throughout the Siouxland area. All of its animals live in foster homes and are available to meet by appointment only. Adoptable pets are on Petfinder, and people apply through the adoption application on its site.",
   "state": "IA",
   "ein": "270697985",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "nonprofit": "501(c)(3)",
+  "meet": "All animals are in foster homes; meet-and-greets are by appointment only.",
+  "process": [
+   "Choose a pet from the adoptable list on Petfinder",
+   "Submit the adoption application",
+   "Meet the pet by appointment in its foster home"
+  ]
  },
  {
   "org": "Lucky Penny Kitties",
@@ -1356,15 +1434,23 @@
   "focus": "Cats and kittens; abandoned, neglected and at-risk",
   "serves": "Waverly, Bremer County and Northeast Iowa",
   "nonprofit": "501(c)(3)",
-  "placed": "256 adopted of 282 rescued in 2025",
-  "about": "Lucky Penny Kitties is an all-volunteer, foster-based cat rescue serving Waverly, Bremer County and communities across Northeast Iowa. It takes in abandoned, neglected and homeless cats and kittens, gives them medical care and places them in foster homes until adoption. The group says it rescued 282 cats and adopted out 256 in 2025, and it is working toward building Bremer County's first full-service humane society. This cat rescue in Waverly has no public facility and is not staffed around the clock.",
+  "placed": "256 adopted in 2025; 83 adopted so far in 2026",
+  "about": "Lucky Penny Kitties is a 100% volunteer-run, foster-based 501(c)(3) cat rescue in Waverly, serving Bremer County and Northeast Iowa. It reports rescuing 282 cats and adopting out 256 in 2025, and 142 rescued and 83 adopted so far in 2026. Cats get veterinary care and are spayed or neutered when old enough; adopters of younger kittens agree to have it done later. It also takes surrenders and needs fosters.",
   "surrender": "Has a surrender page on its site",
   "zip": "50677",
   "state": "IA",
   "ein": "990545247",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "included": [
+   "veterinary care",
+   "spay/neuter or agreement to complete it"
+  ],
+  "requirements": [
+   "Adopters agree to spay or neuter young kittens once old enough"
+  ],
+  "special": "Bottle babies, strays and medical cases"
  },
  {
   "org": "Otter Creek Animal Shelter (Buchanan County Animal Shelter)",
@@ -1443,12 +1529,55 @@
    "Humane education",
    "Waggin Tails dog park"
   ],
-  "about": "The Humane Society of North Central Iowa, which operates as Almost Home, has served the Fort Dodge area since 1984 as a limited-intake no-kill shelter for dogs and cats. Its stated mission is to act as a temporary refuge for lost, unwanted and abandoned pets, teach responsible pet ownership and find forever homes. It promotes spaying and neutering and humane education, runs the Waggin Tails dog park, and depends on donations because it receives no city or state funding.",
+  "about": "Almost Home Humane Society of North Central Iowa is a limited-intake no-kill shelter in Fort Dodge, founded in 1984, that takes in lost, unwanted and abandoned cats and dogs and finds them permanent homes. Adoption applications include a property check, a vet reference and a background check, take about 5 to 7 days, and stay on file for 6 months once approved. Adoption fees range from $50 for older cats to $200 for puppies.",
   "state": "IA",
   "ein": "421134183",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "fees": "Cats: kittens to 1 year $125, 1-6 years $100, 6+ $50. Dogs: puppies under 1 $200, 1-6 years $175, 6+ $125, 9+ $75",
+  "fee_table": [
+   {
+    "who": "Kittens up to 1 year",
+    "fee": "$125"
+   },
+   {
+    "who": "Cats 1-6 years",
+    "fee": "$100"
+   },
+   {
+    "who": "Cats 6 years and up",
+    "fee": "$50"
+   },
+   {
+    "who": "Puppies under 1 year",
+    "fee": "$200"
+   },
+   {
+    "who": "Dogs 1-6 years",
+    "fee": "$175"
+   },
+   {
+    "who": "Dogs 6 years and up",
+    "fee": "$125"
+   },
+   {
+    "who": "Dogs 9 years and up",
+    "fee": "$75"
+   }
+  ],
+  "requirements": [
+   "Property ownership or landlord check",
+   "Vet reference showing resident pets current on vaccinations",
+   "Background check"
+  ],
+  "process": [
+   "Complete the adoption application",
+   "Property, vet-reference and background checks (5 to 7 days)",
+   "Staff contact you to schedule meeting the animal",
+   "Adopt; approved application stays on file for 6 months"
+  ],
+  "adopt_url": "https://almosthomeiowa.com/how-to-adopt"
  },
  {
   "org": "Paws-N-Claws Iowa",
@@ -1489,7 +1618,7 @@
   "org": "SOLAS Rescue (Support Our Local Animal Shelter)",
   "city": "Council Bluffs",
   "foster_based": true,
-  "url": "https://solaspetadoption.org/",
+  "url": "https://solasrescue.org/",
   "donate_url": "https://solasrescue.org/donate/",
   "foster_url": "https://solasrescue.org/foster/",
   "volunteer_url": "https://solasrescue.org/volunteer/",
@@ -1500,12 +1629,26 @@
   "facebook_url": "https://www.facebook.com/solascb",
   "instagram_url": "https://www.instagram.com/rescuesolas",
   "surrender": "Some owner surrenders when space allows",
-  "about": "SOLAS Rescue began in 1995 when a group of volunteers set out to support the animals at the Council Bluffs city shelter. It later became a licensed rescue and, after the city shelter closed, became a traditional foster-based rescue. It now takes in mostly cats, including strays, dumped animals, kittens that lost their mothers and some owner surrenders when space allows. It has no facility and no paid employees, works as a network of foster homes, and is independent of other rescues.",
+  "about": "SOLAS Rescue (Support Our Local Animal Shelter) has been saving pets in Council Bluffs, Iowa since 1995, mostly cats and kittens, working from foster homes. Adoptable cats appear on Petfinder, Facebook, its website and at Humane Pet Services in Council Bluffs, where cats can be adopted directly. For cats still in foster care, people apply and the rescue schedules a visit. It pays all supplies and vet costs for fosters.",
   "state": "IA",
   "ein": "421442648",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "adopt_url": "https://solasrescue.org/available-animals/",
+  "foster_terms": "Rescue pays for all supplies, medical and veterinary costs; needs moms with litters, orphaned kittens and older cats",
+  "partner_locations": [
+   {
+    "name": "Humane Pet Services",
+    "city": "Council Bluffs",
+    "when": "cats can be adopted directly at the shop"
+   }
+  ],
+  "process": [
+   "Find a cat on Petfinder, Facebook or the website",
+   "Cats at Humane Pet Services can be adopted at the shop; for cats in foster, fill out the adoption application",
+   "The rescue schedules a visit to meet the cat"
+  ]
  },
  {
   "org": "Harrison County Humane Society",
@@ -1514,7 +1657,7 @@
   "state": "IA",
   "ein": "611485636",
   "source": "irs",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05",
   "city": "Logan"
  },
@@ -1531,13 +1674,23 @@
   "focus": "Transport of at-risk animals from Texas to Iowa and nearby states",
   "transport": "Transports animals from East Texas to Iowa and surrounding states",
   "sources": "At-risk animals from East Texas, where strays are a bigger problem",
-  "placed": "Over 900 animals transported since May 2022",
-  "about": "Tails in Transit Animal Rescue, formerly East Texas Hoof and Paw Animal Rescue, is a foster-based rescue with no physical facility. Since May 2022 it has transported more than 900 animals from East Texas to Iowa and nearby states, where fewer strays make adoption more likely. Its volunteers rescue animals in need, provide medical care and behavior assessments, hold them in foster homes and find adoptive homes, so people looking for a rescue dog or cat in Iowa can adopt through the group.",
+  "placed": "900+ animals transported since May 2022",
+  "about": "Tails in Transit Animal Rescue, in Dysart, Iowa, formerly East Texas Hoof & Paw Animal Rescue, has transported over 900 animals to Iowa and nearby states since May 2022, where fewer strays make adoption easier. It has no physical facility; animals stay in foster homes and are vetted, vaccinated and spayed or neutered, or placed under contract if too young. Adoptable dogs and cats are on Petfinder and adopters send an adoption form.",
   "state": "IA",
   "ein": "392839675",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "included": [
+   "vet care",
+   "vaccinations",
+   "spay/neuter or contract"
+  ],
+  "process": [
+   "Browse adoptable pets on Petfinder",
+   "Fill out the adoption form on the website",
+   "The rescue follows up and arranges the adoption"
+  ]
  },
  {
   "org": "Animal Welfare Services Inc",
@@ -1549,7 +1702,7 @@
   "state": "IA",
   "ein": "261231969",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
