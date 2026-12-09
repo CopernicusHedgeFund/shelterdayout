@@ -3517,7 +3517,8 @@
   "name": "NEKKO RESCUE INC",
   "city": "San Jose",
   "ein": "392526744",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "NIKE ANIMAL RESCUE FOUNDATION",
@@ -7589,7 +7590,8 @@
   "name": "DIXIES REDEMPTION ANIMAL RESCUE CORP",
   "city": "El Cajon",
   "ein": "331987375",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "EAST COUNTY ANIMAL RESCUE",
@@ -15814,7 +15816,9 @@
   "name": "ANIMALS IN NEED",
   "city": "Downey",
   "ein": "384222306",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "site text empty (JS-only); nothing more to add"
  },
  {
   "name": "BELLAS ANIMAL RESCUE",
@@ -31327,7 +31331,8 @@
   "city": "Rosemead",
   "ein": "331335198",
   "status": "done",
-  "note": "name suggests not a dog/cat rescue"
+  "note": "name suggests not a dog/cat rescue",
+  "enrich_done": true
  },
  {
   "name": "LITTLE HILL SANCTUARY INC",
