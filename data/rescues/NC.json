@@ -567,10 +567,24 @@
   "special": "heartworm-positive dogs, seniors and medical needs; about 15 heartworm-positive dogs adopted out in the past few years",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2025-01",
-  "zip": "27577"
+  "zip": "27577",
+  "process": [
+   "Meet the dog by appointment with its foster family (no walk-in visits; every adoptable dog lives in a foster home)",
+   "Complete the adoption agreement, which asks about your other pets, children, yard, where the dog stays while you work, home ownership or landlord approval, and your vet",
+   "Pay the adoption fee ($250 spayed/neutered, $300 if not, with a $50 deposit toward spay/neuter refunded on proof of the surgery)",
+   "Return the signed agreement by mail or email and take the dog home"
+  ],
+  "requirements": [
+   "Dogs live indoors as house pets, not as outside dogs",
+   "Spay/neuter required",
+   "Renters must give a landlord's phone number to confirm the dog is allowed",
+   "Adopter must give a veterinarian's contact details"
+  ],
+  "return_policy": "If the adoption does not work out the dog must come back to the rescue, not go to a shelter; a puppy with an undetected health problem within 7 days may be returned for a full refund of the fee",
+  "meet": "By appointment with the dog's foster family only; there are no walk-in visits because all adoptable dogs are in foster homes."
  },
  {
   "ein": "300027889",
@@ -2594,10 +2608,25 @@
   "ein": "832071075",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2018-10",
-  "zip": "28451"
+  "zip": "28451",
+  "process": [
+   "Read the adoption requirements, then complete the adoption application (PDF) and email it to the rescue coordinator",
+   "The rescue reviews the application; there can be a long wait because many families apply and a match is not guaranteed",
+   "Approved homes are reference checked, vet checked and premise checked",
+   "Matched hound is placed privately through the rescue, which follows up with the family afterwards"
+  ],
+  "requirements": [
+   "Physical fencing required; electric fencing and chicken wire are not accepted",
+   "Agree to annual veterinary checkups",
+   "Keep the dog on year-round heartworm, flea and tick medication"
+  ],
+  "surrender": "Takes purebred Irish Wolfhounds in need of rehoming and places them in pre-approved, reference-checked homes; also may help with transport for other dogs in the household",
+  "foster_terms": "Fosters need a completely fenced and approved yard, hands-on experience with an Irish Wolfhound or another sighthound breed, and children in the home must be 8 or older; fostering does not guarantee adoption of that hound",
+  "special": "Hounds aged 5 or older get heart testing through a Healthy Hearts program; neglected and medically needy wolfhounds are taken in",
+  "adopt_area_rule": "Serves the southeastern US, mainly WV, VA, NC, SC, GA and FL"
  },
  {
   "org": "Yorkie Rescue of the Carolinas (YROC)",
@@ -2846,7 +2875,7 @@
   "city": "Raleigh",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "url": "https://www.neshamarescue.org",
   "adopt_url": "https://www.neshamarescue.org/neshama-animals/available-dogs",
@@ -2856,16 +2885,23 @@
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "requirements": [
-   "single young kittens only go to homes that already have another cat, kitten or small friendly dog"
+   "Single young kittens only go to homes that already have another cat, kitten or small friendly dog",
+   "References, veterinarian and landlord (if applicable) are contacted",
+   "Home visit by video call"
   ],
   "about": "Neshama Animal Rescue is an all-volunteer dog and cat rescue near Raleigh, North Carolina, with a focus on senior and special needs pets. It pulls animals from shelters, places them in foster homes and adopts them out, and it also keeps a hospice and sanctuary program for animals that cannot be placed. The group was founded on the Jewish value of tikkun olam and also runs community education.",
   "process": [
-   "Read the profiles of available dogs on the group site",
-   "Submit the online Apply to Adopt form",
-   "The group follows up about your household and the animal you chose",
-   "If you are adopting a young kitten, plan a home with another companion animal"
+   "Review the adoptable dogs and cats on the rescue's site",
+   "Apply online with the adoption application (or the foster-to-adopt application)",
+   "The rescue reviews the application and contacts your references, veterinarian and landlord if you rent",
+   "A home visit is done by video call (FaceTime or WhatsApp)",
+   "The rescue tells you its decision and sets up a meet and greet with the animal"
   ],
-  "email_main": "info@neshamarescue.org"
+  "email_main": "info@neshamarescue.org",
+  "home_visit": true,
+  "trial_adoption": "Foster-to-adopt period recommended in many cases: the animal lives with your family for at least three weeks (the 'Rule of 3s') before the adoption is final",
+  "paused": "Closed to new intakes since spring 2025; adoptions are winding down while remaining animals are placed, and it continues as a sanctuary for hospice and unadoptable animals (seen 2026-12-09)",
+  "meet": "A meet and greet is arranged after the application, references and virtual home visit."
  },
  {
   "ein": "844463872",
@@ -2982,7 +3018,7 @@
   "city": "Matthews",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "url": "https://xportpaws.org/",
   "adopt_url": "https://xportpaws.org/adopt/",
@@ -2999,9 +3035,15 @@
    "After treatment the dog is transported to a rescue organization",
    "The partner rescue adopts the dog to a new home"
   ],
-  "transport": "Transports dogs from shelters to partner rescues",
+  "transport": "Transports dogs from shelters to partner rescues, which adopt them out",
   "sources": "Shelter kill lists",
-  "zip": "28105"
+  "zip": "28105",
+  "foster_terms": "The rescue pays all expenses for foster dogs; fosters need a house with an extra room and apply through the foster application",
+  "volunteer_roles": [
+   "foster"
+  ],
+  "surrender": "Takes dogs from shelters, strays and owner surrenders",
+  "special": "Seniors, pit bull types, medical and behavioral cases from shelter kill lists"
  },
  {
   "ein": "853123301",
@@ -3038,7 +3080,7 @@
   "city": "Wilmington",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "url": "https://www.freedombridgeanimalrescuenc.org/",
   "adopt_url": "https://www.freedombridgeanimalrescuenc.org/available-pups",
@@ -3050,7 +3092,18 @@
   "process": [
    "Look at the available pups on the site",
    "Submit an application from the applications page"
-  ]
+  ],
+  "requirements": [
+   "Home check, in person or virtual",
+   "Submit a foster or adoption application",
+   "Agree to notify the rescue if the animal can no longer stay in the adopter's home"
+  ],
+  "home_visit": true,
+  "foster_terms": "The rescue covers all medical expenses and provides food, a crate and other needed items while you foster; no permanent facility, all dogs live in foster homes",
+  "sources": "Area shelters including Bladen County Animal Shelter, plus found strays",
+  "special": "Takes heartworm-positive and medical-needs dogs; vet care can run $800 to $5,000 per dog while the adoption fee stays the same",
+  "return_policy": "Adopters agree to tell the rescue if they need to rehome the dog; the rescue stays responsible for known medical issues after adoption",
+  "serves": "Wilmington, NC area"
  },
  {
   "ein": "854212611",
@@ -3495,7 +3548,7 @@
   "city": "Pinebluff",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "url": "https://www.pawsofthepinesrescue.org/",
   "adopt_url": "https://www.pawsofthepinesrescue.org/adoptables",
@@ -3507,8 +3560,9 @@
   "process": [
    "Browse the adoptable dogs",
    "Submit the online dog adoption application",
-   "The rescue reviews it and arranges a meeting with the foster home",
-   "Complete the adoption"
+   "Once approved, meet the dog with its foster family",
+   "Start a two-week trial period at home",
+   "Finish the adoption digitally"
   ],
   "events": [
    {
@@ -3535,7 +3589,18 @@
     "city": "",
     "when": "monthly adoption event"
    }
-  ]
+  ],
+  "mailing": "PO Box 883, Pinebluff, NC 28373",
+  "email_main": "contact@pawsofthepinesrescue.org",
+  "requirements": [
+   "Approved application on file to meet any animal outside adoption events",
+   "Meeting the animal in person is required, even for out-of-state adopters"
+  ],
+  "trial_adoption": "Two-week trial period after the meet and greet; the rescue suggests giving the animal at least 3 days to decompress",
+  "adopt_area_rule": "Adopts out of state, but adopters must meet the animal in person; the rescue does not transport",
+  "transport": "Does not offer transport",
+  "meet": "After the application is approved, the dog's foster family arranges a meet and greet; events at local pet stores also let people meet dogs.",
+  "serves": "Moore County, NC area"
  },
  {
   "ein": "922123220",
@@ -3652,7 +3717,7 @@
   "city": "Charlotte",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "url": "https://hamiltonsrescue.com/",
   "adopt_url": "https://hamiltonsrescue.com/adoptable-pups",
@@ -3669,7 +3734,15 @@
    "Start with a foster-to-adopt period in your home",
    "Finalize the adoption"
   ],
-  "trial_adoption": "Every adoption begins with a foster-to-adopt stay"
+  "trial_adoption": "Every adoption begins with a foster-to-adopt stay",
+  "requirements": [
+   "Must live in the Charlotte, NC area",
+   "In-home visit in the Charlotte area",
+   "Veterinary reference check",
+   "Foster waiver and intake form instead of a traditional application"
+  ],
+  "home_visit": true,
+  "meet": "Meet and greets are held in the adopter's home in the Charlotte area; no same-day adoptions."
  },
  {
   "ein": "990659490",
@@ -4226,8 +4299,16 @@
   "state": "NC",
   "ein": "275018424",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "email_main": "luckylabsrescue@gmail.com",
+  "requirements": [
+   "Dogs must be kept inside at night, no exceptions",
+   "Veterinary reference check",
+   "Home visit when possible, especially if other pets are in the home"
+  ],
+  "meet": "A meet and greet or home visit is done before placement, mainly to check the dog fits everyone in the home.",
+  "sources": "Local and surrounding-area high-kill shelters"
  },
  {
   "state": "NC",
@@ -4299,8 +4380,19 @@
   "state": "NC",
   "ein": "834133530",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "adopt_area_rule": "Adopters must travel to North Carolina to adopt; local adoptions preferred so the rescue can support adopters afterward",
+  "surrender": "Accepts owner surrenders of dachshunds and offers counseling to owners considering surrender",
+  "sources": "North Carolina shelter intakes and owner surrenders",
+  "special": "Fosters often need significant vetting and are adopted out fully current on veterinary care; adoption fees are rarely discounted",
+  "requirements": [
+   "Adopters travel to North Carolina",
+   "Online application with first screening"
+  ],
+  "services": [
+   "Virtual rescue; contact by email or the website application, no public phone"
+  ]
  },
  {
   "org": "Juliet's House Animal Rescue",
@@ -4329,8 +4421,25 @@
   "state": "NC",
   "ein": "473620398",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "partner_locations": [
+   {
+    "name": "PetSmart adoption center",
+    "city": "Greensboro",
+    "when": "Bridford Parkway location; weekly adoption fairs also held"
+   }
+  ],
+  "volunteer_roles": [
+   "adoption fair assistance",
+   "cleaning",
+   "foster family"
+  ],
+  "meet": "Visit the PetSmart adoption center in Greensboro or a weekly adoption fair to meet cats and dogs.",
+  "services": [
+   "Spay/neuter financial assistance resources",
+   "Guilford County pet responsibility resources"
+  ]
  },
  {
   "state": "NC",
@@ -4404,8 +4513,19 @@
   "state": "NC",
   "ein": "393088695",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "requirements": [
+   "Adult foster dogs must meet any resident dogs before the adoption is completed",
+   "Virtual home visit by Zoom, FaceTime or Google Meet",
+   "Adopters are chosen on best fit for the dog, not first come first served"
+  ],
+  "meet": "The meet happens after the application and follow-up questions; for out-of-state adopters it can be the last step.",
+  "serves": "Dogs in North Carolina; out-of-state adopters possible through a virtual home visit",
+  "included": [
+   "full veterinary vetting"
+  ],
+  "paused": "A new rescue focused on fundraising; no dogs were listed as available when the site was read (2026-12-09)"
  },
  {
   "state": "NC",
@@ -4442,8 +4562,25 @@
   "state": "NC",
   "ein": "463552240",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "fee_table": [
+   {
+    "who": "Adult cat",
+    "fee": "$100"
+   },
+   {
+    "who": "Kitten",
+    "fee": "$125"
+   },
+   {
+    "who": "Two kittens",
+    "fee": "$200"
+   }
+  ],
+  "serves": "Raleigh, Cary, Apex, Holly Springs, Garner, Sanford and Smithfield, NC",
+  "meet": "A private meet and greet can be set up in your home or at one of the rescue's foster homes.",
+  "sources": "Cats from Harnett County Animal Control and other area intake"
  },
  {
   "ein": "272814434",
@@ -4948,8 +5085,15 @@
   "state": "NC",
   "ein": "270784637",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "partner_locations": [
+   {
+    "name": "Petsense",
+    "city": "",
+    "when": "adoption meet-up events"
+   }
+  ]
  },
  {
   "org": "Robeson County Humane Society",
@@ -5374,7 +5518,7 @@
   "services": [
    "low-cost and no-cost spay/neuter",
    "thrift store",
-   "partner veterinary clinic"
+   "volunteer perk: free spay/neuter for volunteer's own pet after 20 hours (cats) or 40 hours (dogs)"
   ],
   "email_main": "info@logansrunrescue.com",
   "placed": "Saved thousands of animals; over 50,000 low-cost spay/neuters",
@@ -5386,12 +5530,13 @@
   ],
   "volunteer_roles": [
    "thrift store",
-   "sorting center"
+   "sorting center",
+   "veterinary clinic"
   ],
   "state": "NC",
   "ein": "264607262",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
@@ -5411,7 +5556,7 @@
   "city": "Statesville",
   "ein": "463727615",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://troutmancaninerescue.org",
   "animals": "Dogs",
@@ -5430,7 +5575,11 @@
    "heartworm and surgical care fund"
   ],
   "sources": "County animal services in Iredell and Rowan counties and other rural Piedmont shelters",
-  "about": "Troutman Canine Rescue is an all-volunteer dog rescue in Statesville, North Carolina, founded in June 2014. Dogs live in volunteer foster homes around Statesville and Troutman. The group takes urgent medical cases, senior hounds, stray mothers with litters and overlooked mixed breeds from rural Piedmont shelters, including Iredell and Rowan county animal services. Each dog is heartworm tested and treated, spayed or neutered, vaccinated and microchipped before adoption."
+  "about": "Troutman Canine Rescue is an all-volunteer dog rescue in Statesville, North Carolina, founded in June 2014. Dogs live in volunteer foster homes around Statesville and Troutman. The group takes urgent medical cases, senior hounds, stray mothers with litters and overlooked mixed breeds from rural Piedmont shelters, including Iredell and Rowan county animal services. Each dog is heartworm tested and treated, spayed or neutered, vaccinated and microchipped before adoption.",
+  "process": [
+   "Email the rescue about an adoption application",
+   "Foster-to-adopt matching: dogs live in volunteer foster homes and adopters get an honest assessment of temperament, house manners and compatibility"
+  ]
  },
  {
   "org": "Foothills Canine Rescue Inc",
@@ -5542,8 +5691,15 @@
   "state": "NC",
   "ein": "833500252",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "ages": "Cats and kittens",
+  "services": [
+   "Spay/neuter education"
+  ],
+  "requirements": [
+   "Application reviewed before a meet and greet is scheduled with the cat's foster"
+  ]
  },
  {
   "org": "Stray Dog Ranch Inc",
@@ -5554,7 +5710,8 @@
   "serves": "North Carolina",
   "focus": "Rescue, rehabilitate, rehome; also supplies food to other rescues",
   "services": [
-   "pet food and supply program for registered nonprofits"
+   "Low-cost pet food and supplies for 501(c)(3) rescues, shelters, pet food pantries and sanctuaries in NC, SC and southern VA",
+   "Dog-of-the-week listings"
   ],
   "email_main": "ncstraydogranch@yahoo.com",
   "about": "Stray Dog Ranch is an all-volunteer dog rescue in Bolivia, North Carolina with the mission to rescue, rehabilitate and rehome dogs and to teach the public about pet overpopulation. Dogs live with other dogs at the ranch, and the site features a dog of the week with a link to an application. The group also sells low-cost pet food and supplies to registered 501(c)(3) rescues, shelters and pet food pantries in the Carolinas and southern Virginia.",
@@ -5569,7 +5726,7 @@
   "state": "NC",
   "ein": "463532760",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
@@ -5703,8 +5860,12 @@
   "state": "NC",
   "ein": "824443444",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "services": [
+   "Spay/neuter education and information on low-cost options"
+  ],
+  "ages": "Cats"
  },
  {
   "state": "NC",
