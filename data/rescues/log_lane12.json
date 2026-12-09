@@ -672,5 +672,22 @@
   "records_saved": 4,
   "todo_left": 0,
   "note": "no todo rows in any lane 12 state, so no searches; completed 4 second-read/browser-pass records in OH (311378848, 300504301, 341149938, 300038854 note only); about 50 reread and 94 enrich rows remain across lane 12 states"
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 12,
+  "states": [
+   "OH",
+   "IL",
+   "MS",
+   "UT",
+   "WY"
+  ],
+  "step": "backlog (second reads / browser pass)",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 3,
+  "todo_left": 0,
+  "note": "no todo rows in any lane 12 state, so no searches; MS second reads all cleared (NBAR and PopFix written, Hope for Paws, Simpson County and Homeward Bound noted); about 40 reread (OH, IL, UT) and 90 enrich rows remain"
  }
 ]
