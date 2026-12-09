@@ -251,11 +251,23 @@
    "vaccines"
   ],
   "about": "Aloha Animal Outreach is an all-volunteer nonprofit on Oahu started in 2021 by a Waianae Coast social worker. Its team brings food, vaccines, vet care and free spay and neuter to the pets of houseless families across the island, and has given out about 90,000 pounds of food and more than 1,200 surgeries. Dogs that need homes are moved on to foster-based rescues, and its website has a page of dogs.",
-  "process": [],
+  "process": [
+   "Look at the Dogs page on the group's website to see which dogs are listed right now",
+   "Send a note through the contact form (choose fostering or adopting) or email the group",
+   "The group connects the dog with a trusted rescue partner, which finds a foster home and, when the time is right, a forever family"
+  ],
   "state": "HI",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "foster_terms": "Rescue partners cover all veterinary care, food and supplies; the foster provides the home",
+  "volunteer_roles": [
+   "monthly outreach team",
+   "transport",
+   "remote skills help"
+  ],
+  "adopt_url": "https://alohaanimaloutreach.org",
+  "sources": "Dogs of houseless families on Oahu who can no longer be cared for, passed to partner rescues"
  },
  {
   "ein": "871680392",
@@ -557,8 +569,15 @@
   ],
   "state": "HI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "mailing": "PO Box 2054, Kailua Kona, HI 96745",
+  "zip": "96745",
+  "nonprofit": "501(c)(3)",
+  "donate_url": "https://www.hawaiiaao.org/donate/",
+  "events_url": "https://www.hawaiiaao.org/events/",
+  "volunteer_url": "https://www.hawaiiaao.org/contact/",
+  "foster_terms": "Short-term holding (a few days), socializing scared kittens (1-2 weeks), bottle-baby care (up to 4 weeks) or full foster until adoption; the group supports fosters"
  },
  {
   "ein": "271370208",
@@ -616,7 +635,7 @@
   "city": "Puunene",
   "url": "https://www.mauihumanesociety.org/",
   "adopt_url": "https://www.mauihumanesociety.org/pet-adoption/pets-for-adoption/",
-  "foster_url": "https://www.mauihumanesociety.org/",
+  "foster_url": "https://www.mauihumanesociety.org/foster-program/",
   "animals": "Dogs, Cats",
   "focus": "open-admission humane society serving Maui County",
   "phone": "808-877-3680",
@@ -645,8 +664,46 @@
   ],
   "state": "HI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "hours": "Mon-Tue 11am-5pm, Wed closed, Thu-Sat 11am-5pm, Sun closed",
+  "mailing": "PO Box 1047, Puunene, HI 96784",
+  "zip": "96784",
+  "adopt_area_rule": "Off-island adopters welcome; the shelter helps with travel and vet requirements",
+  "hold_deposit": "Holds are available for a $25 non-refundable deposit",
+  "fees": "Puppies under 6 months $250 plus $19 county fees; dogs 6 months to 6 years by donation plus $19 license and county fee; senior dogs 7+ by donation plus $19; kittens under 6 months $100; adult and senior cats by donation (waived); rabbits $50. Confirm at adoption, as promotions may run",
+  "fee_table": [
+   {
+    "who": "Puppies under 6 months",
+    "fee": "$250 plus $19 county fees"
+   },
+   {
+    "who": "Dogs 6 months to 6 years",
+    "fee": "By donation plus $19 license and county fee"
+   },
+   {
+    "who": "Senior dogs 7 years and older",
+    "fee": "By donation plus $19 license and county fee"
+   },
+   {
+    "who": "Kittens under 6 months",
+    "fee": "$100"
+   },
+   {
+    "who": "Cats 6 months and older",
+    "fee": "By donation (waived)"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "up-to-date vaccinations",
+   "flea/tick preventative",
+   "follow-up veterinary exam",
+   "bag of pet food"
+  ],
+  "events_url": "https://www.mauihumanesociety.org/events/",
+  "volunteer_url": "https://www.mauihumanesociety.org/volunteer/"
  },
  {
   "ein": "990073490",
@@ -667,14 +724,31 @@
   ],
   "about": "Hawaiian Humane Society is Honolulu's humane society. Its site lists available pets at the shelter and pets in the community, short-term foster programs called Couch Crashers and Lap Crashers, and an Iio Explorers program. Services include lost and found help, stray and owner animal admissions, microchipping, a free-roaming cat program, pet behavior resources and moving-off-island guidance, plus adoption events.",
   "process": [
-   "Browse available animals on the site",
-   "Visit the shelter to meet a pet",
-   "Complete adoption paperwork"
+   "Visit an adoption campus during open hours and sign the visitor log with the QR code",
+   "Browse the pets on campus",
+   "Scan the QR code on the kennel door and fill out a short questionnaire",
+   "Meet with an adoptions representative, show photo ID and take your new pet home"
   ],
   "state": "HI",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "hours": "Adoption centers at the Moiliili Campus and the Kosasa Family Campus at Hoopili open daily 11am-6pm",
+  "requirements": [
+   "photo ID required at adoption",
+   "first come, first served; a questionnaire is completed for the pet you choose"
+  ],
+  "placed": "more than 7,000 pets each year",
+  "foster_url": "https://www.hawaiianhumane.org/foster-care/",
+  "events_url": "https://www.hawaiianhumane.org/events/",
+  "partner_locations": [
+   {
+    "name": "Petco",
+    "city": "Honolulu area (Beretania, Ewa Beach, Hawaii Kai, Kaneohe, Waikele)",
+    "when": "cat adoptions with volunteers"
+   }
+  ],
+  "meet": "Visit either adoption campus daily 11am-6pm and meet pets in person; dogs in Couch Crasher foster homes can be asked about through an interest form."
  },
  {
   "org": "KAT Charities",

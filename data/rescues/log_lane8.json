@@ -1573,5 +1573,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 8 done: no groups left; WI 0 todo, 0 guessed, 0 reread, 0 enrich; all 16 pre-read parts finished (rerun 11:55 UTC)"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "HI",
+  "step": "enrich",
+  "groups_checked": 9,
+  "records_saved": 5,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 4,
+  "todo_left": 0,
+  "note": "lane 8: 9 HI enrich rows read from parts 1,2,5,6; 5 records extended, 4 had nothing more in pages; all marked enrich_done; WI and HI now 0 todo, 0 guessed, 0 reread, 0 enrich; no pre-read parts left in WI or HI"
  }
 ]
