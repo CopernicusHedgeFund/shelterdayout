@@ -50,6 +50,34 @@ for _st in sorted(REGS):
     _f = DATA / f"{_st}.json"
     if REGS[_st].get("status") in ("public list", "irs list") and _f.exists():
         ROWS += [r for r in json.loads(_f.read_text()) if r.get("state") == _st and r.get("org") and not r.get("removed")]   # "removed": taken down at the rescue's request
+
+
+def _dedupe(rows):
+    """One listing per rescue. The official lists sometimes carry a group twice (two registrations, or the same EIN entered twice),
+    and two records can end up pointing at one website. Keep the fuller record; a state license beats an IRS-only row."""
+    weight = lambda r: (bool(r.get("url")), bool(r.get("license_no")), not r.get("from_guess"), sum(1 for v in r.values() if v not in (None, "", [], False)), r.get("org", "") != r.get("org", "").upper())
+    best, order = {}, []
+    for r in rows:
+        ein = re.sub(r"\D", "", str(r.get("ein") or ""))
+        site = re.sub(r"/+$", "", re.sub(r"^https?://(www\.)?", "", (r.get("url") or "").lower()))
+        keys = [k for k in (("ein", r["state"], ein) if ein else None, ("url", site) if site else None) if k]
+        hit = next((best[k] for k in keys if k in best), None)
+        if hit is None:
+            order.append(r)
+            for k in keys: best[k] = r
+        elif weight(r) > weight(hit):
+            order[order.index(hit)] = r
+            for k, v in list(best.items()):
+                if v is hit: best[k] = r
+            for k in keys: best[k] = r
+        else:
+            for k in keys: best.setdefault(k, hit)
+    return order
+
+
+_before = len(ROWS)
+ROWS = _dedupe(ROWS)
+DUPES_DROPPED = _before - len(ROWS)
 esc = lambda s: html.escape(str(s or ""), quote=True)
 PAGES = []   # (path, lastmod-ish priority)
 
@@ -293,6 +321,7 @@ def faq_block(faqs):
 
 
 def ext(u, text, cls=""):
+    u = str(u or "").strip().replace(" ", "%20")
     return f'<a {cls}href="{esc(u)}" rel="noopener nofollow" target="_blank">{esc(text)}</a>'
 
 
@@ -361,6 +390,12 @@ def detail(r, kind=None, foster=False):
     if not foster and r.get("adopt_url"): links.append(ext(r["adopt_url"], f"Adoptable {aw}s"))
     return (f'<li class="card"><h3><a href="/rescue/{r["slug"]}/">{esc(r["org"])}</a></h3><p class="small">{esc(r["city"])}, {r["state"]}</p><p>{tags}</p>'
             f'<p>{esc(excerpt(r.get("about")))}</p>' + "".join(f'<p class="small">{b}</p>' for b in bits) + f'<p>{" &middot; ".join(links)}</p></li>')
+
+
+def public_place(r):
+    """A street address is shown only for a place the public visits: the rescue posts opening hours, or it is not run from
+    foster homes. A foster-based group's address may be someone's home, so it is left off."""
+    return bool(r.get("hours")) or r.get("foster_based") is False
 
 
 def wants_fosters(r):
@@ -675,7 +710,7 @@ def build_rescues():
             if r.get("nonprofit"): facts.append(("Nonprofit status", esc(r["nonprofit"])))
         if r.get("founded"): facts.append(("Founded", esc(r["founded"])))
         if r.get("fees"): facts.append(("Adoption fees", esc(r["fees"])))
-        if r.get("address"): facts.append(("Address", esc(r["address"])))
+        if r.get("address") and public_place(r): facts.append(("Address", esc(r["address"])))
         if r.get("mailing"): facts.append(("Mailing address", esc(r["mailing"])))
         facts.append(("Website", ext(r["url"], host(r["url"]))))
         soc = [ext(r[k], t) for k, t in (("facebook_url", "Facebook"), ("instagram_url", "Instagram"), ("tiktok_url", "TikTok"), ("youtube_url", "YouTube")) if r.get(k)]
@@ -775,7 +810,7 @@ def build_rescues():
         j = {"@context": "https://schema.org", "@type": "AnimalShelter", "name": r["org"], "url": r["url"],
              "address": {"@type": "PostalAddress", "addressLocality": r["city"], "addressRegion": st, "addressCountry": "US"}}
         if r.get("zip"): j["address"]["postalCode"] = str(r["zip"])
-        if r.get("address"): j["address"]["streetAddress"] = r["address"].split(",")[0]
+        if r.get("address") and public_place(r): j["address"]["streetAddress"] = r["address"].split(",")[0]
         if r.get("tel"): j["telephone"] = r["tel"]
         if r.get("serves"): j["areaServed"] = r["serves"]
         if r.get("founded"): j["foundingDate"] = str(r["founded"])
