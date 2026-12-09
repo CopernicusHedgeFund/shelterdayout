@@ -836,5 +836,15 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "Lane 10 states NE and ME have no todo rows; NE backlog 0; ME enrich 8 done from pre-read parts (2 stay thin: site gives no steps; 1 not adoptable retirement home). No searching needed."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "NE,ME",
+  "step": "lane check",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 10 done: no groups left. NE and ME have 0 todo rows; rescue_guess_left prints 0 for both."
  }
 ]
