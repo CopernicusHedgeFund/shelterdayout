@@ -106,14 +106,28 @@
    "Arrange to pick up your kitten on the island, or ask about delivery to some locations"
   ],
   "services": [
-   "spay/neuter clinics"
+   "trap-neuter-release",
+   "community cat colony feeding",
+   "spay/neuter clinics",
+   "kitten fostering"
   ],
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "irs_since": "2024-01",
-  "zip": "27960"
+  "zip": "27960",
+  "about": "Ocracats is a volunteer-run charity on Ocracoke Island that has looked after the island's community cats since the early 1990s. Its main work is trap-neuter-release, with spay/neuter clinics hosted by the island fire department, plus feeding the cat colonies and arranging care for sick or injured cats. Volunteers also foster orphaned kittens, and these Ocrakittens are placed with island residents and visitors through a registry of would-be adopters. Anyone who wants a cat rescue kitten from Ocracoke can join that list. Adoptions have reached 26 kittens in a single year.",
+  "foster_based": true,
+  "mailing": "PO Box 993, Ocracoke, NC 27960",
+  "email_main": "ocracats@gmail.com",
+  "placed": "26 kittens adopted by mid-July 2019",
+  "sources": "Community cats and kittens found on Ocracoke Island",
+  "volunteer_roles": [
+   "kitten fostering",
+   "colony feeding"
+  ],
+  "adopt_area_rule": "Adopters on or off the island may register; delivery to some locations is possible"
  },
  {
   "ein": "061736756",
@@ -268,10 +282,27 @@
   "focus": "Rottweilers",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "irs_since": "2005-09",
-  "zip": "28117"
+  "zip": "28117",
+  "about": "Atlantic Rottweiler Rescue Foundation is a rottweiler rescue in Mooresville, North Carolina. It places rescued Rottweilers in foster homes and then with adopters, and it says the limited number of foster homes is the main thing that stops it taking in more dogs. A veterinarian provides medical care for the dogs in its program, and the group runs fundraisers, a seniors-for-seniors pairing and a successful-adoptions page. Anyone looking to adopt a Rottweiler dog goes through a written application, reference checks and an interview.",
+  "foster_based": true,
+  "email_main": "arrf@arrfnc.com",
+  "adopt_url": "https://www.arrfnc.com/info/adoption",
+  "events_url": "https://www.arrfnc.com/info/events",
+  "process": [
+   "Complete the online adoption application (email for a copy if the form will not open)",
+   "The group verifies the details, including landlord or property checks and references",
+   "A phone or in-person interview follows; the group also checks that your property suits the dog, without booking a home visit",
+   "The group reviews all findings and gives a decision, then arranges for the dog to come home"
+  ],
+  "requirements": [
+   "landlord or property verification",
+   "reference checks",
+   "telephone or in-person interview"
+  ],
+  "home_visit": false
  },
  {
   "ein": "261730748",
@@ -309,13 +340,29 @@
   "services": [
    "care and placement for pets of seriously ill owners"
   ],
-  "surrender": "Provides short to long term care or placement when an owner has a terminal illness, hospitalization or surgery recovery",
+  "surrender": "Takes pets of owners facing terminal illness, hospitalization or surgery recovery, or whose owners entered a nursing facility or died",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "irs_since": "2014-08",
-  "zip": "27349"
+  "zip": "27349",
+  "about": "Biscuit Foundation is an all-volunteer charity in Alamance County, North Carolina, started in 2008 so that pets do not have to go to a shelter when an owner becomes terminally ill, goes into hospital or a nursing facility, or dies. It gives short or long-term care and finds new homes for these pets, and lists the ones ready for adoption on Petfinder with an adoption fee for each. Volunteers also take pets to adoption fairs at local pet stores and ask for foster homes, helpers and supplies.",
+  "email_main": "info@biscuitfoundation.org",
+  "phone": "(336) 266-6000",
+  "mailing": "PO Box 2281, Burlington, NC 27216",
+  "foster_url": "https://www.biscuitfoundation.org/Contact-Us.html",
+  "volunteer_url": "https://www.biscuitfoundation.org/Contact-Us.html",
+  "donate_url": "https://www.biscuitfoundation.org/Donations.html",
+  "fees": "An adoption fee applies to each pet; the amount is not posted",
+  "meet": "Pets are shown at adoption fairs held at local pet stores in Burlington and Mebane; email to ask about a pet",
+  "volunteer_roles": [
+   "walking",
+   "bathing",
+   "socializing and basic training",
+   "helping at events"
+  ],
+  "sources": "Pets of owners facing terminal illness, hospitalization, nursing-home placement or death"
  },
  {
   "ein": "264608688",
@@ -786,10 +833,16 @@
   "focus": "Foster-based animal rescue in Fayetteville, NC",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "irs_since": "2025-01",
-  "zip": "28331"
+  "zip": "28331",
+  "about": "Paws at Home Foundation is a foster-based rescue in the Fayetteville area of North Carolina, serving Cumberland, Harnett, Hoke and Robeson counties and nearby parts of South Carolina. It takes in homeless, abandoned and neglected dogs, cats, puppies and kittens, pays for their veterinary care and places them with adopters. The group says it has rescued more than 40 animals and keeps every animal in a foster home rather than a kennel facility. Its site lists dogs available to adopt and asks for foster homes, supplies and business partners.",
+  "animals": "Dogs, Cats",
+  "serves": "Cumberland, Harnett, Hoke and Robeson counties in NC, and Dillon and nearby areas of SC",
+  "placed": "40+ animals rescued",
+  "nonprofit": "501(c)(3)",
+  "ages": "dogs, cats, puppies and kittens"
  },
  {
   "ein": "352317608",
@@ -1564,10 +1617,27 @@
   "ein": "471104586",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "irs_since": "2014-09",
-  "zip": "28680"
+  "zip": "28680",
+  "about": "Partners For Cats is a no-kill cat rescue in Morganton, North Carolina, a 501(c)(3) set up in 2014. It places cats and kittens found in need in Burke, Catawba and Caldwell counties and sometimes beyond. It also runs a trap-neuter-return and feral cat spay/neuter program, has fixed about 5,000 cats, and helps with colony care and foster options. Adoptions are often made at events held at pet stores such as Tractor Supply and Petsense in Lenoir.",
+  "focus": "cat and kitten adoption, TNR",
+  "nonprofit": "501(c)(3)",
+  "founded": 2014,
+  "serves": "Burke, Catawba and Caldwell counties, and occasionally others",
+  "email_main": "Partnersforcatsrescue@gmail.com",
+  "adopt_url": "https://www.partnersforcats.com/adopt",
+  "donate_url": "https://www.partnersforcats.com/donations",
+  "events_url": "https://www.partnersforcats.com/",
+  "services": [
+   "trap-neuter-return",
+   "feral and community cat spay/neuter",
+   "colony assistance",
+   "foster options"
+  ],
+  "placed": "About 5,000 cats spayed or neutered",
+  "meet": "Adoption events at pet stores such as Tractor Supply and Petsense in Lenoir"
  },
  {
   "org": "Interstate Partners for Animal Welfare (IPAW)",
@@ -2020,9 +2090,13 @@
   "ein": "581357050",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
-  "irs_since": "2012-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2012-04",
+  "about": "The Humane Society of the Uwharries is a volunteer-run charity in Troy, Montgomery County, North Carolina. Its work is spay/neuter and basic veterinary care vouchers, public education on responsible pet ownership and community events. Its site has an adoptable pets page with a dogs list and a cats list, but it does not describe an adoption process or fees.",
+  "email_main": "urehumanesociety@gmail.com",
+  "phone": "(910) 569-1053",
+  "nonprofit": "501(c)(3)"
  },
  {
   "org": "Davidson County Animal Alliance",
@@ -2322,10 +2396,37 @@
   "ein": "823762830",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "irs_since": "2018-01",
-  "zip": "28468"
+  "zip": "28468",
+  "about": "The Unforgotten Souls is a foster-based dog rescue serving southeastern North Carolina and the Wilmington area. Volunteers pull dogs at risk of euthanasia from overcrowded North Carolina shelters and place them in foster homes, since the group has no shelter building. It reports more than 5,100 dogs saved and 43 foster homes, pays all vet care, food and supplies for fosters, and offers try-before-you-adopt fostering. Adoptable dogs are listed on its site, and it also holds adoption events and arranges transport to rescue partners.",
+  "foster_based": true,
+  "focus": "shelter dogs at risk of euthanasia",
+  "serves": "Southeastern North Carolina; Wilmington area events",
+  "nonprofit": "501(c)(3)",
+  "adopt_url": "https://theunforgottensouls.com/adopt",
+  "foster_url": "https://theunforgottensouls.com/foster",
+  "volunteer_url": "https://theunforgottensouls.com/volunteer",
+  "donate_url": "https://theunforgottensouls.com/donate",
+  "events_url": "https://theunforgottensouls.com/events",
+  "email_main": "theunforgottensouls@gmail.com",
+  "placed": "5,100+ dogs saved",
+  "active_fosters": "43 foster homes",
+  "foster_terms": "Rescue covers vet care, vaccines, spay/neuter, medications, food and supplies; commitment from a few weeks, with a try-before-you-adopt option; apply online, chat, home check (virtual or in person), then matched with a dog",
+  "volunteer_roles": [
+   "transport (Freedom Rides)",
+   "fostering",
+   "social media and marketing",
+   "events and outreach"
+  ],
+  "sources": "Dogs pulled from North Carolina shelters, with transport to rescue partners",
+  "transport": "Volunteer drivers run Freedom Rides to move shelter dogs to rescue partners",
+  "surrender": "Has a page for owners thinking of surrendering a dog",
+  "services": [
+   "foster program",
+   "transport to rescue partners"
+  ]
  },
  {
   "org": "Rovers Rescue & Retreat",
@@ -2336,10 +2437,12 @@
   "ein": "824844433",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "irs_since": "2018-06",
-  "zip": "28173"
+  "zip": "28173",
+  "about": "Rovers Rescue & Retreat is a registered 501(c)(3) animal charity in Waxhaw, North Carolina. Its single web page describes dog rescue, veterinary rehabilitation, foster care in a sanctuary setting and matching dogs with adopters in the community. It lists a general admin email but gives no adoption steps, fees or adoptable dogs.",
+  "nonprofit": "501(c)(3)"
  },
  {
   "org": "Velvet Acres Animal Rescue",
