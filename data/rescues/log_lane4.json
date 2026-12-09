@@ -1489,5 +1489,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "no todo; 10 enrich rows finished (5 updated, 5 pages lack the missing detail); ~219 thin CA records still to enrich; short run under CA 10-minute cap"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "CA",
+  "step": "also-lane 4, nothing due",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "lane 4 done: no groups left; CA has 0 todo, rescue_guess_left prints 0 guessed/reread/enrich"
  }
 ]
