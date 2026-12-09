@@ -431,7 +431,8 @@
   "city": "Los Angeles",
   "ein": "332946578",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "render_done": true
  },
  {
   "name": "FURRY FOUNDATION",
@@ -3371,7 +3372,9 @@
   "city": "San Jose",
   "ein": "332473628",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "render_done": true,
+  "note": "browser pass 2026-12-09: site describes feral cat spay/neuter and care, no adoption process; left as is"
  },
  {
   "name": "COFFEE COMPANIONS RESCUE",
@@ -6721,7 +6724,8 @@
   "name": "MEXI-PAWS RESCUE",
   "city": "Chula Vista",
   "ein": "331824120",
-  "status": "done"
+  "status": "done",
+  "render_done": true
  },
  {
   "name": "PASSION FOR PITTIES",
@@ -13723,7 +13727,8 @@
   "name": "PAWS OF THE NIGHT ANIMAL RESCUE",
   "city": "Lakewood",
   "ein": "332508407",
-  "status": "done"
+  "status": "done",
+  "render_done": true
  },
  {
   "name": "PEGASUS FOUNDATION INC",
@@ -20403,7 +20408,8 @@
    "adoptapet.com",
    "rover.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "render_done": true
  },
  {
   "name": "ROOTLESS RESCUE",
@@ -30366,7 +30372,8 @@
   "city": "Dublin",
   "ein": "333563173",
   "status": "done",
-  "note": "name suggests not a dog/cat rescue"
+  "note": "name suggests not a dog/cat rescue",
+  "render_done": true
  },
  {
   "name": "WILDLIFE DAMAGE VETERINARY MANAGEMENT",

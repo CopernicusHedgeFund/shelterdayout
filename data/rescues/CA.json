@@ -2454,13 +2454,22 @@
   "url": "https://mexi-paws.org/",
   "donate_url": "https://mexi-paws.org/donate",
   "email_main": "info@mexi-paws.org",
-  "phone": "619-271-1150",
+  "phone": "(619) 271-1150",
   "nonprofit": "501(c)(3)",
-  "serves": "San Diego and Tijuana",
+  "serves": "San Diego area",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs, Cats",
+  "focus": "Stray animals from San Diego and Tijuana",
+  "included": [
+   "vaccinations",
+   "sterilization",
+   "microchip"
+  ],
+  "about": "Mexi-Paws Rescue is a nonprofit rescue in Chula Vista, California, working for stray animals in the San Diego and Tijuana communities and aiming to provide medical care and adoption help. Its rescued pets are fully vaccinated, sterilized and microchipped before adoption, and are socialized daily with other pets as residents at a pet hotel. The site lists pets available for adoption and takes donations.",
+  "sources": "Stray animals from San Diego and Tijuana"
  },
  {
   "ein": "331922195",
@@ -2638,8 +2647,10 @@
   "serves": "Stockton",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Abandoned street dogs of Stockton",
+  "about": "StreetDog Sanctuary is a dog rescue in Dublin, California, focused on abandoned street dogs in Stockton. Its mission is to provide immediate life-sustaining care and health monitoring so no dog is left to fend for itself. People can apply to foster or adopt, apply to volunteer and donate food, supplies or money through its website."
  },
  {
   "ein": "333678018",
@@ -13978,8 +13989,8 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "org": "Paws of the Night Animal Rescue",
   "city": "Long Beach",
   "ein": "332508407",
@@ -13988,7 +13999,15 @@
   "adopt_url": "https://www.pawsofthenight.org/adopt",
   "donate_url": "https://www.pawsofthenight.org/donate",
   "animals": "Dogs, Cats",
-  "email_main": "Pawsofthenightanimalrescue@gmail.com"
+  "email_main": "Pawsofthenightanimalrescue@gmail.com",
+  "focus": "Rescue, spay/neuter and trap-neuter-return",
+  "nonprofit": "nonprofit",
+  "services": [
+   "spay and neuter programs",
+   "medical care",
+   "trap-neuter-return"
+  ],
+  "about": "Paws of the Night Animal Rescue is an animal rescue in Long Beach, California, whose mission is to rescue, care for and find homes for animals in need. Donations fund spay and neuter programs, medical care from surgeries to everyday vet needs, and community trap-neuter-return work. Its adopt page said adoptable pets would be posted soon when the pages were read."
  },
  {
   "state": "CA",
@@ -21328,13 +21347,19 @@
   "city": "Fairfield",
   "ein": "333414063",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://heartdogharbor.org",
   "animals": "Dogs",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "email_main": "info@heartdogharbor.org"
+  "email_main": "info@heartdogharbor.org",
+  "focus": "Dogs decompressing in a structured rescue model",
+  "adopt_url": "https://heartdogharbor.org/dogs/",
+  "apply_url": "https://new.shelterluv.com/matchme/adopt/HDHC/Dog",
+  "foster_url": "https://new.shelterluv.com/matchme/foster/HDHC/Dog",
+  "donate_url": "https://heartdogharbor.org/donate/",
+  "about": "Heart Dog Harbor is a dog rescue in Fairfield, California, built as a structured, ethics-based rescue model where dogs can decompress and get ready for adoption. Its website lists the dogs, including adopted ones, with temperament and health notes, and offers online applications to adopt or foster. Donations fund rescue, veterinary care and foster support."
  },
  {
   "state": "CA",
@@ -24133,7 +24158,7 @@
   "nonprofit": "501(c)(3)",
   "email_main": "fureverhappypawsrescue@gmail.com",
   "foster_based": true,
-  "about": "Furever Happy Paws Rescue is a 501(c)(3) dog rescue in Los Angeles dedicated to finding homes for homeless dogs. Its site has an adoption application that asks about the adopter's lifestyle and experience with animals, and a foster application.",
+  "about": "Furever Happy Paws Rescue is a dog rescue in Los Angeles, California, run as a 501(c)(3) nonprofit dedicated to finding loving homes for homeless dogs. Its website asks for donations of any size to support the dogs in its care and gives an email address for contact.",
   "process": [
    "Complete the adoption application",
    "The rescue reviews your lifestyle and experience",
@@ -24143,8 +24168,9 @@
   "from_guess": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Homeless dogs"
  },
  {
   "ein": "333918666",
