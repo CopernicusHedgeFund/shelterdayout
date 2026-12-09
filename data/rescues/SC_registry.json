@@ -138,7 +138,8 @@
    "lowcountrydog.com",
    "propublica.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "GRATEFUL GOLDENS RESCUE OF THE LOW COUNTRY",
@@ -447,7 +448,9 @@
   "city": "Columbia",
   "ein": "270842956",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Pages give no adoption steps."
  },
  {
   "name": "WHISKERS ANIMAL RESCUE AND SANCTUARY",
@@ -605,7 +608,8 @@
   "name": "ANIMAL RESCUE AND RELIEF INC",
   "city": "Huger",
   "ein": "300774211",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FOSTER PAWS RESCUE",
@@ -631,7 +635,9 @@
   "name": "PET HAVEN OF SOUTH CAROLINA",
   "city": "Greenville",
   "ein": "320219512",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Saved pre-read page was empty; nothing to add."
  },
  {
   "name": "BIKINI BEACH CAT RESCUE",
@@ -1789,7 +1795,9 @@
    "adoptapet.com",
    "edistobeach.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Adopt page only says to get in touch; no steps given."
  },
  {
   "name": "PALMETTO PAWS ANIMAL RESCUE",
@@ -2123,7 +2131,8 @@
   ],
   "from_guess": true,
   "reread_done": true,
-  "note": "second read returned only the page title (script-built site); record kept as name, site and what the title says"
+  "note": "Saved page has almost no text.",
+  "enrich_done": true
  },
  {
   "name": "PAVED PAWS ANIMAL LEAGUE",
@@ -2136,7 +2145,9 @@
    "ngobase.org",
    "mapquest.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Pages give only application links; no steps."
  },
  {
   "name": "CAROLINA GREYS GREYHOUND ADOPTION INC",
@@ -2332,7 +2343,8 @@
    "greatnonprofits.org",
    "give-freely.netlify.app"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "FOR THE LOVE OF A PAW",
@@ -2850,7 +2862,8 @@
   "name": "ABBEVILLE COUNTY HUMANE SOCIETY",
   "city": "Abbeville",
   "ein": "582334345",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HUMANE SOCIETY OF MARLBORO COUNTY INC",
@@ -2952,7 +2965,8 @@
    "adoptapet.com",
    "guidestar.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "HALLIE HILL ANIMAL SANCTUARY",
@@ -3144,7 +3158,9 @@
   "city": "Mt Pleasant",
   "ein": "813724900",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Adopt page only points to an application form; no steps given."
  },
  {
   "name": "MIRACLE ACRES FOSTERS INC",
@@ -3157,13 +3173,16 @@
    "adoptapet.com",
    "miraclehill.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Site gives too little detail for a fourth field."
  },
  {
   "name": "STARTING OVER ANIMAL RESCUE INC",
   "city": "Indian Land",
   "ein": "813890292",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PET PEEPS RESCUE",
@@ -3265,7 +3284,9 @@
   "name": "SHELTER ANIMALS MATTER INC",
   "city": "N Augusta",
   "ein": "821016370",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Pages give no adoption steps; founders' home address on contact page not saved."
  },
  {
   "name": "AUCTION FOR A KAWS",
@@ -3557,7 +3578,8 @@
    "adoptapet.com",
    "vaia.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "TOO BROKE GIRLS ANIMAL RESCUE",
@@ -3569,7 +3591,8 @@
   "name": "MISS DIXIES KITTEN RESCUE",
   "city": "Seneca",
   "ein": "833858944",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "MY TWO TZUS RESCUE INC",
@@ -3661,7 +3684,9 @@
   "name": "PHU QUOC RIDGE INC",
   "city": "Duncan",
   "ein": "843135434",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Pages give no adoption steps."
  },
  {
   "name": "MALS PALZ",
@@ -3693,7 +3718,8 @@
    "adoptapet.com",
    "grantwatch.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "CREEKSIDE FARM AND EQUINE RESCUE",
@@ -3944,7 +3970,9 @@
   "name": "CHERYLS FERALS AND FOSTERS",
   "city": "Fort Mill",
   "ein": "854119972",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Saved pre-read page was empty; nothing to add."
  },
  {
   "name": "GLORIFICATION OF DEER",
@@ -4058,7 +4086,9 @@
   "name": "CATS BEST FRIEND",
   "city": "Irmo",
   "ein": "873278165",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Site gives no adoption steps."
  },
  {
   "name": "BUGSBUNNYRESCUE",
@@ -4154,7 +4184,8 @@
   "name": "BRIDGE BETWEEN ANIMAL RESCUE",
   "city": "Charleston",
   "ein": "874087956",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SOULS OF SERVICE RESCUE",
@@ -4182,7 +4213,8 @@
    "petfinder.com",
    "guidestar.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "IMPYREAN ANIMAL RESCUE AND SANCTUARY INC",
@@ -4406,7 +4438,9 @@
    "petfinder.com",
    "causeiq.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Site gives no adoption steps; applications are under Services."
  },
  {
   "name": "SAFE NOW CAT RESCUE CORPORATION",
@@ -4528,7 +4562,8 @@
    "chewy.com",
    "gudsy.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "MICHELLES RESCUE TAILS",
@@ -4799,7 +4834,8 @@
   "name": "BACK STEP STRAYS",
   "city": "Ware Shoals",
   "ein": "933572457",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "OPEN GATE ANIMAL SANCTUARY",
@@ -5073,7 +5109,8 @@
   "name": "GRACIE ACRES DOG RESCUE AND FARM INC",
   "city": "Pelzer",
   "ein": "992294567",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ALTERED PETS PROJECT",

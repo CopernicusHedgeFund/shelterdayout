@@ -217,7 +217,7 @@
   "org": "Valiant Animal Rescue + Relief",
   "city": "Huger",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2013-07",
   "url": "https://valiantanimalrescue.org",
@@ -239,6 +239,20 @@
    "Staff review the application",
    "Meet the animal in person, sometimes more than once",
    "Complete a home visit and veterinarian check, then sign the contract"
+  ],
+  "fees": "Dogs over 12 months $375; dogs under 12 months $600; fees for other animals vary",
+  "email_main": "arrinc2@gmail.com",
+  "mailing": "PO Box 13477, Charleston, SC 29422",
+  "surrender": "Does not accept owner surrenders; rehoming is limited to animals taken in from cruelty, neglect and disaster cases",
+  "fee_table": [
+   {
+    "who": "Dogs over 12 months",
+    "fee": "$375"
+   },
+   {
+    "who": "Dogs under 12 months",
+    "fee": "$600"
+   }
   ]
  },
  {
@@ -494,7 +508,7 @@
   "org": "Abbeville County Humane Society",
   "city": "Abbeville",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "1998-03",
   "url": "https://abbevillehumanesociety.org",
@@ -515,7 +529,14 @@
    "fostering cats and kittens",
    "event help"
   ],
-  "about": "Abbeville County Humane Society works to improve the lives of cats and dogs in Abbeville County, South Carolina, by offering services the county animal shelter does not. It follows no-kill principles and runs trap-neuter-return for feral cats, rescue and adoption, low-cost spay and neuter, and pet food distribution. Cats and dogs for adoption are featured on its adopt page, volunteers foster cats and kittens until they are adopted, and it has a page for people who need to rehome a pet."
+  "about": "Abbeville County Humane Society works to improve the lives of cats and dogs in Abbeville County, South Carolina, by offering services the county animal shelter does not. It follows no-kill principles and runs trap-neuter-return for feral cats, rescue and adoption, low-cost spay and neuter, and pet food distribution. Cats and dogs for adoption are featured on its adopt page, volunteers foster cats and kittens until they are adopted, and it has a page for people who need to rehome a pet.",
+  "process": [
+   "Look through the pets listed on the adopt page",
+   "Contact the group's adoption coordinator, as the page directs, to ask about a pet and start the adoption"
+  ],
+  "phone": "(864) 828-0105",
+  "mailing": "PO Box 256, Abbeville, SC 29620",
+  "zip": "29620"
  },
  {
   "ein": "800611301",
@@ -573,14 +594,24 @@
   "org": "Starting Over Animal Rescue",
   "city": "Indian Land",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2016-10",
   "url": "https://startingoveranimalrescue.net",
   "email_main": "adopt@startingoveranimalrescue.net",
   "nonprofit": "nonprofit",
   "animals": "Dogs",
-  "about": "Starting Over Animal Rescue is a nonprofit dog rescue in Indian Land, South Carolina that serves the Charlotte, North Carolina area and works to help homeless animals find forever families. Its website lists adoptable animals and invites volunteers and donors to help. Anyone interested in adopting can email its adoption address through the site. The site gives no fees or adoption steps, so contact the rescue."
+  "about": "Starting Over Animal Rescue is a nonprofit dog rescue in Indian Land, South Carolina that serves the Charlotte, North Carolina area and works to help homeless animals find forever families. Its website lists adoptable animals and invites volunteers and donors to help. Anyone interested in adopting can email its adoption address through the site. The site gives no fees or adoption steps, so contact the rescue.",
+  "process": [
+   "Look at the dogs listed on the adoptables page",
+   "Download the adoption application and email it to the rescue",
+   "Contact the rescue by email to arrange meeting the dog"
+  ],
+  "mailing": "PO Box 562, Waxhaw, NC 28173",
+  "fees": "Listed with each dog on the adoptables page (one adult dog was listed at $275)",
+  "meet": "Contact the rescue by email to arrange meeting a dog",
+  "serves": "Charlotte, NC area",
+  "adopt_url": "https://startingoveranimalrescue.net"
  },
  {
   "ein": "821016370",
@@ -697,7 +728,7 @@
   "org": "Miss Dixie's Kitten Rescue",
   "city": "Seneca",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2019-04",
   "url": "https://missdixieskittenrescue.org",
@@ -715,6 +746,18 @@
    "Take part in an interview",
    "Attend a meet and greet with the kitten",
    "Complete the adoption"
+  ],
+  "apply_url": "https://missdixieskittenrescue.org/adoptions/",
+  "paused": "Contact page says it has no space for more kittens right now",
+  "services": [
+   "TNR",
+   "kitten fostering",
+   "bottle-feeding of orphaned newborns"
+  ],
+  "volunteer_roles": [
+   "fostering",
+   "TNR",
+   "transport"
   ]
  },
  {
@@ -723,7 +766,7 @@
   "org": "Phu Quoc Ridge",
   "city": "Duncan",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2019-10",
   "url": "https://phuquocridge.com",
@@ -736,7 +779,8 @@
   "special": "traumatized dogs that cannot live in a family stay at the sanctuary for life",
   "sources": "dogs rescued from the dog meat trade in Vietnam by local rescuers",
   "transport": "Dogs are relocated from Vietnam to South Carolina",
-  "about": "Phu Quoc Ridge is a nonprofit that cares for dogs saved from the dog meat trade in Vietnam. The rescuing is done by Vietnamese residents, and the dogs are then relocated to a 325-acre sanctuary in South Carolina. The goal is to place the ones who are ready to trust people with families, and those too traumatized for family life are kept for the rest of their lives. Dogs available for adoption are posted on its website."
+  "about": "Phu Quoc Ridge is a nonprofit that cares for dogs saved from the dog meat trade in Vietnam. The rescuing is done by Vietnamese residents, and the dogs are then relocated to a 325-acre sanctuary in South Carolina. The goal is to place the ones who are ready to trust people with families, and those too traumatized for family life are kept for the rest of their lives. Dogs available for adoption are posted on its website.",
+  "email_main": "support@phuquocridge.com"
  },
  {
   "ein": "873278165",
@@ -788,7 +832,7 @@
   "org": "The Bridge Between Animal Rescue",
   "city": "Charleston",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2022-03",
   "url": "https://www.bridgebetweenanimalrescue.org/",
@@ -807,7 +851,8 @@
    "Submit an adoption application",
    "Wait for a volunteer to review it",
    "Complete the adoption once approved"
-  ]
+  ],
+  "email_main": "bridgebetweenanimalrescue@gmail.com"
  },
  {
   "ein": "933572457",
@@ -815,7 +860,7 @@
   "org": "Back Step Strays",
   "city": "Ware Shoals",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2023-10",
   "url": "https://www.backstepstrays.org",
@@ -832,7 +877,34 @@
    "fostering",
    "general volunteering"
   ],
-  "about": "Back Step Strays is an animal rescue in Ware Shoals, South Carolina. Its website has an adopt page, a foster application and FAQ, a volunteer application, and a trap-neuter-vaccinate-return program with spay and neuter help and a way to request a TNR appointment. It has also held an annual gala fundraiser. Its public pages give few specifics about its animals, so contact the group through its website for adoption details."
+  "about": "Back Step Strays is an animal rescue in Ware Shoals, South Carolina. Its website has an adopt page, a foster application and FAQ, a volunteer application, and a trap-neuter-vaccinate-return program with spay and neuter help and a way to request a TNR appointment. It has also held an annual gala fundraiser. Its public pages give few specifics about its animals, so contact the group through its website for adoption details.",
+  "animals": "Dogs, Cats",
+  "fees": "$15 to $125 depending on the age and size of the animal; fees may be reduced or waived at adoption specials and events",
+  "included": [
+   "spay or neuter surgery",
+   "microchip and registration",
+   "age-appropriate vaccines",
+   "de-wormer",
+   "flea treatment",
+   "heartworm test (dogs)"
+  ],
+  "return_policy": "Pets must be returned directly to the rescue; within two weeks of adoption it will apply the adoption toward another pet",
+  "meet": "Visit at an adoption event, by private appointment, or through the foster family if the pet is in a foster home",
+  "process": [
+   "Browse the dogs and cats listed on the adopt page",
+   "Submit the adoption application for the pet you like (an application does not hold the pet)",
+   "Meet the pet; the rescue answers in 1 to 2 days and connects you with the foster family if needed",
+   "Decide together whether it is a good match",
+   "Finalize the adoption and pay the fee; most pets go home the same day"
+  ],
+  "foster_based": true,
+  "fee_table": [
+   {
+    "who": "All dogs and cats, by age and size",
+    "fee": "$15 to $125"
+   }
+  ],
+  "apply_url": "https://www.backstepstrays.org/adopt"
  },
  {
   "ein": "992294567",
@@ -840,7 +912,7 @@
   "org": "Gracie Acres Dog Rescue and Farm",
   "city": "Pelzer",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2024-08",
   "url": "https://www.gracieacres.com",
@@ -863,7 +935,12 @@
    "Meet the listed requirements and submit an application",
    "The rescue contacts your current or previous vet for a reference",
    "Complete an in-home or virtual home tour, then adopt"
-  ]
+  ],
+  "email_main": "gracieacressc@gmail.com",
+  "sources": "dogs on local shelters' euthanasia lists, plus strays and owner surrenders when there is room",
+  "surrender": "Takes owner surrenders when there is room on the property",
+  "foster_based": true,
+  "meet": "Dogs are on the property and in foster homes; applicants complete an in-home or virtual home tour"
  },
  {
   "ein": "994679568",
@@ -4007,7 +4084,7 @@
  {
   "state": "SC",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "200848066",
   "org": "Lowcountry Lab Rescue",
@@ -4045,7 +4122,8 @@
    "Be approved as an applicant; only approved applicants can meet the dogs",
    "Meet a Lab and sign the adoption agreement keeping the dog primarily indoors",
    "Pay the $275 adoption fee, which covers spay/neuter, vaccinations, microchip and necessary vetting"
-  ]
+  ],
+  "apply_url": "https://www.lowcountrylabrescue.org/adopt"
  },
  {
   "state": "SC",
@@ -4528,7 +4606,7 @@
  {
   "state": "SC",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "475592668",
   "org": "Shelter Animals Advocates",
@@ -4571,7 +4649,10 @@
    "Schedule a meet and greet with the foster home",
    "Sign the adoption contract and pay the fee ($150 dogs, $75 seniors)",
    "Allow a home visit within 2 to 3 weeks of adopting"
-  ]
+  ],
+  "volunteer_url": "https://www.shelteranimalsadvocates.org/info/display?PageID=16562",
+  "events_url": "https://www.shelteranimalsadvocates.org/info/events",
+  "donate_url": "https://www.shelteranimalsadvocates.org/info/donate"
  },
  {
   "state": "SC",
@@ -4685,7 +4766,7 @@
  {
   "state": "SC",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "753124742",
   "org": "Richardson Rescue",
@@ -4711,12 +4792,13 @@
    "Receive an approval email",
    "Call to make an appointment to visit the dogs and cats",
    "Meet the pets and complete the adoption"
-  ]
+  ],
+  "donate_url": "https://richardsonrescue.org/donate/donations/"
  },
  {
   "state": "SC",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "813724900",
   "org": "East Cooper Pet Relief",
@@ -4728,7 +4810,10 @@
   "nonprofit": "501(c)(3)",
   "foster_based": true,
   "animals": "Dogs, Cats",
-  "about": "East Cooper Pet Relief is a registered 501(c)(3) in Mount Pleasant, South Carolina whose stated mission is to support and protect the human-animal bond in its community. It takes in injured and abandoned pets, pays for surgery and veterinary care, and uses experienced foster homes for recovery, for example a dog whose leg was reset and who then had months of physical therapy before adoption. Available animals and previously adopted pets are posted on its website."
+  "about": "East Cooper Pet Relief is a registered 501(c)(3) in Mount Pleasant, South Carolina whose stated mission is to support and protect the human-animal bond in its community. It takes in injured and abandoned pets, pays for surgery and veterinary care, and uses experienced foster homes for recovery, for example a dog whose leg was reset and who then had months of physical therapy before adoption. Available animals and previously adopted pets are posted on its website.",
+  "email_main": "EastCooperPetRelief@gmail.com",
+  "phone": "(843) 483-5838",
+  "zip": "29466"
  },
  {
   "state": "SC",
@@ -4790,7 +4875,7 @@
  {
   "state": "SC",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "833820732",
   "org": "Westie Rescue SouthEast",
@@ -4812,12 +4897,15 @@
    "Complete the online adoption application, initialing the requirements and acknowledging the adoption fee",
    "Rescue reviews applicants against each dog's individual needs",
    "Home visit and meet and greet before any adoption"
-  ]
+  ],
+  "apply_url": "https://westierescuesoutheast.org/adopt-or-volunteer",
+  "volunteer_url": "https://westierescuesoutheast.org/adopt-or-volunteer",
+  "donate_url": "https://westierescuesoutheast.org/donations"
  },
  {
   "state": "SC",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "844040002",
   "org": "Rescued in SC",
@@ -4842,7 +4930,9 @@
    "Fill out the adoption application completely and accurately (allow 14 days)",
    "Reference checks, plus a home visit if references are not enough",
    "Meet the dog and complete the adoption; out-of-state adopters travel to Mt. Pleasant"
-  ]
+  ],
+  "donate_url": "https://www.rescuedinsc.org/donate",
+  "meet": "Adopters must come to Mt. Pleasant, SC to meet and adopt; out-of-state adopters are welcome"
  },
  {
   "state": "SC",
@@ -4920,7 +5010,7 @@
  {
   "state": "SC",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "874458036",
   "org": "Dusty Tails Animal Rescue",
@@ -4969,7 +5059,9 @@
    "Receive an approval email",
    "Meet and greet with the pet in its foster home; all household members must meet the pet",
    "Sign the adoption contract and take the pet home the same day or within a pre-approved short window"
-  ]
+  ],
+  "email_main": "Dustytailsanimalrescue@gmail.com",
+  "apply_url": "https://dustytailsanimalrescue.org/adopt"
  },
  {
   "state": "SC",
@@ -5063,7 +5155,7 @@
  {
   "state": "SC",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "921599803",
   "org": "DoRe Ranch and Rescue",
@@ -5082,7 +5174,14 @@
    "farm animal sanctuary",
    "TNR for community cats"
   ],
-  "about": "DoRe Ranch and Rescue is a 100% volunteer 501(c)(3) in Kershaw County, South Carolina. It saves cats from shelter euthanasia lists and helps them find homes, runs a sanctuary on its farm for small, medium and large farm animals, and works on community cat overpopulation through trap-neuter-return. Owner-surrender intake is currently closed so that volunteers can focus on pulling cats from overcrowded shelters."
+  "about": "DoRe Ranch and Rescue is a 100% volunteer 501(c)(3) in Kershaw County, South Carolina. It saves cats from shelter euthanasia lists and helps them find homes, runs a sanctuary on its farm for small, medium and large farm animals, and works on community cat overpopulation through trap-neuter-return. Owner-surrender intake is currently closed so that volunteers can focus on pulling cats from overcrowded shelters.",
+  "fees": "Pet/indoor cat adoption donation $75; optional cardboard carrier $5",
+  "process": [
+   "Make sure your household understands the long commitment of caring for a cat",
+   "Complete and submit the online adoption application, which is kept confidential",
+   "Pay the adoption donation; cats at the Lancaster, SC Petsense store can go home in a $5 cardboard carrier"
+  ],
+  "phone": "(570) 574-6671"
  },
  {
   "state": "SC",
