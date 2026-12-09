@@ -1713,7 +1713,8 @@
   "name": "MID ATLANTIC SCOTTISH TERRIER EDUCATION AND RESCUE",
   "city": "Silver Spring",
   "ein": "464660531",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "NATIVE AMERICA HUMANE SOCIETY",
@@ -1916,13 +1917,15 @@
   "name": "DOUBLE DOG DARE RESCUE INC",
   "city": "Walkersville",
   "ein": "475053754",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SOUTH COUNTY ANIMAL RESCUE AND SANCTUARY INC",
   "city": "Tracys Lndg",
   "ein": "475082821",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "AIREDALE RESCUE AND ADOPTION SERVICE INC",
@@ -2501,7 +2504,9 @@
   "name": "HUMANE SOCIETY OF SOMMERSET COUNTY INC",
   "city": "Princess Anne",
   "ein": "522332574",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved pages empty"
  },
  {
   "name": "MARYLAND SPCA INC",
@@ -3413,7 +3418,9 @@
   "name": "ESTANCIA DE AMANECER CAT SANCTUARY INC",
   "city": "Crisfield",
   "ein": "843250595",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "WENDY B RANCH RESCUE FOUNDATION INC",
@@ -3470,7 +3477,8 @@
   "city": "Beltsville",
   "ein": "844326065",
   "status": "done",
-  "note": "name suggests not a dog/cat rescue"
+  "note": "name suggests not a dog/cat rescue",
+  "enrich_done": true
  },
  {
   "name": "FUR EVER HOMES ANIMAL RESCUE & SANCTUARY OF MARYLAND INC",
@@ -3509,7 +3517,9 @@
   "name": "MAIN STREET CATS",
   "city": "Pittsville",
   "ein": "850906683",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved pages empty"
  },
  {
   "name": "WHERE THE WILD THINGS ARE RESCUE",
@@ -3818,7 +3828,9 @@
   "name": "CHESAPEAKE RESCUE ALLIANCE INC",
   "city": "Mechanicsvlle",
   "ein": "883066542",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "FROGTOWN FOSTERS INC",

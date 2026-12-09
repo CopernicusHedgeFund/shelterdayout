@@ -889,8 +889,14 @@
   "foster_terms": "Fosters need a home visit and reference check; permanent rescues need loving homes",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.masterpup.org/adopt-a-rescued-dog.html",
+  "requirements": [
+   "Veterinary or personal reference check",
+   "Home inspection before placement"
+  ],
+  "meet": "The rescue contacts applicants within 48 hours of receiving a completed application."
  },
  {
   "ein": "466714235",
@@ -1081,8 +1087,19 @@
   "sources": "Rural shelters and areas in Maryland and Pennsylvania",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "requirements": [
+   "Two unrelated references on the application",
+   "Additional $75 spay/neuter deposit for puppies too young to be altered"
+  ],
+  "included": [
+   "Medical care",
+   "Vaccines",
+   "Microchip",
+   "Spay/neuter"
+  ],
+  "adopt_area_rule": "Dogs placed from north-central Maryland and central Pennsylvania"
  },
  {
   "ein": "475082821",
@@ -1107,8 +1124,17 @@
   "email_main": "southcountyanimalrescue@gmail.com",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "included": [
+   "Veterinary exam",
+   "Vaccinations and tests as needed",
+   "Spay/neuter before adoption"
+  ],
+  "requirements": [
+   "Complete the adoption application first"
+  ],
+  "donate_url": "https://www.scarsrescue.org/donate"
  },
  {
   "ein": "475239983",
@@ -1764,8 +1790,10 @@
   "zip": "20704",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.beltsvillecats.net/adoptions",
+  "donate_url": "https://donorbox.org/helping-cats-in-need"
  },
  {
   "ein": "844819015",
@@ -1904,16 +1932,19 @@
   "serves": "Chesapeake Bay area and beyond",
   "about": "Chesapeake Rescue Alliance is a foster-based nonprofit in Mechanicsville, Maryland that protects animals in the Chesapeake Bay area and beyond. It connects animals in need with safe homes and veterinary care and runs foster, adoption, mandatory spay and neuter, trap-neuter-return and education programs. Adoptable animals are listed on its site and volunteers and fosters apply through online forms.",
   "services": [
-   "Trap-neuter-return",
+   "Foster",
+   "Adoption",
    "Mandatory spay/neuter",
-   "Education"
+   "Trap-neuter-return",
+   "Education and outreach"
   ],
   "phone": "410-245-3708",
   "email_main": "admin@chesapeakerescue.org",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "donate_url": "https://www.paypal.com/fundraiser/charity/4669568"
  },
  {
   "ein": "882482163",
