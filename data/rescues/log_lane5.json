@@ -1272,5 +1272,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "Lane 5 done: no groups left. 0 todo rows in NC and AZ; rescue_guess_left prints 0 guessed and 0 second reads; all pre-read parts (NC 32, AZ 27) done and every index reread EIN already marked reread_done. 12 records still carry reread:true but their sites have no pre-read part yet."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "NC,AZ",
+  "step": "3a",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "lane 5 done: no groups left; backlog clear (0 guessed, 0 second reads, 0 browser-pass rereads in NC and AZ)"
  }
 ]
