@@ -27488,12 +27488,27 @@
   "animals": "Dogs, Cats",
   "focus": "at-risk dogs and cats; medical and emotional rehabilitation",
   "email_main": "contact@NewHopeSavesLives.org",
-  "about": "New Hope Animal Rescue in Austin, Texas rescues at-risk dogs and cats, gives them medical and emotional rehabilitation and places them through foster care and adoption. Separate online applications cover adopting a dog, adopting a cat and fostering.",
+  "about": "New Hope Animal Rescue is an Austin, Texas 501(c)(3) that saves dogs and cats at risk of euthanasia and gives them medical and emotional rehabilitation. Every animal lives in a foster home and gets veterinary care before adoption. Pets go home spayed or neutered, vaccinated and microchipped, and separate online applications cover dogs, cats and fostering.",
   "state": "TX",
   "ein": "821999291",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "fees": "Average adoption fee $100 to $250",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip"
+  ],
+  "process": [
+   "Look through the adoptable dogs or cats",
+   "Fill out the dog or cat adoption application",
+   "The rescue reviews the application and matches you with a pet",
+   "Complete the adoption and pay the fee"
+  ],
+  "special": "Medical and emotional rehabilitation cases"
  },
  {
   "org": "Central Texas Ruffugees",
@@ -27503,12 +27518,29 @@
   "apply_url": "https://www.centraltexasruffugees.org/copy-of-foster",
   "foster_url": "https://www.centraltexasruffugees.org/foster",
   "animals": "Dogs",
-  "about": "Central Texas Ruffugees is an Austin dog rescue with adoptable dogs, an apply-to-adopt page, foster guidelines and a foster application, plus pages on its mission and partners.",
+  "about": "Central Texas Ruffugees is an Austin dog rescue that pulls dogs and puppies from small rural towns in central and south Texas and moves them by USDA-approved ground transport to partner rescues in the north, which find the adopters. Dogs wait in Texas foster homes that receive supplies, vet care and guidance. Adopters apply online, and applications are approved by best match rather than order received.",
   "state": "TX",
   "ein": "824001874",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "sources": "Small rural towns in central and south Texas",
+  "transport": "USDA-approved ground transport to partner rescues in the north; does not adopt out locally",
+  "process": [
+   "Submit the online adoption application",
+   "The application is screened and reviewed; the best match for the dog is approved, not first come",
+   "References are checked; a home visit may be required",
+   "Adoption is completed through the rescue's northern partners"
+  ],
+  "requirements": [
+   "vet references or personal references for first-time owners",
+   "routine vet care, vaccinations and heartworm tests for current pets",
+   "home visit may be required",
+   "fence not required for all dogs"
+  ],
+  "home_visit": true,
+  "foster_terms": "Fosters provide a place, transport, exercise and updates; the rescue provides food, supplies and vet care"
  },
  {
   "org": "Throw a Dog a Bone Dog Rescue",
@@ -27519,12 +27551,23 @@
   "donate_url": "https://throwadogabone.org/donate-1",
   "animals": "Dogs",
   "focus": "all-breed dog rescue",
-  "about": "Throw a Dog a Bone is an all-breed dog rescue in Austin, Texas with adoptable dogs, foster information, FAQs and community resources on its website.",
+  "about": "Throw a Dog a Bone is an all-breed, foster-based dog rescue in Austin, Texas that pulls dogs at risk of euthanasia from rural South Texas shelters with few resources. Dogs are placed with adopters locally and out of state, and out-of-state dogs go by transport to set pickup cities across the Northeast, Midwest, Pacific Northwest and Utah. There is no shelter, so dogs cannot be met before they arrive.",
   "state": "TX",
   "ein": "830623125",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "sources": "Rural South Texas shelters",
+  "transport": "Dogs ride on transport to pickup cities in the Northeast, Midwest, Pacific Northwest and Utah",
+  "meet": "No shelter location; adopters cannot meet dogs before arrival, since dogs travel only with a committed adopter or foster.",
+  "adopt_area_rule": "Adopts locally and to families in other parts of the US",
+  "process": [
+   "Choose a dog on the adoption page and apply",
+   "The rescue approves the adopter",
+   "The dog travels by transport to a pickup city or is collected locally"
+  ],
+  "foster_terms": "Texas foster commitments can be as short as 3 weeks"
  },
  {
   "org": "Forgotten to Spoiled Rotten",
@@ -27548,14 +27591,38 @@
   "adopt_url": "https://www.petfinder.com/member/us/tx/houston/fuzzy-texan-animal-rescue-tx2338/",
   "foster_url": "https://www.fuzzytexan.org/foster-information",
   "animals": "Dogs, Cats",
-  "phone": "512-766-7374",
+  "phone": "(512) 766-7374",
   "email_main": "info@fuzzytexan.org",
-  "about": "Fuzzy Texan Animal Rescue is a Houston dog and cat rescue with an adoption process page, a Purrfecto Cat Lounge with its own adoption guidelines and FAQ, foster information and volunteer signup.",
+  "about": "Fuzzy Texan Animal Rescue is a no-kill, volunteer-run rescue made up of foster homes in the Houston, Texas area, with no shelter building. It saves dogs and cats and also places cats through the Purrfecto Cat Lounge in Austin. Adoption applications open on an announced date and close 48 hours later; the team then reviews all of them and invites top candidates to meet the animal.",
   "state": "TX",
   "ein": "831100103",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "nonprofit": "",
+  "process": [
+   "Wait for the announced application open date for the animal",
+   "Submit the application within the 48-hour window",
+   "The team reviews all applications and invites top candidates to a meet and greet",
+   "Interview, then complete the adoption"
+  ],
+  "requirements": [
+   "at least 21 with valid ID and verifiable address",
+   "all adults in the household consent",
+   "existing pets up to date on vaccines, spayed or neutered and on flea and heartworm prevention",
+   "existing cats indoor only",
+   "renters show landlord proof pets are allowed",
+   "application and interview"
+  ],
+  "partner_locations": [
+   {
+    "name": "Purrfecto Cat Lounge",
+    "city": "Austin"
+   }
+  ],
+  "volunteer_url": "https://www.fuzzytexan.org/volunteer",
+  "donate_url": "https://www.fuzzytexan.org/donate"
  },
  {
   "org": "Petronus Rescue",
@@ -27568,12 +27635,37 @@
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "email_main": "PETronusRescue@hotmail.com",
-  "about": "Petronus Rescue is a 501(c)(3) foster-based rescue in Houston, Texas with a page of adoptable animals, foster and adopt signups and donation options.",
+  "about": "PETronus Rescue is a 501(c)(3) foster-based dog rescue in Houston, Texas. It takes in dogs from overcrowded mandatory-intake shelters, the streets and owners who can no longer keep them, and keeps them in foster homes where their energy and temperament can be assessed. Vaccines, spay or neuter, microchip and medical treatment such as heartworm care are covered before adoption.",
   "state": "TX",
   "ein": "833186720",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "fees": "Dogs over 1 year $200; dogs under 1 year $250",
+  "fee_table": [
+   {
+    "who": "Dogs over 1 year",
+    "fee": "$200"
+   },
+   {
+    "who": "Dogs under 1 year",
+    "fee": "$250"
+   }
+  ],
+  "included": [
+   "vaccines",
+   "spay/neuter",
+   "microchip",
+   "heartworm and other medical treatment",
+   "three rounds of puppy vaccinations"
+  ],
+  "sources": "Overcrowded Houston mandatory-intake shelters, the streets and owner surrenders",
+  "process": [
+   "Look through current adoptable dogs and their bios",
+   "Submit the adoption application",
+   "The rescue reviews it and matches the dog to the home"
+  ],
+  "apply_url": "https://www.petronusrescue.com/adoptables"
  },
  {
   "org": "Save Some Souls",
@@ -27584,12 +27676,26 @@
   "volunteer_url": "https://savesomesouls.org/volunteers",
   "donate_url": "https://savesomesouls.org/donate",
   "animals": "Dogs, Cats",
-  "about": "Save Some Souls is a Houston animal rescue with adoptables, fostering, volunteer, fundraiser and forms pages on its website.",
+  "about": "Save Some Souls is a foster-based Houston, Texas rescue that takes in shelter and stray dogs and cats and places them in forever homes. Its adoptables page lists each dog with age, breed, weight, temperament and how it gets along with other animals, and some dogs are available only to Houston adopters. It also recruits fosters for dogs boarding at kennels.",
   "state": "TX",
   "ein": "834456909",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "mailing": "P.O. Box 541032, Houston, TX 77254",
+  "zip": "77254",
+  "sources": "Shelter and stray animals",
+  "adopt_area_rule": "Some dogs adoptable only in Houston",
+  "process": [
+   "Pick a dog or cat on the adoptables page",
+   "Use the Adopt button on its listing to apply",
+   "The rescue reviews the application"
+  ],
+  "services": [
+   "fostering for boarded dogs"
+  ],
+  "events_url": "https://savesomesouls.org/fundraiser"
  },
  {
   "org": "Dog Rescue R Us",
@@ -27600,12 +27706,18 @@
   "phone": "469-596-8120",
   "email_main": "dogrescuerus@gmail.com",
   "surrender": "Dog surrender form on site",
-  "about": "Dog Rescue R Us is a dog rescue in Plano, Texas. Its website offers an adoption application, foster application, volunteer agreement, dog assessment and surrender forms, and directs people to its Facebook page for pets currently available.",
+  "about": "Dog Rescue R Us is a dog rescue in Plano, Texas that takes in dogs and handles adoption, foster, volunteer and owner-surrender requests through forms on its website. It was rebuilding its site in late 2026 and points people to its Facebook page for the dogs currently available.",
   "state": "TX",
   "ein": "841980246",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Fill out the adoption application",
+   "Complete the dog assessment and any follow-up the rescue requests"
+  ],
+  "foster_url": "https://www.dogrescuerus.com/",
+  "volunteer_url": "https://www.dogrescuerus.com/"
  },
  {
   "org": "Kim's Furever Homes & Adoptions",
@@ -27615,12 +27727,26 @@
   "animals": "Dogs, Cats",
   "nonprofit": "501(c)(3)",
   "email_main": "adopt@kimsfureverhomes.com",
-  "about": "Kim's Furever Homes & Adoptions is a 501(c)(3) rescue in Houston, Texas with an Adopt Me page of available animals, an FAQ and a page of adopted pets.",
+  "about": "Kim's Furever Homes & Adoptions is a foster-based 501(c)(3) rescue in Southeast Houston (Clear Lake), Texas that rehabilitates dogs and cats and matches them with adopters, and also works to keep pets in their current homes. It charges no adoption fees and accepts donations instead. Adopters and fosters must be 25 or older, and adoptable pets are shown with bios on Petfinder.",
   "state": "TX",
   "ein": "844677536",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "fees": "No adoption fee; donations accepted",
+  "requirements": [
+   "adopters and fosters 25 or older",
+   "pre-approved adopters only for meet and greets"
+  ],
+  "meet": "Foster-based in Southeast Houston; meet and greets are arranged for pre-approved adopters who are the right match.",
+  "process": [
+   "Browse the adoptable pets and bios",
+   "Fill out the adoption application",
+   "Be pre-approved as the right match",
+   "Arrange a meet and greet and complete the adoption"
+  ],
+  "apply_url": "https://kimsfureverhomes.com/adopt-me-"
  },
  {
   "org": "Rescue French Bulldogs",
