@@ -498,5 +498,19 @@
   "todo_left": 0,
   "searches": 0,
   "note": "lane 22 done: no groups left; backlog clear (0 guessed, 0 second reads in MO and AR)"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "MO, AR",
+  "step": "browser pass + enrich",
+  "groups_checked": 18,
+  "records_saved": 18,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "searches": 0,
+  "note": "no todo groups left in MO/AR; 14 browser-pass second reads written (MO 7, AR 7); enrich pass started: 4 MO done, 40 MO + 22 AR left (stopped early, run time)"
  }
 ]
