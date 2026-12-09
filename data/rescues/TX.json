@@ -18417,12 +18417,27 @@
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
   "founded": 2018,
-  "focus": "Italian Greyhounds, including mixed-breed and special-needs Iggies",
+  "focus": "Italian Greyhounds, including mixed and special-needs dogs",
   "email_main": "HenrysHeartIggyRescue@gmail.com",
   "about": "Henry's Heart Iggy Rescue is a 501(c)(3) in the Houston area, formed in fall 2018 to support Italian Greyhound rescue. It pays the small costs volunteers carry, such as transportation, foster care, prescription food, nail trims and heartworm medication, and helps mixed-breed or special-needs Italian Greyhounds that fall outside the national Italian Greyhound Rescue Foundation's guidelines. Its operations are funded by tax-deductible donations.",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "breeds": [
+   "Italian Greyhound",
+   "Italian Greyhound mix"
+  ],
+  "special": "Mixed-breed and special-needs Italian Greyhounds outside the national rescue's guidelines",
+  "volunteer_roles": [
+   "transport",
+   "foster care",
+   "finding homes"
+  ],
+  "process": [
+   "Contact the group by email about an Italian Greyhound in need of a home",
+   "Volunteers match the dog and arrange foster care",
+   "Adoption through the local volunteers"
+  ]
  },
  {
   "ein": "861900667",
@@ -18505,7 +18520,25 @@
   "placed": "Hundreds of dogs rescued and adopted since 2020",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "home_visit": true,
+  "included": [
+   "vaccinations",
+   "microchip",
+   "spay/neuter"
+  ],
+  "requirements": [
+   "Minimum age 18",
+   "Own your home or have landlord approval",
+   "Vet reference check for resident dogs"
+  ],
+  "process": [
+   "Fill out the adoption application",
+   "Adoption coordinator calls within 24 to 48 hours",
+   "Home visit",
+   "Meet the dog",
+   "Finalize the adoption after vaccination, microchip and spay/neuter"
+  ]
  },
  {
   "ein": "421580731",
@@ -18525,7 +18558,19 @@
   "about": "Bosque Animal Rescue Kennels, known as BARK, is a dog rescue in Clifton, Texas that gives lost, abandoned, neglected and abused dogs in Bosque County temporary shelter and veterinary care. Lost dogs are returned to owners; the rest get a health check, shots and spay or neuter, then go to adoptive homes or on transport to out-of-state rescue partners. BARK also promotes spay and neuter and helps owners with limited budgets.",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "apply_url": "https://www.barkrescue.org/adoption.html",
+  "requirements": [
+   "Minimum age 21",
+   "Valid photo ID and ID with current address",
+   "Verify you can have a pet where you live",
+   "Able to provide lifetime care"
+  ],
+  "process": [
+   "Fill out the adoption application",
+   "The group matches traits of the dog to your preferences",
+   "If approved, meet the dog and adopt"
+  ]
  },
  {
   "ein": "994341537",
@@ -18535,7 +18580,19 @@
   "url": "https://cccanine.org/",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "about": "Coleman Canine Collective is a 501(c)(3) nonprofit in Coleman, Texas that rescues, rehabilitates and rehomes dogs that have been abandoned, abused or neglected. It responds to emergency calls and works with shelters to pull dogs, provides medical care, training and foster homes, and matches each dog to a family. Its site reports more than 26 adoptions in a year and shows success stories.",
+  "animals": "Dogs",
+  "focus": "Dogs pulled from shelters and emergencies",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "process": [
+   "Browse dogs through the Adopt a Dog page",
+   "Submit an adoption application",
+   "The group matches the dog to your family",
+   "Adopt"
+  ],
+  "placed": "Over 26 adoptions in one year"
  },
  {
   "ein": "331476136",
@@ -18592,7 +18649,7 @@
   ],
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09"
  },
  {
   "ein": "752118399",
@@ -18621,7 +18678,13 @@
   "about": "Happy Day Humane Society is a no-kill, non-profit animal shelter in Big Spring, Texas that gives homeless and unwanted dogs a second chance through adoption. It grew out of the old Howard County Humane Society, reopened in April 2015, and says it has adopted out more than 4,000 dogs since. It currently cares for over 100 dogs, lists cats for adoption too, and welcomes adopters, volunteers and donors by appointment at its I-20 shelter.",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "process": [
+   "Make an appointment to meet an animal",
+   "Fill out the adoption contract and agreement",
+   "Pay the adoption fee",
+   "Take your pet home"
+  ]
  },
  {
   "ein": "352205139",
@@ -18656,7 +18719,18 @@
   "special": "senior, medical and behavior cases; sanctuary residents",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "included": [
+   "vetting",
+   "spay/neuter",
+   "microchip",
+   "transport"
+  ],
+  "process": [
+   "Look at the adoptable dogs page",
+   "Email the rescue for pictures and bios or about a dog",
+   "Complete the adoption; transport is included in the fee"
+  ]
  },
  {
   "ein": "208604498",
@@ -18978,8 +19052,24 @@
   "zip": "78572",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "about": "Valley Paws United is a volunteer group of fosters and transport partners in the Rio Grande Valley, based in Mission, Texas, that works to reduce stray overpopulation, care for neglected dogs and rescue abused animals. It offers downloadable adoption, foster, foster-to-adopt and volunteer forms and accepts donations online.",
+  "foster_based": true,
+  "serves": "Rio Grande Valley",
+  "apply_url": "https://valleypawsunited.com/",
+  "volunteer_url": "https://valleypawsunited.com/",
+  "trial_adoption": "Foster-to-adopt application offered",
+  "volunteer_roles": [
+   "fostering",
+   "transport"
+  ],
+  "process": [
+   "Download and fill out the pet adoption application",
+   "Submit it to the group",
+   "The group reviews it and arranges a meeting",
+   "Adopt, or choose the foster-to-adopt option"
+  ]
  },
  {
   "ein": "463019265",
@@ -19063,7 +19153,7 @@
   "about": "Blue Collar Mutts Rescue is a foster-based nonprofit near Lufkin in East Texas, started in 2020, that has helped place more than 1,000 animals. It has no building; volunteers keep rescued dogs in their homes while the group pays for vetting, food and supplies. It also offers low-cost vaccinations and microchipping and sometimes financial help with spay and neuter to reduce strays in its community.",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06"
  },
  {
