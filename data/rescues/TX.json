@@ -16211,8 +16211,15 @@
   "about": "The Rueben and Abbi Rescue Project, founded in 2019 and based in Cypress, Texas, rescues abandoned dogs and works to prevent animal cruelty. Its stated aims include spay and neuter assistance to help end litters of unwanted puppies, help for families facing hardship veterinary costs, and second chances for dogs in need. The site offers adoption and foster applications and runs transports that move dogs to rescue partners. People searching for a dog rescue near Cypress can apply through the site.",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "focus": "Abandoned dogs",
+  "process": [
+   "Fill out the online adoption application",
+   "Share foster interest through the foster application if you want to help",
+   "Contact the group by email with questions"
+  ],
+  "adopt_url": "https://the-rueben-and-abbi-project.org/adoption-application"
  },
  {
   "ein": "332097954",
@@ -16239,8 +16246,9 @@
   ],
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "focus": "Stray dogs and cats fostered in West Texas"
  },
  {
   "ein": "455588171",
@@ -16298,8 +16306,14 @@
   "special": "Takes dogs under 35 lbs when space allows; no cats or kittens",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "surrender": "Takes dogs under 35 lbs only when it has space; it cannot accept cats.",
+  "process": [
+   "Email or call the rescue about a dog",
+   "Meet the foster-based dog",
+   "Complete the adoption"
+  ]
  },
  {
   "ein": "760694131",
@@ -16422,10 +16436,18 @@
   "sources": "Animal shelters, owner surrenders, strays and abandoned dogs",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "apply_url": "https://irishrescuetx.com/275-2/",
-  "adopt_url": "https://irishrescuetx.com/elementor-324/"
+  "adopt_url": "https://irishrescuetx.com/elementor-324/",
+  "email_main": "office@irishrescuetx.org",
+  "process": [
+   "Fill out the adoption application on the website and note any dog you are interested in",
+   "The group reviews the application",
+   "Meet the dog",
+   "Adopt",
+   "Questions go to the office email"
+  ]
  },
  {
   "ein": "882579303",
@@ -16704,7 +16726,7 @@
   "state": "TX",
   "source": "irs",
   "ein": "451967008",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Triumphant Tails",
   "city": "Kemah",
@@ -16713,7 +16735,8 @@
   "mailing": "P.O. Box 338, Kemah, TX 77565",
   "zip": "77565",
   "animals": "Dogs",
-  "focus": "Dog rescue networking"
+  "focus": "Shelter and homeless dogs, networking and rescue",
+  "about": "Triumphant Tails is a dog rescue in Kemah, Texas, that networks shelter dogs and helps injured, sick and homeless dogs get into homes or other rescue groups. Its website credits a team of local volunteers and a nationwide network of rescue contacts that helps move dogs out of shelters, and points visitors to its Facebook page for current news. Contact is by email or mail."
  },
  {
   "state": "TX",
@@ -16819,7 +16842,7 @@
   "state": "TX",
   "source": "irs",
   "ein": "472763680",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Lola's Lucky Day",
   "city": "Friendswood",
@@ -16836,7 +16859,22 @@
   ],
   "sources": "Texas streets and shelters",
   "transport": "Transports dogs from Texas to partner rescues in Wisconsin",
-  "placed": "Over 10,739 animals saved since 2015"
+  "placed": "Over 10,739 animals saved since 2015",
+  "adopt_area_rule": "Adopts only through partner rescues and shelters in Wisconsin; Texas residents are asked to check local shelters and rescues",
+  "volunteer_roles": [
+   "fostering in Houston, Dallas or Madison",
+   "home visits in Madison, WI",
+   "drivers",
+   "vet transport"
+  ],
+  "volunteer_url": "https://www.lolasluckyday.com/volunteer",
+  "adopt_url": "https://www.lolasluckyday.com/adopt",
+  "foster_terms": "Short-term fostering; supplies provided if needed",
+  "process": [
+   "Dogs are rescued in Texas and driven to partner rescues in Wisconsin",
+   "Healthy dogs are adopted through the Wisconsin partners",
+   "Wisconsin adopters apply through the partner rescue"
+  ]
  },
  {
   "state": "TX",
@@ -16876,12 +16914,34 @@
   "state": "TX",
   "source": "irs",
   "ein": "451582187",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Shelby Shelter",
   "city": "Allen",
   "url": "https://shelbyshelter.org/",
-  "nonprofit": "501(c)(3)"
+  "nonprofit": "501(c)(3)",
+  "about": "Shelby Shelter is a foster-based rescue that saves dogs and cats in the Los Angeles area and in the Dallas-Fort Worth region, whatever the breed, age or ability. Its pets live in foster homes rather than a shelter, so meetings are arranged with the foster family. The site offers adoption guides for both regions, a pet matching quiz, volunteer and foster pages, and a pet services directory.",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "serves": "Los Angeles County, CA and the Dallas-Fort Worth area, TX",
+  "adopt_url": "https://shelbyshelter.org/adopt",
+  "apply_url": "https://shelbyshelter.org/adopt",
+  "email_main": "info@shelbyshelter.org",
+  "phone": "(321) 754-7283",
+  "meet": "Pets live in foster homes; the group arranges a meet and greet with the foster family or at a neutral location.",
+  "process": [
+   "Browse available pets or ask to meet a specific pet",
+   "Fill out the online adoption application",
+   "Meet and greet at the foster home",
+   "Pay the adoption fee and take your pet home"
+  ],
+  "requirements": [
+   "Minimum age 21",
+   "Valid government-issued ID",
+   "All family members must meet the pet",
+   "Landlord approval if renting",
+   "Commitment to veterinary care"
+  ]
  },
  {
   "state": "TX",
@@ -16933,15 +16993,23 @@
   "state": "TX",
   "source": "irs",
   "ein": "813245228",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Rainbow Journey Sanctuary",
   "city": "Kerrville",
   "url": "https://www.rainbowjourneysanctuary.org/",
   "email_main": "rainbowjourneysanctuary@gmail.com",
   "animals": "Cats",
-  "focus": "End-of-life sanctuary for homeless cats",
-  "paused": "Site says the sanctuary was evicted on 11/26/2024 and was seeking homes for 35+ cats; seen 2026-12-06"
+  "focus": "End-of-life cat sanctuary, cage-free",
+  "paused": "Site says the sanctuary was evicted on 11/26/2024 and was seeking homes for 35+ cats; seen 2026-12-06",
+  "about": "Rainbow Journey Sanctuary in Kerrville, Texas, was created as a never-kill, cage-free, lifetime-care home for cats in the end stages of life, and it also finds homes for the cats that are healthy. Its site says the sanctuary lost its property and was seeking immediate adopters for more than 35 cats, and it lists past adoptions and cats still needing families. Contact is by email or phone.",
+  "phone": "(830) 285-4397",
+  "process": [
+   "Look at the cats on the website",
+   "Email or call the sanctuary about a cat",
+   "Arrange the adoption"
+  ],
+  "special": "Senior and end-of-life cats"
  },
  {
   "state": "TX",
@@ -17054,7 +17122,7 @@
   "state": "TX",
   "source": "irs",
   "ein": "756038097",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Humane Society of Nacogdoches County",
   "city": "Nacogdoches",
@@ -17086,13 +17154,14 @@
   ],
   "foster_terms": "Fosters medically needy dogs for the Nacogdoches Animal Shelter",
   "facebook_url": "https://www.facebook.com/Humane-Society-of-Nacogdoches-County-117625068336995/",
-  "instagram_url": "https://www.instagram.com/nachumanesociety/"
+  "instagram_url": "https://www.instagram.com/nachumanesociety/",
+  "about": "The Humane Society of Nacogdoches County is a nonprofit focused on spay and neuter, humane education and preventing animal cruelty in Nacogdoches County, Texas. It offers emergency aid, spay and neuter vouchers for county residents, TNR help for feral cats, a responsible pet ownership course, and fosters and assists shelter animals. Its site lists events, membership, volunteering and donations."
  },
  {
   "state": "TX",
   "source": "irs",
   "ein": "413875684",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Paws4Nac",
   "city": "Nacogdoches",
@@ -17107,6 +17176,14 @@
    "rescue",
    "transport",
    "foster partnerships"
+  ],
+  "about": "Paws4Nac is a 501(c)(3) in Nacogdoches, Texas, that supports the Nacogdoches Animal Shelter. It runs shelter volunteer training, raises money to place shelter dogs and cats by networking with foster homes, rescues and transport partners, and funds low-cost spay and neuter for community pets and trap-neuter-return for feral cats. People can foster, volunteer, transport or donate through its site.",
+  "animals": "Dogs, Cats",
+  "focus": "Shelter support, fostering, transport and spay/neuter",
+  "volunteer_roles": [
+   "fostering",
+   "transport",
+   "shelter volunteering"
   ]
  },
  {
