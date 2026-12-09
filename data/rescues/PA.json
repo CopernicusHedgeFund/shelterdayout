@@ -3591,8 +3591,9 @@
   "instagram_url": "https://www.instagram.com/berkscommunitycats",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://berkscommunitycats.org/adopt"
  },
  {
   "org": "Beagle Rescue League",
@@ -4461,23 +4462,26 @@
   "focus": "No-kill dog rescue",
   "about": "Wagon Tailz Animal Rescue is a no-kill nonprofit dog rescue in West Grove, Pennsylvania. Adopters complete an application questionnaire, then the rescue runs reference checks and decides whether the home is a good environmental fit. Before any adoption, everyone in the household, two-legged and four-legged, meets the dog. The adoption fee covers microchipping, flea, tick and heartworm preventatives, vaccinations and the costs of transporting dogs and meeting state requirements.",
   "process": [
-   "Request or download the adoption questionnaire and say which dog you are interested in",
-   "Rescue performs reference checks and judges the environmental fit",
-   "Meet and greet with all members of the household including pets",
-   "Adoption completed that day or on a later date"
+   "Request or download the adoption questionnaire and name the dog you are interested in",
+   "The rescue completes reference checks and decides if the home is a good fit",
+   "Meet and greet with all household members, two-legged and four-legged",
+   "Adopt the same day or on a planned later day"
   ],
   "included": [
-   "Microchip",
-   "Flea, tick and heartworm preventatives",
-   "Vaccinations"
+   "microchip",
+   "flea, tick and heartworm preventatives",
+   "vaccinations",
+   "transport and state requirement costs"
   ],
   "transport": "Fee covers transport and state requirements for rescued dogs",
   "facebook_url": "https://www.facebook.com/wagontailzanimalrescue",
   "instagram_url": "https://www.instagram.com/wagontailzanimalrescue",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://wagontailz.org/our-process",
+  "home_visit": false
  },
  {
   "org": "Rylie's Rescue",
@@ -4581,7 +4585,7 @@
   "ein": "854190501",
   "url": "https://flytofreedomdogrescue.org/",
   "adopt_url": "https://flytofreedomdogrescue.org/",
-  "foster_url": "https://flytofreedomdogrescue.org/foster-parent-expectations/",
+  "foster_url": "https://www.shelterluv.com/matchme/foster/FTFR/Dog",
   "volunteer_url": "https://flytofreedomdogrescue.org/volunteer/",
   "foster_based": true,
   "animals": "Dogs",
@@ -4618,8 +4622,10 @@
   "instagram_url": "https://www.instagram.com/flytofreedomdogrescue/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/FTFR/Dog",
+  "donate_url": "https://www.paypal.com/us/fundraiser/charity/4383398"
  },
  {
   "org": "Katie's Cat Rescue",
@@ -6245,8 +6251,29 @@
   "url": "https://luckypupsrescue.org/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "about": "Lucky Pups is a dog rescue in Abington, Pennsylvania, run by two founders and a group of volunteers. It rescues dogs from shelters where they are at risk of euthanasia, mostly small breeds and young puppies, and keeps them in clean, spacious play areas while looking for homes. Adoption fees cover transport, spay or neuter and vaccinations. Adopters download an application and a spay/neuter agreement, and available dogs are listed on Petfinder.",
+  "animals": "Dogs",
+  "focus": "Small breeds and puppies from shelters where they are at risk",
+  "sources": "Shelters where dogs face euthanasia",
+  "included": [
+   "transport",
+   "spay/neuter",
+   "vaccinations"
+  ],
+  "process": [
+   "Download and complete the adoption application",
+   "Sign the spay/neuter agreement",
+   "Pay the adoption fee, which covers transport, spay or neuter and vaccinations"
+  ],
+  "address": "1554 Easton Road, Abington, PA 19001",
+  "zip": "19001",
+  "email_main": "luckypups2023@gmail.com",
+  "apply_url": "https://luckypupsrescue.org/adopt",
+  "adopt_url": "https://luckypupsrescue.org/adopt",
+  "volunteer_url": "https://luckypupsrescue.org/volunteer-1",
+  "donate_url": "https://pay.luckypupsrescue.org"
  },
  {
   "ein": "371569875",
@@ -6406,8 +6433,54 @@
   "url": "https://www.sonyashope.com/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "about": "Sonya's Hope for Felines is a foster-based, 501(c)(3) cat rescue serving the Canonsburg and Washington County, Pennsylvania area. It has no building, so cats live in volunteers' foster homes until adopted. The group sterilizes and returns community cats through trap-neuter-return and finds homes for strays, giving each cat veterinary care and a health check before adoption. It stresses quality of care over numbers and matches cats to families by fit.",
+  "animals": "Cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "focus": "Stray and feral cats, TNR, foster-based adoption",
+  "fees": "Adoption fee $150 per cat; $200 for a pair. May be waived or reduced in unusual cases.",
+  "fee_table": [
+   {
+    "who": "One cat or kitten",
+    "fee": "$150"
+   },
+   {
+    "who": "A pair",
+    "fee": "$200"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "FVRCP vaccine",
+   "flea treatment and deworming",
+   "FeLV/FIV test",
+   "microchip"
+  ],
+  "process": [
+   "Complete the adoption application and email it to the rescue",
+   "Get pre-approved, since visits happen at foster homes",
+   "Home visit, which may be virtual",
+   "Meet and greet at the foster's home",
+   "The kitten or cat is delivered to the new home by a rescue representative"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "Pre-approval through the application before visiting foster homes",
+   "Home visit, may be virtual",
+   "Adopter finishes the kitten vaccine series if not complete"
+  ],
+  "services": [
+   "trap-neuter-return for feral cats"
+  ],
+  "mailing": "P.O. Box 82, Houston, PA 15342",
+  "zip": "15342",
+  "phone": "412-328-8118",
+  "email_main": "Sonyashope2023@gmail.com",
+  "apply_url": "https://forms.gle/ABAACU7NvFfmnWmF9",
+  "adopt_url": "https://www.sonyashope.com/about-9",
+  "donate_url": "https://www.sonyashope.com/donate"
  },
  {
   "ein": "934205298",
@@ -7133,8 +7206,13 @@
   "phone": "570-492-7911",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "process": [
+   "Request an adoption application through the rescue's Facebook messenger",
+   "Complete the application so the rescue can review it"
+  ],
+  "apply_url": "https://www.softlandinganimalrescue.org/adoption"
  },
  {
   "ein": "020519446",
@@ -7322,8 +7400,13 @@
   "email_main": "Tom@waitingonafriendanimalrescue.org",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "process": [
+   "Look through the adoptable animals on the website",
+   "Complete the online adoption application and wait for review, as several applications may be in line",
+   "The rescue screens applicants to make sure each adoption is responsible"
+  ]
  },
  {
   "ein": "231365196",
@@ -7506,8 +7589,32 @@
   "email_main": "info@furallkittys.org",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "process": [
+   "Complete the online adoption application; it is reviewed within 72 hours and assigned an adoption coordinator",
+   "Email veterinary records for current pets, income verification and proof of homeownership or rental permission",
+   "Share videos of your home, or arrange a video call or in-person visit",
+   "Meet the cats, with everyone in the household attending",
+   "Sign the adoption contract and take home the cat with its medical records"
+  ],
+  "included": [
+   "spay/neuter",
+   "FVRCP and rabies vaccinations when age-eligible",
+   "FIV/FeLV test",
+   "microchip",
+   "flea, tick and ear mite treatment",
+   "deworming"
+  ],
+  "requirements": [
+   "Veterinary records for current pets",
+   "Income verification",
+   "Proof of homeownership or rental permission",
+   "Virtual or in-person home check",
+   "Whole household attends the meet and greet"
+  ],
+  "home_visit": true,
+  "apply_url": "https://www.furallkittys.org/adoption"
  },
  {
   "ein": "205403519",
@@ -7707,8 +7814,13 @@
   "sources": "Takes in the oldest animals from overcrowded shelters and owner surrenders",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "process": [
+   "Fill out the online adoption application form",
+   "The rescue follows up about the senior pet you are interested in"
+  ],
+  "phone": "717-314-2148"
  },
  {
   "ein": "994068511",
