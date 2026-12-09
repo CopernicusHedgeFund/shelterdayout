@@ -26785,17 +26785,90 @@
   "url": "https://austinboxerrescue.com",
   "adopt_url": "https://austinboxerrescue.com/rehoming/adoption/available-dogs/",
   "apply_url": "https://austinboxerrescue.com/rehoming/adoption/adoption-application/",
-  "foster_url": "https://austinboxerrescue.com/ways-to-help/foster",
+  "foster_url": "https://austinboxerrescue.com/ways-to-help/foster/",
   "animals": "Dogs",
   "focus": "Boxers and boxer mixes, seniors (Silver Hearts)",
-  "serves": "Texas",
+  "serves": "All of Texas: Austin, San Antonio, Temple, Houston, Dallas-Fort Worth",
   "surrender": "Owner surrender program listed on site",
-  "about": "Austin Boxer Rescue serves the entire state of Texas, rescuing and rehoming Boxers. Its site has an adoption overview, available dogs, an adoption application, a Silver Hearts senior program, foster and volunteer pages, and an owner surrender program.",
+  "about": "Austin Boxer Rescue is a volunteer dog rescue that takes in stray, surrendered and shelter-impounded Boxers and Boxer mixes across Texas, with local arms in Austin, Dallas-Fort Worth and Houston. Dogs live in foster homes or boarding until adopted. It reports 362 Boxers taken in and 311 adopted in 2025, and runs a Silver Hearts program that places dogs aged 10 and older with no adoption fee.",
   "state": "TX",
   "ein": "421688441",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "fees": "Boxers 1-5 years $400; adult Boxer mix $200; mixed puppies $325; Boxer puppies $550; senior dogs 6-9 years $225; non-Boxers $125; Silver Hearts (10+) no fee",
+  "fee_table": [
+   {
+    "who": "Boxers 1-5 years",
+    "fee": "$400"
+   },
+   {
+    "who": "Adult Boxer mix 1-5 years",
+    "fee": "$200"
+   },
+   {
+    "who": "Mixed puppies under 1 year",
+    "fee": "$325"
+   },
+   {
+    "who": "Boxer puppies under 1 year",
+    "fee": "$550"
+   },
+   {
+    "who": "Bonded pairs up to 5 years",
+    "fee": "$500"
+   },
+   {
+    "who": "Bonded pairs 6 years and over",
+    "fee": "$300"
+   },
+   {
+    "who": "Senior dogs 6-9 years",
+    "fee": "$225"
+   },
+   {
+    "who": "Non-Boxers any age",
+    "fee": "$125"
+   },
+   {
+    "who": "Silver Hearts 10+ years",
+    "fee": "No fee"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations and deworming",
+   "microchip",
+   "heartworm prevention",
+   "medical treatment before adoption paid by the rescue"
+  ],
+  "process": [
+   "Fill out the online adoption application for the Austin, Dallas or Houston area",
+   "A local volunteer contacts you within a week to arrange a home visit (currently virtual)",
+   "After approval, meet dogs with the help of an adoption coordinator",
+   "Pay the adoption fee; vet records are emailed within 7 days and tags mailed within 2 weeks of confirmed adoption"
+  ],
+  "home_visit": true,
+  "adopt_area_rule": "Serves all of Texas including Austin, San Antonio, Temple, Houston and Dallas-Fort Worth",
+  "meet": "Approved adopters meet dogs with an adoption coordinator; dogs are placed first come, first served because the rescue cannot hold dogs.",
+  "placed": "311 adoptions in 2025",
+  "breeds": [
+   "Boxer",
+   "Boxer mixes"
+  ],
+  "special": "Silver Hearts senior program (10+ years, no fee); bonded pairs",
+  "mailing": "PO Box 14421, Austin, TX 78761",
+  "zip": "78761",
+  "email_main": "adoptioninquiry@austinboxerrescue.com",
+  "volunteer_url": "https://austinboxerrescue.com/ways-to-help/volunteer/",
+  "donate_url": "https://austinboxerrescue.com/ways-to-help/donate/",
+  "events_url": "https://austinboxerrescue.com/events/",
+  "volunteer_roles": [
+   "home visits",
+   "adoption coordination"
+  ]
  },
  {
   "org": "Blush & Whisker Rescue Inc",
@@ -26806,11 +26879,11 @@
   "animals": "Cats",
   "focus": "neonatal kittens",
   "nonprofit": "501(c)(3)",
-  "about": "Blush & Whisker Rescue is a registered 501(c)(3) neonatal kitten rescue in Odessa, Texas that helps orphaned, abandoned and vulnerable kittens. Adoptable kittens are listed through Shelterluv, and the group takes donations by Shelterluv, Venmo, CashApp and wish lists.",
+  "about": "Blush & Whisker Rescue is a registered 501(c)(3) neonatal kitten rescue in Odessa, Texas. It focuses on orphaned, abandoned and vulnerable kittens too young to survive on their own. Adoptable kittens are listed through its Shelterluv page, and the group raises money through Shelterluv, Venmo, CashApp and Amazon and Chewy wish lists.",
   "state": "TX",
   "ein": "422454291",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
@@ -26825,24 +26898,59 @@
   "services": [
    "TNR"
   ],
-  "about": "Mighty Cat Coalition is a Houston cat rescue with adoption, foster, volunteer, events and trap-neuter-return pages. Its blog explains how to adopt a cat from a Houston rescue and why to adopt from a rescue rather than only the shelter.",
+  "about": "Mighty Cat Coalition is a foster-based, all-volunteer cat rescue in Houston, Texas, recognized as a 501(c)(3) in 2026. It pulls at-risk cats from BARC, Houston's city shelter, places them in volunteer foster homes, covers vetting and microchipping, and adopts them to indoor-only families. It also runs trap-neuter-return for community cats and reports 44 cats adopted since May 2026.",
   "state": "TX",
   "ein": "422561431",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2026,
+  "focus": "At-risk shelter cats and community cats",
+  "process": [
+   "Browse adoptable cats on the Adopt page or the rescue's Facebook page",
+   "Submit the single application, which also covers fostering and volunteering",
+   "The rescue follows up about meet and greets, home readiness and timing",
+   "Adopt into an indoor-only home; some cats go home foster-to-adopt until vetting is finished"
+  ],
+  "requirements": [
+   "indoor-only home"
+  ],
+  "trial_adoption": "Foster-to-adopt: take the cat home to bond, vetting is finished, and the adoption is finalized after the adopter receives the full adoption and medical packet",
+  "fees": "Fees vary; the adoption fee is a non-refundable donation, and no amount is listed on the site",
+  "included": [
+   "vet care",
+   "vaccines",
+   "microchip",
+   "spay/neuter"
+  ],
+  "meet": "Meet and greets by appointment any day; adoption events at PetSmart stores around Houston.",
+  "serves": "Houston area; out-of-town applications welcome",
+  "adopt_area_rule": "Out-of-town applications welcome",
+  "sources": "Cats pulled from BARC, Houston's city shelter",
+  "foster_terms": "Fosters provide indoor space and daily care; the rescue offers supplies such as food and litter",
+  "placed": "44 cats adopted since May 2026",
+  "zip": "77079",
+  "email_main": "mightycatcoalition@gmail.com",
+  "apply_url": "https://www.mightycatcoalition.org/adopt"
  },
  {
   "org": "JJ LifeLine Rescue Inc",
   "city": "Hempstead",
   "url": "https://www.jjlifelinerescue.org/",
   "animals": "Dogs, Cats",
-  "about": "JJ LifeLine Rescue in Hempstead, Texas provides shelter, medical care and adoption for dogs, cats and other animals in need. Its website has about and contact pages.",
+  "about": "JJ LifeLine Rescue is a small rescue based in Hempstead, Texas that takes in dogs, cats, rabbits and other animals, including bottle-fed newborn kittens, and gives them shelter, vet care and homes. Its operators describe daily rescue, vet and transport runs, and the group also teaches responsible pet ownership. The site invites adopters, volunteers and donors to get in touch through its contact page.",
   "state": "TX",
   "ein": "422610986",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "email_main": "jjlifelinerescue@gmail.com",
+  "phone": "346-513-9395",
+  "zip": "77445",
+  "facebook_url": "https://www.facebook.com/share/1BtbGozy9Q/",
+  "donate_url": "https://www.jjlifelinerescue.org/contact-us/"
  },
  {
   "org": "Rocky's Rescue Ranch Foundation",
@@ -26867,12 +26975,24 @@
   "url": "https://www.texashumanesociety.org/",
   "animals": "Dogs, Cats",
   "volunteer_url": "https://www.texashumanesociety.org/volunteer",
-  "about": "Texas Humane Society is an Austin nonprofit focused on saving the lives of homeless and abandoned dogs and cats. Its site has mission, support, volunteer and contact pages.",
+  "about": "Texas Humane Society is an Austin nonprofit that brings dogs and cats from municipal shelters to small offsite adoption events where people work, shop and play. Trained volunteers collect a shelter dog, take it to a 2 to 3 hour event, let visitors meet it and apply to adopt, then return it to the shelter. It works with local municipal and private partners and has no adoption center of its own.",
   "state": "TX",
   "ein": "423192754",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "focus": "Offsite adoption events for municipal shelter animals",
+  "sources": "Municipal and partner shelters",
+  "meet": "Weekly volunteer-staffed offsite adoption events in the community, 2 to 3 hours each.",
+  "volunteer_roles": [
+   "transport shelter dogs to events",
+   "staff adoption events",
+   "share photos and videos"
+  ],
+  "requirements": [
+   "volunteers must be 18 or older",
+   "background check and animal-handling class for volunteers"
+  ]
  },
  {
   "org": "CAVILA Animal Foundation",
@@ -26898,12 +27018,33 @@
   "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/?shelter_id%5B0%5D=TX2775",
   "donate_url": "https://savetexask9s.org/donate/",
   "animals": "Dogs",
-  "about": "Save Texas K9s is a dog rescue in Collinsville, Texas that rescues dogs at risk of euthanasia, rehabilitates them and rehomes them. People can adopt or foster, and its site shares the rescue process and happy tails.",
+  "about": "Save Texas K9s is a foster-based dog rescue in Collinsville, Texas that pulls dogs from the euthanasia lists of overcrowded Texas shelters, often at the last minute. Each dog stays in its care for at least 30 days for vet work, decompression and a temperament evaluation before adoption. It also takes injured dogs and mothers with puppies, and adopters can be anywhere in the US or abroad.",
   "state": "TX",
   "ein": "454717794",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "focus": "Dogs on Texas shelter euthanasia lists",
+  "sources": "Texas shelters with euthanasia lists",
+  "transport": "Coordinates transport to adopters across the US and abroad",
+  "process": [
+   "Pick a dog from the euthanasia lists shared on the rescue's Facebook page or the adoptable listings",
+   "The rescue vets the adopter to confirm a safe, loving home",
+   "The dog is pulled and kept in care for at least 30 days of vet care and evaluation",
+   "The rescue arranges transport to the adopter's home"
+  ],
+  "included": [
+   "vaccinations",
+   "spay/neuter",
+   "preventatives"
+  ],
+  "special": "Injured dogs and moms with puppies",
+  "adopt_area_rule": "Adopts across the US and internationally",
+  "email_main": "Info@SaveTexasK9s.org",
+  "phone": "(940) 581-0765",
+  "zip": "76233",
+  "apply_url": "https://savetexask9s.org/"
  },
  {
   "org": "Austin Bulldog Rescue",
@@ -26915,12 +27056,39 @@
   "events_url": "https://austinbulldogrescue.com/event-directory/",
   "animals": "Dogs",
   "focus": "bulldogs and other brachycephalic breeds",
-  "about": "Austin Bulldog Rescue rescues and rehomes bulldogs in the Austin, Texas area. Its site lists available dogs, a recovery room for dogs in medical care, adoption and foster information, resources on brachycephalic breeds and a page for people surrendering a bulldog.",
+  "about": "Austin Bulldog Rescue is a volunteer-run, 501(c)(3) English Bulldog rescue in Austin, Texas. It takes bulldogs and other dogs needing specialized medical or behavioral care from shelters, other rescues and surrendering owners, and keeps all of them in private foster homes. It matches each dog to an adopter after an application and a virtual home visit, and considers adopters across Texas.",
   "state": "TX",
   "ein": "463292327",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "fees": "$350 to $800 depending on age and health",
+  "process": [
+   "Submit the adoption application",
+   "Volunteers review it and may ask follow-up questions",
+   "Complete a virtual home visit with all household members and pets present",
+   "Once approved, volunteers match you with a bulldog from the foster program"
+  ],
+  "home_visit": true,
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "up-to-date vaccinations"
+  ],
+  "adopt_area_rule": "Adopters across Texas; limited out-of-state adoptions where the adopter travels to Austin to collect the dog; no paid group ground transport",
+  "serves": "Texas",
+  "meet": "No same-day or onsite adoptions; meet-and-greet events are held around Austin.",
+  "special": "Medical and behavioral cases; brachycephalic breeds",
+  "breeds": [
+   "English Bulldog",
+   "bulldog mixes",
+   "brachycephalic breeds"
+  ],
+  "surrender": "Takes surrendered bulldogs; see the surrender page",
+  "apply_url": "https://austinbulldogrescue.com/adopt/",
+  "donate_url": "https://austinbulldogrescue.com/donate"
  },
  {
   "org": "Levelland Animal Friends",
@@ -26932,12 +27100,22 @@
   "animals": "Dogs, Cats",
   "phone": "806-305-5542",
   "email_main": "info@levellandanimalfriends.org",
-  "about": "Levelland Animal Friends is an animal rescue in Levelland, Texas with separate pages for adopting dogs and cats, fostering and volunteering. It publishes a transparency page, FAQs and a way to report a concern, and takes adoption questions by email or phone.",
+  "about": "Levelland Animal Friends is a 501(c)(3) animal welfare nonprofit in Levelland, Texas. Its site lists about 30 adoptable dogs and 70 cats with profile details such as size, age and compatibility, and people ask about adoption, fostering or volunteering through a contact form, email or phone. Visitors are welcome at its Levelland location by arrangement.",
   "state": "TX",
   "ein": "464736269",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "nonprofit": "501(c)(3)",
+  "address": "304 12th Street, Levelland, TX 79336",
+  "zip": "79336",
+  "meet": "Visitors are welcome; contact the group for visiting hours and directions.",
+  "process": [
+   "Browse the dog and cat profiles on the site",
+   "Send an adoption inquiry by form, email or phone",
+   "The team discusses whether the animal suits your household"
+  ],
+  "apply_url": "https://levellandanimalfriends.org/contact?subject=Dog+adoption"
  },
  {
   "org": "SAFE Refuge of Central Texas Inc",
@@ -26946,12 +27124,38 @@
   "adopt_url": "https://saferefugeofcentraltexas.weebly.com/adopt.html",
   "animals": "Dogs, Cats",
   "surrender": "Surrender page on site",
-  "about": "SAFE Refuge of Central Texas, in Cedar Park, works to save animals from euthanasia and lists available dogs and cats with an adoption page that explains its general requirements. It accepts donations by PayPal, Donorbox and Venmo and has a surrender option.",
+  "about": "SAFE Refuge of Central Texas (Saving Animals From Euthanasia) is a 100% foster-based rescue in the Austin area that works with kill shelters in surrounding rural communities, since Austin itself is no-kill. It helps organize spay and neuter clinics and animal transports and uses a network of trainers and vets for medical and behavior cases. Adoptable dogs and cats are listed through Shelterluv.",
   "state": "TX",
   "ein": "475379073",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "sources": "Shelters outside Austin with euthanasia",
+  "services": [
+   "spay/neuter clinics",
+   "animal transport coordination"
+  ],
+  "process": [
+   "Look through available dogs and cats",
+   "Complete the online dog or cat adoption application",
+   "After approval, schedule an adoption visit at your home; home visits are required",
+   "Meet the pet, sign the adoption contract and pay the fee"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "all current pets up to date on shots, heartworm prevention and spay/neuter",
+   "safe home and regular vet care"
+  ],
+  "fees": "Dogs $285; puppies $300; select dogs $425; medical cases $450; bulldog mixes and doodles $450; cats $175; exotic cats $380",
+  "included": [
+   "vaccines",
+   "spay/neuter",
+   "microchip",
+   "heartworm test"
+  ],
+  "trial_adoption": "Same-day adoptions allowed if the adopter is prepared",
+  "apply_url": "https://saferefugeofcentraltexas.weebly.com/adopt1.html"
  },
  {
   "org": "Humane Society of Kerrville",
@@ -28143,8 +28347,7 @@
   "checked_on": "2026-12-07",
   "addr_pass": "2026-12-07",
   "url": "https://kittycityferals.blogspot.com",
-  "note": "Kitty City Feral Sanctuary, Inc.; blog last updated 2012, feral cat sanctuary wording; read with page reader, too thin for a page",
-  "reread": false
+  "note": "Kitty City Feral Sanctuary, Inc.; blog last updated 2012, feral cat sanctuary wording; read with page reader, too thin for a page"
  },
  {
   "org": "ANDERSON COUNTY HUMANE SOCIETY INC",
@@ -29467,10 +29670,42 @@
   "ein": "421722411",
   "source": "irs",
   "url": "https://www.pughearts.com/",
-  "reread": true,
   "animals": "Dogs",
   "focus": "Pugs",
-  "checked_on": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "about": "PugHearts of Houston is a volunteer Pug rescue based in Alvin, Texas that rehabilitates and rehomes needy Pugs across the greater Houston area. It has no shelter building: every dog lives in a private foster home until adopted. The rescue says it has taken in more than 5,900 Pugs and marks its 19th year. It asks adopters to research the breed first and to complete a long application before any dog is considered.",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "ages": "Puppies, adults and seniors",
+  "fees": "Adults $500; puppies under 1 year $600",
+  "fee_table": [
+   {
+    "who": "Adult Pugs",
+    "fee": "$500"
+   },
+   {
+    "who": "Puppies under 1 year",
+    "fee": "$600"
+   }
+  ],
+  "process": [
+   "Read the Pug breed information on the site, then submit the long adoption application",
+   "Volunteers review the answers and may ask follow-up questions; processing currently takes 3 to 4 weeks",
+   "After approval, arrange a meet and greet with a dog in its foster home or at an event",
+   "Pay the adoption fee when the adoption is approved"
+  ],
+  "meet": "There is no facility; dogs are in foster homes, so approved applicants arrange meet and greets, and the public can meet dogs at listed events.",
+  "placed": "More than 5,900 Pugs rescued",
+  "breeds": [
+   "Pug"
+  ],
+  "adopt_url": "https://www.pughearts.com/our_dogs",
+  "apply_url": "https://www.pughearts.com/adopt",
+  "events_url": "https://www.pughearts.com/events",
+  "mailing": "PO Box 5053, Alvin, TX 77512-5053",
+  "zip": "77512",
+  "email_main": "info@pughearts.com",
+  "phone": "(281) 968-4958"
  },
  {
   "state": "TX",
