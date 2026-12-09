@@ -216,7 +216,8 @@
   "name": "AZ CLAWS ANIMAL RESCUE",
   "city": "Phoenix",
   "ein": "813405458",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "AZ PRUSSIAN SNAILHOUND DOG RESCUE",
@@ -460,7 +461,9 @@
   "city": "Phoenix",
   "ein": "333103122",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: no adoption steps on the pages"
  },
  {
   "name": "DONNAS LAST HOPE AZ",
@@ -495,7 +498,8 @@
   "name": "FOR THE LOVE OF CATS",
   "city": "Phoenix",
   "ein": "872387631",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FOREVER FRIENDS HUMANE SOCIETY",
@@ -655,7 +659,8 @@
   "name": "HPH RESCUE INC",
   "city": "Phoenix",
   "ein": "933805184",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "KAIS PLACE - A KITTY SANCTUARY",
@@ -833,7 +838,9 @@
   "name": "PAW KINDNESS ANIMAL RESCUE AND SANCTUARY",
   "city": "Phoenix",
   "ein": "821991143",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: site only offers an adoption inquiry form, no stated steps"
  },
  {
   "name": "PAW POSSE ANIMAL RESCUE",
@@ -876,7 +883,8 @@
   "name": "POVERTYS PETS INC",
   "city": "Phoenix",
   "ein": "900600475",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PURRADISE RANCH INC",
@@ -1015,7 +1023,8 @@
   "name": "SECOND CHANCE KITTEN RESCUE",
   "city": "Phoenix",
   "ein": "993402103",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SHELTER FOR OUTCASTS UNUSUALS AND THE LOST AN ANIMAL RESCUE SOUL",
@@ -1218,7 +1227,8 @@
   "name": "ANIMALS CRUSADERS OF ARIZONA INC",
   "city": "Tucson",
   "ein": "860176181",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ANIMALS FIJI - USA",
@@ -1236,7 +1246,9 @@
   "name": "ARIZONA STRAY SAVERS",
   "city": "Tucson",
   "ein": "992756886",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages hold no organisation email or phone"
  },
  {
   "name": "ART FOR ANIMALS FOUNDATION",
@@ -1737,7 +1749,9 @@
   "name": "PURPLE SKY STREET DOG ALLIANCE",
   "city": "Tucson",
   "ein": "873957469",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved page text is empty (site draws with JavaScript), nothing to add"
  },
  {
   "name": "RESCUE ME TUCSON",
@@ -2042,7 +2056,9 @@
   "name": "DESERT TAILS SHELTER LIMITED",
   "city": "Scottsdale",
   "ein": "831089653",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages hold no organisation email or phone and no stated adoption steps"
  },
  {
   "name": "FEATHERS FOUNDATION INC",
@@ -2129,7 +2145,8 @@
   "name": "LAF PET RESCUE INC",
   "city": "Scottsdale",
   "ein": "931725987",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LAND OF LEE RESCUE",
@@ -2157,7 +2174,8 @@
   "name": "LOVE THEM ALL",
   "city": "Scottsdale",
   "ein": "850859959",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LOVEPUP FOUNDATION",
@@ -2451,7 +2469,8 @@
   "name": "DAR FOUNDATION",
   "city": "Mesa",
   "ein": "921837884",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "E-LIST ANGELS INC",
@@ -2824,7 +2843,9 @@
   "name": "HOPE FOR CATS",
   "city": "Chandler",
   "ein": "861023772",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: site gives few other details"
  },
  {
   "name": "LADDER OF LIFE A KITTENS JOURNEY",
@@ -3854,7 +3875,9 @@
   "name": "DAKOTAS LEGACY",
   "city": "Peoria",
   "ein": "992779047",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: single page, no adoption steps stated"
  },
  {
   "name": "DOODLE & POODLE RESCUE OF ARIZONA",
@@ -4761,7 +4784,9 @@
   "name": "VALLEY KITTEN NURSERY & RESCUE INC",
   "city": "Casa Grande",
   "ein": "822033516",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved page text is empty (site draws with JavaScript), nothing to add"
  },
  {
   "name": "FIONAS FAMILY",
@@ -4803,7 +4828,8 @@
   "name": "PEOPLE FOR PAWS AZ RESCUE",
   "city": "Goodyear",
   "ein": "990680377",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PET COMPANIONS CLUB OF PEBBLE CREEK",
@@ -5691,7 +5717,9 @@
   "name": "PAWS CLAWS AND HOOVES ANIMAL RESCUE & SANCTUARY INC",
   "city": "Snowflake",
   "ein": "813141695",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: no adoption steps on the pages; only a personal-looking contact email"
  },
  {
   "name": "RASCAL ANIMAL RESCUE",
@@ -5767,7 +5795,8 @@
   "name": "BOOMERS PLACE",
   "city": "Golden Valley",
   "ein": "934772183",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FOR THE LUV OF PAWS II INC",
@@ -6605,7 +6634,8 @@
   "name": "NEW LEASH ON LIFE",
   "city": "Safford",
   "ein": "832887559",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ARROWS LANDING ANIMAL RESCUE",
