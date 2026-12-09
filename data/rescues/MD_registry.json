@@ -95,7 +95,9 @@
   "name": "A PET FOR LIFE INC",
   "city": "Salisbury",
   "ein": "201525878",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps beyond contacting the rescue"
  },
  {
   "name": "STOP KILLING DOGS INC",
@@ -237,7 +239,8 @@
   "name": "ARK OF HOPE RESCUE",
   "city": "Oldtown",
   "ein": "208803503",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "DOBERMAN PINSCHER RESCUE OF PA INC",
@@ -491,7 +494,8 @@
   "name": "ROCK CREEK CATS INC",
   "city": "Kensington",
   "ein": "273421731",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "MIDATLANTIC HORSE RESCUE INC",
@@ -671,7 +675,9 @@
   "name": "KITTENS IN BLOOM INC",
   "city": "Federalsburg",
   "ein": "331368344",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps or contact details"
  },
  {
   "name": "CISA INC",
@@ -1052,7 +1058,8 @@
   "name": "COMMUNITY KITTIES RESCUE",
   "city": "Frederick",
   "ein": "413136423",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "THE LESSON HORSE RETIREMENT PROJECT",
@@ -1449,7 +1456,9 @@
   "name": "HOME AT LAST SANCTUARY INC",
   "city": "Rockville",
   "ein": "454298972",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages show no org email, phone or application link"
  },
  {
   "name": "RENAISSANCE EQUESTRIAN FOUNDATION",
@@ -1548,7 +1557,8 @@
   "city": "Berlin",
   "ein": "460784143",
   "status": "done",
-  "note": "name suggests not a dog/cat rescue"
+  "note": "enrich: pages give no adoption steps",
+  "enrich_done": true
  },
  {
   "name": "ANIMAL WELFARE LEAGUE OF QUEEN ANNE-S COUNTY",
@@ -1635,13 +1645,16 @@
   "name": "SUNSHINES FRIENDS CAT RESCUE AND SANCTUARY",
   "city": "Jessup",
   "ein": "463692420",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ANIMAL RESCUE FOUNDATION",
   "city": "La Plata",
   "ein": "463819221",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "BONIFACE ANIMAL RESCUE CORPORATION",

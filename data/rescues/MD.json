@@ -19,8 +19,11 @@
   ],
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "services": [
+   "Donation levels fund spay/neuter, initial vet visits and monthly flea, heartworm and food support"
+  ]
  },
  {
   "ein": "208803503",
@@ -41,18 +44,21 @@
   ],
   "about": "The Ark of Hope Rescue is a no-kill 501(c)(3) animal rescue in Oldtown, Maryland, near Cumberland, that takes in abused, neglected and abandoned dogs and cats. Animals receive medical treatment, food, a warm room and a bed, and are spayed or neutered and vaccinated when healthy enough, then stay until they are adopted, with no time limit. The rescue run by a family also shares dog and cat adoption applications and a Happy Endings page.",
   "process": [
-   "Choose a dog or cat and complete the dog or cat adoption application, printed or online",
-   "Rescue reviews the application to make sure the home will be a forever home",
-   "Meet the pet",
-   "Finalize the adoption"
+   "Pick the dog or cat adoption application and submit it online, or print and fill it out",
+   "Within a day or two someone from the rescue calls to see if you are still interested",
+   "Meet the pet and adopt it into a forever home"
   ],
   "requirements": [
    "Adoption application required"
   ],
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "services": [
+   "low-cost spay/neuter information"
+  ],
+  "special": "No-kill; pets that have had trauma, with vet care, spay/neuter and vaccines before adoption"
  },
  {
   "ein": "237428285",
@@ -395,8 +401,14 @@
   "email_main": "rockcreekcats@yahoo.com",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "requirements": [
+   "Vet reference check where applicable",
+   "Home visit",
+   "Signed adoption contract and adoption fee"
+  ],
+  "special": "Mainly trap-neuter-return for feral cats; fosters and places friendly strays"
  },
  {
   "ein": "331368344",
@@ -435,8 +447,23 @@
   "zip": "",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://docs.google.com/document/d/1IzR5VfCYUiz4ZFji_RKpgBxh8cTa5rRlLdbFWTsdOrs/edit?usp=sharing",
+  "donate_url": "https://www.paypal.com/donate/?hosted_button_id=DSRVW5SYY7V8Y",
+  "process": [
+   "Look at the adoptable cats on the site",
+   "Complete the adoption application",
+   "Email or call the rescue, or meet cats at an adoption event"
+  ],
+  "events": [
+   {
+    "date": "2025-12-06",
+    "title": "December Adoption Event",
+    "place": "101 E 4th St, Frederick, MD",
+    "url": "https://communitykitties.org"
+   }
+  ]
  },
  {
   "ein": "453100623",
@@ -623,7 +650,7 @@
   "email_main": "communitycatscoalition@gmail.com",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -719,8 +746,13 @@
   "placed": "More than 155 pets placed this year, per site",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "phone": "410-796-7327",
+  "email_main": "sunshinescatrescue@gmail.com",
+  "volunteer_url": "https://sunshinesfriends.org/volunteer/",
+  "donate_url": "https://sunshinesfriends.org/donate/",
+  "meet": "By appointment only at its home-based intake and adoption center in Jessup."
  },
  {
   "ein": "463819221",
