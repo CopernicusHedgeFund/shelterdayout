@@ -148,7 +148,9 @@
   "name": "ANIMAL ALLIANCE WELFARE LEAGUE INC",
   "city": "New Britain",
   "ein": "061324222",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages add nothing further"
  },
  {
   "name": "HOPE ALLIANCE FOR ANIMALS",
@@ -227,7 +229,8 @@
    "petfinder.com",
    "alleycat.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "GREATER NEW HAVEN CAT PROJECT INC",
@@ -264,7 +267,9 @@
    "guidestar.org",
    "gofundme.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: adoption pages say under construction"
  },
  {
   "name": "TAILS OF JOY INC",
@@ -379,7 +384,8 @@
   "name": "BANDITS PLACE INC",
   "city": "East Hartland",
   "ein": "061623650",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FRIENDS OF THE NEW HAVEN ANIMAL SHELTER",
@@ -776,7 +782,8 @@
    "petfinder.com",
    "adoptapet.com",
    "chewy.com"
-  ]
+  ],
+  "enrich_done": true
  },
  {
   "name": "BINN ANIMAL RESCUE & SANCTUARY CHARITABLE FOUNDATION INC",
@@ -824,7 +831,8 @@
    "501c3lookup.org",
    "wikipedia.org",
    "heritage.nf.ca"
-  ]
+  ],
+  "enrich_done": true
  },
  {
   "name": "ALL THE KINGS HORSES EQUINE RESCUE",
@@ -1612,7 +1620,8 @@
    "petfinder.com",
    "bestfriends.org",
    "chewy.com"
-  ]
+  ],
+  "enrich_done": true
  },
  {
   "name": "NO ANIMAL LEFT UNFED INC",
@@ -1729,7 +1738,9 @@
   "name": "GET A BULL INC",
   "city": "Easton",
   "ein": "464076789",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved page is a one-line stub"
  },
  {
   "name": "DOG STAR RESCUE INC",
@@ -1971,7 +1982,8 @@
   "name": "HOMEWARD BOUND ADOPTIONS CT INC",
   "city": "Chester",
   "ein": "475085802",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FOR THE LOVE OF JACK INC",
@@ -2037,7 +2049,9 @@
    "petfinder.com",
    "adoptapet.com",
    "benevity.org"
-  ]
+  ],
+  "enrich_done": true,
+  "note": "enrich: pages add nothing further; contact mailbox looks personal"
  },
  {
   "name": "NETPETS INC",
@@ -2127,7 +2141,8 @@
   "name": "A CHANCE FOR LOVE RESCUE INC",
   "city": "Branford",
   "ein": "810909340",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "STIRRUP FUN STABLES RESCUE INC",
@@ -2327,7 +2342,8 @@
   "name": "WESTLEYS WISH K9 RESCUE",
   "city": "Bristol",
   "ein": "821463216",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "RILEY FARM RESCUE INC",
@@ -2387,7 +2403,8 @@
   "name": "PAWS 4 LIFE ANIMAL RESCUE INC",
   "city": "Bolton",
   "ein": "832338548",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "YAPPY TAILS ANIMAL RESCUE INC",
@@ -2490,7 +2507,8 @@
   "city": "Enfield",
   "ein": "843396166",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "CHANGE A LIFE DOG RESCUE INCORPORATED",
@@ -2521,7 +2539,9 @@
   "city": "Norwich",
   "ein": "844462672",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps beyond the cat application form"
  },
  {
   "name": "SOPHIA L ORANGE KITTEN RESCUE",
@@ -2570,7 +2590,9 @@
   "name": "REBORN ANIMAL RESCUE INC",
   "city": "Torrington",
   "ein": "850688995",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: site says its focus is reuniting pets with owners; adoptions paused or limited"
  },
  {
   "name": "4 PAWS ON DECK INC",
@@ -2636,7 +2658,9 @@
    "animaldefensepartnership.org",
    "issuu.com",
    "petfinder.com (other groups)"
-  ]
+  ],
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "ARMYS LEGACY ANIMAL RESCUE AND SANCTUARY INC",
@@ -2844,7 +2868,9 @@
   "name": "CAMP COCOA ANIMAL CARE",
   "city": "Woodstock",
   "ein": "884032903",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages add nothing further"
  },
  {
   "name": "CONSERVATION AND EDUCATION REPTILE RESCUE INC",
@@ -3176,7 +3202,8 @@
    "petfinder.com",
    "issuu.com",
    "patch.com"
-  ]
+  ],
+  "enrich_done": true
  },
  {
   "name": "SUNSTONE EQUINE SANCTUARY INCORPORATED",

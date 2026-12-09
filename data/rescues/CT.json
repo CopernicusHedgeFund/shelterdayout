@@ -139,8 +139,12 @@
   "state": "CT",
   "ein": "061623650",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "View the adoptable pets on the adopt page",
+   "Call or email the rescue to ask about an animal or arrange to adopt"
+  ]
  },
  {
   "org": "CT Animal House",
@@ -777,8 +781,9 @@
   "state": "CT",
   "ein": "475085802",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.homewardboundct.org/adopt-a-dog/"
  },
  {
   "org": "A Chance for Love Rescue",
@@ -811,8 +816,9 @@
   "state": "CT",
   "ein": "810909340",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.achanceforlove.org/adopt"
  },
  {
   "org": "Hearts United Cat Rescue",
@@ -957,8 +963,9 @@
   "state": "CT",
   "ein": "821463216",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "donate_url": "https://paypal.me/Westleyswish"
  },
  {
   "org": "Paws 4 Life Animal Rescue",
@@ -1009,8 +1016,9 @@
   "state": "CT",
   "ein": "832338548",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://paws4lifect.com/adoptions"
  },
  {
   "org": "Cubby's Crusade",
@@ -1138,8 +1146,9 @@
   "state": "CT",
   "ein": "850688995",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.rebornanimalrescue.org/adopt.php"
  },
  {
   "org": "Boomer's Best Buddies Rescue",
@@ -3001,7 +3010,7 @@
  {
   "state": "CT",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "843396166",
   "org": "Fetching Hearts Rescue",
@@ -3018,12 +3027,20 @@
   "foster_based": true,
   "serves": "Connecticut and New England",
   "sources": "Connecticut animal control services and high-kill shelters across the South",
-  "about": "Fetching Hearts Rescue is a Connecticut-based, volunteer 501(c)(3) dog rescue in Enfield that rescues, rehabilitates and rehomes dogs that have been abused, neglected or abandoned. It partners with Connecticut animal control services and high-kill shelters in the South to take dogs of all ages, breeds and sizes, and places them through foster homes and adoption. It promotes responsible pet ownership and posts adoptable dogs and events on its site."
+  "about": "Fetching Hearts Rescue is a Connecticut-based, volunteer 501(c)(3) dog rescue in Enfield that rescues, rehabilitates and rehomes dogs that have been abused, neglected or abandoned. It partners with Connecticut animal control services and high-kill shelters in the South to take dogs of all ages, breeds and sizes, and places them through foster homes and adoption. It promotes responsible pet ownership and posts adoptable dogs and events on its site.",
+  "process": [
+   "View the adoptable dogs",
+   "Fill out the online adoption application"
+  ],
+  "phone": "(860) 394-0915",
+  "email_main": "info.fetchinghearts@gmail.com",
+  "mailing": "P.O. Box 444, Enfield, CT 06083",
+  "zip": "06083"
  },
  {
   "state": "CT",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "844462672",
   "org": "OakTree Crew",
@@ -3075,7 +3092,7 @@
  {
   "state": "CT",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "061461251",
   "org": "Animals for Life",
@@ -3093,7 +3110,23 @@
   "founded": 1996,
   "serves": "Connecticut",
   "meet": "Shelter visiting hours are by appointment only.",
-  "about": "Animals for Life is a 501(c)(3) animal rescue in Naugatuck, Connecticut serving Connecticut communities since 1996. Its mission is the rescue, placement and care of animals in need through adoptive placements, advocacy and educational resources. Visits to the shelter are by appointment only, and adoptable animals, volunteer openings, events and its sponsor-a-cage program are listed on its website."
+  "about": "Animals for Life is a 501(c)(3) animal rescue in Naugatuck, Connecticut serving Connecticut communities since 1996. Its mission is the rescue, placement and care of animals in need through adoptive placements, advocacy and educational resources. Visits to the shelter are by appointment only, and adoptable animals, volunteer openings, events and its sponsor-a-cage program are listed on its website.",
+  "apply_url": "https://animalsforlife.org/adopt/",
+  "process": [
+   "Fill out the adoption application online",
+   "Review the application with an adoption counselor",
+   "Veterinarian references are checked",
+   "Meet and greet with the household, then a home visit before the adoption (no same-day adoptions)",
+   "Sign the adoption agreement and pay the non-refundable fee"
+  ],
+  "requirements": [
+   "Adopter must be at least 21",
+   "Renters need written landlord permission",
+   "Applicants 67 or older give a plan for the pet's care if they can no longer provide it",
+   "Whole household attends the meet-and-greet"
+  ],
+  "home_visit": true,
+  "adopt_area_rule": "Animals are not shipped"
  },
  {
   "state": "CT",
@@ -3226,8 +3259,9 @@
   "state": "CT",
   "ein": "270350529",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "http://www.pitterpatterfelinerescue.org/application-link-here"
  },
  {
   "org": "That Newfoundland Place Inc",
@@ -3250,8 +3284,16 @@
   "state": "CT",
   "ein": "272176439",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Ask the rescue for an adoption application",
+   "Complete the application",
+   "Home check (virtual checks are used)",
+   "Placement once the preliminaries are done"
+  ],
+  "home_visit": true,
+  "adopt_area_rule": "Dogs are not adopted at open houses, which are meet and greets only"
  },
  {
   "org": "Bridgeport Cat Rescue Inc",
@@ -3407,8 +3449,14 @@
   "state": "CT",
   "ein": "455352811",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Download and complete the adoption application (PDF)",
+   "Sign the deposit agreement",
+   "Sign the adoption contract"
+  ],
+  "apply_url": "https://wellsvalleycatrescue.org/adoption-info"
  },
  {
   "org": "Best Friends For Life Animal Rescue Inc",
@@ -3658,14 +3706,16 @@
   "process": [
    "Read the cats' profiles on the Adopt page",
    "Submit the online adoption application",
-   "The rescue reviews it and contacts you",
-   "Finalize the adoption"
+   "Schedule a meet and greet if accepted",
+   "Sign the adoption agreement and make the adoption donation"
   ],
   "state": "CT",
   "ein": "994596932",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "meet": "A meet and greet is scheduled after the application is accepted.",
+  "trial_adoption": "Foster-to-adopt is offered"
  },
  {
   "org": "Zen Dog Ct Inc",
