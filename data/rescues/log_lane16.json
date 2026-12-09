@@ -665,5 +665,19 @@
   "todo_left": 0,
   "searches": 0,
   "note": "lane 16 done: no groups left. No todo rows in IN, KY, NM, ND. HOLD left in place."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "IN, KY, NM, ND",
+  "step": "browser pass / second reads + ND enrich",
+  "groups_checked": 26,
+  "records_saved": 26,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "searches": 0,
+  "note": "No todo rows in my states, so no searches. Completed second reads: IN 8, KY 10, NM 4 (render_done set) and ND enrich 4. Still waiting: IN 38 enrich, KY 21 enrich, NM 13 enrich. HOLD left in place."
  }
 ]
