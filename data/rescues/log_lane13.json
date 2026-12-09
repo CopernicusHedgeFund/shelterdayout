@@ -669,5 +669,16 @@
   "todo_left": 0,
   "note": "No state is marked 13 in search_lanes; TX (also_lanes 5, 13) has 0 todo rows (1675 done, 688 not_rescue, 40 existing, 14 gone, 8 out_of_state). Nothing to search; no enrich or second-read work is in this lane's search-method assignment.",
   "_run": "lane13-s52"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "none",
+  "step": "3b search method (lane 13)",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 13 done: no groups left. No state marked 13 in search_lanes; TX (also_lanes 5, 13) has 0 todo, and rescue_guess_left prints 0/0/0. Audit finished (100/100).",
+  "_run": "lane13-s53"
  }
 ]
