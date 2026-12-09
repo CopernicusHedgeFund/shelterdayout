@@ -146,7 +146,7 @@ function inbox_apply_replies(array $items): array {
             $txt = (string)$it['body'];
             if (($q[$id]['to'] ?? '') === 'hello@shelteradoption.com') $txt = str_replace('ShelterDayOut (a free directory run by Charity Good)', 'ShelterAdoption (a free directory run by Charity Good)', $txt);
             // a message that came through the rescue site's contact form is answered in that site's name
-            if (strpos((string)($q[$id]['subject'] ?? ''), '[PetRescueNearMe]') === 0) $txt = str_replace('ShelterDayOut (a free directory run by Charity Good)', 'PetRescueNearMe (a free directory run by Charity Good)', $txt);
+            if (strpos((string)($q[$id]['subject'] ?? ''), '[PetRescueNearMe]') === 0) { $txt = str_replace('ShelterDayOut (a free directory run by Charity Good)', 'PetRescueNearMe (a free directory run by Charity Good)', $txt); $txt = str_replace('https://shelterdayout.com/ · https://shelteradoption.com/', 'https://petrescuenearme.com/', $txt); }
             if (!sdo_mail($to, $subj, $txt, nl2br(sdo_h($txt)), '', '', $q[$id]['to'] ?? 'hello@shelterdayout.com')) { $skip++; inbox_log("send failed $id"); continue; }
             $q[$id]['status'] = 'replied'; $q[$id]['done'] = gmdate('c'); $sent++; inbox_log("replied $id to $to");
         } else { $q[$id]['status'] = 'closed'; $q[$id]['done'] = gmdate('c'); $closed++; inbox_log("closed $id"); }
