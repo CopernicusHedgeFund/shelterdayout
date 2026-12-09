@@ -827,8 +827,11 @@
   "focus": "Pit bull rescue",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Casa del Toro Rescue is a pit bull rescue in Indianapolis that places dogs from the local shelter into homes. Its site shows yearly classes of adopted dogs back to 2013, a happy tails gallery, resources on pit bull friendly housing, a pet food pantry list and fostering information, and it links to an Adopt a Pet profile for rehoming.",
+  "foster_url": "https://www.casadeltoro.org/foster-resources",
+  "donate_url": "https://www.casadeltoro.org/donate"
  },
  {
   "ein": "453575986",
@@ -1273,8 +1276,34 @@
   "phone": "877-332-7377",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Unconditional Love Foundation is a volunteer-run Indiana nonprofit in Muncie that has rescued animals since 2003, with a focus on pit bull type dogs, including dogs seized in dogfighting cases. Dogs placed through it go out spayed or neutered, vaccinated, microchipped and heartworm tested, and the group does reference and home checks before adoption.",
+  "nonprofit": "501(c)(3)",
+  "founded": 2003,
+  "process": [
+   "Read the adoptable dogs page and download the adoption application and contract",
+   "Email the completed application and contract to the rescue",
+   "Pass the reference check and home check",
+   "Dog goes home spayed or neutered, vaccinated and microchipped"
+  ],
+  "requirements": [
+   "Adopter must be 21 or older for bully breeds",
+   "Homeowner",
+   "Fenced-in yard",
+   "Reference and home check"
+  ],
+  "home_visit": true,
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "heartworm test",
+   "heartworm preventative",
+   "microchip"
+  ],
+  "email_main": "UnconditionalLoveFoundation@yahoo.com",
+  "zip": "47304",
+  "sources": "Dogs from dogfighting seizures, puppy mills and local shelters"
  },
  {
   "ein": "571186810",
@@ -2112,8 +2141,11 @@
   "email_main": "info@savinggracerescueandsanctuary.com",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Saving Grace Animal Rescue and Sanctuary is a La Porte, Indiana nonprofit that rescues dogs and cats and works to raise awareness of the link between animal abuse and child abuse. Its site describes volunteer-powered rescue missions, including one in Kentucky that pulled 21 animals from euthanasia, plus responsible pet ownership efforts to ease crowded shelters.",
+  "nonprofit": "501(c)(3)",
+  "sources": "Animals pulled from crowded shelters, including a Kentucky mission"
  },
  {
   "ein": "933210473",
@@ -2281,7 +2313,7 @@
   "state": "IN",
   "source": "irs",
   "ein": "852467967",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05"
  },
  {
@@ -4491,7 +4523,7 @@
   "state": "IN",
   "ein": "881216354",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
@@ -4548,7 +4580,7 @@
   "state": "IN",
   "ein": "934679137",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
@@ -4568,8 +4600,35 @@
   "state": "IN",
   "ein": "824492432",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "about": "Purrfect Little Paws is a foster-based cat rescue serving Jasper and Newton County in northwest Indiana. It finds homes for homeless cats and kittens, supports trap-neuter-return for community cats and offers low-cost spay and neuter help. The site reports 300 or more cats rescued, and cats are cared for in foster homes with food, litter and medical care provided.",
+  "adopt_url": "https://purrfectlittlepaws.com/adopt",
+  "apply_url": "https://purrfectlittlepaws.com/application",
+  "foster_url": "https://purrfectlittlepaws.com/foster",
+  "donate_url": "https://purrfectlittlepaws.com/donate",
+  "animals": "Cats",
+  "focus": "Cats and kittens, TNR",
+  "foster_based": true,
+  "serves": "Jasper and Newton County, Indiana",
+  "nonprofit": "501(c)(3)",
+  "process": [
+   "Browse the adoptable cats listed on the Adopt page",
+   "Request an introduction through the cat's Petfinder profile",
+   "Complete the adoption application",
+   "Rescue matches you with a cat"
+  ],
+  "meet": "Introductions are requested through the cat's adoption profile.",
+  "foster_terms": "Rescue provides food, litter and medical care; commitment ranges from days to months",
+  "services": [
+   "TNR",
+   "low-cost spay/neuter",
+   "foster care"
+  ],
+  "placed": "300+ cats rescued",
+  "active_fosters": "2+",
+  "email_main": "purrfectlittlepawsinc@hotmail.com",
+  "phone": "219-296-8146"
  },
  {
   "org": "Animal Advocates of Greater Lafayette",
@@ -4578,7 +4637,7 @@
   "state": "IN",
   "ein": "851092884",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
