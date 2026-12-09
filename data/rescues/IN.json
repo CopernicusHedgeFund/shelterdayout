@@ -37,8 +37,35 @@
   "focus": "Weimaraners",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "Louisville Weimaraner Rescue is a volunteer-run 501(c)(3) Weimaraner rescue that has placed strays, abandoned and surrendered Weims in Kentucky and Indiana since 1997. It has no shelter: each dog lives in a foster home with the volunteer's own pets and family until adoption. The group pays for all veterinary care, funded by events, donations and adoption fees. Anyone looking to adopt a Weimaraner starts with an online application and is urged to read the breed guide first.",
+  "process": [
+   "Read the About the Breed page and take the Are You Weim Ready quiz",
+   "Fill out the online adoption application",
+   "The rescue reviews your home, family and what you are looking for, with home visits done by volunteers in your area",
+   "Get matched with a Weim and bring it home"
+  ],
+  "serves": "Kentucky and Indiana",
+  "nonprofit": "501(c)(3)",
+  "founded": 1997,
+  "foster_terms": "The rescue pays for all vetting and medical expenses; fostering costs the foster nothing",
+  "volunteer_roles": [
+   "transport",
+   "home visits",
+   "events",
+   "foster home"
+  ],
+  "surrender": "Owners who need to give up a Weimaraner complete a surrender intake questionnaire on the site",
+  "services": [
+   "Weimaraner surrender intake"
+  ],
+  "breeds": [
+   "Weimaraner"
+  ],
+  "contact_url": "https://www.louisvilleweimrescue.com/about-us/",
+  "events_url": "https://www.louisvilleweimrescue.com/old-events/"
  },
  {
   "ein": "202566936",
@@ -49,8 +76,36 @@
   "focus": "Collies",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "Collie Rescue of Indiana is an all-volunteer 501(c)(3) dog rescue based in Winchester, Indiana, taking in collies who are strays, pulled from shelters or surrendered by families after a death, illness or move. Dogs live in foster homes, not kennels, and get a health exam, vaccinations, spay/neuter and any needed treatment before adoption. Volunteers also transport collies in from shelters. Available collies are listed on Petfinder.",
+  "email_main": "Collierescue1@aol.com",
+  "nonprofit": "501(c)(3)",
+  "process": [
+   "Browse the available collies on Petfinder",
+   "Send an inquiry by contact form or email describing your home, family and lifestyle",
+   "Describe your fencing: a fenced yard is required",
+   "Meet and greet with the collie, then bring it home"
+  ],
+  "requirements": [
+   "Fenced yard required"
+  ],
+  "included": [
+   "health exam",
+   "vaccinations",
+   "spay/neuter",
+   "needed treatment"
+  ],
+  "meet": "A meet-and-greet is arranged once your inquiry is matched to a collie.",
+  "volunteer_roles": [
+   "foster",
+   "transport"
+  ],
+  "breeds": [
+   "Collie"
+  ],
+  "sources": "Strays, shelter pulls and owner surrenders"
  },
  {
   "ein": "204792933",
@@ -59,8 +114,26 @@
   "url": "https://www.perfectpawspetrescue.org",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "Perfect Paws Pet Rescue is an all-volunteer, foster-home-based 501(c)(3) dog rescue serving the Fort Wayne, Indiana area. It takes dogs and puppies of all sizes, ages and breed mixes from shelters, other rescues and owners who can no longer keep them. Every dog gets vaccinations, a microchip, heartworm and flea/tick prevention and is spayed or neutered before going home. With no physical shelter, dogs are seen through foster homes, online listings and adoption events.",
+  "animals": "Dogs",
+  "focus": "Dogs of all sizes, ages and mixes",
+  "nonprofit": "501(c)(3)",
+  "included": [
+   "vaccinations",
+   "microchip",
+   "heartworm prevention",
+   "flea/tick prevention",
+   "spay/neuter"
+  ],
+  "serves": "Fort Wayne, Indiana area",
+  "sources": "Shelters, other rescues and owners who can no longer care for them",
+  "meet": "Through foster homes and at adoption events; there is no physical shelter.",
+  "services": [
+   "training resources"
+  ]
  },
  {
   "ein": "205670962",
@@ -75,8 +148,75 @@
   "animals": "Dogs, Cats",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "Heartland Small Animal Rescue is a 501(c)(3) pet rescue in South Bend, Indiana. It began with rabbits and guinea pigs, added cats, then dogs in 2010, and now also takes reptiles and birds. Animals come from local shelters and high-capacity shelters across the Midwest, and from owners who can no longer keep them. Pets live in foster homes while waiting; adoption events run on Saturdays at a PetSmart in Mishawaka. It cannot accept strays or wildlife.",
+  "nonprofit": "501(c)(3)",
+  "fees": "Puppies under 1 year $350; adult dogs $200; seniors over 10 years $100; cats under 3 years $100; cats over 3 years $50",
+  "fee_table": [
+   {
+    "who": "Puppies (under 1 year)",
+    "fee": "$350"
+   },
+   {
+    "who": "Adult dogs (1 to 10 years)",
+    "fee": "$200"
+   },
+   {
+    "who": "Senior dogs (over 10 years)",
+    "fee": "$100"
+   },
+   {
+    "who": "Cats under 3 years",
+    "fee": "$100"
+   },
+   {
+    "who": "Cats over 3 years",
+    "fee": "$50"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip",
+   "veterinary care",
+   "heartworm test (dogs)"
+  ],
+  "process": [
+   "Meet pets at a Saturday adoption event or see them on the adoptable pets pages",
+   "Fill out the dog, cat or small animal adoption form",
+   "Renters also complete a landlord release form",
+   "The rescue reviews your form and matches you with a pet"
+  ],
+  "requirements": [
+   "Renters must submit a landlord release"
+  ],
+  "meet": "Adoption events are held Saturdays at PetSmart, 4540 Grape Road, Mishawaka, IN: cats and small animals 11 AM to 3 PM, dogs 11 AM to 3:30 PM.",
+  "hours": "Saturdays 11 AM to 3 PM (cats, small animals); 11 AM to 3:30 PM (dogs)",
+  "mailing": "P.O. Box 6033, South Bend, IN 46660",
+  "zip": "46660",
+  "phone": "574-400-5633",
+  "volunteer_url": "https://www.heartlandsmallanimalrescue.org/foster-and-volunteer",
+  "volunteer_roles": [
+   "dog walking",
+   "transport",
+   "staffing Saturday adoption events",
+   "event setup",
+   "fundraising",
+   "baking",
+   "crafting"
+  ],
+  "foster_terms": "The rescue provides all medical care; the foster provides the home",
+  "partner_locations": [
+   {
+    "name": "PetSmart Mishawaka",
+    "city": "Mishawaka",
+    "when": "Saturdays 11 AM to 3 PM"
+   }
+  ],
+  "sources": "Local shelters, high-capacity Midwest shelters and owner surrenders",
+  "surrender": "Takes pets from owners who can no longer care for them when space is available; cannot take strays or wildlife"
  },
  {
   "ein": "261664887",
@@ -92,8 +232,34 @@
   "serves": "Midwest, New England and Texas",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "Lucky Lab Rescue and Adoption is an all-volunteer 501(c)(3) rescue that places Labrador retrievers and Lab mixes in the Midwest, Texas and New England. Most of its dogs were at risk of euthanasia in overcrowded shelters. Each dog is vaccinated, spayed or neutered if over six months, heartworm tested and treated if positive, microchipped and given any needed medical care before listing. The group does not adopt to people living in Massachusetts.",
+  "adopt_area_rule": "Adopts in the Midwest, Texas and New England; not to residents of Massachusetts",
+  "included": [
+   "age-appropriate vaccines",
+   "spay/neuter (over 6 months)",
+   "heartworm test and treatment if positive",
+   "microchip",
+   "medical care"
+  ],
+  "process": [
+   "Choose your region (Midwest, Texas or New England) and complete the general adoption form",
+   "The rescue reviews your application and matches you with a Lab",
+   "Adopt the vetted dog"
+  ],
+  "requirements": [
+   "Not adopted to residents of Massachusetts"
+  ],
+  "breeds": [
+   "Labrador Retriever",
+   "Lab mixes"
+  ],
+  "surrender": "Midwest owners can use the owner surrender link on the contact page",
+  "volunteer_roles": [
+   "foster"
+  ]
  },
  {
   "ein": "264270045",
@@ -107,8 +273,26 @@
   "serves": "Indiana, northern Kentucky and southwest Ohio",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "South Central Newfoundland Rescue is an all-volunteer 501(c)(3) rescue for homeless Newfoundland dogs in Indiana, northern Kentucky and southwest Ohio. It works with the South Central Newfoundland Club and the Newfoundland Club of America's rescue committee. Dogs are fostered in volunteers' homes, and adoptable dogs are posted with their foster location on Facebook and Petfinder. The group seldom gets puppies under eight months unless they have major medical issues.",
+  "email_main": "scnc_rescue@yahoo.com",
+  "process": [
+   "Fill out the online adoption application, answering every question",
+   "Watch your email, including spam, and reply within a day or two",
+   "Volunteers match a Newf to your home and lifestyle",
+   "Adopt the dog; the group does not hold a dog for a specific home"
+  ],
+  "foster_terms": "The rescue pays all approved veterinary care including vaccinations and spay/neuter; the foster family gets first option to adopt within one week to one month",
+  "surrender": "Owners who need to rehome a Newfoundland use the Need to Rehome Your Newf form",
+  "volunteer_roles": [
+   "foster",
+   "transport"
+  ],
+  "breeds": [
+   "Newfoundland"
+  ]
  },
  {
   "ein": "272110710",
@@ -123,8 +307,64 @@
   "focus": "greyhounds and greyhound mixes, including lurchers",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "Prison Greyhounds is an all-volunteer 501(c)(3) greyhound adoption group in Indiana. It places retired NGA racers, field-trial racing greyhounds and greyhound mixes known as lurchers, and retired blood-donor greyhounds, with special attention to older dogs and those with medical needs. It serves Indiana, western Ohio, northern Kentucky, eastern Illinois and the Nashville area, partnering with American Lurcher Project, Wheeling Island Greyhound Adoptions and The Veterinarians' Blood Bank. Meet-and-greets run at Indianapolis-area pet stores and a brewery.",
+  "nonprofit": "501(c)(3)",
+  "serves": "Indiana, western Ohio, northern Kentucky, eastern Illinois and the Nashville, TN area",
+  "fees": "Adoption fee $300 for the dogs listed; $35 nonrefundable application fee",
+  "app_fee": "$35, nonrefundable, separate from the adoption fee (waived for previous adopters)",
+  "process": [
+   "Watch the Introduction to the Lurcher video required for field-trial greyhounds",
+   "Submit the online adoption application with the $35 application fee",
+   "A volunteer schedules a home visit",
+   "Be matched to the hound that best fits your household, then adopt"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "Watch the required lurcher video before applying",
+   "Home visit"
+  ],
+  "breeds": [
+   "Greyhound",
+   "Greyhound mix",
+   "Lurcher"
+  ],
+  "special": "Seniors and special-needs greyhounds",
+  "sources": "Racing kennels, field-trial racers, retired blood donors, partner greyhound groups",
+  "mailing": "5868 E. 71st Street Suite E357, Indianapolis, IN 46220",
+  "zip": "46220",
+  "partner_locations": [
+   {
+    "name": "Hollywood Feed Nora",
+    "city": "Indianapolis",
+    "when": "Saturdays 11-1"
+   },
+   {
+    "name": "Hollywood Feed Fishers",
+    "city": "Fishers",
+    "when": "Saturdays 11-1"
+   },
+   {
+    "name": "Pet Supply Plus Greenwood",
+    "city": "Indianapolis",
+    "when": "Saturdays 11-1"
+   },
+   {
+    "name": "Petco Fort Wayne",
+    "city": "Fort Wayne",
+    "when": "Saturdays noon-2"
+   },
+   {
+    "name": "Metazoa Brewing Company",
+    "city": "Indianapolis",
+    "when": "Sundays 1-3, ages 21+"
+   }
+  ],
+  "volunteer_roles": [
+   "foster home"
+  ]
  },
  {
   "ein": "272441316",
@@ -140,8 +380,54 @@
   "focus": "cats and kittens",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "Robin's Nest of Indy is a cat rescue serving mostly central Indiana, focused on stray or unwanted pregnant cats and litters of kittens. Mother cats get prenatal care and a quiet place to give birth, then kittens receive vaccinations and spaying once weaned. Animals come from animal management facilities and humane societies, especially rural counties up to 100 miles out, and some owner surrenders. Cats live in foster homes and are adopted from partner Petco and PetSmart stores.",
+  "process": [
+   "Fill out the short adoption application",
+   "An adoption coordinator reviews it and calls to set a time to meet the cat at a partner store",
+   "Meet the kitten or cat in the store",
+   "Complete an adoption agreement with an adoption facilitator"
+  ],
+  "meet": "Kittens and cats can be met at partner Petco and PetSmart stores in Fishers, Noblesville and Indianapolis, or seen on its Facebook page.",
+  "serves": "Central Indiana, plus some remote counties and nearby states",
+  "sources": "Animal management facilities, humane societies and some owner surrenders",
+  "partner_locations": [
+   {
+    "name": "Petco Fishers",
+    "city": "Indianapolis"
+   },
+   {
+    "name": "Petco Noblesville",
+    "city": "Noblesville"
+   },
+   {
+    "name": "PetSmart Castleton",
+    "city": "Fishers"
+   },
+   {
+    "name": "PetSmart Traders Point",
+    "city": "Indianapolis"
+   }
+  ],
+  "special": "Pregnant cats, mama cats and orphan kittens",
+  "foster_terms": "Care plan, periodic volunteer visits for vaccinations, food and phone support; the foster provides litter box, litter, water and shelter",
+  "volunteer_roles": [
+   "maintaining cat habitats at partner stores",
+   "transport",
+   "photography",
+   "social media",
+   "supplies",
+   "data entry",
+   "events",
+   "fundraising"
+  ],
+  "facebook_url": "https://www.facebook.com/robinsnestofindyinc",
+  "included": [
+   "vaccinations",
+   "spay/neuter"
+  ]
  },
  {
   "ein": "274085267",
@@ -170,8 +456,8 @@
   "donate_url": "https://www.jamiesjourneyhome.com/donate",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09"
  },
  {
   "ein": "334632819",
@@ -195,13 +481,39 @@
   "apply_url": "https://www.teamgreyhound.com/apply",
   "foster_url": "https://www.teamgreyhound.com/foster",
   "email_main": "president@teamgreyhound.com",
-  "phone": "(877) 842-6446",
+  "phone": "877-842-6446",
   "animals": "Dogs",
   "focus": "greyhounds",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "Team Greyhound Adoption of Ohio is a small, all-volunteer 501(c)(3) group that has placed over 2,000 retired racing greyhounds in more than 25 years. It currently accepts adoption and foster applications for Central Ohio and the Dayton area. Dogs get medical care at the OSU veterinary center, and foster families receive supplies from the group and its partner 4 Legs 4 Hounds. Greyhound adopters are encouraged to read a breed book before applying.",
+  "nonprofit": "501(c)(3)",
+  "serves": "Central Ohio and Dayton area",
+  "fees": "$650; $350 for seniors aged 8 and older",
+  "fee_table": [
+   {
+    "who": "Greyhounds",
+    "fee": "$650"
+   },
+   {
+    "who": "Seniors 8 years and older",
+    "fee": "$350"
+   }
+  ],
+  "process": [
+   "Read about greyhounds (Adopting the Racing Greyhound is recommended)",
+   "Complete the combined adoption and foster application",
+   "The group matches a greyhound to your home and lifestyle",
+   "Sign a foster agreement or adoption paperwork when a dog is placed"
+  ],
+  "placed": "Over 2,000 greyhounds in more than 25 years",
+  "foster_terms": "Group and 4 Legs 4 Hounds coordinate medical care and lend a crate, food, medication, leash, martingale collar and muzzle; fosters often get first option to adopt",
+  "breeds": [
+   "Greyhound"
+  ]
  },
  {
   "ein": "351413195",
@@ -216,8 +528,28 @@
   "nonprofit": "non-profit, no-kill, all-volunteer",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Hancock County Humane Society is a no-kill, non-profit animal shelter in Greenfield, Indiana, staffed entirely by volunteers and funded by local donations. It places dogs and cats with adopters, and has adopted out 1,368 pets. The shelter is open by appointment only for adoption visits, and it also runs a pet food pantry on Saturdays. Pets needing rescue go on a waiting list and drop-offs must be arranged in advance.",
+  "address": "214 E. Main St., Greenfield, IN 46140",
+  "zip": "46140",
+  "hours": "Adoption appointments Tuesdays 5:30-7:00 pm and Saturdays 11 am-1:30 pm; pet food pantry Saturdays 10 am-1:30 pm",
+  "process": [
+   "Browse the available animals on the website",
+   "Call or email to schedule an appointment (Tuesdays and Saturdays)",
+   "Visit the shelter to meet the pet and fill out the adoption application",
+   "An adoption counselor reviews and approves the application",
+   "Return for a second visit to complete the adoption"
+  ],
+  "requirements": [
+   "Two shelter visits are required",
+   "Application must be approved by an adoption counselor"
+  ],
+  "placed": "1,368 pets adopted",
+  "surrender": "Waiting list for pets needing rescue; drop-offs must be arranged in advance",
+  "services": [
+   "pet food pantry"
+  ]
  },
  {
   "ein": "352034730",
@@ -234,8 +566,42 @@
   "nonprofit": "nonprofit",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "GRRACE (Golden Retriever Rescue and Community Education) is an all-volunteer nonprofit that rescues Golden Retrievers from shelters and surrendering owners and places them with Indiana residents. Dogs wait in foster homes, and many were found as strays. The group has run since 1997, takes surrenders by form, and holds events around Indiana. It does not adopt to homes with a child under 5.",
+  "founded": 1997,
+  "adopt_area_rule": "Indiana residents only",
+  "requirements": [
+   "Indiana residents only",
+   "No child under age 5 in the household",
+   "Structural fence preferred, reviewed case by case",
+   "All household pets spayed or neutered, checked in vet reference",
+   "Indiana law applies to cat owners (see adoption page)"
+  ],
+  "process": [
+   "Submit an online adoption application",
+   "Vet reference check, including pets' spay/neuter status",
+   "Home visit by a volunteer",
+   "Match with a Golden and finalize the adoption"
+  ],
+  "home_visit": true,
+  "mailing": "P.O. Box 513, Plainfield, IN 46168",
+  "zip": "46168",
+  "foster_terms": "Fosters are not expected to pay medical costs; they use GRRACE's partner vets and give affection and good food",
+  "volunteer_roles": [
+   "transport",
+   "events",
+   "fundraising",
+   "application review",
+   "home visits",
+   "foster home"
+  ],
+  "surrender": "Surrender form on the site",
+  "breeds": [
+   "Golden Retriever"
+  ],
+  "serves": "Indiana"
  },
  {
   "ein": "352107819",
@@ -245,15 +611,40 @@
   "adopt_url": "https://www.pawshancock.org/adoptions",
   "events_url": "https://www.pawshancock.org/events-1",
   "email_main": "pawshancock1@gmail.com",
-  "animals": "Cats",
+  "animals": "Dogs, Cats",
   "services": [
    "low-cost spay/neuter",
-   "cattery"
+   "cattery",
+   "24-hour microchip scanner station"
   ],
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "Partners for Animal Welfare Society (PAWS Hancock County) is a Greenfield, Indiana animal welfare group with an adoption cattery and a retail store. Its adoptable cats and dogs mostly live in foster homes, so meeting one starts with an adoption application. It runs low-cost spay and neuter transport, installed the county's first 24-hour microchip scanner station in 2025, and holds monthly adoption events.",
+  "address": "1224 W. Main Street, Greenfield, IN 46140",
+  "zip": "46140",
+  "hours": "Retail store Tuesdays and Thursdays 4-7 pm, Saturdays 2-5 pm",
+  "process": [
+   "Browse the adoptions page",
+   "Click Apply for Adoption on the animal's page",
+   "A meet and greet is scheduled by appointment",
+   "Complete the adoption"
+  ],
+  "meet": "Meet and greets are by appointment after you submit an application; the cattery is open during retail hours.",
+  "fees": "Cats example $95",
+  "foster_terms": "PAWS provides veterinary care, medications, crates, food and supplies; fosters must be 18 and have pet-friendly housing",
+  "volunteer_roles": [
+   "foster",
+   "adoption event matchmakers",
+   "cat caretakers",
+   "spay/neuter transport",
+   "cattery",
+   "sewing circle",
+   "committees",
+   "festivals"
+  ]
  },
  {
   "ein": "371664589",
