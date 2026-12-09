@@ -26637,12 +26637,23 @@
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
   "serves": "Southeast Texas",
-  "about": "Noble Hearts Dog Rescue is a 501(c)(3) dog rescue in Bronson serving Southeast Texas. It rescues dogs in danger, rehabilitates them and rehomes them, and its site lists dogs to adopt along with foster, volunteer and fundraiser pages.",
+  "about": "Noble Hearts Dog Rescue is a 501(c)(3) dog rescue in Bronson, Texas that rescues, rehabilitates and rehomes dogs that were discarded, neglected, abused or abandoned. Dogs go to foster homes where they decompress and show their personality, and some get medical care before placement. Its adopt page lists the dogs currently available, mostly mixed breeds and shepherds, and it recruits foster homes, volunteers and event helpers. It holds adoption events and fundraisers listed on its events page.",
   "state": "TX",
   "ein": "394190121",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "volunteer_roles": [
+   "dog care",
+   "transportation",
+   "adoption events",
+   "fundraisers",
+   "photography",
+   "social media",
+   "supply drives",
+   "administrative tasks"
+  ],
+  "foster_terms": "Provides guidance throughout the placement, coordination of approved veterinary care, help finding the permanent home, and what it knows about the dog's history and needs"
  },
  {
   "org": "Pineywoods Paws Animal Rescue",
@@ -26657,12 +26668,32 @@
   "nonprofit": "501(c)(3)",
   "foster_based": true,
   "serves": "Deep East Texas",
-  "about": "Pineywoods Paws Animal Rescue is a foster-based, no-kill 501(c)(3) rescue in Hemphill serving Deep East Texas. It rescues, rehabilitates and rehomes dogs and cats, and its site has adopt, foster, volunteer, events and donate pages.",
+  "about": "Pineywoods Paws Animal Rescue is a foster-based, no-kill, all-volunteer 501(c)(3) dog and cat rescue in Hemphill serving Deep East Texas. It pulls animals from shelters and cruelty situations, places them in foster homes, then matches them with adopters. Animals are spayed or neutered, vaccinated and microchipped before going home, and the team offers post-adoption support. It is a new rescue: its adopt page says listings are coming soon, and it is recruiting foster homes and founding volunteers.",
   "state": "TX",
   "ein": "413111920",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "email_main": "pineywoodspaws@gmail.com",
+  "paused": "No adoptable animals listed yet; new rescue still building its program (seen 2026-12-09)",
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccinations",
+   "microchip"
+  ],
+  "foster_terms": "No experience needed; provides training, all supplies and 100% of veterinary costs; fosters keep animals a few weeks to a few months",
+  "volunteer_roles": [
+   "rescue",
+   "transport",
+   "adoption events",
+   "social media"
+  ],
+  "process": [
+   "Watch the adopt page and email the rescue to be told when animals are listed",
+   "Meet the foster family's animal once listings open",
+   "Adopt a pet that is spayed or neutered, vaccinated and microchipped",
+   "Get post-adoption support from the rescue team"
+  ]
  },
  {
   "org": "Border Kitty Rescue",
@@ -26693,12 +26724,41 @@
    "self TNR",
    "owner surrender requests"
   ],
-  "about": "Alley Cats Rescue Odessa is a cat rescue that places cats through an online adoption process, recruits foster homes, takes surrender requests and runs trap-neuter-return help for community cats, including a self-TNR program. Its site includes an FAQ and success stories.",
+  "about": "Alley Cats Rescue Odessa is a foster-based cat rescue working to reduce stray cat overpopulation in Midland, Odessa and the rest of West Texas through trap-neuter-return and adoption. It also offers TNR assistance applications and a self-TNR guide, and has a special interest in medical cases when funds allow. Adopters pay a $100 fee covering spay or neuter, vaccines, microchip, deworming and flea prevention, apply online, and meet the cat before the adoption is finalized. Adoption events run at a Midland Tractor Supply.",
   "state": "TX",
   "ein": "413952866",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "email_main": "alleycatsrescueodessa@gmail.com",
+  "serves": "Midland, Odessa and surrounding West Texas",
+  "fees": "$100 adoption fee",
+  "included": [
+   "spay/neuter",
+   "rabies vaccine",
+   "2 FVRCP vaccines",
+   "microchip with free registration",
+   "deworming",
+   "flea and tick prevention"
+  ],
+  "adopt_area_rule": "Adoption events held at Tractor Supply of North Midland",
+  "foster_terms": "Provides all supplies (food, litter, medications, crates), covers all veterinary care and offers guidance; emergency, longer-term and hospice fostering are all needed",
+  "special": "Special interest in medical cases when funds allow",
+  "process": [
+   "Check the adoptable cats and kittens listed on the site",
+   "Apply through the adoption application link, describing your home and lifestyle",
+   "Rescue contacts you within 48 hours to go over the application",
+   "If approved, a meet and greet is scheduled and the adoption is processed",
+   "A check-in about 2 weeks later to see how the cat is settling in"
+  ],
+  "events": [
+   {
+    "date": "2026-12-12",
+    "title": "December Adoption Event",
+    "place": "Tractor Supply of North Midland, 6403 TX-349, Midland, TX 79705, 10am-2pm",
+    "url": "https://alleycatsrescueodessa.org/adopt"
+   }
+  ]
  },
  {
   "org": "Saint's Legacy Balto's Mission",
@@ -26708,12 +26768,16 @@
   "events_url": "https://www.saintslegacybaltosmission.org/event-list",
   "donate_url": "https://www.saintslegacybaltosmission.org/donate",
   "animals": "Dogs",
-  "about": "Saint's Legacy Balto's Mission is a Texas dog rescue that says all donations go to rescue, care and placement of dogs. Its site lists its board, foster recruitment, events and donation pages, and its adoptable dogs are posted on Petfinder.",
+  "about": "Saint's Legacy Balto's Mission is a registered 501(c)(3) dog rescue serving Central Texas and surrounding areas. It rescues dogs in need, pays for their medical care and places them in homes, and says all donations go to rescue, care and placement; its donation tiers cover food and supplies, vaccinations, spay or neuter and emergency care. The site offers a foster sign-up and an adoption application, and lists the group's dogs on its Petfinder profile.",
   "state": "TX",
   "ein": "414134090",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "email_main": "saintslegacybaltosmission@gmail.com",
+  "phone": "254-548-5095",
+  "nonprofit": "501(c)(3)",
+  "serves": "Central Texas and surrounding areas"
  },
  {
   "org": "Austin Boxer Rescue",
