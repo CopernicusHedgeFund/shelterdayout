@@ -1380,5 +1380,19 @@
   "skipped": "sanctuaries, TNR-only and parked-domain sites noted on registry rows",
   "todo_left": 0,
   "note": "browser pass at 0; 93 FL thin records left to enrich; 10-minute cap on shared FL"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "FL",
+  "step": "enrich pass (no todo, guessed or second-read rows left)",
+  "groups_checked": 93,
+  "records_saved": 0,
+  "records_completed": "most",
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": "pages empty or without adoption steps noted on registry rows",
+  "todo_left": 0,
+  "note": "enrich count 93 -> 0; backlog clear for FL"
  }
 ]
