@@ -20342,7 +20342,7 @@
   "city": "Smithville",
   "ein": "413336589",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Bastrop No Kill Rescue and Sanctuary",
   "url": "https://www.bastropnokill.org/",
@@ -20419,7 +20419,7 @@
   "city": "Vidor",
   "ein": "451256089",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Sweetpups Rescue and Sanctuary",
   "url": "https://www.sweetpups.info/",
@@ -20556,7 +20556,7 @@
   "city": "Ballinger",
   "ein": "752590961",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Humane Society of Ballinger",
   "url": "http://www.hsballinger.org/",
@@ -20569,14 +20569,15 @@
    "reuniting lost pets with owners",
    "annual rabies clinic"
   ],
-  "meet": "Contact the society to set up a time to see animals available for adoption."
+  "meet": "Contact the society to set up a time to see animals available for adoption.",
+  "about": "The Humane Society of Ballinger promotes responsible pet guardianship and humane treatment of animals in Ballinger, Texas. It rescues and cares for animals, finds them new homes, reunites lost pets with owners and runs community programs. Visitors can contact the group by email or phone and donate through the site."
  },
  {
   "state": "TX",
   "city": "Anahuac",
   "ein": "834664639",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Helping Paws in Chambers County",
   "url": "https://helpingpawschambers.wixsite.com/website",
@@ -20586,11 +20587,25 @@
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
   "email_main": "helpingpaws.chamberscounty@gmail.com",
-  "fees": "Expect about $200 for exam, vaccines, heartworm test, fecal exam and spay or neuter; the fee goes to the dog's vetting",
+  "fees": "Adoption fee goes toward vetting, about $200",
   "services": [
    "free spay and neuter assistance events"
   ],
-  "serves": "Anahuac and Chambers County"
+  "serves": "Anahuac and Chambers County",
+  "about": "Helping Paws in Chambers County is a 501(c)(3) nonprofit in Anahuac, Texas that works to find homes for dogs, including dogs from the Chambers County pound. Adoptable dogs are posted in its Facebook group albums. The adoption fee goes entirely to the dog's vetting, which the group says costs about $200 for an exam, annual vaccines, heartworm test, fecal exam and spay or neuter.",
+  "included": [
+   "physical exam",
+   "annual vaccines",
+   "heartworm test",
+   "fecal exam",
+   "spay/neuter"
+  ],
+  "process": [
+   "Look at the adoptable dogs in the group's Facebook albums",
+   "Fill out the adoption application",
+   "Pay the adoption fee that covers vetting",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
@@ -21142,7 +21157,7 @@
   "city": "Euless",
   "ein": "831288460",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Casual Cat Charities",
   "url": "https://www.casualcatcharities.org/",
@@ -21160,6 +21175,13 @@
   "services": [
    "help with vet bills for other rescues and cat owners",
    "onsite cat food for the café"
+  ],
+  "about": "Casual Cat Charities, based in Euless, Texas, is the primary rescue partner of The Casual Cat Cafe. It adopts out rescued cats through the cafe and pays for the on-site food, which helps other rescues keep their funding while cats wait for homes. Available cats are listed on the cafe's website, and adopters or donors can reach the group by email or its P.O. Box.",
+  "process": [
+   "See the cats listed on The Casual Cat Cafe website",
+   "Contact Casual Cat Charities by email",
+   "Meet the cat at the cafe",
+   "Adopt"
   ]
  },
  {
@@ -21197,7 +21219,7 @@
   "city": "Mt Pleasant",
   "ein": "463707792",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Northeast Texas Rescue Organization (NETRO)",
   "url": "https://netrescueorganization.com/",
@@ -21272,11 +21294,11 @@
   "city": "Luling",
   "ein": "271802330",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Luling Animal Welfare Society (LAWS)",
   "url": "https://www.lawsluling.org/",
-  "adopt_url": "https://www.lawsluling.org/",
+  "adopt_url": "https://www.lawsluling.org/adoption-details.html",
   "donate_url": "https://www.lawsluling.org/donate.html",
   "animals": "Dogs, Cats",
   "focus": "Lost, seized and abandoned animals within the City of Luling",
@@ -21285,30 +21307,82 @@
   "about": "The Luling Animal Welfare Society, or LAWS, is a 501(c)(3) nonprofit formed to work with Luling Animal Control on behalf of lost, seized and abandoned animals within the city. It runs active adoption programs and says it has placed hundreds of dogs and cats that would otherwise have been euthanized. LAWS also raised the funds to build the current animal shelter, located at 1800 E. Pierce Street behind the police department.",
   "address": "1800 E. Pierce St, Luling, TX",
   "mailing": "PO Box 653, Luling, TX",
-  "phone": "512-749-5643"
+  "phone": "(512) 749-5643",
+  "email_main": "info@lawsluling.org",
+  "fees": "Most dogs a $100-150 donation; most cats a $65 donation",
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$100-150 donation"
+   },
+   {
+    "who": "Cats",
+    "fee": "$65 donation"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "vaccines",
+   "heartworm test for dogs"
+  ],
+  "meet": "Most animals are at the Luling City Shelter, some in foster; call ahead for meet and greets, especially when you have a dog.",
+  "requirements": [
+   "Provide food, water, shelter, exercise and human interaction",
+   "Keep flea, tick, heartworm and vaccines current",
+   "Annual vet exam",
+   "Do not chain or tie the dog outdoors unsupervised"
+  ],
+  "process": [
+   "Look at adoptable animals on the website or Petfinder, or visit the shelter",
+   "Call or email about an animal",
+   "Meet and greet, especially if you have a dog",
+   "Sign the adoption contract and pay the donation"
+  ]
  },
  {
   "state": "TX",
   "city": "Lampasas",
   "ein": "331433895",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "River Run Ranch and Animal Rescue",
   "url": "https://riverrunanimalrescue.com/",
   "nonprofit": "501(c)(3)",
   "animals": "Dogs, Cats",
-  "focus": "Abandoned puppies and kittens in the Texas Hill Country"
+  "focus": "Puppies and kittens",
+  "about": "River Run Ranch and Animal Rescue is a 501(c)(3) nonprofit in the Texas Hill Country that rescues abandoned, homeless and stray puppies and kittens and finds them forever homes. It lists its adoptable pets on Petfinder and works with shelters in Granite Shoals, Horseshoe Bay, Lampasas, Marble Falls and Kingsland. Adopters browse pets, submit an application and meet the animal.",
+  "adopt_url": "https://riverrunanimalrescue.com/adopt",
+  "email_main": "riverrunanimalrescue@gmail.com",
+  "serves": "Texas Hill Country",
+  "process": [
+   "Browse available pets on Petfinder",
+   "Submit an adoption application",
+   "The team contacts you",
+   "Meet your new family member"
+  ]
  },
  {
   "state": "TX",
   "city": "Leakey",
   "ein": "871884189",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Happy Place Animal Rescue",
-  "url": "https://www.happyplaceanimalrescue.org/"
+  "url": "https://www.happyplaceanimalrescue.org/",
+  "about": "Happy Place Animal Rescue in Leakey, Texas rescues, raises and rehabilitates abandoned, neglected and abused animals, including injured or sick ones needing bottle feeding, and finds them homes. The site has an adoption form, an adopted animals gallery, a foster sign-up and a store. Fosters take pets into their homes temporarily to prepare them for adoption.",
+  "adopt_url": "https://www.happyplaceanimalrescue.org/adopt-a-pet",
+  "apply_url": "https://www.happyplaceanimalrescue.org/adopt-a-pet",
+  "foster_url": "https://www.happyplaceanimalrescue.org/foster",
+  "foster_based": true,
+  "process": [
+   "Fill out the adoption form with the pet you wish to adopt",
+   "The group reviews it",
+   "Meet the animal",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
