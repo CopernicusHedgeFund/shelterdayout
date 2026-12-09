@@ -17875,7 +17875,7 @@
   "state": "TX",
   "source": "irs",
   "ein": "820841713",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Rescue Row Inc",
   "city": "Little Elm",
@@ -17895,30 +17895,86 @@
   "instagram_url": "https://instagram.com/rescuerow",
   "about": "Rescue Row is an all-volunteer 501(c)(3) dog rescue serving the Dallas-Fort Worth Metroplex from Little Elm, Texas. It rescues dogs from shelters, from abusive or neglectful situations and from owners in difficult circumstances, without regard to age, breed or how easy they are to place. Dogs are spayed or neutered, microchipped, vetted and kept in foster homes until a comprehensive adoption process places them, and fosters bring dogs to weekly adoption events.",
   "included": [
-   "spay/neuter",
+   "sterilization",
+   "deworming",
+   "age-appropriate vaccinations",
+   "veterinary care",
    "microchip",
-   "veterinary care"
+   "registration",
+   "30-minute training session"
   ],
   "foster_terms": "Rescue Row pays all vetting costs and provides supplies; fosters must keep their own pets vaccinated, on heartworm prevention and spayed/neutered; foster period runs a few weeks to a few months",
   "events": [],
   "partner_locations": [],
-  "surrender": "Takes dogs surrendered by owners in difficult circumstances"
+  "surrender": "Takes dogs surrendered by owners in difficult circumstances",
+  "fees": "Dogs up to 6 months $300; dogs 7 months and older $275",
+  "fee_table": [
+   {
+    "who": "Dogs up to 6 months",
+    "fee": "$300"
+   },
+   {
+    "who": "Dogs 7 months and older",
+    "fee": "$275"
+   }
+  ],
+  "adopt_area_rule": "Adopters must live within an hour of the Dallas-Fort Worth Metroplex",
+  "home_visit": true,
+  "trial_adoption": "Two-week trial period before the adoption is finalized",
+  "requirements": [
+   "Minimum age 25",
+   "Current pets sterilized, vaccinated and on year-round heartworm prevention",
+   "Consent of all adults in the household",
+   "Lease clause allowing pets and proof of pet deposit if renting"
+  ],
+  "process": [
+   "Fill out the adoption application",
+   "A representative reviews it and replies in 2 to 4 business days",
+   "Meet and greet and a home check",
+   "Two-week trial period",
+   "Sign the contract and pay the fee"
+  ]
  },
  {
   "state": "TX",
   "source": "irs",
   "ein": "756038557",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Humane Society of Angelina County Texas",
   "city": "Lufkin",
-  "url": "https://www.angelinacountyhumanesociety.org/"
+  "url": "https://www.angelinacountyhumanesociety.org/",
+  "about": "The Humane Society of Angelina County, which does business as Winnie Berry Humane Society, is a no-kill shelter in Lufkin, Texas. It provides a safe place for animals awaiting adoption and an income-based low-cost spay and neuter program for pet owners. It does not pick up animals or enforce cruelty laws; those go to Lufkin Animal Control. Owner surrenders are reviewed case by case, and the site offers adoption and volunteer applications.",
+  "animals": "Dogs, Cats",
+  "focus": "No-kill shelter with low-cost spay/neuter",
+  "serves": "Angelina County, Texas",
+  "nonprofit": "501(c)(3)",
+  "phone": "(936) 639-1880",
+  "adopt_url": "https://www.angelinacountyhumanesociety.org/adopt",
+  "apply_url": "https://www.angelinacountyhumanesociety.org/adopt",
+  "services": [
+   "low-cost spay/neuter",
+   "owner surrender review"
+  ],
+  "surrender": "Takes owner surrenders case by case.",
+  "home_visit": false,
+  "process": [
+   "Look at the adoptable pet list",
+   "Fill out the adoption application and agreement",
+   "Landlord and household details are checked",
+   "Meet the animal at the shelter and finalize the adoption"
+  ],
+  "requirements": [
+   "Application discloses any animal abuse or domestic violence conviction",
+   "Landlord information if renting",
+   "Plans for pet containment"
+  ]
  },
  {
   "state": "TX",
   "source": "irs",
   "ein": "471449472",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Stihl Saving Paws",
   "city": "Lufkin",
@@ -17926,13 +17982,20 @@
   "adopt_url": "https://stihlsavingpaws.weebly.com/available-for-adoption.html",
   "animals": "Dogs, Cats",
   "serves": "East Texas",
-  "facebook_url": "http://Facebook.com/Stihlsavingpaws"
+  "facebook_url": "http://Facebook.com/Stihlsavingpaws",
+  "about": "Stihl Saving Paws is a nonprofit rescue in the Lufkin area of East Texas that rescues, rehabilitates, transports and adopts out homeless, abandoned or abused animals, and promotes spay and neuter. Its website lists dogs and puppies available for adoption, a form to say whether you want to adopt, foster, volunteer or donate, and a link to its Petfinder listings.",
+  "process": [
+   "Look at the animals on the available for adoption page",
+   "Use the contact form to say you are interested in adopting",
+   "The group contacts you to arrange a meeting",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
   "source": "irs",
   "ein": "743016602",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Austin German Shepherd Dog Rescue",
   "city": "Manor",
@@ -17948,7 +18011,7 @@
   "serves": "Texas",
   "facebook_url": "https://www.facebook.com/atxgsdrescue/",
   "instagram_url": "https://www.instagram.com/atxgsdrescue/",
-  "about": "Austin German Shepherd Dog Rescue, known as AGSDR, has rescued, rehabilitated and rehomed German Shepherds across Texas since 1999 and says it has saved more than 2,500. It is a volunteer-powered 501(c)(3) with dogs living in foster homes around the state, and its WINGS fund pays for medical and surgical care. Fosters get vet care, medicine and preventatives covered. Adoption fees on its current listings run from $250 to $400.",
+  "about": "Austin German Shepherd Dog Rescue is a volunteer-run, foster-based nonprofit that has rescued, rehabilitated and rehomed German Shepherds across Texas since 1999. More than 2,500 dogs have been saved. Adopters apply online, can ask questions of foster families, and owners can request a surrender through an intake coordinator. The site also lists events, a store, volunteer and foster information.",
   "fees": "Current listings $250 to $400 depending on the dog",
   "foster_terms": "Rescue covers vet care, medications and preventatives",
   "volunteer_roles": [
@@ -17964,6 +18027,12 @@
     "place": "Nordstrom Barton Creek Square, 2901 S Capital of Texas Hwy, Austin, TX 78746",
     "url": "https://www.austingermanshepherdrescue.org/"
    }
+  ],
+  "process": [
+   "Fill out the online adoption application",
+   "The group reviews it and may connect you with a foster family",
+   "Meet an available German Shepherd",
+   "Finalize the adoption"
   ]
  },
  {
@@ -17980,7 +18049,7 @@
   "tiktok_url": "https://www.tiktok.com/@mapsaves",
   "focus": "Supports animals at Mesquite Animal Services",
   "serves": "Mesquite, Texas",
-  "about": "Mesquite Animal Pawtners, called MAP, is a 501(c)(3) animal welfare group based in Mesquite, Texas. It works alongside the city's Mesquite Animal Services shelter, raising money for injured animals there, fostering and socializing shelter pets, and teaching residents about the shelter's services. MAP also offers trap-neuter-return education and ideas for keeping a pet out of the shelter.",
+  "about": "Mesquite Animal Pawtners is a 501(c)(3) animal welfare group in Mesquite, Texas that supports Mesquite Animal Services. It educates residents on shelter services, raises money for injured animals in the shelter, fosters and socializes animals, runs trap-neuter-return education and offers alternatives to shelter surrender. Visitors can donate by PayPal, Venmo or Cash App or shop its wish lists.",
   "services": [
    "fundraising for injured shelter animals",
    "fostering and socializing shelter animals",
@@ -17990,7 +18059,16 @@
   "wishlist_url": "https://www.chewy.com/g/mesquite-animal-pawtners_b84679620",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "volunteer_roles": [
+   "fostering",
+   "socializing animals"
+  ],
+  "process": [
+   "Email the group about a pet in foster care",
+   "Meet the animal",
+   "Adopt"
+  ]
  },
  {
   "ein": "813595332",
@@ -18018,7 +18096,12 @@
   "about": "So, Fetch Safe Haven is a dog rescue in Midlothian, Texas that takes in dogs in need, rehabilitates them and rehomes them. Its site says it wants every dog to have proper care and a loving home, and it is also working to build community awareness. The group is currently building a new website and accepts donations through its page; adoption details are not yet posted.",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "process": [
+   "Check the website, which says a new version is being built",
+   "Email the group about dogs in need",
+   "Adopt a dog from the rescue"
+  ]
  },
  {
   "ein": "831208508",
@@ -18037,7 +18120,12 @@
   ],
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "process": [
+   "Look at the cats on the website",
+   "Contact the rescue about adopting",
+   "Adopt a cat"
+  ]
  },
  {
   "ein": "272722971",
@@ -18152,7 +18240,10 @@
   "ages": "Dogs",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "adopt_url": "https://anotherchancerft.org/service-title-4/",
+  "events_url": "https://anotherchancerft.org/category/events/",
+  "foster_terms": "Fosters are always needed; contact the group for details."
  },
  {
   "ein": "454962629",
@@ -18165,7 +18256,7 @@
   "nonprofit": "501(c)(3)",
   "focus": "Dogs of all breeds and ages, including seniors and special needs",
   "serves": "Southeast Texas (Silsbee, near Beaumont)",
-  "meet": "Adoption events at PetSmart in Beaumont every Saturday, 10 to 5",
+  "meet": "Dogs live in foster homes; the group holds adoption events at the Beaumont PetSmart on Saturdays 10 to 5.",
   "hours": "Saturdays 10-5 at PetSmart Beaumont",
   "partner_locations": [
    {
@@ -18183,7 +18274,14 @@
   "zip": "77656",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "adopt_url": "https://bffpetadoptionstx.weebly.com/adoptable-pets.html",
+  "events_url": "https://bffpetadoptionstx.weebly.com/contact.html",
+  "process": [
+   "Meet dogs at the Saturday PetSmart adoption event or contact the group",
+   "Fill out an adoption application",
+   "Adopt a dog that has been vetted"
+  ]
  },
  {
   "ein": "333310244",
@@ -18302,7 +18400,13 @@
   "about": "DBS Rescue, short for Different Breed Solutions Rescue, is a dog rescue based in Anna, Texas that pulls adoptable shelter dogs at urgent risk of euthanasia and supports the shelters they come from. It works with shelters inside and outside Texas, collaborates with other rescues and partners with local businesses for adoption events. Its site reports featuring 209 dogs in 2025, with 152 adopted and 46 sent to rescue partners.",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "process": [
+   "Browse the dogs on the Pets page",
+   "Reach out for guidance on responsible adoption or fostering",
+   "Submit an application",
+   "Meet and greet with the group, then adopt"
+  ]
  },
  {
   "ein": "831412358",
