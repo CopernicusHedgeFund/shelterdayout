@@ -3930,7 +3930,7 @@
   "org": "All Mutts Great And Small",
   "city": "Yakima",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://www.allmuttsgreatandsmall.org/",
   "adopt_url": "https://www.allmuttsgreatandsmall.org/adoption",
@@ -3954,7 +3954,8 @@
    "Complete the adoption application.",
    "For young puppies, foster-to-adopt until the dog is altered.",
    "Sign the adoption agreement and pay the fee."
-  ]
+  ],
+  "apply_url": "https://www.allmuttsgreatandsmall.org/adoption"
  },
  {
   "ein": "393980027",
@@ -4052,7 +4053,7 @@
   "org": "Pacific Animal Society",
   "city": "La Center",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://pacificanimalsociety.org",
   "adopt_url": "https://www.petfinder.com/member/us/wa/la-center/pacific-animal-society-wa613/",
@@ -4060,7 +4061,13 @@
   "founded": 2014,
   "foster_based": true,
   "serves": "Southwest Washington",
-  "about": "Pacific Animal Society is a small, all-volunteer, foster-based dog and cat rescue in Southwest Washington that has been helping animals since 2014. Its site invites visitors to meet its adoptable animals through its Petfinder listing and to submit an application to adopt. Animals live in foster homes rather than a shelter building, and the group is funded by donations through PayPal."
+  "about": "Pacific Animal Society is a small, all-volunteer, foster-based dog and cat rescue in Southwest Washington that has been helping animals since 2014. Its site invites visitors to meet its adoptable animals through its Petfinder listing and to submit an application to adopt. Animals live in foster homes rather than a shelter building, and the group is funded by donations through PayPal.",
+  "process": [
+   "Browse the adoptable animals on the rescue's profile",
+   "Submit an adoption application online",
+   "Finalize the adoption through the form on the site"
+  ],
+  "apply_url": "https://pacificanimalsociety.org"
  },
  {
   "ein": "923035163",
@@ -4959,7 +4966,7 @@
   "org": "Pawsitive Animal Impact Rescue",
   "city": "Port Angeles",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://www.pawsitiveanimalimpact.org/",
   "adopt_url": "https://www.pawsitiveanimalimpact.org/adopt",
@@ -4974,7 +4981,11 @@
    "vaccinations",
    "microchipping"
   ],
-  "about": "Pawsitive Animal Impact Rescue, known as PAIR, is a Port Angeles, Washington nonprofit that works to reduce unwanted animals through low-cost spay and neuter clinics, shelter for homeless dogs and cats, and rehoming. Its clinics offer sterilization, vaccines and microchips for pets from lower-income families and are held in donated community space. People who want to adopt a cat or dog in Port Angeles contact the group by email."
+  "about": "Pawsitive Animal Impact Rescue, known as PAIR, is a Port Angeles, Washington nonprofit that works to reduce unwanted animals through low-cost spay and neuter clinics, shelter for homeless dogs and cats, and rehoming. Its clinics offer sterilization, vaccines and microchips for pets from lower-income families and are held in donated community space. People who want to adopt a cat or dog in Port Angeles contact the group by email.",
+  "process": [
+   "Fill out the cat adoption application on the adopt page, or contact the rescue",
+   "The rescue follows up about the cat or dog you asked about"
+  ]
  },
  {
   "ein": "263626034",
@@ -5018,7 +5029,7 @@
   "org": "Pacos Rescue Network",
   "city": "Redmond",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://pacosrescuenetwork.org",
   "adopt_url": "https://pacosrescuenetwork.org/adopt",
@@ -5035,7 +5046,10 @@
    "Submit an adoption application for that animal.",
    "Talk with the rescue team.",
    "Complete the adoption and receive support after placement."
-  ]
+  ],
+  "phone": "(609) 572-3061",
+  "ages": "Puppies, young, adult and senior dogs and cats",
+  "sources": "Street-found animals and owner surrenders"
  },
  {
   "ein": "911647180",
