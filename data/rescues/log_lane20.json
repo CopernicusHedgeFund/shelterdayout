@@ -570,5 +570,17 @@
   "with_page": null,
   "todo_left": 0,
   "note": "No todo rows in lane 20 states. Browser-pass reads written from saved pages: MN 19 (all), CO 4, OK 2, FL 21. Sanctuaries that do not adopt out and empty pages kept as-is with a registry note. FL still has about 150 browser-pass reads, then enrich."
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 20,
+  "states": "CO, FL, OK, MN, HI",
+  "step": "browser pass (second reads)",
+  "groups_checked": 28,
+  "searches_run": 0,
+  "records_saved": 28,
+  "with_page": null,
+  "todo_left": 0,
+  "note": "No todo rows in lane 20 states, so no searching. FL second reads written from saved pages: 28 done, about 121 still to do, then enrich (CO 30, FL 107, OK 18, MN 22, HI 9). Non-adoption groups (wildlife foundation, prison training program) left as is with a registry note."
  }
 ]
