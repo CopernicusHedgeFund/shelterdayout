@@ -318,8 +318,11 @@
   "animals": "Dogs",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Vegan-run rescue pulling animals from local shelters",
+  "donate_url": "https://www.thekriskellyfoundation.org/zelle-donations/",
+  "about": "The Kris Kelly Foundation is a vegan animal rescue organization based in Beverly Hills, California, started in 2006 by its founder to save animals from abuse, slaughter and neglect. It is a 501(c)(3) nonprofit that takes animals out of local shelters and places them in permanent homes. The website offers an adoptables page, a contact form, a wish list and a page of special events, and the group takes donations by PayPal, Venmo, Zelle and mail."
  },
  {
   "ein": "204546959",
@@ -451,12 +454,12 @@
   "url": "https://www.tlcofie.com/",
   "adopt_url": "https://www.tlcofie.com/",
   "animals": "Dogs, Cats",
-  "focus": "Shelter and surrendered dogs; spay/neuter",
+  "focus": "Shelter and surrendered dogs and cats, with a spay/neuter mission",
   "nonprofit": "501(c)(3)",
-  "phone": "909-260-8821",
+  "phone": "(909) 260-8821",
   "included": [
    "basic veterinary care",
-   "basic obedience start",
+   "start of basic obedience training",
    "registered microchip",
    "rescue support"
   ],
@@ -466,8 +469,10 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "founded": 2007,
+  "about": "TLC of IE Rescue is a dog and cat rescue in Moreno Valley, California, working in the Inland Empire since 2007. It is a 501(c)(3) nonprofit that takes in shelter and surrendered dogs and cats, with a primary mission around spay/neuter. Animals are adopted with basic vetting, a start on obedience training, a registered microchip and ongoing rescue support. Volunteers, donations of supplies and fosters are all welcomed."
  },
  {
   "ein": "208663331",
@@ -11643,7 +11648,7 @@
   "animals": "Cats",
   "focus": "cats and kittens",
   "foster_based": true,
-  "about": "Happy Strays Rescue is a cat rescue in La Ca\u00f1ada Flintridge, California that shows its cats at adoption events where fosters and volunteers answer questions. Every cat shown has been vaccinated, spayed or neutered, microchipped and tested for FIV and FeLV. The group asks for an adoption donation to cover vetting costs and looks for kitten fosters during kitten season, when it neutered 30 kittens in a single month.",
+  "about": "Happy Strays Rescue is a cat rescue in La Cañada Flintridge, California that shows its cats at adoption events where fosters and volunteers answer questions. Every cat shown has been vaccinated, spayed or neutered, microchipped and tested for FIV and FeLV. The group asks for an adoption donation to cover vetting costs and looks for kitten fosters during kitten season, when it neutered 30 kittens in a single month.",
   "process": [
    "Meet the cats at an adoption event",
    "Pick the cat you want and fill out the adoption contract",
@@ -13307,11 +13312,32 @@
   "city": "Paso Robles",
   "ein": "851499201",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://www.atlasanimalrescue.org/",
   "animals": "Dogs",
-  "reread": true
+  "focus": "Dogs from high-risk California shelters and dogs rescued from the dog meat trade in China",
+  "serves": "Paso Robles and the Central Coast of California",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "adopt_url": "https://www.atlasanimalrescue.org/adopt",
+  "foster_url": "https://www.atlasanimalrescue.org/foster",
+  "donate_url": "https://www.atlasanimalrescue.org/donate",
+  "email_main": "info@atlasanimalrescue.org",
+  "mailing": "PO Box 508, 101 N Main St, Templeton, CA 93465",
+  "zip": "93465",
+  "fees": "Adoption fees range from $350 to $650, depending on the dog's age and, for international rescues, transport costs.",
+  "about": "Atlas Animal Rescue is a dog rescue in Paso Robles, California, run as a 501(c)(3) nonprofit. It pulls abused and neglected dogs from high-risk California shelters and also brings in dogs saved from the dog meat trade in China through an overseas partner, then places them in homes across the United States. With no facility of its own, the group relies on foster homes, who house dogs for as little as a weekend or until adoption. Dogs are rehabilitated before placement, and adopters stay in touch with the group after adoption.",
+  "process": [
+   "Fill out the online adoption application",
+   "Application is reviewed and a home check is scheduled, in person or by video call",
+   "Sign the adoption contract and pay the adoption fee",
+   "The rescue checks in after adoption to see how the dog and family are settling"
+  ],
+  "home_visit": true,
+  "sources": "High-risk California shelters, plus dogs from China's dog meat trade via a partner rescue",
+  "foster_terms": "No long-term commitment required; fostering can last a weekend or until the dog is adopted",
+  "transport": "Brings dogs in from China through a partner rescue"
  },
  {
   "ein": "823463227",
@@ -15432,20 +15458,20 @@
   "adopt_url": "https://www.peninsulacatworks.org/adoption/gallery.php",
   "donate_url": "https://www.peninsulacatworks.org/donate.php",
   "animals": "Cats",
-  "focus": "Homeless and colony cats, with a vet fund for medical care",
+  "focus": "Homeless cats, colony cats and a vet fund for cats needing medical care",
   "founded": 2004,
-  "serves": "San Francisco Peninsula and South Bay",
+  "serves": "San Francisco Bay Peninsula",
   "foster_based": true,
   "zip": "94086",
-  "mailing": "PO Box 70101, Sunnyvale, CA 94086-0101",
+  "mailing": "P.O. Box 70101, Sunnyvale, CA 94086-0101",
   "phone": "(408) 831-2280",
   "email_main": "info@peninsulacatworks.org",
-  "about": "Peninsula CatWorks is an all-volunteer cat group founded in 2004 by volunteers from a humane society that shut down its rescue, foster and adoption program. Its volunteers handle trap-neuter-return, fostering, adoptions, vet visits and case management, and a vet fund pays veterinary bills for colony cats and rescued cats and kittens. A free online listing service helps cats and kittens needing homes, and the group gives advice to people who want to help homeless cats. It reports no payroll or overhead.",
+  "about": "Peninsula CatWorks is an all-volunteer cat rescue in Sunnyvale, California, helping homeless cats since 2004. It runs an emergency vet fund that pays veterinary bills for colony and rescued cats with abscesses, broken legs and respiratory illness, and offers advice to people who want to help homeless cats. It also hosts a free online listing service where people can post cats and kittens needing homes, so visitors can adopt a cat from the gallery.",
   "services": [
-   "vet fund for colony and rescued cats",
-   "trap-neuter-return",
-   "adoption listing service",
-   "advice for people helping homeless cats"
+   "emergency vet fund",
+   "free online rehoming listings",
+   "advice for people helping homeless cats",
+   "spay/neuter information"
   ],
   "volunteer_roles": [
    "foster",
@@ -15453,9 +15479,16 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "irs_since": "2006-03"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2006-03",
+  "nonprofit": "nonprofit",
+  "process": [
+   "Browse the cat gallery on the website",
+   "Fill out the application form for the cat you like",
+   "The cat's caregiver contacts you within 24 to 48 hours to arrange a meeting"
+  ],
+  "surrender": "Offers a free online listing service for people rehoming cats"
  },
  {
   "ein": "422340967",
@@ -15523,25 +15556,38 @@
   "adopt_url": "https://www.bayareacatrescue.org/adoption/gallery.php",
   "foster_url": "https://www.bayareacatrescue.org/docs/forms/fosterapplication.php",
   "animals": "Cats",
-  "focus": "Kittens and adult cats placed through foster homes",
+  "focus": "Cats and kittens in foster homes, with spay/neuter work",
   "foster_based": true,
-  "serves": "San Francisco Bay Area",
+  "serves": "Sunnyvale, Mountain View and the surrounding Bay Area",
   "facebook_url": "https://www.facebook.com/BayAreaCatRescue?v=wall",
-  "about": "Bay Area Cat Rescue is a cat rescue in Sunnyvale that places kittens and cats through foster homes and lists them in an online adoption gallery. To meet a cat, an adopter fills out the online application on that cat's profile, and the foster parent then contacts them to arrange a meeting. The group looks for foster homes for adult cats and kittens that need socializing and says it is supported by Maddie's Fund.",
+  "about": "Bay Area Cat Rescue is a foster-based cat rescue in Sunnyvale, California, and a 501(c)(3) nonprofit. Its cats and kittens live in volunteer foster homes, and every cat is spayed or neutered, tested negative for FIV and FeLV, and current on vaccinations. Adoption fees do not cover medical and fostering costs, so the group also relies on donations for its spay/neuter work. People looking to adopt a rescue cat browse the online gallery and apply for a specific cat.",
   "process": [
-   "Browse the adoption gallery",
-   "Fill out the online application on the profile of the cat you like",
-   "The foster parent contacts you to set up a meeting",
-   "Meet the cat and complete the adoption"
+   "Browse the adoption gallery and pick a cat",
+   "Fill out the online application from that cat's profile",
+   "The cat's foster parent contacts you to arrange a meeting",
+   "Complete the adoption"
   ],
   "volunteer_roles": [
    "foster"
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "irs_since": "2007-03"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2007-03",
+  "nonprofit": "501(c)(3)",
+  "donate_url": "https://www.bayareacatrescue.org/donate.php",
+  "email_main": "adoptions@bayareacatrescue.org",
+  "included": [
+   "spayed/neutered",
+   "FIV/FeLV tested negative",
+   "current vaccinations"
+  ],
+  "requirements": [
+   "indoor-only homes for some cats, as noted in each cat's profile"
+  ],
+  "meet": "The cat's foster parent contacts applicants to set up a meeting.",
+  "foster_terms": "Foster applicants must be 18 or older and live within about a 20 minute drive of Sunnyvale/Mountain View"
  },
  {
   "ein": "850775717",
@@ -16125,14 +16171,15 @@
   "animals": "Dogs",
   "focus": "German Shorthaired Pointers",
   "foster_based": true,
-  "serves": "Northern California",
+  "serves": "Northern California and Northern Nevada, with questionnaires accepted from the western US and Canada",
   "email_main": "info@norcalgsprescue.org",
-  "about": "NorCal GSP Rescue is an all-volunteer organization that places unwanted and abandoned German Shorthaired Pointers in new homes across Northern California. It takes adoptable dogs from area shelters and fosters them in volunteer homes as a transition to a permanent home. Each rescued dog gets a veterinary exam, age-appropriate vaccinations and a heartworm test and preventative, and dogs six months or older are spayed or neutered before adoption, while younger dogs are adopted under a spay/neuter agreement.",
+  "about": "NorCal GSP Rescue is an all-volunteer rescue for German Shorthaired Pointers in Northern California, based in Menlo Park. It places unwanted and abandoned GSPs from shelters and owners into new homes, covering veterinary and behavioral care, spay/neuter, vaccinations, heartworm tests, training and behavior evaluations. With no facility, it depends on foster homes. It also teaches potential owners about the breed's needs before they adopt a GSP.",
   "included": [
-   "veterinary exam",
+   "spay/neuter",
    "vaccinations",
-   "heartworm test and preventative",
-   "spay/neuter (6 months and older)"
+   "heartworm test",
+   "deworming",
+   "microchip"
   ],
   "sources": "Area shelters",
   "volunteer_roles": [
@@ -16140,9 +16187,28 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "irs_since": "2006-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2006-05",
+  "nonprofit": "nonprofit",
+  "apply_url": "https://norcalgsprescue.org/adoption-questionnaire/",
+  "foster_url": "https://norcalgsprescue.org/foster/",
+  "volunteer_url": "https://norcalgsprescue.org/volunteer/",
+  "donate_url": "https://norcalgsprescue.org/donate/",
+  "events_url": "https://norcalgsprescue.org/event-calendar/",
+  "breeds": [
+   "German Shorthaired Pointer"
+  ],
+  "home_visit": true,
+  "adopt_area_rule": "Adopters must come to Northern California to pick up the dog; the rescue does not ship dogs",
+  "process": [
+   "Read about the breed and complete the adoption questionnaire",
+   "The rescue contacts you within 14 days and sets up a phone call",
+   "Talk with the dog's foster home and meet the dog with all household members",
+   "Complete a self home visit with an online form and photos",
+   "Sign the adoption agreement and pay the adoption donation"
+  ],
+  "foster_terms": "Foster homes must be in Northern California, Visalia to the Oregon border"
  },
  {
   "ein": "474607288",
@@ -23020,18 +23086,31 @@
   "donate_url": "https://www.foreverhomepetrescue.org/donate",
   "animals": "Dogs, Cats",
   "founded": 2006,
-  "mailing": "27305-A W. #1305, Castaic, CA 91384",
+  "mailing": "27305-A W. Live Oak Rd. #1305, Castaic, CA",
   "zip": "91384",
-  "phone": "818-530-5305",
+  "phone": "(818) 530-5305",
   "email_main": "foreverhomepetrescue@gmail.com",
   "services": [
+   "networking",
    "spay/neuter",
    "training"
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "All-breed rescue with mostly dogs, networking, spay/neuter and training",
+  "nonprofit": "nonprofit",
+  "foster_based": true,
+  "serves": "San Fernando Valley and Southern California",
+  "about": "Foreverhome Pet Rescue is an all-volunteer, all-breed pet rescue incorporated in 2006 and based in Castaic, California, serving the San Fernando Valley and Southern California. It works mostly with dogs and some cats, with an occasional rabbit, hamster or bird. Its focus is networking animals to homes, spay/neuter, training and improving life for animals in need. Visitors can donate funds or supplies, foster a senior animal, walk dogs, help with laundry or transport animals.",
+  "volunteer_roles": [
+   "foster a senior animal",
+   "walk dogs",
+   "laundry",
+   "linen drives",
+   "transport to vet, groomer or training appointments"
+  ]
  },
  {
   "ein": "271698561",
@@ -25078,7 +25157,7 @@
  },
  {
   "ein": "331929453",
-  "org": "Flo\u00ebf Society",
+  "org": "Floëf Society",
   "city": "Santa Monica",
   "url": "https://www.floefsociety.com/",
   "adopt_url": "https://www.floefsociety.com/adopt",
@@ -25094,7 +25173,7 @@
    "reliable transportation",
    "single kittens go only to homes that already have a cat"
   ],
-  "about": "Flo\u00ebf Society is a Santa Monica cat and kitten rescue that works with homeless, stray and euthanasia-listed animals, mostly cats and dogs, in Los Angeles and the surrounding area. Its kittens live in foster homes around Los Angeles and are usually placed in bonded pairs, with single kittens going to homes that already have a cat. Besides adoptions it funds medical care and teaches responsible pet practices such as spay and neuter. People who want to adopt a rescue kitten in Los Angeles apply online first and are asked to live within eight hours' drive.",
+  "about": "Floëf Society is a Santa Monica cat and kitten rescue that works with homeless, stray and euthanasia-listed animals, mostly cats and dogs, in Los Angeles and the surrounding area. Its kittens live in foster homes around Los Angeles and are usually placed in bonded pairs, with single kittens going to homes that already have a cat. Besides adoptions it funds medical care and teaches responsible pet practices such as spay and neuter. People who want to adopt a rescue kitten in Los Angeles apply online first and are asked to live within eight hours' drive.",
   "process": [
    "Read the adoption information and confirm you live within 8 hours' drive of Santa Monica",
    "Submit the online adoption application",
