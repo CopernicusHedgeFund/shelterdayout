@@ -296,18 +296,29 @@
   "apply_url": "https://ruffusrescue.com/application",
   "animals": "Dogs",
   "focus": "Dogs for adoption and foster; its founder led the rescue for over 12 years",
-  "about": "Ruffus Rescue is an Atlanta dog rescue that says it rescued more than 3,000 dogs and found them homes during the 12 years its founder led it, before she died in 2018. The group continues to list dogs for adoption, including their breed, age, weight and whether they have been tested with other dogs and cats, and it keeps a gallery of adopted dogs. Applicants fill out a printable form for adoption or fostering and email it to the rescue.",
+  "about": "Ruffus Rescue is a dog rescue in Atlanta that its volunteers now run after the death of its founder in 2018, who had placed over 3,000 dogs in about 12 years. Adoptable dogs are shown each Saturday at an adoption site in Brookhaven. Adopters apply first, then foster the dog for a trial week before the adoption is final. Each dog is spayed or neutered, heartworm tested and vaccinated.",
   "process": [
-   "Download and fill out the adoption or foster application",
-   "Take a picture of it and email it to the rescue",
-   "If approved, the rescue contacts you to set up a meet and greet"
+   "Complete the adoption application and email it to the rescue",
+   "If approved, a one-week trial where you foster the dog (food, crate and toys provided)",
+   "If the week goes well, finalize the adoption and pay the $250 fee"
   ],
   "placed": "over 3,000 dogs under its founder",
   "email_main": "cc2037@yahoo.com",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "$250",
+  "included": [
+   "spay/neuter",
+   "heartworm test",
+   "current vaccinations"
+  ],
+  "meet": "Adoptable dogs can be met each Saturday from 12:30 to 4:30 at the City Dog Market in Brookhaven.",
+  "hours": "Saturdays 12:30-4:30 (adoption event at City Dog Market, Brookhaven)",
+  "address": "City Dog Market, 4244 Peachtree Rd NE, Atlanta, GA 30319",
+  "zip": "30319",
+  "trial_adoption": "The first week is a trial week where the adopter fosters the dog; the rescue provides food, a crate and toys, and the adoption is finalized if the week goes well."
  },
  {
   "ein": "261484532",
@@ -2347,8 +2358,31 @@
   "email_main": "info@save1atatime.org",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "animals": "Dogs",
+  "fees": "$350",
+  "foster_based": true,
+  "sources": "High-kill shelters in North Georgia",
+  "foster_url": "https://airtable.com/shrKfEDHY3wPNY6UW",
+  "apply_url": "https://airtable.com/shrlL2pbqSGTRJiyc",
+  "nonprofit": "501(c)(3)",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "behavior testing"
+  ],
+  "services": [
+   "community outreach to keep pets in homes",
+   "low-cost spay/neuter help",
+   "heartworm prevention and food help"
+  ],
+  "process": [
+   "Submit the online adoption application",
+   "The rescue screens the application",
+   "Meet and adopt a dog from a foster home"
+  ],
+  "about": "Save 1 at a Time is an all-volunteer dog rescue in Johns Creek with no facility of its own. It pulls dogs from high-kill North Georgia shelters, checks behavior and health, spays or neuters and vaccinates them, and keeps them in foster homes until they go to screened adopters. It also helps local families keep their pets with heartworm prevention, vaccines, food and spay or neuter sponsorship, to reduce owner surrenders."
  },
  {
   "ein": "853500363",
@@ -2969,8 +3003,19 @@
   "phone": "678-835-7468",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "animals": "Dogs, Cats",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/GARP/Dog",
+  "foster_url": "https://new.shelterluv.com/matchme/foster/GARP/Dog",
+  "volunteer_url": "https://new.shelterluv.com/form/volunteer/GARP/1011-volunteer-application",
+  "nonprofit": "non-profit",
+  "about": "Rescue Pals is a licensed non-profit dog and cat rescue serving northeast Georgia from Buford. Its site lists available pets and offers separate online applications to adopt a dog, adopt a cat, foster a dog or cat, or volunteer. The rescue also publishes its adoptable animals on Petfinder and accepts donations by Zelle, Venmo, PayPal or check.",
+  "process": [
+   "Browse the available dogs and cats",
+   "Submit the dog or cat adoption application online",
+   "Wait for the rescue to review it and contact you"
+  ]
  },
  {
   "ein": "991648969",
