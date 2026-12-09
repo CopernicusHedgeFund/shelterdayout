@@ -381,7 +381,9 @@
   "ein": "237169230",
   "status": "done",
   "q": 2,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "saved pages give history and a contact form only; no adoption steps"
  },
  {
   "name": "FOX VALLEY HELPING PAWS ANIMAL WELFARE ASSOC INC",
@@ -441,7 +443,9 @@
   "ein": "237372013",
   "status": "done",
   "q": 2,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "saved pages give no adoption steps"
  },
  {
   "name": "COLES COUNTY HUMANE ASSOCIATION INC",
@@ -729,7 +733,8 @@
   "ein": "263834995",
   "status": "done",
   "from_guess": true,
-  "q": 0
+  "q": 0,
+  "enrich_done": true
  },
  {
   "name": "SAFE HOUSE ANIMAL RESCUE LEAGUE NFP",
@@ -788,7 +793,9 @@
   "ein": "264568224",
   "status": "done",
   "q": 1,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "saved pages describe rescue and transport work; no adoption steps"
  },
  {
   "name": "GYPSY CATS NFP INC",
@@ -2051,7 +2058,8 @@
   "name": "SAINT FRANCIS PET FOUNDATION",
   "city": "Wood Dale",
   "ein": "364286900",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HUMANE HAVEN ANIMAL SHELTER",
@@ -3041,7 +3049,9 @@
   "ein": "414017200",
   "status": "done",
   "from_guess": true,
-  "q": 0
+  "q": 0,
+  "enrich_done": true,
+  "note": "saved pages show only cat profiles; no adoption steps or contact published"
  },
  {
   "name": "COZY CRITTER RESCUE",
@@ -3054,7 +3064,9 @@
    "naiaonline.org",
    "petfinder.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "saved pages contain unfinished placeholder text (TO SUPPLY, CONFIRM); no reliable adoption steps, so none added"
  },
  {
   "name": "THE PAWS AND WELLNESS PROJECT",
@@ -3842,7 +3854,9 @@
   "city": "Chicago",
   "ein": "461924235",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "site has an inquiry form on the home page and says applications are filled out in person at the shelter; no email, phone or application link published"
  },
  {
   "name": "HOMEWARD BOUND WAGGIN INC",
@@ -3879,7 +3893,8 @@
    "gofundme.com",
    "nokillnetwork.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "FIRST STEP RESCUE",
@@ -4666,7 +4681,8 @@
   "name": "RUBYS RESCUE & RETREAT NFP",
   "city": "Mclean",
   "ein": "813621315",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HOOPESTON ANIMAL RESCUE TEAM NFP",
@@ -6548,7 +6564,9 @@
    "chewy.com",
    "adoptapet.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "saved pages show only a Meet the Cats page and contact form; no adoption steps"
  },
  {
   "name": "DOTS FRIENDS",
@@ -6982,7 +7000,9 @@
   "ein": "990477078",
   "status": "done",
   "from_guess": true,
-  "q": 0
+  "q": 0,
+  "enrich_done": true,
+  "note": "site looks like an unfinished template (placeholder phone number, sample stories); no adoption steps, nothing added"
  },
  {
   "name": "COMMUNITY CATS TNR INC",
@@ -7214,7 +7234,8 @@
   "name": "SHINING LIGHT ANIMAL RESCUE",
   "city": "Hurst",
   "ein": "994802295",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "BOOP CAT RESCUE",

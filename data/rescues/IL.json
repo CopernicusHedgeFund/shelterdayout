@@ -2837,14 +2837,72 @@
   "url": "https://www.shininglightanimalrescue.org",
   "adopt_url": "https://www.petfinder.com/member/us/il/royalton/shining-light-animal-rescue-il1047/",
   "apply_url": "https://www.shininglightanimalrescue.org/adoption-application",
-  "animals": "Dogs",
+  "animals": "Dogs, Cats",
   "serves": "Southern Illinois",
   "nonprofit": "501(c)(3)",
   "about": "Shining Light Animal Rescue is a 501(c)(3) nonprofit in Hurst, Illinois dedicated to rescuing and rehoming lost, abandoned and mistreated dogs in southern Illinois. Adoptable dogs are listed on Petfinder, and the site has an adoption application, a volunteer info page and agreement, a lost pets page, a Brody's Halo assistance request and a way to schedule a visit with the dogs.",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Fill out the adoption application",
+   "Wait to be contacted to schedule a meet and greet",
+   "Home inspection, in person or virtual",
+   "Sign the adoption agreement and pay the fee"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "Adopter at least 21 years old",
+   "Stable income",
+   "Able to provide a loving and safe environment"
+  ],
+  "fee_table": [
+   {
+    "who": "Puppies under 6 months",
+    "fee": "$350"
+   },
+   {
+    "who": "Dogs 6 to 12 months",
+    "fee": "$300"
+   },
+   {
+    "who": "Adult dogs over 1 year",
+    "fee": "$250"
+   },
+   {
+    "who": "Senior (7+) or special needs dogs",
+    "fee": "$100 to $200"
+   },
+   {
+    "who": "Kittens under 6 months",
+    "fee": "$150"
+   },
+   {
+    "who": "Cats 6 to 12 months",
+    "fee": "$125"
+   },
+   {
+    "who": "Adult cats over 1 year",
+    "fee": "$100"
+   },
+   {
+    "who": "Senior (7+) or special needs cats",
+    "fee": "$50"
+   },
+   {
+    "who": "Barn cats",
+    "fee": "$25"
+   }
+  ],
+  "fees": "Dogs $100 to $350 by age, cats $25 to $150 by age",
+  "included": [
+   "Spay/neuter",
+   "Vaccinations",
+   "Microchip"
+  ],
+  "surrender": "Takes owner surrenders as a last resort with a fee: dogs $75, cats $50, litters $100 (puppies) or $75 (kittens)",
+  "volunteer_url": "https://www.shininglightanimalrescue.org/volunteer-info"
  },
  {
   "org": "Boop Cat Rescue",
@@ -2882,8 +2940,23 @@
   "state": "IL",
   "ein": "364286900",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "about": "Saint Francis Pet Foundation is a not-for-profit near Chicago, Illinois that aims to provide homes for unwanted, abandoned, abused or orphaned pets and to support wildlife habitat projects. It grew out of a kennel and a pet crematory in Wood Dale. Adopters print an application from the site and mail it in, then the group calls to discuss it and decides within about five business days.",
+  "process": [
+   "Look through the animal profiles and choose one",
+   "Print, complete and mail the adoption application",
+   "The foundation calls within 5 business days to discuss the application",
+   "If approved, sign the adoption contract, show ID and proof of residence, and pay the fee"
+  ],
+  "requirements": [
+   "Adopter at least 18",
+   "Sign an adoption contract promising proper care",
+   "Secure fencing and shelter from weather on the property",
+   "Clean water available at all times",
+   "Live in the continental United States"
+  ],
+  "fees": "Adoption fees vary by species"
  },
  {
   "org": "Second City Canine Rescue",
@@ -3118,9 +3191,10 @@
   "home_visit": true,
   "mailing": "516 North Ogden Ave. Suite 199, Chicago, IL 60642",
   "zip": "60642",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
-  "from_guess": true
+  "from_guess": true,
+  "apply_url": "https://www.trioanimalfoundation.org/programs/adoption"
  },
  {
   "state": "IL",
@@ -5621,7 +5695,7 @@
   "address": "16173 Baseline Road, Genoa, IL 60135",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "foster_based": false,
   "volunteer_url": "https://www.thebarnonbaseline.org/volunteer",
@@ -5636,6 +5710,13 @@
    "doggie day care",
    "dog training",
    "lost and found pets"
+  ],
+  "volunteer_roles": [
+   "Dog walker",
+   "Cat volunteer",
+   "Dog volunteer",
+   "Event volunteer",
+   "Scout groups"
   ]
  },
  {
@@ -8702,7 +8783,7 @@
   "city": "Palatine",
   "ein": "461938437",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://www.barbsrescue.org/",
   "volunteer_url": "https://www.barbsrescue.org/volunteer",
@@ -8755,7 +8836,8 @@
    "Visit the Palatine adoption center during public hours",
    "Staff introduce you to cats and explain any special-needs details",
    "Pay the adoption fee, which covers spay/neuter and first shots"
-  ]
+  ],
+  "phone": "(847) 406-6968"
  },
  {
   "org": "Forever Fortunate Felines",
@@ -9670,8 +9752,14 @@
   "serves": "Central Illinois near Lincoln and Springfield",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "about": "Ruby's Rescue & Retreat is a small private dog rescue in McLean, Illinois that focuses on saving dogs on death row, getting them vetted and placing them in approved homes. Adopters complete an online application that takes about 10 to 15 minutes, and visitors are asked to make an appointment before coming by.",
+  "process": [
+   "Look at the dogs on the Dogs Available page",
+   "Complete the online adoption application, which takes 10 to 15 minutes",
+   "Dogs are placed only in approved homes"
+  ]
  },
  {
   "org": "Rockstar Cocker Rescue",
