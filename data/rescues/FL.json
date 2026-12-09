@@ -18571,13 +18571,32 @@
   "city": "Miami",
   "ein": "850543359",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://picolinisanimalrescue.org",
   "apply_url": "https://picolinisanimalrescue.org/adoption-aplication/",
   "animals": "Dogs, Cats",
   "serves": "Florida",
-  "focus": "Dogs rescued from commercial breeding facilities, and other dogs and cats in need"
+  "focus": "Dogs rescued from commercial breeding facilities, hospice care for senior and special-needs dogs",
+  "foster_based": false,
+  "foster_url": "https://picolinisanimalrescue.org/",
+  "about": "Picolini's Animal Rescue is a Miami foundation that rescues neglected and abused dogs and cats, including dogs freed from commercial breeding facilities. It gives temporary shelter and care, offers hospice care for senior or special-needs dogs, and runs campaigns on responsible pet ownership and sterilization. If you want to adopt a rescue dog in Miami, you complete the online adoption application, which asks about your home, yard, fencing and dog experience, and gives two references.",
+  "process": [
+   "Fill out the online adoption application",
+   "Give two references who are not immediate family",
+   "The group reviews your home, yard and dog experience answers",
+   "Adopt once approved"
+  ],
+  "requirements": [
+   "two non-family references",
+   "landlord permission if renting",
+   "secure fenced yard details"
+  ],
+  "special": "Hospice care for senior or special-needs dogs",
+  "services": [
+   "hospice care",
+   "adoption and sterilization education"
+  ]
  },
  {
   "state": "FL",
@@ -19109,8 +19128,13 @@
   "state": "FL",
   "ein": "821351830",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "email_main": "catapaloozatnr@gmail.com",
+  "zip": "32826",
+  "about": "Catapalooza, Inc. is a cat and kitten rescue in Orlando that lists its available cats and kittens on its own website, with success stories and a Rainbow Bridge page. If you want to adopt a rescue cat in Orlando, you complete the online adoption application for the cat or kitten you like and wait for the rescue to review it. The site also takes sponsorships and donations and shows adoption and event pages.",
+  "special": "Some special-needs cats listed",
+  "volunteer_roles": []
  },
  {
   "org": "Kneady Kitty Rescue",
@@ -19140,8 +19164,51 @@
   "state": "FL",
   "ein": "831162649",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "requirements": [
+   "keep cats strictly indoors",
+   "never declaw",
+   "adopter at least 21 years old",
+   "spayed/neutered resident pets",
+   "renters need proof pets are allowed",
+   "kittens under 6 months adopted in pairs or with a young friendly cat",
+   "no kittens under 6 months in homes with children under 6",
+   "adoption must be for the primary caregiver, not a gift"
+  ],
+  "fees": "Single kitten under 6 months $125; single cat over 6 months to 9 years $100; seniors 10+ $75; pair of cats $50 discount ($25 per cat)",
+  "fee_table": [
+   {
+    "who": "Single kitten under 6 months",
+    "fee": "$125"
+   },
+   {
+    "who": "Single cat over 6 months to 9 years",
+    "fee": "$100"
+   },
+   {
+    "who": "Senior cat 10+",
+    "fee": "$75"
+   },
+   {
+    "who": "Pair of cats",
+    "fee": "$50 discount"
+   }
+  ],
+  "included": [
+   "spay/neuter"
+  ],
+  "adopt_area_rule": "Central Florida",
+  "serves": "Central Florida",
+  "about": "Liberation Cat House is an Orlando cat rescue that saves at-risk cats and kittens in Central Florida. Adopters request an application by email or Instagram, and the group answers within about five days if it wants to set up a meet and greet. It does not do same-day adoptions at events, requires indoor-only homes, and spays or neuters every cat before adoption. If you want to adopt a rescue cat in Orlando, read the policies and fees first.",
+  "process": [
+   "Email or message the rescue to request an adoption application, filled out by the cat's primary caregiver",
+   "The group reviews the application and aims to reply within 5 days",
+   "Meet and greet with the cat",
+   "Sign the adoption agreement, pay the fee and pick up the cat"
+  ],
+  "meet": "A meet and greet is scheduled after application review; no same-day adoptions at events."
  },
  {
   "org": "Furever Saved, Inc.",
@@ -19315,12 +19382,37 @@
   "url": "https://tampabaystrays.org",
   "adopt_url": "https://tampabaystrays.org/our-adoptables/",
   "animals": "Dogs, Cats",
-  "focus": "All-volunteer rescue",
+  "focus": "Lost, abandoned and stray cats and dogs in the Tampa Bay area, placed through foster volunteers",
   "state": "FL",
   "ein": "881825457",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "nonprofit": "501(c)(3)",
+  "founded": 2022,
+  "foster_based": true,
+  "volunteer_url": "https://tampabaystrays.org/volunteer-programs/",
+  "donate_url": "https://tampabaystrays.org/donate/",
+  "events_url": "https://tampabaystrays.org/events/",
+  "serves": "Tampa Bay area",
+  "about": "Tampa Bay Strays is an all-volunteer, no-kill rescue founded in 2022 in Tampa. It gives lost, abandoned and stray cats and dogs a temporary home with foster volunteers, pays for medical care, vaccinations and spay or neuter, and then places them with permanent families. It does not euthanize except for medical need in an emergency. If you want to adopt a rescue cat or dog in Tampa, use the adoptables page and the dog or cat adoption form.",
+  "process": [
+   "Pick a cat or dog from the adoptables page",
+   "Complete the cat or dog adoption form",
+   "A foster volunteer and the group review the application",
+   "Adopt the animal into its permanent home"
+  ],
+  "included": [
+   "medical care",
+   "vaccinations",
+   "spay/neuter"
+  ],
+  "volunteer_roles": [
+   "foster",
+   "general volunteer",
+   "medical volunteer"
+  ],
+  "events": []
  },
  {
   "org": "Sunshine State Humane Society Inc",
@@ -19328,12 +19420,38 @@
   "url": "https://www.sunshinehumane.org/",
   "apply_url": "https://www.sunshinehumane.org/adopt",
   "email_main": "Hello@SunshineHumane.org",
-  "animals": "Dogs",
+  "animals": "Dogs, Cats",
   "state": "FL",
   "ein": "882785867",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "mailing": "P.O. Box 340107, Tampa, FL 33694",
+  "zip": "33694",
+  "phone": "(727) 741-3665",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "adopt_url": "https://www.sunshinehumane.org/adopt",
+  "foster_url": "https://www.sunshinehumane.org/foster",
+  "donate_url": "https://givebutter.com/embed/c/SunshineStateHumaneSociety",
+  "about": "Sunshine State Humane Society is a Tampa nonprofit whose mission is the equitable treatment of animals through advocacy, education, rescue and adoption. It works with foster homes, runs an end-puppy-mills education effort, and offers wildlife rehab referral information. If you want to adopt a rescue dog or cat in Tampa, you complete the online adoption application, which asks about your home, household, yard and pets.",
+  "process": [
+   "Complete the online adoption application about your home, yard, household and pets",
+   "The group reviews your application and landlord details if you rent",
+   "Meet the animal",
+   "Complete the adoption"
+  ],
+  "requirements": [
+   "online application",
+   "landlord permission if renting"
+  ],
+  "services": [
+   "advocacy and education",
+   "wildlife rehab referrals"
+  ],
+  "volunteer_roles": [
+   "foster"
+  ]
  },
  {
   "org": "Bark It Up Inc",
@@ -19345,8 +19463,33 @@
   "state": "FL",
   "ein": "883208013",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "focus": "Dogs in shelters and pet owners in need; rehoming help and foster care",
+  "adopt_url": "https://www.barkitup.org/services",
+  "apply_url": "https://www.barkitup.org/adoption",
+  "donate_url": "https://www.barkitup.org/blank-5",
+  "mailing": "6017 Pine Ridge Rd. #168, Naples, FL 34119",
+  "zip": "34119",
+  "about": "Bark It Up Inc. is a volunteer-run, foster-based dog rescue in Naples. It runs several programs: Junior League gives shelter dogs socialization and enrichment, Rescue Relief helps shelters and owners with vet costs and foster care, and the B Bridge helps owners rehome pets privately. It has no kennel, so people meet adoptable dogs by appointment after applying. If you want to adopt a rescue dog in Naples, fill in the online adoption application first.",
+  "process": [
+   "Look at the adoptable dogs on the pets page",
+   "Fill out the online adoption application",
+   "Schedule a meet and greet with the dog after your application",
+   "Complete the adoption if it is a good match"
+  ],
+  "meet": "There is no public kennel; adopters apply, then schedule a meet and greet with the dog.",
+  "services": [
+   "owner rehoming help (B Bridge)",
+   "vet expense help for dogs",
+   "shelter dog socialization"
+  ],
+  "volunteer_roles": [
+   "fostering",
+   "adoption events",
+   "dog socialization"
+  ]
  },
  {
   "org": "House Meow Inc",
@@ -19361,8 +19504,30 @@
   "state": "FL",
   "ein": "933783456",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "apply_url": "https://housemeow.org/adopt/",
+  "email_main": "Info@HouseMeow.Org",
+  "donate_url": "https://housemeow.org/DONATE/",
+  "about": "House Meow is a foster-based cat rescue in Marion County, Ocala, certified as a Fear Free facility. It cares for bottle babies, moves weaned kittens into a kitten room for socialization, and places kittens at least 8 weeks old through a foster-to-adopt program. Cats are vaccinated for their age, microchipped and sterilized before adoption. If you want to adopt a rescue cat in Ocala, fill out the online application and meet cats at the Purrs and Pages bookstore cat lounge.",
+  "process": [
+   "Fill out the online adoption application",
+   "Reserve a visit at the Purrs and Pages Bookstore and Cat Lounge to meet adoptable cats",
+   "Foster parents help match the cat to your home through the foster-to-adopt program",
+   "Complete the adoption"
+  ],
+  "included": [
+   "age-appropriate vaccines",
+   "microchip",
+   "sterilization"
+  ],
+  "trial_adoption": "Foster-to-adopt program for kittens at least 8 weeks old",
+  "meet": "Meet adoptable cats at Purrs and Pages Bookstore and Cat Lounge by reserving a visit online.",
+  "services": [
+   "TNR/SNR",
+   "bottle baby care"
+  ],
+  "special": "Bottle babies and kittens"
  },
  {
   "org": "Empty Meow Corral Inc",
