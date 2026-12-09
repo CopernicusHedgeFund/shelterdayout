@@ -139,10 +139,32 @@
   ],
   "ein": "205855947",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2013-12",
-  "zip": "65078"
+  "zip": "65078",
+  "fees": "Dogs and puppies from $130; cats and kittens from $60; extra fees possible for medical cases",
+  "included": [
+   "spay/neuter",
+   "microchip with registration (dogs)",
+   "age-appropriate testing and vaccines",
+   "worming",
+   "flea/tick prevention"
+  ],
+  "fee_table": [
+   {
+    "who": "Dogs and puppies",
+    "fee": "from $130"
+   },
+   {
+    "who": "Cats and kittens",
+    "fee": "from $60"
+   }
+  ],
+  "mailing": "PO Box 332, Stover, MO 65078",
+  "phone": "(573) 377-4355",
+  "email_main": "stoveranimalrescue@gmail.com",
+  "nonprofit": "501(c)(3)"
  },
  {
   "state": "MO",
@@ -229,10 +251,13 @@
   ],
   "ein": "270624569",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2023-10",
-  "zip": "64149"
+  "zip": "64149",
+  "email_main": "rescue@wheatenterrierrescue.org",
+  "adopt_url": "https://www.wheatenterrierrescue.org/adoptionInformation.html",
+  "facebook_url": "https://www.facebook.com/WheatenRescue"
  },
  {
   "state": "MO",
@@ -316,10 +341,20 @@
   "about": "Kitty Safe Haven No-Kill Shelter in Ava, Missouri takes in lost and abandoned cats and kittens, gives them veterinary care, feeds them well and nurses them to health before adoption. The shelter has adoptable cats of all ages and temperaments and carefully matches prospective owners with the right kitty for their preferences and circumstances, trying to keep the move as non-traumatic as possible for cats that are creatures of habit. Its site has cat galleries, news and veterinary updates.",
   "ein": "271520246",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2019-07",
-  "zip": "65608"
+  "zip": "65608",
+  "process": [
+   "Email the shelter to start the adoption process",
+   "Staff match you with a cat to suit your preferences and circumstances",
+   "The shelter delivers the cat or arranges animal-friendly transport to your home"
+  ],
+  "transport": "In most cases the shelter delivers the cat or arranges animal-friendly transport",
+  "email_main": "info@kittysafehaven.org",
+  "mailing": "400 Henley St., Ava, MO 65608",
+  "ages": "cats of all ages and temperaments",
+  "special": "keeps unadopted cats for the rest of their natural lives; no-kill"
  },
  {
   "ein": "352238650",
