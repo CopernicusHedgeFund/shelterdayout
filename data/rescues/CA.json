@@ -5809,10 +5809,15 @@
    "Complete the adoption through foster care"
   ],
   "foster_based": true,
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "services": [
+   "on-location care for feral cats"
+  ],
+  "special": "abandoned, injured and feral cats living in public spaces",
+  "sources": "cats found living in public spaces, including a cemetery rescue mission in Buenos Aires, Argentina"
  },
  {
   "ein": "472361690",
@@ -5895,7 +5900,7 @@
   "city": "Livermore",
   "url": "https://www.tailsofgray.org",
   "adopt_url": "https://www.tailsofgray.org/available.html",
-  "apply_url": "https://www.tailsofgray.org/available.html",
+  "apply_url": "https://www.tailsofgray.org/adoption-application-1.html",
   "animals": "Dogs",
   "focus": "Senior dogs of any breed or health",
   "mailing": "PO Box 104, Livermore, CA",
@@ -5908,10 +5913,24 @@
   ],
   "home_visit": true,
   "ages": "seniors",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "email_main": "info@tailsofgray.org",
+  "founded": 2014,
+  "requirements": [
+   "complete an online application (all fields required)",
+   "meet and greet with the dog",
+   "home visit",
+   "references, veterinarian and landlord may be contacted"
+  ],
+  "return_policy": "Dogs must be returned to Tails of Gray if an adoption does not work out; the group takes them back for life.",
+  "special": "senior dogs of any breed, health or ease of placement",
+  "foster_url": "https://www.tailsofgray.org/foster.html",
+  "volunteer_url": "https://www.tailsofgray.org/volunteer.html",
+  "donate_url": "https://www.tailsofgray.org/donate.html",
+  "nonprofit": "501(c)(3)"
  },
  {
   "ein": "472759860",
@@ -5928,10 +5947,22 @@
    "Fill out the dog or cat adoption application",
    "Meet the animal, often at an adoption event"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "special": "injured and special needs dogs and cats needing immediate care",
+  "trial_adoption": "Every case begins as foster-to-adopt to confirm the animal is the right fit for the family.",
+  "requirements": [
+   "foster-to-adopt first"
+  ],
+  "included": [
+   "vaccinations",
+   "spay/neuter before transport (except puppies and kittens)"
+  ],
+  "apply_url": "https://tinyurl.com/AdoptMeNow",
+  "serves": "cats and dogs from around the world, with a focus on the United States",
+  "ages": "all ages, all breeds"
  },
  {
   "ein": "472988209",
