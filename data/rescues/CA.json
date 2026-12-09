@@ -14974,7 +14974,7 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Rescue Ranch 707",
   "city": "Perris",
@@ -15177,7 +15177,7 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Paws Up Rescue",
   "city": "Whittier",
@@ -15187,19 +15187,19 @@
   "donate_url": "https://pawsuprescuewhittier.com/donate",
   "animals": "Cats",
   "focus": "Cats and kittens of all ages",
-  "about": "Paws Up Rescue is a cat rescue in Whittier that rescues, rehabilitates and rehomes abandoned, abused or relinquished cats and kittens. It is housed inside the Healthy Paws pet food store, where the cats live until adopted, and it promises that any cat that enters is guaranteed a home or a permanent place at the rescue. Visitors can drop in whenever the store is open. Every cat is spayed or neutered, vaccinated and treated for illness before adoption, and kittens are most often available from March to December.",
+  "about": "Paws Up Rescue in Whittier, California cares for abandoned, abused and relinquished cats and kittens inside the Healthy Paws Pet Food store. Every cat that enters is guaranteed a home or a permanent place at the rescue. Animals are spayed or neutered, vaccinated and treated for illness before adoption. Adoptable cats are available year round, with kittens most often from March to December.",
   "included": [
-   "Spay or neuter",
-   "Vaccinations",
-   "Treatment for illness"
+   "spay/neuter",
+   "vaccines",
+   "treatment for illness"
   ],
-  "meet": "Meet cats and kittens inside Healthy Paws Pet Store in Whittier during store hours.",
+  "meet": "Cats live inside the Healthy Paws Pet Food store in Whittier, where visitors can meet them.",
   "founded": 2004
  },
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Women United For Animal Welfare (WUFAW)",
   "city": "W Hollywood",
@@ -15217,6 +15217,36 @@
    "Spay/neuter initiatives",
    "Veterinary missions",
    "Veterinary supply aid"
+  ],
+  "animals": "Dogs, Cats",
+  "apply_url": "https://wufaw.org/get-involved/adopt/",
+  "events_url": "https://wufaw.org/upcoming-events/",
+  "fee_table": [
+   {
+    "who": "Puppies",
+    "fee": "$500"
+   },
+   {
+    "who": "Adult dogs",
+    "fee": "$400"
+   },
+   {
+    "who": "Kittens",
+    "fee": "$250"
+   },
+   {
+    "who": "Adult cats",
+    "fee": "$150"
+   }
+  ],
+  "requirements": [
+   "adopter must be 25 years of age",
+   "knowledge and consent of landlord",
+   "able and willing to spend the time and money for training, medical care and proper care"
+  ],
+  "included": [
+   "vaccines",
+   "microchip"
   ]
  },
  {
@@ -15271,26 +15301,25 @@
   "adopt_url": "https://www.izzyrescue.org/adopt.html",
   "donate_url": "https://www.izzyrescue.org/donate.html",
   "animals": "Cats",
-  "focus": "Community cats, kittens and cats the local shelter cannot take",
+  "focus": "cats the local shelter cannot take",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "founded": 2024,
   "zip": "95038",
   "serves": "San Francisco Bay Area",
-  "about": "Izzy Mae Feline Rescue is a volunteer-run cat rescue in Morgan Hill with no paid staff. It traps, neuters, vaccinates and returns community cats, and it fosters and adopts out cats and kittens that the local shelter cannot take. Cats in care are placed in foster homes and are spayed or neutered and vaccinated before adoption. The group also coordinates medical care for cats that might otherwise be euthanized, and works with government agencies and veterinarians on humane outdoor cat programs. People looking to adopt a rescue cat in the Bay Area can browse the adopt page.",
+  "about": "Izzy Mae Feline Rescue in Morgan Hill, California is a volunteer-run 501(c)(3) founded in 2024 with no paid staff. It traps, neuters and vaccinates community cats, fosters and adopts out cats the local shelter cannot take, and arranges medical care for cats who would otherwise be euthanized. Its website lists adoptable, pending and adopted cats with a learn more and apply link on each profile.",
   "process": [
-   "Browse the cats listed on the adopt page",
-   "Submit the Apply to Adopt form or contact the group about a cat",
-   "The group guides you through its adoption process",
-   "Adopt a cat that is already spayed or neutered and vaccinated"
+   "Browse the cats on the adopt page",
+   "Click learn more and apply on the cat's profile",
+   "The rescue follows up about the application"
   ],
   "included": [
    "spay/neuter",
    "vaccinations"
   ],
   "services": [
-   "trap-neuter-vaccinate-return for community cats",
-   "community cat feeding stations"
+   "TNR",
+   "vaccination of community cats"
   ],
   "volunteer_roles": [
    "foster"
@@ -15298,7 +15327,7 @@
   "special": "Cats the local shelter cannot take, including medical cases",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "irs_since": "2024-08"
  },
@@ -15309,14 +15338,14 @@
   "url": "http://www.sbprdogs.org/main.html",
   "adopt_url": "http://www.sbprdogs.org/AdoptionGallery.html",
   "animals": "Dogs",
-  "focus": "Dogs of all breeds, purebred and mixed",
+  "focus": "purebred and mixed dogs of all breeds",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "zip": "95038",
   "mailing": "PO Box 595, Morgan Hill, CA 95038",
-  "phone": "(408) 629-8293",
+  "phone": "408-629-8239",
   "email_main": "webmaster@sbprdogs.org",
-  "about": "South Bay Purebred Rescue is an all-volunteer dog rescue based in Morgan Hill that rescues, cares for and rehomes dogs of all breeds. Dogs accepted into the program live in foster homes, where they receive veterinary care, proper nutrition, training and grooming until an appropriate home is found. The group keeps an adoption gallery of dogs currently available, runs an adoption hotline, and has held pet fairs, which it has suspended until further notice. It describes itself as a non-profit run entirely by volunteers.",
+  "about": "South Bay Purebred Rescue in Morgan Hill, California is an all-volunteer group that rescues, cares for and places dogs of all breeds. Dogs live in foster homes, where they get veterinary care, nutrition, training and grooming until a suitable home is found. Its website lists the dogs available, and adoptions are by private appointment with the foster home rather than at a shelter.",
   "included": [
    "veterinary care",
    "training",
@@ -15324,9 +15353,15 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "irs_since": "2000-06"
+  "irs_since": "2000-06",
+  "meet": "Adoptions are by appointment only with the dog's foster home.",
+  "process": [
+   "See the dogs on the adoption gallery page",
+   "Call the number in the dog's description to make a private appointment",
+   "Discuss adoption with the foster home and complete it"
+  ]
  },
  {
   "ein": "943225519",
@@ -15525,7 +15560,7 @@
   "org": "SPCA for Monterey County",
   "city": "Salinas",
   "url": "https://www.spcamc.org/",
-  "adopt_url": "https://www.spcamc.org/adopt/adoptable-pets.html",
+  "adopt_url": "https://www.spcamc.org/adopt/",
   "foster_url": "https://www.spcamc.org/how-to-help/volunteer/foster-a-pet.html",
   "volunteer_url": "https://www.spcamc.org/how-to-help/volunteer/",
   "donate_url": "https://www.spcamc.org/how-to-help/donate/",
@@ -15541,14 +15576,11 @@
   "about": "The SPCA for Monterey County, based in Salinas, runs an adoption program for dogs and cats alongside foster-to-adopt, barn cat, military and veterans, and senior adoption programs, and it also takes applications for horses and exotic pets. It offers low-cost spay and neuter, mobile spay and neuter, vaccination clinics and microchips, a pet food bank, owner surrender guidance, a lost pet service, training and behavior help, cruelty investigations and a wildlife rescue and rehabilitation center. Volunteers, foster homes and a benefit shop support its work.",
   "surrender": "Takes surrenders with guidance on alternatives to surrendering your pet",
   "services": [
-   "low-cost spay/neuter",
-   "mobile spay/neuter",
-   "vaccination clinics",
-   "microchips",
-   "pet food bank",
-   "training and behavior helpline",
-   "wildlife rescue and rehabilitation",
-   "humane investigations"
+   "foster to adopt",
+   "pet alert program",
+   "horse adoption",
+   "barn cats",
+   "pets for military and veterans"
   ],
   "volunteer_roles": [
    "foster",
@@ -15558,9 +15590,10 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "irs_since": "1955-03"
+  "irs_since": "1955-03",
+  "phone": "831-264-5469"
  },
  {
   "ein": "813503227",
@@ -15623,7 +15656,7 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "irs_since": "2025-01"
  },
@@ -15697,7 +15730,7 @@
   "org": "Femme Felines",
   "city": "La Mesa",
   "url": "https://www.femmefelines.com/about-us",
-  "adopt_url": "https://www.femmefelines.com/about-us",
+  "adopt_url": "https://www.femmefelines.com/view-our-cats",
   "animals": "Cats",
   "focus": "Cats rescued from life-threatening situations; bonded pairs",
   "foster_based": true,
@@ -15706,16 +15739,23 @@
   "phone": "(619) 431-2716",
   "email_main": "adoption@femmefelines.org",
   "serves": "Southern California",
-  "about": "Femme Felines is a woman-owned cat rescue in the San Diego area that takes in cats from life-threatening situations and cares for them in foster homes until they find permanent families. It has no physical facility and works through team members and fosters across Southern California. The group offers a bonded pairs listing, microchip help, and cat food and resources to people who are struggling, and it helped with animal relief after the Pacific Palisades fire.",
+  "about": "Femme Felines in La Mesa, California is a 501(c)(3) cat rescue that takes cats from life-threatening situations and rehabilitates them in foster homes until adoption. Kittens can be reserved with a deposit that counts toward the adoption fee. Kittens are adopted after their first vaccinations and spay or neuter, and applications can be sent before a kitten is old enough to go home.",
   "services": [
    "cat food assistance",
    "microchip clinics"
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "irs_since": "2025-01"
+  "irs_since": "2025-01",
+  "fees": "Female cats $200, male cats $180; hold deposit $100 female, $90 male, applied to the final fee",
+  "hold_deposit": "Female $100, male $90, credited to the final fee",
+  "process": [
+   "Choose a cat from the view-our-cats page and submit an application",
+   "Pay a hold deposit to reserve a kitten not yet ready to go home",
+   "Pay the remaining fee on adoption day"
+  ]
  },
  {
   "ein": "814830443",
@@ -15723,13 +15763,13 @@
   "city": "Aptos",
   "url": "https://tinypawspugrescue.org/",
   "animals": "Dogs",
-  "focus": "Pugs and pug mixes",
+  "focus": "pugs and pug mixes",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "founded": 2016,
   "zip": "95001",
   "serves": "California",
-  "about": "Tiny Paws Pug Rescue is a volunteer-run rescue for pugs and pug mixes across California, active since 2016. More than 78 volunteers run it with no paid staff, and every dog lives in a foster home rather than a kennel while it waits for adoption. The rescue took in 283 dogs in 2025 and holds four monthly adoption meet-ups plus regional events. Its website has adoption, foster, surrender and volunteer applications.",
+  "about": "Tiny Paws Pug Rescue in Aptos, California has rescued, treated and rehomed pugs and pug mixes across California since 2016, run entirely by more than 78 volunteers. It lists its pugs through Shelterluv and has a step-by-step adoption process that starts with an application and a $25 fee. It also takes in owner surrenders and recruits fosters.",
   "placed": "283 dogs rescued in 2025",
   "sources": "Pugs and pug mixes needing rescue in California",
   "surrender": "Accepts surrenders through an online surrender form",
@@ -15739,9 +15779,18 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "irs_since": "2021-03"
+  "irs_since": "2021-03",
+  "app_fee": "$25",
+  "adopt_url": "https://tinypawspugrescue.org/adopt/",
+  "foster_url": "https://tinypawspugrescue.org/foster/",
+  "events_url": "https://tinypawspugrescue.org/news-events/",
+  "process": [
+   "Complete and submit an adoption application with the $25 fee",
+   "Rescue reviews the application",
+   "Meet the pug and finalize the adoption"
+  ]
  },
  {
   "ein": "830595638",
@@ -15751,7 +15800,7 @@
   "url": "https://www.catzanddogzofthenorthstate.com/",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06"
  },
  {
@@ -16106,14 +16155,14 @@
   "city": "Yuba City",
   "url": "https://littlewhiskerskittenrescue.org/",
   "animals": "Cats",
-  "focus": "Neonatal and critically ill kittens and special needs cats",
+  "focus": "neonatal and critically ill kittens",
   "foster_based": true,
   "serves": "Yuba City area",
   "email_main": "littlewhiskerskittens@gmail.com",
   "about": "Little Whiskers Kitten Rescue is a kitten rescue based in Yuba City, California. It specializes in the tiniest and most fragile neonatal kittens and in critically ill kittens and special needs cats that may not have a chance elsewhere. The group is run by volunteers and invites people to contact it to join the team. Its website had no adoption pages posted when it was reviewed.",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "irs_since": "2020-05"
  },
