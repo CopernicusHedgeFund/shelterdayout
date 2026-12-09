@@ -1326,5 +1326,18 @@
   "records_updated": 24,
   "todo_left": 0,
   "note": "AZ 11 second reads and WV 3 second reads written (all now 0); WV 14 thin records reviewed (0 left); AZ 5 of 57 thin records reviewed (52 enrich left). HOLD left in place; no site build."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "AZ, WV",
+  "step": "lane 7: no todo, guessed or reread groups left; enrich pass on AZ",
+  "groups_checked": 52,
+  "records_saved": 52,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "52 AZ thin records re-read from pre-read parts (parts 3-25), 44 got new fields (contacts, links, fees, events, steps), all marked enrich_done; WV has nothing left"
  }
 ]
