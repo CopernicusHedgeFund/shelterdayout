@@ -21429,7 +21429,7 @@
   "city": "Denison",
   "ein": "465190514",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Denison Animal Welfare Group (DAWG)",
   "url": "https://denisonanimalwelfaregroup.org/",
@@ -21557,7 +21557,7 @@
   "city": "Nocona",
   "ein": "471148402",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Nocona Lucky Paws Animal Shelter",
   "url": "https://noconaluckypaws.org/",
@@ -21571,14 +21571,20 @@
   "phone": "(940) 867-5015",
   "email_main": "email@noconaluckypaws.com",
   "zip": "76255",
-  "about": "Nocona Lucky Paws Animal Shelter and Adoption Center is a nonprofit run by volunteers, veterinarians and animal lovers that cares for dogs brought to the city shelter in Nocona, Texas. Volunteers feed, clean and walk the dogs every morning, take them for vaccines and spay or neuter surgery, and work to find homes. It receives no government funding and relies on donations, adoptions and fundraising. Foster homes are called in emergencies."
+  "about": "Nocona Lucky Paws Animal Shelter and Adoption Center is a nonprofit run by volunteers, veterinarians and animal lovers that cares for dogs brought to the city shelter in Nocona, Texas. Volunteers feed, clean and walk the dogs every morning, take them for vaccines and spay or neuter surgery, and work to find homes. It receives no government funding and relies on donations, adoptions and fundraising. Foster homes are called in emergencies.",
+  "process": [
+   "Look at the dogs on the Petfinder page linked from Our Animals",
+   "Contact the shelter by phone, email form or mail",
+   "Visit the shelter in Nocona and meet the dog",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
   "city": "Wylie",
   "ein": "272097184",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "DFW Pup Patrol Rescue",
   "url": "https://www.dfwpuppatrol.com/",
@@ -21595,14 +21601,44 @@
   "mailing": "PO Box 2467, Wylie, TX 75098",
   "zip": "75098",
   "facebook_url": "https://www.facebook.com/dfwpuppatrol/",
-  "instagram_url": "https://www.instagram.com/dfwpuppatrol/"
+  "instagram_url": "https://www.instagram.com/dfwpuppatrol/",
+  "fees": "Requested adoption donation $250 for pups 6 months and older, $350 for puppies under 6 months",
+  "fee_table": [
+   {
+    "who": "Pups 6 months and older",
+    "fee": "$250 donation"
+   },
+   {
+    "who": "Puppies under 6 months",
+    "fee": "$350 donation"
+   }
+  ],
+  "included": [
+   "distemper/parvo and bordetella vaccines",
+   "rabies vaccine",
+   "spay/neuter",
+   "heartworm test and treatment if positive",
+   "monthly heartworm prevention",
+   "fecal test or deworming",
+   "microchip"
+  ],
+  "home_visit": true,
+  "trial_adoption": "72-hour trial adoption period; the fee is held during the trial",
+  "apply_url": "https://www.dfwpuppatrol.com/info/adoption",
+  "process": [
+   "Submit the no-obligation pre-adoption application",
+   "Application approved",
+   "Meet and greet and home visit",
+   "72-hour trial adoption",
+   "Sign the adoption contract and finalize"
+  ]
  },
  {
   "state": "TX",
   "city": "Yantis",
   "ein": "873822013",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Safe Haven Animal Rescue of East Texas (SHARET)",
   "url": "https://sharet.org/",
@@ -21610,10 +21646,16 @@
   "animals": "Dogs, Cats",
   "focus": "Abandoned, lost and abused dogs and cats of Wood County, with spay and neuter",
   "serves": "Wood County, Texas and Camp, Hopkins, Rains, Upshur and Van Zandt counties",
-  "about": "Safe Haven Animal Rescue of East Texas, known as SHARET, is a woman-owned nonprofit that rescues and cares for abandoned, lost and abused dogs and cats in Wood County and surrounding counties. Volunteers provide food, veterinary care and spay or neuter surgery, and animals are housed at a SHARET shelter near Yantis until adopted or fostered. Wood County has no public animal shelter, so the group relies on donations, and it also supplies pet food to households when possible.",
+  "about": "Safe Haven Animal Rescue of East Texas, known as SHARET, is a woman-owned nonprofit in Yantis, Texas that rescues and cares for abandoned, lost and abused dogs and cats of Wood County and nearby areas. It works to cut the repopulation of unwanted animals through spaying and neutering. Its site has an adoption page with pets to view, a blog and a PayPal donation page.",
   "services": [
    "spay/neuter",
    "pet food assistance"
+  ],
+  "process": [
+   "View the available pets on the adoption page",
+   "Contact the rescue about an animal",
+   "Meet the pet",
+   "Adopt"
   ]
  },
  {
@@ -21621,7 +21663,7 @@
   "city": "Pattison",
   "ein": "832129560",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Belle's Buds Rescue",
   "url": "https://www.bellesbudsrescue.org/",
@@ -21630,44 +21672,73 @@
   "zip": "77423",
   "nonprofit": "501(c)(3)",
   "founded": 2018,
-  "animals": "Dogs"
+  "animals": "Dogs",
+  "about": "Belle's Buds Rescue is a foster-based 501(c)(3) dog rescue established in October 2018 and founded in honor of a dog named Belle. It does not run a shelter, so people meet dogs at their foster homes, and it lists adoptable dogs in Texas and in the Northeast. Adopters apply, complete a phone interview, meet the foster family and accept a home visit or home photos. Some dogs can be fostered to adopt.",
+  "foster_based": true,
+  "focus": "Foster-based dog rescue with dogs in Texas and the Northeast",
+  "adopt_url": "https://www.bellesbudsrescue.org/adopt",
+  "apply_url": "https://www.bellesbudsrescue.org/adopt",
+  "home_visit": true,
+  "trial_adoption": "Foster-to-adopt arrangements are often possible",
+  "meet": "Meet-and-greet with the dog's foster family at an agreed place and time.",
+  "process": [
+   "Submit an adoption application",
+   "Phone interview after review",
+   "Meet and greet with the foster family",
+   "Home visit, or photos of your home and yard if a visit is not possible",
+   "Adopt, or foster to adopt"
+  ]
  },
  {
   "state": "TX",
   "city": "Queen City",
   "ein": "933997228",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Lucky U Rescue",
   "url": "https://www.luckyurescue.org/",
   "animals": "Dogs, Cats",
   "email_main": "luckyurescue@gmail.com",
   "phone": "817-266-6094",
-  "focus": "Strays rescued from the streets and rural dumping areas around Queen City"
+  "focus": "Strays rescued from the streets and rural dumping areas around Queen City",
+  "about": "Lucky U Rescue is a Queen City, Texas rescue that finds homes for dogs and cats, with available pets listed on Petfinder. It takes applications to foster or adopt, then arranges a meet and greet in person or by video before an animal goes home. Donations pay for veterinary care, food and safe shelter for animals as they heal.",
+  "adopt_url": "https://www.luckyurescue.org/adopt",
+  "apply_url": "https://www.luckyurescue.org/adopt",
+  "process": [
+   "Submit the online application",
+   "Meet and greet in person or by video",
+   "Take your new companion home if it is a good fit"
+  ]
  },
  {
   "state": "TX",
   "city": "Paige",
   "ein": "392953106",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Bastrop Animal Rescue Kennels (BARK)",
   "url": "https://www.bastropanimalrescuekennels.org/",
   "animals": "Dogs",
-  "focus": "Medium and large breed dogs",
+  "focus": "Medium to large breed dogs",
   "serves": "Bastrop County, Texas",
   "founded": 2019,
   "email_main": "barkbark@fastmail.com",
-  "about": "Bastrop Animal Rescue Kennels, called BARK, is a small Texas dog rescue focused on medium and large breed dogs. Its founders began rescuing in 2019 and the group provides shelter, rehabilitation and care before connecting dogs with permanent homes, working with local animal control and other nonprofits. Its leadership team also plans deeper collaboration with area welfare groups to address the stray dog problem in Bastrop County."
+  "about": "Bastrop Animal Rescue Kennels focuses on medium and large breed dogs, giving them shelter, rehabilitation and care while connecting them to permanent homes. It works with local animal control and other nonprofits and has been rescuing since 2019, with rescue dogs living in foster homes. Contact is by email.",
+  "foster_based": true,
+  "process": [
+   "Contact the rescue by email about a dog",
+   "Meet the dog",
+   "Adopt"
+  ]
  },
  {
   "state": "TX",
   "city": "Port Neches",
   "ein": "920902084",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Friends of Ferals TNR and Cat Rescue",
   "url": "https://friendsofferalstx.org/",
@@ -21689,14 +21760,23 @@
   "city": "Robinson",
   "ein": "995124036",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Bee's Village Animal Rescue",
   "url": "https://beccabeesvillage.wixsite.com/home",
   "animals": "Dogs, Cats",
   "serves": "McLennan County, Texas",
   "email_main": "becca.beesvillage@gmail.com",
-  "about": "Bee's Village Animal Rescue serves McLennan County, Texas and rescues dogs and cats that have been abandoned, neglected or abused, with a focus on rehabilitating both their physical and emotional health. The group raises awareness, fundraises and finds forever homes, and it posts adoption stories on its website. Adopters complete an online adoption application and sign an adoption contract, and owners can request surrender through a form."
+  "about": "Bee's Village Animal Rescue serves McLennan County, Texas and rescues dogs and cats that have been abandoned, neglected or abused, with a focus on rehabilitating both their physical and emotional health. The group raises awareness, fundraises and finds forever homes, and it posts adoption stories on its website. Adopters complete an online adoption application and sign an adoption contract, and owners can request surrender through a form.",
+  "process": [
+   "Look at the animals listed as currently available",
+   "Submit the adoption application",
+   "Meet the animal",
+   "Adopt"
+  ],
+  "services": [
+   "microchipping"
+  ]
  },
  {
   "state": "TX",
@@ -21768,7 +21848,7 @@
   "city": "Robert Lee",
   "ein": "843459766",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "CMC2 Rescue and Transport",
   "url": "https://www.cmc2rescue.com/",
