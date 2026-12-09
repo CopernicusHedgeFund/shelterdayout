@@ -1329,15 +1329,17 @@
  },
  {
   "date": "2026-12-09",
-  "state": "AZ, WV",
-  "step": "lane 7: no todo, guessed or reread groups left; enrich pass on AZ",
+  "lane": 7,
+  "states": [
+   "AZ",
+   "WV"
+  ],
+  "step": "enrich",
   "groups_checked": 52,
-  "records_saved": 52,
-  "with_page": null,
-  "name_only": 0,
-  "existing": 0,
-  "skipped": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "records_updated": 28,
   "todo_left": 0,
-  "note": "52 AZ thin records re-read from pre-read parts (parts 3-25), 44 got new fields (contacts, links, fees, events, steps), all marked enrich_done; WV has nothing left"
+  "note": "No todo, guessed or reread groups left in AZ or WV. All 52 remaining AZ thin records re-read from their pre-read parts; about 28 gained contacts, links, fees, events or steps, the rest had nothing more on their pages and carry a note. All marked enrich_done. HOLD left in place; no site build."
  }
 ]
