@@ -473,7 +473,7 @@
   "org": "Kitten Snatchers",
   "foster_based": true,
   "url": "https://kittensnatchers.org/",
-  "adopt_url": "https://kittensnatchers.org/",
+  "adopt_url": "https://kittensnatchers.org/available-cats",
   "apply_url": "https://kittensnatchers.org/about-us",
   "foster_url": "https://kittensnatchers.org/about-us",
   "animals": "Cats",
@@ -487,9 +487,17 @@
   "city": "Philadelphia",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "facebook_url": "https://www.facebook.com/kittensnatchersphilly/",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-09",
+  "process": [
+   "Search the list of available cats and kittens, ideally picking interest in at least two",
+   "Complete the adoption application naming the cats you like; approval can take up to 5 days",
+   "Meet the cat by video chat or in person, usually directly with its foster",
+   "Finalize the adoption with the foster"
+  ],
+  "email_main": "cats@kittensnatchers.org",
+  "donate_url": "https://kittensnatchers.org/"
  },
  {
   "org": "PURR - Philadelphia Urgent Rescue and Relief",
@@ -560,9 +568,43 @@
   "url": "https://farsaves.com/about/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "facebook_url": "https://www.facebook.com/FishtailsAnimalRescue",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-09",
+  "adopt_url": "https://farsaves.com/pets-for-adoption-2/",
+  "apply_url": "https://farsaves.com/apply-to-adopt/",
+  "foster_url": "https://farsaves.com/apply-to-foster/",
+  "donate_url": "https://farsaves.com/ways-to-donate/",
+  "events_url": "https://farsaves.com/events/",
+  "foster_based": true,
+  "founded": 2017,
+  "nonprofit": "501(c)(3)",
+  "serves": "Philadelphia and the tri-state area; adopts within 75 miles of Philadelphia",
+  "adopt_area_rule": "Adopts within 75 miles of Philadelphia",
+  "animals": "Dogs, Cats",
+  "focus": "Stray, shelter and medically at-risk animals",
+  "about": "Fishtails Animal Rescue is a foster-based 501(c)(3) in Philadelphia, founded in 2017 as the rescue arm of Fishtown Animal Hospital. It pulls stray, abandoned and shelter animals, including ones with medical needs, gives them veterinary treatment and places them in foster homes until they are adopted. It also runs the Fighting Chance Fund, which helps owners with emergency vet bills so pets are not surrendered.",
+  "process": [
+   "Browse the available pets and complete the adoption application",
+   "Applications are reviewed within 72 hours",
+   "After approval, a virtual or in-person meet and greet is scheduled with the pet",
+   "Complete the adoption; pets go home vaccinated, microchipped, spayed or neutered if age-appropriate, and on flea and heartworm preventatives"
+  ],
+  "included": [
+   "Vaccinations",
+   "Microchip",
+   "Spay/neuter if age-appropriate",
+   "Flea and heartworm preventatives"
+  ],
+  "requirements": [
+   "Adopter spays or neuters within 2 months after the animal reaches 6 months if not yet done",
+   "Adopter handles vaccine boosters for pets under 16 weeks"
+  ],
+  "meet": "Virtual or in-person meet and greet with the foster after approval; seasonal adoption events at Fishtails Animal Hospital in Philadelphia.",
+  "services": [
+   "Emergency vet-cost assistance (Fighting Chance Fund)"
+  ],
+  "foster_terms": "Fosters get medical care through the group's veterinary hospital and supplies from donations; fosters handle transport to vet visits."
  },
  {
   "org": "Erie Animal Network",
@@ -757,8 +799,17 @@
   "focus": "Doberman Pinschers",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "apply_url": "https://www.joyfuldoberman.org/adoptable-dogs",
+  "donate_url": "https://www.joyfuldoberman.org/donate",
+  "events_url": "https://www.joyfuldoberman.org/events",
+  "founded": 2020,
+  "nonprofit": "501(c)(3)",
+  "serves": "Lancaster County and the Susquehanna Valley, Pennsylvania",
+  "special": "Dogs from shelters and owner surrenders; some need training or weight loss",
+  "about": "Joyful Doberman Rescue of PA is a 501(c)(3) Doberman rescue in Lancaster, Pennsylvania, started in March 2020 by a husband and wife and now run by about 12 volunteers. It describes itself as the only Doberman rescue based in Lancaster County and the Susquehanna Valley. It rescues, cares for and rehomes Dobermans, takes dogs from shelters and owner surrenders, lists each adoptable dog with notes on kids, dogs and cats, and takes adoption applications online.",
+  "surrender": "Has a surrender page for owners giving up a Doberman"
  },
  {
   "org": "Harlow's Haven Cat Rescue",
@@ -860,9 +911,36 @@
   "phone": "484-597-4887",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "facebook_url": "https://www.facebook.com/aunthelenscatsinneed/",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-09",
+  "adopt_url": "https://www.ahcinf.org/adoption",
+  "apply_url": "https://www.ahcinf.org/adoption",
+  "donate_url": "https://www.ahcinf.org/donate",
+  "foster_based": true,
+  "about": "Aunt Helen's Cats in Need is a volunteer network of trappers and fosters in Bethlehem, Pennsylvania that serves Lehigh and Northampton Counties. It is not a shelter. Its main work is trap-neuter-return and low-cost spay/neuter for community cats, with limited rescue of orphan kittens and cats other groups cannot take, and adoption of the adoptable ones into indoor homes through a short online application.",
+  "process": [
+   "Submit the online adoption application with household, pet and reference details",
+   "Applications take 24 to 72 hours to process",
+   "Provide landlord permission if renting, and vet records for current pets",
+   "Meet the cat at a monthly adoption day or at a home meet and greet, then adopt"
+  ],
+  "fees": "$150 adoption fee, sometimes reduced or waived by a sponsor; barn cats have no fee but need a minimum 3-week acclimation commitment",
+  "requirements": [
+   "Indoor-only cats",
+   "No declawing",
+   "One reference from someone outside the household",
+   "Landlord approval or lease if renting",
+   "Current cats up to date on vaccines unless waived",
+   "Contact the rescue first if you cannot keep the cat"
+  ],
+  "meet": "Meet and greets on the first Sunday of the month 11am to 2pm at the adoption day, or at your home during the week for approved applicants.",
+  "hours": "First Sunday of the month, 11am-2pm adoption day",
+  "services": [
+   "Trap-neuter-return",
+   "Low-cost spay/neuter access",
+   "Emergency medical assistance fund"
+  ]
  },
  {
   "org": "Good Old Tails Senior Animal Rescue",
@@ -873,9 +951,17 @@
   "focus": "Senior dogs and cats",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "facebook_url": "https://www.facebook.com/goodoldtails",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-09",
+  "adopt_url": "https://www.goodoldtails.org/ourdogs",
+  "apply_url": "https://www.goodoldtails.org/dog-adoption-application",
+  "volunteer_url": "https://www.goodoldtails.org/volunteer",
+  "donate_url": "https://www.goodoldtails.org/donate",
+  "foster_based": true,
+  "founded": 2015,
+  "serves": "Southern Pennsylvania and Northern Maryland around Hanover, PA",
+  "about": "Good Old Tails Senior Animal Rescue is a non-profit senior dog and cat rescue based in Hanover, Pennsylvania, founded in 2015. It focuses on older animals that are often overlooked in shelters, keeps them in foster homes, and places them with families in southern Pennsylvania and northern Maryland. Some seniors may stay with their fosters for life. Separate dog and cat adoption applications are on its site."
  },
  {
   "org": "Molly's Place Rescue",
@@ -899,11 +985,53 @@
   "email_main": "mostlymuttz@gmail.com",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "mailing": "PO Box 406, Gilbertsville, PA 19525",
   "zip": "19525",
   "facebook_url": "http://www.facebook.com/mostlymuttz",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-09",
+  "adopt_url": "https://www.mostlymuttz.org/available-dogs",
+  "apply_url": "https://www.mostlymuttz.org/adoption-application",
+  "foster_url": "https://www.mostlymuttz.org/foster",
+  "donate_url": "https://www.mostlymuttz.org/donate",
+  "events_url": "https://www.mostlymuttz.org/upcoming-events",
+  "foster_based": true,
+  "focus": "Special-needs and medical dogs plus easier-to-place dogs, mixed breeds",
+  "founded": 2013,
+  "nonprofit": "501(c)(3)",
+  "about": "Mostly Muttz Rescue is an all-volunteer dog rescue near Pottstown, Pennsylvania, started in 2013 by a mother and daughter. It takes in mixed-breed dogs, including those with life-long special needs or acute medical needs as well as healthier dogs that are easier to place. Dogs live in foster homes until adopted, and the group says it has saved more than 3,500 dogs. Adopters can adopt a rescue dog after an application, reference and vet checks and a home visit, and the group offers support after the adoption.",
+  "process": [
+   "Pick a dog from the Available Dogs page and submit the adoption application",
+   "A volunteer reviews it within about 72 hours, contacting your vet and references",
+   "A home visit (mostly virtual) is scheduled with all household members present",
+   "After approval you get the foster's contact, arrange a meeting and sign the adoption contract",
+   "Pay the adoption fee in full at the adoption"
+  ],
+  "fees": "Puppies (8 weeks to 1 year) $525; adults (1 year and older) $475; Senior Soulmates discount $275 for adopters 65+ adopting a dog 8 or older",
+  "fee_table": [
+   {
+    "who": "Puppies 8 weeks to 1 year",
+    "fee": "$525"
+   },
+   {
+    "who": "Adults 1 year and older",
+    "fee": "$475"
+   },
+   {
+    "who": "Senior Soulmates (adopter 65+, dog 8+)",
+    "fee": "$275"
+   }
+  ],
+  "requirements": [
+   "Vet reference",
+   "Personal references",
+   "Home visit with all household members present"
+  ],
+  "home_visit": true,
+  "meet": "After approval the dog's foster home arranges a meeting; adopters travel to the agreed location, and the group does not deliver or hold dogs. A Meet_Me program lets people talk to a foster or meet a dog before applying.",
+  "foster_terms": "Fosters get food, crates, toys and bowls, and the rescue pays routine and emergency vet care and medications.",
+  "placed": "More than 3,500 dogs",
+  "surrender": ""
  },
  {
   "org": "Hand2Paw",
@@ -1531,7 +1659,7 @@
   "ein": "455349700",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "url": "http://www.saintlybernards.net/",
   "adopt_url": "http://www.saintlybernards.net/adoptable-saints",
   "apply_url": "http://www.saintlybernards.net/adoptions/adoption-application",
@@ -1545,7 +1673,7 @@
   "about": "Saintly Bernards Rescue is a nonprofit based in Ambler that rescues and rehomes Saint Bernards. It has a foster family program, publishes breed information and training advice for adopters, and warns would-be adopters that the breed is not right for everyone. It does not take in dogs with any aggressive behavior, and any Saint Bernard offered for surrender must pass a temperament test before it is accepted.",
   "mailing": "PO Box 752, Ambler, PA",
   "facebook_url": "https://www.facebook.com/pages/Saintly-Bernards-Rescue/10150122669300417",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-09"
  },
  {
   "ein": "203840638",
