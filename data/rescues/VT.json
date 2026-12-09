@@ -230,12 +230,23 @@
   "city": "Wilmington",
   "url": "https://www.canineprotectionleague.com",
   "animals": "Dogs",
-  "focus": "Rescue, restore, rehome",
-  "about": "Canine Protection League is a dog rescue in Wilmington, Vermont whose motto is rescue, restore, rehome. Its website links to available dogs, adoption and volunteer sign-up, and donation options, and it is incorporated in Montpelier, Vermont.",
+  "focus": "rescue, restore, rehome",
+  "about": "Canine Protection League is a dog rescue listed in Wilmington, Vermont and incorporated in Montpelier, with the motto rescue, restore, rehome. Adoptable dogs are shown on an Adopt-a-Pet listing the site links to, and adopters fill out an online application form. The group is recruiting volunteers across many skills, including fostering, transport, home visits, client follow-up and vet tech work, and takes donations through its site.",
   "state": "VT",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://form.jotform.com/200961378131149",
+  "volunteer_roles": [
+   "fostering",
+   "transport",
+   "transport coordination",
+   "house visits",
+   "client follow-up",
+   "vet tech",
+   "photography",
+   "grooming"
+  ]
  },
  {
   "ein": "844130557",
@@ -324,15 +335,39 @@
   "org": "Friends of Duke Rescue",
   "city": "St. Albans",
   "url": "https://www.friendsofdukerescue.org",
-  "adopt_url": "https://www.friendsofdukerescue.org/adoption",
+  "adopt_url": "https://www.friendsofdukerescue.org/adopt",
   "apply_url": "https://www.friendsofdukerescue.org/adopt",
   "foster_url": "https://www.friendsofdukerescue.org/foster",
   "volunteer_url": "https://www.friendsofdukerescue.org/volunteer",
   "animals": "Dogs, Cats",
   "state": "VT",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_based": true,
+  "focus": "foster-based rescue of strays, neglect cases, rehomed pets and dogs from southern kill shelters",
+  "serves": "Northern Vermont",
+  "founded": 2022,
+  "nonprofit": "501(c)(3)",
+  "about": "Friends of Duke Rescue is a foster-based animal rescue in St. Albans, Northern Vermont, set up in 2022 and run by a team of about ten people. It takes in strays, abuse and neglect cases, pets that need rehoming, and dogs saved from kill shelters in the south, and arranges medical care, foster homes and adoption. It is a registered 501(c)(3) funded by sponsorships and donations, and it also works on education, spay/neuter and animal welfare legislation. Adopters apply online, are matched to an animal and meet it before taking it home.",
+  "process": [
+   "Fill out the foster/adopt application and wait for approval",
+   "Reach out about the pet you like; the rescue may match you with a different animal that suits your household",
+   "Meet and greet with the chosen animal",
+   "Sign the adoption contract and pay the adoption fee in full, then take your pet home"
+  ],
+  "requirements": [
+   "approved adoption application",
+   "signed adoption contract",
+   "adoption fee paid in full"
+  ],
+  "meet": "The rescue sets up a meet and greet for the animal it matches you with.",
+  "donate_url": "https://www.friendsofdukerescue.org/donate",
+  "services": [
+   "sponsorship program",
+   "foster program",
+   "volunteer program"
+  ]
  },
  {
   "ein": "030217066",

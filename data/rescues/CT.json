@@ -2373,9 +2373,22 @@
   "org": "All About the Dogs Rescue",
   "city": "New Milford",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
-  "url": "https://allaboutthedogs2022.rescueme.org/"
+  "url": "https://allaboutthedogs2022.rescueme.org/",
+  "animals": "Dogs",
+  "focus": "dogs pulled from high-kill shelters and dogs from families who can no longer keep them",
+  "serves": "Connecticut (Litchfield County)",
+  "about": "All About the Dogs Rescue is a foster-based dog rescue in New Milford, Connecticut. It takes dogs from high-kill shelters where they are at risk of euthanasia, and dogs from families who can no longer care for them. Every dog gets a veterinary exam, full vaccinations and spay or neuter surgery before adoption, and lives in a foster home until adopted. Its adoptable dogs are posted on its Rescue Me page, with a contact link for each dog. People looking to adopt a rescue dog in Litchfield County can start there.",
+  "foster_based": true,
+  "adopt_url": "https://allaboutthedogs2022.rescueme.org/",
+  "included": [
+   "veterinary exam",
+   "vaccinations",
+   "spay/neuter"
+  ],
+  "sources": "high-kill shelters and owner surrenders",
+  "meet": "Dogs live in foster homes; use the Details/Contact link on each dog's listing."
  },
  {
   "ein": "334250148",
@@ -3818,7 +3831,6 @@
   "url": "https://www.outriderdogs.com/",
   "email_main": "rehab@outriderdogs.com",
   "phone": "860-543-3759",
-  "from_guess": true,
-  "reread": true
+  "from_guess": true
  }
 ]
