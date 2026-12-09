@@ -446,5 +446,14 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "lane 19: no todo rows in VA MD MT NH AK. 0 guessed. 5 second reads still open (VA 3: 540796610, 541896211, 813232722; MD 2: 208218616, 933331218): their pre-read pages are empty (1-76 chars); I did not dispatch the page reader since it was refused for this lane on the previous run. searches run: 0"
+ },
+ {
+  "date": "2026-12-09",
+  "states": "VA MD MT NH AK",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 19 done: no todo rows in VA MD MT NH AK; no searches run. Left alone (outside this lane prompt): second reads VA 3, MD 12, MT 1, NH 4, AK 1 and thin records to enrich VA 55, MD 29, MT 7, NH 9, AK 4."
  }
 ]
