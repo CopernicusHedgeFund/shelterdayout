@@ -327,8 +327,9 @@
   "city": "Mount Laurel",
   "ein": "415278201",
   "status": "done",
-  "note": "guessed site read 2026-12-08: cat sanctuary that also adopts out some cats; thin record saved",
-  "from_guess": true
+  "note": "Site: sanctuary for unadoptable cats, barn still being built and not taking cats; not an adoption rescue",
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "EMPATH PROJECT",
@@ -388,7 +389,8 @@
   "name": "ALL FUR ONE PET RESCUE & ADOPTIONS",
   "city": "Toms River",
   "ein": "831926624",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "BIG EAST AKITA RESCUE INC",
@@ -2308,7 +2310,9 @@
   "name": "SHELTER SHOWCASE A NJ NONPROFIT CORPORATION",
   "city": "Bloomfield",
   "ein": "200979878",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Site is a frames page with no readable text; nothing to add"
  },
  {
   "name": "HAPPILY EVER AFTER FARM",
@@ -3400,7 +3404,8 @@
   "name": "WIGGLEBUTT RESCUE",
   "city": "Howell",
   "ein": "823527575",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LAWNS TO LAPS CAT RESCUE",
@@ -3668,7 +3673,9 @@
    "adoptapet.com",
    "causeiq.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Pre-read pages hold almost no text; nothing more to add"
  },
  {
   "name": "GYPSY ROSE ANIMAL FOUNDATION",
@@ -3686,7 +3693,8 @@
   "name": "STRAYING ALIVE CAT RESCUE INC",
   "city": "Mullica Hill",
   "ein": "862005931",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "NORTH BRUNSWICK HUMANE ASSOCIATION",
@@ -3862,7 +3870,8 @@
   "name": "BEACON OF HOPE ANIMAL RESCUE",
   "city": "Pittstown",
   "ein": "932792601",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LOST PAWS ANIMAL RESCUE INC",
@@ -4448,7 +4457,8 @@
   "name": "WOOF LOVE ANIMAL RESCUE INC",
   "city": "Collingswood",
   "ein": "822474482",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "BEST FRIEND DOG AND ANIMAL ADOPTION INC",
@@ -4834,8 +4844,9 @@
   "ein": "841884177",
   "status": "done",
   "q": 2,
-  "note": "own site tommyscatsnj.org found in search; page reader dispatch was blocked this run, record saved with url and reread:true",
-  "reread_done": true
+  "note": "Site gives no adoption steps; mainly trap-neuter-return",
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "PEACE LOVE FARM",
@@ -4895,7 +4906,8 @@
   "name": "SAVING ALL PAWS NORTH JERSEY INC",
   "city": "Kinnelon",
   "ein": "814985207",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ONE SWEET WORLD INC",
@@ -4913,7 +4925,8 @@
   "name": "SAVE THE SATOS",
   "city": "Lk Hopatcong",
   "ein": "834429534",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FELINES FOR ADOPTION CAT RESCUE",
@@ -5806,7 +5819,9 @@
   "name": "MID ATLANTIC BASSET HOUND RESCUE INC",
   "city": "Washington",
   "ein": "260703695",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Site gives no contact or application link on the pages read"
  },
  {
   "name": "POTBELLY HAVEN AT COLOR OF HEAVEN FARM A NJ NONPROFIT CORPORATION",
@@ -5910,7 +5925,8 @@
   "name": "JONAHS ARK ANIMAL RESCUE",
   "city": "Whiting",
   "ein": "812479724",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "RESCUE ME INC",
@@ -7219,7 +7235,8 @@
   "name": "SEA ISLE CITY CATS INC",
   "city": "Sea Isle City",
   "ein": "331326685",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "THE COW SANCTUARY INC",
@@ -7483,7 +7500,8 @@
   "name": "HEAD START ANIMAL RESCUE",
   "city": "Westville",
   "ein": "992790250",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ROGERS RESCUES INC",

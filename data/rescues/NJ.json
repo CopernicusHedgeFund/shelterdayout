@@ -779,8 +779,12 @@
   ],
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "hours": "The Crooked Tail thrift shop (rescue headquarters) is open every day 11am-2pm",
+  "volunteer_roles": [
+   "thrift shop volunteer"
+  ]
  },
  {
   "ein": "331489150",
@@ -1624,8 +1628,14 @@
   "about": "Jonah's Ark Animal Rescue is a volunteer-based group in Whiting, New Jersey that rescues working-class dogs from overcrowded high-kill shelters and from owner-surrendered or abandoned situations. It works with a network of foster caregivers, local veterinarians and trainers, and plans to give adopters information on owning a working dog, training and spay and neuter resources. The founders started it after seeing how animals helped their son, Jonah, who has special needs.",
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "founded": 2016,
+  "nonprofit": "501(c)(3)",
+  "services": [
+   "adopter guidance on owning a working dog",
+   "spay/neuter resources"
+  ]
  },
  {
   "ein": "812856327",
@@ -1786,8 +1796,14 @@
   "about": "Saving All Paws North Jersey, also called Friends of Kinnelon Animals, is a 501(c)(3) in Kinnelon, New Jersey that rescues animals from abusive, neglectful or endangering situations or danger of euthanasia. It also shelters found animals, places adoptable rescued animals in permanent homes, promotes spaying and neutering, and helps owners search for lost pets.",
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "founded": 2018,
+  "services": [
+   "found-animal sheltering",
+   "spay/neuter education",
+   "lost-pet search help"
+  ]
  },
  {
   "ein": "815320821",
@@ -1886,7 +1902,7 @@
   "foster_url": "https://woofloverescue.org/foster/",
   "animals": "Dogs",
   "focus": "Dogs and puppies placed from foster homes",
-  "serves": "South Jersey",
+  "serves": "South Jersey, with adoptions in NJ, PA and DE",
   "about": "Woof Love Rescue is a volunteer-run, foster-based dog rescue in South Jersey that cares for unwanted, abandoned, stray and neglected dogs and puppies. Each month it brings a selection of dogs into private foster homes, where they settle in, are checked for health and temperament, and are socialized. Once the needs of each dog are understood, available dogs are posted on its Facebook group and on Petfinder and applications are taken to make matches based on what each dog needs.",
   "process": [
    "Join the Facebook group or watch Petfinder for newly listed dogs, usually near the end of the week the dogs arrive",
@@ -1903,8 +1919,14 @@
   ],
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "info4WoofLoveRescue@gmail.com",
+  "adopt_area_rule": "Adopters must live within three hours of its foster homes, mostly South Jersey (NJ, PA, DE adoption area)",
+  "requirements": [
+   "application matched to each dog's needs",
+   "phone interview with an adoption coordinator before approval"
+  ]
  },
  {
   "ein": "822627297",
@@ -2136,8 +2158,11 @@
   ],
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "phone": "732-255-3871",
+  "address": "1747 Hooper Avenue, Ste 11, Silverton (Toms River), NJ 08753",
+  "zip": "08753"
  },
  {
   "ein": "832422267",
@@ -2258,8 +2283,9 @@
   "foster_terms": "Rescue provides the dog, food, crate, collar and leash, and medical care",
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "meet": "Visit its Dog Adoption Center in Jefferson, NJ, or browse the adoptable dogs list on its site"
  },
  {
   "ein": "844952911",
@@ -2634,8 +2660,10 @@
   ],
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_url": "https://strayingalivecatrescue.com/about-us",
+  "volunteer_url": "https://strayingalivecatrescue.com/contact-us"
  },
  {
   "ein": "883479962",
@@ -2851,8 +2879,11 @@
   ],
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "adopt_url": "https://www.AdoptaPet.com/shelter221404-pets.html",
+  "mailing": "P.O. Box 32, Pittstown, NJ 08867",
+  "zip": "08867"
  },
  {
   "ein": "933287424",
@@ -2997,8 +3028,22 @@
   ],
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.headstartanimalrescue.org/services",
+  "fees": "Kittens $125, adult cats $85",
+  "fee_table": [
+   {
+    "who": "Kittens",
+    "fee": "$125"
+   },
+   {
+    "who": "Adult cats",
+    "fee": "$85"
+   }
+  ],
+  "meet": "Approved applicants are invited to a meet-and-greet with the cat before adoption",
+  "foster_url": "https://www.headstartanimalrescue.org/about"
  },
  {
   "ein": "994941380",
@@ -3149,8 +3194,14 @@
   "special": "Offers help to Basset owners so dogs can stay in their homes",
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "founded": 2007,
+  "services": [
+   "help for Basset Hound owners so dogs stay in their homes",
+   "spay/neuter education",
+   "placement help for shelters with Basset Hounds"
+  ]
  },
  {
   "ein": "465648065",
@@ -3237,8 +3288,14 @@
   ],
   "state": "NJ",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "founded": 2017,
+  "services": [
+   "transport for other rescues",
+   "home visits for other rescues",
+   "fostering other rescues' animals"
+  ]
  },
  {
   "ein": "273786161",
