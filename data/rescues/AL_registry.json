@@ -809,7 +809,9 @@
   "name": "ROCK CREEK RESCUE",
   "city": "Owens X Rds",
   "ein": "392419716",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "browser pass: site shows a placeholder phone (555) 123-PETS, so no phone or email saved"
  },
  {
   "name": "LAND OF LOVE RESCUE",
@@ -857,9 +859,10 @@
   "city": "Adamsville",
   "ein": "393695501",
   "status": "done",
-  "note": "boarding and daycare business with a Rescue Center menu; rescue page not yet read (reread)",
+  "note": "browser pass: site is a boarding and pet-sitting business (Human/pet BNB, pet-only boarding); no adoption pages seen, record left as it was",
   "from_guess": true,
-  "q": 1
+  "q": 1,
+  "render_done": true
  },
  {
   "name": "JOHNSON MISFIT RESCUE",
@@ -1413,7 +1416,9 @@
   "name": "END OF THE LINE FELINE SANCTUARY",
   "city": "Langston",
   "ein": "461871037",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "render_done": true,
+  "note": "browser pass: small site, no adoption steps or fees published"
  },
  {
   "name": "HELPING ANIMALS GREAT AND SMALL",
@@ -1632,7 +1637,9 @@
   "name": "PETS ARE WORTH SAVING IN ALABAMA",
   "city": "Montgomery",
   "ein": "472287485",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "browser pass: small site, no adoption steps or fees published"
  },
  {
   "name": "NORTHWEST ALABAMA SPAY AND NEUTER ASSISTANCE",
@@ -2995,7 +3002,9 @@
   "name": "TAILS FROM ALABAMA",
   "city": "Bessemer",
   "ein": "851224638",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "browser pass: home page only, no adoption steps or fees; contact email looked personal so not saved"
  },
  {
   "name": "SECOND CHANCE FREEDOM RANCH INC",
@@ -3084,7 +3093,9 @@
   "name": "NORTH ALABAMA ANIMAL WARRIORS",
   "city": "Athens",
   "ein": "861410955",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "browser pass: group helps owners of chained dogs with shelter, food and spay/neuter in Limestone County; not an adoption rescue, record left as it was"
  },
  {
   "name": "HOOF OR PAW",
@@ -3144,13 +3155,17 @@
   "name": "LOVES DOGS",
   "city": "Saraland",
   "ein": "873050492",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "browser pass: adopt page read"
  },
  {
   "name": "LOVE HOPE AND PAWS DOG RESCUE",
   "city": "Chelsea",
   "ein": "873615122",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "browser pass: single link page read"
  },
  {
   "name": "SERENITY ANIMAL FARM INC",
@@ -3210,7 +3225,9 @@
   "name": "DOG MINISTRY",
   "city": "Opelika",
   "ein": "881106668",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "browser pass: Guatemala-focused dog ministry, no adoption pages; record left as it was"
  },
  {
   "name": "MOBILE BAY CATS",
@@ -3301,7 +3318,9 @@
   "name": "WEST ALABAMA RESCUE",
   "city": "Eldridge",
   "ein": "883852443",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "browser pass: site is generic charity boilerplate with no adoption, foster or animal pages; record left as it was"
  },
  {
   "name": "ANGEL CAT RESCUE INC",
@@ -3547,7 +3566,9 @@
   "name": "RUTH S DOG HOUSE INC",
   "city": "Springville",
   "ein": "932542042",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "browser pass: pages only embed Shelterluv listings, no text; record left as it was"
  },
  {
   "name": "LEND-A-PAW",

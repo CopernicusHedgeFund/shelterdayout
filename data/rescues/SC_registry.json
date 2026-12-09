@@ -1368,7 +1368,8 @@
   ],
   "from_guess": true,
   "reread_done": true,
-  "note": "second read returned only the page title (script-built site); record kept as name, site and what the title says"
+  "note": "browser pass: read from home page text",
+  "render_done": true
  },
  {
   "name": "MEDUSAS SANCTUARY CO",
@@ -2392,7 +2393,9 @@
    "own-site: pawmettolifeline.org",
    "adoptapet.com",
    "bestfriends.org"
-  ]
+  ],
+  "render_done": true,
+  "note": "second read from pre-read pages"
  },
  {
   "name": "SILVER LINING MINISTRIES",
@@ -3519,7 +3522,9 @@
   "city": "Woodruff",
   "ein": "833594679",
   "status": "done",
-  "q": 3
+  "q": 3,
+  "render_done": true,
+  "note": "browser pass: record already complete, pages add nothing new"
  },
  {
   "name": "MARION SC SHELTER FRIENDS",

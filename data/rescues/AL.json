@@ -110,8 +110,38 @@
   "url": "https://rockcreekrescue.org",
   "state": "AL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "animals": "Dogs",
+  "focus": "dogs of all breeds and backgrounds, no-kill",
+  "about": "Rock Creek Rescue is a dog rescue in Owens Cross Roads, Alabama, run as a 501(c)(3) nonprofit that grew from a one-person effort. It judges dogs by personality instead of breed, keeps them in foster homes while they wait, and lists each dog's age, size, temperament and what it is good with. The group describes a no-kill approach and is planning a facility with dog cottages, a play yard and an intake and grooming area. Adopters apply online and agree to follow-up check-ins after adoption.",
+  "nonprofit": "501(c)(3)",
+  "fees": "Adoption fee shown on the group's current dog listing: $100",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip"
+  ],
+  "requirements": [
+   "application with home and yard details, household and other pets, and veterinarian information",
+   "two personal references",
+   "agree to monthly home visits or virtual check-ins for the first 90 days",
+   "agree not to re-home the dog and to contact the rescue if you can no longer keep it"
+  ],
+  "home_visit": true,
+  "return_policy": "Adopters agree to contact Rock Creek Rescue for re-intake if they can no longer care for the animal.",
+  "process": [
+   "Browse the dogs on the Our Friends page",
+   "Submit the online adoption application with home, pet experience, veterinarian and reference details",
+   "Adoption counselors review the application and match the dog to the family",
+   "Pay the adoption fee, which covers spay/neuter, vaccinations and microchip, and agree to 90 days of check-ins"
+  ],
+  "adopt_url": "https://rockcreekrescue.org/adoptions",
+  "apply_url": "https://rockcreekrescue.org/volunteer",
+  "foster_url": "https://rockcreekrescue.org/volunteer",
+  "volunteer_url": "https://rockcreekrescue.org/volunteer",
+  "donate_url": "https://rockcreekrescue.org/donate",
+  "special": "dogs placed through foster homes"
  },
  {
   "ein": "412930014",
@@ -222,13 +252,17 @@
   "city": "Langston",
   "url": "https://endofthelinefelinesanctuary.org",
   "animals": "Cats",
-  "phone": "256-656-8384",
+  "phone": "(256) 656-8384",
   "email_main": "cats@endofthelinefelinesanctuary.org",
   "nonprofit": "501(c)(3)",
   "state": "AL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "focus": "senior, special-needs and feral cats; sanctuary with adoption",
+  "about": "End of the Line Feline Sanctuary is a cat rescue in Langston, in rural northeast Alabama, set on two fenced acres of woodland. It takes in abused, neglected and abandoned cats, cats with special needs, and older or feral cats that few others will accept. Cats are offered for adoption where possible, and the rest live out their lives at the sanctuary. The group is a 501(c)(3) nonprofit that depends on donations and also breeds Shetland sheepdogs to help cover costs.",
+  "special": "old cats, feral cats, special-needs cats",
+  "serves": "northeast Alabama"
  },
  {
   "ein": "472287485",
@@ -240,8 +274,17 @@
   "nonprofit": "501(c)(3)",
   "state": "AL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Pets Are Worth Saving in Alabama, known as PAWS of Alabama, is a Montgomery animal group incorporated in 2003 that became a 501(c)(3) in 2014. It aims to rescue animals and place them in qualified homes, trap-neuter-return feral cats, and provide pet food to people who need it through a pet food pantry started in 2015. Its adoptable pets are listed through Petfinder, and it is looking for foster providers for dogs and cats and volunteers. A first animal sanctuary in Montgomery is a stated long-term goal.",
+  "focus": "rescue and placement, feral cat TNR, pet food pantry",
+  "services": [
+   "pet food pantry",
+   "trap-neuter-return for feral cats"
+  ],
+  "adopt_url": "https://www.petfinder.com/pet-search?shelter_id=AL404",
+  "email_main": "paws.alabama@gmail.com",
+  "foster_terms": "Looking for foster providers for dogs and cats"
  },
  {
   "ein": "473825023",
@@ -516,13 +559,26 @@
  {
   "ein": "851224638",
   "org": "Tails from Alabama",
-  "city": "Bessemer",
+  "city": "Birmingham",
   "url": "https://tailsfromalabama.com",
-  "animals": "Dogs, Cats",
+  "animals": "Dogs",
   "state": "AL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "focus": "shelter and stray dogs moved to rescue partners in Maine and other states",
+  "about": "Tails from Alabama is a dog rescue based in Birmingham, Alabama, founded in 2020 after about a decade of grassroots rescue work. It pulls strays, abandoned pets and shelter dogs from across the state, gives them veterinary care, spay/neuter, training when needed and foster homes, and has rescued more than 3,000 dogs and puppies. It usually has around 100 dogs in care. Most dogs travel by group transport to partner rescues, mainly Rescue Charlie's Friends in Maine, and some go to smaller rescues in New York, Ohio and Florida.",
+  "founded": 2020,
+  "placed": "more than 3,000 dogs and puppies rescued since 2020",
+  "sources": "stray, abandoned and shelter dogs from throughout Alabama",
+  "transport": "transports dogs to partner rescues, mainly Rescue Charlie's Friends in Maine, and also to rescues in New York, Ohio and Florida",
+  "included": [
+   "veterinary care",
+   "spay/neuter"
+  ],
+  "special": "accepts any age, breed, color or medical need",
+  "serves": "Alabama; dogs placed through partner rescues in Maine and other states",
+  "donate_url": "https://www.paypal.com/paypalme/tailsfromalabama"
  },
  {
   "ein": "853992659",
@@ -620,13 +676,32 @@
   "animals": "Dogs",
   "focus": "Nonprofit dog rescue with a pet food pantry",
   "services": [
-   "pet food pantry"
+   "pet food pantry",
+   "owner education",
+   "advocacy"
   ],
-  "about": "Loves Dogs is a nonprofit dog rescue organization in Saraland, Alabama that helps dogs, rescuers and owners. Its site has foster and adoption pages, a pet food pantry that owners can apply to for assistance, and owner resources such as dog-care guides and checklists.",
+  "about": "Loves Dogs is a nonprofit dog rescue in Saraland, Alabama that rescues dogs of different ages and breeds recovering from hard circumstances and matches them with homes through adoption and a foster network. Alongside rescue it runs a pet food and supplies pantry for owners in financial difficulty, advocates for spay and neuter, and publishes owner education to cut surrenders and fight cruelty. Adopters apply online, are interviewed, and have references checked before meeting the dog and signing a contract.",
   "state": "AL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://petstablished.com/adoption_form/58394/generic",
+  "foster_url": "https://lovesdogs.org/foster/",
+  "donate_url": "https://lovesdogs.org/donate/",
+  "email_main": "hello@lovesdogs.org",
+  "phone": "(512) 539-7547",
+  "nonprofit": "501(c)(3)",
+  "process": [
+   "Submit the online adoption application",
+   "Complete an interview",
+   "Application approval after the group checks references, including veterinarian and landlord",
+   "Sign the adoption contract, meet the dog, then pay the adoption fee"
+  ],
+  "requirements": [
+   "references checked: veterinarian, landlord and personal if needed",
+   "interview"
+  ],
+  "foster_terms": "Foster network matches dogs to foster homes; apply online"
  },
  {
   "ein": "873615122",
@@ -636,8 +711,27 @@
   "animals": "Dogs",
   "state": "AL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "focus": "sick and unwanted dogs",
+  "serves": "Chelsea, Alabama area",
+  "nonprofit": "501(c)(3)",
+  "about": "Love Hope and Paws Dog Rescue is a dog rescue in Chelsea, Alabama that rehomes sick and unwanted dogs and is a tax-deductible 501(c)(3). Its adoptable dogs are listed on Petfinder, and adopters and fosters apply through online Shelterluv forms. A free one-hour consultation with a dog trainer is offered to people adopting from the group. It also runs nail-trim and microchip events, accepts volunteers with a consent form, and takes spay and neuter certificate donations.",
+  "process": [
+   "See the adoptable dogs on the group's Petfinder page",
+   "Fill out the online adoption application",
+   "Use the free one-hour dog training consultation offered to adopters"
+  ],
+  "adopt_url": "https://www.shelterluv.com/matchme/adopt/LHP/Dog",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/LHP/Dog",
+  "foster_url": "https://www.shelterluv.com/matchme/foster/LHP/Dog",
+  "email_main": "lovehopepaws@gmail.com",
+  "phone": "(205) 503-1650",
+  "services": [
+   "nail trim and microchip events",
+   "spay/neuter certificate donations",
+   "free adopter training consultation"
+  ]
  },
  {
   "ein": "874482130",
@@ -4077,7 +4171,6 @@
   "addr_pass": "2026-12-08",
   "url": "https://www.gilleyspaws4pals.com/",
   "email_main": "gilleys.paws4pals@gmail.com",
-  "from_guess": true,
-  "reread": true
+  "from_guess": true
  }
 ]
