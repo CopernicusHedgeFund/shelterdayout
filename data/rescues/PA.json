@@ -5800,8 +5800,14 @@
   "url": "https://www.packlifedogrescue.org/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "animals": "Dogs",
+  "focus": "Working breeds; behavioral rehabilitation",
+  "phone": "717-706-4748",
+  "email_main": "info@packlifedogrescue.org",
+  "nonprofit": "501(c)(3)",
+  "about": "Pack Life Dog Rescue and Rehabilitation in Newville, Pennsylvania is a newer dog rescue that focuses on working breeds and on behavioral rehabilitation before placement. Its site describes a structured intake that observes each dog first, a decompression period, structure and training, and placement only when the dog is ready. It lists an Available Dogs page and a Join the Pack application, and says donation options are still opening."
  },
  {
   "ein": "462615497",
@@ -5897,8 +5903,54 @@
   "foster_based": true,
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "nonprofit": "501(c)(3)",
+  "founded": 2008,
+  "mailing": "P.O. Box 851, Berwick, PA 18603",
+  "zip": "18603",
+  "adopt_url": "https://www.haventohome.org/info/adoption",
+  "about": "Haven to Home Canine Rescue is a volunteer-run, foster-based dog rescue in Berwick, central Pennsylvania. Since June 2008 it says it has rescued and placed over 3,000 dogs, caring for each in a foster home before adoption. Dogs are fully vetted, spayed or neutered, microchipped and started on heartworm and flea and tick prevention. Adopters apply online, are interviewed and reference-checked and get a home visit; the group also offers memorial gifts and holds events where people can meet dogs without applying.",
+  "process": [
+   "Fill out the online adoption application; meetings are not arranged without one",
+   "Brief interview to check the dog is a fit for the family",
+   "Personal and vet references are contacted",
+   "A volunteer home visit, or a virtual one for out-of-area adopters",
+   "Sign the contract, pay the adoption fee and take the dog home"
+  ],
+  "fees": "Dogs under 8 years $300 plus 6% PA sales tax; dogs over 8 years sliding scale $0 to $300 plus tax",
+  "fee_table": [
+   {
+    "who": "Dogs under 8 years",
+    "fee": "$300 plus 6% PA sales tax"
+   },
+   {
+    "who": "Dogs over 8 years",
+    "fee": "$0 to $300 sliding scale plus tax"
+   }
+  ],
+  "included": [
+   "Vaccines",
+   "Heartworm, ehrlichia and Lyme tests",
+   "Spay or neuter",
+   "Microchip and registration",
+   "Heartworm and flea and tick preventive started",
+   "Treatment of medical problems"
+  ],
+  "requirements": [
+   "Adopter must be 21 or older",
+   "Current pets spayed or neutered unless a vet confirms a medical reason",
+   "Home phone number and valid address",
+   "Landlord checked for renters",
+   "Dogs must live indoors; no adoptions to outside-only homes",
+   "No adoptions to grown children living at home without parent consent",
+   "Agree to a home visit and follow-up visit",
+   "Contract to spay or neuter by 5 to 6 months if too young"
+  ],
+  "home_visit": true,
+  "return_policy": "Adopters must notify the rescue if they can no longer keep the dog; the group will work to rehome it",
+  "placed": "Over 3,000 dogs since June 2008",
+  "meet": "Meeting a dog requires an application; people can also meet dogs at the group events."
  },
  {
   "ein": "166054287",
@@ -5956,8 +6008,13 @@
   "url": "https://tinyliferescue.org/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "animals": "Cats",
+  "foster_based": true,
+  "phone": "484-364-5179",
+  "focus": "Neonatal kittens and bottle-fed kittens",
+  "about": "Tiny Life Rescue is a 501(c)(3) cat rescue based in the Bryn Mawr area of Pennsylvania that specializes in kittens too young to survive alone. Its home page describes round-the-clock bottle-feeding, warmth and medical support for neonatal kittens, who are then placed for adoption. The site has separate application pages for adopting and fostering and uses the Shelterluv listing for its adoptable cats."
  },
  {
   "ein": "931370822",
@@ -6366,8 +6423,61 @@
   "url": "https://grovecityareapetrescue.com/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "founded": 2002,
+  "nonprofit": "501(c)(3)",
+  "mailing": "P.O. Box 292, Grove City, PA 16127",
+  "zip": "16127",
+  "phone": "724-967-0518",
+  "email_main": "grovecityareapetrescue@gmail.com",
+  "apply_url": "https://grovecityareapetrescue.com/",
+  "about": "Grove City Area Pet Rescue is a locally run, volunteer-supported dog and cat rescue founded in 2002 in Grove City, Pennsylvania. Animals live in foster homes until adopted, and each is examined by a vet, spayed or neutered, dewormed, flea treated and vaccinated first. Cats are tested for FIV and FeLV and dogs for heartworm. The rescue works to reduce pet overpopulation through rescue, education and responsible placement, and adopters apply online; it is open by appointment only.",
+  "process": [
+   "Submit the online adoption application",
+   "The rescue contacts your vet and, if you rent, your landlord, so tell both to expect the call",
+   "A home visit may be required",
+   "Meet the animal by appointment and complete the adoption"
+  ],
+  "fees": "Kittens up to 1 year $50; kitten pairs $80; adult cats $30",
+  "fee_table": [
+   {
+    "who": "Kittens up to 1 year",
+    "fee": "$50"
+   },
+   {
+    "who": "Kitten pair",
+    "fee": "$80"
+   },
+   {
+    "who": "Adult cats",
+    "fee": "$30"
+   }
+  ],
+  "included": [
+   "Spay or neuter",
+   "Deworming",
+   "Flea treatment",
+   "Vaccines",
+   "FIV/FeLV test for cats",
+   "Heartworm test for dogs"
+  ],
+  "requirements": [
+   "Adopters must be 21 or older",
+   "Cats adopted as indoor-only pets",
+   "Vet and landlord references checked"
+  ],
+  "foster_terms": "No cost to foster; the rescue provides everything",
+  "volunteer_roles": [
+   "Cleaning",
+   "Socializing animals"
+  ],
+  "hours": "By appointment only",
+  "home_visit": true,
+  "meet": "Meetings are by appointment only; adoptable pets are also posted on the rescue Facebook page.",
+  "serves": "Grove City, Pennsylvania area"
  },
  {
   "ein": "472365265",
@@ -6389,8 +6499,15 @@
   "url": "https://www.lulushome4animalsintransitionco.com/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "animals": "Cats",
+  "about": "Lulus Home for Animals in Transition is a small nonprofit cat shelter in East Stroudsburg, Pennsylvania. It says it treats cats with medical and behavioral conditions and prepares them for adoption into loving homes. Its site offers a booked pet adoption consultation, a volunteer orientation, an animal rehabilitation service and a holiday adoption fair. Adoption applications are handled by email or phone through the group.",
+  "services": [
+   "Pet adoption consultation by booking",
+   "Volunteer orientation",
+   "Animal rehabilitation"
+  ]
  },
  {
   "ein": "274021928",
@@ -6645,7 +6762,7 @@
   "zip": "18444",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06"
  },
  {
