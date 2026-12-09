@@ -153,7 +153,8 @@
   "city": "Birmingham",
   "ein": "204219823",
   "status": "done",
-  "q": 0
+  "q": 0,
+  "enrich_done": true
  },
  {
   "name": "SAFE HAVEN ANIMAL SHELTER",
@@ -173,7 +174,9 @@
   "ein": "205972135",
   "status": "done",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "WILLOW FARMS ALL BREED CANINEEQUINE RESCUE INC",
@@ -384,7 +387,9 @@
   "name": "A BETTER LIFE - PEACE LOVE AND ANIMALS",
   "city": "Tanner",
   "ein": "270977892",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved page was empty"
  },
  {
   "name": "HAVE A HEART ANIMAL RESCUE AND ADOPTION INC",
@@ -424,7 +429,9 @@
   "ein": "271833854",
   "status": "done",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "WIREGRASS SPAY NEUTER ALLIANCE",
@@ -602,7 +609,8 @@
   "name": "PINHOTI ANIMAL RESCUE INC",
   "city": "Heflin",
   "ein": "332154311",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "GENESIS ONE ANIMAL RESCUE",
@@ -695,7 +703,8 @@
   "name": "TAILS AND ALES OF GUNTERSVILLE",
   "city": "Guntersville",
   "ein": "333859113",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "DRUMMOND DOG HOUSE",
@@ -843,16 +852,18 @@
   "ein": "392695745",
   "status": "done",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "WE HEART DOGS INC",
   "city": "Huntsville",
   "ein": "393409014",
   "status": "done",
-  "note": "site read; thin (rescue operations and adoption events described, no adoption pages)",
+  "note": "enrich: site is a mission statement with no adoption process or listings",
   "from_guess": true,
-  "q": 1
+  "q": 1,
+  "enrich_done": true
  },
  {
   "name": "GILLEYS PAWS 4 PALS RESCUE",
@@ -947,7 +958,8 @@
   "name": "KATS KINGDOM INC",
   "city": "Moulton",
   "ein": "412930014",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "CRAZY WOMAN RESCUE RANCH",
@@ -1265,7 +1277,9 @@
   "name": "2ND CHANCE ANIMAL SANCTUARY",
   "city": "Hayden",
   "ein": "432078119",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "enrich_done": true,
+  "note": "enrich: saved page gives no adoption steps"
  },
  {
   "name": "THE RIGHT PATH ANIMAL PROJECT",
@@ -1291,7 +1305,8 @@
   "ein": "452249439",
   "status": "done",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "ALABAMA SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS",
@@ -1333,7 +1348,9 @@
   "name": "HASRA INC",
   "city": "Florence",
   "ein": "453828520",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved page was empty"
  },
  {
   "name": "SAVE A STRAY",
@@ -1341,7 +1358,9 @@
   "ein": "454059586",
   "status": "done",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: pages add nothing further"
  },
  {
   "name": "BOOMERANG ANIMAL RESCUE LEAGUE INC",
@@ -1398,7 +1417,8 @@
   "name": "4LEGS4JUSTICE ANIMAL ADVOCATE AND RESCUE",
   "city": "Anniston",
   "ein": "460894349",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PIT STOP SANCTUARY",
@@ -1631,7 +1651,9 @@
   "ein": "472284910",
   "status": "done",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: home page gives no adoption steps; only a person-named contact"
  },
  {
   "name": "PETS ARE WORTH SAVING IN ALABAMA",
@@ -1695,13 +1717,16 @@
   "ein": "473763488",
   "status": "done",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: home page gives no adoption steps or contact"
  },
  {
   "name": "ANOTHER CHANCE DOG RESCUE",
   "city": "Brierfield",
   "ein": "473825023",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "CANS FOR KRITTERS",
@@ -2163,7 +2188,9 @@
   "name": "BASSET HOUND RESCUE OF ALABAMA INC A NOT FOR PROFIT CORPORATION",
   "city": "Hoover",
   "ein": "631237915",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved page was empty"
  },
  {
   "name": "MONROE COUNTY HUMANE SOCIETY INC",
@@ -2483,7 +2510,8 @@
   "ein": "814144208",
   "status": "done",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "PRECIOUS PAWS RESCUE INC",
@@ -2594,7 +2622,8 @@
   "name": "FERAL DOGS OF AVONDALE MILL",
   "city": "Sylacauga",
   "ein": "821955490",
-  "status": "not_rescue"
+  "status": "not_rescue",
+  "enrich_done": true
  },
  {
   "name": "COOKIES CANINE ANIMAL RESCUE & SANCTUARY",
@@ -2624,7 +2653,8 @@
   "name": "SOUTHERN DOG MISSION",
   "city": "Enterprise",
   "ein": "823849070",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "DIXIE GIRL DOG RESCUE",
@@ -2640,13 +2670,16 @@
   "ein": "824955359",
   "status": "done",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: pages add nothing further; application forms are Google Forms links"
  },
  {
   "name": "BRINDLEE MOUNTAIN ANIMAL RESCUE",
   "city": "Joppa",
   "ein": "825125217",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LOVABLE FELINE RESCUE OF NORTH ALABAMA",
@@ -2846,7 +2879,8 @@
   "name": "SAFE HARBOR ANIMAL COALITION INC",
   "city": "Foley",
   "ein": "842145454",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "WAVERLY PUPHOUSE INC",
@@ -2876,7 +2910,8 @@
   "name": "CATTYSHACK",
   "city": "Huntsville",
   "ein": "842894700",
-  "status": "existing"
+  "status": "existing",
+  "enrich_done": true
  },
  {
   "name": "CHICK N PUPS CANINE CRUSADE",
@@ -2956,7 +2991,8 @@
   "name": "MOBILE CAT SOCIETY",
   "city": "Chickasaw",
   "ein": "844101149",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "STABLE STABLES FARM ANIMAL SANCTUARY INC",
@@ -3101,7 +3137,8 @@
   "name": "HOOF OR PAW",
   "city": "Hamilton",
   "ein": "862499158",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PRETTY PITTIE COMMITTEE",
@@ -3149,7 +3186,9 @@
   "name": "ISLAND OF MISFITS",
   "city": "Fairhope",
   "ein": "871984444",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: site says not accepting intakes; nothing more on pages"
  },
  {
   "name": "LOVES DOGS",
@@ -3219,7 +3258,8 @@
   "name": "HOPE IN FRANKLIN COUNTY",
   "city": "Russellville",
   "ein": "874616097",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "DOG MINISTRY",
@@ -3301,7 +3341,8 @@
   "name": "HELP MEOW-TA HERE",
   "city": "Decatur",
   "ein": "883792100",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "BLACK RIDGE RECOVERY CORP",
@@ -3418,7 +3459,9 @@
   "ein": "920959624",
   "status": "done",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "CLEBURNE COUNTY ANIMAL SHELTER",
@@ -3549,7 +3592,8 @@
   "name": "PAWS UP RESCUE",
   "city": "Cullman",
   "ein": "931634937",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FRIENDS WHO CARE",
@@ -3597,13 +3641,15 @@
   "name": "KITTIES IN THE CITY RESCUE",
   "city": "Guntersville",
   "ein": "933140925",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SWEET HOME ANIMAL RESCUE",
   "city": "Daphne",
   "ein": "933218413",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "KATDADDE INC",
@@ -3622,7 +3668,8 @@
   "name": "TAILS AND WHISKERS INC",
   "city": "Daleville",
   "ein": "933333301",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "MEOW HOUSE",
@@ -3664,13 +3711,15 @@
   "name": "FULL CIRCLE RESCUE AND SANCTUARY",
   "city": "Helena",
   "ein": "933965059",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "CREATING HOPE FOR PAWS",
   "city": "Tanner",
   "ein": "934139571",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FEATHERS & FANGS",
@@ -3729,7 +3778,9 @@
   "name": "PURRPOSE AND WAGS",
   "city": "Quinton",
   "ein": "934595057",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved pages are only a short home page (Birmingham, AL); not enough for an about text"
  },
  {
   "name": "JRS TRAP NEUTER RETURN",
@@ -3911,7 +3962,9 @@
   "ein": "993787315",
   "status": "done",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: contact is a form link only; no safe organisation email or application link found"
  },
  {
   "name": "VINTAGE PAWS SENIOR DOG RESCUE",
