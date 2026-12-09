@@ -7408,10 +7408,19 @@
    "Contact the rescue by phone or email to adopt",
    "Adopt a bonded pair together if the pets are bonded"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip"
+  ],
+  "requirements": [
+   "Everyone in the home must agree to the new pet",
+   "Current pets should be brought to meet the new pet"
+  ]
  },
  {
   "ein": "822319642",
@@ -7605,8 +7614,11 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "mailing": "P.O. Box 171, Aptos, CA 95001",
+  "zip": "95001",
+  "donate_url": "https://www.paypal.com/donate/?hosted_button_id=D754RNVZH7MG6"
  },
  {
   "ein": "824243705",
@@ -7881,8 +7893,12 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdO3cxRMyE3WOlKH55mXgbd-r8vKzIipRRIbOxx84p-ZmCNDg/viewform",
+  "foster_url": "https://docs.google.com/forms/d/e/1FAIpQLScPfJFYCY1NyZqh25fVJgTReBW0ZFKM_MS3KIDx_LsRgDoFlw/viewform",
+  "volunteer_url": "https://docs.google.com/forms/d/e/1FAIpQLScRZ9QfgVLNwribAcE3IBJBPDDR_nnTOwEe4PimUhPOqY9-tA/viewform",
+  "donate_url": "https://www.zeffy.com/donation-form/donate-to-the-ark"
  },
  {
   "ein": "830521142",
@@ -8167,8 +8183,10 @@
   "about": "Friends United in Rescue in Chico is a small cat rescue focused on abandoned kittens and feral colonies. It asks people to trap cats or foster kittens they find so it can help more of them, takes no government funding and relies on donated food, litter and money. Its online adoption forms run through its animal-management system, and a Sees Candies storefront raises money for the cats.",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "foster_url": "https://service.sheltermanager.com/asmservice?account=rh2193&method=online_form_html&formid=44",
+  "volunteer_url": "https://service.sheltermanager.com/asmservice?account=rh2193&method=online_form_html&formid=48"
  },
  {
   "ein": "834390435",
@@ -8212,8 +8230,10 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "volunteer_url": "https://form.jotform.com/91825562521861",
+  "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/us/ca/glendora/?shelterRescue=eba430e1-8511-4c81-98bf-803c547078b4&includeOutOfTown=true&distance=anywhere"
  },
  {
   "ein": "841995055",
