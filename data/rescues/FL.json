@@ -2521,8 +2521,23 @@
   "url": "https://alpohar.org",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "A Little Patch of Heaven Animal Rescue is a Palm Bay based dog and cat rescue organized in 2008 that became a nonprofit in 2009. Its stated mission is to rescue dogs and cats regardless of age or medical condition and give them shelter, food, company and medical care. The group is funded by donations and lists animals for adoption on its own site. At the time the page was read it said it could not take in new animals and that visits are by appointment only, with no walk-ins.",
+  "animals": "Dogs, Cats",
+  "founded": 2008,
+  "nonprofit": "501(c)(3)",
+  "process": [
+   "Choose an animal listed on the site",
+   "Fill out the adoption application online, print it, or complete it in person",
+   "Wait up to 72 hours for the rescue to respond",
+   "Schedule an appointment to sign the adoption agreement and spay/neuter contract and pay the adoption fee",
+   "Take the new pet home"
+  ],
+  "adopt_url": "https://alpohar.org/alpohar/1.php",
+  "meet": "Visits are by appointment only; no walk-ins.",
+  "paused": "Not accepting new animals (seen 2026-12-09)",
+  "special": "Takes dogs and cats regardless of age or medical condition, per its mission"
  },
  {
   "ein": "264014687",
@@ -3269,8 +3284,14 @@
   "email_main": "pawsandpurrpose2023@gmail.com",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "founded": 2023,
+  "nonprofit": "501(c)(3)",
+  "wishlist_url": "",
+  "services": [
+   "spay/neuter"
+  ]
  },
  {
   "ein": "371426334",
@@ -3355,8 +3376,19 @@
   "focus": "Stray dogs",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Isla's Journey is a dog rescue in Palm Bay, Florida whose stated mission is to rescue forgotten stray dogs, heal the wounded and connect each one with a family. Its website has separate pages for available dogs, fostering, adoption, volunteering, owner surrender and reclaiming a lost dog, and it takes donations through an online form, a wish list and other channels. People who want a rescue dog in Palm Bay can start on its adopt page.",
+  "process": [
+   "Look through the available dogs on the Available Paws page",
+   "Read the adoption process and complete the adoption application on the Adopt page"
+  ],
+  "apply_url": "https://sites.google.com/view/islasjourney/adopt",
+  "surrender": "Has a surrender application and re-homing resources on its website",
+  "services": [
+   "owner surrender",
+   "lost dog reclaim"
+  ]
  },
  {
   "ein": "392378588",
@@ -3582,15 +3614,47 @@
   "focus": "Bully breeds and large dogs",
   "about": "Redemption Steel Rescue is a 100 percent foster-based, volunteer-run dog rescue in Santa Rosa Beach, Florida. It takes in abandoned, neglected and overlooked dogs, many of them bully breeds and large dogs, and gives them medical care, structure and patience before placing them. The group says it prefers the right placement over a quick one, so adoption is not first come, first served, a home check may be required, and all household members must agree.",
   "process": [
-   "Read the adoptable dogs page and the notes before you apply",
-   "Submit the adoption application",
-   "The rescue picks a home by best fit, and may do a home check",
-   "All household members must be on board before the adoption"
+   "Submit an adoption application",
+   "The rescue reviews it and completes reference and vet checks",
+   "A home check may be scheduled",
+   "A meet-and-greet is arranged if approved",
+   "Sign the adoption contract and take the dog home"
   ],
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "Adult dogs $300; fully vetted puppies $350+; seniors (7+ years) $150-$200",
+  "fee_table": [
+   {
+    "who": "Adult dogs",
+    "fee": "$300"
+   },
+   {
+    "who": "Fully vetted puppies",
+    "fee": "$350+"
+   },
+   {
+    "who": "Seniors (7+ years)",
+    "fee": "$150-$200"
+   }
+  ],
+  "included": [
+   "veterinary care",
+   "vaccines",
+   "spay/neuter",
+   "microchip",
+   "heartworm prevention"
+  ],
+  "requirements": [
+   "all household members must agree",
+   "landlord approval for renters",
+   "references and vet check",
+   "home check may be required"
+  ],
+  "home_visit": true,
+  "return_policy": "If you can no longer keep the dog, no matter how long you have had it, it must come back to the rescue",
+  "nonprofit": "501(c)(3)"
  },
  {
   "ein": "451554917",
@@ -4313,8 +4377,20 @@
   "state": "FL",
   "ein": "473255321",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Saving Paws 4 Love is a nonprofit dog and cat rescue in Coral Gables that works in Miami-Dade and Broward counties. It focuses on dogs taken from high-kill shelters, the streets and owners who can no longer keep them, and places them in temporary foster homes or permanent homes. The site says it has found homes for more than 100 cats and dogs across South Florida. Adopters, fosters and volunteers can all start from its website.",
+  "process": [
+   "Download the adoption application from the website and fill it out",
+   "Email the completed application to the rescue",
+   "Sign the adoption agreement when matched with a pet"
+  ],
+  "email_main": "help@savingpaws4love.org",
+  "surrender": "Offers a surrender agreement form on its website",
+  "volunteer_roles": [
+   "general volunteering"
+  ],
+  "foster_terms": "Foster agreement form available on the website"
  },
  {
   "org": "Naia's Pet Rescue",
