@@ -1609,5 +1609,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "CA has no todo rows; 2 second reads (Westside Rescue, Atlas Animal Rescue) still only return a page title (script-rendered), left with reread:true"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "CA",
+  "step": "lane 2 shared-state run: no todo left; backlog checked",
+  "groups_checked": 2,
+  "records_saved": 0,
+  "with_page": null,
+  "name_only": null,
+  "existing": null,
+  "skipped": 2,
+  "todo_left": 0,
+  "note": "2 second reads (EIN 273193425, 851499201) have empty pre-read pages, left as is; 383 thin records still in enrich list"
  }
 ]
