@@ -721,11 +721,28 @@
   "foster_url": "https://www.ableslegacy.com/foster-application",
   "volunteer_url": "https://www.ableslegacy.com/blank",
   "animals": "Dogs",
-  "about": "Able's Legacy Rescue is a dog rescue in Jacksonville named after a small dog killed in a car accident. It rescues dogs, pays for their medical care and recovery, and lists the ones ready for adoption on its website.",
-  "email_main": "Info@Ableslegacy.com",
+  "about": "Able's Legacy Rescue is a Jacksonville rescue named in memory of a small dog killed in a car accident. It rescues and rehomes small dogs, traps lost pets and reunites them with their families, and educates the community. The site has an online adoption application, a page of adoptable small dogs, a foster application for people who want to foster small dogs, a volunteer sign-up and an owner surrender form. Anyone looking for a small dog rescue in Jacksonville can apply online.",
+  "email_main": "info@ableslegacy.com",
   "phone": "786-508-4194",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "focus": "Small dogs, lost pet recovery, reuniting families",
+  "donate_url": "https://checkout.shelterluv.com/donate/ABLR",
+  "services": [
+   "owner surrender form",
+   "lost pet trapping and reunification",
+   "community education"
+  ],
+  "volunteer_roles": [
+   "events",
+   "transport",
+   "behind the scenes"
+  ],
+  "process": [
+   "Meet the small dogs on the adoptable pets page",
+   "Fill out the online adoption application about you, your home and the dog you want",
+   "The rescue reviews the application and follows up"
+  ]
  },
  {
   "state": "FL",
@@ -896,16 +913,24 @@
  {
   "state": "FL",
   "org": "Meow Mission Foundation",
-  "city": "Jacksonville",
+  "city": "Fruit Cove",
   "ein": "394960168",
   "source": "irs",
   "url": "https://meowmissionfoundation.org/",
   "adopt_url": "https://meowmissionfoundation.org/meet-the-cats",
   "animals": "Cats",
-  "focus": "Homeless cats in St. Johns County, including seniors",
-  "checked_on": "2026-12-04",
-  "phone": "904-230-9288",
-  "addr_pass": "2026-12-04"
+  "focus": "Homeless and stray cats: rescue, feeding, spay/neuter",
+  "checked_on": "2026-12-09",
+  "phone": "904-382-6924",
+  "addr_pass": "2026-12-04",
+  "serves": "St. Johns County, Florida",
+  "donate_url": "https://meowmissionfoundation.org/",
+  "about": "Meow Mission Foundation is a cat rescue in the Fruit Cove area of St. Johns County, Florida. For more than twelve years it has rescued, fed and cared for homeless cats, including getting them spayed or neutered, and it recently became an official nonprofit. Its long-term goal is a sanctuary on donated land where cats can live safely. The site has a Meet the Cats section and invites people to get in touch about helping; it does not publish an adoption process.",
+  "services": [
+   "cat rescue",
+   "feeding of stray cats",
+   "spay/neuter"
+  ]
  },
  {
   "state": "FL",
@@ -1251,12 +1276,23 @@
   "foster_url": "https://www.loveyloaves.org/fosteradopt.html",
   "donate_url": "https://www.loveyloaves.org/donate.html",
   "animals": "Dogs",
-  "focus": "Special needs dogs; sanctuary and rehabilitation",
+  "focus": "Small-breed special needs dogs: amputees, blind or deaf, medically complex and cart dogs",
   "nonprofit": "501(c)(3)",
-  "about": "LoveyLoaves is a special needs dog rescue, sanctuary and pet wellness organization in Orlando that works with a team of foster homes and volunteers. Donations pay for veterinary care and rehabilitation for dogs with special needs.",
-  "checked_on": "2026-12-04",
+  "about": "LoveyLoaves is a 501(c)(3) rescue in Orlando for small-breed special needs dogs, including amputees, blind and deaf dogs, medically complex dogs and dogs who use carts. It cares for them through foster homes and volunteers and places them for adoption, while working toward a sanctuary where specially-abled dogs can live out their lives. Donations pay for vet care, medications, mobility equipment and therapies such as laser and aqua therapy. The group recruits foster homes for special needs dogs through its foster and adopt page.",
+  "checked_on": "2026-12-09",
   "phone": "407-494-2707",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "special": "Special needs dogs needing medical care, rehabilitation, mobility carts, aqua, laser and acupuncture therapy",
+  "services": [
+   "veterinary rehabilitation",
+   "special needs dog sanctuary (planned)"
+  ],
+  "foster_based": true,
+  "process": [
+   "Read about the special needs dogs and the foster/adopt page",
+   "Apply to foster or adopt through the group",
+   "The rescue matches you with a dog that fits your home"
+  ]
  },
  {
   "state": "FL",
@@ -2187,14 +2223,29 @@
   "url": "https://thisisthedog.org/",
   "adopt_url": "https://www.shelterluv.com/matchme/adopt/TITD/Dog",
   "animals": "Dogs, Cats",
-  "focus": "Free spay and neuter for community pets; TNR",
+  "focus": "Free spay and neuter for community pets, adoption, TNR",
   "serves": "Miami-Dade County",
   "nonprofit": "501(c)(3)",
   "email_main": "adopt@thisisthedog.org",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "This Is The Dog is a nonprofit in Homestead, Florida that works on dog and cat overpopulation in Miami-Dade County. Its main priority is free spay and neuter for community-owned pets, paid for by state animal-friend grants, and it also runs trap-neuter-return, education and adoption. Adoptable dogs and cats are listed through its Shelterluv adoption page and its Petfinder profile. People who want a dog rescue in Homestead or a rescue cat can email the group, and volunteers are invited to spend a day with the team at events.",
+  "services": [
+   "free spay and neuter for community pets",
+   "TNR",
+   "education"
+  ],
+  "volunteer_roles": [
+   "day-of-service helpers",
+   "awareness events"
+  ],
+  "process": [
+   "Browse the adoptable dogs and cats on the group's Shelterluv page",
+   "Email the adoption address about the animal you like",
+   "Complete the adoption steps the group sends back"
+  ]
  },
  {
   "ein": "260662699",
@@ -2268,8 +2319,18 @@
   "url": "https://myanimalsrock.org",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "focus": "Homeless and abandoned pets placed from foster care or shelters",
+  "apply_url": "http://myanimalsrock.org/petrescue/?page_id=57",
+  "about": "My Animals Rock is an all-volunteer 501(c)(3) rescue based in North Miami Beach that works to place homeless and abandoned dogs and cats. It says it is not a shelter: its animals are in foster care, a boarding facility, or still at an animal shelter and are shown on its site as a courtesy posting. It also promotes spaying and neutering and public education about pet overpopulation. Adopters apply by printing its PDF adoption application and returning it for approval.",
+  "process": [
+   "Print and fill out the adoption application PDF from the group's site",
+   "Send the completed form back to the group for approval",
+   "Meet and adopt the approved animal from its foster home or boarding location"
+  ]
  },
  {
   "ein": "271899905",
@@ -2893,8 +2954,33 @@
   "animals": "Cats",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "focus": "Trap-neuter-return, feral and stray cats, foster and adoption of socialized cats",
+  "serves": "Volusia County, Florida",
+  "nonprofit": "501(c)(3)",
+  "email_main": "info@flyingfelinestnt.org",
+  "volunteer_url": "https://flyingfelinestnt.org/volunteer",
+  "donate_url": "https://flyingfelinestnt.org/donate",
+  "services": [
+   "TNR",
+   "managed colony care",
+   "community education"
+  ],
+  "volunteer_roles": [
+   "trapping",
+   "transport to vets",
+   "fostering",
+   "colony feeding and monitoring",
+   "socializing cats",
+   "events and fundraising"
+  ],
+  "about": "Flying Felines Trap & Tenders is a volunteer-run nonprofit in New Smyrna Beach working on feral and stray cat welfare in Volusia County. Its main work is trap-neuter-return and care for managed colonies. It also fosters and socializes friendly cats and kittens so they can be adopted, and teaches the public about humane population control. People who want to help can volunteer to trap, transport, foster or feed colonies, or report a sighting of a cat in need on the site.",
+  "process": [
+   "Look at the cats available through the group's site",
+   "Contact the group at its public email about a cat",
+   "Complete the adoption steps it provides"
+  ]
  },
  {
   "ein": "352442836",
@@ -3166,8 +3252,27 @@
   "animals": "Cats",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "focus": "Cat rescue and rehoming with spay/neuter and community outreach",
+  "serves": "Northwest Florida Panhandle",
+  "nonprofit": "501(c)(3)",
+  "email_main": "Cats@WhiskersEmeraldCoast.com",
+  "adopt_url": "https://www.whiskersemeraldcoast.com/adopt",
+  "foster_url": "https://www.whiskersemeraldcoast.com/fostering",
+  "donate_url": "https://www.whiskersemeraldcoast.com/donate",
+  "included": [
+   "spay/neuter",
+   "vaccinations"
+  ],
+  "meet": "Visitors can come meet the cats and spend time with them before applying.",
+  "about": "Whiskers on the Emerald Coast is a volunteer-run 501(c)(3) cat rescue in Mary Esther, in the Florida Panhandle. It rescues, rehabilitates and rehomes cats, and works on overpopulation through community outreach, spay and neuter, and adoptions. Every cat is spayed or neutered and vaccinated before going home. Adopters can visit and meet cats first, then fill out an application. The group also recruits foster homes through an online foster application and takes donations for food, vaccines and surgeries.",
+  "process": [
+   "Visit and meet the cats",
+   "Fill out the adoption application with your preferences and living situation",
+   "Complete the adoption and take your cat home"
+  ],
+  "foster_terms": "Foster application online; fosters give cats a temporary quiet home while they wait for adoption"
  },
  {
   "ein": "413270485",
@@ -3443,12 +3548,24 @@
   "city": "DeFuniak Springs",
   "url": "https://www.heartanimalrescue.org",
   "animals": "Dogs, Cats",
-  "serves": "Walton County, Florida",
+  "serves": "Walton County and the Florida Panhandle",
   "founded": 2012,
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "focus": "Strays, injured and heartworm-positive dogs, orphaned litters, spay/neuter",
+  "nonprofit": "501(c)(3)",
+  "email_main": "office@heartanimalrescue.org",
+  "phone": "850-892-4819",
+  "mailing": "PO Box 607, DeFuniak Springs, FL 32435",
+  "zip": "32435",
+  "services": [
+   "veterinary rehabilitation",
+   "spay/neuter care",
+   "foster placement"
+  ],
+  "about": "Heart Animal Rescue has worked from DeFuniak Springs since 2012, rescuing stray and abandoned dogs and cats across the Florida Panhandle. It provides veterinary rehabilitation, spay and neuter care and foster placement for homeless animals in Walton County, treating injured strays, heartworm-positive dogs and orphaned litters. Healthy, vaccinated pets are matched with screened adoptive families. The site gives contact details for the office but does not list adoption steps or fees."
  },
  {
   "org": "Bull Terrier Rescue Club of Southwest Florida",
@@ -3552,16 +3669,21 @@
   "city": "Port Orange",
   "url": "https://rescuealife.net/",
   "adopt_url": "https://rescuealife.net/adoptions",
-  "animals": "Cats",
-  "focus": "Feral cat colonies and trap-neuter-return",
+  "animals": "Dogs, Cats",
+  "focus": "Feral cat colonies, TNR, spay/neuter education",
   "serves": "Volusia County, Florida",
   "nonprofit": "501(c)(3)",
   "founded": 2001,
   "state": "FL",
   "ein": "454876651",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "services": [
+   "TNR",
+   "spay/neuter education"
+  ],
+  "about": "Rescue A Life is a Florida 501(c)(3) animal welfare group in Port Orange that says it has worked since 2001 to rescue, rehabilitate and rehome animals, with a particular focus on feral cat colonies in Volusia County. Its stated goal is to cut the number of animals needlessly destroyed at local shelters by promoting spay and neuter, responsible pet ownership and trap-neuter-return. Its adoptions page lists the animals currently available. The site does not publish an adoption process or fees."
  },
  {
   "org": "Destiny For Dogs",
@@ -3646,8 +3768,47 @@
   "state": "FL",
   "ein": "461144218",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "breeds": [
+   "Great Dane"
+  ],
+  "serves": "Jacksonville, Tampa, Orlando, the Space Coast and south to Port St. Lucie",
+  "adopt_area_rule": "Adopts only where volunteers can support; generally not south, southwest or northwest Florida",
+  "nonprofit": "501(c)(3)",
+  "founded": 2012,
+  "mailing": "PO Box 237852, Cocoa, FL 32923",
+  "zip": "32923",
+  "adopt_url": "https://gdlcf.org/adoption-information/",
+  "apply_url": "https://gdlcf.org/apply-to-adopt/",
+  "fees": "$450 adoption fee regardless of age; $20 non-refundable application processing fee",
+  "fee_table": [
+   {
+    "who": "Great Dane of any age",
+    "fee": "$450"
+   },
+   {
+    "who": "Application processing fee",
+    "fee": "$20"
+   }
+  ],
+  "app_fee": "$20, non-refundable",
+  "home_visit": true,
+  "requirements": [
+   "vet check of current and past pets: vaccines, heartworm prevention and testing",
+   "landlord check if renting",
+   "mandatory home visit",
+   "must own home if stated"
+  ],
+  "foster_based": true,
+  "about": "Great Dane Love is a Central Florida rescue founded in September 2012 that re-homes displaced Great Danes and teaches responsible Dane ownership. Dogs live in foster homes, not a shelter, and are matched first by the dog's needs. The group adopts only in areas its volunteers can support, around Jacksonville, Tampa, Orlando and the Space Coast, and expects four weeks or more from application to adoption. It looks closely at vet history, landlord approval and a home visit.",
+  "process": [
+   "Read the adoption information and confirm you meet the criteria",
+   "Submit the application and the $20 processing fee",
+   "The group does a vet check, landlord check if renting, and a mandatory home visit",
+   "Applications are approved or denied by volunteers; expect about 4 weeks",
+   "Pay the $450 adoption fee and bring your Dane home"
+  ]
  },
  {
   "org": "Greyhound Advancement Center",
@@ -3659,7 +3820,7 @@
   "state": "FL",
   "ein": "461141595",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -3670,7 +3831,7 @@
   "state": "FL",
   "ein": "460792315",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -7057,12 +7218,17 @@
   "org": "Loyal Rescue Corp",
   "city": "Homestead",
   "url": "https://loyalrescuecorp.com/",
-  "phone": "(786) 290-1513",
+  "phone": "786-290-1513",
   "focus": "abandoned animals, medical care, adoption or lifelong sanctuary",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "donate_url": "https://loyalrescuecorp.com/",
+  "services": [
+   "farm tours as fundraising"
+  ],
+  "about": "Loyal Rescue Corp is a Homestead-area nonprofit that rescues abandoned animals on a farm in the Redland, providing medical care and finding homes. Its programs are listed as feline, canine and equine, and it hosts one-hour paid farm tours to raise funds. The site lists a phone number and volunteer contact but no adoption steps or fees."
  },
  {
   "ein": "822384056",
@@ -7199,17 +7365,32 @@
   "address": "1461 SW Gatlin Blvd, Port St. Lucie, FL 34953",
   "url": "https://www.thekittycup.com/",
   "animals": "Cats",
-  "focus": "cat cafe housing adoptable shelter cats",
+  "focus": "Cat cafe where shelter cats wait for adoption",
   "email_main": "info@thekittycup.com",
-  "phone": "(772) 800-6511",
-  "hours": "Tuesday to Saturday 8:30 AM to 6:00 PM; Sunday 11:30 AM to 6:00 PM; closed Monday",
-  "sources": "shelter cats from The Humane Society of the Treasure Coast and The Humane Society of St. Lucie County",
-  "meet": "Walk-ins are accepted when space allows; reservations are recommended for the cat room, which seats 8 to 12 guests.",
-  "about": "The Kitty Cup is a cat cafe in Port St. Lucie where a glass wall separates a coffee shop from a room of adoptable cats. It works as a large foster home for cats from shelters that are at capacity, with the goal of raising adoptions while giving the cats a calmer place to wait. It partners with the Humane Society of the Treasure Coast and the Humane Society of St. Lucie County.",
+  "phone": "772-800-6511",
+  "hours": "Tue-Fri 10:30am-7pm, Sat 10:30am-6pm, Sun 11:30am-6pm, closed Monday",
+  "sources": "Cats from The Humane Society of the Treasure Coast and The Humane Society of St. Lucie County, which are at capacity",
+  "meet": "Visit the cat room next to the cafe, by reservation or as a walk-in, and spend an hour with the adoptable cats.",
+  "about": "The Kitty Cup is a cat cafe in Port St. Lucie where about 10 to 15 adoptable cats live in a cat room separated from the coffee shop by a large window. It works as a large foster home for cats from two partner humane societies, the Humane Society of the Treasure Coast and the Humane Society of St. Lucie County, to increase adoptions. Visitors can reserve time in the cat room, bring a drink in with them, and adopt a cat they match with, sometimes the same day.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "serves": "Treasure Coast, Florida",
+  "events_url": "https://www.thekittycup.com/events/",
+  "donate_url": "https://givebutter.com/the-kitty-cup-foundation-inc-1",
+  "partner_locations": [
+   {
+    "name": "Humane Society of the Treasure Coast",
+    "city": "Fort Pierce"
+   }
+  ],
+  "process": [
+   "Reserve a cat room visit or walk in and spend time with the cats",
+   "Choose a cat you connect with",
+   "Adopt through the partner humane society that the cat belongs to",
+   "Take your cat home, sometimes the same day"
+  ]
  },
  {
   "ein": "753155013",
@@ -8300,16 +8481,50 @@
   "phone": "561-537-0501",
   "email_main": "awesomegreyhoundadoptions@gmail.com",
   "animals": "Dogs",
-  "focus": "retired racing greyhounds",
-  "serves": "Palm Beach, Martin, Broward and St. Lucie counties",
+  "focus": "Retired racing greyhounds; service greyhounds for veterans and first responders",
+  "serves": "Southeast Florida: Palm Beach, Martin, Broward and St. Lucie counties",
   "breeds": [
    "Greyhound"
   ],
-  "about": "Awesome Greyhound Adoptions is a greyhound rescue in Boynton Beach that places retired racing greyhounds in homes across southeast Florida, covering Palm Beach, Martin, Broward and St. Lucie counties. Its website has an adoption process page, an adoption form, foster and volunteer pages, a gallery of adopted greyhounds and a Hounds and Heroes program that places service dogs.",
+  "about": "Awesome Greyhound Adoptions is a volunteer-run 501(c)(3) greyhound rescue in Boynton Beach serving southeast Florida. It places retired racing greyhounds as pets, therapy dogs and trained service dogs for veterans and first responders through its Hounds & Heroes program. Dogs are screened, vetted and placed in foster homes. Because racing has ended in Florida, dogs now come from West Virginia and Ireland for approved adopters, and wait times can be three months or more.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "nonprofit": "501(c)(3)",
+  "address": "226 SE First Ave, Boynton Beach, FL 33435",
+  "adopt_url": "https://www.awesomegreyhoundadoptions.org/adoptable-greyhounds",
+  "apply_url": "https://www.awesomegreyhoundadoptions.org/adoptions",
+  "facebook_url": "https://www.facebook.com/AwesomeGreyhoundAdoptions",
+  "fees": "Currently $600 to $800 for West Virginia racers (the site lists both amounts) and $1,200 for Irish racers; covers medical and transport costs",
+  "fee_table": [
+   {
+    "who": "West Virginia racers",
+    "fee": "$600 to $800"
+   },
+   {
+    "who": "Irish racers",
+    "fee": "$1,200"
+   }
+  ],
+  "included": [
+   "heartworm test and treatment if needed",
+   "fecal test",
+   "spay/neuter",
+   "dental cleaning",
+   "all vaccinations including rabies",
+   "microchip"
+  ],
+  "sources": "Retired racers from West Virginia and Ireland",
+  "transport": "Racers are brought in for approved applicants; Irish dogs only arrive in winter",
+  "foster_based": true,
+  "special": "Hounds & Heroes program pairs trained service greyhounds with first responders and military veterans",
+  "process": [
+   "Read the FAQs to see if a greyhound fits your family",
+   "Submit the adoption application",
+   "Pay the adoption fee for the dog's medical and transport costs",
+   "The dog is brought in from West Virginia or Ireland and placed with you"
+  ]
  },
  {
   "ein": "813153683",
@@ -8497,22 +8712,29 @@
  {
   "ein": "394275023",
   "org": "Guardian Hearts Cane Corso Rescue",
-  "city": "St Augustine",
+  "city": "St. Augustine",
   "zip": "32092",
   "url": "https://ghccr.com/",
   "adopt_url": "https://ghccr.com/adoptable-dogs",
   "phone": "904-599-7965",
   "animals": "Dogs",
-  "focus": "Cane Corsos",
+  "focus": "Cane Corso rescue, rehabilitation and training",
   "breeds": [
    "Cane Corso"
   ],
   "nonprofit": "501(c)(3)",
-  "about": "Guardian Hearts Cane Corso Rescue is a breed-specific rescue near St. Augustine that saves Cane Corsos from neglect, abuse and abandonment. Its stated purpose is to restore each dog's confidence through structure, training and compassion before placing it in a home. Donations pay for food, vet care, training and safe housing, and the site lists adoptable and adopted dogs and invites businesses and community groups to sponsor.",
+  "about": "Guardian Hearts Cane Corso Rescue in St. Augustine takes in Cane Corsos from neglect, abuse and abandonment and rehabilitates, trains and places them in permanent homes. Its mission describes working-breed dogs that need structure and guidance, and dogs stay in the program until their rehabilitation is complete, for example a young male recovering from a house fire. The site lists adoptable and adopted dogs and an online adoption application. Donations pay for food, vet care, training and safe housing.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "apply_url": "https://ghccr.com/adoptable-dogs",
+  "special": "Rescues Cane Corsos from neglect, abuse and abandonment and rehabilitates them before adoption, including dogs recovering from trauma",
+  "process": [
+   "Look at the adoptable Cane Corsos on the site",
+   "Submit the online adoption application",
+   "The rescue reviews your application and matches you once a dog has finished rehabilitation"
+  ]
  },
  {
   "ein": "424182873",
@@ -8658,7 +8880,7 @@
   "foster_url": "https://4luckydoodlespetrescue.com/foster-info",
   "donate_url": "https://4luckydoodlespetrescue.com/donate",
   "animals": "Dogs",
-  "focus": "doodle breeds and other dogs in need",
+  "focus": "Doodles and other dogs in a home-based setting",
   "foster_based": true,
   "fees": "$600 adoption fee",
   "included": [
@@ -8667,19 +8889,23 @@
    "grooming",
    "vaccines"
   ],
-  "meet": "Meet-and-greet at the rescue in Wesley Chapel after the application is approved",
-  "about": "4 Lucky Doodles Pet Rescue is a home-based dog rescue on a property in Wesley Chapel, Florida, that focuses on doodle breeds and also helps other dogs in need. Dogs live in a renovated barn space with a large yard, and the founder's family is with them every day. Each dog is groomed before adoption. Adopters apply, talk through their home and lifestyle, and meet the dog before the adoption is finalized. The fee is $600.",
+  "meet": "Meet and greet at the rescue in Wesley Chapel before adopting.",
+  "about": "4 Lucky Doodles Pet Rescue is a home-based dog rescue in Wesley Chapel focused on doodle breeds and other dogs in need. Dogs live in a renovated barn space on the rescue's own property with a large yard, rather than in a kennel shelter, and every dog is groomed before adoption. The group says this setting keeps dogs less stressed than a shelter. Adopters apply online, are approved, then meet the dog at the rescue before finalizing the paperwork.",
   "process": [
-   "Browse the adoptable pets page",
-   "Submit an adoption application",
-   "Application review and follow-up",
+   "Browse the adoptable dogs",
+   "Submit the adoption application",
+   "The rescue reviews your application",
    "Meet and greet at the rescue in Wesley Chapel",
-   "Finalize paperwork and take the dog home"
+   "Finalize the paperwork and pay the adoption fee"
   ],
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "foster_terms": "Provides food, supplies and all veterinary and medical care for the foster dog; fosters give daily care and a stable routine and apply on the online forms page",
+  "breeds": [
+   "Doodles"
+  ]
  },
  {
   "ein": "424290356",
@@ -8691,11 +8917,25 @@
   "animals": "Dogs, Cats",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "serves": "Pasco County and the greater Tampa Bay area",
+  "serves": "Pasco County and greater Tampa Bay",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "focus": "Foster-based rescue of dogs and cats of any age or medical need",
+  "services": [
+   "rescue and rehabilitation",
+   "medical care",
+   "spay/neuter",
+   "education"
+  ],
+  "about": "Boops & Beans Animal Rescue is a foster-based 501(c)(3) in Wesley Chapel serving Pasco County and the greater Tampa Bay area. Animals live in private foster homes where they get individual care, rehabilitation and socialization while they wait for adoption. The group says it takes animals regardless of age, medical needs or behavior, and it also provides veterinary care, spay and neuter services and education. Separate cat and dog pages list adoptable animals, each with its own adoption application, and a wishlist lists supplies for fosters.",
+  "process": [
+   "Browse the adoptable cats or dogs",
+   "Submit the cat or dog adoption application",
+   "The rescue reviews it and arranges a match with the foster home"
+  ],
+  "wishlist_url": "https://www.boopsandbeansanimalrescue.org/donate"
  },
  {
   "ein": "994477617",
@@ -8806,20 +9046,42 @@
   "city": "Plantation",
   "url": "https://www.shepherdhelp.org/",
   "animals": "Dogs",
-  "focus": "German Shepherd Dogs, including heartworm and orthopedic medical cases",
+  "focus": "German Shepherd Dogs from high-kill South Florida shelters",
   "serves": "Broward, Miami-Dade and Palm Beach counties",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "breeds": [
    "German Shepherd Dog"
   ],
-  "sources": "local shelters, abandoned dogs and owner surrenders",
-  "surrender": "Takes owner surrenders when families can no longer care for their dogs",
-  "about": "Shepherd Help and Rescue Effort, known as S.H.A.R.E., is a German Shepherd rescue in the Plantation area serving Broward, Miami-Dade and Palm Beach counties. It pulls German Shepherds from local shelters, often dogs with heartworm disease, orthopedic injuries or other medical needs, and it also takes abandoned dogs and owner surrenders. Dogs get veterinary care, foster homes and training before adoption. The group is run by volunteers and is registered as a Florida charity.",
+  "sources": "High-kill shelters across South Florida",
+  "surrender": "Owner surrender through an intake and surrender form",
+  "about": "Shepherd Help and Rescue Effort, known as S.H.A.R.E., is an all-volunteer 501(c)(3) German Shepherd rescue in Plantation serving Broward, Miami-Dade and Palm Beach counties. It pulls German Shepherds from high-kill shelters, including dogs scheduled for euthanasia or needing medical treatment such as heartworm treatment or orthopedic care, then rehabilitates and rehomes them. Adoption coordinators match each dog to the adopter's temperament and activity level, keep applications active until a compatible dog is available, and require vet references.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "email_main": "contact@shepherdhelp.org",
+  "phone": "954-406-4990",
+  "mailing": "P.O. Box 15314, Plantation, FL 33318",
+  "zip": "33318",
+  "adopt_url": "https://www.shepherdhelp.org/info/adoption",
+  "apply_url": "https://www.shepherdhelp.org/info/adoption",
+  "foster_url": "https://www.shepherdhelp.org/info/contact",
+  "volunteer_url": "https://www.shepherdhelp.org/info/contact",
+  "events_url": "https://www.shepherdhelp.org/info/events",
+  "donate_url": "https://www.shepherdhelp.org/info/donate",
+  "requirements": [
+   "current or past veterinarian references",
+   "German Shepherd or large breed experience preferred for many dogs",
+   "foster homes must be in Miami-Dade, Broward or Palm Beach County"
+  ],
+  "special": "Dogs scheduled for euthanasia or needing treatment such as heartworm disease or orthopedic injuries",
+  "process": [
+   "Read the qualifications and complete the adoption application with vet references",
+   "An adoption coordinator reviews it and matches temperaments and activity level",
+   "If no compatible dog is available, the application stays active until one is",
+   "Meet the dog and complete the adoption"
+  ]
  },
  {
   "ein": "593826119",
@@ -9843,39 +10105,55 @@
   "url": "https://www.rugazrescue.org/",
   "adopt_url": "https://www.rugazrescue.org/adoptabullsmain",
   "donate_url": "https://www.rugazrescue.org/donate",
-  "email_main": "info@rugazrescue.com",
+  "email_main": "adoptions@rugazrescue.com",
   "mailing": "8348 Little Rd Suite 214, New Port Richey, FL 34654",
   "zip": "34654",
   "animals": "Dogs",
-  "focus": "pit bull type and bully breed dogs, including giant breeds",
+  "focus": "Mastiff and bull breed types, seniors and hospice dogs from tri-county shelter euthanasia lists",
   "foster_based": true,
-  "fees": "Adoptions $500; $650 for XL/XXL or brachycephalic breeds",
+  "fees": "Adoption donation $500; $650 for XL/XXL or flat-faced (BOAS) breeds",
   "fee_table": [
    {
-    "who": "Most dogs",
+    "who": "Standard dog adoption",
     "fee": "$500"
    },
    {
-    "who": "XL/XXL or brachycephalic (BOAS) breeds",
+    "who": "XL/XXL or brachycephalic breeds",
     "fee": "$650"
    }
   ],
   "included": [
    "spay/neuter",
    "prior surgical needs",
-   "microchip with free lifetime updates",
+   "microchip with free lifetime registration updates",
    "age-appropriate vaccinations",
-   "heartworm negative",
+   "heartworm negative or treated",
    "flea, tick and heartworm prevention",
    "professional bath or groom",
    "temperament evaluation",
    "house, crate and basic training"
   ],
-  "about": "Rugaz Rescue is a New Port Richey, Florida rescue that places pit bull type and other bully-breed dogs, from small dogs to giant breeds. Adoptable dogs are labeled by whether they are dog, kid or cat friendly. The adoption donation is $500, or $650 for XL, XXL and flat-faced breeds that need extensive medical care, and it covers spay or neuter, microchip, vaccines, heartworm testing and prevention, a professional groom, temperament evaluation and basic training. The site also offers virtual fostering and a list of dogs in need.",
+  "about": "Rugaz Rescue is a volunteer-run dog rescue in New Port Richey that pulls a small number of Mastiff and bull breed type dogs from the euthanasia lists of its local tri-county shelter. A second program places senior and hospice dogs for end-of-life care under veterinary management, and supporters can sponsor them as virtual fosters. Adoptable dogs are listed with notes on whether they are good with dogs, cats and kids. Adoption fees cover spay or neuter, vaccines, microchip, heartworm care and training basics.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "serves": "Tampa Bay area",
+  "apply_url": "https://www.rugazrescue.org/applications-main",
+  "foster_url": "https://www.rugazrescue.org/applications-main",
+  "volunteer_url": "https://www.rugazrescue.org/applications-main",
+  "sources": "Dogs on the euthanasia lists of the local tri-county shelter",
+  "special": "Hospice and senior dogs through a Golden Years program; virtual foster sponsorship",
+  "process": [
+   "Browse the adoptable dogs and choose one",
+   "Fill out the online adoption application",
+   "An adoption coordinator contacts you to review the match",
+   "Pay the adoption donation and take the dog home with its medical care included"
+  ],
+  "volunteer_roles": [
+   "events",
+   "foster"
+  ]
  },
  {
   "ein": "831863091",
@@ -12175,22 +12453,24 @@
   "foster_based": true,
   "url": "https://happyfriendsfarm.com/happy-friends-felines",
   "animals": "Cats",
-  "focus": "Trap-neuter-return, kitten rescue and bottle-feeding",
-  "serves": "Rural northwest Volusia County",
+  "focus": "Trap-neuter-return, kitten intervention, stray and community cats",
+  "serves": "Northwest Volusia County, Florida",
   "nonprofit": "501(c)(3)",
-  "about": "Happy Friends Felines is a small nonprofit run from a farm in Seville, in northwest Volusia County. It works on trap-neuter-return for stray and community cats, takes kittens off the street, bottle-feeds orphans, and fosters cats and kittens until they can be adopted. The founder reports more than 260 cats neutered and nearly 100 kittens taken in within about a year, with over 20 cats in foster at the time of writing. Its mission also covers medical care and teaching local people how to care for outdoor cats humanely.",
+  "about": "Happy Friends Felines is a 501(c)(3) nonprofit in Seville, in northwest Volusia County, that helps stray and community cats. Its work is trap-neuter-return, medical care, kitten intervention and socialization, and community education about humane care for outdoor cats. It says it has spayed or neutered 268 cats and taken in 97 kittens within about three miles of its farm since August 2025, and it has more than twenty foster cats and kittens at a time. The group asks the public for supplies and donations.",
   "wishlist_url": "https://www.amazon.com/hz/wishlist/ls/1FNW7R54KCOOQ?ref_=wl_share",
   "services": [
-   "trap-neuter-return",
-   "kitten bottle-feeding",
+   "TNR",
+   "kitten bottle-feeding and socialization",
    "community education"
   ],
-  "placed": "97 kittens taken in and 268 cats neutered in about a year (as of November 2026)",
+  "placed": "268 cats TNR'd and 97 kittens taken in as of November 7, 2026",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "ein": "424159131"
+  "ein": "424159131",
+  "email_main": "happyfriendsfarm@yahoo.com",
+  "special": "Kittens and cats needing medical recovery and socialization"
  },
  {
   "state": "FL",
@@ -16292,16 +16572,29 @@
   "city": "Port Charlotte",
   "ein": "263933844",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://almosthomedogrescue.com",
   "apply_url": "https://almosthomedogrescue.com/adoption_application/",
   "animals": "Dogs",
   "foster_based": true,
-  "about": "Almost Home Dog Rescue is a dog rescue in Port Charlotte, Florida that matches homeless, abandoned dogs with families. Its site lists dogs waiting to be chosen, offers an online application, and asks for foster homes to help take in more dogs.",
+  "about": "Almost Home Dog Rescue, also called Almost Home Rescue of Florida, is a Jack Russell Terrier rescue in Port Charlotte. It takes in homeless and abandoned Jack Russells and other small terriers and matches them with adopters through an online application. The group is looking for foster homes and asks fosters to have Jack Russell experience, a securely fenced yard, no children age six or under, and no cats, small pets or large aggressive dogs. Adopters can read the dogs' stories and past adoptions on its Happy Tails page.",
   "process": [
-   "Look through the dogs listed on the site",
-   "Fill out the online adoption application"
+   "Fill out the online adoption application naming the dog you want",
+   "The group reviews the household, pets and time the dog would be alone",
+   "Meet the dog and complete the adoption"
+  ],
+  "focus": "Jack Russell Terriers and other small terriers",
+  "email_main": "almosthomerescue@gmail.com",
+  "phone": "941-704-4765",
+  "foster_terms": "Foster homes need Jack Russell experience, a securely fenced yard, no children 6 or under, and no cats, ferrets, rabbits or large aggressive dogs",
+  "requirements": [
+   "all household members agree to adopt",
+   "current pets spayed or neutered and on heartworm prevention",
+   "pets up to date on vaccines"
+  ],
+  "breeds": [
+   "Jack Russell Terrier"
   ]
  },
  {
@@ -16600,10 +16893,14 @@
   "city": "Plant City",
   "ein": "423665293",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.endlessacresaf.org/",
-  "adopt_url": "https://www.endlessacresaf.org/adopt"
+  "adopt_url": "https://www.endlessacresaf.org/adopt",
+  "focus": "Rescue and rehoming with a spay/neuter emphasis",
+  "email_main": "endlessacresaf@gmail.com",
+  "donate_url": "https://www.endlessacresaf.org/donate-page",
+  "about": "Endless Acres Animal Foundation in Plant City says its mission is to educate the public on animal welfare responsibilities while rescuing, rehabilitating and responsibly rehoming animals of all kinds, with a focus on spaying and neutering domestic animals. Its site has an adopt page that points visitors to the group's Facebook page for available pets and adoption events, and a donation page. The site gives no adoption process or fees."
  },
  {
   "state": "FL",
@@ -16739,10 +17036,13 @@
   "city": "Spring Hill",
   "ein": "455353898",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://www.fromtheheartanimalrescue.org/",
-  "focus": "Animals with special needs, ailments and disabilities"
+  "focus": "Animals with special needs, ailments and disabilities",
+  "email_main": "fthanimalrescue@aol.com",
+  "donate_url": "https://www.fromtheheartanimalrescue.org/donate-here.html",
+  "about": "From The Heart Animal Rescue Foundation is a Spring Hill rescue for animals with special needs. It describes itself as a forever home for animals with ailments and disabilities, those that most adopters pass over, and its site shows a gallery of its resident animals along with information on holistic alternative treatments. The site accepts donations and has a contact form but publishes no adoption process or fees."
  },
  {
   "state": "FL",
@@ -16762,16 +17062,21 @@
   "city": "Groveland",
   "ein": "461009133",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://misfitanimalrescue.com",
   "animals": "Dogs, Cats",
   "phone": "352-429-6183",
   "zip": "34736",
   "foster_url": "https://misfitanimalrescue.com/florida-fosters",
-  "focus": "Medically fragile, senior and hard-to-place animals",
+  "focus": "Medically fragile, senior and hard-to-place dogs and cats",
   "founded": 2012,
-  "nonprofit": "501(c)(3)"
+  "nonprofit": "501(c)(3)",
+  "serves": "Lake County, Florida",
+  "foster_based": true,
+  "special": "Special-needs, senior and medically fragile animals with chronic skin, sensory, dental and mobility problems",
+  "sources": "Central Florida shelters",
+  "about": "Misfit Animal Rescue in Groveland has operated since 2012 as a rescue for medically fragile, senior and hard-to-place dogs, cats and small sanctuary animals taken from central Florida shelters. Partner clinics treat chronic skin problems, sensory impairments, dental infections and senior mobility needs before placement. Volunteer foster homes around Groveland, Clermont and Leesburg help special-needs pets settle into household routines before screened adoption. The site does not publish adoption steps or fees."
  },
  {
   "state": "FL",
@@ -16779,12 +17084,14 @@
   "city": "Homosassa",
   "ein": "461675549",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://olddogretreat.org",
   "animals": "Dogs",
   "focus": "Senior dogs",
-  "founded": 2013
+  "founded": 2013,
+  "email_main": "info@olddogretreat.org",
+  "about": "Old Dog Retreat is a Florida not-for-profit in Homosassa focused on senior dogs. Its public story began in 2013. It works case by case to connect older dogs with safe transitions, veterinary attention, foster connections and advocates, and asks people to email about a senior dog in need and to contact the group before visiting. Volunteers can offer time or transport. The site does not publish adoption steps or fees."
  },
  {
   "state": "FL",
@@ -17743,12 +18050,26 @@
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
   "email_main": "info@kahuk-9rescue.org",
-  "phone": "(352) 659-0048",
+  "phone": "352-659-0048",
   "state": "FL",
   "ein": "414916629",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "focus": "Strays, rehabilitation, training, mobile nail trims",
+  "services": [
+   "mobile nail trims",
+   "training",
+   "education",
+   "lost and found dogs"
+  ],
+  "about": "Kahu K-9 Rescue is a 501(c)(3) dog rescue in Ocala. It rescues, rehabilitates and traps stray dogs, offers adoptions, training, mobile nail trims, education and advocacy, and promotes responsible, lifelong ownership. The name is a Hawaiian word for an honored guardian. The site lists dogs available for adoption with notes on temperament and the kind of home each needs, an online adoption application, and a lost and found page. Adopters contact the rescue about a dog they like.",
+  "process": [
+   "Look through the dogs available for adoption",
+   "Fill out the online adoption application",
+   "Contact the rescue by email or phone to discuss the dog",
+   "Complete the adoption once approved"
+  ]
  },
  {
   "org": "Perpetual Care Inc",
@@ -17757,17 +18078,36 @@
   "apply_url": "https://www.perpetualcare.org/online-application-form",
   "volunteer_url": "https://www.perpetualcare.org/volunteer-application",
   "animals": "Dogs, Cats",
-  "focus": "Life care for orphaned pets whose owners die or become disabled",
+  "focus": "Orphaned pets whose owners died or became disabled; pet life care planning",
   "services": [
-   "pet life care enrollment",
+   "pet life care agreements",
+   "pet trust and estate planning help",
    "emergency planning for pets",
-   "rehoming help"
+   "lost pet recovery tips"
   ],
   "state": "FL",
   "ein": "460502051",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "nonprofit": "501(c)(3)",
+  "email_main": "info@perpetualcare.org",
+  "adopt_url": "https://www.perpetualcare.org/adoption-application-1",
+  "home_visit": true,
+  "surrender": "Takes pets whose owners have died or can no longer care for them through a life care center; rehoming tips offered to other owners",
+  "requirements": [
+   "adoption application with references",
+   "home check before adoption",
+   "adoption agreement"
+  ],
+  "about": "Perpetual Care is a 501(c)(3) in Ocala that keeps family pets out of shelters when an owner dies, falls ill or becomes disabled. It runs a life care center for orphaned pets, helps owners set up pet life care agreements and trusts, and rescues pets from shelters to place in permanent homes. Pets that are not adopted stay at its residence. Adopters apply online, are reference-checked, and receive home visits before and about two months after adoption.",
+  "process": [
+   "Complete the adoption application and send it in",
+   "The group reviews applications and calls your references",
+   "A home visit and meeting with family pets checks the match",
+   "Sign the adoption agreement and pay the adoption fee",
+   "A follow-up call within days and a second home visit 45 to 60 days later"
+  ]
  },
  {
   "org": "Happy Trails Animal Rescue",
