@@ -1903,13 +1903,34 @@
   "about": "Dog Rescuers is a Pasadena-area dog rescue that takes in injured and stray dogs, including pit bulls, and rehabilitates them in foster homes before adoption. It adopts out only in Southern California and promotes spay and neuter to reduce shelter overcrowding. The adoptable dogs page lists current dogs and notes which have already been adopted, and the site lists low-cost spay and neuter resources.",
   "process": [
    "Look at the adoptable dogs page",
-   "Contact the rescue about a dog",
-   "Adopters must live in Southern California"
+   "Fill out the adoption application by emailing the rescue",
+   "Meet and greet the dog",
+   "Home safety check",
+   "Dog placed in your home, with a 7 to 14 day trial option",
+   "Sign the adoption contract and pay the $250 adoption donation"
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.thedogrescuers.com/contact.html",
+  "fees": "$250 adoption donation",
+  "included": [
+   "care",
+   "spay/neuter",
+   "vaccinations",
+   "rabies",
+   "microchip"
+  ],
+  "requirements": [
+   "adopter at least 25 years old",
+   "ID showing present address",
+   "landlord consent",
+   "able and willing to provide training, medical care and proper care",
+   "lives in Southern California"
+  ],
+  "home_visit": true,
+  "trial_adoption": "7 to 14 day trial period option"
  },
  {
   "ein": "274215362",
@@ -1966,7 +1987,7 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -2027,16 +2048,16 @@
   "irs_since": "2006",
   "about": "Under the Angel's Wings Rescue began in 1998 as a private sanctuary in Phelan and became a nonprofit in 2006. Its main work is horse rescue, and it now also takes in dogs, especially shelter dogs at high risk. Animals are evaluated, rehabilitated and placed with adopters or long-term foster homes, and those with lifelong medical needs can stay at the sanctuary. People looking for a dog rescue in the High Desert can apply to adopt a dog or a horse.",
   "process": [
-   "Submit an adoption application",
-   "Rescue reviews the application and works with you on the right match",
-   "Home visit or property check, especially for horses",
-   "Ongoing support after adoption"
+   "Fill out an application",
+   "Home visit or property check",
+   "Adopt the animal and receive ongoing support from the rescue"
   ],
   "special": "Sanctuary for animals with special needs or lifelong health concerns",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "UnderTheAngelsWingsRescue@gmail.com"
  },
  {
   "ein": "300546535",
@@ -2242,8 +2263,9 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "phone": "800-567-8990"
  },
  {
   "ein": "320434893",
