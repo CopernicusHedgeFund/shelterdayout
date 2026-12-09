@@ -822,5 +822,19 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "No todo rows in MI, PA, NE, ME, so no searching. 10 PA browser-pass records completed from pre-read pages (parts 25 and 26). Left: PA 28 rereads, enrich PA 33, MI 39. Stopped on run size, not tool failure."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "ME",
+  "step": "enrich pass",
+  "groups_checked": 8,
+  "searches": 0,
+  "records_saved": 8,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "Lane 10 states NE and ME have no todo rows; NE backlog 0; ME enrich 8 done from pre-read parts (2 stay thin: site gives no steps; 1 not adoptable retirement home). No searching needed."
  }
 ]

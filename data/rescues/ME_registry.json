@@ -94,7 +94,9 @@
   "city": "North Berwick",
   "ein": "010442853",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: only home page read; no adoption steps or contact on site; left thin"
  },
  {
   "name": "POPE MEMORIAL HUMANE SOCIETY OF KNOX COUNTY",
@@ -112,7 +114,9 @@
   "name": "VOICE FOR ANIMALS INC",
   "city": "Harrison",
   "ein": "010456905",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages give only a downloadable application, no further steps; left as is"
  },
  {
   "name": "ANIMAL ORPHANAGE",
@@ -166,7 +170,8 @@
   "city": "Bath",
   "ein": "010502866",
   "status": "done",
-  "note": "pre-read part"
+  "note": "pre-read part",
+  "enrich_done": true
  },
  {
   "name": "ROCKIN T EQUINE RESCUE",
@@ -852,7 +857,8 @@
   "city": "Berwick",
   "ein": "472457021",
   "status": "done",
-  "note": "pre-read part"
+  "note": "pre-read part",
+  "enrich_done": true
  },
  {
   "name": "SANCTUARY AT MAPLE HILL FARMS INC",
@@ -976,7 +982,8 @@
   "name": "SPIRITS PLACE",
   "city": "Newport",
   "ein": "813745009",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "WAITING WHISKERS INC",
@@ -1107,7 +1114,9 @@
   "name": "FINALLY HOME RESCUE",
   "city": "N Yarmouth",
   "ein": "833734685",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: site says dogs stay for life and are not adoptable (senior retirement home); record kept as is, not an adoption rescue"
  },
  {
   "name": "MORRIPLUM FARM SANCTUARY",
@@ -1131,7 +1140,8 @@
   "name": "FAIRY TAILS",
   "city": "Turner",
   "ein": "842664736",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "DARROWBY FARM SANCTUARY",
@@ -1355,7 +1365,8 @@
   "name": "HALFWAY HOME PET RESCUE INC",
   "city": "Caribou",
   "ein": "943471733",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SAFE HARBOR SANCTUARY",

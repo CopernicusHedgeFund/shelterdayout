@@ -217,8 +217,15 @@
   "special": "cats from hoarding and neglect cases",
   "state": "ME",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Meet the adoptable cats at the sanctuary during shelter hours or by appointment",
+   "Fill out the adoption application on the Adoption Program page"
+  ],
+  "hours": "Shelter hours Monday to Thursday 12:00-3:00 pm, Saturday 12:00-4:00 pm; appointments outside those hours for scheduled visits, private and group tours",
+  "meet": "Visitors meet cats at the free-roaming sanctuary during shelter hours or by appointment, and are asked to let each cat approach on its own terms.",
+  "serves": "St. Albans, Maine"
  },
  {
   "ein": "821137182",
@@ -484,14 +491,23 @@
   ],
   "about": "Halfway Home Pet Rescue in Caribou, Maine is a cat rescue that takes in cats from many situations, provides veterinary care and keeps them until they find homes. Its site lists adoptable cats, special cats, feral and barn cats, and posts lost and found cat reports. Two sterilized barn cats were offered with no fee for a farm or business. The group also promotes spay and neuter and runs clinics, and it takes volunteers.",
   "process": [
-   "Browse the adoptable cats on the site",
-   "Submit an adoption application",
-   "The group matches the cat with a compatible family"
+   "Look at the available cats on the website or Facebook page",
+   "Fill out the online adoption application",
+   "Once approved, arrange a meet-and-greet by appointment",
+   "Finalize the adoption and pay the adoption fee"
   ],
   "state": "ME",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "included": [
+   "vaccinations",
+   "spay/neuter",
+   "other medical expenses"
+  ],
+  "meet": "A meet-and-greet is arranged by appointment after the application is approved.",
+  "hours": "By appointment only; call 207-999-1075",
+  "placed": "Over 100 cats rehomed in the period the site calls 'since Fall of last year'"
  },
  {
   "ein": "994123017",
@@ -658,7 +674,12 @@
   "home_visit": true,
   "app_fee": "No application fee",
   "requirements": [
-   "Applicant must be 18 or older"
+   "Applicant must be 18 or older",
+   "Current pets up to date on vaccines and spayed or neutered",
+   "Vet reference",
+   "Personal reference from outside the household",
+   "Home visit and meet and greet with all household members and pets",
+   "Landlord approval if renting"
   ],
   "sources": "Local and nearby communities in Maine; does not pull from the South",
   "surrender": "Has a re-homing program",
@@ -670,8 +691,14 @@
   ],
   "state": "ME",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "meet": "A home visit and meet and greet is arranged after the application is processed; all household members and any pets must be present.",
+  "volunteer_roles": [
+   "adoption events",
+   "fundraisers"
+  ],
+  "adopt_area_rule": "Adoptions must be completed in Maine; the group does not transport animals out of state"
  },
  {
   "org": "Charley's Strays",
@@ -740,8 +767,9 @@
   "state": "ME",
   "ein": "010502866",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "serves": "Midcoast Maine"
  },
  {
   "org": "Harvest Hills Animal Shelter",
@@ -1173,8 +1201,20 @@
   "state": "ME",
   "ein": "472457021",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "mailing": "PO Box 228, Berwick, ME 03901",
+  "zip": "03901",
+  "phone": "207-715-0153",
+  "apply_url": "https://www.3dogsrescue.com/copy-of-adoptable-pets",
+  "volunteer_url": "https://www.3dogsrescue.com/volunteer",
+  "volunteer_roles": [
+   "events",
+   "transport",
+   "animal care",
+   "fundraising"
+  ],
+  "foster_terms": "Short-term commitment; the rescue provides all food and necessities."
  },
  {
   "org": "Passion for Pets Rescue",
@@ -1313,7 +1353,7 @@
  {
   "state": "ME",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "ein": "010442853",
   "org": "Another Chance Animal Rescue",
@@ -1331,7 +1371,10 @@
    "adoption events",
    "fundraisers"
   ],
-  "about": "Another Chance Animal Rescue in North Berwick, Southern Maine, is a 501(c)(3) no-kill, foster-based rescue run entirely by volunteers. Since 2004 it has helped dogs and cats in Maine, New Hampshire and the southern United States find homes. Its volunteers handle everything from intake paperwork to cleaning and basic medical care, and help at adoption events and fundraisers. A thrift shop supports the animals, though it has no animals for adoption."
+  "about": "Another Chance Animal Rescue in North Berwick, Southern Maine, is a 501(c)(3) no-kill, foster-based rescue run entirely by volunteers. Since 2004 it has helped dogs and cats in Maine, New Hampshire and the southern United States find homes. Its volunteers handle everything from intake paperwork to cleaning and basic medical care, and help at adoption events and fundraisers. A thrift shop supports the animals, though it has no animals for adoption.",
+  "services": [
+   "Thrift shop supporting the animals (no animals for adoption there)"
+  ]
  },
  {
   "ein": "851511201",
