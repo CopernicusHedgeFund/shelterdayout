@@ -332,3 +332,9 @@ This overrides "never delete that file". The sweep is done only when ALL of thes
 reads for every state; no `recheck`ed rows are left. Then, and only then, the run that sees this: `git rm data/rescues/HOLD`,
 run `python3 build.py && python3 tools/site_check.py`, read one new rescue page, commit and push, and log "sweep complete, HOLD
 removed". If any state still has work, leave HOLD alone. Do not remove it for any other reason.
+
+
+## No people's names (reminder added Dec 8 2026 after a check found 17)
+Never write a person's name into any field: no founder, director, owner, vet or contact person, even when the rescue's own site
+names them. Write "its founder", "a volunteer", "the director". A rescue named after a person keeps its name. This applies to
+every record you write or complete from now on.
