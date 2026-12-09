@@ -385,8 +385,11 @@
   "zip": "64085",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://autumnacres.org/dog-adoption/",
+  "adopt_area_rule": "Online application covers family, home, yard and pet-care experience",
+  "special": "fearful, shy and special-needs dogs"
  },
  {
   "ein": "394493372",
@@ -634,8 +637,19 @@
   "irs_since": "2014-09",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.kcbulldogrescue.org/adopt/",
+  "email_main": "kcbulldogrescue@hotmail.com",
+  "volunteer_roles": [
+   "foster caregiver",
+   "event coordinator",
+   "transport",
+   "social media",
+   "adoption counselor"
+  ],
+  "meet": "After the online application, adopters schedule a meet and greet with the bulldog before the adoption is finalized.",
+  "nonprofit": "501(c)(3)"
  },
  {
   "ein": "471600306",
@@ -692,8 +706,23 @@
   "irs_since": "2015-08",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "theferalcompanion@yahoo.com",
+  "special": "feral, shy, old and special-medical-needs dogs",
+  "services": [
+   "feral dog transfer help for shelters, animal controls and rescues",
+   "rehabilitation outings and training classes"
+  ],
+  "volunteer_roles": [
+   "fundraising",
+   "adoptions",
+   "caring for the dogs on the feral property"
+  ],
+  "requirements": [
+   "application asks about other pets, children under 12 and fencing"
+  ],
+  "contact_url": "https://www.theferalcompanion.org/contact-us.html"
  },
  {
   "ein": "474337946",
@@ -1051,8 +1080,22 @@
   "irs_since": "2016-05",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "volunteer_url": "https://www.poundpullersoflebanonmo.org/donate",
+  "donate_url": "https://www.poundpullersoflebanonmo.org/donate",
+  "volunteer_roles": [
+   "transfer animals to rescue groups",
+   "drive animals to and from vet appointments",
+   "help at Pound Puller events"
+  ],
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "special": "animals on the Lebanon city pound euthanasia list",
+  "services": [
+   "lost pet reunification",
+   "community education on responsible pet ownership"
+  ]
  },
  {
   "ein": "813473567",
@@ -1213,8 +1256,25 @@
   "irs_since": "2017-08",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Read the dog list on Petfinder; each dog stays at least four weeks before it can be adopted",
+   "Read the adoption letter and submit the online adoption application",
+   "Qualified applicants schedule a meet and greet with the dog",
+   "An in-home visit follows before the adoption is completed"
+  ],
+  "adopt_area_rule": "adopts only within 100 miles of Independence",
+  "home_visit": true,
+  "foster_url": "https://www.shepsplace.org/adoption/",
+  "events_url": "https://www.shepsplace.org/events/",
+  "donate_url": "https://www.shepsplace.org/donate/",
+  "foster_terms": "Shep's provides food, medications and vet visits; fosters pass a home check and bring the dog back to the facility at least once a month",
+  "requirements": [
+   "home visit",
+   "meet and greet with the dog",
+   "live within 100 miles"
+  ]
  },
  {
   "ein": "822293495",
@@ -1242,8 +1302,27 @@
   "irs_since": "2018-09",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Find adoptable cats through the rescue's Petfinder profile or the newsletter",
+   "Email the rescue about the cat you are interested in",
+   "Adopt into an indoor-only home; the adoption fee is low and covers the cat's vetting"
+  ],
+  "adopt_url": "https://www.petfinder.com/member/us/mo/sedalia/cat-assistance-team-sedalia-mo725/",
+  "included": [
+   "spay or neuter",
+   "vaccines",
+   "FeLV test",
+   "microchip",
+   "dewormer",
+   "flea treatment"
+  ],
+  "requirements": [
+   "indoor-only home"
+  ],
+  "foster_based": true,
+  "donate_url": "https://www.sedaliastrays.com"
  },
  {
   "ein": "832236326",
@@ -1417,15 +1496,23 @@
   "irs_since": "2019-05",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_url": "https://www.boxerpawsrescue.org/foster-agreement",
+  "volunteer_url": "https://www.boxerpawsrescue.org/volunteer",
+  "donate_url": "https://www.boxerpawsrescue.org/donate",
+  "surrender": "owner surrender form on the website",
+  "transport": "transport waiver form on the website",
+  "services": [
+   "spay/neuter voucher for puppies through a partner vet"
+  ]
  },
  {
   "ein": "842536609",
   "org": "Meowtown Animal Rescue",
   "city": "Lake Ozark",
   "url": "https://www.meowtownanimalrescue.org",
-  "adopt_url": "https://www.meowtownanimalrescue.org/adoptions",
+  "adopt_url": "https://www.petfinder.com/member/us/mo/lake-ozark/meowtown-animal-rescue-mo752/",
   "volunteer_url": "https://www.meowtownanimalrescue.org/volunteer",
   "phone": "573-480-3903",
   "email_main": "Meowtownrescue@yahoo.com",
@@ -1440,8 +1527,19 @@
   "irs_since": "2019-08",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "See the adoptable cats and kittens on the rescue's Petfinder profile",
+   "Visit the shelter during open hours or phone or email the rescue about a cat",
+   "Adopt once the rescue finds the right match for the cat"
+  ],
+  "donate_url": "https://www.meowtownanimalrescue.org/donate",
+  "volunteer_roles": [
+   "feeding, cleaning and sweeping cat cages",
+   "foster program"
+  ],
+  "foster_url": "https://www.meowtownanimalrescue.org/volunteer"
  },
  {
   "ein": "850560778",
@@ -1502,8 +1600,18 @@
   "irs_since": "2021-10",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_url": "https://new.shelterluv.com/matchme/foster/ACR/Cat",
+  "donate_url": "https://paypal.me/acessanctuary",
+  "volunteer_roles": [
+   "foster",
+   "transport",
+   "advocate"
+  ],
+  "services": [
+   "veterinary care and foster placement for abandoned and injured cats"
+  ]
  },
  {
   "ein": "853549296",
@@ -1518,8 +1626,28 @@
   "irs_since": "2021-01",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "East Newton Animal Coalition is an animal rescue in Granby, Missouri that began by serving unwanted pets in eastern Newton County, a rural area where many small towns have no animal services. The group raised money to build Granby's new pound and now cares for its animals and arranges their return, rescue or adoption. It also looks after a colony of about 80 less adoptable cats at a private home, and places cats through a Joplin PetSmart, a partnership that began in November 2023. Dogs and cats are listed on its website.",
+  "adopt_area_rule": "serves eastern Newton County, Missouri",
+  "process": [
+   "Browse the available cats and dogs on the website",
+   "Click Apply for Adoption on the animal and fill out the online application (not needed for PetSmart animals)",
+   "For PetSmart animals call the store at 417-659-9449 to confirm the animal is still available"
+  ],
+  "mailing": "P.O. Box 467, Granby, MO 64844",
+  "partner_locations": [
+   {
+    "name": "PetSmart Joplin",
+    "city": "Joplin"
+   }
+  ],
+  "donate_url": "https://enacrescue.org/Donations.html",
+  "foster_url": "https://enacrescue.org",
+  "services": [
+   "runs the Granby pound",
+   "medical sponsorships"
+  ]
  },
  {
   "ein": "871654299",
@@ -1564,8 +1692,17 @@
   "irs_since": "2021-09",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://decatorsplace.org/dogs-for-adoption",
+  "email_main": "decatorsplace@gmail.com",
+  "donate_url": "https://decatorsplace.org/donate%2Fsponsor",
+  "process": [
+   "Read about the dog on the Dogs For Adoption page",
+   "Submit the online adoption application",
+   "Pay the adoption fee (adults $375, seniors $300, puppies up to a year $500) once approved"
+  ],
+  "adopt_area_rule": "adopts across the United States"
  },
  {
   "ein": "873931659",
@@ -1704,7 +1841,7 @@
   "irs_since": "2009-12",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -1725,8 +1862,24 @@
   "irs_since": "2023-02",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Browse the adoptable dogs and cats on the website",
+   "Fill out the adoption application for the animal you want",
+   "The rescue reviews the application and contacts you about the animal"
+  ],
+  "services": [
+   "help for pet owners with food, vet care and training options",
+   "low-cost spay and neuter help",
+   "reports abuse and neglect cases"
+  ],
+  "volunteer_roles": [
+   "help at the shelter",
+   "help at events"
+  ],
+  "special": "hound mix puppies; $75 black dog special",
+  "shelter_based": true
  },
  {
   "ein": "943441448",
