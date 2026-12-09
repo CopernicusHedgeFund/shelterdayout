@@ -188,8 +188,20 @@
   "about": "Meowsers Cat Rescue in Bowman, North Dakota was formed to provide humane solutions to the stray cat population in its county and is run by volunteers. Its adoption page offers a downloadable adoption application, a list of available cats and a page of adopted cats, and the group takes volunteers, donations and shop purchases. Interested adopters start by filling out the adoption application.",
   "state": "ND",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Fill out the adoption application (PDF on the Adoption page)",
+   "Schedule a visit; all shelter visits are scheduled and accompanied",
+   "Meet the cat and finish the adoption with the rescue"
+  ],
+  "email_main": "meowserscatrescue@gmail.com",
+  "mailing": "PO Box 114, Bowman, ND 58623",
+  "zip": "58623",
+  "donate_url": "https://meowserscatrescue.org/donate",
+  "volunteer_url": "https://meowserscatrescue.org/volunteer",
+  "meet": "Shelter visits must be scheduled and accompanied.",
+  "serves": "Bowman County, North Dakota"
  },
  {
   "ein": "464537230",
@@ -278,8 +290,14 @@
   "state": "ND",
   "ein": "271474277",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "requirements": [
+   "Adopter must be 21 or older"
+  ],
+  "serves": "Towner County, North Dakota",
+  "nonprofit": "501(c)(3)",
+  "sources": "Abandoned, neglected and seized dogs and cats in the Cando area"
  },
  {
   "org": "4 Luv of Dog Rescue",
