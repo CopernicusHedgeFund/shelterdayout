@@ -373,3 +373,11 @@ fill in whatever the pages really say:
 - "no city": the city the rescue gives for itself.
 Do not invent anything to get a record over the line: if the pages do not say it, leave it out. Then set `"enrich_done": true`
 on the registry row either way, and `checked_on` to today if you changed the record. Save and push after every 10.
+
+
+## Shared states tonight (Dec 8 2026, 8:45pm)
+California, Florida and Texas are each shared by several lanes (`also_lanes` in data/rescues/irs_order.json, plus the lane in
+`search_lanes`). If your lane number is on one of them: work that state FIRST, `git pull` before every batch of 5, and stop
+work on it once 10 minutes have passed since your run started (save, push, log), so the next lane never writes at the same
+time. After that carry on with your own other states as usual. This replaces the older rule that a sharing lane has no other
+states.
