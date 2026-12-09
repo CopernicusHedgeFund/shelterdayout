@@ -364,37 +364,96 @@
   "state": "KY",
   "ein": "810767738",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Lexington Pit Crew is a Central Kentucky rescue for pit bull type dogs, active since 2013. Donations pay for veterinary care, recovery or rehabilitation and food and supplies for its foster homes while dogs wait for adoption. It is a 501(c)(3) nonprofit registered with the state of Kentucky.",
+  "donate_url": "https://www.lexpitcrew.org/donate",
+  "nonprofit": "501(c)(3)",
+  "founded": 2013,
+  "serves": "Central Kentucky",
+  "foster_based": true
  },
  {
   "org": "Bluegrass Doberman Rescue",
   "city": "Louisville",
   "url": "https://www.bluegrassdobermanrescue.org",
   "adopt_url": "https://www.bluegrassdobermanrescue.org/available/",
-  "apply_url": "https://www.bluegrassdobermanrescue.org/adoption-process/",
+  "apply_url": "https://www.bluegrassdobermanrescue.org/adoptfoster-application/",
   "animals": "Dogs, Cats",
   "focus": "Doberman Pinschers",
   "state": "KY",
   "ein": "820680767",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Bluegrass Doberman Rescue is a volunteer group in Louisville, Kentucky that rescues, rehabilitates and rehomes Dobermans, and also lists adoptable cats and kittens. Dogs live in foster homes while the rescue gets to know them, and adopters are matched after an application, reference and home visit review. A fence is required for most dogs.",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "process": [
+   "Submit the adoption application and let the rescue call your references and vet",
+   "Property confirmation",
+   "Home visit",
+   "Board review",
+   "Final approval (allow 2 to 3 weeks)"
+  ],
+  "fees": "Puppies to 6 months $450, 7 months to 3 years $350, 4 to 7 years $300, 8 years and older $250",
+  "fee_table": [
+   {
+    "who": "Puppies to 6 months",
+    "fee": "$450"
+   },
+   {
+    "who": "7 months to 3 years",
+    "fee": "$350"
+   },
+   {
+    "who": "4 to 7 years",
+    "fee": "$300"
+   },
+   {
+    "who": "8 years and older",
+    "fee": "$250"
+   }
+  ],
+  "requirements": [
+   "Fence required for most dogs (tie outs, runs and kennels do not count)",
+   "Current pets spayed or neutered and vaccinated",
+   "Dogs on heartworm preventative",
+   "Indoor dogs only",
+   "Children over 8 in most cases",
+   "Vet and personal references"
+  ],
+  "home_visit": true,
+  "email_main": "info@bluegrassdobermanrescue.org"
  },
  {
   "org": "Bluegrass Greyhound Adoption",
-  "city": "Louisville",
+  "city": "Lexington",
   "url": "https://bluegrassgreyhoundadoption.org",
   "adopt_url": "https://bluegrassgreyhoundadoption.org/available-greys",
   "apply_url": "https://bluegrassgreyhoundadoption.org/adoption-process",
   "foster_url": "https://bluegrassgreyhoundadoption.org/foster-process",
   "animals": "Dogs",
-  "focus": "Greyhounds",
+  "focus": "Retired racing greyhounds",
   "state": "KY",
   "ein": "823034190",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Bluegrass Greyhound Adoption finds homes for retired racing greyhounds in Central Kentucky and supports families after adoption. Dogs are fostered in volunteer homes, and foster families get first chance to adopt the greyhound they care for. The rescue holds monthly meet and greets at pet stores in Lexington and Louisville.",
+  "serves": "Central Kentucky",
+  "fees": "$500 adoption fee covering vetting, supplies, food and transportation",
+  "foster_based": true,
+  "process": [
+   "Fill out the online adoption application",
+   "A representative contacts you within one week",
+   "Application approval and match with a greyhound",
+   "Pay the $500 adoption fee and bring your greyhound home"
+  ],
+  "meet": "Monthly meet and greets at pet stores in Lexington (1st Sunday and 3rd Saturday) and Louisville (2nd Saturday), 1 to 3 pm.",
+  "foster_terms": "Rescue provides crate, bedding, food, medicine, vet care, flea/tick/heartworm treatment; foster gets adoption preference",
+  "volunteer_url": "https://bluegrassgreyhoundadoption.org/volunteer-opportunities",
+  "hours": "Meet and greets 1:00-3:00 pm monthly"
  },
  {
   "org": "Kentucky Paws Animal Rescue",
@@ -405,8 +464,25 @@
   "state": "KY",
   "ein": "831603186",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Kentucky Paws Animal Rescue is a volunteer-run nonprofit in Campton, in southeast Kentucky, that helps abandoned, neglected and stray dogs and cats and places them in homes. It takes owner surrender requests through a form, offers low-cost spay and neuter help, and sets meet and greets by appointment once an application is approved.",
+  "apply_url": "https://form.jotform.com/231857960744164",
+  "adopt_url": "https://www.petfinder.com/member/us/ky/campton/kentucky-paws-inc-ky548/",
+  "donate_url": "https://checkout.square.site/merchant/MLP3FFJVTTHX0/checkout/V2UIAVTFLEHRPSM6CZEVNL62",
+  "process": [
+   "Complete the adoption application",
+   "Wait for approval",
+   "Book a meet and greet appointment ($36 appointment fee)",
+   "Pet can go home the day of the appointment"
+  ],
+  "meet": "Meet and greets are by appointment after the application is approved.",
+  "serves": "Southeast Kentucky",
+  "app_fee": "$36 appointment fee",
+  "surrender": "Owner surrender form on the site",
+  "services": [
+   "low-cost spay/neuter"
+  ]
  },
  {
   "org": "Kentucky Kitty Cats",
@@ -428,8 +504,15 @@
   "state": "KY",
   "ein": "844478625",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Haven 12:10 Animal Sanctuary is a faith-based nonprofit in White Plains, Kentucky that rescues, rehabilitates, rehomes and gives lifelong residence to animals. The group also works to raise awareness of animal neglect and abuse in its area and teaches what pet care takes in time and money. Adoptable dogs and cats appear as adoptable alert posts on its site.",
+  "donate_url": "https://haven1210.org/donate/",
+  "events_url": "https://haven1210.org/upcoming-events/",
+  "phone": "270-987-6545",
+  "nonprofit": "501(c)(3)",
+  "animals": "Dogs, Cats",
+  "focus": "Rescue, rehabilitation, rehoming and sanctuary residency"
  },
  {
   "org": "Save One Soul",
@@ -667,7 +750,7 @@
   ],
   "state": "KY",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -677,8 +760,26 @@
   "url": "https://pawsitivechangemattersmost.org",
   "state": "KY",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Pawsitive Change Matters Most is a nonprofit based in Irvine and Richmond, Kentucky that works to reduce shelter overcrowding through rescue, prevention and community help. It serves Central Kentucky and parts of southwest Ohio, helps shelter animals with spay and neuter funding, and adopts dogs and cats out of state to approved adopters only.",
+  "nonprofit": "501(c)(3)",
+  "apply_url": "https://new.shelterluv.com/matchme/adopt/CHNG/Dog",
+  "adopt_url": "https://www.petfinder.com/member/us/ky/richmond/pawsitive-change-matters-most-oh1378/",
+  "animals": "Dogs, Cats",
+  "serves": "Central Kentucky and parts of southwest Ohio",
+  "adopt_area_rule": "Adopts out of state to approved adopters only",
+  "email_main": "pawsitivechangematters@gmail.com",
+  "services": [
+   "spay/neuter funding",
+   "rescue networking",
+   "community assistance"
+  ],
+  "process": [
+   "Browse adoptable animals on the Petfinder gallery",
+   "Submit the adoption application",
+   "Rescue reviews and approves the adopter"
+  ]
  },
  {
   "ein": "991672140",
@@ -731,8 +832,15 @@
   "focus": "Abused, neglected and homeless animals",
   "state": "KY",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Mud Creek Animal Rescue is an all-volunteer 501(c)(3) rescue in Allen, Kentucky that takes in abused, neglected and homeless dogs and cats and looks for forever homes. Its site lists adoptable dogs and a cat with short bios, and donations go to food, housing, medication and vet bills. Volunteers and item donors are asked to call.",
+  "nonprofit": "501(c)(3)",
+  "phone": "606-389-1917",
+  "email_main": "info@mudcreekanimalrescue.com",
+  "mailing": "PO Box 124, Allen, KY 41601",
+  "zip": "41601",
+  "donate_url": "https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-15311"
  },
  {
   "ein": "993443912",
@@ -1365,7 +1473,7 @@
   "city": "Louisville",
   "ein": "364966263",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://thepawandfeatherplan.blogspot.com/",
   "paused": "Site post of June 2025 says rescue work has scaled back significantly and the group now focuses on pet life-and-death planning (seen 2026-12-07)"
@@ -2158,8 +2266,10 @@
   "state": "KY",
   "ein": "920298654",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "mailing": "PO Box 276, Bardstown, KY 40004",
+  "zip": "40004"
  },
  {
   "org": "Hardin County Community Cats",
