@@ -10297,13 +10297,21 @@
   "zip": "77450",
   "url": "https://catsaroundtexas.org/",
   "apply_url": "https://catsaroundtexas.org/applications",
-  "foster_url": "https://catsaroundtexas.org/foster",
+  "foster_url": "https://catsaroundtexas.org/applications",
   "donate_url": "https://www.zeffy.com/en-US/donation-form/catsaroundtexas-needs-your-support",
   "animals": "Cats",
   "email_main": "catsaroundtexas@gmail.com",
-  "about": "Cats Around Texas is a Houston-area cat rescue based in Katy, Texas. Its mission is to reduce cruelty to cats, lessen the number of homeless cats and ease the burden that community cat populations place on local areas. The group takes in cats and kittens of all ages and conditions, including injured kittens that need a cast or other care, and lists them for adoption on its site. It posts adoption and foster applications for download and takes donations online.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "Cats Around Texas is a Houston-based cat rescue, listed in Katy, that aims to reduce cruelty to cats, lessen the number of homeless cats and ease the burden of community cat populations. It takes in cats of all ages and conditions, including injured kittens that need surgery or a cast, and places them with adopters and foster families. Its site offers a downloadable adoption application and foster application, a FAQ and a shop and sponsorship page that fund its work.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Homeless and injured cats, community cat populations",
+  "serves": "Houston area, Texas",
+  "adopt_url": "https://catsaroundtexas.org",
+  "process": [
+   "Download and complete the adoption application from the Applications page",
+   "Send it to the rescue and wait to hear back about a match",
+   "Meet and adopt the cat once the application is approved"
+  ]
  },
  {
   "state": "TX",
@@ -10319,9 +10327,17 @@
   "animals": "Dogs, Cats",
   "email_main": "howls.n.meows.animal.rescue@gmail.com",
   "special": "Keeps a small group of sanctuary seniors, including former service animals, that are not available for adoption",
-  "about": "Howls-n-Meows Animal Rescue is a nonprofit that says it has worked for more than 20 years to improve the lives of animals. Most of its dogs and cats are available for adoption through an online application. The group also keeps a small number of sanctuary seniors, including several former registered service animals, that live out their lives in its care and are not adopted out. It accepts donations and wish list gifts.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "Howls-n-Meows Animal Rescue is a non-profit dog and cat rescue in Katy, Texas that says it has worked to improve animals' lives for more than 20 years. People interested in a pet start with an online adoption application that asks whether they want a dog or a cat. The group also runs rescue, rehabilitation and advocacy initiatives, takes tax-deductible donations and keeps an Amazon wishlist for supplies.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Dogs and cats needing homes",
+  "serves": "Katy, Texas area",
+  "phone": "832-315-8189",
+  "process": [
+   "Fill out the online adoption application and say whether you want a dog or a cat",
+   "The rescue contacts you using the details you give",
+   "Meet the animal and complete the adoption"
+  ]
  },
  {
   "state": "TX",
@@ -10532,7 +10548,7 @@
   "youtube_url": "https://www.youtube.com/@pawssavingpaws",
   "instagram_url": "https://www.instagram.com/pawssavingpaws/",
   "about": "Paws Saving Paws is a San Antonio dog rescue that pulls dogs off the euthanasia list at Animal Care Services San Antonio and takes in vulnerable strays. Its site says the group has placed more than 200 at-risk dogs into homes in 45 US states and 14 locations in Canada by arranging transport across state lines. It also goes live on TikTok every Sunday at 2 pm Central from the shelter to show the dogs scheduled for euthanasia the next day, and it accepts adoption applications, foster offers and donations online.",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05"
  },
  {
@@ -10556,8 +10572,34 @@
   "irs_since": "2023-07",
   "zip": "77493",
   "url": "https://cathavenrescue.net/",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Cats",
+  "foster_based": true,
+  "focus": "Cats and kittens in foster homes, including FIV/FeLV-positive cats",
+  "serves": "Katy, Texas area",
+  "adopt_url": "https://cathavenrescue.net/meet-our-cats",
+  "foster_url": "https://cathavenrescue.net/chr-foster-program",
+  "donate_url": "https://cathavenrescue.net/donate",
+  "requirements": [
+   "adopters must be 18 or older",
+   "adopted cats must be picked up in person (no shipping)",
+   "no declawing requested",
+   "landlord permission and pet deposits for renters",
+   "no adoptions as gifts",
+   "FIV/FeLV-positive cats go only to single-cat homes or homes with other FIV/FeLV-positive cats"
+  ],
+  "about": "Cat Haven Rescue is a non-profit, foster-based cat rescue in Katy, Texas started by two friends. All of its cats live in foster homes until adopted, and every cat or kitten must be spayed or neutered before going home; young kittens can be reserved through pre-adoption. The group also adopts out FIV/FeLV-positive cats under special home rules and offers new owners guidance on food, toys and care.",
+  "process": [
+   "Pick a cat on the Adopt page and submit the adoption application as soon as possible",
+   "The adoption counselor reviews one application at a time per cat, first come first served, usually over a few days",
+   "Kittens too young to be fixed can be placed on pre-adoption hold",
+   "Pick the cat up in person once it is spayed or neutered"
+  ],
+  "special": "FIV/FeLV-positive cats adopted to suitable homes",
+  "volunteer_roles": [
+   "foster homes"
+  ]
  },
  {
   "state": "TX",
@@ -10675,9 +10717,9 @@
   "zip": "79904",
   "url": "https://muttlovin.weebly.com/",
   "foster_url": "https://muttlovin.weebly.com/foster-for-us.html",
-  "animals": "Dogs",
+  "animals": "Dogs, Cats",
   "foster_based": true,
-  "focus": "Dogs most in need: older, sick or injured dogs and dogs needing training",
+  "focus": "Dogs and cats saved from euthanasia, abuse, neglect and breeding in El Paso",
   "sources": "Strays, dogs pulled from City of El Paso Animal Services and some owner rehomes",
   "included": [
    "full vaccinations including up to three DHPP rounds for puppies and bordetella",
@@ -10686,9 +10728,31 @@
    "limited behavioral training support"
   ],
   "special": "Does not take dogs with a history of aggression",
-  "about": "MuttLove Dog Rescue is a 100 percent foster-based dog rescue in El Paso, Texas. It takes strays, pulls dogs from City of El Paso Animal Services and rehomes some dogs, favoring older, sick, injured or hard-to-place dogs over easy adoptions. Each dog is fully vaccinated, tested for heartworm and put on prevention, and treated for existing medical problems before adoption, and the directors offer limited training help to adopters. The group does not accept dogs with a history of aggression.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "MuttLove Dog Rescue is a non-profit dog rescue in El Paso, Texas, established May 26, 2016. It saves dogs and cats from euthanasia, abuse, neglect and breeding and teaches owners why vaccinating against distemper and parvo matters. Adopters pass a home check and pay a $100 fee per dog, and a foster-to-adopt option lets families take home a dog still being vetted. Available dogs are posted on its Facebook page.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "serves": "El Paso, Texas",
+  "founded": 2016,
+  "nonprofit": "non-profit organization",
+  "adopt_url": "https://muttlovin.weebly.com/adopt-from-us.html",
+  "apply_url": "https://muttlovin.weebly.com/adopt-from-us.html",
+  "donate_url": "https://muttlovin.weebly.com/donate-to-us.html",
+  "email_main": "muttlovedogrescue@gmail.com",
+  "fees": "$100 adoption fee per dog",
+  "home_visit": true,
+  "trial_adoption": "Foster-to-adopt: take a dog home as a foster, pay a deposit of half the fee, and ownership transfers after vetting is done; the rescue keeps paying remaining vet care.",
+  "requirements": [
+   "pass a home check",
+   "secure environment where the dog cannot escape",
+   "other pets up to date on DHPP and rabies with documentation",
+   "signs of responsible care and stable home"
+  ],
+  "process": [
+   "Fill out the adoption application",
+   "Pass a home check of the property and household",
+   "Pay the $100 adoption fee per dog",
+   "Or join foster-to-adopt with a deposit of half the fee and finish the adoption once vetting is done"
+  ]
  },
  {
   "state": "TX",
@@ -10699,15 +10763,31 @@
   "irs_since": "2026-03",
   "zip": "79911",
   "url": "https://chihuahuandesertanimals.org/",
-  "animals": "Dogs, Cats",
+  "animals": "Dogs, Cats, Rabbits",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "serves": "El Paso, Doña Ana County and nearby communities",
-  "phone": "(915) 299-7112",
+  "phone": "+1 (915) 299-7112",
   "special": "Kitten nursery; takes bunnies when available",
-  "about": "Chihuahuan Desert Animal Shelter and Sanctuary is a foster-based, no-kill rescue serving El Paso, Doña Ana County and nearby communities. It takes in dogs, cats and bunnies, cares for them in foster homes and helps them find new families, and runs a kitten nursery. The group is a 501(c)(3) nonprofit and funds food, supplies and vet care through one-time gifts and a monthly giving society, and it takes owner surrenders through a separate page.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "Chihuahuan Desert Animal Shelter and Sanctuary is a no-kill, foster-based rescue in El Paso, Texas that takes in dogs, cats and bunnies, cares for them in foster homes and finds them new families. It serves El Paso, Doña Ana County and nearby communities, runs a kitten nursery and accepts owner surrenders by request. Adoptable animals are profiled with age, fee and personality notes.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "No-kill rescue of dogs, cats and bunnies in foster homes, with a kitten nursery",
+  "adopt_url": "https://chihuahuandesertanimals.org/adoptions",
+  "donate_url": "https://chihuahuandesertanimals.org/donate",
+  "email_main": "animals@chihuahuandesertanimals.org",
+  "trial_adoption": "Foster-to-adopt: animals go home right away with food and supplies provided, and the adoption is made official once the adoption requirements are met.",
+  "fees": "Adoption fees are listed per animal; recent cats and kittens $129",
+  "process": [
+   "Browse the animals on the Adoptions page and read their profiles",
+   "Contact the rescue to talk about which animal fits your home",
+   "Take the animal home through foster-to-adopt or adoption",
+   "The adoption is made official once the adoption requirements are met"
+  ],
+  "services": [
+   "kitten nursery",
+   "owner surrender"
+  ]
  },
  {
   "state": "TX",
@@ -10717,10 +10797,9 @@
   "source": "irs",
   "irs_since": "2022-05",
   "zip": "79936",
-  "url": "https://www.caringheartsanimalrescue.org/",
   "animals": "Dogs, Cats",
   "nonprofit": "501(c)(3)",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05"
  },
  {
@@ -10732,7 +10811,7 @@
   "irs_since": "2001-11",
   "zip": "79996",
   "url": "https://www.petsaliveelpaso.org/",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05"
  },
  {
@@ -10745,8 +10824,37 @@
   "zip": "79936",
   "url": "https://hhdrep.site123.me/",
   "animals": "Dogs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "focus": "Homeless, abandoned, abused and neglected dogs in foster homes",
+  "serves": "El Paso, Texas",
+  "nonprofit": "501(c)(3)",
+  "fees": "$135 adoption fee; special fees are posted on its Facebook page",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip"
+  ],
+  "email_main": "hhdrep@yahoo.com",
+  "phone": "+1-915-539-2171",
+  "donate_url": "https://hhdrep.site123.me/adoptions-and-more/donations",
+  "adopt_url": "https://hhdrep.site123.me/adoptions-and-more/adoptions",
+  "hours": "Adoption meet and greets most Saturdays, weather permitting: fall/winter 11am-2pm, spring/summer 10am-1pm",
+  "partner_locations": [
+   {
+    "name": "Pets Barn",
+    "city": "El Paso",
+    "when": "most Saturdays, 11am-2pm in fall/winter and 10am-1pm in spring/summer"
+   }
+  ],
+  "meet": "Meet-and-greet adoption events are held most Saturdays at the Pets Barn on Zaragoza Ave in El Paso.",
+  "about": "Huckleberry Hound Dog Rescue of El Paso is a no-kill, foster-based dog rescue and 501(c)(3) non-profit. It takes in homeless, abandoned, abused and neglected dogs, places them with volunteer foster homes, and has them spayed or neutered, vaccinated and microchipped. Foster homes also work on housebreaking, crate training and manners around other dogs, cats and children before adoption. The normal adoption fee is $135.",
+  "process": [
+   "Meet the dogs at a Saturday meet and greet at Pets Barn, or contact the rescue",
+   "Choose a dog that has been prepared in foster care",
+   "Pay the $135 adoption fee, which covers spay/neuter, vaccinations and microchip"
+  ]
  },
  {
   "state": "TX",
@@ -10861,28 +10969,46 @@
   "ein": "851760485",
   "source": "irs",
   "irs_since": "2020-07",
-  "zip": "78411",
+  "zip": "78466",
   "url": "https://www.casaverdecats.com/",
   "adopt_url": "https://www.casaverdecats.com/adopt",
   "foster_url": "https://www.casaverdecats.com/foster",
   "donate_url": "https://www.casaverdecats.com/donate",
   "animals": "Cats",
   "nonprofit": "501(c)(3)",
-  "focus": "Trap-neuter-return of stray and feral cats, with some adoptable cats",
+  "focus": "Stray and feral cats: trap-neuter-return plus fostering and adopting friendly cats and kittens",
   "founded": 2020,
-  "fees": "$50 per cat unless stated otherwise",
+  "fees": "$50 per cat unless otherwise stated",
   "email_main": "casaverdecats@gmail.com",
-  "meet": "Adoptable cats are shown at Pet Supplies Plus in Moore Plaza, Corpus Christi.",
+  "meet": "Available cats are shown at Pet Supplies Plus in the Moore Plaza in Corpus Christi.",
   "partner_locations": [
    {
-    "name": "Pet Supplies Plus, Moore Plaza",
+    "name": "Pet Supplies Plus (Moore Plaza)",
     "city": "Corpus Christi",
     "when": ""
    }
   ],
-  "about": "Casa Verde Cats is a Corpus Christi nonprofit that practices trap, neuter and return to reduce stray and feral cat overpopulation, and also gives veterinary care to sick and infant ferals. The organization became official in 2020 after its founder spent years trapping and spaying or neutering neighborhood cats. A few adoptable cats are shown at Pet Supplies Plus in Moore Plaza for a $50 fee, and the group takes foster volunteers and sells merchandise to raise funds.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "Casa Verde Cats is a 501(c)(3) cat group in Corpus Christi, Texas that practices trap, neuter and return to cut cat overpopulation, and gives veterinary care to sick and infant ferals. Friendly cats and kittens found along the way go into foster homes until adopted. Available cats are shown at Pet Supplies Plus in Moore Plaza, and the adoption fee is $50 per cat unless stated otherwise.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "serves": "Corpus Christi, Texas and South Texas",
+  "requirements": [
+   "adopter must be 18 or older",
+   "pet must go home in a carrier",
+   "payment due at transfer"
+  ],
+  "mailing": "P.O. Box 6472, Corpus Christi, TX 78466",
+  "services": [
+   "trap-neuter-return",
+   "veterinary care for sick and infant ferals"
+  ],
+  "foster_terms": "The rescue supplies food and veterinary care and the foster supplies the home; fosters must live within 100 miles of Corpus Christi.",
+  "process": [
+   "Pick a cat from the available list and fill out the adoption form",
+   "The rescue confirms the adopter is 18 or older and arranges the transfer at Pet Supplies Plus",
+   "Pay the $50 fee at transfer and take the cat home in a carrier"
+  ]
  },
  {
   "state": "TX",
