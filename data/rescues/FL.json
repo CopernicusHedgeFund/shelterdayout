@@ -13267,9 +13267,41 @@
   "city": "North Port",
   "ein": "821926171",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "url": "https://rescuegarage.org/"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "url": "https://rescuegarage.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Right dog, right home rescue; started with Belgian Malinois and now takes dogs of all breeds and sizes",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2016,
+  "adopt_url": "https://rescuegarage.org/adopt-us",
+  "apply_url": "https://new.shelterluv.com/matchme/adopt/RGFL/Dog",
+  "foster_url": "https://rescuegarage.org/foster",
+  "volunteer_url": "https://new.shelterluv.com/form/volunteer/RGFL/70248-volunteer",
+  "donate_url": "https://www.zeffy.com/donation-form/e05c1273-e47b-40d2-95f0-238c9745030d",
+  "email_main": "contactus@rescuegarage.org",
+  "placed": "over 150 animals in the past year, as the site says",
+  "about": "Rescue Garage, the name used by Chez Malinois, is a volunteer-run dog rescue serving Southwest Florida from North Port. It began in 2016 with Belgian Malinois and working breeds and now rescues dogs of every size, with some cats too. Its approach is matching the right dog to the right home. If you want to adopt a rescue dog in North Port, you apply online, pass reference and home checks, and then meet the animal.",
+  "process": [
+   "Submit the online dog or cat adoption application",
+   "The application team calls your references and veterinarian",
+   "Complete a home check, which can be done by video",
+   "Meet the animal and finalize the adoption"
+  ],
+  "requirements": [
+   "all pets in the home spayed or neutered unless medically advised otherwise",
+   "pets current on rabies and parvo/distemper vaccines",
+   "dogs on continuous heartworm preventative",
+   "reply to contact within 24 to 48 hours"
+  ],
+  "home_visit": true,
+  "volunteer_roles": [
+   "board",
+   "kennel attendants",
+   "dog walkers",
+   "fostering"
+  ]
  },
  {
   "state": "FL",
@@ -13277,11 +13309,30 @@
   "city": "Port Richey",
   "ein": "473343939",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "http://www.rescueadog.org/",
   "animals": "Dogs",
-  "foster_based": true
+  "foster_based": true,
+  "focus": "Dogs from overcrowded shelters, placed through foster homes",
+  "nonprofit": "501(c)(3)",
+  "adopt_url": "http://www.rescueadog.org/adoptable-dogs/",
+  "apply_url": "http://www.rescueadog.org/adoption-application/",
+  "foster_url": "http://www.rescueadog.org/become-a-foster/",
+  "donate_url": "http://www.rescueadog.org/donate/",
+  "email_main": "foster@rescueadog.org",
+  "about": "Rescue A Dog, known as RAD, is an all-volunteer dog rescue based in the Port Richey and Palm Harbor area. It exists to cut the number of dogs euthanized because shelters are overcrowded, and it relies on foster homes: each dog in a foster home makes room to save another. Adopters apply online, and the group tries to match each dog with a home that fits. Fosters receive the food and supplies they need.",
+  "process": [
+   "Choose a dog from the adoptable dogs page",
+   "Fill in the online adoption application",
+   "Volunteers review the application to check the home is a good fit for the dog",
+   "Meet the dog and complete the adoption"
+  ],
+  "foster_terms": "The rescue provides food and necessary supplies; the foster gives daily care, love and a temporary home",
+  "volunteer_roles": [
+   "fostering",
+   "fundraising events"
+  ]
  },
  {
   "state": "FL",
@@ -13289,10 +13340,65 @@
   "city": "Port Saint Lucie",
   "ein": "921353870",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://allhoundrescue.org/",
-  "animals": "Dogs"
+  "animals": "Dogs",
+  "focus": "Hounds of all breeds, including beagles, bassets and hound mixes",
+  "foster_based": true,
+  "founded": 2022,
+  "nonprofit": "nonprofit",
+  "adopt_url": "https://allhoundrescue.org/adopt_our_hounds/",
+  "foster_url": "https://allhoundrescue.org/foster/",
+  "volunteer_url": "https://allhoundrescue.org/volunteer/",
+  "donate_url": "https://allhoundrescue.org/donate/",
+  "events_url": "https://allhoundrescue.org/events/",
+  "fees": "Puppies up to 1 year $600; young adults and adults under 7 years $350; seniors over 7 years $250",
+  "fee_table": [
+   {
+    "who": "Puppies up to 1 year",
+    "fee": "$600"
+   },
+   {
+    "who": "Young adult and adult hounds under 7 years",
+    "fee": "$350"
+   },
+   {
+    "who": "Senior hounds over 7 years",
+    "fee": "$250"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "heartworm check",
+   "age-appropriate vaccinations",
+   "one 30-minute behavioral phone consult"
+  ],
+  "about": "All Hound Rescue of Florida is a volunteer-run hound rescue started in November 2022. It takes abandoned, mistreated, surrendered and shelter hounds across Florida, including beagles, basset hounds and mixes, gives them medical care, and places them in foster and forever homes. If you want to adopt a hound in Florida, you start with the adoption questionnaire. Fosters get front-of-the-line privileges if they decide to adopt the hound they are caring for.",
+  "process": [
+   "Browse the available hounds on the adoption page",
+   "Submit the adoption questionnaire",
+   "The volunteers review your application and match you with a hound",
+   "Pay the adoption fee for the dog's age and take your hound home"
+  ],
+  "breeds": [
+   "Beagle",
+   "Basset hound",
+   "Hound mixes"
+  ],
+  "ages": "Puppies, adults and seniors",
+  "surrender": "Accepts surrendered hounds",
+  "foster_terms": "Support is provided throughout fostering; fosters have front-of-the-line privileges to adopt",
+  "volunteer_roles": [
+   "adoption events",
+   "fundraising events",
+   "admin support",
+   "foster care",
+   "transport",
+   "event planning",
+   "social media",
+   "home visits"
+  ]
  },
  {
   "state": "FL",
@@ -13538,9 +13644,46 @@
   "city": "Redington Beach",
   "ein": "800662575",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "url": "https://viprescue.org/"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "url": "https://viprescue.org/",
+  "animals": "Dogs",
+  "focus": "Poodles and other non-shedding dogs, including small mixes",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "adopt_url": "https://viprescue.org/",
+  "apply_url": "https://viprescue.org/application-to-adopt/",
+  "volunteer_url": "https://viprescue.org/volunteer-application/",
+  "about": "VIP Rescue is a volunteer-run dog rescue that places standard, miniature and toy poodles and other non-shedding dogs, including poodle, Maltese, Shih Tzu and Bichon mixes. Rescued dogs get veterinary care and are spayed or neutered before adoption, and they live in volunteer foster homes in central Florida while they wait. If you want to adopt a poodle in Florida, you apply online, supply references, and the group calls you after it reviews your application.",
+  "process": [
+   "Read the dog's description and the application prerequisites checklist",
+   "Submit the online adoption application with references, including your veterinarian",
+   "Volunteers review the application and call your references",
+   "A staff member calls you to talk about the match and next steps"
+  ],
+  "requirements": [
+   "meet every requirement listed in the dog's description",
+   "current pets spayed or neutered and up to date on vaccines",
+   "veterinarian and personal references"
+  ],
+  "included": [
+   "veterinary care",
+   "spay/neuter before adoption"
+  ],
+  "breeds": [
+   "Poodle",
+   "Maltese mix",
+   "Shih Tzu mix",
+   "Bichon mix",
+   "Labradoodle"
+  ],
+  "sources": "Abused, abandoned and unwanted poodles and non-shedding dogs",
+  "volunteer_roles": [
+   "fostering",
+   "transport",
+   "grooming",
+   "events"
+  ]
  },
  {
   "state": "FL",
@@ -13559,9 +13702,38 @@
   "city": "Fort Walton Beach",
   "ein": "612245473",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "url": "https://animalwelfaresocietyinc.org/"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "url": "https://animalwelfaresocietyinc.org/",
+  "animals": "Dogs, Cats",
+  "focus": "Adoption events and foster support that connect local rescue partners with adopters",
+  "foster_based": true,
+  "apply_url": "https://animalwelfaresocietyinc.org/adopt",
+  "foster_url": "https://animalwelfaresocietyinc.org/foster-volunteer",
+  "volunteer_url": "https://animalwelfaresocietyinc.org/foster-volunteer",
+  "donate_url": "https://animalwelfaresocietyinc.org/donate",
+  "email_main": "animalwelfaresocietyorg@gmail.com",
+  "about": "Animal Welfare Society, Inc. works with local rescue partners and foster families to move adoptable dogs and cats toward homes. Its website runs an online adoption application and a combined foster and volunteer application, and it holds adoption events, such as a holiday dog adoption day in Tampa. If you want to adopt a rescue dog near Tampa Bay, the first step is the online application, which the group reviews case by case.",
+  "process": [
+   "Fill out the online adoption application describing your household and the match you hope for",
+   "The group reviews each application individually; submitting does not guarantee approval",
+   "Meet foster dogs in person, for example at an adoption event",
+   "Home match is made with the foster and rescue partner"
+  ],
+  "requirements": [
+   "online application",
+   "household and housing details, with landlord approval where needed"
+  ],
+  "services": [
+   "adoption events"
+  ],
+  "volunteer_roles": [
+   "events",
+   "transport",
+   "enrichment",
+   "everyday care",
+   "fostering"
+  ]
  },
  {
   "state": "FL",
@@ -18981,8 +19153,35 @@
   "state": "FL",
   "ein": "833247990",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "mailing": "PO Box 347228, Miami, FL 33234-7228",
+  "zip": "33234",
+  "email_main": "info@fureversaved.org",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "apply_url": "https://fureversaved.org/online-application/",
+  "volunteer_url": "https://fureversaved.org/volunteer/",
+  "donate_url": "https://fureversaved.org/donate/",
+  "about": "Furever Saved, Inc. is a cat and kitten rescue in Miami that takes in abandoned, homeless and injured cats and kittens. They get veterinary care, with emergency treatment when needed, and wait for adoption in foster homes, including some run by fosters with veterinary experience. If you want to adopt a rescue cat in Miami, you fill in the online adoption questionnaire, which asks about your housing, household and reasons for adopting. The group reserves the right to turn down an application.",
+  "process": [
+   "Choose a cat or kitten listed on the adoption page",
+   "Complete the online adoption application and questionnaire",
+   "The group reviews your answers, including housing and landlord permission",
+   "Sign the adoption contract and take the cat home"
+  ],
+  "requirements": [
+   "landlord permission to have a cat if renting",
+   "agreement of everyone in the household",
+   "online questionnaire"
+  ],
+  "included": [
+   "veterinary care before adoption"
+  ],
+  "volunteer_roles": [
+   "fostering",
+   "events"
+  ]
  },
  {
   "org": "Quality of Life Rehab & Foster Inc",
@@ -18994,8 +19193,28 @@
   "state": "FL",
   "ein": "834578014",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "zip": "34475",
+  "nonprofit": "501(c)(3)",
+  "focus": "Rescue, rehabilitation and fostering of animals at risk in shelters or injured; dogs, cats and exotics",
+  "apply_url": "https://petstablished.com/adoption_form/31712/generic",
+  "about": "Quality of Life Rehab & Foster Inc. is a small Ocala rescue that rehabilitates and fosters animals, especially those at risk of entering shelters or hurt by people. It lists dogs, cats and other pets for adoption and has separate online applications for dogs, cats and exotics. It also offers community outreach, advice and resources to people with animal problems. If you want to adopt a rescue dog or cat in Ocala, you start with the online application for that animal.",
+  "process": [
+   "Pick an animal from the adoptable pets listings",
+   "Submit the dog, cat or exotics online application",
+   "The group reviews the application and contacts you",
+   "Complete the adoption once approved"
+  ],
+  "services": [
+   "community outreach and education",
+   "foster program",
+   "resources and advice"
+  ],
+  "volunteer_roles": [
+   "fostering",
+   "outreach"
+  ]
  },
  {
   "org": "Animal Rescue Krewe Inc",
@@ -19039,12 +19258,56 @@
   "url": "https://qtkittens.org",
   "adopt_url": "https://qtkittens.org/adopt",
   "animals": "Cats",
-  "special": "Special needs cats",
+  "special": "Neonatal kittens, special needs cats",
   "state": "FL",
   "ein": "862188066",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Neonatal and orphaned kittens, pregnant queens and special-needs cats",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "apply_url": "https://qtkittens.org/adoption-application",
+  "foster_url": "https://qtkittens.org/foster",
+  "volunteer_url": "https://qtkittens.org/volunteer",
+  "events_url": "https://qtkittens.org/events",
+  "fees": "Minimum donation $100 for kittens, adult and senior cats; $200 for foster-raised kittens 6 months and under; $300 for pre-adoption kittens with a $150 non-refundable but transferable deposit",
+  "fee_table": [
+   {
+    "who": "Kittens, adult cats and senior cats",
+    "fee": "$100 minimum"
+   },
+   {
+    "who": "Foster-home raised kittens 6 months and under",
+    "fee": "$200 minimum"
+   },
+   {
+    "who": "Pre-adoption kittens",
+    "fee": "$300 minimum, $150 deposit"
+   }
+  ],
+  "hold_deposit": "$150 non-refundable but transferable deposit for pre-adoption kittens",
+  "included": [
+   "veterinary exam",
+   "spay/neuter",
+   "rabies shot",
+   "deworming and flea treatment as needed",
+   "first FVRCP distemper shot",
+   "microchip"
+  ],
+  "about": "QT Kittens is a Naples kitten rescue in southwest Florida that cares for orphaned, stray and neonatal kittens and for pregnant queens, which it calls a kitten college campus. Kittens and cats live with foster families in free-roaming home settings until adopted. If you want to adopt a rescue kitten in Naples, you apply online. Every kitten is fully vetted before going home, and the group has also expanded to the lower Florida Keys.",
+  "process": [
+   "Browse the adoptable kittens and cats on the adopt page",
+   "Fill out the online adoption application",
+   "The group reviews your application",
+   "Pay the adoption donation and take your fully vetted kitten home"
+  ],
+  "serves": "Southwest Florida and the lower Florida Keys",
+  "sources": "Orphaned and stray kittens and pregnant queens in Southwest Florida",
+  "volunteer_roles": [
+   "fostering",
+   "events"
+  ]
  },
  {
   "org": "Tampa Bay Strays Inc",
