@@ -1,7 +1,7 @@
 # Checks both built sites: broken internal links, bad structured data, duplicate titles, pages over 900 KB (the host returns 500), missing H1s and JavaScript syntax errors.
 import re, os, json, collections, sys
 from urllib.parse import urlparse, unquote
-sites={'dist':'shelterdayout.com','dist_adopt':'shelteradoption.com'}
+sites={'dist':'shelterdayout.com','dist_adopt':'shelteradoption.com'} if len(sys.argv)<2 else {sys.argv[1]:sys.argv[2]}
 roots={v:k for k,v in sites.items()}
 def exists(root, path):
     path=unquote(path.split('#')[0].split('?')[0])
