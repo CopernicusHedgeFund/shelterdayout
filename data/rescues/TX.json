@@ -28146,12 +28146,21 @@
   "animals": "Dogs, Cats",
   "foster_based": true,
   "serves": "rural West Texas",
-  "about": "From Texas With Love is a foster-based animal rescue in rural West Texas, based in Lubbock, with an adoptions page and volunteer and donation pages.",
+  "about": "From Texas With Love is a foster-based animal rescue in rural West Texas, based in Lubbock. It rescues dogs from high-kill shelters, keeps them in foster homes and transports them to areas where they are more likely to be adopted. Adoptable dogs are listed on its adoptions page with an adoption agreement, and volunteers, sponsors and donors cover vet care, transport and food.",
   "state": "TX",
   "ein": "921681966",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "nonprofit": "501(c)(3)",
+  "sources": "High-kill shelters in rural West Texas",
+  "transport": "Transports dogs to areas where they have a better chance of adoption",
+  "email_main": "FTWLdogs@gmail.com",
+  "process": [
+   "View the adoptable dogs",
+   "Read and complete the adoption agreement",
+   "Contact the rescue to arrange the adoption and transport"
+  ]
  },
  {
   "org": "Pets Paraiso Inc",
@@ -28163,24 +28172,41 @@
   "languages": [
    "Spanish"
   ],
-  "about": "Pet's Paraiso is a Katy, Texas animal rescue with an online adoption form, programs and pets pages, available in English and Spanish.",
+  "about": "Pet's Paraiso is a Katy, Texas 501(c)(3) established in June 2023 that helps abandoned and stray dogs and cats. It looks for temporary foster homes and supplies, takes adoption applications through an online form, and runs a bilingual English and Spanish website. People can contact it to adopt, foster, volunteer or donate supplies.",
   "state": "TX",
   "ein": "932179124",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "nonprofit": "501(c)(3)",
+  "founded": 2023,
+  "phone": "832-847-8158",
+  "zip": "77449",
+  "process": [
+   "Fill out the online adoption form",
+   "The rescue reviews the application",
+   "Contact the rescue to arrange the adoption"
+  ],
+  "foster_url": "https://petsparaiso.com/contact-us/",
+  "volunteer_url": "https://petsparaiso.com/contact-us/"
  },
  {
   "org": "Hirsch Road Revival Rescue",
   "city": "Houston",
   "url": "https://www.hirschroadrevivalrescue.org/",
   "animals": "Dogs",
-  "about": "Hirsch Road Revival Rescue is a Houston, Texas dog rescue working to protect dogs in need, with an about page and success stories on its website.",
+  "about": "Hirsch Road Revival Rescue is a Houston, Texas dog rescue working to protect dogs in need. Its site lists dogs needing homes and success stories, and people interested in adopting, fostering or volunteering fill out its contact form so someone can respond.",
   "state": "TX",
   "ein": "934118532",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "focus": "Dogs needing homes",
+  "process": [
+   "Fill out the contact form and choose adopt or foster",
+   "The rescue responds with more information about the dog",
+   "Complete the adoption"
+  ]
  },
  {
   "org": "Pippy's Pals Rescue",
@@ -28190,12 +28216,23 @@
   "apply_url": "https://www.pippyspals.com/adopt",
   "volunteer_url": "https://www.pippyspals.com/volunteer",
   "animals": "Dogs",
-  "about": "Pippy's Pals Rescue is a Houston dog rescue with a list of adoptable dogs, an online adoption application, a mission and team page and volunteer signup.",
+  "about": "Pippy's Pals Rescue is a Houston, Texas 501(c)(3) that focuses on dogs at risk of euthanasia in overcrowded Houston shelters and dogs found on the streets. All dogs live in Houston foster homes. The rescue works with trusted transport partners to bring dogs to adopters in more than 30 US cities, and adopters are also encouraged to pick up their dog in Houston.",
   "state": "TX",
   "ein": "992165297",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "sources": "Overcrowded Houston shelters and street strays",
+  "transport": "Trusted transport partners to over 30 US cities; adopters may also pick up in Houston",
+  "process": [
+   "Fill out the online adoption application",
+   "The team reviews it and works with you once an adoption is confirmed",
+   "Arrange transport to your city or pick up your dog in Houston"
+  ],
+  "foster_url": "https://www.pippyspals.com/",
+  "donate_url": "https://www.pippyspals.com/donate"
  },
  {
   "org": "Southside Strays",
@@ -28205,12 +28242,20 @@
   "animals": "Dogs, Cats",
   "phone": "210-609-4388",
   "email_main": "southsidestrays@gmail.com",
-  "about": "Southside Strays is a San Antonio, Texas rescue with adopt, foster, success stories and donation pages on its website.",
+  "about": "Southside Strays is an emergency canine rescue and sanctuary in southeast San Antonio, Texas that has rescued street dogs since 2018. It focuses on neglected, abandoned and abused dogs, gives them a safe place to decompress and works to find them forever homes. It is donation funded, and its site has adoption, foster and success-story pages.",
   "state": "TX",
   "ein": "992279488",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "founded": 2018,
+  "focus": "Neglected, abandoned and abused street dogs",
+  "foster_url": "https://www.southsidestrays.org/",
+  "process": [
+   "Browse the adoptable pets listing",
+   "Contact the rescue about a dog",
+   "Complete the adoption"
+  ]
  },
  {
   "org": "Samantha's Purrfect Cat Rescue",
@@ -28221,12 +28266,18 @@
   "donate_url": "https://checkout.shelterluv.com/donate/SAMA",
   "animals": "Cats",
   "email_main": "Info@SamanthasPurrfectCatRescue.org",
-  "about": "Samantha's Purrfect Cat Rescue is a Houston cat and kitten rescue that lists adoptable cats and kittens through Shelterluv and takes foster applications online.",
+  "about": "Samantha's Purrfect Cat Rescue is a Houston, Texas cat and kitten rescue that saves cats from the streets of Houston and surrounding areas. Adoptable cats and kittens are listed through Shelterluv, and foster applications and donations are also taken online.",
   "state": "TX",
   "ein": "992503277",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "sources": "Streets of Houston and surrounding areas",
+  "process": [
+   "Browse the adoptable cats and kittens",
+   "Apply through the adoption link",
+   "The rescue reviews your application and arranges the adoption"
+  ]
  },
  {
   "org": "Stretch for Strays Inc",
