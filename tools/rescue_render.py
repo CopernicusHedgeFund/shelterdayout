@@ -37,6 +37,8 @@ def targets(st, old):
     for r in recs:
         if not isinstance(r, dict) or not re.match(r"https?://", r.get("url") or "") or not d(r.get("ein")) or r.get("removed"):
             continue
+        try: urlparse(r["url"]).netloc
+        except Exception: continue          # a malformed address in one record must not stop the whole state
         why = R.why_not(r)
         if not why:
             continue
@@ -77,7 +79,8 @@ async def read_group(browser, g, sem):
         ctx = await browser.new_context(user_agent=pf.UA_BROWSER, locale="en-US", java_script_enabled=True)
         await ctx.route(re.compile(r"\.(png|jpe?g|gif|webp|svg|woff2?|ttf|mp4|webm|ico)(\?|$)", re.I), lambda route: route.abort())
         try:
-            first = await read_page(ctx, g["web"])
+            try: first = await read_page(ctx, g["web"])
+            except Exception: first = None
             if not first:
                 return out
             final, text, html = first
@@ -110,7 +113,10 @@ async def read_all(groups):
     async with async_playwright() as p:
         browser = await p.chromium.launch()
         try:
-            return await asyncio.gather(*(read_group(browser, g, sem) for g in groups))
+            res = await asyncio.gather(*(read_group(browser, g, sem) for g in groups), return_exceptions=True)
+            # one site with a broken link on it (an "Invalid IPv6 URL", say) must not lose the whole state
+            return [r if isinstance(r, dict) else {"ein": g["ein"], "name": g["name"], "city": g["city"], "state": g["state"], "web": g["web"], "pages": []}
+                    for r, g in zip(res, groups)]
         finally:
             await browser.close()
 
