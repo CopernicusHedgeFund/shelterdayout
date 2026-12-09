@@ -227,12 +227,21 @@
   "source": "irs",
   "url": "https://texasviprescue.org/",
   "animals": "Dogs",
-  "focus": "Fostering and transporting homeless pets from overcrowded Texas communities",
-  "serves": "Families in other states, by transport",
+  "focus": "foster-based dog rescue with out-of-state transport and training support",
+  "serves": "Houston, Texas",
   "email_main": "info@texasviprescue.org",
   "phone": "346-414-8600",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Texas VIP Rescue is a Houston dog rescue built around what it calls F.A.E.T.T: foster, adopt, educate, transport and train. Dogs live in foster homes, usually for three weeks to three months, while they wait for adoption or a ride to a rescue in another state, because Texas has more homeless pets than homes or shelter space. The group also sends educators to schools and workplaces to talk about responsible pet ownership and supports training so adopted dogs stay in their families.",
+  "foster_based": true,
+  "transport": "sends dogs out of state for adoption to free up shelter space",
+  "services": [
+   "school and corporate humane education",
+   "training support for adopters"
+  ],
+  "foster_terms": "foster stays average 3 weeks to 3 months",
+  "donate_url": "https://www.paypal.com/ncp/payment/TFD87T6B6MFBA"
  },
  {
   "state": "TX",
@@ -649,10 +658,31 @@
   "adopt_url": "https://starlighttails.org/adopt",
   "donate_url": "https://starlighttails.org/donate",
   "animals": "Cats",
-  "focus": "Vulnerable kittens; trap-neuter-return and spay/neuter",
+  "focus": "kittens, foster-based cat rescue, TNR",
   "nonprofit": "501(c)(3)",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Starlight Tails Animal Rescue is a Houston cat rescue that takes in vulnerable kittens and cats, gives them foster care and medical treatment, and places them in permanent homes. The website lists each adoptable cat with age, size, vaccination and spay or neuter status plus a medical record, and every listing has an Apply to Adopt button. The group also runs trap-neuter-return for a cared-for cat colony and reports 111 cats rescued and 56 adopted.",
+  "foster_url": "https://starlighttails.org/foster",
+  "volunteer_url": "https://starlighttails.org/volunteer",
+  "email_main": "info@starlighttails.org",
+  "placed": "56 adopted, 111 rescued",
+  "services": [
+   "trap-neuter-return",
+   "spay/neuter"
+  ],
+  "languages": [
+   "Chinese"
+  ],
+  "process": [
+   "Browse the adoptable cats on the Adopt page",
+   "Open the cat you like and press Apply to Adopt"
+  ],
+  "serves": "Houston, Texas",
+  "included": [
+   "vaccines",
+   "deworming and flea treatment recorded in each cat's medical record"
+  ]
  },
  {
   "state": "TX",
@@ -1209,12 +1239,30 @@
   "foster_based": true,
   "url": "https://twilighttailsrescue.squarespace.com",
   "animals": "Dogs",
-  "focus": "all breeds and ages, including abandoned, ill and injured dogs",
-  "serves": "Houston and surrounding areas",
+  "focus": "all breeds and ages, seniors",
+  "serves": "Houston and surrounding areas; transport arranged for out-of-state adopters",
   "nonprofit": "501(c)(3)",
-  "about": "Twilight Tails Rescue is a volunteer-run dog rescue based in Fulshear, Texas, that takes in dogs of all breeds and ages from the Houston area. Many of its dogs arrive abandoned, ill or injured and need medical attention before they can be adopted. The group depends on volunteers, transporters, donors and veterinarians to keep dogs healthy until they move to new homes. Its website asks would-be adopters to think through time, training, vet costs, monthly heartworm and flea prevention, and a plan for the dog if they travel or fall ill before they fill out an adoption application.",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "about": "Twilight Tails Rescue is a volunteer-run, foster-based dog rescue in Fulshear, west of Houston. It was formed in 2017 to help senior dogs in shelters, on the street or left behind when an owner died, and now rescues dogs of all breeds and ages from Houston and nearby areas, many abandoned, ill or hurt. The group pays for basic vetting and daily care and can arrange transport for adopters out of state.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "founded": 2017,
+  "meet": "Local adopters can have a meet and greet with the dog.",
+  "transport": "helps arrange transport for out-of-state adopters",
+  "included": [
+   "basic vetting",
+   "daily care while in rescue"
+  ],
+  "requirements": [
+   "everyone in the household on board",
+   "time to socialize, train, walk and vet the dog",
+   "monthly heartworm and flea prevention",
+   "a plan for the dog when you travel"
+  ],
+  "process": [
+   "Read the readiness questions about family agreement, time, costs and care",
+   "Submit the adoption application",
+   "Arrange a meet and greet, or transport if you are out of state"
+  ]
  },
  {
   "org": "New Beginnings Cat Rescue",
@@ -1921,8 +1969,15 @@
   "state": "TX",
   "ein": "270856024",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Emerald Eyes Animal Sanctuary is a nonprofit in Brazoria, Texas that takes in stray, abandoned and abused dogs and cats. Many residents are not adoption candidates and live out their lives at the sanctuary, while others are listed on an adoption candidates page. The group also helps people around Texas with rescue questions and pet care education and promotes spay and neuter.",
+  "animals": "Dogs, Cats",
+  "focus": "sanctuary for stray, abandoned and abused dogs and cats",
+  "email_main": "emeraldeyesrescu@aol.com",
+  "phone": "979-236-1375",
+  "serves": "Texas",
+  "special": "some animals live permanently at the sanctuary"
  },
  {
   "org": "Golden Retriever Rescue Alliance (GRRALL)",
@@ -2346,8 +2401,32 @@
   "state": "TX",
   "ein": "333812720",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Magnolia Animal Rescue is a foster-based, all-breed dog rescue in the Dallas-Fort Worth area that also helps dogs from across Texas, including South Texas and the Rio Grande Valley. It pulls dogs from high-kill shelters, strays and owner surrenders and does not take cats. Dogs are vaccinated, spayed or neutered, microchipped and put on prevention before adoption, and a meet and greet is required.",
+  "animals": "Dogs",
+  "focus": "all breeds, foster-based",
+  "foster_based": true,
+  "serves": "North Texas; rescues from across Texas",
+  "included": [
+   "vaccines",
+   "spay/neuter",
+   "microchip",
+   "preventatives"
+  ],
+  "meet": "A meet and greet is required before adopting.",
+  "sources": "high-kill shelters, strays and owner surrenders",
+  "adopt_url": "https://www.petfinder.com/member/us/tx/southlake/magnolia-animal-rescue-tx2940/",
+  "requirements": [
+   "meet and greet before adoption"
+  ],
+  "process": [
+   "Look at the available dogs",
+   "Attend the required meet and greet before adopting"
+  ],
+  "services": [
+   "spay/neuter and low-cost vet education"
+  ]
  },
  {
   "org": "Furry Sidekick Rescue, Inc.",
@@ -2507,13 +2586,24 @@
  },
  {
   "org": "Poofer's Place, Inc.",
-  "city": "Austin",
+  "city": "Cleveland",
   "url": "https://poofersplace.org/",
   "state": "TX",
   "ein": "335007359",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Poofer's Place is a cat rescue and sanctuary in Cleveland, Texas, run on trap-neuter-return, street feeding and care for stray and feral cats. Liberty County has no shelter that accepts cats, so the group looks after around 20 cats at a time at its small facility and finds homes through partner rescues in other states such as Colorado and Connecticut. It does not take owner surrenders and also helps dogs in need.",
+  "animals": "Cats",
+  "focus": "stray and feral cats, TNR",
+  "sources": "strays in Liberty County",
+  "transport": "partner rescues in Colorado and Connecticut take cats for adoption",
+  "services": [
+   "trap-neuter-return",
+   "street feeding"
+  ],
+  "surrender": "does not currently accept owner surrenders",
+  "serves": "Cleveland and Liberty County, Texas"
  },
  {
   "org": "Dallas Cat Rescue (Cat Matchers)",
@@ -3232,8 +3322,27 @@
   "email_main": "info@secondchancemason.com",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Second Chance - Mason Animal Rescue is a nonprofit started in 2012 in Mason County, Texas. It works with the local city pound to keep adoptable dogs and cats from euthanasia, spays and neuters every animal it places and pays for veterinary care. It also runs a free spay and neuter program for income-eligible pet owners and works with the local food bank to provide pet food.",
+  "animals": "Dogs, Cats",
+  "founded": 2012,
+  "nonprofit": "501(c)(3)",
+  "phone": "325-347-6929",
+  "serves": "Mason County, Texas",
+  "included": [
+   "spay/neuter",
+   "veterinary care"
+  ],
+  "services": [
+   "free spay/neuter for income-eligible owners",
+   "pet food bank"
+  ],
+  "donate_url": "https://www.aplos.com/aws/give/SECONDCHANCEMASONANIMALRESCUE",
+  "process": [
+   "Download the adoption application from the website",
+   "Complete it and return it to the rescue by email or fax"
+  ]
  },
  {
   "ein": "460583196",
@@ -3289,12 +3398,30 @@
  {
   "ein": "460935801",
   "org": "Texas Sweeties Dog Rescue",
-  "city": "Taylor",
+  "city": "Austin",
   "url": "https://texassweetiesdogrescue.my.site.com/s/",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Texas Sweeties Dog Rescue is an all-volunteer, foster-home-based dog rescue in Austin that has no physical shelter. Most of its dogs come from animal control and open-admission shelters across Texas, and it says it never euthanizes for space or time. Dogs are acclimated to life outside a shelter and vetted while in foster, and adoptions happen online and at adoption events and expos.",
+  "animals": "Dogs",
+  "focus": "all sizes and breeds from Texas shelters",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "serves": "Texas",
+  "sources": "animal control and open-admission shelters throughout Texas",
+  "apply_url": "https://texassweetiesdogrescue.my.site.com/s/adopt",
+  "foster_url": "https://texassweetiesdogrescue.my.site.com/s/apply-to-foster",
+  "donate_url": "https://texassweetiesdogrescue.my.site.com/s/donate",
+  "adopt_url": "https://www.petfinder.com/member/us/tx/pflugerville/texas-sweeties-dog-rescue-tx1732/",
+  "process": [
+   "See the available dogs",
+   "Submit the online adoption application with household, home and pet details"
+  ],
+  "services": [
+   "foster program"
+  ]
  },
  {
   "ein": "461041891",
