@@ -1539,7 +1539,9 @@
   "city": "Tucson",
   "ein": "414936998",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: adoption policy post not captured; no stated steps"
  },
  {
   "name": "HOME SWEET HAMMY HOME HAMSTER AND SMALL PET RESCUE PLUS SANCTUARY",
@@ -1944,7 +1946,9 @@
   "city": "Tucson",
   "ein": "881149721",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: FAQ gives no adoption steps"
  },
  {
   "name": "TUCSON CENTRAL NURSERY ANIMAL RESCUE",
@@ -2189,7 +2193,8 @@
   "city": "Scottsdale",
   "ein": "201630535",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "LUV OF DOGZ FUND INC",
@@ -2307,7 +2312,9 @@
   "city": "Scottsdale",
   "ein": "920598478",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: no stated adoption steps in the captured pages"
  },
  {
   "name": "STELLAS RESCUE REHAB",
@@ -2326,7 +2333,8 @@
   "city": "Scottsdale",
   "ein": "392371080",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "TWO PUPS WELLNESS FUND",
@@ -2650,7 +2658,9 @@
   "city": "Mesa",
   "ein": "813583052",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: no adoption steps on the pages"
  },
  {
   "name": "NOT YOUR AVERAGE DOG RESCUE INC",
@@ -2759,7 +2769,9 @@
   "city": "Mesa",
   "ein": "861044558",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: no adoption steps stated on the pages"
  },
  {
   "name": "ANIMAL WELFARE ALLIANCE FOR RESCUEAND EDUCATION INCORPORATED",
@@ -3098,7 +3110,9 @@
   "city": "Gilbert",
   "ein": "843608852",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: no stated adoption steps in the captured pages"
  },
  {
   "name": "MOSELEYS MUTT OASIS",
@@ -3424,7 +3438,9 @@
   "city": "Glendale",
   "ein": "810797233",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: no stated adoption steps; contact numbers unclear"
  },
  {
   "name": "SUN VALLEY ANIMAL SHELTER INC",
@@ -4754,7 +4770,9 @@
    "adoptapet.com",
    "mapquest.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: no stated adoption steps"
  },
  {
   "name": "GINGERS PARROTS INC",
@@ -6006,7 +6024,9 @@
   "city": "Hereford",
   "ein": "412635996",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: adoption page only links an application, no further steps"
  },
  {
   "name": "SNOUTS OF SEDONA",
@@ -6221,7 +6241,9 @@
    "zeffy.com",
    "sniffspot.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: no adoption steps on the pages"
  },
  {
   "name": "SMILING DOG RESCUE",
@@ -6347,7 +6369,9 @@
    "chewy.com",
    "petfinder.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: no adoption steps on the pages"
  },
  {
   "name": "1 DOG AT A TIME",
@@ -6501,7 +6525,8 @@
   "ein": "472195872",
   "status": "done",
   "guess_rejected": true,
-  "note": "own site read from pre-read part 25; thin site"
+  "note": "enrich: single page, no adoption steps",
+  "enrich_done": true
  },
  {
   "name": "HIGH DESERT HUMANE SOCIETY",
@@ -6799,7 +6824,8 @@
   "city": "Arizona City",
   "ein": "844562588",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "HOME SWEET HOME ANIMAL SANCTUARY",
@@ -7210,7 +7236,9 @@
   "city": "Vernon",
   "ein": "882494514",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: no adoption steps captured on the pages"
  },
  {
   "name": "VALLEY OF THE SUN VIZSLA RESCUE HAV EN",
