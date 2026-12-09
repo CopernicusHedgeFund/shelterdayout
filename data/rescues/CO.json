@@ -328,8 +328,22 @@
   "about": "Blue Lion Rescue is a giant-breed dog rescue in Yoder, Colorado, run from a ranch that houses roughly 75 large dogs. Many arrived from abuse or neglect, and the group adopts out the dogs it can place. Others, including dogs with bite histories ordered to stay by a court, live out their lives on the ranch and are supported through monthly sponsorships. The site lists adoptable dogs with an application form for people who want to give a large dog a home.",
   "state": "CO",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "process": [
+   "Email the rescue to introduce yourself and request an adoption application",
+   "Complete and return the adoption application",
+   "Background check and home visit before meeting the dogs",
+   "Meet the dogs at the ranch by appointment",
+   "Agree the adoption fee, which varies by dog"
+  ],
+  "fees": "Adoption fees vary with each dog",
+  "email_main": "bluelionrescue@yahoo.com",
+  "apply_url": "http://bluelionrescue.org/wp-content/uploads/2017/06/ADOPTION-APPLICATION-Blue-Lion-.rtf",
+  "meet": "Visits to meet adoptable dogs at the ranch are by appointment, after the background check and home visit.",
+  "home_visit": true,
+  "special": "Dogs with bite histories or aggression ordered by a court to stay at the ranch for life are not adoptable and are supported by monthly sponsorship",
+  "sources": "Abused and neglected giant-breed dogs"
  },
  {
   "org": "Colorado Japanese Chin Rescue",
@@ -434,9 +448,10 @@
    "Indoor-only pug with air conditioning",
    "Supervised outdoor time only",
    "Not left alone for long periods",
-   "Annual vet care and preventives",
-   "Existing pets spayed or neutered and vaccinated",
-   "Home visit and reference check"
+   "Annual vet care, vaccinations, heartworm prevention and flea/tick control",
+   "Children welcome with supervision and safe-handling teaching",
+   "Existing pets spayed or neutered and vaccinated, with a meet-and-greet",
+   "Video home visit and personal and veterinary reference checks"
   ],
   "home_visit": true,
   "sources": "Private relinquishments and at-risk pugs in Puerto Vallarta, with a network of U.S. pug rescues",
@@ -445,8 +460,18 @@
   "about": "Pug 911 is a Denver pug rescue that takes in pugs from private owners and from at-risk situations in Puerto Vallarta, and works with U.S. pug rescues to place them. Its adoption policy is detailed: a securely fenced yard, an indoor home with air conditioning, short supervised time outside, no long stretches alone, regular vet care, and a home visit with reference checks. Adopters can see the current pugs on its available pugs page.",
   "state": "CO",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "return_policy": "If an adopter can no longer keep the pug, it must come back to Pug 911 or an approved local pug rescue; private rehoming is not allowed",
+  "transport": "Works with U.S. pug rescues to transport pugs from Mexico to matched adoptive families",
+  "process": [
+   "Review the available pugs on the rescue site",
+   "Apply under the adoption policy",
+   "Video home visit and reference checks",
+   "Meet-and-greet with any existing pets",
+   "Adopt the pug"
+  ],
+  "donate_url": "https://www.paypal.com/ncp/payment/UDHQEPP4G53QG"
  },
  {
   "org": "Wild West Pet Rescue and Transport",
@@ -969,15 +994,26 @@
   ],
   "about": "Couches for Afghans is an all-volunteer Afghan Hound rescue based in Colorado that rehomes Afghan Hounds across the United States and Canada. It works with owners and breeders who cannot keep their dogs, retired show champions and puppies that will not enter the show ring, and people facing hardship. Volunteers foster, transport and mentor owners. Because dogs are scattered nationwide, adopters of an Afghan Hound usually pay for ground or air transport, and some dogs can only go to a set region.",
   "process": [
-   "Review the available Afghan Hounds on the rescue site",
-   "Contact the rescue and complete the adoption application",
-   "Arrange ground or air transport, or pick up the dog yourself",
-   "Finalize the adoption"
+   "Fill out the application questionnaire and home checklist and email it to the rescue",
+   "References are checked and paperwork goes to the dog's current owner or breeder",
+   "Wait for a dog that fits, or go on the waiting list",
+   "Photos and a meeting with the dog if possible",
+   "Sign a placement contract and arrange transport or pick-up"
   ],
   "state": "CO",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "email_main": "couchesforafghans@yahoo.com",
+  "return_policy": "An adopted dog that cannot be kept for any reason must be returned to the rescue",
+  "surrender": "Owners who must rehome an Afghan Hound fill out an owner relinquishment form and say how urgent the situation is",
+  "requirements": [
+   "Completed application questionnaire and home checklist emailed to the rescue",
+   "References checked",
+   "Signed placement contract",
+   "Some dogs can only be placed in a set region"
+  ],
+  "meet": "The rescue sends photos of an available dog and schedules a meeting with the dog if possible to see whether it fits the household."
  },
  {
   "org": "From Forgotten to Forever Transport and Rescue",
@@ -1334,8 +1370,9 @@
   "email_main": "webmaster@ppkf.org",
   "state": "CO",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "events_url": "https://www.ppkf.org/events.htm"
  },
  {
   "org": "Rocky Mountain Irish Wolfhound Association",
@@ -1699,8 +1736,10 @@
   ],
   "state": "CO",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "email_main": "info@coseniordogrescue.com",
+  "phone": "(720) 669-4200"
  },
  {
   "org": "Rocky Mountain Old English Sheepdog Rescue",
@@ -2074,15 +2113,16 @@
   "animals": "Dogs",
   "state": "CO",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "about": "The Lazarus Fund is a volunteer-run 501(c)(3) animal charity in Beulah, Colorado, named for a dog that survived against the odds. Its website offers advice on choosing and training a pet, resources for owners whose pets have cancer, and a page of animals up for adoption. Volunteers answer questions by email and ask for about 36 hours to reply."
  },
  {
   "org": "Life Is Better Rescue",
   "city": "Denver",
   "url": "https://lifeisbetterrescue.org",
   "adopt_url": "https://lifeisbetterrescue.org/pages/adoptable.html",
-  "animals": "Dogs",
+  "animals": "Dogs, Cats",
   "foster_based": true,
   "meet": "Foster based with no public facility; meetings are set up after an adoption application is approved. The group joins PetSmart Charities National Adoption Week events in Arvada.",
   "requirements": [
@@ -2091,16 +2131,53 @@
   ],
   "about": "Life Is Better Rescue is a foster-based dog rescue in the Denver area. It has no public facility, so visits to meet a dog are arranged only after an online adoption application is approved. Applications are processed in the order received, must name the dog, and are not held. The group also takes part in PetSmart Charities National Adoption Week events in Arvada and promotes low-cost spay and neuter.",
   "process": [
-   "Submit the online application naming the dog",
-   "Applications are processed in order received",
-   "Meet the dog if approved",
-   "Adopt"
+   "Submit the online application for the dog, naming it (cats and small animals go through the Arvada PetSmart)",
+   "Applications are processed in the order received",
+   "Meet the dog by appointment once the application is approved",
+   "Adopt; only one animal per household is placed at a time"
   ],
   "state": "CO",
   "ein": "274360086",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "fees": "Puppies up to a year $450, adult dogs $350, senior dogs over eight $200; kittens $250, adult cats $200, senior cats $75",
+  "fee_table": [
+   {
+    "who": "Puppies (up to and including one year)",
+    "fee": "$450"
+   },
+   {
+    "who": "Adult dogs (over one year)",
+    "fee": "$350"
+   },
+   {
+    "who": "Senior dogs (over eight years)",
+    "fee": "$200"
+   },
+   {
+    "who": "Kittens (up to and including one year)",
+    "fee": "$250"
+   },
+   {
+    "who": "Adult cats (over one year)",
+    "fee": "$200"
+   },
+   {
+    "who": "Senior cats (over eight years)",
+    "fee": "$75"
+   }
+  ],
+  "email_main": "info@lifeisbetterrescue.org",
+  "partner_locations": [
+   {
+    "name": "PetSmart Arvada #252",
+    "city": "Arvada"
+   }
+  ],
+  "serves": "Animals are housed in foster homes across Colorado",
+  "special": "Does not adopt out littermates or multiple cats or dogs at the same time",
+  "placed": "Adopted animals counter on the site, running since 2011"
  },
  {
   "org": "Golden Retriever Freedom Rescue",

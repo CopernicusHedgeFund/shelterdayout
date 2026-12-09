@@ -639,7 +639,8 @@
   "name": "BLUE LION RESCUE",
   "city": "Yoder",
   "ein": "272061975",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FAR VIEW HORSE RESCUE",
@@ -745,7 +746,8 @@
   "ein": "274360086",
   "status": "done",
   "from_guess": true,
-  "q": 0
+  "q": 0,
+  "enrich_done": true
  },
  {
   "name": "ALL MIXED UP DOG RESCUE",
@@ -971,7 +973,8 @@
   "name": "PUG 911",
   "city": "Denver",
   "ein": "332944700",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FOUNTAIN ANIMAL SANCTUARY NFP",
@@ -1046,7 +1049,8 @@
   "status": "done",
   "from_guess": true,
   "q": 0,
-  "note": "thin site, name+url"
+  "note": "site has only a story and contact form; no adoption steps",
+  "enrich_done": true
  },
  {
   "name": "PURR MANOR",
@@ -2075,7 +2079,8 @@
   "name": "COUCHES FOR AFGHANS",
   "city": "Fort Lupton",
   "ein": "462696803",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "COLORADO WILD RABBBIT FOUNDATION",
@@ -2647,7 +2652,9 @@
   "name": "LAZARUS FUND",
   "city": "Beulah",
   "ein": "753071347",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "site has no adoption steps or fees"
  },
  {
   "name": "PEACEFUL PRAIRIE SANCTUARY",
@@ -3491,7 +3498,8 @@
   "name": "PEAK TO PEAK KEESHOND FANCIERS INC",
   "city": "Westminster",
   "ein": "840998219",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SEARCH AND RESCUE DOGS OF COLORADO INC",
@@ -3546,7 +3554,9 @@
   "name": "ROCKY MOUNTAIN IRISH WOLFHOUND INC",
   "city": "Wheat Ridge",
   "ein": "841188470",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "breed club; saved pages give no rescue adoption steps or fees"
  },
  {
   "name": "COLORADO ANIMAL RESCUE INC A NONPROFIT CORPORATION",
@@ -4620,7 +4630,8 @@
   "name": "COLORADO SENIOR DOG RESCUE AND HOSPICE",
   "city": "Denver",
   "ein": "884380386",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "JEFFERSON COUNTY HORSE EVACUATION ASSISTANCE TEAM",
@@ -5112,7 +5123,9 @@
   "name": "HOOEYS HEELERS RESCUE & SANCTUARY",
   "city": "Kiowa",
   "ein": "992327692",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "site gives only a contact form and no application link, phone or email"
  },
  {
   "name": "PASSION-ATE PAWS INC",
