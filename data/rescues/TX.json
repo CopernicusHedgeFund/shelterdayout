@@ -6624,13 +6624,15 @@
   "city": "Red Rock",
   "url": "https://www.acmecats.org/",
   "animals": "Cats",
-  "focus": "Special needs, feral and hard-to-place cats",
+  "focus": "special-needs and feral cats, sanctuary ranch",
   "serves": "Central Texas",
   "state": "TX",
   "ein": "843273391",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "ACME Cats Rescue Ranch in Red Rock, Texas is a cat haven for special-needs, feral and other cats other groups call unplaceable. The ranch gives cats that might otherwise be euthanized a safe place to overcome physical challenges, and some live out their lives there. It has recently finished a catio for its residents and raises money through community giving days.",
+  "special": "special-needs, feral and so-called unplaceable cats"
  },
  {
   "org": "Edgar and Ivy Cat Sanctuary",
@@ -6929,8 +6931,17 @@
   "state": "TX",
   "ein": "854259947",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Shedding El Paso Rescue Dogs is a small registered 501(c)(3) rescue in El Paso that moves dogs out of the city, where shelters and rescues are overwhelmed, to adopters in other parts of the country. It works with local and out-of-state rescues and uses its own transport van. Its site lists the dogs currently in its care, including strays and cruelty cases, and points to the El Paso Animal Services shelter for more dogs.",
+  "animals": "Dogs",
+  "focus": "transport of El Paso shelter dogs to adopters out of state",
+  "nonprofit": "501(c)(3)",
+  "sources": "El Paso Animal Services and strays",
+  "transport": "moves dogs by van to rescues and adopters across the country",
+  "adopt_url": "https://sheddingelpaso.com/adoptable-dogs",
+  "email_main": "sheddingelpaso@gmail.com",
+  "serves": "El Paso and out-of-state adopters"
  },
  {
   "org": "TLC Kitten Rescue of Waxahachie",
@@ -6940,8 +6951,21 @@
   "state": "TX",
   "ein": "861731390",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "TLC Kitten Rescue of Waxahachie rescues critical-care kittens that are orphaned or abandoned in and around Waxahachie, Texas, many with serious illness or injury. The kittens are nursed back to health, fully vetted, spayed or neutered, vaccinated and dewormed before they are posted as adoptable. The group is always looking for foster volunteers and keeps its current kittens on its Facebook page.",
+  "focus": "orphaned and critical-care kittens",
+  "foster_based": true,
+  "phone": "214-949-2247",
+  "facebook_url": "https://www.facebook.com/TLCKittenRescueOfWaxahachie/",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "dewormer"
+  ],
+  "serves": "Waxahachie, Texas area",
+  "sources": "orphaned and abandoned kittens",
+  "special": "critical-care kittens"
  },
  {
   "org": "Redstone Husky Rescue",
@@ -6985,20 +7009,30 @@
   "events_url": "https://www.allkindabilene.org/upcoming-events",
   "animals": "Dogs, Cats",
   "email_main": "info@allkindabilene.org",
-  "phone": "325-673-8331",
+  "phone": "325-698-0085",
   "serves": "Abilene, Texas",
   "services": [
-   "owner surrender and rehoming",
-   "vaccinations",
-   "microchipping",
-   "spay/neuter resources",
-   "community cat program"
+   "vaccination clinic",
+   "lost and found pets",
+   "community resources"
   ],
   "state": "TX",
   "ein": "863226661",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "All Kind Animal Initiative runs the Jane and Phil Guitar Pet Adoption and Resource Center in Abilene, Texas, and manages the Abilene Animal Shelter under a contract with the city. Its mission is to improve animal welfare through community resources, education and shelter care. The site lays out adoption steps, a foster program, lost and found pets, vaccination hours and events.",
+  "focus": "shelter care, community resources, vaccinations",
+  "address": "610 E South 11th Street, Abilene, TX 79602",
+  "zip": "79602",
+  "volunteer_url": "https://www.allkindabilene.org/volunteer",
+  "donate_url": "https://secure.qgiv.com/for/b-allkindanimalinitiative",
+  "process": [
+   "Meet the animal with your household members",
+   "Make sure the pet is spayed or neutered",
+   "Sign the adoption contract and pay the adoption fee",
+   "Finalize the adoption"
+  ]
  },
  {
   "org": "Pooch Carriage Crew",
@@ -7007,8 +7041,24 @@
   "state": "TX",
   "ein": "870916354",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Pooch Carriage Crew is an Irving, Texas dog rescue and registered 501(c)(3). Its site lists available dogs and has online applications to adopt, foster or volunteer. It describes spay and neuter surgery as the root-cause fix for pet overpopulation, and volunteer roles range from transport runs to adoption events.",
+  "animals": "Dogs",
+  "focus": "dogs, spay/neuter to reduce overpopulation",
+  "nonprofit": "501(c)(3)",
+  "email_main": "info@poochcarriagecrew.com",
+  "apply_url": "https://poochcarriagecrew.com/apply/adopter",
+  "foster_url": "https://poochcarriagecrew.com/apply/foster",
+  "volunteer_url": "https://poochcarriagecrew.com/apply/volunteer",
+  "volunteer_roles": [
+   "transport runs",
+   "adoption events"
+  ],
+  "process": [
+   "Submit the online adoption application about your home and household",
+   "The rescue follows up to schedule a meet-and-greet"
+  ]
  },
  {
   "ein": "871663452",
@@ -7038,15 +7088,20 @@
   "foster_url": "https://form.jotform.com/reflextionranch0/reflextion-ranch-foster-appliction",
   "donate_url": "https://www.reflextionranch.com/donate",
   "email_main": "reflextionranch@gmail.com",
-  "phone": "(254) 266-4464",
+  "phone": "254-266-4464",
   "zip": "76055",
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
   "founded": 2017,
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Reflextion Ranch is a 501(c)(3) dog rescue in Itasca, Texas that has operated since 2017. It describes its purpose as rescuing dogs from the street, sheltering them, giving medical care and rehoming them. It also helps families and guardians keep their pets through retention and prevention work. The site has a Meet the Pack page of adoptable dogs.",
+  "focus": "street rescue, medical care, pet retention help",
+  "services": [
+   "help for families to keep their pets"
+  ]
  },
  {
   "ein": "872152039",
@@ -7104,13 +7159,31 @@
   "org": "Texas All Creatures Rescue",
   "city": "Lillian",
   "url": "https://www.texasallcreaturesrescue.org",
-  "adopt_url": "https://texasallcreaturesrescue.rescuegroups.org/info/adoption",
+  "adopt_url": "https://texasallcreaturesrescue.rescuegroups.org/",
   "donate_url": "https://texasallcreaturesrescue.rescuegroups.org/info/donate",
   "nonprofit": "501(c)(3)",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Texas All Creatures Rescue is a volunteer, foster-based 501(c)(3) rescue in North Central Texas that takes in dogs and other animals in need. Adopters complete an online application, and for dog adoptions send a video of their yard and fence line. Volunteers review applications within 48 hours and check vaccination records of current and past pets with their vets. Adoption fees run from $150 to $450.",
+  "animals": "Dogs, Cats",
+  "focus": "foster-based rescue, dogfighting prevention outreach",
+  "foster_based": true,
+  "serves": "North Central Texas",
+  "fees": "$150 to $450 depending on the pet",
+  "email_main": "info@texasacr.org",
+  "apply_url": "https://www.texasallcreaturesrescue.org/info/adoption",
+  "requirements": [
+   "video of the yard and entire fence line for dog adoptions",
+   "vet check of current and previous pets' vaccinations"
+  ],
+  "process": [
+   "Complete the online adoption application",
+   "Email a video of your yard and fence line for dog adoptions",
+   "Volunteers review the application and reply within 48 hours",
+   "Vet checks verify your current and previous pets' care"
+  ]
  },
  {
   "ein": "872915518",
@@ -7149,8 +7222,32 @@
   "url": "https://www.maricats.com",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Maricats Rescue is a 501(c)(3) cat rescue in the Arlington and North Fort Worth area. Its cats come from shelters or dire situations and are spayed or neutered, tested for FIV and FeLV, vaccinated, microchipped, dewormed and given a 30-day flea treatment before adoption. The adoption fee is $125 and a $75 deposit holds a kitty.",
+  "animals": "Cats",
+  "focus": "kittens and cats from shelters",
+  "nonprofit": "501(c)(3)",
+  "fees": "$125 adoption fee",
+  "hold_deposit": "$75 deposit to hold a kitty",
+  "included": [
+   "spay/neuter",
+   "FIV and FeLV test",
+   "vaccines",
+   "microchip",
+   "deworming",
+   "30-day flea treatment"
+  ],
+  "adopt_url": "https://www.maricats.com/kitties-for-adoption",
+  "apply_url": "https://www.maricats.com/adoption-application",
+  "meet": "Ask to set up an appointment to meet a cat in North Fort Worth.",
+  "serves": "Arlington and North Fort Worth, Texas",
+  "process": [
+   "Look at the kitties for adoption",
+   "Submit the adoption application",
+   "Set up an appointment to meet the kitty",
+   "Pay the $125 adoption fee"
+  ]
  },
  {
   "ein": "873596761",
@@ -7284,14 +7381,36 @@
   "donate_url": "https://givebutter.com/KingdomRescue2026",
   "animals": "Dogs, Cats",
   "process": [
-   "Fill out the dog or cat adoption application before meeting the pet",
-   "The rescue reviews your living situation, pet history, veterinarian and current pets",
-   "Meet the pet and finish the adoption"
+   "Complete the dog or cat adoption application",
+   "Email photos of your living space (cats) or backyard (dogs)",
+   "Interview with the adoption counselor",
+   "Approval in about 24-48 hours, then schedule pickup"
   ],
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Kingdom Rescue is a foster-based, volunteer-run 501(c)(3) rescue in Luling, Texas that pulls dogs and cats from high-kill shelters and the street in rural Texas. It describes its work in terms of Biblical principles of charity. Adoptable animals are vetted before adoption. The cat process asks for an application, photos of your living space and an interview, and the dog process asks for an application and backyard photos.",
+  "focus": "rural Texas dogs and cats, foster-based",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "email_main": "adoptions@kingdomrescue.org",
+  "fees": "Cats $75 through the rescue or $125 at Purrfecto Cat Lounge",
+  "included": [
+   "rabies vaccine",
+   "spay/neuter",
+   "dewormer",
+   "flea and tick prevention",
+   "microchip (dogs)",
+   "heartworm prevention (dogs)",
+   "FIV/FeLV test (cats)"
+  ],
+  "requirements": [
+   "photos of living space for cats",
+   "backyard photos for dogs"
+  ],
+  "home_visit": false,
+  "serves": "Texas"
  },
  {
   "ein": "880822168",
