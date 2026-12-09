@@ -1185,7 +1185,7 @@
   "ein": "200459806",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "url": "https://www.centralpaanimalalliance.org/",
   "adopt_url": "https://www.centralpaanimalalliance.org/cpaa-dogs",
   "apply_url": "https://www.centralpaanimalalliance.org/apply-to-adopt",
@@ -1201,7 +1201,15 @@
   "email_main": "info@cpaa.info",
   "about": "Central Pennsylvania Animal Alliance is a nonprofit that rescues and places dogs in central Pennsylvania. Its best-known program, Hounds of Prison Education (HOPE), began in March 2005 and pairs shelter and rescue dogs with selected inmates at SCI-Camp Hill for training, and it reports more than 400 dogs saved. Dogs live in foster homes rather than a large facility, and the alliance also promotes spay and neuter and a network of member rescues.",
   "facebook_url": "https://www.facebook.com/centralpaanimalalliance/",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "requirements": [
+   "All animals in the home spayed or neutered",
+   "Rabies and distemper vaccines current",
+   "Annual exam and heartworm/Lyme test current",
+   "Monthly flea, tick and heartworm prevention"
+  ],
+  "foster_terms": "The rescue network pays for food, supplies and all medical expenses; fosters provide a temporary home.",
+  "placed": "over 400 dogs through its HOPE prison training program since 2005"
  },
  {
   "org": "Stray Solutions Animal Rescue, Inc.",
@@ -4032,8 +4040,55 @@
   "instagram_url": "https://www.instagram.com/caninerescueofcpa/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Submit the online adoption application (needed before any meeting)",
+   "Meet and greet at the rescue with all household members and any current dogs",
+   "Vet reference check and medical committee clearance of the dog",
+   "Home visit with the dog, then adoption paperwork"
+  ],
+  "fees": "Dogs 0 to 8 years $350 plus tax; 8 and older $250 plus tax; bonded pairs $500 or $350 plus tax",
+  "fee_table": [
+   {
+    "who": "Dogs age 0 to 8",
+    "fee": "$350 plus tax"
+   },
+   {
+    "who": "Dogs age 8+",
+    "fee": "$250 plus tax"
+   },
+   {
+    "who": "Bonded pair age 0 to 8",
+    "fee": "$500 plus tax"
+   },
+   {
+    "who": "Bonded pair age 8+",
+    "fee": "$350 plus tax"
+   }
+  ],
+  "included": [
+   "vaccines and preventatives",
+   "spay/neuter",
+   "microchip"
+  ],
+  "home_visit": true,
+  "adopt_area_rule": "Typically adopts only within 1 hour's travel of its Dillsburg rescue",
+  "adopt_url": "https://www.crcpa.org/adoptable-dogs",
+  "requirements": [
+   "Application before any meet and greet",
+   "All household members attend the meet and greet",
+   "Vet reference check",
+   "Home visit"
+  ],
+  "foster_terms": "Fosters receive training, medical care and supplies (food, harness, leash, collar, kennel, bed).",
+  "volunteer_roles": [
+   "morning feed and clean",
+   "dog exercise and walks",
+   "evening feed and clean",
+   "event help"
+  ],
+  "meet": "Meet and greets are held at the rescue in Dillsburg with the whole household and any current dogs."
  },
  {
   "org": "Save A Galgo Espanol (SAGE)",
@@ -5664,8 +5719,21 @@
   "url": "https://francisvalehome.com/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "about": "Francisvale Home for Smaller Animals in Radnor, Pennsylvania was founded in 1909 and is one of the oldest no-kill animal shelters in the United States. It is now working together with Providence Animal Center in Media, which handles adoptions and owner surrenders for dogs and cats. Francisvale also keeps a memorial grounds and pet cemetery, open by appointment. Adoption questions go through Providence Animal Center.",
+  "animals": "Dogs, Cats",
+  "founded": 1909,
+  "phone": "610-688-1018",
+  "adopt_url": "https://francisvalehome.com/adopt/",
+  "apply_url": "https://francisvalehome.com/adopt/apply-to-adopt/",
+  "foster_url": "https://francisvalehome.com/volunteer/apply-to-foster/",
+  "volunteer_url": "https://francisvalehome.com/volunteer/apply-to-volunteer/",
+  "surrender": "Adoptions and surrenders are handled through Providence Animal Center.",
+  "focus": "no-kill shelter partnered with Providence Animal Center",
+  "services": [
+   "pet memorial grounds and cemetery (by appointment)"
+  ]
  },
  {
   "ein": "464386060",
@@ -6015,8 +6083,60 @@
   "url": "https://www.straycatblues.org/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "about": "Stray Cat Blues is a cat rescue in Colmar, Pennsylvania that takes in cats of all breeds and places them from foster homes after matching each cat to an approved adopter. It also runs trap-neuter-vaccinate-return work for community cats and holds an adoption center at the PetSmart in North Wales. Adopters must be at least 21 and apply online first.",
+  "animals": "Cats",
+  "foster_based": true,
+  "focus": "all breeds of cats; TNVR",
+  "services": [
+   "trap-neuter-vaccinate-return"
+  ],
+  "email_main": "contact@straycatblues.org",
+  "fees": "Kittens up to 1 year $150; cats 1 to 7 years $100; cats 7 and over $70; plus 6% PA sales tax and a minimum $5 or 5% service fee",
+  "fee_table": [
+   {
+    "who": "Kittens up to 1 year",
+    "fee": "$150"
+   },
+   {
+    "who": "Cats 1 to 7 years",
+    "fee": "$100"
+   },
+   {
+    "who": "Cats 7 years and over",
+    "fee": "$70"
+   }
+  ],
+  "included": [
+   "vaccines",
+   "rabies if age appropriate",
+   "distemper",
+   "FeLV/FIV testing",
+   "spay/neuter",
+   "microchip",
+   "deworming",
+   "flea and tick treatment"
+  ],
+  "requirements": [
+   "Adopters must be 21 or older"
+  ],
+  "process": [
+   "Submit the online adoption application",
+   "The rescue reviews it and contacts you with any questions",
+   "Once approved, volunteers look through cats in foster care for a good match",
+   "Meet the matched cat, sign and pay the adoption fee"
+  ],
+  "adopt_url": "https://www.straycatblues.org/adopt",
+  "foster_url": "https://www.straycatblues.org/foster",
+  "events_url": "https://www.straycatblues.org/events",
+  "partner_locations": [
+   {
+    "name": "PetSmart North Wales adoption center",
+    "city": "North Wales",
+    "when": ""
+   }
+  ]
  },
  {
   "ein": "232036091",
@@ -6347,8 +6467,49 @@
   "email_main": "info@c2cdr.org",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "fee_table": [
+   {
+    "who": "Under 1 year",
+    "fee": "$400 plus $100 alter deposit"
+   },
+   {
+    "who": "1 to under 4 years",
+    "fee": "$350"
+   },
+   {
+    "who": "4 to under 8 years",
+    "fee": "$300"
+   },
+   {
+    "who": "8 years and over",
+    "fee": "$200"
+   },
+   {
+    "who": "Special needs",
+    "fee": "$200"
+   }
+  ],
+  "fees": "Purebred and mixed dachshunds: under 1 year $400 plus $100 alter deposit, 1 to 4 years $350, 4 to 8 years $300, 8 and over $200, special needs $200",
+  "included": [
+   "veterinary exam",
+   "vaccines and rabies",
+   "spay/neuter",
+   "dental if needed",
+   "heartworm test and treatment if needed",
+   "microchip",
+   "treatment of known medical issues"
+  ],
+  "placed": "over 4,300 dogs adopted since 2000",
+  "founded": 2000,
+  "events_url": "https://www.c2cdr.org/events",
+  "foster_url": "https://www.c2cdr.org/be-a-foster-home",
+  "volunteer_url": "https://www.c2cdr.org/volunteer",
+  "donate_url": "https://www.c2cdr.org/donate",
+  "adopt_url": "https://www.c2cdr.org/available-dogs",
+  "apply_url": "https://www.c2cdr.org/adoption-application",
+  "foster_terms": "Foster applicants complete an application, reference checks and a home visit; approved fosters are introduced by email to members in their state."
  },
  {
   "ein": "473893047",
@@ -7713,15 +7874,24 @@
   "url": "https://mureillesplace.org/",
   "phone": "570-579-8172",
   "animals": "Dogs",
-  "focus": "Senior dogs",
+  "focus": "senior and hospice dogs (most aged 13 to 20)",
   "adopt_url": "http://www.adoptapet.com/shelter80409-pets.html",
   "state": "PA",
   "ein": "271159266",
   "source": "irs",
   "org": "MUREILLES PLACE INC",
   "city": "Wapwallopen",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "about": "Mureille's Place is a small home-based 501(c)(3) rescue in northeast Pennsylvania, near Wapwallopen, giving end-of-life care to senior dogs. It is no-kill: dogs stay until they are adopted or, if they cannot be placed, live out their remaining days there. Most of its dogs are between 13 and 20 years old, from toy breeds to giant breeds, and volunteers help by appointment.",
+  "nonprofit": "501(c)(3)",
+  "foster_based": true,
+  "special": "senior dogs and end-of-life care",
+  "ages": "seniors",
+  "volunteer_roles": [
+   "time with senior dogs",
+   "grooming"
+  ]
  },
  {
   "url": "https://lucyslegacyfarm.com",
