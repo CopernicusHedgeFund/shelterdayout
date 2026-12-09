@@ -1665,5 +1665,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "completed 66 second reads from pre-read parts on rescue-pages; ~8 left; enrich pass (297) and CA todo untouched; 10-minute CA cap"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "CA",
+  "step": "enrich pass (shared state, 10-min cap)",
+  "groups_checked": 6,
+  "records_saved": 2,
+  "with_page": null,
+  "name_only": null,
+  "existing": null,
+  "skipped": 4,
+  "todo_left": 0,
+  "note": "no todo, 0 guessed/reread; 6 of 283 thin records reviewed, pages lacked missing detail except 1 email + foster terms; 277 enrich left"
  }
 ]
