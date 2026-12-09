@@ -3213,8 +3213,12 @@
   "url": "https://www.glendaleanimalrescuehome.org",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs",
+  "nonprofit": "nonprofit",
+  "events_url": "https://www.glendaleanimalrescuehome.org/past-events",
+  "about": "Glendale Animal Rescue Home is an animal rescue in Glendale, California, whose logo is built around a dog rescued from Oklahoma who arrived at LAX. Its website has pages for adopting, fostering, volunteering, sponsoring and donating, a mission and vision page, a gallery and a past events list that includes fundraising concerts and community events in 2026."
  },
  {
   "ein": "395131029",
@@ -16542,9 +16546,9 @@
   "foster_url": "https://furthevoiceless.org/become-a-foster",
   "donate_url": "https://furthevoiceless.org/donate",
   "nonprofit": "501(c)(3)",
-  "phone": "909-578-4938",
-  "email_main": "Woof@furthevoiceless.org",
-  "about": "Fur the Voiceless is a Victorville-based 501(c)(3) animal rescue that places cats and other animals from owner surrenders and at-risk situations into new homes. It lists animals needing foster or adoption on its site, offers downloadable adoption and foster applications, and sells items in an online store to fund animal care. The group says all proceeds go toward animal care and that its founder started it to improve outcomes for stray and shelter animals in California.",
+  "phone": "(909) 578-4938",
+  "email_main": "Woof@furthevoiceless.com",
+  "about": "Fur the Voiceless is a 501(c)(3) animal rescue in Victorville, California, working against animal abuse, neglect, homelessness and unnecessary euthanasia. Its website has pages to adopt a pet and to become a foster parent, a shop, success stories and donations. A foster home can be temporary, and the group asks adopters to commit to the animal for life.",
   "process": [
    "Download the adoption application PDF from the adopt page",
    "Fill it out and email it to the rescue",
@@ -16559,8 +16563,9 @@
   "sources": "Owner surrenders and animals at risk of euthanasia",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs, Cats"
  },
  {
   "ein": "873653296",
@@ -16592,13 +16597,19 @@
   "city": "Morongo Valley",
   "url": "https://legendsofthefencerescue.org/",
   "animals": "Dogs",
-  "focus": "APBTs, Dogos, Bullies and Cane Corsos",
+  "focus": "American Pit Bull Terriers, Dogos, bullies and Cane Corsos",
   "instagram_url": "https://www.instagram.com/legendsofthefencerescue",
-  "about": "Legends of the Fence Rescue is a breed-focused dog rescue in Morongo Valley that rescues and rehabilitates powerful, loyal breeds such as American Pit Bull Terriers, Dogos, Bullies and Cane Corsos. It trains and connects these often overlooked dogs with caring families, and puts its work into responsible rescue, education and community outreach. Visitors can arrange a visit to the shelter and see the adoptable dogs listed on the site.",
+  "about": "Legends of the Fence Rescue is a dog rescue in Morongo Valley, California, dedicated to rescuing and caring for powerful, loyal breeds such as APBTs, Dogos, bullies and Cane Corsos. It focuses on responsible rescue, education and community outreach, and its website lets visitors view available pets for adoption.",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "breeds": [
+   "American Pit Bull Terrier",
+   "Dogo",
+   "Bully breeds",
+   "Cane Corso"
+  ]
  },
  {
   "ein": "862124971",
@@ -24054,7 +24065,7 @@
   "donate_url": "https://www.aesopslegacyanimalrescue.com/donate.php",
   "animals": "Dogs, Cats",
   "email_main": "Aesopslegacy@gmail.com",
-  "about": "Aesop's Legacy Animal Rescue is a Los Angeles rescue that helps vulnerable dogs and cats with immediate rescue, rehabilitation, foster support and placement into homes through careful adoption. Its site lists adoptable animals, success stories, an FAQ, and ways to volunteer and donate.",
+  "about": "Aesop's Legacy Animal Rescue is a rescue in Los Angeles, California, committed to rescuing abandoned and neglected animals, caring for them and finding them forever homes. Its adopt page lists available animals with details and video links and links to applications to adopt or foster, and its FAQ covers the adoption process. It takes donations by PayPal, Zelle, Venmo and Cash App, and accepts new or used items for its animals.",
   "process": [
    "Browse the adoptable animals",
    "Read the FAQ",
@@ -24064,8 +24075,11 @@
   "from_guess": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Abandoned and neglected animals",
+  "foster_based": true,
+  "foster_url": "https://www.aesopslegacyanimalrescue.com/volunteer.php"
  },
  {
   "ein": "334996442",
