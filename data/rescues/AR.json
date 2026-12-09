@@ -80,8 +80,13 @@
   ],
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "donate_url": "https://www.paypal.com/ncp/payment/AMJ9UHB8BXAKG",
+  "services": [
+   "treats medical problems, spays or neuters and transports dogs from Oklahoma and Texas shelters"
+  ],
+  "adopt_url": "https://www.pawstoloveme.org"
  },
  {
   "ein": "273316053",
@@ -104,8 +109,12 @@
   ],
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.adoptastrayrescue.org",
+  "adopt_url": "https://www.adoptastrayrescue.org",
+  "foster_terms": "foster application available on the website",
+  "special": "dogs and puppies, mostly in Arkansas foster homes"
  },
  {
   "ein": "300500390",
@@ -192,8 +201,8 @@
    "Homes without fences rarely approved"
   ],
   "special": "Seniors for Seniors program and special-needs Rottweilers needing extensive medical care",
-  "surrender": "Owner surrender application with temperament evaluation; no aggressive dogs",
-  "transport": "Free transport to approved fosters",
+  "surrender": "owner surrender application on the website",
+  "transport": "free transport for approved fosters",
   "foster_terms": "SSRR covers all approved medical expenses, including heartworm preventatives; fosters provide everyday care",
   "about": "Southern States Rescued Rottweilers is a 100 percent foster-based Rottweiler rescue in White Hall, Arkansas. Most dogs come from shelters as strays with unknown history, and the group also runs a senior dog program and takes in special-needs Rottweilers that need extensive veterinary care. Adopters complete a full application with vet references, work with an adoption coordinator and have a home visit with the whole household. Almost all dogs need a fenced yard.",
   "process": [
@@ -205,8 +214,15 @@
   ],
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.southernstatesrescuedrottweilers.org/info/adoption",
+  "donate_url": "https://www.paypal.com/donate/?cmd=_s-xclick&hosted_button_id=HJ4GMB2K8FXLS&ssrt=1794251302307",
+  "volunteer_roles": [
+   "foster coordinator",
+   "transporter",
+   "volunteer application"
+  ]
  },
  {
   "ein": "334000975",
@@ -484,7 +500,7 @@
   "donate_url": "https://www.paypal.me/HaulingTailRescue",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -549,8 +565,10 @@
   ],
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://new.shelterluv.com/matchme/adopt/TAP/Dog",
+  "contact_url": "https://theartemisprojectrescue.org/"
  },
  {
   "ein": "853194486",
@@ -573,10 +591,7 @@
   ],
   "home_visit": true,
   "requirements": [
-   "Interview",
-   "Possible home visit",
-   "Adoption contract and agreement",
-   "Foster applicants must be at least 21"
+   "foster applicants must be at least 21"
   ],
   "about": "Community Cats Global is a cat rescue in Jacksonville, Arkansas, established in 2016 to reduce euthanasia at local shelters and to rehabilitate cats that were neglected, abandoned, abused or living with serious medical conditions. It began as one foster home for a litter of kittens. Adoptable cats are listed on Petfinder, adoption fees start at $80 and cover spay or neuter, a rabies tag, dewormer and vaccinations, and a Medipurr Foundation fund pays for critical medical care.",
   "process": [
@@ -586,13 +601,13 @@
    "Sign the adoption contract and pay the fee"
   ],
   "volunteer_roles": [
-   "Fostering",
-   "Central Arkansas volunteers"
+   "foster (age 21+, application required)"
   ],
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://communitycatsglobal.org/adoptables/"
  },
  {
   "ein": "853413389",
@@ -658,8 +673,18 @@
   ],
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "meet": "An in-person or FaceTime home visit follows the adoption form; an adoption contract and fee complete the adoption.",
+  "requirements": [
+   "home visit in person or by FaceTime",
+   "adoption contract and fee"
+  ],
+  "services": [
+   "indoor and outdoor cats available",
+   "travel to the adopter's city or state can be arranged"
+  ],
+  "contact_url": "https://forestfelines.org/contact"
  },
  {
   "ein": "920510347",
@@ -979,7 +1004,7 @@
   "city": "Little Rock",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://www.clawscatrescue.org/",
   "adopt_url": "https://www.clawscatrescue.org/adoption",
@@ -993,7 +1018,7 @@
   "nonprofit": "501(c)(3)",
   "founded": 2018,
   "serves": "Central Arkansas; transport to Northeast states except Massachusetts",
-  "fees": "Arkansas adoptions $100, pair of cats $150, Northeast adoptions $175",
+  "fees": "Arkansas adoptions $100 (pair $150); Northeast states except MA $175",
   "fee_table": [
    {
     "who": "Adoption in Arkansas",
@@ -1009,22 +1034,21 @@
    }
   ],
   "included": [
-   "spay/neuter",
-   "rabies vaccine",
+   "spay or neuter",
+   "rabies vaccination",
    "kitten shots",
    "FIV/FeLV test",
    "deworming",
-   "30-day flea/tick preventative",
+   "30-day flea and tick preventative",
    "microchip"
   ],
-  "adopt_area_rule": "Adopts in Arkansas and to Northeast states except Massachusetts",
-  "transport": "Transports cats to Northeast states by a licensed pet transport company; adopter pays the transport company directly",
+  "adopt_area_rule": "Arkansas and Northeast states except Massachusetts",
+  "transport": "professional licensed pet transport to Northeast states except MA; adopter pays the transport company at pickup",
   "about": "CLAWS: Cats' Lives Are Worth Saving is a volunteer-run cat rescue in central Arkansas, working since 2018 as a team of foster homes. It rescues, fosters, heals and spays or neuters cats and kittens, then places them in permanent homes. All cats are physically in central Arkansas, and the group will arrange professional transport for adopters in the Northeast states. People looking to adopt a rescue cat in Little Rock or beyond complete an adopter questionnaire for the cat they pick. It also holds occasional adoption events at local pet stores.",
   "process": [
-   "Choose a cat or kitten in the adoption gallery and click Adopt",
-   "Complete the adopter questionnaire, which is required",
-   "Wait for the rescue to contact you after processing",
-   "Pay the fee and arrange pickup or transport"
+   "Choose a cat or kitten in the gallery and click Adopt to complete the questionnaire",
+   "The rescue processes the questionnaire and contacts you; it cannot proceed without the form",
+   "Adopt in Arkansas, or arrange transport to the Northeast states except MA for an extra fee paid to the transport company"
   ],
   "mailing": "PO Box 342, Little Rock, AR 72203",
   "zip": "72203",
@@ -1040,7 +1064,8 @@
   "requirements": [
    "Questionnaire required before adoption",
    "No adoptions to Massachusetts residents"
-  ]
+  ],
+  "apply_url": "https://www.clawscatrescue.org/adoption"
  },
  {
   "ein": "710814741",
@@ -1140,7 +1165,7 @@
   "city": "Little Rock",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://www.teamfurr.org/",
   "adopt_url": "https://www.teamfurr.org/adopt.html",
@@ -1159,12 +1184,14 @@
    "FIV/FeLV test"
   ],
   "services": [
-   "trap-neuter-return",
-   "low-cost spay/neuter clinic",
-   "emergency cat rescue",
-   "spay/neuter assistance grants"
+   "low-cost spay/neuter clinic with Little Rock Animal Village",
+   "Petco spay/neuter assistance application"
   ],
-  "phone": "501-661-0956"
+  "phone": "501-661-0956",
+  "process": [
+   "View the adoptable cats on the rescue's Petfinder page",
+   "Contact the rescue about the cat you want"
+  ]
  },
  {
   "ein": "311488622",
@@ -1239,7 +1266,7 @@
   "city": "Fort Smith",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://cathousepalooza.com/",
   "animals": "Cats",
@@ -1257,7 +1284,7 @@
    "microchip"
   ],
   "requirements": [
-   "Cats adopted as indoor pets only"
+   "indoor-only adoptions"
   ],
   "services": [
    "transport to low-cost spay/neuter partner clinic",
@@ -1371,7 +1398,7 @@
   "city": "Fayetteville",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://nwacommunitycatproject.org/",
   "adopt_url": "https://nwacommunitycatproject.org/adoptable-cats/",
@@ -1383,10 +1410,10 @@
   "serves": "Northwest Arkansas and beyond",
   "about": "NWA Community Cat Project is a volunteer-based nonprofit in Fayetteville, Arkansas whose main work is low-cost spay and neuter, trap-neuter-return support with training and loaned equipment, and public education about feral, stray and unowned cats. Its spay and neuter clinics are open to anyone regardless of location or income. Adoption is a side activity: it occasionally has cats and kittens in its care, all spayed or neutered, vaccinated, flea treated, dewormed and microchipped, and lists them on its Adopt-a-Pet profile.",
   "included": [
-   "spay/neuter",
+   "spay or neuter",
    "vaccines",
    "flea treatment",
-   "deworming",
+   "dewormer",
    "microchip"
   ],
   "services": [
@@ -1402,7 +1429,11 @@
   ],
   "email_main": "nwacommunitycatproject@gmail.com",
   "zip": "72701",
-  "note": "Main work is spay/neuter and TNR; adoptions are occasional."
+  "note": "Main work is spay/neuter and TNR; adoptions are occasional.",
+  "process": [
+   "View the adoptable cats on the group's AdoptaPet profile",
+   "Email the group about a cat; adoptions are occasional because the focus is spay/neuter"
+  ]
  },
  {
   "ein": "882559865",
@@ -1454,7 +1485,7 @@
   "city": "Fayetteville",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://www.spenserslegacy.org/",
   "donate_url": "https://www.spenserslegacy.org/new_page_5.htm",
@@ -1468,12 +1499,17 @@
    "Animals are spayed or neutered before adoption"
   ],
   "surrender": "Does not accept owner surrenders for convenience reasons such as moving or allergies",
-  "hours": "10am to 4pm, or other hours by appointment",
+  "hours": "10:00 a.m. to 4:00 p.m., other hours by appointment; call first",
   "mailing": "4649 W. Mayes Drive, Fayetteville, AR 72704",
   "zip": "72704",
   "phone": "479-601-7202",
   "email_main": "Contact@SpensersLegacy.org",
-  "special": "Lifetime home for animals that cannot be adopted"
+  "special": "Lifetime home for animals that cannot be adopted",
+  "process": [
+   "Call or email to ask about an animal",
+   "Visit by appointment to meet the animals"
+  ],
+  "contact_url": "https://www.spenserslegacy.org/contact.htm"
  },
  {
   "ein": "830701384",
@@ -1490,7 +1526,7 @@
   "city": "Hot Springs",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://hsgconline.org/",
   "apply_url": "https://hsgconline.org/our-pets/adoption-application/",
@@ -1501,7 +1537,8 @@
   "serves": "Hot Springs and Garland County, Arkansas",
   "about": "The Humane Society of Garland County is a Hot Springs, Arkansas nonprofit that provides a temporary refuge for stray, homeless and deserted dogs and cats and places them in good homes whenever practical. Its stated mission also covers educating residents about humane treatment and spay and neuter, preventing cruelty, caring for suffering animals and returning lost pets to owners within five days. It runs a thrift store, a feral and community cat program and takes volunteers for socializing animals, vet runs and office work. People who want to adopt a dog or cat start with an online application.",
   "requirements": [
-   "Online adoption application asks about household members, allergies and permission for a home visit before approval"
+   "landlord permission if renting",
+   "vet and pet history on application"
   ],
   "services": [
    "thrift store",
@@ -1516,7 +1553,13 @@
    "thrift store",
    "donation pickup"
   ],
-  "surrender": "Has a Surrendering an Animal page"
+  "surrender": "surrendering an animal page on the website",
+  "process": [
+   "Browse the adoptable pets",
+   "Complete the online adoption application (housing, landlord permission, yard and fence, exercise, pet history)",
+   "The humane society reviews the application and contacts you"
+  ],
+  "adopt_url": "https://hsgconline.org/"
  },
  {
   "ein": "710845467",
@@ -1634,7 +1677,7 @@
   "city": "Hot Springs",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "http://pawsandclawsrescue.org/",
   "adopt_url": "https://www.petfinder.com/pet-search?&shelter_id=AR123&preview=1",
@@ -1646,7 +1689,7 @@
   "serves": "Central Arkansas",
   "about": "Paws and Claws Rescue is an all-breed, foster-based rescue in Central Arkansas, based around Hot Springs. It is not a physical shelter but a small network of volunteer foster homes. The group puts spaying and neutering first and works with local veterinarians to care for each animal, then places pets through what it calls a well-defined adoption process. It holds a weekly adopt-a-thon at the Hot Springs Petco on Saturdays, offers private appointments, and can give spay and neuter vouchers to people who ask.",
   "meet": "Weekly adopt-a-thon at Petco in Hot Springs every Saturday 11am-3pm; private appointments available.",
-  "hours": "Adopt-a-thon Saturdays 11am-3pm",
+  "hours": "Adopt-a-thon at Petco in Hot Springs every Saturday 11:00 AM to 3:00 PM; private appointments available",
   "partner_locations": [
    {
     "name": "Petco Hot Springs",
@@ -1655,9 +1698,14 @@
    }
   ],
   "services": [
-   "spay/neuter vouchers"
+   "spay and neuter vouchers"
   ],
-  "email_main": "info@pawsandclawsrescue.org"
+  "email_main": "info@pawsandclawsrescue.org",
+  "process": [
+   "View the adoptable pets on the rescue's Petfinder page",
+   "Meet pets at the Saturday adopt-a-thon at Petco in Hot Springs, or ask about a private appointment",
+   "Contact the rescue to begin the adoption"
+  ]
  },
  {
   "ein": "263672016",
@@ -2060,8 +2108,15 @@
   "zip": "72315",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "address": "137 Randall Rd., Blytheville, AR 72315",
+  "services": [
+   "assists the sheriff's office with animal abuse cases",
+   "sanctuary for dogs that may never be adoptable"
+  ],
+  "special": "dogs with medical and emotional needs",
+  "contact_url": "https://mendedpaws.org"
  },
  {
   "ein": "460649613",

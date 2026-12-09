@@ -3,7 +3,8 @@
   "name": "ADOPT-A-STRAY",
   "city": "Alexander",
   "ein": "273316053",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "JUST US BEAGLES AND FRIENDS INC",
@@ -228,7 +229,8 @@
   "name": "PAWS TO LOVE ME",
   "city": "Bella Vista",
   "ein": "260861590",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LANCASTER ANIMAL RESCUE",
@@ -366,7 +368,8 @@
    "adoptapet.com",
    "idealist.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "MISSISSIPPI COUNTY ANIMAL RESCUE",
@@ -761,7 +764,8 @@
   "name": "FOREST FELINES",
   "city": "Drasco",
   "ein": "871474226",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "RESCUERS RELIEF",
@@ -887,7 +891,8 @@
   "ein": "473466688",
   "status": "done",
   "q": 1,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "OZARK HOLLER MUTTS",
@@ -927,7 +932,8 @@
   "ein": "205222067",
   "status": "done",
   "q": 1,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "THE HORSE GARDEN RESCUE AND SANCTUA RY INCORPORATED",
@@ -960,7 +966,8 @@
   "ein": "920437585",
   "status": "done",
   "q": 1,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "FSM ANIMAL TRANSPORT INC",
@@ -1185,7 +1192,8 @@
   "name": "ARTEMIS PROJECT INC",
   "city": "Hackett",
   "ein": "843300502",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PUPS ARE WORTH SAVING PAWS FRIENDS OF THE HAMBURG POUND",
@@ -1309,7 +1317,8 @@
   "ein": "710481272",
   "status": "done",
   "q": 2,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "GUARDIAN ANGELS CAT CLUB",
@@ -1344,7 +1353,8 @@
   "ein": "810613578",
   "status": "done",
   "q": 1,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "JUST ME & SOME DOGS INC",
@@ -1410,7 +1420,8 @@
   "name": "COMMUNITY CATS GLOBAL",
   "city": "Jacksonville",
   "ein": "853194486",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ROSE ANGEL FOUNDATION",
@@ -1638,7 +1649,8 @@
   "ein": "832104556",
   "status": "done",
   "q": 1,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "CENTRAL ARKANSAS RESCUE EFFORT FOR ANIMALS INC",
@@ -1686,7 +1698,8 @@
   "ein": "680541727",
   "status": "done",
   "q": 1,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "HELPING HANDS FOR LITTLE PAWS",
@@ -1858,7 +1871,9 @@
   "ein": "464120484",
   "status": "done",
   "q": 2,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "enrich 2026-12-09: saved pages do not give adoption steps or contact details; nothing added."
  },
  {
   "name": "CUDDLE BABIES ANIMAL RESCUE INC",
@@ -1866,7 +1881,9 @@
   "ein": "923607171",
   "status": "done",
   "q": 1,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "enrich 2026-12-09: saved pages do not give adoption steps or contact details; nothing added."
  },
  {
   "name": "PROJECT SNIP",
@@ -2027,7 +2044,9 @@
    "adoptapet.com",
    "alleycat.org"
   ],
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "enrich 2026-12-09: saved pages do not give adoption steps or contact details; nothing added."
  },
  {
   "name": "GREENER DAYS AHEAD RESCUE",
@@ -2147,7 +2166,8 @@
   "name": "HAULING TAIL RESCUE",
   "city": "N Little Rock",
   "ein": "823196836",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HENDERSON HOME ANIMAL RESCUE CORPORATION",
@@ -2155,7 +2175,9 @@
   "ein": "333879718",
   "status": "done",
   "q": 2,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "enrich 2026-12-09: saved pages do not give adoption steps or contact details; nothing added."
  },
  {
   "name": "LITTLE LOVES RABBIT RESCUE AND EDUCATION",
@@ -2264,7 +2286,9 @@
   "ein": "710820083",
   "status": "done",
   "q": 1,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "enrich 2026-12-09: saved pages do not give adoption steps or contact details; nothing added."
  },
  {
   "name": "FURGET ME NOT",
@@ -2295,7 +2319,9 @@
   "city": "Perryville",
   "ein": "994905961",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich 2026-12-09: saved pages do not give adoption steps or contact details; nothing added."
  },
  {
   "name": "JEFFERSON COUNTY HUMANE SOCIETY INC",
@@ -2614,7 +2640,9 @@
   "ein": "862264336",
   "status": "done",
   "q": 1,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "enrich 2026-12-09: saved pages do not give adoption steps or contact details; nothing added."
  },
  {
   "name": "SHELBYS PAWS",
@@ -2781,7 +2809,8 @@
   "name": "SOUTHERN STATES RESCUED ROTTWEILERS INC",
   "city": "White Hall",
   "ein": "311641084",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FOR EVERY DOG RESCUE INC",
