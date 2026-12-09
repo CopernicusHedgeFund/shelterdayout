@@ -216,15 +216,35 @@
   "city": "Philadelphia",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "email_main": "info@charliesarmy.com",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Review the requirements and apply only for cats or kittens that are listed as available",
+   "Submit the online adoption application; if approved you receive an email adoption invitation, and if you hear nothing within 5 days it was not approved",
+   "Meet the cat on a video call with its foster home",
+   "Complete the adoption of a spayed or neutered, vaccinated, microchipped cat"
+  ],
+  "apply_url": "https://www.charliesarmy.com/apply",
+  "foster_url": "https://www.charliesarmy.com/foster",
+  "volunteer_url": "https://www.charliesarmy.com/volunteer",
+  "donate_url": "https://www.charliesarmy.com/donate",
+  "requirements": [
+   "Cats and kittens adopted in pairs or into homes with a young, active cat unless the bio says otherwise",
+   "Applications stay active for 30 days"
+  ],
+  "included": [
+   "spay/neuter",
+   "FVRCP and rabies vaccines",
+   "microchip",
+   "flea and parasite treatment"
+  ]
  },
  {
   "org": "Familiar Hearts Animal Society",
   "foster_based": true,
   "url": "https://www.familiarhearts.org/",
-  "adopt_url": "https://www.familiarhearts.org/",
+  "adopt_url": "https://www.familiarhearts.org/adoptable-pets",
   "nonprofit": "501(c)(3)",
   "founded": 2021,
   "serves": "Northwest Philadelphia, with a foster network up to a 2 hour radius",
@@ -234,8 +254,40 @@
   "city": "Philadelphia",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Fill out the adoption application and tell your references they will be contacted",
+   "Check your email, including spam, at least every 24 hours",
+   "If approved, visit the animal at its foster home, which can be virtual",
+   "Dogs: a virtual consult with a trainer",
+   "Pay the non-refundable adoption fee and sign the adoption contract, then take your pet home"
+  ],
+  "fees": "Dogs $475; puppies up to 12 months $600; cats $150 ($225 for a pair); kittens up to 12 months $200 ($350 for a pair). Fee and contract come only after meeting the animal.",
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$475"
+   },
+   {
+    "who": "Puppies up to 12 months",
+    "fee": "$600"
+   },
+   {
+    "who": "Cats",
+    "fee": "$150 ($225 per pair)"
+   },
+   {
+    "who": "Kittens up to 12 months",
+    "fee": "$200 ($350 per pair)"
+   }
+  ],
+  "apply_url": "https://www.familiarhearts.org/adoption-application",
+  "foster_url": "https://www.familiarhearts.org/foster-application",
+  "volunteer_url": "https://www.familiarhearts.org/volunteer",
+  "events_url": "https://www.familiarhearts.org/events",
+  "animals": "Dogs, Cats",
+  "home_visit": false
  },
  {
   "org": "Forget Me Not Felines",
@@ -332,8 +384,10 @@
   "city": "Pittsburgh",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.swpapyr.org/contact-us",
+  "foster_terms": "The rescue has no building and relies only on foster homes; fosters provide a safe home and attention, schedule vet visits at times that suit them, and are asked to attend events if able."
  },
  {
   "org": "Southwest Pennsylvania Retriever Rescue Organization (SPARRO)",
@@ -379,9 +433,16 @@
   "city": "Pittsburgh",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "mailing": "10 Old Clairton Rd Ste 12A #156, Pittsburgh, PA",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Browse the adoptable cats and kittens on the website",
+   "Submit the online adoption application",
+   "Email the rescue about the cat or kitten you are interested in and agree on when it comes home; for kittens not yet fixed, the rescue can keep them until spay/neuter is done",
+   "Take your cat home with the rescue's ongoing 'supportive adoption' help, including food, vaccines and a safe place if you can no longer keep the cat"
+  ],
+  "special": "Judgment-free supportive adoptions with help after adoption"
  },
  {
   "org": "All About Cats Rescue",
@@ -515,9 +576,24 @@
   "city": "Philadelphia",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "zip": "19137",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "fees": "Most adult cats $125; kittens $150; special breeds may cost more; the fee for a second cat is waived when you adopt two.",
+  "fee_table": [
+   {
+    "who": "Adult cats",
+    "fee": "$125"
+   },
+   {
+    "who": "Kittens",
+    "fee": "$150"
+   }
+  ],
+  "apply_url": "https://new.shelterluv.com/matchme/adopt/PRR/Cat",
+  "volunteer_url": "https://www.purrphilly.com/get-involved/volunteer",
+  "donate_url": "https://www.purrphilly.com/donate",
+  "foster_terms": "Looking for fosters comfortable with medical cases and cats that need to build trust; applications can take a few days because the rescue is volunteer-run."
  },
  {
   "org": "Retired Tails: A Fur-Ever After Story",
@@ -537,9 +613,10 @@
   "city": "Philadelphia",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "zip": "19143",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.retiredtails.org/contact"
  },
  {
   "org": "Porch Kitty Manor",

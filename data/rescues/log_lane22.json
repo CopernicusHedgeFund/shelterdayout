@@ -563,5 +563,16 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "lane 22 done: no groups left; backlog clear"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "PA",
+  "step": "backlog and enrich",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "records_completed": 34,
+  "todo_left": 0,
+  "searches": 0,
+  "note": "PA now on lane 22; 0 todo rows in PA, MO, AR; wrote 28 second-read records (reread cleared, render_done set; non-dog/cat sites noted), 6 enrich records; 27 enrich records still open (pages mostly lack the missing detail)"
  }
 ]
