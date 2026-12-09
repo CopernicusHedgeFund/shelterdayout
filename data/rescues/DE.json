@@ -501,7 +501,7 @@
   "donate_url": "https://forgottencats.org/services/donate/",
   "events_url": "https://forgottencats.org/category/events/",
   "animals": "Cats",
-  "focus": "Feral and homeless cats; trap-neuter-vaccinate-return and adoption",
+  "focus": "Feral and homeless cats; adoption, trap-neuter-vaccinate-return and low-cost spay/neuter in the greater Philadelphia region including Delaware",
   "mailing": "Suite 422, 4023 Kennett Pike, Greenville, DE 19807",
   "zip": "19807",
   "email_main": "info@forgottencats.org",
@@ -511,11 +511,82 @@
    "trap-neuter-vaccinate-return",
    "low-cost spay/neuter",
    "cat adoption",
-   "foster program"
+   "foster program",
+   "barn cat program"
   ],
-  "partner_locations": [],
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "partner_locations": [
+   {
+    "name": "PetSmart Brandywine Town Center",
+    "city": "Wilmington"
+   },
+   {
+    "name": "PetSmart Christiana",
+    "city": "Newark"
+   },
+   {
+    "name": "PetSmart Millsboro",
+    "city": "Millsboro"
+   },
+   {
+    "name": "PetSmart Middletown",
+    "city": "Middletown"
+   }
+  ],
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "serves": "Greater Philadelphia region: Pennsylvania, New Jersey, Maryland and Delaware",
+  "founded": 2003,
+  "fees": "Kittens under 1 year $120 (two for $200); adult cats $80 (two for $140); senior cats 8+ $60; special needs cats $50",
+  "fee_table": [
+   {
+    "who": "Kitten under 1 year (one)",
+    "fee": "$120"
+   },
+   {
+    "who": "Two kittens",
+    "fee": "$200"
+   },
+   {
+    "who": "Adult cat 1 year and older (one)",
+    "fee": "$80"
+   },
+   {
+    "who": "Two adult cats",
+    "fee": "$140"
+   },
+   {
+    "who": "Senior cat 8 years and older",
+    "fee": "$60"
+   },
+   {
+    "who": "Special needs cat, any age",
+    "fee": "$50"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccines",
+   "rabies vaccine for cats over three months",
+   "deworming",
+   "flea and tick treatment",
+   "FIV and feline leukemia testing"
+  ],
+  "meet": "Meet cats at nine PetSmart off-site adoption centers in Delaware and Pennsylvania, or browse available cats on the website; the Willow Grove, PA shelter holds a weekend open house.",
+  "about": "Forgotten Cats is a cat rescue and spay/neuter provider founded in 2003 that serves the greater Philadelphia region, including Delaware, New Jersey and Maryland. It treats sick or injured feral and stray cats, runs trap-neuter-vaccinate-return for colonies, operates low-cost spay/neuter clinics and places cats in homes through off-site adoption centers, foster homes and a barn cat program. The site reports about 1,800 placements in 2025 and more than 20,000 cats placed since it began, so it is a large option for anyone who wants to adopt a cat or kitten in Delaware.",
+  "process": [
+   "Browse available cats on the website or visit an off-site adoption center",
+   "Submit an online or in-person adoption application, or ask for pre-approval",
+   "Wait roughly 2 to 5 business days for the application to be processed",
+   "Once approved, meet an adoption counselor at an adoption center or shelter and take your cat home"
+  ],
+  "requirements": [
+   "applicants must be at least 21 years old",
+   "renters must show proof of payment of any required pet deposit",
+   "applications must be complete"
+  ],
+  "home_visit": false,
+  "placed": "1,800 placements in 2025; over 20,000 cats placed since 2003",
+  "foster_terms": "Provides a training manual and medical care; foster supplies litter, food, bedding. Average commitment about one month."
  },
  {
   "org": "Fur-Ever Paws Dog Rescue Inc.",

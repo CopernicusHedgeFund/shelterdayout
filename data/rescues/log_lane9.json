@@ -710,5 +710,24 @@
   },
   "searches_run": 0,
   "note": "lane 9 done: no groups left; backlog 0 guessed / 0 second reads in all four states."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "DE",
+  "step": "backlog",
+  "groups_checked": 2,
+  "records_saved": 1,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": {
+   "IA": 0,
+   "NJ": 0,
+   "DE": 0,
+   "DC": 0
+  },
+  "searches_run": 0,
+  "note": "2 second reads done in DE; no todo groups left in NJ, IA, DE, DC; backlog clear"
  }
 ]
