@@ -893,7 +893,7 @@
   "org": "Desert Haven Sanctuary and Rescue",
   "city": "Chandler",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2025-12",
   "zip": "85224",
@@ -909,7 +909,15 @@
   "nonprofit": "501(c)(3)",
   "about": "Desert Haven Sanctuary and Rescue is a Chandler dog rescue that saves dogs from rural shelters and gives them medical care, spay or neuter and a place in a foster home until they are adopted. The site has pages for adoptable dogs, a Find Me a Match service for people unsure which dog fits, foster and volunteer applications, events and a link to its Petfinder profile. This dog rescue in Chandler describes itself as rescuing, vetting and placing dogs into loving homes.",
   "sources": "Rural shelters",
-  "email_main": "deserthavensanctuary@yahoo.com"
+  "email_main": "deserthavensanctuary@yahoo.com",
+  "events": [
+   {
+    "date": "2026-12-13",
+    "title": "Dog Rescue Event",
+    "place": "Six Byrd Cider, Tempe",
+    "url": "https://www.deserthavensanctuary.com/event-list"
+   }
+  ]
  },
  {
   "ein": "394618663",
@@ -937,7 +945,7 @@
   "org": "Chaotic Jeep Pet Rescue",
   "city": "Tonopah",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2026-04",
   "zip": "85354",
@@ -945,7 +953,7 @@
   "adopt_url": "https://www.chaoticjeeppetrescue.org/adopt-a-pet",
   "events_url": "https://www.chaoticjeeppetrescue.org/events",
   "donate_url": "https://www.chaoticjeeppetrescue.org/donate",
-  "animals": "Dogs",
+  "animals": "Dogs, Cats",
   "focus": "Abandoned and neglected pets",
   "about": "Chaotic Jeep Pet Rescue in Tonopah rescues and rehomes abandoned and neglected pets, and its site tells the stories of animals it has saved, including a dog dumped at an interstate ramp. It has an adoption FAQ, featured rescues, an adopted gallery and a partnerships page. Applicants go through a detailed screening that includes an interview, meet and greets and a home check, and renters and apartment dwellers can adopt if they have a plan for exercise and bathroom breaks.",
   "process": [
@@ -970,7 +978,9 @@
    "microchip",
    "collar and leash"
   ],
-  "return_policy": "Contract requires the pet to come back to the rescue if the adoption does not work out"
+  "return_policy": "Contract requires the pet to come back to the rescue if the adoption does not work out",
+  "phone": "(623) 688-3061",
+  "email_main": "info@chaoticjeeppetrescue.org"
  },
  {
   "ein": "452302992",
@@ -1828,8 +1838,9 @@
   ],
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://pawpromiseanimalrescue.weebly.com/contact.html"
  },
  {
   "ein": "472639130",
@@ -2031,8 +2042,9 @@
   "email_main": "info@aarfus.org",
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "meet": "After you email for a dog or cat and return the application, the group arranges a meeting with the animal and a home visit."
  },
  {
   "ein": "475324898",
@@ -2088,7 +2100,7 @@
    "free vet visit",
    "FeLV/FIV test (cats)"
   ],
-  "paused": "Intakes and adoptions suspended after the founder's death; seen 2026-12-04",
+  "paused": "Home page says the rescue is in transition and intakes and adoptions are suspended until further notice (seen December 2026)",
   "services": [
    "pet food pantry",
    "spay don't litter program",
@@ -2096,8 +2108,10 @@
   ],
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "phone": "(520) 389-8875",
+  "email_main": "info@clawsandpawsaz.org"
  },
  {
   "ein": "475390196",
@@ -2193,8 +2207,11 @@
   ],
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "pet911@azpawsandclaws.com",
+  "foster_url": "https://new.shelterluv.com/matchme/foster/AZPC/Dog",
+  "volunteer_url": "https://new.shelterluv.com/form/volunteer/AZPC/63814-volunteer"
  },
  {
   "ein": "721616382",
@@ -2251,8 +2268,20 @@
   ],
   "state": "AZ",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "h.a.r.t@cox.net",
+  "fees": "Kittens under 1 year $160 each or $300 for a bonded pair; adult cats $150 each; special breeds may cost more",
+  "included": [
+   "spay/neuter",
+   "FeLV and FIV combo test",
+   "deworming",
+   "Revolution flea treatment",
+   "FVRCP vaccine",
+   "microchip"
+  ],
+  "adopt_area_rule": "No out-of-state adoptions",
+  "ages": "Kittens, bonded pairs, adults and seniors"
  },
  {
   "ein": "812657525",

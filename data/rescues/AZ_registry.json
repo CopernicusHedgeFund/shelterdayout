@@ -92,7 +92,8 @@
   "name": "ANIMAL ADVOCATES RESCUE FUND",
   "city": "Phoenix",
   "ein": "474103350",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ANIMAL DEFENSE LEAGUE OF ARIZONA",
@@ -845,7 +846,8 @@
   "name": "PAWS & CLAWS PET FOSTERING",
   "city": "Phoenix",
   "ein": "593817398",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PHOENIX ANIMAL CARE COALITION",
@@ -1354,7 +1356,8 @@
   "name": "CLAWS AND PAWS RESCUE INC",
   "city": "Tucson",
   "ein": "475324898",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "CODYS FRIENDS INC",
@@ -1983,7 +1986,9 @@
   "name": "ANIMAL FUND OF AMERICA INC",
   "city": "Scottsdale",
   "ein": "461340974",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: adopt page is only a listing link, no adoption steps on site"
  },
  {
   "name": "ANY RAT RESCUE INC",
@@ -2551,7 +2556,8 @@
   "name": "H A R T",
   "city": "Mesa",
   "ein": "800726587",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HAPPY CAT TALES RETIREMENT",
@@ -2778,7 +2784,8 @@
   "name": "DESERT HAVEN SANCTUARY INC",
   "city": "Chandler",
   "ein": "393879977",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "DOGS DAY OUT AZ",
@@ -2920,7 +2927,9 @@
   "name": "POUND PUPPYZ",
   "city": "Chandler",
   "ein": "812657525",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: no organisation email or phone on the pages; the adoption application link was not captured"
  },
  {
   "name": "ROWELL RANCH",
@@ -3590,7 +3599,9 @@
   "name": "ON ANGELS WINGS PET RESCUE INC",
   "city": "Queen Creek",
   "ein": "461038348",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: adoption process page captured empty"
  },
  {
   "name": "QUIET PAWS COMMUNITY CATS",
@@ -3620,7 +3631,9 @@
   "name": "9 LIVES OASIS",
   "city": "Tempe",
   "ein": "394618663",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: sanctuary at capacity, no adoption steps on site"
  },
  {
   "name": "ANIMAL LOVING FRIENDS",
@@ -3973,7 +3986,9 @@
   "name": "SECOND CHANCE ANIMAL RESCUE AND SANCTUARY",
   "city": "Peoria",
   "ein": "335038937",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: adoption process is in a FAQ not captured in the pages"
  },
  {
   "name": "ARIZONA FISH RESCUE",
@@ -4817,7 +4832,9 @@
   "name": "USGSD SOCIETY",
   "city": "Goodyear",
   "ein": "334471216",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages hold no more detail"
  },
  {
   "name": "WEST VALLEY ANIMAL RESCUE",
@@ -5476,7 +5493,8 @@
   "name": "PAW PROMISE ANIMAL RESCUE INC",
   "city": "Buckeye",
   "ein": "472498520",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "THE TONOPAH HERITAGE SANCTUARY",
@@ -6129,7 +6147,9 @@
   "name": "WHISKER MOUNTAIN INC",
   "city": "Sedona",
   "ein": "333724419",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages hold no adoption steps"
  },
  {
   "name": "CANAAN DOG RESCUE NETWORK INC",
@@ -6407,7 +6427,8 @@
   "name": "CHAOTIC JEEP PET RESCUE",
   "city": "Tonopah",
   "ein": "412807963",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "DESERT DOGS RESCUE INC",
@@ -6728,7 +6749,9 @@
   "name": "SONORAN DESERT DOG RESCUE",
   "city": "Ajo",
   "ein": "332307514",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages hold no adoption steps"
  },
  {
   "name": "WISTFUL WHISKERS INC",
