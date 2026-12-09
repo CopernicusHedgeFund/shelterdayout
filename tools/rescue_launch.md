@@ -64,3 +64,11 @@ On launch day, once the site answers on its own address:
 - Rescue research tasks 2 to 16 and 19 to 22 switched off. Lane 1 (trig_01EvdbpyzV35YJATsZwKJLye) could not be switched off from the launch session; it has no work left.
 - STILL TO DO: contact form test + reply; forward petrescuenearme.org; add `rescue` to the traffic reports; inbox task rules (tools/rescue_inbox.md);
   weekly rebuild workflow; monthly and quarterly upkeep tasks; breed box and impact-line wording on ShelterAdoption only; copycat watch.
+- Dec 9 later: petrescuenearme.org forwards (301, https) to the .com. Full terms and privacy written (Ward: as thorough as the shelter sites).
+  Rescue site added to `src/api/_traffic.php` and `tools/report_email.py` (the 1st/15th report email picks it up by itself).
+  Weekly rebuild, monthly health check, monthly upkeep task (trig_01SmAgzipyA9pWFRihqUwbHo), quarterly prep (trig_01Ni5hSQM6SznVVAMFopCGKU)
+  and quarterly refresh (trig_01CykcuV1JF5bD37Cow4pTjZ, does nothing before March 2027) are set up. ShelterAdoption home has the breed box
+  and the reworded impact line. Contact form test sent 8:38am (form answered sent=1); reply not yet seen.
+- The task named "ShelterAdoption rescue registry sweep" (trig_01EvdbpyzV35YJATsZwKJLye) is the old lane 1 and is still on.
+- STILL OPEN: the inbox task's stored instructions do not mention tools/rescue_inbox.md yet (the task was not found in the first 55
+  scheduled tasks listed; it is older than Nov 28). Copycat watch does not cover the rescue site yet.
