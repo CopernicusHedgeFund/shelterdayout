@@ -1657,13 +1657,13 @@
   "date": "2026-12-09",
   "state": "CA",
   "step": "second reads (backlog)",
-  "groups_checked": 57,
-  "records_saved": 57,
+  "groups_checked": 66,
+  "records_saved": 66,
   "with_page": null,
   "name_only": 0,
   "existing": 0,
   "skipped": 0,
   "todo_left": 0,
-  "note": "completed ~57 second reads from pre-read parts 112-123 on rescue-pages; ~15 left in parts 119-123; enrich pass and CA todo untouched; 10-minute CA cap"
+  "note": "completed 66 second reads from pre-read parts on rescue-pages; ~8 left; enrich pass (297) and CA todo untouched; 10-minute CA cap"
  }
 ]
