@@ -3138,8 +3138,26 @@
   "ein": "264128097",
   "city": "Newnan",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "about": "Shelter Rescue and Please Rescue Me is a Georgia nonprofit rescue based in Newnan that pulls dogs, puppies, cats and kittens out of the Coweta County Animal Control shelter and places them through foster homes. Its site lists urgent shelter pets, a dog and cat of the week, adopted pets and happy-tails pages. Adopters of dogs fill out an online application. Anyone looking for a rescue dog or cat in Coweta County can start there, and the group also asks for foster homes and donations.",
+  "process": [
+   "Browse the urgent dogs, puppies, cats and kittens listed from Coweta County Animal Control",
+   "Fill out the online adoption application for dogs and puppies",
+   "Agree to a home visit by appointment if asked",
+   "Be matched with a pet that suits your lifestyle and home"
+  ],
+  "requirements": [
+   "Application questions must all be answered",
+   "Landlord permission for renters",
+   "Fully fenced yard asked about for dogs",
+   "Willingness to allow a home visit by appointment"
+  ],
+  "home_visit": true,
+  "foster_terms": "Fosters are needed; contact by email",
+  "services": [
+   "Rescue from Coweta County Animal Control"
+  ]
  },
  {
   "org": "Adopt a Golden Atlanta",
@@ -3586,8 +3604,15 @@
   "ein": "264036169",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.secondchancegreyhounds.org/adoption",
+  "apply_url": "https://www.secondchancegreyhounds.org/application-to-adopt",
+  "foster_url": "https://www.secondchancegreyhounds.org/fostering",
+  "volunteer_url": "https://www.secondchancegreyhounds.org/volunteering",
+  "events_url": "https://www.secondchancegreyhounds.org/events",
+  "adopt_area_rule": "Adoptions limited to Georgia and neighboring Alabama, Tennessee, South Carolina and North Carolina",
+  "phone": "1.877.674.7397"
  },
  {
   "org": "Fayette Humane Society",
@@ -3628,8 +3653,13 @@
   "ein": "581592706",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://fayettehumane.org/adopt/",
+  "foster_url": "https://fayettehumane.org/foster-cats/",
+  "volunteer_url": "https://fayettehumane.org/volunteer/",
+  "events_url": "https://fayettehumane.org/events/",
+  "donate_url": "https://fayettehumane.org/donate-now/"
  },
  {
   "org": "Brantley Animal Rescue Coalition",
@@ -3638,7 +3668,7 @@
   "animals": "Dogs, Cats",
   "focus": "Rescue in Brantley County, with a boarding and grooming business that funds it",
   "serves": "Brantley County and Southeast Georgia",
-  "foster_based": false,
+  "foster_based": true,
   "requirements": [
    "Online application with no application fee; apply once to see if you qualify",
    "Fenced yard or invisible fence questions",
@@ -3655,8 +3685,14 @@
   "ein": "463288603",
   "state": "GA",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://www.brantleyanimalrescuecoalition.com/adoption-application.html",
+  "adopt_url": "https://www.brantleyanimalrescuecoalition.com/adoptions.html",
+  "volunteer_url": "https://www.brantleyanimalrescuecoalition.com/volunteer-application.html",
+  "foster_url": "https://www.brantleyanimalrescuecoalition.com/barc-foster-policy--procedures.html",
+  "nonprofit": "501(c)(3)",
+  "paused": "Foster homes at full capacity (seen 2026-12-09)"
  },
  {
   "org": "TLC Pet Rescue",

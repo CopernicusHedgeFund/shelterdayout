@@ -647,5 +647,16 @@
   "todo_left": 0,
   "note": "0 search todo in GA/OR, no searches run. Enrich: 6 rows read, 3 records completed from saved pages, 3 pages empty or coming-soon (enrich_done set). Rescue Pals home-address mailing and personal mobile phones not saved.",
   "_run": "lane13-s50"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "GA/OR",
+  "step": "enrich pass",
+  "groups_checked": 4,
+  "searches_run": 0,
+  "records_saved": 4,
+  "todo_left": 0,
+  "note": "0 search todo in GA/OR (TX has none either), no searches run. Enrich: 4 GA records completed from saved pages (links, area rule, foster/volunteer/event URLs). Pages are heavy; 31 GA + 18 OR enrich rows remain.",
+  "_run": "lane13-s51"
  }
 ]
