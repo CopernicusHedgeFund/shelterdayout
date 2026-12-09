@@ -437,5 +437,14 @@
   "skipped": 35,
   "todo_left": 0,
   "note": "no todo rows in lane 19 states. 36 guessed pages read and confirmed as the same group but not adopting dog/cat rescues (or existing Kodiak shelter listing): guess_rejected set. 5 second reads (VA 3, MD 2) still open: their pre-read pages are empty or a dead domain, and the page-reader dispatch was refused by the permission classifier this run; searches run: 0"
+ },
+ {
+  "date": "2026-12-09",
+  "states": "VA MD MT NH AK",
+  "step": "3b",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 19: no todo rows in VA MD MT NH AK. 0 guessed. 5 second reads still open (VA 3: 540796610, 541896211, 813232722; MD 2: 208218616, 933331218): their pre-read pages are empty (1-76 chars); I did not dispatch the page reader since it was refused for this lane on the previous run. searches run: 0"
  }
 ]
