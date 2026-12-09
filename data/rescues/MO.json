@@ -3745,8 +3745,16 @@
   "state": "MO",
   "ein": "994652552",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "View the available dogs; each listing describes personality, training progress and health",
+   "Once approved, schedule a meet-and-greet at the facility (by appointment)",
+   "Complete the adoption and bring the dog home"
+  ],
+  "apply_url": "https://lilysrescuerehab.org/our-adoptables/",
+  "address": "1016 N Scott Ave., Belton, MO 64012",
+  "meet": "Meet-and-greets are held at the facility, by appointment only."
  },
  {
   "org": "Five Acres Animal Shelter",
@@ -3766,15 +3774,55 @@
   "meet": "Dogs are in the Canine House and cats in Kitty Cottage; all adoptions are first-come, first-served.",
   "about": "Five Acres Animal Shelter in St. Charles, Missouri welcomes more than 1,600 homeless cats and dogs a year with a team of about 25 staff. Adoptable dogs are shown at its Canine House and cats at Kitty Cottage, with listings updated daily and adoptions on a first-come, first-served basis. It runs a Barn Buddies program for cats who want an outdoor life, vet services, foster and volunteer programs, and an adopter resource library for people who have just adopted.",
   "process": [
-   "Browse the adoptable dogs at the Canine House or cats at Kitty Cottage",
-   "Read the pet adoption process page and complete the adoption, first-come first-served",
-   "Use the adopter resource library after you take your pet home"
+   "Optionally complete an online adoption application for the pet you want before visiting",
+   "Visit the shelter and meet an adoption counselor, who introduces pets that fit your lifestyle",
+   "If the meet-and-greet goes well, process the adoption and take your pet home"
   ],
   "state": "MO",
   "ein": "010756138",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://fiveacresanimalshelter.org/adoptable-pets-st-charles-mo/pet-adoption-process/",
+  "donate_url": "https://form-renderer-app.donorperfect.io/give/five-acres-animal-shelter/make-a-donation",
+  "hours": "Tuesday-Friday 1pm-6pm, weekends noon-6pm; closed Mondays in fall and winter",
+  "requirements": [
+   "adopter at least 18",
+   "valid ID showing current housing address"
+  ],
+  "fee_table": [
+   {
+    "who": "Puppies under 6 months",
+    "fee": "$395"
+   },
+   {
+    "who": "Dogs 6 months and older",
+    "fee": "$125-$550"
+   },
+   {
+    "who": "Kittens under 6 months",
+    "fee": "$165 single / $300 pair"
+   },
+   {
+    "who": "Adult cats 6 months-8 years",
+    "fee": "$150"
+   },
+   {
+    "who": "Cats 9+ years",
+    "fee": "$120"
+   },
+   {
+    "who": "FeLV+ cats",
+    "fee": "$50"
+   }
+  ],
+  "included": [
+   "spay or neuter",
+   "microchip",
+   "age-appropriate vaccines",
+   "flea, tick, heartworm and parasite treatment as needed",
+   "FIV/FeLV and heartworm testing"
+  ]
  },
  {
   "org": "Kitty Cat Connection",
@@ -3792,17 +3840,30 @@
   "zip": "64190",
   "partner_locations": [
    {
-    "name": "PetSmart Tiffany Springs Market, 8970 NW Skyview Ave., Kansas City",
+    "name": "PetSmart Tiffany Springs Market",
     "city": "Kansas City",
-    "when": "Saturday 1-4pm, Sunday 12:30-3:30pm"
+    "when": "Saturday 1-4 pm, Sunday 12:30-3:30 pm"
    }
   ],
   "about": "Kitty Cat Connection is a non-profit, all-volunteer cat rescue in the Kansas City area that works to reduce suffering and overpopulation among feral and abandoned cats, foster rescued cats and find them caring homes, and promote spay/neuter and adoption. Adoptions are held every Saturday 1 to 4pm and Sunday 12:30 to 3:30pm at the PetSmart at Tiffany Springs Market. Most of its funding goes to vet bills and to food and litter for foster homes.",
   "state": "MO",
   "ein": "208008870",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Look at the current adoptable cats and kittens on Shelterluv, or meet cats at the PetSmart adoption center",
+   "Attend an adoption event (Saturdays 1-4 pm, Sundays 12:30-3:30 pm) or scan the QR code at the PetSmart adoption center so the foster contacts you",
+   "Adopt a cat that is already spayed or neutered, tested for FeLV and FIV, vaccinated and microchipped"
+  ],
+  "hours": "Adoptions Saturday 1:00-4:00 PM and Sunday 12:30-3:30 PM; check Facebook for updates",
+  "included": [
+   "spay or neuter",
+   "FeLV and FIV test",
+   "age-appropriate vaccines",
+   "microchip"
+  ],
+  "apply_url": "https://www.kittycatconnection.org/adopt.html"
  },
  {
   "org": "Missouri German Shepherd Rescue",
@@ -3825,8 +3886,16 @@
   "state": "MO",
   "ein": "262521068",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Read the adoption process and Is a GSD Right for You pages",
+   "Submit the adoption application",
+   "The rescue reviews the application and matches a German Shepherd to your home"
+  ],
+  "apply_url": "https://mogsrescue.rescuegroups.org/",
+  "donate_url": "https://www.paypal.com/donate/?hosted_button_id=L6PFCGNWHJ4UW",
+  "foster_url": "https://mogsrescue.rescuegroups.org/"
  },
  {
   "org": "Stray Haven Rescue",
@@ -3892,8 +3961,11 @@
   "state": "MO",
   "ein": "271719616",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "adopt_url": "https://www.adoptapet.com/pet-search?radius=50&postalCode=63026&awos[0]=78353&filterMode=all",
+  "donate_url": "http://paypal.me/4paws4rescue",
+  "meet": "No shelter; every pet lives in a foster home. Fill out the online application first so the rescue can be ready for you to meet the animal."
  },
  {
   "org": "Chain of Hope KC",
@@ -3909,8 +3981,17 @@
   "state": "MO",
   "ein": "271886993",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Pick a dog or cat on the adopt page",
+   "Fill out the dog or cat adoption application",
+   "The rescue contacts you about meeting the pet"
+  ],
+  "apply_url": "https://www.chainofhopekc.org/adopt",
+  "email_main": "cohadoptions@gmail.com",
+  "phone": "816-221-8080",
+  "donate_url": "https://checkout.shelterluv.com/donate/chkc"
  },
  {
   "org": "Needy Paws Rescue",
@@ -3935,8 +4016,11 @@
   "state": "MO",
   "ein": "465424557",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "donate_url": "https://www.paypal.com/donate/?cmd=_donations&business=Needypawsstl@gmail.com",
+  "adopt_url": "https://www.needypaws.org/",
+  "special": "some dogs must be the only dog or need a fenced yard; member account for new-dog notifications"
  },
  {
   "org": "HavaHeart Rescue",
@@ -3958,8 +4042,13 @@
   "state": "MO",
   "ein": "813762824",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "email_main": "info@havaheartrescue.org",
+  "apply_url": "https://www.havaheartrescue.org/adopt-with-us",
+  "requirements": [
+   "read the adopt page fully; incomplete applications are not considered"
+  ]
  },
  {
   "state": "MO",
