@@ -1515,14 +1515,37 @@
   "ein": "823334197",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2017-12",
   "zip": "98383",
   "org": "Melt My Heart Rescue and Sanctuary",
   "city": "Silverdale",
   "url": "https://meltmyheartsanctuary.weebly.com",
-  "foster_url": "https://Meltmyheartrescue.com/foster-application-and-agreement"
+  "foster_url": "https://Meltmyheartrescue.com/foster-application-and-agreement",
+  "foster_based": true,
+  "animals": "Dogs, Cats, Other animals",
+  "nonprofit": "501(c)(3)",
+  "focus": "Special needs and retired animals of any size or species; therapy-animal training",
+  "serves": "Kitsap County area, Washington",
+  "email_main": "MeltMyHeartSanctuary@outlook.com",
+  "about": "Melt My Heart Rescue and Sanctuary in Silverdale, Washington is a small nonprofit that takes in animals of any size or species, including special needs and retired animals. It re-homes animals when a good match exists, trains some permanent residents as volunteer therapy animals, and keeps others for life when they need long-term care. Animals live with experienced foster volunteers who rehabilitate and socialize them, and the group stays in touch with adopters to offer mentoring after adoption.",
+  "process": [
+   "Send a message through the contact form on the website, choosing Adopt as the reason",
+   "The rescue follows up about the animals available",
+   "Fosters and board members stay in touch with adopters after the animal goes home"
+  ],
+  "volunteer_roles": [
+   "foster homes",
+   "events"
+  ],
+  "foster_terms": "Fosters receive training, mentoring and advice from the group's vets and board members",
+  "surrender": "The contact form lists Surrender as a reason for getting in touch",
+  "events": [],
+  "services": [
+   "therapy animal training",
+   "lifelong care for special needs animals"
+  ]
  },
  {
   "ein": "823337031",
@@ -1988,8 +2011,28 @@
   "url": "https://babykittyrescue.org/",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_based": false,
+  "animals": "Cats",
+  "focus": "Orphaned newborn kittens (neonatal care)",
+  "serves": "Seattle and the Puget Sound region",
+  "nonprofit": "501(c)(3)",
+  "email_main": "support@babykittyrescue.org",
+  "phone": "(206) 657-6165",
+  "about": "Baby Kitty Rescue Committee is a Seattle cat rescue that takes in only orphaned newborn kittens. Stray mothers sometimes leave litters that need round-the-clock bottle feeding, which busy shelters struggle to give, so the group works with other Puget Sound rescues and shelters to provide neonatal care until the kittens are weaned and about eight weeks old. They are then socialized and moved to a lounge where people can meet them before adoption. The group also teaches the community how to handle stray newborns and offers volunteer roles.",
+  "process": [
+   "Kittens arrive from partner shelters and rescues as newborns",
+   "They receive neonatal care until weaned and about 8 weeks old",
+   "Weaned kittens are socialized and moved to a lounge where adopters can meet them",
+   "Follow the newsletter or contact the group for adoption openings"
+  ],
+  "volunteer_url": "https://babykittyrescue.org/volunteer",
+  "donate_url": "https://babykittyrescue.org/donate",
+  "meet": "Kittens old enough to eat on their own are moved to a lounge where they greet potential adopters.",
+  "sources": "Partner shelters and rescues in the Puget Sound region",
+  "ages": "Newborn kittens raised to 8 weeks and older",
+  "special": "Orphaned neonatal kittens needing bottle feeding"
  },
  {
   "ein": "911633457",
@@ -2121,8 +2164,40 @@
   "serves": "Des Moines, Washington and surrounding areas",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "Adult cats $125, kittens $150, pair of kittens $275",
+  "fee_table": [
+   {
+    "who": "Adult cat",
+    "fee": "$125"
+   },
+   {
+    "who": "Kitten",
+    "fee": "$150"
+   },
+   {
+    "who": "Pair of kittens",
+    "fee": "$275"
+   }
+  ],
+  "about": "South Sound Snip & Tip is a volunteer-run, foster-based cat rescue in Des Moines, Washington. Its trappers, caretakers and foster volunteers provide spay and neuter for community and colony cats, tame and place cats and kittens that can live indoors, and return feral cats to their outdoor homes. The group says it fixed over 170 cats in 2025 and also helps neighbors in need with veterinary care, food and supplies. Adopters can see adoption fees on its adopt page.",
+  "process": [
+   "Browse the cats on the adopt page",
+   "Contact the rescue to ask about a cat",
+   "Pay the adoption fee for an adult, a kitten or a pair of kittens"
+  ],
+  "placed": "Over 170 cats spayed or neutered in 2025",
+  "services": [
+   "spay/neuter",
+   "trap-neuter-return",
+   "food and supply help"
+  ],
+  "volunteer_roles": [
+   "trapping",
+   "fostering",
+   "caretaking"
+  ]
  },
  {
   "ein": "884029430",
@@ -2347,8 +2422,18 @@
   "animals": "Dogs",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "focus": "Dogs, including bonded pairs, brought to adopters by flight",
+  "foster_based": true,
+  "about": "Chloe Cares Rescues in Snohomish, Washington finds homes for dogs and lists the dogs currently looking for a family on its website, including a bonded pair that wants to stay together. Adopters are asked to get in touch first so the rescue can plan the flight arrangements that bring the dog home. The group also recruits foster homes and says its website is being rebuilt.",
+  "process": [
+   "Contact the rescue about a listed dog",
+   "Plan the dog's flight or travel arrangements with the rescue",
+   "The dog travels to its new home"
+  ],
+  "transport": "Dogs can be flown to adopters; the rescue helps plan the flight arrangements",
+  "special": "Bonded pair listed to stay together"
  },
  {
   "ein": "911980998",
