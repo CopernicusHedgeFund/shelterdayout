@@ -2492,8 +2492,9 @@
   "state": "CO",
   "ein": "371664228",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "focus": "Dogs and cats brought from shelters, often out of state, with behavior-team matching"
  },
  {
   "org": "Rocky Mountain Scottie Rescue",
@@ -2739,8 +2740,27 @@
   "state": "CO",
   "ein": "820837218",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "email_main": "applications@pawsitiverestorations.com",
+  "hold_deposit": "$100 non-refundable deposit after meeting the dog, to hold it for the adopter",
+  "home_visit": true,
+  "requirements": [
+   "People over 21 are encouraged to apply",
+   "Meet minimum requirements listed in the dog's bio",
+   "Able to take the animal home within the week and not traveling in the first month",
+   "Personal references who respond promptly",
+   "Home visit"
+  ],
+  "adopt_area_rule": "Colorado, and bordering states when the adopter can meet the dog in person within 24 to 48 hours",
+  "process": [
+   "Choose a dog listed on the adoptables page and read its bio and minimum requirements",
+   "Submit the online application from the dog's profile page; applications are kept on file for one year",
+   "Application review, reference checks and a phone interview",
+   "Private meeting with the dog at its foster home",
+   "Place a $100 deposit, then a home visit",
+   "Sign the adoption contract and review medical and vaccine records at an adoption meeting"
+  ]
  },
  {
   "state": "CO",
@@ -2868,16 +2888,28 @@
   ],
   "about": "Mile High Canine Rescue is a Castle Rock, Colorado dog rescue that transports dogs from crowded shelters such as those in New Mexico to foster homes, vet care and adopters. Volunteers drive transport vans and foster dogs, and the group sponsors high-volume spay and neuter clinics. Its site has an adoption application, adoption Q and A, post-adoption information, an online fee payment page and a list of adoptable dogs.",
   "process": [
-   "Browse all adoptable dogs",
-   "Submit the adoption application",
-   "Review the adoption Q and A",
-   "Pay the adoption fee online and adopt"
+   "Submit the adoption application with proof of home ownership or landlord permission and vaccine records",
+   "Within 24 to 48 hours get a call or text to set up a home inspection",
+   "Receive an email approval or denial after the inspection",
+   "Meet dogs that suit your home",
+   "Pay the deposit or adoption fee online when asked, starting a 7-day trial adoption"
   ],
   "state": "CO",
   "ein": "843745308",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "meet": "After the home inspection is approved, applicants meet dogs that suit their home.",
+  "home_visit": true,
+  "trial_adoption": "7-day trial period; 50% of the adoption fee is refundable if the adoption fails, and the rest becomes a donation",
+  "hold_deposit": "Deposit (50% of the fee) reserves a dog and is non-refundable unless the rescue cancels; pay only when asked",
+  "requirements": [
+   "Adopter age 21 or over",
+   "Renters need written landlord permission with any breed, size or age limits",
+   "Homeowners show proof of ownership",
+   "Up-to-date vaccine records for all dogs in the home",
+   "Fence not required, though not every dog suits a home without one"
+  ]
  },
  {
   "org": "Trevor's Animal Rescue",
@@ -2930,8 +2962,9 @@
   "state": "CO",
   "ein": "862087474",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_url": "https://petstablished.com/adoptions/personal-information?application_type=Foster"
  },
  {
   "org": "Grand Rivers Humane Society",
