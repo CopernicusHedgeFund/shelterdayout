@@ -7926,7 +7926,8 @@
   "city": "Houston",
   "ein": "462283872",
   "status": "done",
-  "note": "no website of its own found"
+  "note": "Pages give no adoption steps, fees or contact beyond the website; left as is",
+  "enrich_done": true
  },
  {
   "name": "ONELIFE RESCUE AND REHABILITATION INC",
@@ -8267,7 +8268,8 @@
   "name": "DALLAS DOG NETWORK INC",
   "city": "Dallas",
   "ein": "464009222",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "NICHOLAS PET HAVEN",
@@ -9315,7 +9317,9 @@
   "name": "BUDDYS ANIMAL RESCUE",
   "city": "Mason",
   "ein": "474806349",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Pages give no adoption steps; mailing address added only"
  },
  {
   "name": "UNDER SAVANNAS WINGS INC",
