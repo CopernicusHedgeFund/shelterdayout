@@ -681,5 +681,15 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "lane 15 done: no groups left. WA (search lane) and FL (also_lanes) both have 0 todo, 0 guessed, 0 rereads, 0 enrich."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "WA, OR",
+  "step": "3b",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 15 done: no groups left. WA and OR have 0 todo, 0 guessed, 0 rereads; WA has 0 enrich; OR still lists 18 thin records for the enrich pass (not touched this run, lane prompt is search-only)."
  }
 ]
