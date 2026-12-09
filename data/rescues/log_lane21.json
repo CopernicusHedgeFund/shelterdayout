@@ -539,5 +539,21 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "lane 21 done: no groups left. 0 todo rows, 0 guessed, 0 second reads in NV, KS, ID, SD."
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 21,
+  "states": [
+   "NV",
+   "KS",
+   "ID",
+   "SD"
+  ],
+  "step": "backlog",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 21 done: no groups left. 0 todo rows, 0 guessed, 0 second reads in NV, KS, ID, SD (no todo in any state). HOLD left in place: this run's task forbids building the site."
  }
 ]
