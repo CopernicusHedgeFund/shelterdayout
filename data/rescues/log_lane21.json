@@ -555,5 +555,22 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "lane 21 done: no groups left. 0 todo rows, 0 guessed, 0 second reads in NV, KS, ID, SD (no todo in any state). HOLD left in place: this run's task forbids building the site."
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 21,
+  "states": [
+   "NV",
+   "KS",
+   "ID",
+   "SD"
+  ],
+  "step": "backlog: second reads and enrich pass",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "records_completed": 68,
+  "todo_left": 0,
+  "note": "0 todo rows; 10 second reads and 58 enrich records worked from pre-read parts (no searching needed). HOLD left in place."
  }
 ]
