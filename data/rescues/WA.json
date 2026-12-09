@@ -2253,8 +2253,14 @@
   ],
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "adopt_area_rule": "Adopters start with a pre-adoption questionnaire",
+  "volunteer_roles": [
+   "fostering",
+   "trap-neuter-return"
+  ],
+  "serves": "Winlock and Lewis County area, Washington"
  },
  {
   "ein": "991317031",
@@ -2313,8 +2319,10 @@
   ],
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "serves": "Tacoma, Washington area",
+  "sources": "Cats at risk in the traditional shelter system"
  },
  {
   "ein": "934123715",
@@ -2563,8 +2571,14 @@
   "email_main": "HearthfireART@gmail.com",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "serves": "West Richland and the Tri-Cities area, Washington",
+  "volunteer_roles": [
+   "fostering",
+   "donations and supplies"
+  ],
+  "sources": "Abandoned and at-risk dogs, rehabilitated before rehoming"
  },
  {
   "ein": "873039101",
@@ -2611,8 +2625,15 @@
   "paused": "Not accepting new intake as of March 2026",
   "state": "WA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "meet": "Meet animals by arrangement; contact the group on Facebook Messenger",
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "microchip"
+  ],
+  "serves": "Soap Lake and eastern Washington"
  },
  {
   "ein": "392502065",
@@ -2829,7 +2850,7 @@
   "org": "Ferry Dog Mothers",
   "city": "Seattle",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "url": "https://www.ferrydogmothers.com/",
   "foster_url": "https://www.ferrydogmothers.com/fostering.html",
@@ -2845,7 +2866,12 @@
    "Foster applicants complete a questionnaire, a phone screening and a home visit."
   ],
   "home_visit": true,
-  "foster_terms": "Full-time foster homes provide housing and care until the dog is adopted, from a few days to a few months."
+  "foster_terms": "Fosters get routine and emergency vet care paid by the rescue plus collars, leashes, crates and ID tags",
+  "requirements": [
+   "foster questionnaire",
+   "phone screening",
+   "home visit"
+  ]
  },
  {
   "ein": "424438039",
