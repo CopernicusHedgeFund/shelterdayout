@@ -223,7 +223,8 @@ ART = {
 def art(name, w, alt="", cls="art", eager=False):
     vb = re.search(r'viewBox="0 0 (\d+) (\d+)"', ART[name])
     h = round(w * int(vb.group(2)) / int(vb.group(1)))
-    return f'<img class="{cls}" src="/assets/art/{name}.svg" width="{w}" height="{h}" alt="{esc(alt)}"{"" if eager else " loading=\"lazy\""}>'
+    v = hashlib.md5(ART[name].encode()).hexdigest()[:6]   # the pictures are cached for 30 days: a changed picture gets a new address
+    return f'<img class="{cls}" src="/assets/art/{name}.svg?v={v}" width="{w}" height="{h}" alt="{esc(alt)}"{"" if eager else " loading=\"lazy\""}>'
 
 
 def banner(name, h1, lede):
