@@ -128,8 +128,18 @@
   ],
   "mailing": "PO Box 403, Burns, OR 97720",
   "zip": "97720",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "phone": "(541) 573-6214",
+  "services": [
+   "stray intake and shelter placement",
+   "home-based foster care",
+   "adoption matching"
+  ],
+  "transport": "Coordinates regional transport to match pets with adopters",
+  "volunteer_roles": [
+   "foster homes"
+  ]
  },
  {
   "state": "OR",
@@ -302,8 +312,14 @@
    "help with veterinary access"
   ],
   "wishlist_url": "https://www.amazon.com/hz/wishlist/ls/K98ZM4PCH2QP",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "special": "Feral, sick or abandoned kittens that need socialization or veterinary care",
+  "requirements": [],
+  "volunteer_roles": [
+   "fostering",
+   "trap-neuter-return help"
+  ]
  },
  {
   "state": "OR",
@@ -835,8 +851,9 @@
   "services": [
    "trap-neuter-release"
   ],
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "special": "Orphaned kittens and abused or unwanted cats"
  },
  {
   "state": "OR",
@@ -946,8 +963,17 @@
    "Adopt a spayed or neutered kitten"
   ],
   "email_main": "laura@lionheartnursery.com",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://form.jotform.com/221526068795161",
+  "volunteer_roles": [
+   "bottle-feeding kittens",
+   "socializing kittens"
+  ],
+  "special": "Orphaned bottle-baby kittens needing round-the-clock care",
+  "included": [
+   "spay/neuter before adoption"
+  ]
  },
  {
   "state": "OR",
@@ -1115,8 +1141,10 @@
   "surrender": "Has a surrender page; intake paused when funds are short",
   "paused": "Site said intake closed until December 2024 due to shortage of funds, volunteers and adoptions (seen 2026-12-04)",
   "foster_terms": "Rescue covers vet care and gives rides to vet visits or gas money",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "dedicated2helpinganimals@gmail.com",
+  "apply_url": "https://dedicated2helpinganimals.org/adopt/"
  },
  {
   "state": "OR",
@@ -1139,8 +1167,11 @@
    "Akita"
   ],
   "email_main": "recoveringourakitasrescue@gmail.com",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "phone": "(503) 556-2105",
+  "sources": "Purebred Akitas pulled from Oregon and Washington shelters",
+  "special": "Purebred Akitas only"
  },
  {
   "state": "OR",
@@ -2096,9 +2127,23 @@
   ],
   "state": "OR",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
-  "irs_since": "2015-04"
+  "irs_since": "2015-04",
+  "fees": "$400 for dogs under 8 years old; $300 for dogs 8 and older",
+  "fee_table": [
+   {
+    "who": "Dogs under 8 years",
+    "fee": "$400"
+   },
+   {
+    "who": "Dogs 8 years and older",
+    "fee": "$300"
+   }
+  ],
+  "apply_url": "https://www.herduneededahome.com/adopting-with-hunah-1",
+  "volunteer_url": "https://www.herduneededahome.com/volunteer-with-hunah",
+  "foster_url": "https://www.herduneededahome.com/fostering-with-hunah"
  },
  {
   "org": "Street Dog Hero",
@@ -2152,9 +2197,11 @@
   ],
   "state": "OR",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
-  "irs_since": "2017-03"
+  "irs_since": "2017-03",
+  "apply_url": "https://www.streetdoghero.org/rescue-dogs-for-adoption/",
+  "volunteer_url": "https://www.streetdoghero.org/dog-rescue-volunteering/"
  },
  {
   "org": "Kokua Cats",
@@ -2200,9 +2247,14 @@
   "placed": "600+ dogs and numerous cats over about 20 years",
   "state": "OR",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
-  "irs_since": "2007-09"
+  "irs_since": "2007-09",
+  "phone": "(541) 514-6804",
+  "process": [
+   "Contact the rescue to schedule a meeting with an adoptable dog",
+   "Meet the dog in person"
+  ]
  },
  {
   "org": "Wallowa County Humane Society",
@@ -2307,9 +2359,13 @@
   ],
   "state": "OR",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
-  "irs_since": "2012-09"
+  "irs_since": "2012-09",
+  "serves": "Oregon",
+  "apply_url": "https://www.catscradlerescue.com/info/adoption",
+  "donate_url": "https://www.catscradlerescue.com/info/donate",
+  "special": "All-volunteer no-kill rescue; some cats offered by owners, bonded pairs listed"
  },
  {
   "org": "Mario's Paw",
@@ -2470,9 +2526,12 @@
   ],
   "state": "OR",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
-  "irs_since": "2012-07"
+  "irs_since": "2012-07",
+  "apply_url": "http://www.jotform.us/form/21318361647150",
+  "volunteer_url": "https://www.nwboxerrescue.org/volunteer",
+  "donate_url": "https://www.nwboxerrescue.org/donate"
  },
  {
   "org": "Agave Dogs Rescue",
@@ -2609,9 +2668,12 @@
   ],
   "state": "OR",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
-  "irs_since": "1989-09"
+  "irs_since": "1989-09",
+  "volunteer_url": "http://columbiahumane.com/support-us/become-a-volunteer/",
+  "events_url": "http://columbiahumane.com/events-schedule/",
+  "donate_url": "http://columbiahumane.com/support-us/donate/"
  },
  {
   "org": "Shepherds Without Borders",
@@ -2764,9 +2826,13 @@
   ],
   "state": "OR",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
-  "irs_since": "1977-06"
+  "irs_since": "1977-06",
+  "volunteer_url": "https://safehavenhumane.org/volunteering/",
+  "foster_url": "https://safehavenhumane.org/become-a-foster/",
+  "events_url": "https://safehavenhumane.org/events",
+  "donate_url": "https://form-renderer-app.donorperfect.io/give/safehaven-humane-society/donate-to-safehaven-humane-society"
  },
  {
   "org": "Felines Fairygodmother Rescue",
@@ -2951,9 +3017,11 @@
   ],
   "state": "OR",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
-  "irs_since": "1955-11"
+  "irs_since": "1955-11",
+  "founded": 1953,
+  "donate_url": "https://www.umpquavalleyhumanesociety.org/donations"
  },
  {
   "org": "Love A Pit Rescue",
