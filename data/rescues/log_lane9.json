@@ -786,5 +786,25 @@
   },
   "searches_run": 0,
   "note": "lane 9 done: no groups left; backlog, browser-pass and enrich counts all 0"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "NJ,DE,IA,DC (FL shared)",
+  "step": "search method",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": {
+   "NJ": 0,
+   "IA": 0,
+   "DE": 0,
+   "DC": 0,
+   "FL": 0
+  },
+  "searches_run": 0,
+  "note": "lane 9 done: no todo groups in NJ, IA, DE, DC or shared FL; no searches run. FL has 53 second reads and 107 enrich records left, which are pre-read work outside this lane's prompt."
  }
 ]
