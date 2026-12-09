@@ -1699,5 +1699,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "6 of 75 CA browser-pass rows completed from part 111 pages (records already matched pages; added NELA Cats PO box/email); HOLD present, no build; 10-min CA cap"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "CA",
+  "step": "enrich pass (lane 1)",
+  "groups_checked": 5,
+  "records_saved": 2,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "5 enrich rows reviewed; added apply_url (Central Coast SPCA) and foster_url (OC Animal League); Rock n Roll, Paw Parent, Starfish pages do not give more, left as is; HOLD present, no build; 10-min CA cap; ~292 enrich rows remain"
  }
 ]
