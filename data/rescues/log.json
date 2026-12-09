@@ -1764,5 +1764,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "backlog clear: 0 guessed, 0 second reads, 0 enrich for CA; no todo rows; HOLD present, no build"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "CO",
+  "step": "enrich pass (lane 1)",
+  "groups_checked": 30,
+  "records_saved": 16,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 14,
+  "todo_left": 0,
+  "note": "CO enrich pass finished: 16 records filled from saved pages, 14 left thin because the pages give no steps/contact or were empty; WI and IA backlog clear; HOLD kept, other states (GA HI IL ME MI MN OH OK OR PA TX WY) still have backlog; no build"
  }
 ]

@@ -738,7 +738,8 @@
   "status": "done",
   "recheck": "2026-12-07",
   "q": 0,
-  "note": "pre-read and reader could not load page; url kept for reread"
+  "note": "saved page text empty; nothing to fill",
+  "enrich_done": true
  },
  {
   "name": "LIFE IS BETTER RESCUE",
@@ -788,7 +789,8 @@
   "status": "done",
   "recheck": "2026-12-07",
   "q": 0,
-  "note": "pre-read and reader could not load page; url kept for reread"
+  "note": "saved page text empty; nothing to fill",
+  "enrich_done": true
  },
  {
   "name": "PUEBLO HUMANE SOCIETY",
@@ -1893,7 +1895,8 @@
   "ein": "454932922",
   "status": "done",
   "from_guess": true,
-  "q": 0
+  "q": 0,
+  "enrich_done": true
  },
  {
   "name": "SHIBA SCOUT RESCUE",
@@ -1920,8 +1923,9 @@
   "status": "done",
   "recheck": "2026-12-07",
   "q": 0,
-  "note": "pre-read and reader could not load page; url kept for reread",
-  "reread_done": true
+  "note": "saved page text empty; nothing to fill",
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "DUNDEE MEMORIAL PARK ASSOCIATION INC",
@@ -2266,7 +2270,8 @@
   "status": "done",
   "recheck": "2026-12-07",
   "q": 0,
-  "note": "pre-read and reader could not load page; url kept for reread"
+  "note": "saved page text empty; nothing to fill",
+  "enrich_done": true
  },
  {
   "name": "COLORADO HORSE RESCUE NETWORK",
@@ -2651,7 +2656,8 @@
   "ein": "753047960",
   "status": "done",
   "from_guess": true,
-  "q": 0
+  "q": 0,
+  "enrich_done": true
  },
  {
   "name": "LAZARUS FUND",
@@ -3301,7 +3307,8 @@
   "ein": "832230591",
   "status": "done",
   "from_guess": true,
-  "q": 0
+  "q": 0,
+  "enrich_done": true
  },
  {
   "name": "RED FERN ANIMAL RESCUE",
@@ -3361,7 +3368,8 @@
   "ein": "832935184",
   "status": "done",
   "from_guess": true,
-  "q": 0
+  "q": 0,
+  "enrich_done": true
  },
  {
   "name": "FRONT RANGE FREEDOM RESCUE INC",
@@ -3975,7 +3983,8 @@
   "status": "done",
   "recheck": "2026-12-07",
   "q": 0,
-  "note": "pre-read and reader could not load page; url kept for reread"
+  "note": "saved page text empty; nothing to fill",
+  "enrich_done": true
  },
  {
   "name": "SOCCER PANTS SENIOR PAWS",
@@ -4297,7 +4306,8 @@
   "status": "done",
   "recheck": "2026-12-07",
   "q": 0,
-  "note": "pre-read and reader could not load page; url kept for reread"
+  "note": "saved page text empty; nothing to fill",
+  "enrich_done": true
  },
  {
   "name": "COLORADO HUSKY RESCUE",
@@ -4875,7 +4885,9 @@
    "adoptapet.com",
    "jotform.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "saved pages show only menu labels for the application and contract; no adoption steps stated"
  },
  {
   "name": "PAWSITIVE PATHWAYS INC",
@@ -5044,7 +5056,8 @@
    "adoptapet.com",
    "jotform.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "WOOF AND WILLOW COMPANY",
