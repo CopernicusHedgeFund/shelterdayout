@@ -991,8 +991,30 @@
   "animals": "Dogs",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Homeless dogs placed through foster families",
+  "serves": "San Diego and surrounding communities",
+  "nonprofit": "501(c)(3)",
+  "founded": 2008,
+  "foster_based": true,
+  "adopt_url": "https://secondchancedogrescue.org/dogs",
+  "volunteer_url": "https://secondchancedogrescue.org/volunteer",
+  "donate_url": "https://secondchancedogrescue.org/donate",
+  "included": [
+   "spay or neuter surgery",
+   "microchip",
+   "medical care"
+  ],
+  "meet": "Dogs live in private foster homes with no public kennel; interested adopters apply on a dog's profile page and the team follows up, typically within 3 business days.",
+  "about": "Second Chance Dog Rescue is a foster-based dog rescue in San Diego, California, and a 501(c)(3) nonprofit founded in 2008. It rescues, rehabilitates and re-homes homeless dogs in San Diego and nearby communities, with medical care and foster homes until adoption. There is no public kennel, so dogs are met through their foster families. Fosters get veterinary care and supplies covered, and the adoption fee goes toward the dogs' medical care and rehabilitation.",
+  "process": [
+   "Browse available dogs and open a dog's profile",
+   "Complete the adoption application for that dog",
+   "The team contacts you, typically within 3 business days, to work out whether it is a good match",
+   "Pay the adoption fee online"
+  ],
+  "foster_terms": "Medical care and supplies are provided to fosters"
  },
  {
   "ein": "263928956",
@@ -1134,14 +1156,20 @@
   "city": "Encinitas",
   "url": "https://www.betterbythepound.org",
   "animals": "Dogs",
-  "focus": "Behavioral rescue for dogs with special challenges, working with other rescues and shelters",
+  "focus": "Behavioral rescue for dogs with special or unique challenges, taken from other rescues and shelters",
   "nonprofit": "501(c)(3)",
   "founded": 2008,
   "mailing": "PO Box 713, Cardiff, CA 92007",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "serves": "North San Diego County",
+  "zip": "92007",
+  "donate_url": "https://www.betterbythepound.org/",
+  "about": "Better by the Pound is an all-breed dog rescue in North San Diego County, California, formed in 2008 as a registered 501(c)(3). It specializes in canine behavior problems and assists other rescues, shelters and humane societies with dogs whose adoption chances are at risk because of age, medical issues or stress-related behavior. Rescue and shelter staff can contact the group about a dog in their care through its contact page.",
+  "special": "Dogs with behavior problems, age or medical challenges",
+  "sources": "Other rescues, shelters and humane societies"
  },
  {
   "ein": "264790262",
@@ -1151,7 +1179,7 @@
   "adopt_url": "https://www.catalesrescue.org/info/adoption",
   "apply_url": "https://www.catalesrescue.org/forms",
   "foster_url": "https://www.catalesrescue.org/info/display?PageID=17164",
-  "events_url": "https://www.catalesrescue.org",
+  "events_url": "https://www.catalesrescue.org/info/events",
   "animals": "Cats",
   "foster_based": true,
   "email_main": "catinfo@catalesrescue.org",
@@ -1170,8 +1198,12 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Cats and kittens, including seniors, special needs and long-time residents",
+  "nonprofit": "nonprofit",
+  "zip": "95696",
+  "about": "Cat Tales Rescue is a cat rescue in Vacaville, California. Its website lists available cats by kittens, teens, adults and seniors, with sections for long-time residents, special needs cats and cats that need a foster home, plus a self foster program and adopter forms. People looking to adopt a rescue cat can browse the animals online, read the adoption information page and use the group's forms and applications."
  },
  {
   "ein": "264815745",
@@ -15649,18 +15681,30 @@
   "focus": "Dachshunds",
   "nonprofit": "501(c)(3)",
   "founded": 1994,
-  "serves": "Southern, Central and Northern California and Reno, Nevada",
-  "about": "Southern California Dachshund Relief is a nonprofit that has rescued needy dachshunds across Southern, Central and Northern California since 1994. Its website lists adoptable dachshunds by region, including Southern California, Northern California and Reno, Nevada, and has an adoption application, policies, a Q&A page and resources for owners.",
+  "serves": "California and the Reno, Nevada area",
+  "about": "Southern California Dachshund Relief is a dachshund rescue in La Habra, California, running since 1994 as a 501(c)(3) nonprofit. It serves all of California and the Reno, Nevada area, with adoptable dachshunds listed for Southern California, Northern California and Reno, and says it has rescued more than 5,000 dachshunds. Adopters complete an online application and arrange a home check. Healthy dogs usually need to be picked up by the adopter.",
   "process": [
-   "Browse the adoptable dachshunds for your region",
-   "Submit the adoption application",
-   "The group reviews it under its adoption policies"
+   "Complete the online adoption application",
+   "The rescue contacts you within 2 to 3 days after reviewing it",
+   "Schedule a home check",
+   "Meet the dachshund and complete the adoption"
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "irs_since": "2010-01"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2010-01",
+  "breeds": [
+   "Dachshund"
+  ],
+  "foster_based": true,
+  "apply_url": "https://scdr.org/adoption-application",
+  "donate_url": "https://scdr.org/donate",
+  "email_main": "dena@scdr.org",
+  "mailing": "P.O. Box 2634, La Habra, CA 90631",
+  "zip": "90631",
+  "home_visit": true,
+  "placed": "Over 5,000 dachshunds rescued since 1994"
  },
  {
   "ein": "943324524",
