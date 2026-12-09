@@ -189,7 +189,7 @@
   "email_main": "bonnerrescue@yahoo.com",
   "state": "KS",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -210,14 +210,29 @@
   "url": "https://www.asafeplacetnr.com/",
   "animals": "Cats",
   "email_main": "asafeplacetnr@yahoo.com",
-  "focus": "Trap-neuter-return in Marshall County, with adoption through Petfinder",
+  "focus": "Trap-neuter-return, $50 low-cost spay/neuter, cat rescue and rehoming",
   "services": [
-   "Trap-neuter-return"
+   "trap-neuter-return",
+   "low-cost spay/neuter ($50 including rabies vaccine)",
+   "cat rescue and rehoming",
+   "owner surrender inquiries"
   ],
   "state": "KS",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "serves": "Marshall County, Kansas",
+  "nonprofit": "501(c)(3)",
+  "placed": "350+ cats rescued and 1,200+ cats TNR'd (as stated on its site)",
+  "surrender": "Surrender inquiry form on its contact page",
+  "volunteer_roles": [
+   "trapping",
+   "transport",
+   "foster",
+   "event help"
+  ],
+  "volunteer_url": "https://www.asafeplacetnr.com/how-to-help",
+  "about": "A Safe Place, Inc. is an all-volunteer cat group serving Marshall County, Kansas, based near Beattie. It runs humane trap-neuter-return, a $50 spay and neuter program with clinics in Frankfort, Marysville and Blue Rapids, and a cat rescue and rehoming effort for kittens found in barns and cats surrendered by families. Its site reports more than 1,200 cats fixed through TNR and over 350 rescued."
  },
  {
   "ein": "332993651",
@@ -446,8 +461,15 @@
   "url": "https://rockindachshunds.com",
   "state": "KS",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "animals": "Dogs",
+  "focus": "Dachshunds",
+  "serves": "Kansas City metro and beyond",
+  "nonprofit": "licensed non-profit (as the site says)",
+  "about": "Randi's Rockin' Dachshund Rescue is a licensed nonprofit dachshund rescue in the Kansas City metro, based in Leavenworth, Kansas, that works to save dachshunds in Kansas City and beyond. Its website offers an online adoption application with household, housing and landlord questions, and a page for its adoptable dachshunds.",
+  "apply_url": "https://rockindachshunds.com/adoptionApp",
+  "adopt_url": "https://rockindachshunds.com/adoptables"
  },
  {
   "ein": "850954197",
@@ -682,8 +704,9 @@
   "animals": "Dogs, Cats",
   "state": "KS",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://pawsitiveimpact.pet/adoptable-animals/"
  },
  {
   "ein": "743255668",
@@ -1425,7 +1448,7 @@
   "city": "Emporia",
   "source": "irs",
   "url": "https://humanesocietyfh.blogspot.com/",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "animals": "Dogs, Cats"
  },

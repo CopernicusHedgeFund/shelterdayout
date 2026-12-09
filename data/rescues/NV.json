@@ -203,7 +203,7 @@
   "org": "The Biggest Little Cat Rescue",
   "city": "Reno",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2025-08",
   "url": "https://thebiggestlittlecatrescue.org",
@@ -2154,16 +2154,81 @@
   "checked_on": "2026-12-07"
  },
  {
-  "org": "Nevada Boxer Rescue",
+  "org": "Nevada Boxer Rescue (Boxers and Buddies)",
   "url": "https://boxersandbuddies.com",
   "animals": "Dogs",
-  "focus": "boxers",
+  "focus": "Boxers, including seniors-for-seniors adoptions",
   "state": "NV",
   "ein": "464512760",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "city": "Virginia City",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 2005,
+  "about": "Nevada Boxer Rescue, which goes by Boxers and Buddies, is a volunteer-run boxer rescue in Virginia City that began in 2005. Its dogs come from local shelters, the streets and owner surrenders, and every dog is temperament-evaluated, sterilized, microchipped and vaccinated before adoption. Dogs live in foster homes, and a training program helps those needing rehabilitation. People looking to adopt a boxer in northern Nevada can apply online and meet dogs at events or by appointment.",
+  "process": [
+   "Fill out the online adoption application",
+   "Provide a landlord or homeowner permission letter if you rent",
+   "A volunteer calls to set up a meet and greet with the dog",
+   "A volunteer does a home check before the adoption is finalized",
+   "Complete a 5-week professional obedience course with the dog"
+  ],
+  "fees": "Puppies $400+, adult dogs $300+, seniors for seniors $160 (donation to the group)",
+  "fee_table": [
+   {
+    "who": "Puppies",
+    "fee": "$400+"
+   },
+   {
+    "who": "Adult dogs",
+    "fee": "$300+"
+   },
+   {
+    "who": "Seniors for seniors",
+    "fee": "$160"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "vaccinations"
+  ],
+  "requirements": [
+   "adopter must be 21 or older",
+   "landlord or homeowner permission letter if not a homeowner",
+   "current pets spayed/neutered, vaccinated and licensed with animal control",
+   "adopted dogs attend a minimum 5-week obedience course",
+   "dogs must sleep inside the home",
+   "home check"
+  ],
+  "home_visit": true,
+  "adopt_area_rule": "Adopts only within a 4-hour radius of Reno, NV",
+  "serves": "Within about 4 hours of Reno, Nevada",
+  "meet": "No public location; dogs are in foster homes. Meet and greets are set up after an approved application, or at adoption events.",
+  "sources": "Local shelters, strays and owner surrenders",
+  "surrender": "Takes owner surrenders through an online form",
+  "foster_terms": "Rescue covers medical expenses for foster dogs; food and crates can be provided; foster training offered",
+  "volunteer_roles": [
+   "foster",
+   "transport",
+   "training",
+   "evaluations",
+   "pulling dogs from shelters",
+   "website",
+   "fundraising",
+   "grant writing"
+  ],
+  "adopt_url": "https://boxersandbuddies.com/available-dogs",
+  "apply_url": "https://boxersandbuddies.com/applications",
+  "foster_url": "https://boxersandbuddies.com/applications",
+  "volunteer_url": "https://boxersandbuddies.com/volunteering",
+  "donate_url": "https://boxersandbuddies.com/how-to-help",
+  "email_main": "info@boxersandbuddies.com",
+  "phone": "(775) 342-5789",
+  "mailing": "PO Box 895, Virginia City, NV 89440",
+  "zip": "89440"
  },
  {
   "org": "Scoot to the Stars Rescue",
@@ -2208,7 +2273,7 @@
   "state": "NV",
   "ein": "933698475",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "city": "Las Vegas"
  },
  {
