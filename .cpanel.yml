@@ -7,3 +7,6 @@ deployment:
     - export ADOPTPATH=/home/pwycuxm0hcts/public_html/shelteradoption.com/
     - /bin/mkdir -p $ADOPTPATH
     - /bin/cp -R dist_adopt/. $ADOPTPATH
+    - export RESCUEPATH=/home/pwycuxm0hcts/public_html/petrescuenearme.com/
+    - /bin/mkdir -p $RESCUEPATH
+    - /bin/cp -R dist_rescue/. $RESCUEPATH
