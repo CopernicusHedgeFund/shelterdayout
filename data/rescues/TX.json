@@ -7769,8 +7769,12 @@
   "nonprofit": "501(c)(3)",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Kelaroo's Ruff Ranch is a sanctuary for severely abused and neglected dogs with complex medical and behavioral needs, set on 15 acres in Chappell Hill, Texas. The owners cared for dogs on their own for over 11 years before the group received 501(c)(3) status. The website is still being built and will feature the resident dogs and resources on special-needs, blind, deaf and megaesophagus dogs.",
+  "focus": "sanctuary for abused and neglected dogs with medical and behavioral needs",
+  "special": "medical and behavioral cases, blind and deaf dogs",
+  "donate_url": "https://www.zeffy.com/donation-form/9b6bad92-5893-4120-934d-"
  },
  {
   "ein": "923997125",
@@ -7778,12 +7782,14 @@
   "city": "Maud",
   "url": "https://www.pollyspromise.com",
   "animals": "Dogs",
-  "focus": "small senior dogs",
+  "focus": "small senior dogs, retirement home",
   "nonprofit": "non-profit",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Polly's Promise is a nonprofit in Maud, Texas that rescues small senior dogs and gives them a loving retirement home. Its work includes finding and rescuing senior dogs and providing medical and emotional care, and it raises awareness and funds for them. The website has a Meet the Seniors page.",
+  "special": "small senior dogs"
  },
  {
   "ein": "931395081",
@@ -7793,8 +7799,21 @@
   "events_url": "https://thehelpinghandsanimalrescue.org/events",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "The Helping Hands Animal Rescue in Lubbock is a trapping team that humanely helps animals in crisis, then secures, rehabilitates and coordinates transport and adoption for them. It says it does not trap to euthanize. Services include fostering, transporting, trapping, educating and vetting animals that were surrendered or dumped, and it reports helping over 1,000 animals find homes in three years.",
+  "animals": "Dogs, Cats",
+  "focus": "trapping, fostering, transport and adoption of animals in crisis",
+  "phone": "806-928-7940",
+  "placed": "over 1,000 animals in three years",
+  "transport": "coordinates transport of rescued animals",
+  "services": [
+   "humane trapping",
+   "fostering",
+   "transport",
+   "education"
+  ],
+  "serves": "Lubbock, Texas"
  },
  {
   "ein": "931701467",
@@ -7808,8 +7827,13 @@
   "nonprofit": "501(c)(3)",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Time is Precious Pet Rescue is a 501(c)(3) boots-on-the-ground rescue serving rural Southeast Texas from Batson. It helps dogs that are overlooked, abandoned or born into homelessness, in areas with no animal control or shelter space. The site lists available pets and has an adopt or foster page with an application and FAQs on process, requirements, fees and returns.",
+  "animals": "Dogs",
+  "focus": "stray dogs in rural Southeast Texas",
+  "apply_url": "https://www.timeispreciouspetrescue.org/adopt-or-foster",
+  "serves": "Southeast Texas"
  },
  {
   "ein": "932007921",
@@ -7819,8 +7843,15 @@
   "animals": "Dogs",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Caffeinated Canine Rescue is a dog rescue in Manvel, Texas whose dogs live in foster homes in Texas, and most are transported to their adopters. Each new dog gets a care plan whether it came from a rescue transfer, a shelter pull, the street or an owner surrender. The site has an online adoption application, an Adopt-a-Pet listing, wish lists and Texas event news on its Facebook page.",
+  "focus": "foster-based dog rescue with transport to adopters",
+  "foster_based": true,
+  "sources": "rescue transfers, shelter pulls, street strays and owner surrenders",
+  "transport": "most dogs are transported to their adopters",
+  "adopt_url": "https://adoptfirst.org/AnimalDetail?id=6ac0c80d945806ea895e4",
+  "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSewUmxCVuTzN6YJn9cZ"
  },
  {
   "ein": "932066125",
@@ -7859,11 +7890,13 @@
   "donate_url": "https://raisingthebaranimalrescue.org/donate/",
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
-  "focus": "at-risk shelter dogs",
+  "focus": "at-risk shelter dogs in DFW",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Raising The Bar Animal Rescue is a 501(c)(3) rescue in Colleyville, Texas dedicated to saving at-risk shelter dogs in the Dallas-Fort Worth Metroplex. Its available dogs and puppies are listed through Shelterluv and it takes foster applications online, with pages on its Last Call awareness effort and sponsors.",
+  "serves": "Dallas-Fort Worth Metroplex"
  },
  {
   "ein": "932177256",
@@ -7923,12 +7956,21 @@
   "foster_url": "https://easttexasanimalrescue.org/foster-application/",
   "donate_url": "https://easttexasanimalrescue.org/donate/",
   "email_main": "Support@EastTexasAnimalRescue.org",
-  "phone": "(903) 392-9938",
+  "phone": "903-392-9938",
   "animals": "Dogs, Cats",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "East Texas Animal Rescue in Laneville lists adoptable dogs and cats with profiles, takes online adoption and foster applications, and accepts supply donations. It invites people to set up a time to come see the animals, then complete the adoption application. The site also covers lost and found pets and animal control adoption information.",
+  "focus": "dogs and cats in East Texas",
+  "meet": "Set up a time to come see the rescue's animals.",
+  "serves": "East Texas",
+  "process": [
+   "Set up a time to visit the rescue and see the animals",
+   "Fill out the adoption application",
+   "Prepare your home for the new family member"
+  ]
  },
  {
   "ein": "932317003",
@@ -7938,8 +7980,11 @@
   "email_main": "info@prettypaws.org",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Pretty Paws Rescue and Sanctuary in Aubrey, Texas says its mission is a safe, caring place for the animals that come to it and forever homes for each one. Its website has an FAQ on donating, fostering and finding a good fit, and takes donations online.",
+  "animals": "Dogs, Cats",
+  "focus": "rescue and sanctuary"
  },
  {
   "ein": "932382381",
@@ -7950,11 +7995,16 @@
   "donate_url": "https://www.police4pets.org/donate",
   "email_main": "police4petskilleen@yahoo.com",
   "animals": "Dogs, Cats",
-  "focus": "animals of crime victims, medical care for shelter animals",
+  "focus": "pets of domestic violence victims, old and sick animals",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Police4Pets is a nonprofit in Jarrell, Texas formed to prevent animal cruelty and neglect, give homes to animals of crime victims, and provide shelter animals with medical care and housing. It focuses on pets whose families are escaping domestic violence. It takes dogs and cats of all ages, relies on foster homes, and has an online dog adoption application.",
+  "foster_based": true,
+  "apply_url": "https://form.jotform.com/police4petskilleen/-rescue-dog-adop",
+  "special": "old, sick, big and small animals; pets of domestic violence survivors",
+  "serves": "Killeen and Central Texas area"
  },
  {
   "ein": "932859852",
@@ -7964,11 +8014,16 @@
   "apply_url": "https://bluuscluustexasstreetrescue.org/adoption-application",
   "foster_url": "https://bluuscluustexasstreetrescue.org/foster-application",
   "animals": "Dogs",
-  "focus": "street dogs, medical emergencies",
+  "focus": "street dogs of South Texas",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Bluu's Cluu's Texas Street Rescue is a San Antonio dog rescue founded in August 2023 that works on the ground for abandoned and neglected dogs in South Texas. It uses veterinary care, foster homes and adoption to give them a new start. Fosters get food, supplies, approved vet care and guidance, and the site has online adoption and foster applications.",
+  "founded": 2023,
+  "foster_based": true,
+  "foster_terms": "rescue provides food, supplies, approved veterinary care and guidance",
+  "serves": "South Texas"
  },
  {
   "ein": "933882767",
