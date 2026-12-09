@@ -117,5 +117,22 @@
   "state": "down",
   "emailed": false,
   "note": "All post-drop days (Dec 3 776 at 62.87, 1 click; Dec 4 1010 at 63.75, 0 clicks; Dec 5 645 at 64.28, 0 clicks). Far below both thresholds, no sign of recovery; incomplete Dec 6 551 at 64.52, Dec 7 211 at 67.12. ShelterDayOut not dropping (Dec 4 4203, Dec 5 3915, against a 40 percent line of 1317.14; incomplete Dec 6 3105 at 22.53)."
+ },
+ {
+  "date": "2026-12-08",
+  "window": "2026-12-04..2026-12-06",
+  "adopt": {
+   "impr_3d": 735.33,
+   "pos_3d": 64.1,
+   "clicks_3d": 0
+  },
+  "dayout": {
+   "impr_3d": 3741.33,
+   "pos_3d": 19.35,
+   "clicks_3d": 144
+  },
+  "state": "down",
+  "emailed": false,
+  "note": "All post-drop days (Dec 4 1010 at 63.75, 0 clicks; Dec 5 645 at 64.28, 0 clicks; Dec 6 551 at 64.52, 0 clicks). Far below both thresholds, no sign of recovery; incomplete Dec 7 305 at 67.16, Dec 8 135 at 68.45. ShelterDayOut not dropping (Dec 5 3915, Dec 6 3106, against a 40 percent line of 1517.71; incomplete Dec 7 2295 at 19.87), though its daily impressions have eased from 5355 on Dec 1 to 3106 on Dec 6."
  }
 ]
