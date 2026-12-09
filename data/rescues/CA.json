@@ -1880,8 +1880,27 @@
   "url": "https://savingshibasinc.org/",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs",
+  "focus": "Shiba Inus",
+  "breeds": [
+   "Shiba Inu"
+  ],
+  "serves": "Central coast of California",
+  "nonprofit": "501(c)(3)",
+  "founded": 2011,
+  "foster_based": true,
+  "email_main": "admin@savingshibasinc.org",
+  "phone": "(805) 268-7739",
+  "mailing": "155 S 1st Street #2766, Santa Maria, CA 93455",
+  "zip": "93455",
+  "donate_url": "https://savingshibasinc.org/",
+  "about": "Saving Shibas Inc is a Shiba Inu rescue in Orcutt, California, founded in 2011 as a 501(c)(3) nonprofit. It rescues, fosters and rehomes abandoned, sick and injured Shibas on the central coast of California. The website offers an adoption form, a page of Shibas to meet and ways to foster, volunteer or help with transport, and donations pay for medical care and food.",
+  "volunteer_roles": [
+   "foster",
+   "transport"
+  ]
  },
  {
   "ein": "274812438",
@@ -11799,8 +11818,55 @@
   "email_main": "michele@krazyforkats.com",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Street and city-shelter cats and kittens, including special needs cats",
+  "serves": "Los Angeles and Ventura County",
+  "nonprofit": "501(c)(3)",
+  "founded": 2006,
+  "foster_based": true,
+  "home_visit": true,
+  "adopt_area_rule": "Adopters must live in the Los Angeles or Ventura County area",
+  "fees": "Seniors $50, adults $50 to $200, kittens $150, special needs or special breeds $150 to $300; deposits to hold a cat are non-refundable.",
+  "fee_table": [
+   {
+    "who": "Seniors",
+    "fee": "$50"
+   },
+   {
+    "who": "Adults",
+    "fee": "$50-200"
+   },
+   {
+    "who": "Kittens",
+    "fee": "$150"
+   },
+   {
+    "who": "Special needs / special breeds",
+    "fee": "$150-300"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "rabies vaccine",
+   "FVRCP vaccines",
+   "flea and worm treatment",
+   "FeLV/FIV test",
+   "microchip",
+   "nail trim"
+  ],
+  "requirements": [
+   "home check for all applicants",
+   "pre-adoption questionnaire before a visit"
+  ],
+  "meet": "Adoption visits are held at a private residence in the Woodland Hills area after the questionnaire is reviewed.",
+  "about": "Krazy for Kats is a cat rescue in Woodland Hills, California, and a 501(c)(3) nonprofit working since 2006 to help cats and kittens from Los Angeles streets and city shelters find homes. It also does trap-neuter-return and takes in special needs cats. Adopters fill out a pre-adoption questionnaire, are interviewed and have a home check, and must live in the Los Angeles or Ventura County area. Cats go home vetted, vaccinated, microchipped and spayed or neutered.",
+  "process": [
+   "Fill out the pre-adoption questionnaire",
+   "The rescue reviews it and contacts you to schedule a visit",
+   "Meet the cat at a private residence and complete the home check",
+   "Pay the adoption fee and take your cat home"
+  ]
  },
  {
   "org": "Pawsitive Connections",
@@ -14504,8 +14570,8 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "org": "SPARE - Save Pound Animals thru Rescue & Education",
   "city": "Redondo Beach",
   "ein": "330424817",
@@ -14514,7 +14580,11 @@
   "mailing": "PO Box 5248, Palos Verdes Peninsula, CA 90274",
   "zip": "90274",
   "phone": "(310) 377-2998",
-  "serves": "Los Angeles / South Bay area"
+  "serves": "Los Angeles and the South Bay",
+  "focus": "Animals from Los Angeles area shelters",
+  "email_main": "info@savepoundanimals.org",
+  "donate_url": "http://www.savepoundanimals.org/donate",
+  "about": "SPARE, Save Pound Animals thru Rescue and Education, is a rescue in Redondo Beach, California, formed by volunteers working in local shelters. Over more than 30 years its volunteers have helped save thousands of animals in the Los Angeles and South Bay area under the mission of helping all animals in need. It is a 501(c)(3) charity, and its website covers donations and contact details, with adoption questions handled by phone or email."
  },
  {
   "state": "CA",
@@ -16076,14 +16146,14 @@
   "url": "https://pugrescuesandiego.com/adopt-a-pug/",
   "adopt_url": "https://pugrescuesandiego.com/adopt-a-pug/",
   "animals": "Dogs",
-  "focus": "Pugs, including special needs pugs",
+  "focus": "Pugs",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "founded": 1991,
   "serves": "Southern California",
   "email_main": "info@pugsandiego.com",
   "phone": "(619) 685-3580",
-  "about": "Pug Rescue of San Diego County is a volunteer-run 501(c)(3) nonprofit founded in 1991 that rescues and rehomes unwanted, neglected, abandoned and relinquished pugs throughout Southern California. Its goal is to place every pug it receives into a permanent home as soon as possible, and it describes itself as one of the most respected and active groups in the region. The group also lists special needs pugs, takes volunteers and fosters, and its volunteers represent it at animal shelter rescue meetings.",
+  "about": "Pug Rescue of San Diego County is an all-volunteer Pug rescue serving Southern California from Santee, California, and a 501(c)(3) charity founded in 1991. It takes in unwanted, neglected, abandoned and relinquished Pugs, places them in foster homes and finds them permanent homes. Adopters apply online, have a home check and wait for a Pug that fits their lifestyle. Fosters usually keep a Pug for a few days to a few weeks.",
   "volunteer_roles": [
    "foster",
    "volunteer"
@@ -16091,9 +16161,26 @@
   "special": "Special needs pugs",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "irs_since": "2014-02"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2014-02",
+  "breeds": [
+   "Pug"
+  ],
+  "home_visit": true,
+  "apply_url": "https://pugrescuesandiego.com/prsdc-pug-application/",
+  "foster_url": "https://pugrescuesandiego.com/fostering-application/",
+  "events_url": "https://pugrescuesandiego.com/events/",
+  "fees": "Adoption fees range from $50 to $800, depending on the Pug's age and health.",
+  "meet": "Matched Pugs are met at a foster home or an arranged location.",
+  "process": [
+   "Submit the online adoption application",
+   "A volunteer reviews it and follows up",
+   "A home visit is scheduled",
+   "Wait for a matching Pug, then meet it at a foster home",
+   "Complete the paperwork and pay the fee"
+  ],
+  "foster_terms": "Typical stay in a foster home is a few days to a few weeks, longer for older or sicker Pugs"
  },
  {
   "ein": "953389449",
@@ -22268,15 +22355,17 @@
   "url": "https://www.kernvalleyanimalshelter.org/",
   "animals": "Dogs, Cats",
   "nonprofit": "501(c)(3)",
-  "about": "Kern Valley Animal Shelter is a nonprofit animal shelter in Lake Isabella, California serving the Kern River Valley. Its website has separate adopt-a-dog and adopt-a-cat pages and takes donations by check or cash at its Highway 178 address.",
-  "phone": "760-378-1131",
+  "about": "Kern Valley Animal Shelter is an animal shelter in Lake Isabella, California, serving the Kern River Valley as a 501(c)(3) charity. Its website lists dogs and cats waiting for homes with separate adopt a dog and adopt a cat pages, and accepts donations by check or cash at its Highway 178 location. The pre-read pages gave no adoption steps or fees, so only basic facts are recorded.",
+  "phone": "(760) 378-1131",
   "address": "14891 Highway 178, Lake Isabella, CA 93240",
   "zip": "93240",
   "state": "CA",
   "source": "irs",
   "ein": "331736654",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "serves": "Kern River Valley",
+  "adopt_url": "https://www.kernvalleyanimalshelter.org/"
  },
  {
   "org": "Rescue Meowtain",
