@@ -1691,5 +1691,18 @@
   "skipped": 1,
   "todo_left": 0,
   "note": "enrich pass worked from bottom of list; 229 thin records still to enrich"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "CA",
+  "step": "enrich pass (no todo left; backlog 0 guessed/reread)",
+  "groups_checked": 204,
+  "records_saved": "~150 records enriched (urls, contacts, fees, requirements added from saved pages); rest marked enrich_done with no change",
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "lane 3 CA 8-minute cap; enrich left: see rescue_guess_left.py"
  }
 ]
