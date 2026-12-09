@@ -614,5 +614,16 @@
   "todo_left": 0,
   "note": "lane 13 done: no groups left. GA/OR 0 todo, no rows lacking q; audit finished. Second reads (GA 7, OR 4) and enrich rows remain but are outside this lane's search-method assignment.",
   "_run": "lane13-s47"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "GA/OR",
+  "step": "backlog second reads",
+  "groups_checked": 11,
+  "searches_run": 0,
+  "records_saved": 6,
+  "todo_left": 0,
+  "note": "GA 7 and OR 4 second reads finished from saved pages (6 records completed, 5 marked not adoption rescue with note). 0 search todo. 72 enrich rows (GA 51, OR 21) remain.",
+  "_run": "lane13-s48"
  }
 ]

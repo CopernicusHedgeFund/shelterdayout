@@ -1006,8 +1006,23 @@
   "ein": "881078101",
   "source": "irs",
   "url": "https://savingonepawatatimerescue.org",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "focus": "Rescue and transport of dogs and cats pulled from shelters, including in California",
+  "phone": "714-658-4064",
+  "email_main": "savingonepawatatimerescue@gmail.com",
+  "about": "Saving One Paw At A Time Rescue & Transport is a family-run nonprofit dog and cat rescue now based in Foster, Oregon. It began in 2019 with volunteer transport from shelters and pulls dogs and cats from California shelters and owner surrenders, coordinating transport with volunteers around the country. The group takes owner surrenders through an online form, lists available animals through Adopt-a-Pet, and takes adoption and foster applications on its website. It also shares education on transporting and caring for animals.",
+  "process": [
+   "See available companions on the website",
+   "Submit the adoption application",
+   "The rescue follows up to arrange the match"
+  ],
+  "surrender": "Owner surrender form on its website",
+  "transport": "Volunteers transport dogs and cats from shelters in California to rescues and homes across the United States",
+  "founded": 2019,
+  "adopt_url": "https://savingonepawatatimerescue.org/available-companions"
  },
  {
   "state": "OR",
@@ -1413,8 +1428,45 @@
   "ein": "472636962",
   "city": "Redmond",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "email_main": "info@rebelsoulsrescue.com",
+  "phone": "503-738-2583",
+  "mailing": "P.O. Box 4521, Portland, OR 97208",
+  "zip": "97208",
+  "about": "Rebel Souls Rescue is a foster-based dog rescue in Oregon that focuses on pit bulls, American Bullies and other bully breeds. It pulls dogs from high-kill shelters, owner surrenders and cruelty cases, and every dog gets spay/neuter, vaccinations, microchipping and any needed medical care before adoption. Dogs live in foster homes and are met by appointment or at adoption events. The site says it has rescued more than 500 dogs over twelve years and also speaks out against breed-specific legislation.",
+  "process": [
+   "Browse the adoptable dogs page",
+   "Submit an inquiry or application through the contact form",
+   "Phone interview and reference check",
+   "Meet-and-greet with the dog at its foster home, usually one to two weeks in all"
+  ],
+  "included": [
+   "spay or neuter",
+   "vaccinations",
+   "microchip",
+   "heartworm testing and treatment",
+   "additional veterinary care"
+  ],
+  "requirements": [
+   "phone interview",
+   "reference check"
+  ],
+  "meet": "By appointment at the foster home, or at adoption events; no physical shelter.",
+  "placed": "More than 420 dogs placed over twelve years (as stated by the site)",
+  "foster_terms": "Provides all food, supplies and veterinary care; commitments typically two weeks to two months",
+  "surrender": "Accepted case by case depending on capacity",
+  "volunteer_roles": [
+   "event setup",
+   "transport driving",
+   "administration",
+   "social media",
+   "fundraising"
+  ],
+  "hours": "Phone Mon-Fri 9-5, Sat 10-2",
+  "volunteer_url": "https://rebelsoulsrescue.com/contact/",
+  "foster_url": "https://rebelsoulsrescue.com/contact/",
+  "apply_url": "https://rebelsoulsrescue.com/contact/"
  },
  {
   "state": "OR",
@@ -2303,9 +2355,24 @@
   "donate_url": "https://mellycatrescue.com/donate",
   "state": "OR",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07",
-  "irs_since": "2026-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2026-08",
+  "foster_based": true,
+  "focus": "Community cats and kittens",
+  "founded": 2020,
+  "about": "Melly Cat Rescue is a cat rescue in Jacksonville, Oregon, founded in 2020 and active since 2021. Its main focus is community cats and kittens, with trap-neuter-return, colony feeding, fostering, medical care and adoption. Cats can be viewed on its Meet Our Kitties page and adopters start with the adoption application on the website. It serves Jacksonville and the surrounding area and is reachable by phone and email.",
+  "process": [
+   "Meet the kitties on the website",
+   "Fill out the adoption application",
+   "The rescue contacts you to arrange the adoption"
+  ],
+  "services": [
+   "trap-neuter-return",
+   "colony feeding",
+   "fostering",
+   "medical care"
+  ]
  },
  {
   "org": "Mastiff Rescue Oregon",
