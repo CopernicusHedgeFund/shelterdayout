@@ -1695,7 +1695,7 @@
   "ein": "332352298",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "url": "https://newcattitude.org/",
   "adopt_url": "https://newcattitude.org/adopt/",
   "volunteer_url": "https://newcattitude.org/volunteer/",
@@ -1707,7 +1707,24 @@
   "nonprofit": "501(c)(3)",
   "email_main": "info@newcattitude.org",
   "about": "New Cattitude is a Pennsylvania cat nonprofit whose main work is trap-neuter-return and affordable spay and neuter for community cats and owned pets in Montgomery, Bucks and Chester counties. It also rescues abandoned cats and kittens into foster programs and sometimes has cats available for adoption, listed on Petfinder and Adopt-a-Pet. Most adoptable cats learn social skills in foster homes and may visit PetSmart in Collegeville.",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Review the adoptable cats and kittens on the rescue's PetFinder or Adopt-a-Pet listings",
+   "Complete the adoption application",
+   "Meet the cat in its foster home or at a PetSmart Collegeville visit"
+  ],
+  "apply_url": "https://newcattitude.org/adopt/",
+  "partner_locations": [
+   {
+    "name": "PetSmart Collegeville",
+    "city": "Collegeville"
+   }
+  ],
+  "services": [
+   "low-cost spay/neuter for stray and owned cats",
+   "TNR (Trap-Neuter-Return)",
+   "community education"
+  ]
  },
  {
   "org": "The Buddy Rescue Foundation",
@@ -1807,8 +1824,16 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.roycesrescue.org/adoptions",
+  "included": [
+   "distemper vaccine",
+   "FeLV and FIV testing",
+   "flea, tick, worm and ear mite treatment if needed",
+   "spay or neuter for cats five months or older",
+   "goody bag"
+  ]
  },
  {
   "ein": "204966008",
@@ -1887,8 +1912,23 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.furryfeetrescue.com",
+  "included": [
+   "microchip",
+   "spay or neuter",
+   "vaccines for puppies as age allows",
+   "heartworm and Lyme test for dogs over a year",
+   "FIV and FeLV test for cats"
+  ],
+  "adopt_area_rule": "Adopters must live within one hour of the rescue",
+  "requirements": [
+   "Live within one hour of the rescue",
+   "Vet and landlord (if renting) agree to be called",
+   "Rabies and distemper vaccines current on all your pets"
+  ],
+  "surrender": "Takes owner surrenders for a relinquishment fee (cats $50, dogs $100)"
  },
  {
   "ein": "232811585",
@@ -2029,8 +2069,12 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.foreverhomerescue.com/adoptable-pets",
+  "services": [
+   "foster-based rescue of dogs and cats"
+  ]
  },
  {
   "ein": "262145916",
@@ -2054,8 +2098,22 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "serves": "Lehigh and Berks counties, Pennsylvania",
+  "included": [
+   "spay or neuter",
+   "FVRCP vaccine",
+   "rabies vaccine",
+   "FeLV and FIV test",
+   "flea and tick treatment",
+   "deworming"
+  ],
+  "requirements": [
+   "Preliminary reference check before meeting the cat",
+   "Same-day and out-of-state adoptions are generally not allowed"
+  ],
+  "sources": "Abused, abandoned, stray and owner-surrendered cats"
  },
  {
   "ein": "262249796",
@@ -2135,8 +2193,23 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "felinefinishlinerescuecats@gmail.com",
+  "included": [
+   "FeLV and FIV test",
+   "ear mite check",
+   "flea and worm treatment",
+   "FVRCP vaccine",
+   "rabies vaccine",
+   "spay or neuter",
+   "litter training"
+  ],
+  "requirements": [
+   "Live in or near the Lehigh Valley",
+   "Sign the adoption agreement",
+   "No declawing"
+  ]
  },
  {
   "ein": "264565984",
@@ -2246,8 +2319,15 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "info@philadoptables.org",
+  "services": [
+   "Lilly's Legacy Medical Fund",
+   "TNR support",
+   "assistance to other rescues and ACCT Philly"
+  ],
+  "sources": "At-risk animals from the Greater Philadelphia area, including the city shelter ACCT Philly"
  },
  {
   "ein": "320320314",
@@ -2351,8 +2431,12 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "special": "Senior cats",
+  "sources": "Kill shelters, private surrenders and the occasional stray",
+  "surrender": "Surrender requests are handled through the Contact Us page",
+  "foster_url": "https://www.thegrannieproject.org/adoptables.html"
  },
  {
   "ein": "454390799",
@@ -2776,8 +2860,15 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://377f56a9-10ba-481f-8a55-18d0b01ebc75.filesusr.com/ugd/7a93b4_0514873810d245e58b113496a94120b9.docx?dn=Adoption%20application2021.docx",
+  "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/?shelter_id%5B0%5D=PA1050&sort%5B0%5D=recently_added",
+  "services": [
+   "Trap, Neuter and Return (TNR)",
+   "no-kill refuge for cats at risk of euthanasia"
+  ],
+  "sources": "Cats that would be euthanized if surrendered to a public animal shelter"
  },
  {
   "ein": "825315619",
@@ -2800,8 +2891,21 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.rescue-warriors.org/adoption-info",
+  "requirements": [
+   "Adopters must be 21 or older"
+  ],
+  "included": [
+   "spay or neuter",
+   "up-to-date shots",
+   "feline testing",
+   "microchip"
+  ],
+  "services": [
+   "spay/neuter education"
+  ]
  },
  {
   "ein": "821441857",
@@ -2903,8 +3007,14 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://bcfanimalrefuge.org/adopt/",
+  "requirements": [
+   "Complete the adoption application before visiting",
+   "Meet the staff in person"
+  ],
+  "meet": "Visits happen by appointment after you apply; the refuge is not open to the general public."
  },
  {
   "ein": "843460683",
@@ -3031,8 +3141,14 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "phone": "(570) 728-5728",
+  "adopt_url": "https://www.petfinder.com/member/us/pa/auburn/coal-mountain-animal-rescue-inc-pa1157/",
+  "apply_url": "https://www.coalmountain.org/",
+  "foster_url": "https://www.coalmountain.org/",
+  "volunteer_url": "https://www.coalmountain.org/",
+  "special": "Animals in critical need that are not yet featured among its adoptables"
  },
  {
   "ein": "861957964",
@@ -3053,8 +3169,18 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://theislandofmisfitdogs.com/welcome-to-the-island-of-misfit-dogs-adoption-page/",
+  "requirements": [
+   "Three personal references",
+   "Veterinarian reference",
+   "Home visit by a team member"
+  ],
+  "home_visit": true,
+  "trial_adoption": "Two-week sleepover trial in your home before the paperwork is signed",
+  "sources": "Abandoned and surrendered dogs from shelters and rescues along the East Coast",
+  "foster_url": "https://theislandofmisfitdogs.com"
  },
  {
   "ein": "862688146",
@@ -3155,8 +3281,14 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://new.shelterluv.com/matchme/adopt/OZAN/Cat",
+  "volunteer_url": "https://new.shelterluv.com/form/volunteer/OZAN/31945-volunteer-application",
+  "donate_url": "https://checkout.shelterluv.com/donate/OZAN",
+  "volunteer_roles": [
+   "kitten and cat cuddlers"
+  ]
  },
  {
   "ein": "882588583",
@@ -5601,8 +5733,11 @@
   "state": "PA",
   "ein": "993716382",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "phone": "(724) 679-2422",
+  "transport": "Volunteers drive cats to vet appointments, adoption events and between foster homes",
+  "special": "Post-adoption support for adopters"
  },
  {
   "ein": "882175325",
@@ -9104,8 +9239,10 @@
   "ein": "923015915",
   "source": "irs",
   "org": "COMPANION ANIMAL COALITION",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "phone": "855-710-7387",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/CAPA/Cat"
  },
  {
   "url": "https://roadtriprescues.com/",
@@ -9129,8 +9266,12 @@
   "ein": "262382669",
   "source": "irs",
   "org": "ROAD TRIP RESCUES INC",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://roadtriprescues.com/adopt",
+  "requirements": [
+   "Application approved before you can visit animals in their foster homes"
+  ]
  },
  {
   "url": "https://www.blueanimalrescue.com",
@@ -9142,7 +9283,7 @@
   "ein": "424447306",
   "source": "irs",
   "org": "BLUE ANIMAL RESCUE INC",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "animals": "Dogs, birds and other animals",
   "foster_based": true,
@@ -9155,7 +9296,9 @@
    "Rescue reviews the application and matches the animal to the home"
   ],
   "surrender": "Has a surrender page on its site for owners giving up an animal",
-  "foster_terms": "Foster application reviewed by the team; approval is not guaranteed"
+  "foster_terms": "Foster application reviewed by the team; approval is not guaranteed",
+  "email_main": "Blueanimalrescueinc@gmail.com",
+  "apply_url": "https://www.blueanimalrescue.com/adopt"
  },
  {
   "url": "https://recycledtails.org",
@@ -9855,8 +9998,11 @@
   "state": "PA",
   "ein": "861260532",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "email_main": "Support@ScallywagsAnimalRescue.com",
+  "apply_url": "https://scallywagsanimalrescue.org/adoptions",
+  "events_url": "https://scallywagsanimalrescue.org/contact-us"
  },
  {
   "org": "Ridgway Animal Haven",
@@ -10067,8 +10213,9 @@
   "state": "PA",
   "ein": "392853667",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "adopt_url": "https://www.panamapaws.org/"
  },
  {
   "org": "HEAL Animal Rescue",
@@ -10644,7 +10791,7 @@
   "ein": "371981668",
   "source": "irs",
   "url": "https://www.eliannieanimalrescue.com/",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "from_guess": true,
   "animals": "Cats",
@@ -10660,7 +10807,8 @@
    "Reply to the follow-up email within about 48 hours",
    "Meet and greet with the cat"
   ],
-  "foster_terms": "Rescue supplies food, litter, medication, preventatives and vaccines"
+  "foster_terms": "Rescue supplies food, litter, medication, preventatives and vaccines",
+  "apply_url": "https://www.eliannieanimalrescue.com/adoptable-animals"
  },
  {
   "state": "PA",

@@ -434,7 +434,8 @@
   "ein": "424447306",
   "status": "done",
   "from_guess": true,
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true
  },
  {
   "name": "BRENDAS CAT RESCUE INC",
@@ -802,7 +803,8 @@
   "ein": "923015915",
   "status": "done",
   "recheck": "2026-12-07",
-  "from_preread": true
+  "from_preread": true,
+  "enrich_done": true
  },
  {
   "name": "CRATE ESCAPE CRISIS COMFORT",
@@ -1036,7 +1038,8 @@
   "name": "NEW CATTITUDE INC",
   "city": "Pottstown",
   "ein": "332352298",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PANDANWAL FARMS SANCTUARY INC",
@@ -1198,7 +1201,8 @@
   "ein": "262382669",
   "status": "done",
   "recheck": "2026-12-07",
-  "from_preread": true
+  "from_preread": true,
+  "enrich_done": true
  },
  {
   "name": "ZEN PET RESCUE INC",
@@ -1716,7 +1720,9 @@
   "city": "Johnstown",
   "ein": "424962268",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "pages give no adoption steps; new dog rescue still recruiting fosters"
  },
  {
   "name": "HUMANE SOCIETY OF CAMBRIA COUNTY INC",
@@ -3218,7 +3224,8 @@
   "name": "PHILADOPTABLES",
   "city": "Southampton",
   "ein": "271738440",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "WAGS RESCUE & REFERRAL",
@@ -3443,7 +3450,9 @@
   "ein": "232563566",
   "status": "done",
   "recheck": "2026-12-07",
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "pages describe sponsoring animals, medical foster and sanctuary care; no adoption steps given"
  },
  {
   "name": "STRAY CAT PROJECT INCORPORATED",
@@ -4215,7 +4224,8 @@
   "name": "ROYCES RESCUE",
   "city": "Richboro",
   "ein": "204742209",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "1LOVE4ANIMALS INC",
@@ -4241,7 +4251,8 @@
   "name": "THE GRANNIE PROJECT",
   "city": "Southeastern",
   "ein": "453221604",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "CAT NURTURING INFORMATION &PLACEMENT",
@@ -4500,7 +4511,8 @@
   "name": "COAL MOUNTAIN ANIMAL RESCUE INC",
   "city": "Auburn",
   "ein": "853282628",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LOOSEN THE LEASH PROJECT",
@@ -5183,7 +5195,8 @@
   "name": "C ALLEY CATS OF LAKE WALLENPAUPACK",
   "city": "Hawley",
   "ein": "822770379",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "OUR ANGELS ON EARTH",
@@ -5691,7 +5704,8 @@
    "gofundme.com",
    "chewy.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "GUNNERS CRUSADE",
@@ -5978,7 +5992,9 @@
   "name": "FOREVER HOME RESCUE",
   "city": "Spring City",
   "ein": "261579223",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "site publishes only a personal-looking email; no org phone"
  },
  {
   "name": "KANNAN ANIMAL WELFARE INC",
@@ -6159,7 +6175,8 @@
   "name": "FURRY FEET RESCUE INC",
   "city": "Walnutport",
   "ein": "205926010",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "RED ROCK RESCUE INC",
@@ -6225,7 +6242,9 @@
   "name": "NITTANY BEAGLE RESCUE",
   "city": "West Decatur",
   "ein": "571147723",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "site shows only a PO Box, kennel license and email; pages give no adoption details"
  },
  {
   "name": "SERENDIPITY HORSE RESCUE RANCH",
@@ -6577,7 +6596,8 @@
   "name": "FELINE FINISH LINE",
   "city": "Catasauqua",
   "ein": "262966289",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FABULOUS FELINES",
@@ -6757,13 +6777,15 @@
   "name": "ISLAND OF MISFIT DOGS",
   "city": "Cressona",
   "ein": "861957964",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "BLUE CHIP FARMS INC",
   "city": "Dallas",
   "ein": "841641355",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LOVING LIGHT HOLISTIC WELLNESS",
@@ -7097,7 +7119,9 @@
   "name": "CATS BRIDGE TO RESCUE",
   "city": "Fstrvl Trvose",
   "ein": "270468162",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "site text is only a privacy notice; pages give no rescue details"
  },
  {
   "name": "SAVE THE CATS",
@@ -7467,7 +7491,8 @@
   "name": "CATS IN KNEAD",
   "city": "Karns City",
   "ein": "993716382",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LOTS O SPOTS ACRES - JENNYS DREAM",
@@ -7576,7 +7601,8 @@
   "name": "ABSOLUTELY PURRFECT INC",
   "city": "Lenhartsville",
   "ein": "262145916",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PAWS FOR SAFETY LLC",
@@ -8147,7 +8173,8 @@
   "status": "done",
   "recheck": "2026-12-06",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "SHELTA PALZ",
@@ -8269,7 +8296,8 @@
   "name": "OZZIS ANGELS",
   "city": "Pocono Summit",
   "ein": "874050979",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "CENTRE WILDLIFE CARE",
@@ -8747,7 +8775,8 @@
   "status": "done",
   "recheck": "2026-12-06",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "SECOND CHANCE ANIMAL SANCTUARIES INC",
@@ -8853,7 +8882,9 @@
   "ein": "332323177",
   "status": "done",
   "recheck": "2026-12-07",
-  "reread_done": true
+  "reread_done": true,
+  "enrich_done": true,
+  "note": "pages describe a hardship foster and vet-cost program and give no adoption steps"
  },
  {
   "name": "LUCKY CAT RESCUE AND SHELTER",
@@ -8882,7 +8913,9 @@
   "status": "done",
   "recheck": "2026-12-06",
   "q": 0,
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "pages give no adoption steps; contact by phone or email"
  },
  {
   "name": "ITS RUFF WITHOUT A ROOF INC",
@@ -9038,7 +9071,8 @@
   "name": "RESCUE WARRIORS CAT RESCUE ASSOCIATION",
   "city": "West Pittston",
   "ein": "825315619",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PET GUARDIANS",
