@@ -669,8 +669,10 @@
   "nonprofit": "501(c)(3)",
   "state": "CO",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "about": "Purr Manor in Pueblo West, Colorado is a 501(c)(3) nonprofit that rescues, rehabilitates and shelters cats and gives lifelong care to those that cannot be placed in a traditional home. Cats that can be adopted are placed when appropriate, and its site has a Meet our Residents page, volunteer and donation links and an Etsy store. The pages read give no adoption steps or fees.",
+  "focus": "Cat rescue with lifelong care for cats that cannot be placed"
  },
  {
   "org": "Doggy Dog World Rescue",
@@ -1131,8 +1133,14 @@
   "animals": "Dogs",
   "focus": "Senior dogs",
   "nonprofit": "501(c)(3)",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "about": "Cayleb's Kindred Senior Dog Rescue is a foster-based 501(c)(3) rescue in Denver for senior dogs, taking dogs from shelters that are in danger of euthanasia and occasionally a shelter cat. It has no physical location, most of its board is in central Denver, and it does not accept owner surrenders because space is limited. Its site has pages for its dogs, adoption, donations and resources.",
+  "foster_based": true,
+  "ages": "Seniors",
+  "email_main": "info@cksdr.org",
+  "surrender": "Does not accept owner surrenders",
+  "sources": "Shelter dogs in danger of euthanasia"
  },
  {
   "state": "CO",
@@ -2950,12 +2958,50 @@
   "city": "Larkspur",
   "ein": "262780979",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://bigdogshugepaws.com",
   "animals": "Dogs",
-  "focus": "Giant breed dogs",
-  "note": "second read: home page text is only a donation banner; giant breed dog rescue per page title"
+  "focus": "Giant breed dogs (mastiffs, Great Pyrenees, Great Danes and more)",
+  "note": "second read: home page text is only a donation banner; giant breed dog rescue per page title",
+  "about": "Big Dogs Huge Paws is a giant-breed dog rescue in Larkspur, Colorado. Its available dogs include mastiffs, Great Pyrenees, Cane Corsos, Great Danes and Saint Bernards, many placed with experienced foster families after cruelty or hoarding cases. Adopters apply online and are reviewed against a list of requirements that includes a home visit. Dogs are spayed or neutered, vaccinated and heartworm tested, and gastropexied when possible, before placement.",
+  "foster_based": true,
+  "breeds": [
+   "English Mastiff",
+   "Neapolitan Mastiff",
+   "Great Pyrenees",
+   "Cane Corso",
+   "Great Dane",
+   "Saint Bernard",
+   "Newfoundland"
+  ],
+  "adopt_url": "https://bigdogshugepaws.com/adoption",
+  "apply_url": "https://bigdogshugepaws.com/adoption-application",
+  "email_main": "WeCare@bigdogshugepaws.com",
+  "home_visit": true,
+  "requirements": [
+   "Adopter at least 21 years old",
+   "No animal abuse convictions",
+   "Signed landlord approval letter for renters",
+   "Applicants with children under 5 reviewed by the executive committee",
+   "Home and yard inspection by a representative",
+   "Dog kept indoors unless supervised",
+   "Quality food and proper nutrition",
+   "Existing pets spayed/neutered and current on vaccines, heartworm tests and prevention"
+  ],
+  "included": [
+   "spay/neuter",
+   "gastropexy when possible",
+   "distemper/parvo, rabies and bordetella vaccines",
+   "heartworm test"
+  ],
+  "process": [
+   "Look through the available dogs and read the adoption requirements",
+   "Complete and sign the adoption application",
+   "Application is verified and approved by a representative",
+   "Representative visits the home with a giant breed dog to inspect the house and yard and meet the household",
+   "Adopt the dog, with copies of its vet records"
+  ]
  },
  {
   "org": "All Mixed Up Dog Rescue",
