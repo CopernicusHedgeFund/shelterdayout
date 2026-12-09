@@ -655,5 +655,22 @@
   "todo_left": 0,
   "note": "lane 12 done: no groups left (no todo rows in any lane 12 state; reread/enrich backlog rows left alone, outside this lane prompt's scope)",
   "_run": "lane12-s44"
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 12,
+  "states": [
+   "OH",
+   "IL",
+   "MS",
+   "UT",
+   "WY"
+  ],
+  "step": "backlog (second reads / browser pass)",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 4,
+  "todo_left": 0,
+  "note": "no todo rows in any lane 12 state, so no searches; completed 4 second-read/browser-pass records in OH (311378848, 300504301, 341149938, 300038854 note only); about 50 reread and 94 enrich rows remain across lane 12 states"
  }
 ]

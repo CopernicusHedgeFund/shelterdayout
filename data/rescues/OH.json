@@ -3814,15 +3814,19 @@
   "services": [
    "monthly low-cost spay/neuter with the RASCAL unit for Ashland County residents"
   ],
-  "email_main": "applications@ashlandhumane.org",
-  "facebook_url": "http://www.facebook.com/AshlandHumane",
+  "email_main": "info@ashlandhumane.org",
+  "facebook_url": "https://www.facebook.com/AshlandHumane",
   "process": [
-   "Download the adoption application",
-   "Fill it out and email it to the society",
-   "Wait for the group to follow up about the available animal"
+   "Download the adoption application from the website",
+   "Fill it out and email it to the society's applications address",
+   "Volunteers review it and arrange to meet the animal"
   ],
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "mailing": "PO Box 114, Ashland, OH 44805",
+  "zip": "44805",
+  "phone": "419-281-4722",
+  "foster_based": true
  },
  {
   "state": "OH",
@@ -9226,8 +9230,15 @@
   "city": "Englewood",
   "url": "https://puppypalsrescue.wordpress.com/",
   "animals": "Dogs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "foster_based": true,
+  "focus": "Small dogs, especially Yorkies and Yorkie mixes; shelter, puppy mill and owner-surrender dogs",
+  "serves": "Dayton area, Ohio",
+  "about": "Puppy Pals Rescue is a small foster-based dog rescue near Dayton, Ohio, started by a few friends who share a love of Yorkies. It takes in dogs from shelters, puppy mills and owner surrenders, places them in foster homes, and aims to match each dog to the right family. Its site shows monthly adoption events at a Centerville pet store and festival booths selling handmade bandanas to raise money. Its blog has not been updated since 2013, so confirm it is still active before applying.",
+  "phone": "1-937-426-2643",
+  "events_url": "https://puppypalsrescue.wordpress.com/festivals-adoption-events/",
+  "meet": "At adoption events held at a Centerville pet store (as posted in 2013)."
  },
  {
   "ein": "990965274",
@@ -9491,12 +9502,48 @@
   "org": "Animal Adoption Foundation",
   "city": "Hamilton",
   "url": "https://aafpets.org/",
-  "reread": true,
   "q": 2,
   "state": "OH",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "adopt_url": "https://aafpets.org/adopt",
+  "foster_url": "https://aafpets.org/foster",
+  "volunteer_url": "https://aafpets.org/volunteer",
+  "donate_url": "https://aafpets.org/donate",
+  "events_url": "https://aafpets.org/events",
+  "facebook_url": "https://www.facebook.com/AnimalAdoptionFoundation",
+  "animals": "Dogs, Cats",
+  "focus": "No-kill shelter for abused, abandoned and stray dogs and cats",
+  "serves": "Butler County, Ohio",
+  "nonprofit": "501(c)(3)",
+  "foster_based": false,
+  "about": "Animal Adoption Foundation is a no-kill dog and cat shelter in Hamilton, Butler County, Ohio, that takes in dogs and cats that were abused, abandoned or found as strays. It houses roughly 85 animals at a time, and every animal is spayed or neutered, vaccinated, heartworm tested and microchipped before adoption. Adopters apply online and are seen by appointment only. The shelter also runs pet sponsorship, foster and volunteer programs, and takes owner surrender requests by email. Anyone looking for a rescue dog or cat to adopt near Hamilton can start with its online application.",
+  "process": [
+   "Fill out the online adoption application",
+   "Wait for staff to qualify the application and contact you",
+   "Book an adoption appointment (adoptions are by appointment only)",
+   "Meet the animal at the shelter and complete the adoption"
+  ],
+  "fees": "Adoption fee of $50 during its 2-for-1 kitten special for qualified adopters",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "heartworm test",
+   "microchip"
+  ],
+  "hours": "Mon-Fri 11am-7pm, Sat 11am-4pm, Sun noon-4pm; adoptions by appointment only",
+  "address": "2480 Ross Millville Rd, Hamilton, OH 45013",
+  "zip": "45013",
+  "phone": "513-737-7387",
+  "email_main": "office@aafpets.org",
+  "surrender": "Owner surrender requests are submitted by email to the shelter's surrender address",
+  "services": [
+   "pet sponsorship",
+   "foster program",
+   "volunteer program"
+  ],
+  "meet": "Animals are met at the shelter in Hamilton by appointment after the application is approved."
  },
  {
   "ein": "414726887",

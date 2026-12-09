@@ -298,7 +298,8 @@
   "name": "ASHLAND COUNTY HUMANE SOCIETY INC",
   "city": "Ashland",
   "ein": "341149938",
-  "status": "done"
+  "status": "done",
+  "reread_done": true
  },
  {
   "name": "CAT HOUSE FELINE SANCTUARY INC",
@@ -398,7 +399,9 @@
   "name": "SAVING OUR STRAYS CAT RESCUE",
   "city": "Ashtabula",
   "ein": "300038854",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "site is a low-cost cat spay/neuter program page with no adoption info; left as is"
  },
  {
   "name": "DANIELLES ANIMAL SAFE HAVEN",
@@ -3389,7 +3392,9 @@
   "ein": "300504301",
   "status": "done",
   "recheck": "2026-12-07",
-  "q": 2
+  "q": 2,
+  "render_done": true,
+  "note": "site is a 2013 blog; no adoption steps or fees published"
  },
  {
   "name": "CELESTIAL CATS RESCUE",
@@ -4064,7 +4069,8 @@
   "q": 2,
   "saw": [
    "aafpets.org"
-  ]
+  ],
+  "reread_done": true
  },
  {
   "name": "CAT FARM RESCUE",
