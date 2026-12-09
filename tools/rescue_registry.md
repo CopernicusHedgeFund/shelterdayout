@@ -381,3 +381,9 @@ California, Florida and Texas are each shared by several lanes (`also_lanes` in 
 work on it once 10 minutes have passed since your run started (save, push, log), so the next lane never writes at the same
 time. After that carry on with your own other states as usual. This replaces the older rule that a sharing lane has no other
 states.
+
+
+## Last enrich rows (Dec 9 2026, 5:50am): lanes 6, 7 and 8
+Georgia (lane 6), Pennsylvania (lane 7) and Hawaii (lane 8) still list `enrich` rows. Open each row's part and read it again as the
+ENRICH PASS section says. Whether or not the pages add anything, set `"enrich_done": true` on the registry row, with a short
+`note` when nothing could be added ("pages give no adoption steps"). A row is not finished until it carries `enrich_done`.
