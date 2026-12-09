@@ -5704,10 +5704,17 @@
   "org": "Amore for Dogs",
   "city": "Huntington Beach",
   "url": "https://www.amorefordogs.org",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs",
+  "focus": "Sanctuary and forever homes for dogs in need",
+  "nonprofit": "501(c)(3)",
+  "foster_url": "https://www.amorefordogs.org/availabledogs",
+  "donate_url": "https://www.amorefordogs.org/waystodonate",
+  "email_main": "viviana@amorefordogs.org",
+  "about": "Amore for Dogs is a 501(c)(3) dog rescue and sanctuary in Huntington Beach, California, set up to give dogs in need a loving home and ultimately a forever home. Its website has rescue stories, an available dogs page that asks people to email for details, a shop whose sales support the dogs, and several ways to donate."
  },
  {
   "ein": "472430108",
@@ -15646,14 +15653,14 @@
   "org": "Merced County Humane Society",
   "city": "Merced",
   "url": "https://mchsrescue.weebly.com/",
-  "adopt_url": "https://mchsrescue.weebly.com/animals-for-adoption.html",
+  "adopt_url": "https://mchsrescue.weebly.com/adopting-a-new-animal.html",
   "animals": "Dogs, Cats",
   "focus": "Abandoned, abused and hurt animals placed through foster homes",
   "foster_based": true,
   "founded": 2014,
   "serves": "Merced County",
   "facebook_url": "https://www.facebook.com/pages/Merced-County-Humane-Society/375524419297694",
-  "about": "Merced County Humane Society is a volunteer nonprofit formed in 2014 by two women who wanted to help animals in Merced County. It has no shelter. Instead, volunteers open their homes to foster animals that were abandoned, abused, lost or hurt, and help at adoption events to find them homes. The group looks at an animal's size, breed and special care needs along with the adopter's home environment when it chooses a match, and it welcomes new fosters and adopters.",
+  "about": "Merced County Humane Society is a small animal rescue in Merced, California. Its website has a page of guidance on being ready to adopt a new animal and an adoptable animals page that sends interested people to a contact form. It can be reached by email, and its Facebook page carries more updates.",
   "process": [
    "Read the page on being ready to adopt",
    "Look through the animals for adoption",
@@ -15666,9 +15673,11 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "irs_since": "2014-09"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2014-09",
+  "nonprofit": "nonprofit",
+  "email_main": "mchs324@gmail.com"
  },
  {
   "ein": "202655166",
@@ -16477,21 +16486,27 @@
   "org": "Namaste Akita Rescue Alliance",
   "city": "Lafayette",
   "url": "https://namasteakitarescue.com/about-us",
-  "adopt_url": "https://namasteakitarescue.com/home",
+  "adopt_url": "https://namasteakitarescue.com/adoptable-akitas",
   "animals": "Dogs",
   "focus": "Akitas",
   "foster_based": true,
-  "serves": "Northern and Central California",
+  "serves": "San Francisco Bay Area, Northern California",
   "sources": "Partner shelters in Contra Costa, Alameda, San Francisco, Sacramento, Solano, Napa, San Mateo, Santa Clara, Santa Cruz, Monterey, Santa Barbara and Marin counties and the Tri-Valley and Central Valley",
-  "about": "Namaste Akita Rescue Alliance is a small Akita rescue in Lafayette with more than 30 years of combined experience with the breed. It keeps a manageable number of dogs so each gets medical treatment, nutrition, training and socialization, and it matches every Akita to the adoptive family that suits it. The group works with shelters in more than a dozen Bay Area, Central Valley and coastal counties, and prefers foster homes but says it does not have enough of them.",
+  "about": "Namaste Akita Rescue Alliance is a small, grassroots 501(c)(3) Akita rescue in Lafayette, in the San Francisco Bay Area of Northern California. It has placed dogs in homes for over a decade, lists adoptable Akitas with their stories, and publishes an adoption process page, FAQs, success stories and breed temperament and health resources.",
   "volunteer_roles": [
    "foster"
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "irs_since": "2015-12"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2015-12",
+  "breeds": [
+   "Akita"
+  ],
+  "nonprofit": "501(c)(3)",
+  "apply_url": "https://namasteakitarescue.com/how-do-i-adopt",
+  "donate_url": "https://namasteakitarescue.com/donate"
  },
  {
   "ein": "422940033",
@@ -16547,8 +16562,15 @@
   "url": "https://pugsnroses.com/",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs",
+  "focus": "Pugs and shelter dogs",
+  "nonprofit": "501(c)(3)",
+  "adopt_url": "https://pugsnroses.com/home/?page_id=13",
+  "apply_url": "https://pugsnroses.com/home/?page_id=533",
+  "foster_url": "https://pugsnroses.com/home/?page_id=729",
+  "about": "Pugs N Roses is a 501(c)(3) rescue for pugs and shelter dogs in Poway, California. Its website lists available dogs and rescued dogs, an online adoption application, a foster application, a contact page and a blog of rescue stories."
  },
  {
   "ein": "431951651",
@@ -24752,20 +24774,24 @@
   "events_url": "https://www.thriveanimalrescue.com/events",
   "volunteer_url": "https://www.thriveanimalrescue.com/volunteer",
   "animals": "Dogs",
-  "phone": "858-790-9590",
+  "phone": "(858) 790-9590",
   "email_main": "hello@thriveanimalrescue.com",
-  "about": "Thrive Animal Rescue is a San Diego dog rescue with an available-dogs page, events, and adoption, foster and volunteer applications. When reviewing an adoption application it considers the applicant's whole lifestyle to match each dog with the right home.",
+  "about": "Thrive Animal Rescue is a dog rescue in San Diego, California, that puts weight on matching each dog to the right adopter. Applicants complete an online adoption application and are contacted for a meet and greet by appointment only, since the rescue is on private property. It also runs foster and volunteer programs and accepts owner relinquishments through a form.",
   "process": [
-   "View the available dogs",
-   "Complete the adoption application",
-   "The rescue reviews your lifestyle and matches the dog",
+   "Complete the online adoption application",
+   "The rescue reviews it and contacts you when approved",
+   "Schedule a meet and greet by appointment",
    "Complete the adoption"
   ],
   "from_guess": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "nonprofit": "nonprofit",
+  "foster_based": true,
+  "surrender": "Has an owner relinquish form",
+  "meet": "The rescue is on private property, so visits are by appointment only, arranged as a meet and greet after an application is approved."
  },
  {
   "ein": "843738045",
@@ -29146,11 +29172,11 @@
   "url": "https://joinfosterarmy.pages.dev/",
   "donate_url": "https://joinfosterarmy.pages.dev/donate",
   "animals": "Dogs, Cats",
-  "focus": "At-risk shelter pets: seniors, underaged, injured, sick and special-needs animals",
+  "focus": "Shelter pets at highest risk of euthanasia: seniors, underage, injured, sick and special-needs animals",
   "serves": "Riverside and the Inland Empire, with shelter partners across Southern California",
   "nonprofit": "501(c)(3)",
   "founded": 2014,
-  "about": "Foster Army Animal Rescue is a foster-based dog and cat rescue in Riverside, California, running since 2014. It pulls shelter animals most at risk of euthanasia, including seniors, underaged pets and injured, sick or special-needs animals, and places every one in a foster home instead of a kennel; the group says all intakes have been fostered since 2016. Volunteers drive to impound shelters most weekends, and a two-location thrift store funds medical care. The group also runs low-cost spay and neuter, microchip and vaccine clinics for local pet owners.",
+  "about": "Foster Army Animal Rescue is a 501(c)(3) rescue in Riverside, California, running since 2014 without a kennel, placing animals in foster homes. It pulls shelter dogs and cats most at risk of euthanasia, including seniors, underage pets and injured, sick or special-needs animals. People can contact it about fostering, adopting, volunteering or partnerships.",
   "sources": "Pulls at-risk dogs and cats from Southern California impound shelters",
   "foster_terms": "Does not charge fosters for food or vet care",
   "services": [
@@ -29162,15 +29188,15 @@
    "thrift store",
    "medical fund"
   ],
-  "special": "Seniors, underaged, injured, sick and special-needs animals",
+  "special": "Seniors, underage pets, injured, sick and special-needs animals",
   "email_main": "info@joinfosterarmy.org",
   "phone": "(951) 222-2104",
   "address": "6520 Magnolia Ave, Riverside, CA 92506",
   "zip": "92506",
   "facebook_url": "https://www.facebook.com/fosterarmy/",
   "instagram_url": "https://www.instagram.com/fosterarmy/",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09"
  },
  {
   "state": "CA",
