@@ -1383,8 +1383,9 @@
   "ein": "272814434",
   "status": "done",
   "guess_rejected": true,
-  "note": "guessed page is an IRS-data stub, not the group's own adoption site",
-  "from_guess": true
+  "note": "Page is a generic charity-registration placeholder with no adoption information; record left as is",
+  "from_guess": true,
+  "render_done": true
  },
  {
   "name": "CAMS RESCUE & TRANSPORT",
@@ -1546,7 +1547,8 @@
   "city": "Wilmington",
   "ein": "814991601",
   "status": "done",
-  "q": 3
+  "q": 3,
+  "render_done": true
  },
  {
   "name": "COASTAL CAROLINA KITTENS",
@@ -1751,7 +1753,8 @@
   "city": "Chapel Hill",
   "ein": "934482307",
   "status": "done",
-  "q": 3
+  "q": 3,
+  "render_done": true
  },
  {
   "name": "FLUFF RESPONDERS ANIMAL RESCUE INC",
@@ -2352,7 +2355,8 @@
   "status": "done",
   "recheck": "2026-12-07",
   "q": 4,
-  "own_site": "lpstk6.wixsite.com"
+  "own_site": "lpstk6.wixsite.com",
+  "render_done": true
  },
  {
   "name": "BOSSS BARK HOUSE INC",
@@ -3769,7 +3773,8 @@
   "name": "KREITZERS CRITTER CORRAL PUPPYRESCUE",
   "city": "Kannapolis",
   "ein": "204740131",
-  "status": "done"
+  "status": "done",
+  "render_done": true
  },
  {
   "name": "MUDDY PAWS AND CLAWS RESCUE",
@@ -4277,7 +4282,8 @@
   "city": "Candler",
   "ein": "414289013",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "render_done": true
  },
  {
   "name": "MISSED PATH SANCTUARY LIMITED",
@@ -5411,7 +5417,8 @@
   "city": "Lincolnton",
   "ein": "412604860",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "render_done": true
  },
  {
   "name": "PAYSOUR MOUNTAIN ANIMAL SANCTUARY",
@@ -5679,8 +5686,9 @@
   "ein": "201372097",
   "status": "done",
   "guess_rejected": true,
-  "note": "guessed page is an IRS-data stub",
-  "from_guess": true
+  "note": "Page is a generic charity-registration placeholder with no adoption information; record left as is",
+  "from_guess": true,
+  "render_done": true
  },
  {
   "name": "CAROLINA ANIMAL NETWORK",
@@ -7213,7 +7221,8 @@
   "city": "Franklinton",
   "ein": "831145884",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "render_done": true
  },
  {
   "name": "REFURBISHED CANINE RESCUE",

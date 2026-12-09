@@ -4068,8 +4068,57 @@
   "url": "https://thepuppyrescue.com/",
   "state": "NC",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Kreitzer's Critter Corral Puppy Rescue is a Christian-based 501(c)(3) in Kannapolis, North Carolina that specializes in puppies and kittens 10 weeks and younger, especially orphaned infants that need bottle feeding, and in pregnant dogs and cats and mothers with new litters. It began in 2004 when a founding couple took in a litter of Australian Shepherd puppies, and it has since placed hundreds of puppies and dogs. Pets are vaccinated, on heartworm and flea prevention, vet-checked and microchipped before going home.",
+  "animals": "Dogs, Cats",
+  "focus": "orphaned bottle-fed puppies and kittens, pregnant and nursing mothers",
+  "nonprofit": "501(c)(3)",
+  "founded": 2004,
+  "email_main": "kccpr@hotmail.com",
+  "adopt_url": "https://thepuppyrescue.com/available-pets/",
+  "apply_url": "https://thepuppyrescue.com/applications/",
+  "foster_url": "https://thepuppyrescue.com/foster-application/",
+  "volunteer_url": "https://thepuppyrescue.com/applications/volunteer-application/",
+  "donate_url": "https://thepuppyrescue.com/donate-wish-list/",
+  "fees": "Mixed-breed dogs and puppies $375; purebred specialty puppies $500, adults $400; cats and kittens $200 (unless noted); prices rose October 1, 2026",
+  "fee_table": [
+   {
+    "who": "Mixed-breed dogs and puppies",
+    "fee": "$375"
+   },
+   {
+    "who": "Specialty breed puppies",
+    "fee": "$500"
+   },
+   {
+    "who": "Specialty breed adults",
+    "fee": "$400"
+   },
+   {
+    "who": "Cats and kittens",
+    "fee": "$200"
+   }
+  ],
+  "included": [
+   "heartworm and flea prevention",
+   "vaccines as age appropriate",
+   "vet health report",
+   "microchip with initial registration",
+   "spay/neuter (or partial refund)"
+  ],
+  "requirements": [
+   "Out-of-state adopters must travel to North Carolina to pick up a puppy; puppies are not shipped"
+  ],
+  "adopt_area_rule": "Out-of-state adopters welcome but must pick up the puppy in North Carolina",
+  "meet": "Available pets can be seen at the group's adoption events",
+  "process": [
+   "Fill out and submit the online pet application",
+   "Meet available pets at an adoption event",
+   "Pay the adoption fee; the pet goes home vetted and microchipped",
+   "If not already fixed, spay/neuter is arranged at a partner clinic or you get a refund ($40 dogs, $20 cats) after proof from your own vet"
+  ],
+  "special": "Hand-raised bottle babies"
  },
  {
   "ein": "455403172",
@@ -6233,25 +6282,28 @@
   "adopt_url": "https://pawsitivelypugs.org/pugs-available-for-adoption/",
   "foster_url": "https://pawsitivelypugs.org/about-fostering/",
   "animals": "Dogs",
-  "focus": "Pugs and pug mixes, including seniors and special needs",
+  "focus": "pugs and pug mixes",
   "nonprofit": "501(c)(3)",
   "included": [
    "spay/neuter",
    "microchip",
    "routine vaccinations"
   ],
-  "about": "Pawsitively Pugs Rescue is a volunteer-run, foster-based dog rescue in North Carolina that takes in pugs and pug mixes. It accepts pugs of any age, temperament or medical condition, including seniors and blind pugs. Dogs live in foster homes around the state, such as the Raleigh area and Southport, until they are placed. Each pug gets needed medical care, is spayed or neutered, microchipped and vaccinated before adoption. The group has no paid staff and relies on donations.",
+  "about": "Pawsitively Pugs Rescue is a foster-based 501(c)(3) in Franklinton, North Carolina that rescues and rehomes pugs and pug mixes. It accepts unwanted, abandoned, neglected or abused pugs of any age, temperament or medical condition. Each pug is spayed or neutered, microchipped and vaccinated before placement. The group has no shelter, so pugs live with volunteer fosters across the state, and the rescue pays for all vet care of its fosters. It also has a page for owners who need to surrender a pug.",
   "process": [
-   "Look through the available pugs on the rescue's website",
-   "Submit the adoption application",
-   "Be matched with a foster-home pug",
-   "Adopt a pug that is already spayed or neutered, microchipped and vaccinated"
+   "Find a pug on the available pugs page",
+   "Submit the adoption application online",
+   "Welcome the pug home"
   ],
-  "surrender": "Takes owner surrenders through an online surrender form",
+  "surrender": "Has a surrender page for pug owners",
   "facebook_url": "https://www.facebook.com/pawsitivelypugs/",
   "instagram_url": "https://www.instagram.com/pawsitivelypugs/",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "apply_url": "https://ws.ishelters.com/application.php?k=paw321&t=adoption",
+  "volunteer_url": "https://ws.ishelters.com/application.php?k=paw321&t=volunteer",
+  "foster_terms": "Rescue pays all vet care for fosters (vaccines, microchip, heartworm test and prevention, surgeries, prescription food); fosters pay for regular food and provide collar, harness and leash, and handle vet trips, basic training, photos and a bio, and help pick the forever family",
+  "special": "Pugs of any age, temperament or medical condition"
  },
  {
   "state": "NC",
@@ -9031,30 +9083,46 @@
   "nonprofit": "501(c)(3)",
   "animals": "Cats",
   "founded": 2023,
-  "focus": "Cats and kittens transferred from Triangle shelters and rescues, adopted through a cat cafe and foster homes",
-  "serves": "The Triangle area of North Carolina",
-  "fees": "$150 for a single cat, $250 for a pair",
-  "meet": "Up to 12 cats live at the Cat Tales Cat Cafe in Chapel Hill, where adopters can visit; other cats are in foster homes and visits are by appointment after approval.",
-  "about": "Cat Tales Rescue NC is a cat-only rescue in Chapel Hill, North Carolina, founded in 2023. It is the nonprofit arm of Cat Tales Cat Cafe. It takes at-risk cats and kittens from shelters and other rescues in the Triangle, which helps those groups lower their cat euthanasia numbers. Cats live in foster homes or, up to 12 at a time, at the cafe where people can meet them before adopting.",
+  "focus": "at-risk cats and kittens from Triangle shelters",
+  "serves": "North Carolina Triangle area",
+  "fees": "Adoption donation $150 for a single cat, $250 for a pair",
+  "meet": "Cat Tales Cat Cafe in Chapel Hill (reserve a visit online) or a foster home",
+  "about": "Cat Tales Rescue NC is the nonprofit rescue arm of Cat Tales Cat Cafe in Chapel Hill, North Carolina, founded in 2023 by experienced cat rescuers. It works with shelters and rescue groups in the Triangle to move at-risk cats and kittens into foster homes and the cafe, where up to 12 cats at a time can be met by visitors. Every cat is spayed or neutered, vaccinated, tested for FIV and FeLV, dewormed, on flea and tick prevention and microchipped before adoption. Adopters apply online and meet a cat at the cafe or in foster care.",
   "process": [
-   "Apply online; the application is free",
-   "A matchmaker contacts you once approved",
-   "Schedule a visit at the cat cafe or with a foster family",
-   "Adopt after the visit and pay the donation"
+   "Complete the online adoption application",
+   "An adoption specialist contacts you by email or text to confirm preferences and set expectations",
+   "Schedule a visit to meet the cats at Cat Tales Cat Cafe or in a foster home",
+   "Applicants are pre-approved before foster visits"
   ],
   "included": [
-   "Spay/neuter",
-   "Age-appropriate vaccines",
+   "spay/neuter",
+   "vaccinations",
    "FIV/FeLV test",
-   "Deworming",
-   "Monthly flea/tick prevention",
-   "Microchip with prepaid lifetime registration"
+   "deworming",
+   "monthly flea/tick prevention",
+   "microchip with prepaid lifetime registration"
   ],
   "state": "NC",
   "ein": "934482307",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "email_main": "info@cattalesrescuenc.com",
+  "adopt_url": "https://www.shelterluv.com/matchme/adopt/CTNC/Cat",
+  "apply_url": "https://www.cattalesrescuenc.com/adoption",
+  "volunteer_url": "https://www.cattalesrescuenc.com/volunteer",
+  "donate_url": "https://www.cattalesrescuenc.com/donate",
+  "fee_table": [
+   {
+    "who": "Single cat",
+    "fee": "$150"
+   },
+   {
+    "who": "Pair of cats",
+    "fee": "$250"
+   }
+  ],
+  "sources": "Transfers from shelters and rescue organizations in the Triangle"
  },
  {
   "org": "Coastal Canine Rescue",
@@ -9064,14 +9132,45 @@
   "nonprofit": "501(c)(3)",
   "animals": "Dogs",
   "focus": "Shelter dogs and puppies placed from volunteer foster homes",
-  "serves": "Wilmington and New Hanover County",
-  "meet": "Volunteers bring dogs to local pet stores most Saturdays from noon to 4:30 pm; locations are posted on the group's Facebook page.",
-  "about": "Coastal Canine Rescue is a small volunteer dog rescue in Wilmington, North Carolina. It has no shelter building; dogs and puppies stay in volunteer foster homes in New Hanover County until they are adopted. The group works to give shelter dogs more time than a county shelter can. It meets adopters at local pet stores on most Saturdays and relies on donations to pay its vet bills.",
+  "serves": "New Hanover County and Wilmington area",
+  "meet": "Local pet stores on most Saturdays; contact the group to be put in touch with the dog's foster",
+  "about": "Coastal Canine Rescue is a small all-volunteer 501(c)(3) dog rescue in Wilmington, North Carolina. It has no shelter building; dogs and puppies live in volunteer foster homes in New Hanover County until adopted. All dogs are vaccinated, dewormed and spayed or neutered, and adults are heartworm tested and started on prevention. The group shows dogs at local pet stores on most Saturdays from noon to 4:30 pm and lists adoptable dogs on Adopt-a-Pet.",
   "state": "NC",
   "ein": "814991601",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "email_main": "CoastalCanineRescue@ec.rr.com",
+  "adopt_url": "https://coastalcaninerescue.weebly.com/adoptable-pets.html",
+  "hours": "Pet-store adoption events most Saturdays, noon to 4:30 pm (check Facebook for the location)",
+  "fees": "Small dogs and puppies $300, adult dogs $250; senior and special-needs dogs set per dog, normally $200",
+  "fee_table": [
+   {
+    "who": "Small dogs and puppies",
+    "fee": "$300"
+   },
+   {
+    "who": "Adult dogs",
+    "fee": "$250"
+   },
+   {
+    "who": "Senior and special-needs dogs",
+    "fee": "about $200, set per dog"
+   }
+  ],
+  "included": [
+   "age-appropriate vaccinations",
+   "spay/neuter",
+   "deworming",
+   "heartworm prevention started"
+  ],
+  "process": [
+   "Fill out an adoption application",
+   "Vet check and a home visit may be done before approval",
+   "Sign the adoption contract and pay the fee at adoption"
+  ],
+  "home_visit": true,
+  "special": "Senior and special-needs dogs"
  },
  {
   "ein": "841772927",
@@ -9087,14 +9186,15 @@
   "email_main": "bailsfortailsrescuenc@gmail.com",
   "facebook_url": "https://www.facebook.com/bailfortailsrescuestore",
   "zip": "28301",
-  "surrender": "Not a drop-off for surrenders and not a shelter; email or message for help with a plan",
+  "surrender": "Not a drop-off location for surrenders; email or message for help with a plan",
   "services": [
-   "trap-neuter-return of downtown cats"
+   "cat adoptions",
+   "town cat spay/neuter and vaccination"
   ],
-  "about": "Bails For Tails Rescue NC is a 100% foster-based cat rescue in historic downtown Fayetteville, NC, and it says it is not a shelter or a surrender drop-off. Its cats come from stray, abandoned or hoarding situations; the group traps cats itself or accepts them from others, gives medical care, socializes them and adopts them to families. It reports having fixed and vaccinated the downtown town cats to control the population.",
+  "about": "Bails For Tails Rescue NC is a 100% foster-based cat rescue in downtown Fayetteville, North Carolina. Its cats come from stray, abandoned and hoarding situations; the group traps them or accepts them from others, provides medical care, socializes them and adopts them to families. It has worked to get the town's cats fixed and vaccinated, including rabies at the time of spay/neuter. It is not a shelter or a surrender drop-off, but asks people to email for help making a plan.",
   "state": "NC",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09"
  },
  {
   "state": "NC",
@@ -10150,8 +10250,8 @@
   "donate_url": "https://www.thelegacyrescue.org/donate",
   "events_url": "https://www.thelegacyrescue.org/events",
   "animals": "Cats, exotic animals",
-  "focus": "Cats and exotic animals such as reptiles",
-  "about": "Landon & Roger Legacy Rescue is a cat rescue in Candler, NC that also takes in exotic animals such as reptiles that have been abandoned, neglected or surrendered. Animals get veterinary care and rehabilitation before they are placed, and the group screens adopters and offers education on responsible pet care. It lists its adoptable animals on Adopt-a-Pet and Petfinder and holds adoption events at Asheville pet stores.",
+  "focus": "cats and exotic animals including reptiles",
+  "about": "Landon & Roger Legacy Rescue is based in Candler, North Carolina and rescues, rehabilitates and rehomes abandoned or neglected cats and exotic animals, including reptiles. It lists adoptable pets on Adopt-a-Pet and Petfinder and holds regular adoption events around Asheville, such as at PetSmart, Hollywood Feed and Pet Supplies Plus. It also promotes responsible pet ownership and community education.",
   "process": [
    "Fill out the adoption form on the website",
    "Adopter screening and matching with an animal",
@@ -10163,6 +10263,12 @@
     "title": "Adopt Joy with PetSmart",
     "place": "PetSmart, 3 McKenna Road, Asheville",
     "url": "https://www.thelegacyrescue.org/rescue-calendar/adopt-joy-with-petsmart"
+   },
+   {
+    "date": "2026-12-05",
+    "title": "Adoption Event - Hollywood Feed",
+    "place": "Hollywood Feed, 4 South Tunnel Road, Asheville",
+    "url": "https://www.thelegacyrescue.org/rescue-calendar/adoption-event-hollywood-feed"
    }
   ],
   "facebook_url": "https://www.facebook.com/profile.php?id=61582224986456",
@@ -10180,8 +10286,10 @@
     "when": "event weekends"
    }
   ],
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "serves": "Asheville area, North Carolina",
+  "meet": "Adoption events at Asheville pet stores"
  },
  {
   "ein": "272346103",
@@ -10411,12 +10519,16 @@
   "animals": "Dogs",
   "focus": "Dogs from local shelters and the community",
   "apply_url": "https://forms.gle/awZAbgLzXVUVch7L8",
-  "about": "Little Paws Rescue is a dog rescue in Lincolnton, NC that saves dogs from local shelters and from the community, then provides medical care and rehabilitation before placing them in homes. Interested adopters apply through an online form on the site.",
+  "about": "Little Paws Rescue is a dog rescue in Lincolnton, North Carolina that saves dogs from local shelters and the community, gives them medical care and rehabilitation, and places them in homes. Interested adopters fill out an online Google form. The site has a section for dogs for adoption and a contact form, and a PO box for mail.",
   "mailing": "1422 East Main St PMB 195, Lincolnton, NC 28092",
   "zip": "28092",
   "email_main": "littlepawsrescuenc@gmail.com",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "sources": "Local shelters and the community",
+  "process": [
+   "Fill out the online adoption application form"
+  ]
  },
  {
   "ein": "993520270",
