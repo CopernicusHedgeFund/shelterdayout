@@ -35,3 +35,20 @@ Months 3, 6, 9, 12.
 ## At launch
 - Switch off the 20 sweep lanes (Ward agreed: "switch them off again").
 - Create the monthly task and the quarterly tasks above; tell Ward which approval setting each got.
+
+## How it is set up (Dec 9, 2026, launch day)
+- Weekly, free: `.github/workflows/rescue_weekly.yml` (Tuesdays) rebuilds, audits and publishes; it lets the next 25 waiting rescues in.
+- Monthly, free: `.github/workflows/rescue_health.yml` on the 1st writes `health.json` on the `rescue-health` branch
+  (`git fetch origin rescue-health && git show FETCH_HEAD:health.json`). `fails` is the count of consecutive months a site failed;
+  blocks, bot checks and timeouts are never counted as failures.
+- Monthly cloud task "Rescue site monthly upkeep" on the 3rd: does the Monthly list above, using health.json for step 1 of its part.
+  The website-guess job is started with
+  `gh api -X POST repos/CopernicusHedgeFund/shelterdayout/actions/workflows/rescue_prefetch.yml/dispatches -f ref=main -f "inputs[states]=<ST ST ...>" -f "inputs[guess]=true"`
+  (up to 10 states per call; records are written from its results by `tools/rescue_registry.md`, section "FINISH THE PRE-READ BACKLOG").
+  Guides go in `rescue_guides.py` only. Messages from rescues are handled by the inbox task under `tools/rescue_inbox.md`.
+- Quarterly cloud task "Rescue quarterly prep" on the 8th of March, June, September and December: starts `irs_rescues.yml` and
+  `rescue_prefetch.yml` (all states, 10 per call, `inputs[retry]=false`) and does nothing else.
+- Quarterly cloud task "Rescue quarterly refresh", every two hours on the 10th to 15th of those months: writes updated records from
+  the re-read pages and searches the new IRS groups under `tools/rescue_registry.md`; on the 15th it rebuilds, audits and pushes.
+  One lane to start with: if it cannot finish in the window, tell Ward how much is left instead of adding lanes yourself.
+- None of these may raise `NEW_PER_WEEK`, delete `rescue_live.json`, add a page type, or email Ward unless he must act.

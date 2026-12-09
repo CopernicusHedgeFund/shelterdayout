@@ -1,0 +1,27 @@
+name: Rescue site monthly health check
+# Free, no model: opens each listed rescue's own website once a month and counts consecutive failures (rescue-health branch).
+# The monthly upkeep task (tools/rescue_upkeep.md) reads the result on the 3rd.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "27 10 1 * *"
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check sites
+        run: |
+          git fetch -q origin rescue-health 2>/dev/null && git show FETCH_HEAD:health.json > /tmp/old.json || echo '{}' > /tmp/old.json
+          python3 tools/rescue_health.py /tmp/old.json
+      - name: Save
+        run: |
+          cd out && git init -q -b rescue-health && git config user.name shelterdayout-bot && git config user.email hello@shelterdayout.com
+          git add health.json && git commit -qm "Rescue site health $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" rescue-health
