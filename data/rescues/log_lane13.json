@@ -625,5 +625,16 @@
   "todo_left": 0,
   "note": "GA 7 and OR 4 second reads finished from saved pages (6 records completed, 5 marked not adoption rescue with note). 0 search todo. 72 enrich rows (GA 51, OR 21) remain.",
   "_run": "lane13-s48"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "GA/OR",
+  "step": "enrich pass",
+  "groups_checked": 14,
+  "searches_run": 0,
+  "records_saved": 12,
+  "todo_left": 0,
+  "note": "0 search todo in GA/OR. Enrich pass from saved pages: 14 rows read, 12 records updated (apply_url/mailing/adopt_url), 2 left as-is (pages give no steps); enrich_done set. About 58 enrich rows remain (GA 41, OR 17).",
+  "_run": "lane13-s49"
  }
 ]
