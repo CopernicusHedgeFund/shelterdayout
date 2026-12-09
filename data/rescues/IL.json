@@ -1399,8 +1399,10 @@
   "focus": "Greyhounds",
   "mailing": "PO Box 5803, River Forest, IL 60305",
   "zip": "60305",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "events_url": "https://greyhoundalliance.org/events/",
+  "about": "The Greyhound Alliance is a greyhound rescue based by mail in River Forest, Illinois. Its site shows a gallery of adoptable greyhounds, posts its fundraising events and says donations help pay travel costs for greyhounds coming from Ireland. Questions go through the contact form on its site."
  },
  {
   "state": "IL",
@@ -1849,8 +1851,16 @@
   "foster_url": "https://savedbygraceanimalrescue.net/?page_id=171",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "animals": "Dogs, Cats",
+  "donate_url": "https://savedbygraceanimalrescue.net/?page_id=184",
+  "about": "Saved By Grace Animal Rescue is based in Newton, Illinois. Its site links to its adoptable pets on Petfinder, an adoption application and a foster application. The application says the group does not give animals to the first applicant: all applications are considered, and only the chosen applicant is contacted.",
+  "process": [
+   "Fill out the adoption application",
+   "The rescue reviews all applications for an animal and chooses one; only the chosen applicant is contacted",
+   "The rescue posts on Facebook and Petfinder when the animal is adopted"
+  ]
  },
  {
   "org": "Cavalier Rescue Midwest",
@@ -2279,8 +2289,19 @@
   "email_main": "freedomrideanimalrescue@gmail.com",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "animals": "Dogs",
+  "volunteer_url": "https://freedomrideanimalrescue.com/volunteer%2Ffoster",
+  "foster_url": "https://freedomrideanimalrescue.com/volunteer%2Ffoster",
+  "events_url": "https://freedomrideanimalrescue.com/upcoming-events",
+  "donate_url": "https://freedomrideanimalrescue.com/donations",
+  "about": "Freedom Ride Animal Rescue, in Monmouth, Illinois, calls itself a rescue without walls: it has no shelter building and relies on foster homes. It lists dogs such as vaccinated, spayed and microchipped puppies for adoption and asks interested people to email about the dog and the adoption process. It also holds fundraising events such as a 5K and a free microchip clinic.",
+  "foster_based": true,
+  "process": [
+   "See the dog on the available-for-adoption page",
+   "Email the rescue about the dog and the adoption process"
+  ]
  },
  {
   "org": "High Tails Animal Rescue",
@@ -2409,8 +2430,11 @@
   "foster_based": true,
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "animals": "Dogs",
+  "events_url": "https://www.sainrescue.org/",
+  "about": "Saving Animals in Need Rescue is a foster-based dog rescue in Bartlett, Illinois. It shows dogs at adoption shows in varied locations and at fundraisers such as a brewery raffle, and it asks for foster homes and handlers or volunteers for events. It supplies fosters with all supplies and support, and its site has adoption, foster and volunteer applications."
  },
  {
   "org": "Little Cat Rescue of Illinois",
@@ -2474,8 +2498,15 @@
   "animals": "Cats",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "events_url": "https://catnaroundrescue.org/events",
+  "donate_url": "https://catnaroundrescue.org/donate",
+  "about": "Cat N Around Rescue is a no-kill, cageless shelter for cats in Galesburg, Illinois. Its volunteers, with about twenty years of combined experience, match abandoned and stray street cats with families and give a permanent home to cats that are not adopted because of age, medical needs or socialization problems. It is funded entirely by donations and also offers a microchip look-up and FIP resources.",
+  "services": [
+   "Microchip look-up",
+   "FIP information and help"
+  ]
  },
  {
   "org": "Happy Acres Pet Rescue",
@@ -3523,8 +3554,18 @@
   "mailing": "P.O. Box 10455, Chicago, IL 60610",
   "zip": "60610",
   "phone": "(312) 409-4790",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "volunteer_url": "https://www.safehumanechicago.org/volunteer-1",
+  "donate_url": "https://www.safehumanechicago.org/donate",
+  "events_url": "https://www.safehumanechicago.org/get-involved/featured-events",
+  "founded": 2000,
+  "about": "Safe Humane Chicago is a Chicago nonprofit that pairs shelter dogs, especially its Court Case Dogs from animal-abuse prosecutions, with volunteers and program participants who help socialize and train them. Dogs are transferred to partner rescues and given lifetime behavior support. Volunteers can also spend shifts with dogs and cats at Chicago Animal Care and Control.",
+  "volunteer_roles": [
+   "Socializing dogs at Chicago Animal Care and Control",
+   "Group volunteer days",
+   "Ambassador dog teams"
+  ]
  },
  {
   "state": "IL",
@@ -3542,8 +3583,9 @@
   "focus": "Small dogs rescued from open-intake animal control facilities",
   "meet": "All dogs live in foster homes and can be seen by appointment once an application is approved.",
   "zip": "60618",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "about": "Pal's Place Rescue is a foster-based dog rescue in Chicago that saves and rehomes small dogs from overcrowded, open-intake animal control facilities where they could be euthanized. Every dog lives in a foster home, and people can see a dog by appointment once their adoption application has been approved."
  },
  {
   "state": "IL",
@@ -4150,8 +4192,57 @@
    "Thrift shop"
   ],
   "email_main": "director@danvillehumane.org",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "address": "1225 N Collett St, Danville, IL 61832",
+  "phone": "(217) 446-4110",
+  "hours": "Adoption center Thursday, Friday and Saturday 11am-6pm",
+  "fee_table": [
+   {
+    "who": "Puppies under 6 months",
+    "fee": "$200"
+   },
+   {
+    "who": "Dogs 6 months to 3 years",
+    "fee": "$200"
+   },
+   {
+    "who": "Dogs 3 to 8 years",
+    "fee": "$150"
+   },
+   {
+    "who": "Dogs 8 years and older",
+    "fee": "$125"
+   },
+   {
+    "who": "Kittens under 6 months",
+    "fee": "$50 each, 2 for $75"
+   },
+   {
+    "who": "Cats 6 months to 8 years",
+    "fee": "$40 each, 2 for $60"
+   },
+   {
+    "who": "Cats 8 years and older",
+    "fee": "$25 each, 2 for $35"
+   }
+  ],
+  "fees": "Dogs $125 to $200 by age, cats $25 to $50 by age; 25% discount for seniors, veterans and first responders",
+  "requirements": [
+   "Adopter must be 18 or older",
+   "Photo ID required",
+   "All household members must agree to the adoption",
+   "Current dogs may need to meet the new dog",
+   "Adopter provides routine vet care, current rabies vaccine and flea, tick and heartworm prevention"
+  ],
+  "process": [
+   "Choose a dog or cat on the adopt page and complete the adoption agreement and application",
+   "Show photo ID, which Illinois law requires the shelter to keep as proof of transfer",
+   "Bring household dogs to meet the animal if asked",
+   "Pay the adoption fee and take your pet home"
+  ],
+  "events_url": "https://www.second-chance-adoptions.com/blank-3",
+  "meet": "Visit the adoption center in Danville Thursday to Saturday 11am to 6pm."
  },
  {
   "state": "IL",
@@ -4171,8 +4262,39 @@
    "Feline training resources"
   ],
   "email_main": "orphanedkittycorner@gmail.com",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "adopt_url": "https://www.orphanedkitty.org/adopt",
+  "foster_url": "https://www.orphanedkitty.org/foster",
+  "donate_url": "https://www.orphanedkitty.org/donate",
+  "fee_table": [
+   {
+    "who": "Kittens 2 to 6 months",
+    "fee": "$150 single, $250 for two"
+   },
+   {
+    "who": "Kittens 7 to 12 months",
+    "fee": "$125 single, $200 for two"
+   },
+   {
+    "who": "Adults over 12 months",
+    "fee": "$75"
+   }
+  ],
+  "fees": "Kittens 2 to 6 months $150 ($250 for two), 7 to 12 months $125 ($200 for two), adults over 12 months $75",
+  "included": [
+   "Spay/neuter",
+   "Microchip",
+   "Age-appropriate vaccines",
+   "Deworming",
+   "Flea treatment"
+  ],
+  "process": [
+   "Fill out an adoption application",
+   "Wait for a call or email with your application status",
+   "Set up a video or in-person meeting with the kitten",
+   "Complete the adoption"
+  ]
  },
  {
   "state": "IL",
@@ -4352,8 +4474,24 @@
   "focus": "All breeds of dogs at risk of euthanasia in local and rural kill shelters",
   "nonprofit": "501(c)(3)",
   "about": "Ruff Luck Dog Rescue is a volunteer, foster-based rescue group in Libertyville, Illinois, licensed by the Wisconsin Department of Agriculture, that takes homeless dogs of all breeds from local and rural kill shelters. It has no shelter or kennel; each dog goes to a foster home where it gets medical care and individual attention until it is adopted. The group is supported only by donations and fundraising. Anyone looking to adopt a rescue dog in northern Illinois or Wisconsin can use its adoption application.",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "process": [
+   "Read the dog's profile and fill out the adoption application completely",
+   "A volunteer reviews it and calls you for a phone interview",
+   "The group may do a home visit before approval",
+   "You are told by email whether you are approved",
+   "Meet the dog and its foster home and take the dog home at that visit, paying by PayPal, or by cash or check if agreed in advance"
+  ],
+  "email_main": "ruffluckemail@gmail.com",
+  "adopt_url": "https://www.ruffluckdogrescue.com/adoptable-dogs",
+  "apply_url": "https://www.ruffluckdogrescue.com/adopt",
+  "foster_url": "https://www.ruffluckdogrescue.com/help",
+  "events_url": "https://www.ruffluckdogrescue.com/events",
+  "donate_url": "https://www.ruffluckdogrescue.com/donate",
+  "home_visit": true,
+  "foster_terms": "Fosters love, feed and exercise the dog; resident pets must be spayed or neutered and up to date on vetting; fosters give basic medical care and may be asked to take the dog to the vet",
+  "meet": "Dogs live in foster homes; the meet and greet with the dog and its foster home is scheduled after approval."
  },
  {
   "state": "IL",
@@ -4364,7 +4502,7 @@
   "irs_since": "2002-10",
   "foster_based": true,
   "url": "https://www.huskyrescue.org",
-  "adopt_url": "https://www.huskyrescue.org/",
+  "adopt_url": "https://www.huskyrescue.org/pets/available-dogs",
   "animals": "Dogs",
   "focus": "Siberian Huskies and husky mixes",
   "nonprofit": "501(c)(3)",
@@ -4373,8 +4511,54 @@
   "mailing": "P.O. Box 626, Harvard, IL 60033",
   "zip": "60033",
   "placed": "Over 3,000 dogs since 1999",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "process": [
+   "Read the group's information about Siberian Huskies to decide if one fits your home",
+   "Complete the online adoption application",
+   "A volunteer contacts you, usually within 24 to 48 hours, to verify the application",
+   "Meet the dog at the rescue",
+   "The dog is delivered to your home in an appointment that doubles as the home visit",
+   "Sign the adoption contract"
+  ],
+  "fee_table": [
+   {
+    "who": "Puppies up to 1 year",
+    "fee": "$420"
+   },
+   {
+    "who": "Adults 1 to 7 years",
+    "fee": "$380"
+   },
+   {
+    "who": "Adults 8 years and older",
+    "fee": "$280"
+   }
+  ],
+  "fees": "Puppies up to 1 year $420, adults 1 to 7 years $380, adults 8 years and older $280",
+  "included": [
+   "Spay/neuter",
+   "DHPP and Bordetella",
+   "Rabies shot",
+   "Heartworm test and preventive",
+   "Microchip",
+   "Two-day supply of food",
+   "Bath and grooming",
+   "New collar"
+  ],
+  "requirements": [
+   "Adopter must be 21 or older",
+   "Current pets must be vaccinated before the new dog arrives",
+   "Application can be refused"
+  ],
+  "home_visit": true,
+  "adopt_area_rule": "Adopts within 3 hours of Harvard, Illinois",
+  "apply_url": "https://www.huskyrescue.org/adoptions/application",
+  "volunteer_url": "https://www.huskyrescue.org/donation-center/volunteer-application",
+  "events_url": "https://www.huskyrescue.org/events",
+  "donate_url": "https://www.huskyrescue.org/donation-center/donations",
+  "sources": "Huskies and husky mixes from shelters where they face euthanasia",
+  "surrender": "Does not take owner-placed pets, but lists them in a private rescue section for a $25 donation"
  },
  {
   "state": "IL",
@@ -4385,12 +4569,68 @@
   "irs_since": "2017-04",
   "foster_based": true,
   "url": "https://www.wishuponarescue.org",
-  "adopt_url": "https://www.wishuponarescue.org/",
+  "adopt_url": "https://www.wishuponarescue.org/adopt",
   "animals": "Dogs, Cats",
   "about": "Wish Upon A Rescue is an Illinois nonprofit based in the Joliet area that rescues homeless dogs and cats and offers education, outreach and training information. It runs adoption, foster and volunteer programs and lists adoptable dogs and cats on its site. Anyone looking to adopt a rescue dog or cat near Joliet can start with its adoption application.",
   "email_main": "info.wishuponarescue@gmail.com",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "apply_url": "https://www.wishuponarescue.org/adoption-application",
+  "foster_url": "https://www.wishuponarescue.org/foster",
+  "volunteer_url": "https://www.wishuponarescue.org/volunteer",
+  "donate_url": "https://www.wishuponarescue.org/donate-today",
+  "events_url": "https://www.wishuponarescue.org/event-list",
+  "adopt_area_rule": "Adopters must live within 100 miles of Downers Grove, IL",
+  "requirements": [
+   "Primary adopter at least 21",
+   "Government-issued ID",
+   "All household members agree to the adoption",
+   "Time and resources to care for the pet",
+   "Interview with an adoption counselor",
+   "Home introduction visit if required for the animal"
+  ],
+  "process": [
+   "Choose a dog or cat on the adoptable pages",
+   "Fill out the adoption application",
+   "Complete an interview with an adoption counselor",
+   "Allow a home introduction if the animal requires one",
+   "Pay the adoption fee and take your pet home"
+  ],
+  "fee_table": [
+   {
+    "who": "Puppies under 1 year",
+    "fee": "$450"
+   },
+   {
+    "who": "Dogs over 1 year",
+    "fee": "$400"
+   },
+   {
+    "who": "Senior dogs (by size and health)",
+    "fee": "$100"
+   },
+   {
+    "who": "Kittens under 8 months",
+    "fee": "$200 each, $350 for a pair"
+   },
+   {
+    "who": "Cats over 8 months",
+    "fee": "$125"
+   }
+  ],
+  "fees": "Puppies under 1 year $450, dogs over 1 year $400, senior dogs $100, kittens $200 each or $350 a pair, cats over 8 months $125; special needs vary",
+  "included": [
+   "Vet wellness exam",
+   "Spay/neuter",
+   "Microchip and registration",
+   "Age-appropriate vaccines",
+   "Heartworm test for dogs",
+   "FeLV/FIV test for cats",
+   "Monthly flea, tick and heartworm preventive while in care"
+  ],
+  "foster_terms": "Wish Upon a Rescue is 100% foster-based; it supplies supplies, vet care and team support, and fosters get first option to adopt",
+  "instagram_url": "https://www.instagram.com/wishuponarescue",
+  "facebook_url": "https://www.facebook.com/wishuponarescue"
  },
  {
   "state": "IL",
@@ -4825,8 +5065,7 @@
   "addr_pass": "2026-12-07",
   "url": "https://riverbendanimalshelter.org/",
   "adopt_url": "https://riverbendanimalshelter.org/adopt",
-  "animals": "Dogs, Cats",
-  "reread": true
+  "animals": "Dogs, Cats"
  },
  {
   "ein": "201850856",
@@ -5676,14 +5915,16 @@
   "org": "Animal Rescue of Southern Illinois",
   "city": "Hoyleton",
   "url": "https://arsirescue.org/",
-  "reread": true,
   "mailing": "PO Box 75, Hoyleton, IL 62803",
   "zip": "62803",
-  "animals": "Dogs, Cats",
+  "animals": "Cats",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "adopt_url": "https://arsirescue.org/available",
+  "apply_url": "https://arsirescue.org/apply",
+  "about": "Animal Rescue of Southern Illinois, based in Hoyleton, is a cat rescue that says it has spent more than ten years helping cats and their people find each other. Its site shows adoptable cats by photo, an online application to adopt, and a contact form for people who want to foster or ask about a cat."
  },
  {
   "ein": "264568224",
@@ -5807,7 +6048,6 @@
   "org": "Hope Pet Rescue Inc",
   "city": "Palatine",
   "url": "https://www.hopepetrescue.com/",
-  "reread": true,
   "animals": "Dogs, Cats",
   "state": "IL",
   "source": "irs",
@@ -6007,7 +6247,6 @@
   "adopt_url": "https://petraits.rescueme.org/",
   "apply_url": "https://friendsofpetraits.com/adoption-applications/",
   "volunteer_url": "https://friendsofpetraits.com/volunteer/",
-  "reread": true,
   "state": "IL",
   "org": "Friends of Petraits",
   "city": "Chicago",
@@ -6091,14 +6330,43 @@
  },
  {
   "url": "https://echapet.org/",
-  "reread": true,
   "state": "IL",
   "org": "Edgar County Humane Association",
   "city": "Paris",
   "ein": "371412111",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "animals": "Cats",
+  "nonprofit": "501(c)(3)",
+  "mailing": "PO Box 1152, Paris, IL 61944",
+  "zip": "61944",
+  "phone": "217-251-4563",
+  "email_main": "info@echapet.org",
+  "fees": "Adoption fee $85",
+  "included": [
+   "Spay/neuter",
+   "Rabies shot",
+   "Microchip",
+   "FeLV/FIV test",
+   "Flea, tick and ear mite treatment",
+   "Worming and nail trim",
+   "Starting vaccines"
+  ],
+  "focus": "Homeless, sick and injured cats and kittens in Edgar County",
+  "serves": "Edgar County, Illinois",
+  "process": [
+   "Look at the cats and kittens on the group's Petfinder listings",
+   "Complete the adoption application on the group's site",
+   "Take home a vet-checked cat that is already spayed or neutered, or bring a young kitten back at four months for a free spay or neuter"
+  ],
+  "services": [
+   "Low-cost spay/neuter for cats and small dogs",
+   "Free vet care for strays when funds allow",
+   "Emergency pet food",
+   "Foster program"
+  ],
+  "about": "Edgar County Humane Association is a cat rescue in Paris, Illinois that takes in abandoned, sick and injured cats and kittens around Edgar County and places them in foster and adoptive homes. It runs on donations and volunteers, pays for needed vet care, and offers a low-cost spay and neuter program for cats and small dogs."
  },
  {
   "url": "https://sites.google.com/site/thehelpingpawproject/home/newsletters-and-stories",
@@ -6382,19 +6650,21 @@
   "sources": "High-kill shelters in the South",
   "about": "Mobile Mutts Rescue is a foster-based dog rescue in the western suburbs of Chicago, begun as an extension of a volunteer rescue transport that has moved dogs in the Midwest since 2008. It helps dogs from high-kill southern shelters, including some facing scheduled euthanasia, reach foster homes and then adopters. People searching for a dog rescue near Chicago apply online, then go through a phone interview, reference checks and a home visit. It has no shelter to visit, but shows dogs at adoption events.",
   "process": [
-   "Submit the adoption application",
-   "Phone interview with a volunteer",
-   "Meet the dog, arranged after the application is received",
-   "Personal, vet and landlord reference checks",
-   "Home visit"
+   "Submit an adoption application",
+   "Phone interview",
+   "Meet the available dog",
+   "Reference checks",
+   "Home visit",
+   "Official adoption"
   ],
   "state": "IL",
   "org": "Mobile Mutts Rescue",
   "city": "Sugar Grove",
   "ein": "473801058",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://www.mobilemuttsrescue.org/adoption-process"
  },
  {
   "url": "https://roverrescue.org/",
@@ -9056,8 +9326,9 @@
   "animals": "Dogs",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "about": "Bark from the Heart Rescue, based in LaGrange Highlands, Illinois, is a dog rescue that posts its available dogs and dogs in need directly on its home page, with a donation button and an online shop. The site describes more than fifteen years of rescue work, and the group's phone number is listed for adoption questions."
  },
  {
   "org": "Illinois Humane",
@@ -9105,8 +9376,9 @@
   "focus": "Rescues shelter dogs and supports homeless veterans",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "about": "Pets and Vets USA, based in Roselle, Illinois, is a nonprofit that aims to rescue shelter dogs from across the country and pair that work with jobs, training and shelter for homeless military veterans. It plans to build and run a kennel for rescued dogs and to train service dogs and place them in forever homes."
  },
  {
   "org": "Cattails Feline Rescue",
@@ -9122,8 +9394,37 @@
   "focus": "Cats and kittens from an animal control facility; does not take outside cats",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "adopt_url": "http://www.cattailsfelinerescue.org/our_adoptable_cats_and_kittens.htm",
+  "fee_table": [
+   {
+    "who": "Cat or kitten",
+    "fee": "$100"
+   },
+   {
+    "who": "Two cats or kittens",
+    "fee": "$160"
+   }
+  ],
+  "included": [
+   "Spay/neuter",
+   "Deworming",
+   "Vaccines",
+   "Flea treatment",
+   "FeLV/FIV test",
+   "Vet health check",
+   "Microchip"
+  ],
+  "sources": "Cats and kittens from animal control facilities that have no adoption services; does not take outside cats",
+  "meet": "Visit cats at the permanent adoption center inside the Petco in Normal during store hours, or at Saturday adoption days from noon to 2pm.",
+  "process": [
+   "Look at the cats on the group's Facebook page or visit the adoption center in Petco in Normal",
+   "Fill out the adoption application",
+   "Meet the cat during store hours or Saturday adoption days",
+   "Pay the adoption fee; the microchip is placed when the adoption is completed"
+  ],
+  "about": "Cattails Feline Rescue is a limited-intake, no-kill cat rescue in Le Roy, Illinois that started in 2006. It takes cats and kittens only from animal control facilities that have no adoption service, has no paid staff, and puts all adoption fees and donations toward the cats' care. Cats can be met inside the Petco in Normal, Illinois."
  },
  {
   "org": "Woof Pack Dog Rescue",
@@ -9199,8 +9500,47 @@
   "focus": "Cocker spaniels",
   "state": "IL",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "fee_table": [
+   {
+    "who": "Under 2 years",
+    "fee": "$650"
+   },
+   {
+    "who": "2 to 6 years",
+    "fee": "$500"
+   },
+   {
+    "who": "7 to 9 years",
+    "fee": "$350"
+   },
+   {
+    "who": "10 years and older",
+    "fee": "$300"
+   }
+  ],
+  "fees": "Under 2 years $650, 2 to 6 years $500, 7 to 9 years $350, 10 and older $300 (updated 1-1-26); reduced fees for bonded pairs and a Seniors 4 Seniors program for adopters 70 and older",
+  "included": [
+   "Spay/neuter",
+   "Microchip",
+   "Heartworm test and treatment",
+   "Rabies, distemper and bordetella vaccines",
+   "Worming",
+   "Vet exam"
+  ],
+  "process": [
+   "Fill out the adoption application",
+   "References are checked and the application is reviewed for fit",
+   "The adoption coordinator, and possibly the foster home, contact you for an interview",
+   "Meet the dog and complete the adoption"
+  ],
+  "requirements": [
+   "Every interested family is interviewed; dogs are not adopted first come, first served",
+   "References are checked"
+  ],
+  "special": "Seniors 4 Seniors program and reduced fees for bonded pairs",
+  "about": "Rockstar Cocker Rescue is a foster-based rescue in Fulton, Illinois that takes in cocker spaniels and places them in the Midwest. It does not adopt on a first-come basis; every family is interviewed and matched to the dog. Each dog is vetted, altered, vaccinated and microchipped before placement, and older dogs have reduced fees."
  },
  {
   "org": "Kitties for Keeps Rescue",

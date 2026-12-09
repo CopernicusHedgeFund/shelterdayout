@@ -165,7 +165,9 @@
   "ein": "202976364",
   "status": "done",
   "q": 2,
-  "note": "own site found; reader returned empty page; record flagged reread"
+  "note": "saved page text empty (site draws with JavaScript); record kept as is",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "GREATER CHICAGO CAVALIER RESCUE",
@@ -865,7 +867,9 @@
   "city": "Hoyleton",
   "ein": "270869853",
   "status": "done",
-  "q": 3
+  "q": 3,
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "SPAY IT FORWARD NFP",
@@ -1030,7 +1034,10 @@
   "city": "Palatine",
   "ein": "273557972",
   "status": "done",
-  "q": 3
+  "q": 3,
+  "render_done": true,
+  "reread_done": true,
+  "note": "saved page text empty (site draws with JavaScript); record kept as is"
  },
  {
   "name": "STRAY ANIMAL MIDWAY SHELTER",
@@ -2058,7 +2065,9 @@
   "name": "SHIH TZU RESCUE ADOPTION AND EDUCATION SAFEHOUSE",
   "city": "Homer Glen",
   "ein": "364297056",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "HEARTLAND PET WELFARE",
@@ -2105,13 +2114,17 @@
   "name": "SAFE HUMANE",
   "city": "Chicago",
   "ein": "364366285",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "FREE SPIRIT SIBERIAN RESCUE",
   "city": "Harvard",
   "ein": "364403202",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "TURBO KEES FOUNDATION",
@@ -2279,7 +2292,9 @@
   "name": "HUMANE SOCIETY OF DANVILLE",
   "city": "Danville",
   "ein": "370814869",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "BELLEVILLE AREA HUMANE SOCIETY",
@@ -2496,7 +2511,9 @@
   "city": "Paris",
   "ein": "371412111",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "MIDWEST BORDER COLLIE RESCUE INC",
@@ -4150,7 +4167,9 @@
   "name": "BARK FROM THE HEART RESCUE",
   "city": "Lagrange Hlds",
   "ein": "473513657",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "PROJECT PAWS OF SOUTHERN ILLINOIS INC",
@@ -4181,7 +4200,9 @@
   "city": "Sugar Grove",
   "ein": "473801058",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "EVANSTON ANIMAL SHELTER ASSOCIATION",
@@ -4373,7 +4394,9 @@
   "name": "PETS AND VETS USA",
   "city": "Roselle",
   "ein": "611765531",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "FORTUNATE SOULS",
@@ -4417,13 +4440,17 @@
   "name": "GREYHOUND ALLIANCE NFP",
   "city": "Melrose Park",
   "ein": "760811448",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "CATTAILS FELINE RESCUE",
   "city": "Le Roy",
   "ein": "760832655",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "CRY FOR HELP RESCUE",
@@ -4546,7 +4573,10 @@
   "city": "Chicago",
   "ein": "811840896",
   "status": "done",
-  "q": 2
+  "q": 2,
+  "render_done": true,
+  "reread_done": true,
+  "note": "saved page text empty (site draws with JavaScript); record kept as is"
  },
  {
   "name": "RILEYS RESCUE FOUNDATION RRF",
@@ -4622,7 +4652,9 @@
   "name": "RUFF LUCK DOG RESCUE INC",
   "city": "Libertyville",
   "ein": "813616252",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "RUBYS RESCUE & RETREAT NFP",
@@ -4685,7 +4717,9 @@
   "name": "WISH UPON A RESCUE",
   "city": "Joliet",
   "ein": "814399980",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "CHI-TOWN PITTIES INC",
@@ -4875,7 +4909,9 @@
   "name": "PALS PLACE FOUNDATION",
   "city": "Chicago",
   "ein": "821833971",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "DREAM CATCHER FARMS RESCUE CORP",
@@ -5047,7 +5083,9 @@
   "name": "ROCKSTAR COCKER RESCUE",
   "city": "Fulton",
   "ein": "823662346",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "QUAD CITIES ANIMAL RECOVERY TEAM",
@@ -5465,7 +5503,9 @@
   "name": "SAVED BY GRACE ANIMAL RESCUE",
   "city": "Newton",
   "ein": "842541242",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "HARMONY HILL FARM SANCTUARY",
@@ -5896,7 +5936,10 @@
   "name": "MYSTERY MEADOWS NFP",
   "city": "Sheridan",
   "ein": "862480094",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true,
+  "note": "mainly an animal sanctuary for farmed animals and wildlife; adopts out only lost or abandoned dogs it takes in. Record kept as is."
  },
  {
   "name": "XL CANINE RESCUE LIMITED",
@@ -6045,7 +6088,9 @@
   "name": "ORPHANED KITTY-CORNER NFP",
   "city": "Danville",
   "ein": "873094921",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "MOORES RESCUE RANCH",
@@ -6068,7 +6113,10 @@
   "name": "CUZ ANIMALS LIVES MATTER FOUNDATION AND RESCUE INC",
   "city": "Matteson",
   "ein": "873764196",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true,
+  "note": "CALM says it is not a full-service shelter; adoptions are by email about a featured pet. Record kept as is."
  },
  {
   "name": "KITTENVILLE",
@@ -6307,7 +6355,9 @@
   "name": "FREEDOM RIDE ANIMAL RESCUE",
   "city": "Monmouth",
   "ein": "883651538",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "HIGH TAILS ANIMAL RESCUE NFP",
@@ -6683,7 +6733,9 @@
   "name": "SAVING ANIMALS IN NEED RESCUE INC",
   "city": "Bartlett",
   "ein": "931466479",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "MILK AND HONEY SANCTUARY CO",
@@ -6765,7 +6817,9 @@
   "name": "CAT N AROUND RESCUE INC",
   "city": "Galesburg",
   "ein": "933828807",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "reread_done": true
  },
  {
   "name": "OUR SUSTAINABLE JOURNEY NFP",
