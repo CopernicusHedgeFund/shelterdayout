@@ -17310,7 +17310,7 @@
   "state": "TX",
   "source": "irs",
   "ein": "991680995",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Viz Whizz Dogs Rescue Inc",
   "city": "Cedar Park",
@@ -17319,7 +17319,36 @@
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
   "focus": "Vizslas and Vizsla mixes",
-  "donate_url": "https://www.vizwhizzdogsrescue.org/donate"
+  "donate_url": "https://www.vizwhizzdogsrescue.org/donate",
+  "about": "Viz Whizz Dogs Rescue is a volunteer-run 501(c)(3) in the Austin area that rescues Vizslas and Vizsla mixes, which it calls fast dogs. It works with shelters to get dogs vaccinated and spayed or neutered before placement, takes owner surrenders, keeps every adoption application on file for future matches, and stays in touch with adopters through dog pack groups and a webinar on living with a high-energy dog.",
+  "breeds": [
+   "Vizsla",
+   "Vizsla mix"
+  ],
+  "fees": "Purebred dogs up to age 8 $500; purebred seniors 9 and over $300; mixed breeds $300",
+  "fee_table": [
+   {
+    "who": "Purebred dogs up to 8 years",
+    "fee": "$500"
+   },
+   {
+    "who": "Purebred seniors 9 and over",
+    "fee": "$300"
+   },
+   {
+    "who": "Mixed breeds",
+    "fee": "$300"
+   }
+  ],
+  "adopt_url": "https://www.vizwhizzdogsrescue.org/adoption-info",
+  "apply_url": "https://www.vizwhizzdogsrescue.org/adoption-info",
+  "process": [
+   "Talk with everyone in your household first",
+   "Fill out the adoption application, which the group keeps on file",
+   "Get matched when a suitable dog is available",
+   "Pay the adoption fee and join the adopter community"
+  ],
+  "sources": "Shelter Vizslas, online-posted Vizslas and owner surrenders"
  },
  {
   "state": "TX",
@@ -17390,7 +17419,7 @@
   "state": "TX",
   "source": "irs",
   "ein": "823484188",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Jacinto City Dog Pound Rescue",
   "city": "Crosby",
@@ -17400,14 +17429,27 @@
   "phone": "(281) 967-8074",
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
-  "focus": "Dogs from the Jacinto City pound",
-  "facebook_url": "https://www.facebook.com/Jacinto-City-Dog-Pound-Rescue-2037973823127251/"
+  "focus": "Dogs pulled from the Jacinto City pound",
+  "facebook_url": "https://www.facebook.com/Jacinto-City-Dog-Pound-Rescue-2037973823127251/",
+  "about": "Jacinto City Dog Pound Rescue Volunteers is a registered nonprofit of volunteers that works to save every dog that enters the Jacinto City dog pound, where dogs are euthanized after three days if unclaimed. The group pulls dogs, pays for spay/neuter, vaccines and heartworm tests that partner rescues require, and finds foster homes and adopters. It takes adoption applications and donations through its website.",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "heartworm test"
+  ],
+  "sources": "Jacinto City dog pound",
+  "process": [
+   "Download and fill out the application to adopt",
+   "Return it to the group or call to follow up",
+   "The group matches you with a dog",
+   "Adopt a dog that is vetted"
+  ]
  },
  {
   "state": "TX",
   "source": "irs",
   "ein": "993324119",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Love4Paws Haven",
   "city": "Crosby",
@@ -17427,13 +17469,20 @@
    "spay/neuter",
    "microchip"
   ],
-  "ages": "Puppies under 6 months are adopted before being fixed"
+  "ages": "Puppies under 6 months are adopted before being fixed",
+  "apply_url": "https://love4pawshaventx.com/gallery-page/",
+  "process": [
+   "Browse the adoptable pets on the adopt page",
+   "Fill out the dog adoption form (the cat form is listed as coming soon)",
+   "Contact the group to arrange a meeting",
+   "Complete the adoption"
+  ]
  },
  {
   "state": "TX",
   "source": "irs",
   "ein": "991449646",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Flying B Animal Rescue & Sanctuary",
   "city": "Ennis",
@@ -17446,13 +17495,33 @@
   "nonprofit": "501(c)(3)",
   "focus": "Ellis County dogs, with transport out of Texas to areas with more adopters",
   "facebook_url": "https://www.facebook.com/flyingbrescue/",
-  "about": "Flying B Animal Rescue & Sanctuary is a 501(c)(3) dog rescue headquartered just outside Ennis in Ellis County, Texas, and building a permanent home in Ferris. It works with shelters, animal services, other rescues and transport partners, and its Ticket Outta Texas program moves dogs to communities where families are waiting. It is not an open-intake rescue, does not take cats and limits dog intake by capacity. It also offers Doggy Day Out trips and spay/neuter help.",
+  "about": "Flying B Animal Rescue and Sanctuary in Ennis, Texas, rescues dogs, treats medical problems and finds them homes, while working on prevention through spay/neuter and community programs. It moves some dogs out of Texas through its Ticket Outta Texas program and offers foster, day-out and sponsor options. Adopters go through an application, a home check video, vet and personal reference checks, an intro call and a meet and greet.",
   "transport": "Ticket Outta Texas moves dogs from areas with many adoptable dogs to communities where families are waiting",
   "surrender": "Not open-intake; dog intake is limited and does not include cats; intake requests need pictures",
   "services": [
    "Doggy Day Out",
    "spay/neuter help",
    "Ticket Outta Texas transport"
+  ],
+  "apply_url": "https://www.flyingbrescue.org/adopt",
+  "home_visit": true,
+  "email_main": "adopt@flyingbrescue.org",
+  "process": [
+   "Complete the online adoption application",
+   "Send a home check video showing your yard and full fence line",
+   "Team reviews your application and checks vet and personal references within 48 hours",
+   "Introductory call about the pet",
+   "Meet and greet with family and current dog",
+   "Sign the adoption agreement"
+  ],
+  "requirements": [
+   "Home check video of the home and fenced yard",
+   "Vet and personal references",
+   "Meet and greet including current dog"
+  ],
+  "volunteer_roles": [
+   "foster",
+   "Doggy Day Out"
   ]
  },
  {
@@ -17584,7 +17653,7 @@
   "state": "TX",
   "source": "irs",
   "ein": "208304031",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "MARS Rescue Inc",
   "city": "Grapevine",
@@ -17594,7 +17663,23 @@
   "mailing": "2150 W. Northwest Hwy. #114, Grapevine, TX 76051",
   "zip": "76051",
   "animals": "Dogs",
-  "facebook_url": "https://www.facebook.com/Mars.Dog.Rescue"
+  "facebook_url": "https://www.facebook.com/Mars.Dog.Rescue",
+  "about": "MARS Rescue in Grapevine, Texas places dogs with adopters and foster homes and highlights available dogs on its website, such as large breed and bulldog mixes. Adopters and fosters are screened for suitable placement. The group posts adoption requirements, an online application, a donation page and a way to get involved, and it is a partner in a national pet food company's rescue program.",
+  "adopt_url": "https://www.marsrescue.org/info/adoption",
+  "apply_url": "https://www.marsrescue.org/info/adoption",
+  "process": [
+   "Read the requirements and qualifications",
+   "Fill out the online adoption application",
+   "Screening of the household and landlord approval if renting",
+   "Adopt and provide training and medical care"
+  ],
+  "requirements": [
+   "Minimum age 21 with ID showing current address",
+   "Consent of all adults in the household",
+   "Landlord consent and proof of pet deposit if renting",
+   "Current pets vaccinated, healthy and spayed or neutered",
+   "Willing to provide training and medical care"
+  ]
  },
  {
   "state": "TX",
@@ -17645,7 +17730,7 @@
   "state": "TX",
   "source": "irs",
   "ein": "742516749",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Humane Society of Harlingen",
   "city": "Harlingen",
@@ -17671,31 +17756,43 @@
    }
   ],
   "about": "The Humane Society of Harlingen says it takes in about 6,000 dogs and cats a year, including animals picked up by local animal control and those brought in by individuals, and adopts out about 600 a year. Its site posts adoption fees of $85 for dogs and $60 for cats, covering the first round of shots and spay or neuter. Cats are also shown at the Harlingen PetSmart on the second Saturday of each month, and it offers low-cost rabies shots monthly.",
-  "placed": "about 600 dogs and cats adopted each year"
+  "placed": "about 600 dogs and cats adopted each year",
+  "address": "1106 Markowsky Avenue, Harlingen, TX 78550",
+  "phone": "(956) 425-7297",
+  "zip": "78550"
  },
  {
   "state": "TX",
   "source": "irs",
   "ein": "882324585",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Bella's Heart",
   "city": "Jacksonville",
   "url": "https://www.bellashearttexas.com/",
   "animals": "Dogs",
-  "focus": "Heartworm treatment help and stray dogs, Cherokee County",
-  "serves": "Cherokee County",
+  "focus": "Heartworm treatment help and stray dogs",
+  "serves": "Cherokee County, Texas",
   "facebook_url": "https://facebook.com/bellashearttexas",
   "instagram_url": "https://instagram.com/bellashearttexas",
   "services": [
    "heartworm treatment and prevention help for lower-income families"
+  ],
+  "about": "Bella's Heart is a small dog rescue in Jacksonville, Texas, whose mission is to help lower-income families in Cherokee County pay for heartworm treatment and prevention in dogs. It also houses stray dogs while they receive vetting and move to adoptive homes, and plans heartworm education materials and presentations. The site has adoption and foster applications and a heartworm facts page.",
+  "apply_url": "https://www.bellashearttexas.com/application-links.html",
+  "foster_url": "https://www.bellashearttexas.com/application-links.html",
+  "process": [
+   "Open the application links page",
+   "Fill out the adoption application",
+   "Use the contact form with questions",
+   "Adopt a vetted dog"
   ]
  },
  {
   "state": "TX",
   "source": "irs",
   "ein": "800075182",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Papillon Haven Rescue",
   "city": "La Grange",
@@ -17709,7 +17806,16 @@
   "sources": "Shelters, other rescue groups, owner surrenders and court confiscations",
   "about": "Papillon Haven Rescue, called PapHaven, is an all-volunteer 501(c)(3) rescue for purebred Papillons and Papillon mixes of all ages and sizes. Its volunteers live across the United States and work through rescuers, transporters, foster homes and liaisons with shelters and other rescues. Dogs get veterinary care, spay or neuter and foster-home rehabilitation, and applicants are screened. It takes dogs from shelters, other rescues, owners and court confiscations but not aggressive or biting dogs.",
   "special": "Does not take aggressive or biting Papillons",
-  "transport": "Network of transporters across the United States"
+  "transport": "Network of transporters across the United States",
+  "services": [
+   "virtual fostering from $10 a month"
+  ],
+  "volunteer_roles": [
+   "rescuers",
+   "transporters",
+   "foster homes",
+   "liaisons with shelters"
+  ]
  },
  {
   "state": "TX",
@@ -17735,7 +17841,7 @@
   "state": "TX",
   "source": "irs",
   "ein": "811792328",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
   "org": "Little Dog Rescue of North Texas Inc",
   "city": "Little Elm",
@@ -17756,7 +17862,14 @@
   "volunteer_roles": [
    "transport",
    "fostering"
-  ]
+  ],
+  "process": [
+   "Fill out the adoption application",
+   "Volunteers review the application, which can take up to a week",
+   "The dog is matched to you based on the application",
+   "Meet the dog and adopt"
+  ],
+  "foster_terms": "Fosters receive a kennel, bed, collar, harness, leash, preventatives, probiotics, approved veterinary care and food; all animals are vetted, microchipped and spayed or neutered."
  },
  {
   "state": "TX",
