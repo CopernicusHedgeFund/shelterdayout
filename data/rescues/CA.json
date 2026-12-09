@@ -4804,12 +4804,17 @@
   "url": "https://pawspetadoption.org",
   "apply_url": "https://docs.google.com/forms/d/1HaG_0jfeEg0PymUT84dOkvL0e-CrjQbmEC6QX-HjVvI/edit?usp=drive_web&ouid=114710972041208684801",
   "foster_url": "https://docs.google.com/forms/d/1hChxFfkSzZ2I5gx4zC_2-QXYD08XZ4LbTB1Ob8kcJzo/edit",
-  "nonprofit": "501(c)(3)",
+  "nonprofit": "nonprofit",
   "instagram_url": "https://www.instagram.com/pawspetadoption",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs, Cats",
+  "serves": "Woodland, California area",
+  "adopt_url": "https://pawspetadoption.org/",
+  "surrender": "Has a pet surrender form",
+  "about": "PAWS: Pet Adoption and Wellness Services is a small volunteer-run rescue based in Woodland, California. Its website offers an adoption application, an adoption fee payment page, adoptable pets, a foster application and a pet surrender form, plus a newsletter and a Charity Navigator rating link."
  },
  {
   "ein": "462830482",
@@ -14139,22 +14144,43 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "org": "WOOF Animal Rescue",
   "city": "Fremont",
   "ein": "463826801",
   "foster_based": true,
   "url": "https://lovewoof.org/",
-  "adopt_url": "https://lovewoof.org/",
+  "adopt_url": "https://lovewoof.org/adoption-process",
   "apply_url": "https://lovewoof.org/adoption-process",
   "donate_url": "https://lovewoof.org/donate",
   "events_url": "https://lovewoof.org/events",
-  "animals": "Dogs",
+  "animals": "Dogs, Cats",
   "nonprofit": "501(c)(3)",
   "mailing": "PO Box 1607, Fremont, CA 94538",
   "zip": "94538",
-  "phone": "510-985-9924"
+  "phone": "510-985-9924",
+  "home_visit": true,
+  "fees": "Fees vary by breed and age; see each animal's profile.",
+  "included": [
+   "wellness exam",
+   "spay/neuter",
+   "distemper vaccine",
+   "rabies vaccine",
+   "Bordetella",
+   "flea/tick treatment",
+   "microchip",
+   "deworming",
+   "collar"
+  ],
+  "about": "WOOF Animal Rescue is a foster-based rescue in Fremont, California, placing dogs and cats in homes. Animals stay in foster homes so they adjust to living indoors, and adoption fees help cover medical care, food and transport. Adopters apply for a specific animal, meet it, have a home visit and then sign a contract.",
+  "process": [
+   "Fill out an application for a rescue animal",
+   "Volunteers and the foster parent review it and contact you",
+   "Attend a meet-and-greet",
+   "Pass a home visit",
+   "Pay the adoption fee and sign the contract when the animal is dropped off"
+  ]
  },
  {
   "state": "CA",
@@ -14520,24 +14546,27 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "org": "SCT Retrievers Pet Rescue",
   "city": "Torrance",
   "ein": "463703370",
   "url": "https://www.sctretrievers.org/",
   "adopt_url": "https://www.sctretrievers.org/adopt",
   "animals": "Dogs",
-  "focus": "Dogs of all breeds, mixes and sizes",
+  "focus": "Retrievers and other dogs pulled from local shelters",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "serves": "Los Angeles area",
   "sources": "Los Angeles area shelters, strays and owner surrenders",
-  "about": "SCT Retrievers Pet Rescue is an all-volunteer dog rescue based in Torrance. It is independent, not tied to any breed club, and has its own adoption policies. It has no shelter, so every dog lives in foster care until a permanent home is found. As a very small group it takes a limited number of dogs from Los Angeles area shelters, strays from the street and owner surrenders that would otherwise go to a shelter. Dogs of many breeds, mixes and sizes are available to adopt in the South Bay.",
-  "mailing": "PO Box 7486, Torrance, CA 90504",
+  "about": "SCT Retrievers Pet Rescue is an all-volunteer, independent 501(c)(3) rescue based in Torrance, California, named for Smokey, Charlie and Titan. It pulls dogs, including retriever and shepherd mixes, from local shelters and finds them homes. The adopt page asks adopters to consider the lifelong commitment of a pet, and the group holds a weekly Saturday adoption event.",
+  "mailing": "P.O. Box 7486, Torrance, CA 90504",
   "zip": "90504",
   "email_main": "sctretrievers@gmail.com",
-  "surrender": "Takes some owner surrenders"
+  "surrender": "Takes some owner surrenders",
+  "events_url": "https://www.sctretrievers.org/upcoming-events",
+  "hours": "Saturdays 11 AM to 3 PM at Pet Food Express, 27341 Hawthorne Blvd, Rolling Hills Estates, CA",
+  "meet": "The group is at Pet Food Express in Rolling Hills Estates every Saturday from 11 AM to 3 PM."
  },
  {
   "state": "CA",
@@ -16298,23 +16327,36 @@
   "org": "Bay Area German Shepherd Dog Rescue",
   "city": "Fulton",
   "url": "https://bayareagsr.org/",
-  "adopt_url": "https://bayareagsr.org/",
+  "adopt_url": "https://bayareagsr.org/our-adoptable-dogs",
   "animals": "Dogs",
-  "focus": "German Shepherds, Belgian and Dutch Shepherds and GSD blends, including seniors and hospice dogs",
+  "focus": "German Shepherds",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "email_main": "info@bayareagsr.org",
-  "phone": "855-473-5683",
-  "about": "Bay Area German Shepherd Dog Rescue is a volunteer-run 501(c)(3) that rescues German Shepherd Dogs, Belgian Shepherds, Dutch Shepherds and shepherd blends, from puppies to seniors, including hospice dogs. Each dog entering the program is evaluated, vetted and placed in a foster home, and may be boarded at an approved facility if no foster home is free. The group asks the public to help by fostering.",
+  "phone": "(855) 473-5683",
+  "about": "Bay Area German Shepherd Dog Rescue is a 501(c)(3) German Shepherd rescue serving Northern California since 2013, with volunteers who have long experience living with and training the breed. Dogs typically live in foster homes where they decompress before meeting adopters, and the group matches each dog's temperament and energy to the adopter. It says it has matched almost three thousand German Shepherds with new owners.",
   "volunteer_roles": [
    "foster"
   ],
   "special": "Hospice dogs, seniors",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "irs_since": "2013-10"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2013-10",
+  "breeds": [
+   "German Shepherd"
+  ],
+  "serves": "Northern California",
+  "founded": 2013,
+  "home_visit": true,
+  "placed": "Almost 3,000 German Shepherds matched with owners",
+  "process": [
+   "Fill out the online adoption application",
+   "An adoption counselor contacts you to discuss it and asks for photos of your home, yard and fencing",
+   "Meet and match with a dog that suits your lifestyle",
+   "Complete the adoption"
+  ]
  },
  {
   "ein": "954422628",
@@ -16991,11 +17033,11 @@
   "org": "Catmandoo",
   "city": "Culver City",
   "url": "https://catmandooandtommytoo.com/",
-  "adopt_url": "https://catmandooandtommytoo.com/available-pets",
-  "animals": "Cats, Dogs",
-  "phone": "310-569-8404",
+  "adopt_url": "https://catmandooandtommytoo.com/",
+  "animals": "Dogs, Cats",
+  "phone": "(310) 569-8404",
   "mailing": "10736 Jefferson Boulevard, Box 865, Culver City, CA",
-  "about": "Catmandoo, also called Catmandoo and Tommy's Lil Angels, is a Culver City rescue that matches abandoned, abused and neglected cats and dogs with new homes. Its volunteers all work during the week, so people who see an animal at a PetSmart or online arrange a meeting by phone. The group shows available pets on Saturdays at the Hawthorne PetSmart and on the first and third Sundays at the Torrance PetSmart, and welcomes volunteers and fosters.",
+  "about": "Catmandoo is a pet rescue in Culver City, California, that takes in abandoned, abused and neglected animals and matches them with homes. Its website lists available pets and a page for people who want to get involved, volunteer or foster, and gives a phone number to reach the rescue.",
   "meet": "Saturdays 11 to 4 at PetSmart Hawthorne; 1st and 3rd Sundays 11 to 4 at PetSmart Torrance; other times by appointment",
   "partner_locations": [
    {
@@ -17011,8 +17053,9 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "nonprofit": "nonprofit"
  },
  {
   "ein": "452802393",
