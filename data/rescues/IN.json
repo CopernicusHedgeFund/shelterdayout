@@ -15,14 +15,29 @@
   "sources": "Owner surrenders, shelter dogs, strays and abandoned Shelties",
   "about": "Indiana Sheltie Rescue is a breed rescue in Noblesville, Indiana that has rescued 702 Shelties since April 1999. Shelties come to the group as owner surrenders, from shelters, as strays or after being abandoned, and live with foster families who judge each dog's needs from day one. Adopters print and complete the adoption application and mail it to the rescue's address. People who want to help can foster, transport or volunteer.",
   "process": [
-   "Print and fill out the adoption application by hand",
-   "Mail the application to the rescue's address",
-   "Rescue reviews the application and matches an available Sheltie"
+   "Print the adoption application and fill it out by hand",
+   "Mail the completed application to the rescue",
+   "The rescue reviews it and arranges a home visit by a volunteer, mostly within Indiana",
+   "After approval, meet the Sheltie that may fit and complete the adoption"
   ],
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://indianasheltierescue.org/available-shelties/",
+  "fees": "Puppies under 1 year $300, adults 1 to 9 years $250, seniors 10 and over $100",
+  "meet": "The dogs live in private foster homes; some Shelties are brought to public events so interested people can meet them before applying",
+  "serves": "Mostly Indiana, where a volunteer can reach the home for a visit",
+  "home_visit": true,
+  "adopt_area_rule": "Mostly Indiana only, because a volunteer must be near enough to do a home visit",
+  "volunteer_roles": [
+   "fostering",
+   "transport",
+   "pre-adoption home visits",
+   "checking shelters for Shelties",
+   "fundraising",
+   "publicity"
+  ]
  },
  {
   "ein": "061766338",
@@ -439,14 +454,41 @@
   "volunteer_url": "https://itvrescue.org/volunteer/",
   "donate_url": "https://itvrescue.org/ways-to-donate/",
   "email_main": "info@itvrescue.org",
-  "animals": "Dogs",
+  "animals": "Dogs, Cats",
   "services": [
-   "community cat program"
+   "community cat program",
+   "low-cost spay and neuter (Owensboro, KY)"
   ],
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "It Takes A Village is a no-kill dog and cat rescue in Evansville, Indiana, with a second location in Owensboro, Kentucky. It began in 2010 with foster homes, opened its first rescue center in 2012 and says it has helped more than 11,000 animals. Adopted animals go home spayed or neutered, vaccinated for their age, microchipped, vet checked and dewormed, and heartworm tested. The rescue also runs a community cat program and low-cost spay and neuter services in Owensboro. People can adopt, foster or volunteer.",
+  "fees": "Adult dogs about $200, puppies about $250, adult cats about $100, kittens about $125",
+  "included": [
+   "spay/neuter",
+   "age-appropriate vaccines",
+   "microchip and registration",
+   "vet check and deworming",
+   "heartworm test, treated if recommended"
+  ],
+  "process": [
+   "Browse the adoptable dogs and cats",
+   "Fill out the dog or cat adoption application and name the animal you want",
+   "The rescue matches the animal to your home and lifestyle",
+   "Pay the adoption fee, which covers the animal's vet care"
+  ],
+  "apply_url": "https://itvrescue.org/adoption/",
+  "founded": 2010,
+  "placed": "more than 11,000 animals",
+  "volunteer_roles": [
+   "walking dogs",
+   "cuddling",
+   "cleaning",
+   "events"
+  ],
+  "phone": "(812) 909-1306",
+  "foster_terms": "The rescue provides veterinary care, crates and basic supplies and donated food on request; fosters provide a temporary home and help with transport"
  },
  {
   "ein": "333124457",
@@ -469,8 +511,24 @@
   "animals": "Dogs",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Dogs 4 U is a foster-based dog rescue in Saint John, Indiana. It rescues dogs from overcrowded shelters and from underserved communities that have no animal control, and nurtures their recovery in foster homes before matching them with families. The group has a soft spot for medical cases, bottle babies and overlooked seniors. Adoptable dogs are listed on its website, and adopters, fosters, volunteers and people surrendering a dog all apply through online forms. It also lists low-cost pet clinics and partner organizations.",
+  "focus": "Dogs from overcrowded shelters, medical cases, bottle babies, seniors",
+  "foster_based": true,
+  "sources": "Overcrowded shelters and underserved communities without animal control",
+  "apply_url": "https://new.shelterluv.com/matchme/adopt/DFU/Dog",
+  "volunteer_url": "https://new.shelterluv.com/form/volunteer/DFU/79191-volunteer",
+  "donate_url": "https://checkout.shelterluv.com/donate/DFU",
+  "surrender": "Owner surrender form on its website",
+  "process": [
+   "Browse the adoptable dogs on the rescue's website",
+   "Submit the online adoption application"
+  ],
+  "services": [
+   "low-cost pet clinics"
+  ],
+  "special": "Medical needs, bottle babies and seniors"
  },
  {
   "ein": "341910171",
@@ -790,8 +848,18 @@
   "email_main": "thereddogrescue@gmail.com",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Browse the dogs on the Meet Our Dogs page",
+   "Follow the dog's Petfinder listing to ask about adopting, or fill out the website form to be told when a listing is posted"
+  ],
+  "meet": "Dogs live in foster homes; the rescue says it is small and takes in very few dogs at a time",
+  "serves": "Indianapolis, Indiana",
+  "volunteer_roles": [
+   "fostering",
+   "volunteering"
+  ]
  },
  {
   "ein": "393856790",
@@ -815,8 +883,21 @@
   ],
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://eastsidepawject.com/adopt",
+  "process": [
+   "Complete the adoption application on the rescue's adopt page",
+   "A team member reviews the application and reaches out if it looks like a good match",
+   "Adoption fees vary by pet and help cover vet care, vaccinations and microchipping"
+  ],
+  "included": [
+   "veterinary care",
+   "vaccinations",
+   "microchipping"
+  ],
+  "fees": "Vary by pet; cover vet care, vaccinations, microchipping and other services",
+  "serves": "East side of Indianapolis"
  },
  {
   "ein": "421708651",
