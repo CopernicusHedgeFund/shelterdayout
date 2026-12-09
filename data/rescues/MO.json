@@ -1901,15 +1901,23 @@
   "irs_since": "2009-02",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.awasemo.org/oldapply",
+  "events_url": "https://www.awasemo.org/events",
+  "donate_url": "https://www.awasemo.org/donate",
+  "services": [
+   "spay and neuter programs",
+   "lost pet reports"
+  ],
+  "meet": "Shelter open Monday to Friday 11 a.m. to 3 p.m.; adoption appointments nights and weekends"
  },
  {
   "ein": "991189914",
   "org": "Purrfect Homes Animal Rescue",
   "city": "Kansas City",
   "url": "https://pharkc.org",
-  "adopt_url": "https://pharkc.org",
+  "adopt_url": "https://pharkc.org/a-loving-gallery-of-cats-looking-for-new-homes/",
   "foster_url": "https://pharkc.org/foster/",
   "animals": "Cats",
   "focus": "stray cats, trap-neuter-return and rehabilitation",
@@ -1922,8 +1930,17 @@
   "irs_since": "2024-12",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Browse the cat gallery and click the photo of the cat you like",
+   "Press apply for adoption and submit the application",
+   "After review the rescue schedules a meet and greet",
+   "If the meet and greet goes well, decide whether to adopt"
+  ],
+  "surrender": "owner surrender form via Shelterluv",
+  "foster_terms": "no experience needed; fosters drive their cats to and from vet appointments",
+  "meet": "A meet and greet is scheduled after the application is reviewed."
  },
  {
   "ein": "994009115",
@@ -1960,8 +1977,11 @@
   "irs_since": "2024-08",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "events_url": "https://www.herdingheartsresq.com/events",
+  "donate_url": "https://www.herdingheartsresq.com/donate",
+  "contact_url": "https://www.herdingheartsresq.com/contact"
  },
  {
   "ein": "333544381",
@@ -2004,7 +2024,7 @@
   ],
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -2965,8 +2985,14 @@
   "state": "MO",
   "ein": "320657650",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "mailing": "PO Box 7, Seymour, MO 65746",
+  "zip": "65746",
+  "donate_url": "https://www.kittenskneadingcompanions.com/volunteer",
+  "services": [
+   "veterinary care for rural kittens"
+  ]
  },
  {
   "org": "Ozarks Pause for Paws",
@@ -2979,8 +3005,14 @@
   "state": "MO",
   "ein": "333187326",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "adopt_url": "https://ozarkspauseforpaws.org",
+  "services": [
+   "dog rescue and rehabilitation",
+   "community education on responsible pet ownership"
+  ],
+  "special": "dogs in need of rehabilitation"
  },
  {
   "org": "4 the Love of K9s",
@@ -3044,7 +3076,7 @@
   "foster_based": true,
   "url": "https://www.furrykidsrefuge.org/",
   "adopt_url": "https://www.furrykidsrefuge.org/adopt",
-  "apply_url": "https://www.furrykidsrefuge.org/how-to-adopt",
+  "apply_url": "https://forms.gle/jLhRWBS4rxnUFGR4A",
   "foster_url": "https://www.furrykidsrefuge.org/foster",
   "volunteer_url": "https://www.furrykidsrefuge.org/volunteer",
   "animals": "Dogs",
@@ -3064,8 +3096,28 @@
   "state": "MO",
   "ein": "383724183",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Fill out the online adoption application before meeting an animal",
+   "Volunteers screen the application: landlord approval, vet references and personal references",
+   "If chosen, a volunteer holds a phone interview within 7 days",
+   "A home visit follows if required, with all household members present",
+   "Meet the animal at a weekly adoption event, sign the adoption contract and pay the fee",
+   "A trial period follows the adoption"
+  ],
+  "adopt_area_rule": "no out-of-state adoptions; Kansas City metro and surrounding areas only",
+  "home_visit": true,
+  "requirements": [
+   "landlord approval if renting",
+   "veterinary reference",
+   "current pets spayed or neutered and vaccinated",
+   "personal references",
+   "everyone in the household present at the home visit"
+  ],
+  "meet": "Animals rotate through weekly adoption events; the public cannot view them until the adoption process has started.",
+  "donate_url": "https://www.paypal.com/donate?hosted_button_id=Z8D42VATCNTXC",
+  "contact_url": "https://www.furrykidsrefuge.org/contact"
  },
  {
   "org": "Stray No More Cat Sanctuary",
@@ -3086,8 +3138,17 @@
   "state": "MO",
   "ein": "394704311",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Browse the available cats, each listed with its story, personality and medical information",
+   "Apply for a cat you have chosen, or start a general adoption application for help finding the right fit",
+   "Review the adoption and care agreement",
+   "The sanctuary gets to know you and matches the cat to your home"
+  ],
+  "apply_url": "https://straynomorecatsanctuary.com/adopt/",
+  "contact_url": "https://straynomorecatsanctuary.com/contact/",
+  "special": "cats prepared through structured home-based care; some need quiet homes, some do best as the only cat"
  },
  {
   "org": "The Cat Network",
@@ -3158,8 +3219,16 @@
   "state": "MO",
   "ein": "431744225",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://www.cognitoforms.com/CallawayCountyHumaneSociety/AdoptionApplicationCallawayCountyHumaneSociety",
+  "donate_url": "https://www.zeffy.com/en-US/donation-form/donate-to-callaway-county-humane-society-2",
+  "services": [
+   "spay and neuter assistance",
+   "free pet food for families in need",
+   "emergency veterinary care assistance",
+   "microchipping"
+  ]
  },
  {
   "org": "Westie Rescue of Missouri",
@@ -3235,8 +3304,13 @@
   "state": "MO",
   "ein": "436064526",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "See the available pets on the website",
+   "Visit the shelter near Carthage or phone or email to ask about an animal"
+  ],
+  "meet": "The shelter is on Dog Kennel Lane south of Carthage, off Highway 71 at the Cedar Road exit, next to the Highway Patrol substation."
  },
  {
   "org": "Angels Left Behind",
@@ -3264,8 +3338,22 @@
   "state": "MO",
   "ein": "461099917",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Complete the adoption application and email it back to the rescue",
+   "The board reviews it, checking references and vet references (allow at least 1 to 3 days)",
+   "A volunteer makes a home visit with all family members and pets present",
+   "Sign the adoption contract and bring the animal home"
+  ],
+  "apply_url": "https://www.angelsleftbehind.org/adopt",
+  "home_visit": true,
+  "requirements": [
+   "home visit with all family members and pets present",
+   "references and vet references",
+   "existing pets must be spayed or neutered unless there is a medical reason"
+  ],
+  "adopt_area_rule": "animals are placed in the best-suited home, not first come, first served"
  },
  {
   "org": "Paws and Hands United",
@@ -3288,7 +3376,7 @@
   "state": "MO",
   "ein": "462315539",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07"
  },
  {
@@ -3313,8 +3401,10 @@
   "state": "MO",
   "ein": "471098548",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://home2homecanineorphanage.org/adopt",
+  "adopt_area_rule": "applicants must pass a 4-step approval process before meeting any dog"
  },
  {
   "org": "Eden Animal Haven",
@@ -3337,12 +3427,21 @@
   "services": [
    "low-cost vet and lost-and-found resources"
   ],
-  "about": "Eden Animal Haven in Brighton, Missouri is described as the first no-kill, cage-free shelter for cats in Southwest Missouri. Founded in 2013 by Leslie Sawyer and Bill Stoll, it is a 501(c)(3) licensed by the state of Missouri and says it has rescued more than 3,000 cats. Visitors can meet cats in person or virtually as the first step of its adoption process. It also runs a foster program for young or special needs cats, volunteer cat care, and a resources page for low-cost vetting and lost pets.",
+  "about": "Eden Animal Haven in Brighton, Missouri is described as the first no-kill, cage-free shelter for cats in Southwest Missouri. Founded in 2013 by two founders, it is a 501(c)(3) licensed by the state of Missouri and says it has rescued more than 3,000 cats. Visitors can meet cats in person or virtually as the first step of its adoption process. It also runs a foster program for young or special needs cats, volunteer cat care, and a resources page for low-cost vetting and lost pets.",
   "state": "MO",
   "ein": "471992772",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Meet the cats in person at the shelter or virtually through Adopt-a-Pet, Petfinder or ShelterLuv",
+   "Fill out and submit the Adoption Consultation Form",
+   "The shelter contacts you to discuss good matches and schedule an appointment to meet the cats"
+  ],
+  "apply_url": "https://www.edenanimalhaven.org/adopt",
+  "address": "1649 E. 562nd Road, Brighton, MO 65617",
+  "hours": "Monday 1-7pm, Thursday 1-7pm, Saturday 1-5pm; appointments available",
+  "donate_url": "https://www.edenanimalhaven.org/donate"
  },
  {
   "org": "Spare Cat Rescue",
@@ -3368,8 +3467,16 @@
   "state": "MO",
   "ein": "731682636",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Visit the Carthage Humane Society, which Spare Cat Rescue partners with, or meet cats at the Joplin PetSmart adoption center during store hours",
+   "Look through the available cats and dogs listed on the website and on Petfinder",
+   "Adopt the animal you choose at the PetSmart adoption center or the humane society"
+  ],
+  "email_main": "spare_cat_rescue@yahoo.com",
+  "mailing": "PO Box 335, Carthage, MO 64836",
+  "zip": "64836"
  },
  {
   "org": "High Tails Animal Sanctuary",
@@ -3414,8 +3521,18 @@
   "state": "MO",
   "ein": "814971756",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Submit an adoption application",
+   "The rescue reviews it and contacts you with any questions; do not show up without an approved application and appointment",
+   "Once approved, volunteers evaluate animals and search for a match",
+   "Meet the animal and complete the adoption"
+  ],
+  "apply_url": "https://whiskeyridgerescue.com/adoption-process/",
+  "foster_url": "https://whiskeyridgerescue.com/equine-foster-application/",
+  "volunteer_url": "https://whiskeyridgerescue.com/apply-to-volunteer/",
+  "surrender": "animal surrender and horse surrender pages on the website"
  },
  {
   "org": "Is Today My Day Rescue",
@@ -3472,8 +3589,22 @@
   "state": "MO",
   "ein": "832771031",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Browse the cats and kittens on the adopt page",
+   "Submit the online adoption application",
+   "The foster-based rescue contacts you to arrange meeting the cat"
+  ],
+  "adopt_url": "https://www.shelterluv.com/matchme/adopt/WCAT/Cat",
+  "foster_url": "https://www.shelterluv.com/matchme/foster/WCAT/Cat",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/WCAT/Cat",
+  "volunteer_roles": [
+   "foster",
+   "trap",
+   "transport",
+   "fundraise"
+  ]
  },
  {
   "org": "Little Rays of Sunshine Animal Rescue",
@@ -3493,8 +3624,12 @@
   "state": "MO",
   "ein": "843125530",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/?shelter_id%5B0%5D=MO755&sort%5B0%5D=recently_added",
+  "donate_url": "https://www.paypal.com/donate/?hosted_button_id=L4EQC7A8VTKAN",
+  "contact_url": "https://littleraysofsunshineanimalrescue.org/contact-us",
+  "foster_terms": "can only rescue as many animals as it has foster homes; fosters give a safe temporary home and expect behavior to be unpredictable at first"
  },
  {
   "org": "Animal Angels Network",
@@ -3515,15 +3650,52 @@
   "surrender": "focuses on dogs; does not take cats",
   "about": "Animal Angels Network is a dog rescue in Rogersville, Missouri that works in high-risk rural Southwest Missouri in collaboration with law enforcement and community partners. It focuses on dogs rather than cats, runs a foster program and a dog sanctuary, and does community outreach including spay and neuter support. Its adoption process includes foster-to-adopt, which lets adopters build a bond with a dog and make sure it is a match before committing.",
   "process": [
-   "Meet the adoptable dogs on the adoptions page",
-   "Apply to adopt or to foster-to-adopt a dog",
-   "Spend time with the dog through foster-to-adopt and finalize the adoption"
+   "Browse the dogs on the Our Angels in Waiting page and submit an application about your home and lifestyle",
+   "Foster the dog at home for at least 2 weeks to bond and adjust",
+   "Finalize the adoption when you know it is a match"
   ],
   "state": "MO",
   "ein": "872313523",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://www.animalangelsnetwork.org/adoptions",
+  "fee_table": [
+   {
+    "who": "All-Star breeds under 1 year",
+    "fee": "$450"
+   },
+   {
+    "who": "All-Star breeds 1 to 8 years",
+    "fee": "$350"
+   },
+   {
+    "who": "Rescue mixed breed puppies under 1 year",
+    "fee": "$350"
+   },
+   {
+    "who": "Rescue mixed breed adults 1 to 7 years",
+    "fee": "$275"
+   },
+   {
+    "who": "Bully breeds",
+    "fee": "$200"
+   },
+   {
+    "who": "Senior dogs 7+",
+    "fee": "$150"
+   }
+  ],
+  "included": [
+   "rabies vaccine",
+   "DHPP vaccine",
+   "microchip",
+   "spay or neuter",
+   "deworming",
+   "heartworm test"
+  ],
+  "donate_url": "https://www.paypal.me/animalangelsnetwork",
+  "volunteer_url": "https://www.animalangelsnetwork.org/volunteer"
  },
  {
   "org": "Trail of Tails",
@@ -3543,8 +3715,17 @@
   "state": "MO",
   "ein": "920474870",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Contact the group to ask for the adoption application",
+   "Complete the application and return it",
+   "The group arranges the adoption of a kitten once it is old enough"
+  ],
+  "email_main": "info@trailoftails.org",
+  "mailing": "P.O. Box 609, Kennett, MO 63857",
+  "zip": "63857",
+  "foster_url": "https://www.trailoftails.org/general-4"
  },
  {
   "org": "Lily's Rescue Rehab",
