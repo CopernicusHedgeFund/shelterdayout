@@ -2737,8 +2737,19 @@
   "animals": "Dogs, Cats",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "The Humane Center of Tioga County is a 501(c)(3) animal shelter in Mansfield, Pennsylvania that has served the area for over eight years. It cares for lost, abandoned and at-risk dogs and cats, lists its adoptable pets through Shelterluv, and takes adoption applications online. It also runs a clinic and works with community groups on education and outreach, so people looking for dog or cat adoption in Tioga County can start with its adoptable pets page.",
+  "process": [
+   "Browse the adoptable pets page, which is powered by Shelterluv",
+   "Complete the online adoption application",
+   "Contact the center by phone or the contact form with questions"
+  ],
+  "nonprofit": "501(c)(3)",
+  "services": [
+   "clinic",
+   "community outreach and education"
+  ]
  },
  {
   "ein": "821559793",
@@ -2752,8 +2763,19 @@
   "zip": "17268",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "MRK9 Inc is a 501(c)(3) dog rescue in Waynesboro, Pennsylvania, formed in 2017 to protect and educate about certain large-breed dogs, with a focus on German Shepherds. It has used a neighboring kennel's space and has planned to build its own kennels and an indoor training facility. People can contact it by phone or email and use its online adoption application.",
+  "focus": "German Shepherds and other large-breed dogs",
+  "founded": 2017,
+  "nonprofit": "501(c)(3)",
+  "email_main": "MRK9INC@GMAIL.COM",
+  "services": [
+   "dog training (planned indoor training center)"
+  ],
+  "breeds": [
+   "German Shepherd"
+  ]
  },
  {
   "ein": "834568601",
@@ -2899,8 +2921,19 @@
   "email_main": "info@rockstaranimalrescue.org",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Rock Star Animal Rescue is a small 501(c)(3) group based in Northampton, Pennsylvania. Its mission is care for senior, hospice and special-needs dogs and funding low-cost neutering of outdoor community cats so fewer kittens are born without homes. It raises money through donations, raffles and local fundraising events and posts its kittens on social media. It lists a PO Box for mail.",
+  "mailing": "PO Box 347, Northampton, PA 18067",
+  "zip": "18067",
+  "special": "senior, hospice and special-needs dogs",
+  "services": [
+   "neutering of community cats (TNR funding)",
+   "medical help for senior and special-needs dogs"
+  ],
+  "volunteer_roles": [
+   "TNR program volunteers"
+  ]
  },
  {
   "ein": "853282628",
@@ -3081,14 +3114,18 @@
   "city": "Danville",
   "url": "https://www.kitkats.org",
   "animals": "Cats",
-  "focus": "Pennsylvania kitty rescue and spay/neuter",
+  "focus": "cat rescue and spay/neuter",
   "nonprofit": "501(c)(3)",
   "phone": "570-271-1185",
   "zip": "17821",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Kit-Kats Forgotten Felines is a 501(c)(3) cat rescue in Danville, Pennsylvania. Its site describes Pennsylvania kitty rescue and spay/neuter work and says it tries to place its rescues with loving forever families. Visitors can see photos of the cats and reach the group by phone, and donations are taken through PayPal.",
+  "services": [
+   "spay/neuter"
+  ]
  },
  {
   "ein": "882009340",
@@ -3101,8 +3138,20 @@
   "email_main": "CornwallCommunityCats@gmail.com",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Cornwall Community Cats is a volunteer group working to humanely reduce the community cat population in Cornwall Borough, Pennsylvania through trap-neuter-return, with TNR resources for residents. Its adoption arm, Cornwall Kitten Fosters, raises kittens in foster homes and lists adoptable cats, kittens in the nursery and special-case cats such as tripods, barn cats and cats with medical needs. Some cats may still need boosters before going home.",
+  "process": [
+   "Look through the adoptable cats, nursery and special cases pages",
+   "Apply for a specific cat or submit the general adoption application",
+   "Contact Cornwall Kitten Fosters by email with questions"
+  ],
+  "foster_based": true,
+  "services": [
+   "trap-neuter-return",
+   "TNR resources"
+  ],
+  "special": "tripods, barn or working cats, cats with medical needs"
  },
  {
   "ein": "923403929",
@@ -3194,13 +3243,25 @@
   "apply_url": "https://meckscathouse.com/available-cats/",
   "donate_url": "https://meckscathouse.com/donate-today/",
   "animals": "Cats",
-  "focus": "Abandoned and injured cats; TNR",
+  "focus": "abandoned and injured cats; TNR",
   "phone": "717-649-4319",
   "zip": "17042",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Meck's Cat House is a small cat rescue in Millersburg, Pennsylvania, recognized as a 501(c)(3) public charity in 2023. It works with the feral cats of central Pennsylvania and local spay/neuter programs for trap-neuter-return, and cares for abandoned and injured cats while they wait for homes. Available cats and an adoption application are on its site, and it hopes to open a pet food pantry one day.",
+  "process": [
+   "See the available cats page",
+   "Fill out the adoption application",
+   "Call the rescue to follow up"
+  ],
+  "nonprofit": "501(c)(3)",
+  "services": [
+   "trap-neuter-return",
+   "transport to spay/neuter programs",
+   "education"
+  ]
  },
  {
   "ein": "932628584",
@@ -3211,8 +3272,25 @@
   "focus": "Foster-based cat rescue",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "South Coatesville Cats, listed as Pickles Paradise Cat Rescue, is a foster-based cat rescue in Coatesville, Pennsylvania for cats and kittens in need. Its site lists adoptable cats by age, personality and special needs, and shows adoption meet-and-greet events at a Pet Supply Plus in Thorndale. In October 2026 it reported intakes frozen because it was over capacity. People can inquire about a cat through the site or by email.",
+  "process": [
+   "Browse the adoptable cats and filter by age, personality or needs",
+   "Click Inquire About Adoption for the cat you like",
+   "Email the rescue to arrange next steps"
+  ],
+  "foster_based": true,
+  "email_main": "southcoatesvillecats@gmail.com",
+  "paused": "intakes frozen, over capacity (seen Oct 27 2026)",
+  "events": [
+   {
+    "date": "2026-08-02",
+    "title": "Adoption and raffle tickets",
+    "place": "Pet Supply Plus",
+    "url": "https://southcoatesvillecats.com/news"
+   }
+  ]
  },
  {
   "ein": "474488841",
