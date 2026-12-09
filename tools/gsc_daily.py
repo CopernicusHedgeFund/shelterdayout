@@ -15,7 +15,8 @@ import google.auth
 from google.auth.transport.requests import AuthorizedSession
 
 PROPS = {"shelterdayout.com": "sc-domain:shelterdayout.com",
-         "shelteradoption.com": "sc-domain:shelteradoption.com"}
+         "shelteradoption.com": "sc-domain:shelteradoption.com",
+         "petrescuenearme.com": "sc-domain:petrescuenearme.com"}
 DAYS = 90
 TOP_DAYS = 28
 
