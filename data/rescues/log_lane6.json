@@ -1310,5 +1310,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "Lane 6 (00:23 UTC): WI has 0 todo, 0 guessed, 0 second reads (257 done, 50 existing, 166 not_rescue, 3 gone); no other state marked lane 6 in search_lanes/also_lanes. Lane 6 done: no groups left."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "WI",
+  "step": "3a backlog",
+  "groups_checked": 24,
+  "records_saved": 23,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 0,
+  "note": "Lane 6 (01:23 UTC): no WI pre-read parts with todo left; did 5 browser-pass rereads (part 16) and 19 enrich records; Blooming Buddies site is now a spam page, marked not_rescue, record removed. Backlog clear."
  }
 ]

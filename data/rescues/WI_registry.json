@@ -364,7 +364,8 @@
   "city": "Crandon",
   "ein": "260793148",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "TAILWAGGERS 911 INC",
@@ -718,7 +719,8 @@
   "name": "FAMOUS MUTTS",
   "city": "Stevens Point",
   "ein": "331701499",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "BLACKBERRY POINT HAVEN",
@@ -794,7 +796,8 @@
   "city": "Holmen",
   "ein": "332536521",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "NNNH RESCUE REHAB AND SANCTUARY INC",
@@ -892,7 +895,8 @@
   "name": "MILWAUKEE PETS ALIVE INC",
   "city": "Milwaukee",
   "ein": "352440851",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SOCIETY OF ST FRANCIS",
@@ -1751,7 +1755,8 @@
   "city": "Grafton",
   "ein": "413538707",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "NEW CHAPTER ANIMAL RESCUE",
@@ -2030,13 +2035,16 @@
   "ein": "450559366",
   "status": "done",
   "recheck": "2026-12-07",
-  "q": 1
+  "q": 1,
+  "enrich_done": true,
+  "note": "Old blog only says it forwards to a new site; pages hold no usable text (2026-12-09)"
  },
  {
   "name": "DOBERMAN RESCUE ALLIANCE OF WISCONSIN INC",
   "city": "Waukesha",
   "ein": "451018950",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FEATHERED FRIENDS SANCTUARY & RESCUE INC",
@@ -2109,7 +2117,8 @@
   "name": "UNDERDOG PET RESCUE OF WISCONSIN INC",
   "city": "Madison",
   "ein": "454808363",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "KINGDOM ANIMALIA EXOTIC ANIMAL RESCUE",
@@ -2172,7 +2181,8 @@
   "name": "FETCH WISCONSIN RESCUE INC",
   "city": "Verona",
   "ein": "462551219",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "MINK VETERINARY CONSULTING AND RESEARCH SERVICE LTD",
@@ -2257,7 +2267,8 @@
   "city": "Menasha",
   "ein": "471141824",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "CRITTER JUNCTION PET RESCUE INC",
@@ -2655,7 +2666,9 @@
   "name": "BAREFOOT CROW ANIMAL RESCUE INC",
   "city": "Woodville",
   "ein": "800372392",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "PRIMATES INCORPORATED",
@@ -2788,7 +2801,8 @@
   "name": "URBAN CAT COALITION",
   "city": "Milwaukee",
   "ein": "814257827",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "WILLOW BROOK HAVEN INC",
@@ -2810,7 +2824,8 @@
   "name": "WINSTONS WISHES",
   "city": "Janesville",
   "ein": "815449036",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "MA PAWS & ME PET RESCUE INC",
@@ -3098,7 +3113,8 @@
   "name": "OUR PACK ANIMAL RESCUE INC",
   "city": "New London",
   "ein": "842566227",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LUCKY CLOVER RESCUE",
@@ -3297,7 +3313,9 @@
   "name": "FUREVER FRIENDS SANCTUARY CORP",
   "city": "Richfield",
   "ein": "863619970",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "THE HOPE HIGHWAY",
@@ -3405,13 +3423,15 @@
   "name": "BE THE CHANGE RESCUE INC",
   "city": "Edgar",
   "ein": "873320174",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LATOYAS LEGACY INC",
   "city": "Pardeeville",
   "ein": "873502942",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "WHISKERS RESCUE AND SANCTUARY",
@@ -3453,7 +3473,8 @@
   "name": "RESCUE FOR LIFE DOG RESCUE INC",
   "city": "Merrill",
   "ein": "881372892",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SILVERMOON SANCTUARY LIMITED",
@@ -3513,13 +3534,15 @@
   "name": "SAVING GRACE CAT RESCUE INC",
   "city": "Mineral Point",
   "ein": "884182241",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LITTLE ORPHANS ANIMAL RESCUE INC",
   "city": "Montello",
   "ein": "900397059",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SECOND CHANCE SADDLEBREDS INC",
@@ -3591,7 +3614,9 @@
   "name": "FAMILIARS FOSTER NETWORK & RESCUE",
   "city": "Janesville",
   "ein": "922698392",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "FRITO PAWS RESCUE",
@@ -3839,7 +3864,9 @@
   "name": "BLOOMING BUDDIES SANCTUARY INC",
   "city": "Madison",
   "ein": "991045086",
-  "status": "done"
+  "status": "not_rescue",
+  "note": "Website now shows an unrelated spam page (2026-12-09); no usable facts, record removed",
+  "enrich_done": true
  },
  {
   "name": "THRIFTED KITTENS ANIMAL RESCUE INC",
@@ -3917,7 +3944,9 @@
   "name": "JACKS PLAYGROUND ANIMAL RESCUE CO",
   "city": "Bay View",
   "ein": "993639273",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "CHESHIRE CAT SANCTUARY",
@@ -3929,7 +3958,9 @@
   "name": "CATS AT LARGE INC",
   "city": "Milwaukee",
   "ein": "994312382",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "ANIMAL WELFARE WISCONSIN INC",
