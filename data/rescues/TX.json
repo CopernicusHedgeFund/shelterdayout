@@ -28033,28 +28033,52 @@
   "volunteer_url": "https://www.pawsfurhelp.org/volunteer-application/",
   "events_url": "https://www.pawsfurhelp.org/events2/",
   "animals": "Dogs, Cats",
-  "about": "Paws Fur Help is a McAllen, Texas animal rescue with adoption, foster application and volunteer application pages and annual events including a 5K and 1 mile run or walk.",
+  "about": "Paws Fur Help is a volunteer-run 501(c)(3) in McAllen, Texas that helps dogs and cats across the Rio Grande Valley through rescue, fostering, adoption, community education and advocacy alongside local shelters. It began in 2022 as a concerned citizens group pushing for change at the local shelter and says it helped change county law in 2025. Adoptable animals are listed online and adopters are guided through a meet and greet.",
   "state": "TX",
   "ein": "882406554",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "nonprofit": "501(c)(3)",
+  "founded": 2022,
+  "serves": "Rio Grande Valley, Texas",
+  "process": [
+   "Browse the animals available on the Adopt page",
+   "Open a pet's profile to ask about it and start an application",
+   "The rescue guides you through a meet and greet and the adoption with its partners"
+  ],
+  "services": [
+   "advocacy",
+   "community education"
+  ],
+  "volunteer_roles": [
+   "volunteering by application"
+  ]
  },
  {
   "org": "Little Heartbeats Kitten Rescue",
   "city": "Houston",
   "url": "https://www.littleheartbeatskittenrescue.org/",
-  "adopt_url": "https://www.littleheartbeatskittenrescue.org/adopt",
+  "adopt_url": "https://www.littleheartbeatskittenrescue.org/availablekittens",
   "foster_url": "https://www.littleheartbeatskittenrescue.org/foster",
   "donate_url": "https://www.littleheartbeatskittenrescue.org/donate",
   "animals": "Cats",
-  "focus": "kittens",
-  "about": "Little Heartbeats Kitten Rescue is a Houston kitten rescue with available kittens, an adoption page, foster signup and donation pages.",
+  "focus": "Neonatal kittens",
+  "about": "Little Heartbeats Kitten Rescue is a Houston, Texas 501(c)(3) that supports neonatal kittens with lifesaving needs. It also acts as a networking resource that helps shelters and the community find fosters and rescues for these kittens. People can apply online to adopt a kitten or to foster; fosters must be 18 or older.",
   "state": "TX",
   "ein": "882780052",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "nonprofit": "501(c)(3)",
+  "requirements": [
+   "fosters must be 18 or older"
+  ],
+  "process": [
+   "Submit the kitten adoption application",
+   "The rescue reviews it and contacts you about available kittens"
+  ],
+  "apply_url": "https://www.littleheartbeatskittenrescue.org/adopt"
  },
  {
   "org": "Underdog Connection",
@@ -28064,12 +28088,26 @@
   "volunteer_url": "https://www.underdogconnection.org/services",
   "animals": "Dogs",
   "email_main": "info@theunderdogconnection.org",
-  "about": "The Underdog Connection is a Houston dog rescue with adopt, volunteer, donate and wish list pages on its website.",
+  "about": "The Underdog Connection is a Houston, Texas 501(c)(3) dog rescue run by rescue advocates who pull dogs from local Texas shelters, network for shelters and rescues and raise money to sponsor vetting and care. Its adoption page lists puppies, adults and seniors, and it says it works to match each dog with the best-fit home. Fosters and volunteers are recruited by application.",
   "state": "TX",
   "ein": "883977205",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "nonprofit": "501(c)(3)",
+  "sources": "Local Texas shelters",
+  "ages": "Puppies, adults and seniors",
+  "process": [
+   "Fill out the adoption application",
+   "Look through the available dogs",
+   "The rescue works to match you with the best-fit dog"
+  ],
+  "included": [
+   "microchip",
+   "vaccines",
+   "spay/neuter"
+  ],
+  "apply_url": "https://www.underdogconnection.org/services-1"
  },
  {
   "org": "Hope Rescue Ranch Inc",
@@ -28080,12 +28118,23 @@
   "donate_url": "https://hoperescueranch.org/donate",
   "animals": "Dogs, Cats",
   "email_main": "hoperescueranch@gmail.com",
-  "about": "Hope Rescue Ranch in Mabank, Texas lists adoptable pets and describes its mission and team, with volunteer and donation pages.",
+  "about": "Hope Rescue Ranch is a 501(c)(3), all-breed, no-kill rescue in Mabank, Texas that takes in overbred, dumped and abandoned animals and offers adoption, spay and neuter and training programs. Supporters who cannot adopt can sponsor an animal or e-foster it by donating. Volunteers are sought in the Southeast Dallas area.",
   "state": "TX",
   "ein": "921540100",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "nonprofit": "501(c)(3)",
+  "focus": "All-breed, no-kill rescue",
+  "services": [
+   "spay/neuter",
+   "training programs"
+  ],
+  "process": [
+   "Look at the adoptable pets",
+   "Inquire about the animal you are interested in",
+   "Complete the adoption with the rescue"
+  ]
  },
  {
   "org": "From Texas With Love",
