@@ -6465,10 +6465,21 @@
   "apply_url": "https://www.saveakittyca.org/adoption-application.html",
   "animals": "Cats",
   "nonprofit": "501(c)(3)",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-09",
+  "focus": "Homeless, abandoned and feral cats and kittens, with many seniors and special needs cats",
+  "serves": "Los Angeles area",
+  "foster_based": true,
+  "foster_url": "https://www.saveakittyca.org/fostering.html",
+  "volunteer_url": "https://www.saveakittyca.org/volunteering.html",
+  "services": [
+   "trap-neuter-return",
+   "fostering",
+   "feral cat adoption advice"
+  ],
+  "about": "Save A Kitty is a 501(c)(3) cat rescue in Canyon Country, California, with over 30 years of work in trap-neuter-return, fostering and adoption. It helps homeless, abandoned and feral cats and kittens from Los Angeles streets, and most cats it houses are seniors or have medical or behavioral needs. It no longer holds adoption events, takes adoption applications online and needs foster homes, including for bottle-fed kittens."
  },
  {
   "ein": "800431571",
@@ -6480,10 +6491,19 @@
   "services": [
    "trap-neuter-return"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-09",
+  "focus": "Cats and kittens rescued from the streets, with trap-neuter-return",
+  "nonprofit": "nonprofit",
+  "foster_based": true,
+  "apply_url": "https://4prf.org/adoption-process/",
+  "included": [
+   "spay/neuter",
+   "FIV/FeLV test"
+  ],
+  "about": "4 Paws Rescue Foundation is a cat rescue in Calabasas, California, saving cats and kittens from the streets and placing them in foster care until adoption. Its cats are spayed or neutered and tested for FIV and FeLV, and the site encourages adopting two kitties together. It also runs trap-neuter-return, cat sitting, happy tails stories and ways to help."
  },
  {
   "ein": "810645490",
@@ -14649,26 +14669,29 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "org": "OC Community Cats",
   "city": "Anaheim",
   "ein": "811273425",
   "url": "https://www.occommunitycats.com/about-us",
   "nonprofit": "501(c)(3)",
   "animals": "Cats",
-  "focus": "Community cats, trap-neuter-return and foster care",
+  "focus": "Community cats of North Orange County: spay/neuter, vaccination and rehoming",
   "serves": "North Orange County",
-  "about": "OC Community Cats is a volunteer nonprofit in Anaheim that manages community cat populations through trap-neuter-return, public education and maintained colonies. It works with the City of Anaheim code enforcement on resident complaints and supports local rescues and foster groups. Volunteers feed more than 350 cats a day in North Orange County, provide medical care to sick or injured community cats and foster recuperating and orphaned kittens.",
+  "about": "OC Community Cats is a 501(c)(3) all-volunteer group in Anaheim, California, devoted to the care of community cats in North Orange County. It does spay/neuter and vaccination through trap-neuter-return, provides food and veterinary care, and runs an adoption center with a published phone number and email. Donations fund its work and volunteers can sign up on the site.",
   "mailing": "9852 Katella Ave #290, Anaheim, CA 92804",
   "zip": "92804",
   "phone": "(714) 866-8075",
   "email_main": "admin@occommunitycats.com",
   "services": [
-   "Trap-neuter-return",
-   "Colony feeding",
-   "Medical care for community cats"
-  ]
+   "trap-neuter-vaccinate-return",
+   "food and veterinary care for community cats"
+  ],
+  "adopt_url": "https://www.occommunitycats.com/adoptions",
+  "volunteer_url": "https://www.occommunitycats.com/volunteer",
+  "donate_url": "https://www.occommunitycats.com/donate",
+  "address": "9852 Katella Ave. #290, Anaheim, CA 92804"
  },
  {
   "state": "CA",
@@ -14837,14 +14860,14 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "org": "Pet Friends & Rescue",
   "city": "Hollister",
   "ein": "770300197",
   "url": "https://www.petfriends.org/",
   "adopt_url": "https://www.petfriends.org/adoption",
-  "volunteer_url": "https://www.petfriends.org/volunteer",
+  "volunteer_url": "https://www.petfriends.org/volunteerapp",
   "donate_url": "https://www.petfriends.org/donate",
   "animals": "Dogs, Cats",
   "phone": "(831) 634-1191",
@@ -14855,7 +14878,10 @@
   "services": [
    "Pet owner resources",
    "Foster program"
-  ]
+  ],
+  "nonprofit": "nonprofit",
+  "apply_url": "https://www.petfriends.org/adoptionapplication",
+  "about": "Pet Friends and Rescue is an animal rescue in Hollister, California with an on-site office. Its website lists adoptable dogs and adoptable cats, an adoption application, an adoption spotlight, and a volunteer application, and asks for donations of time and resources."
  },
  {
   "state": "CA",
