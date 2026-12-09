@@ -14,5 +14,21 @@
   "todo_left": 0,
   "reread_left": 215,
   "note": "TX and TN have no todo rows; TN backlog 0. TX has 215 second reads still open (shared with lanes 5 and 13)."
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 11,
+  "state": "TX",
+  "step": "backlog second reads from part 71 (no todo rows in TX or TN, so no searches)",
+  "groups_checked": 10,
+  "searches": 0,
+  "records_saved": 10,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "reread_left": 148,
+  "note": "Rescue the Animals SPCA kept as is (not open for local adoptions, noted on row). TX shared lane, stopped at 10-minute cap."
  }
 ]

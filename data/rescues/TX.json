@@ -10766,10 +10766,10 @@
   "animals": "Dogs, Cats, Rabbits",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "serves": "El Paso, Doña Ana County and nearby communities",
+  "serves": "El Paso, Do\u00f1a Ana County and nearby communities",
   "phone": "+1 (915) 299-7112",
   "special": "Kitten nursery; takes bunnies when available",
-  "about": "Chihuahuan Desert Animal Shelter and Sanctuary is a no-kill, foster-based rescue in El Paso, Texas that takes in dogs, cats and bunnies, cares for them in foster homes and finds them new families. It serves El Paso, Doña Ana County and nearby communities, runs a kitten nursery and accepts owner surrenders by request. Adoptable animals are profiled with age, fee and personality notes.",
+  "about": "Chihuahuan Desert Animal Shelter and Sanctuary is a no-kill, foster-based rescue in El Paso, Texas that takes in dogs, cats and bunnies, cares for them in foster homes and finds them new families. It serves El Paso, Do\u00f1a Ana County and nearby communities, runs a kitten nursery and accepts owner surrenders by request. Adoptable animals are profiled with age, fee and personality notes.",
   "checked_on": "2026-12-09",
   "addr_pass": "2026-12-09",
   "focus": "No-kill rescue of dogs, cats and bunnies in foster homes, with a kitten nursery",
@@ -13198,18 +13198,18 @@
   "email_main": "admin@lonestarpawz.com",
   "transport": "runs transport to move foster animals, including to adopters in other states",
   "services": [
-   "CATfé",
+   "CATf\u00e9",
    "medical clinics",
    "foster program"
   ],
   "placed": "over 5,000 pets adopted",
   "facebook_url": "https://www.facebook.com/share/19NFuZ1wbw/",
   "instagram_url": "https://www.instagram.com/lsprescue/",
-  "about": "Lone Star PAWZ Rescue is a Pearland, Texas dog and cat rescue that offers adoption, fostering, volunteering and a cat cafe called the CATfé. Its site reports more than 5,000 pets adopted and several hundred adoptable pets listed, and it runs a transport program for fosters. People adopt through separate dog and cat applications, and the group takes owner surrenders of kittens and cats by form.",
+  "about": "Lone Star PAWZ Rescue is a Pearland, Texas dog and cat rescue that offers adoption, fostering, volunteering and a cat cafe called the CATf\u00e9. Its site reports more than 5,000 pets adopted and several hundred adoptable pets listed, and it runs a transport program for fosters. People adopt through separate dog and cat applications, and the group takes owner surrenders of kittens and cats by form.",
   "checked_on": "2026-12-09",
   "addr_pass": "2026-12-09",
   "foster_based": true,
-  "focus": "Dogs and cats with a CATfé and transport program",
+  "focus": "Dogs and cats with a CATf\u00e9 and transport program",
   "serves": "Pearland and the Houston area, Texas",
   "events_url": "https://www.lonestarpawz.org/event-list",
   "surrender": "Offers owner surrender for kittens and cats through a form.",
@@ -13755,8 +13755,18 @@
   "services": [
    "rehoming help for Chow Chow owners"
   ],
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "donate_url": "https://northtexaschowchowhaven.org/donation-station",
+  "included": [
+   "spay/neuter",
+   "updated vaccinations"
+  ],
+  "requirements": [
+   "experienced Chow Chow owners only for some dogs",
+   "some dogs placed only as the sole pet in a quiet home"
+  ],
+  "meet": "Contact the rescue about a listed Chow Chow to arrange meeting the dog in the Weatherford area."
  },
  {
   "state": "TX",
@@ -13771,10 +13781,33 @@
   "focus": "Pit Bulls and other pets in need",
   "serves": "Parker County, Texas",
   "services": [
-   "spay and neuter application"
+   "free spay and neuter application for local pets",
+   "help rehoming pets"
   ],
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "foster_based": true,
+  "about": "Peach Pits Animal Rescue is a Parker County rescue based in Weatherford, Texas, that helps Pit Bulls and other pets in need. It lists available dogs on its site, takes adoption applications online and runs a free spay and neuter application for local pets that can be taken to a vet in Weatherford or Springtown. Fees vary with each pet's age and vetting and are not set up to make a profit, and some adoptions need home or reference checks.",
+  "process": [
+   "Look at the available pets and contact the rescue about one.",
+   "Fill out the online adoption application.",
+   "Show a photo ID with your physical address; some pets need home checks and reference checks.",
+   "Pay the adoption fee, which varies with the pet's age and vetting, once the adoption is approved."
+  ],
+  "requirements": [
+   "photo ID showing your physical address",
+   "proof your landlord allows the pet if you rent",
+   "fenced yard preferred for large dogs",
+   "pets not adopted out as outside-only",
+   "some adoptions need home and reference checks"
+  ],
+  "home_visit": true,
+  "fees": "Vary by the age and vetting of the pet.",
+  "return_policy": "Adopters who can no longer keep a pet are asked to return it to the rescue, never abandon it.",
+  "mailing": "PO Box 2918, Weatherford, TX 76086",
+  "zip": "76086",
+  "email_main": "peachpits2014@gmail.com",
+  "adopt_area_rule": "Parker County, Texas"
  },
  {
   "state": "TX",
@@ -13793,8 +13826,9 @@
   "email_main": "godsarkanimalrescue@yahoo.com",
   "phone": "512-784-5328",
   "donate_url": "https://godsarkanimalrescue.com/portfolio/",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "foster_terms": "Foster families are described as the backbone of the rescue."
  },
  {
   "state": "TX",
@@ -13893,8 +13927,21 @@
    "trap-neuter-return"
   ],
   "paused": "Foster homes full at time of check (Dec 2026)",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "requirements": [
+   "adopter must be at least 21 to sign the adoption contract",
+   "no adoption to households with children under 7",
+   "out-of-state adoptions only when assessment and transport needs can be met"
+  ],
+  "fee_table": [
+   {
+    "who": "Cats and kittens",
+    "fee": "$100"
+   }
+  ],
+  "meet": "Each animal lives in a foster home; a volunteer answers an application within 24 hours and arranges a meeting.",
+  "adopt_area_rule": "Out-of-state adoptions only where assessment and transport requirements can be met"
  },
  {
   "state": "TX",
@@ -14061,16 +14108,43 @@
   ],
   "about": "Hearts & Paws Animal Rescue is an Abilene rescue that gets abandoned animals veterinary care and places them in homes, with a foster program, volunteer opportunities and low-cost vaccination clinics for families who cannot afford them. Adoptable animals are posted on its Facebook photo album, and its site has an adoption and foster page and a way to donate.",
   "process": [
-   "See the available animals on the rescue's listings.",
-   "Read the adoption and foster page and apply.",
-   "The rescue matches the animal with a family."
+   "Complete an adoption application online.",
+   "The rescue checks references and does a vet check, then contacts you if the application moves forward.",
+   "A volunteer performs a home check.",
+   "Sign an adoption contract and pay the adoption fee."
   ],
   "volunteer_roles": [
    "dog walking",
    "events"
   ],
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "fees": "Adult dogs $200, puppies $250, cats $150, kittens $150.",
+  "fee_table": [
+   {
+    "who": "Adult dogs",
+    "fee": "$200"
+   },
+   {
+    "who": "Puppies",
+    "fee": "$250"
+   },
+   {
+    "who": "Cats",
+    "fee": "$150"
+   },
+   {
+    "who": "Kittens",
+    "fee": "$150"
+   }
+  ],
+  "home_visit": true,
+  "foster_url": "https://www.heartsandpawsanimalrescue.org/adoption-foster",
+  "foster_terms": "The rescue provides all supplies and food when needed; fosters complete an application, a phone interview and sign a foster contract.",
+  "requirements": [
+   "references and vet check",
+   "home check by a volunteer"
+  ]
  },
  {
   "state": "TX",
@@ -14834,8 +14908,27 @@
   "mailing": "2311 Cross Timbers Rd Suite 307, Flower Mound, TX 75028",
   "zip": "75028",
   "facebook_url": "http://facebook.com/ARFOnline",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "Animal Rescue Foundation of Texas is a Flower Mound rescue that places dogs, cats, puppies and kittens through foster homes and a regular adoption center at Earthwise Pet Supply. Its site offers downloadable dog and cat adoption applications, separate dog and cat foster applications and a volunteer application with waiver, lists upcoming events and fundraisers, and points to Petfinder for animals currently available for adoption.",
+  "process": [
+   "See the available cats, dogs, kittens and puppies on the rescue's Petfinder listings.",
+   "Download and complete the dog or cat adoption application.",
+   "Meet the animal at an adoption event or the Earthwise Pet Supply adoption center."
+  ],
+  "meet": "Adoption events are held on Saturdays at Earthwise Pet Supply in Flower Mound, with other events at partner stores.",
+  "partner_locations": [
+   {
+    "name": "Earthwise Pet Supply",
+    "city": "Flower Mound"
+   }
+  ],
+  "volunteer_roles": [
+   "foster care",
+   "events"
+  ],
+  "adopt_url": "https://arftx.com/"
  },
  {
   "state": "TX",
@@ -14908,10 +15001,50 @@
   "ein": "742421563",
   "source": "irs",
   "url": "https://pawsshelter.org/",
-  "adopt_url": "https://pawsshelter.org/adopt-a-cat/",
+  "adopt_url": "https://pawsshelter.org/adopt-a-dog/",
   "animals": "Dogs, Cats",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "founded": 1986,
+  "focus": "No-kill shelter and rescue",
+  "serves": "Hays County, Texas and surrounding areas",
+  "foster_url": "https://pawsshelter.org/foster/",
+  "volunteer_url": "https://pawsshelter.org/volunteer/",
+  "events_url": "https://pawsshelter.org/events/",
+  "about": "PAWS Shelter of Central Texas is a no-kill shelter and rescue with campuses in Dripping Springs and Kyle that has worked to save vulnerable pets in Hays County and nearby areas since 1986. It places dogs, cats, puppies and kittens, relies on foster homes for animals too young or needing a break from the shelter, and lists its adoptable pets through online profiles with general dog and cat applications. The site notes a planned partnership with Austin Pets Alive.",
+  "process": [
+   "Browse the dog or cat profiles and submit an application, or send a general application.",
+   "Once the application is approved, set up a meet and greet; everyone in the household should come, and dogs meet the family's dogs.",
+   "Adopt the fully vetted pet and take it home the same day."
+  ],
+  "meet": "Meet and greets are arranged after an approved application; household members and resident dogs come for dog adoptions, people only for cats.",
+  "requirements": [
+   "everyone in the household attends the meet and greet",
+   "resident dogs meet the dog being adopted"
+  ],
+  "included": [
+   "fully vetted pets ready to go home"
+  ],
+  "hours": "Dripping Springs campus open Tuesday to Sunday 12:00pm to 5:00pm, closed Mondays",
+  "address": "2965 FM 165, Dripping Springs, TX 78620",
+  "zip": "78620",
+  "phone": "512-858-0016",
+  "email_main": "info@pawsshelter.org",
+  "partner_locations": [
+   {
+    "name": "PAWS Kyle campus",
+    "city": "Kyle"
+   }
+  ],
+  "volunteer_roles": [
+   "volunteer program",
+   "community service",
+   "fostering"
+  ],
+  "foster_terms": "Fosters provide a safe home, socialization, medical monitoring and transport to meet and greets and vet visits; PAWS supplies most food and supplies.",
+  "special": "Puppies and kittens under 5 months are placed in foster homes."
  },
  {
   "state": "TX",
@@ -14921,8 +15054,34 @@
   "source": "irs",
   "url": "https://mikeschanceanimalrescue.com/",
   "animals": "Dogs, Cats",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "email_main": "mikeschanceanimalrescue@gmail.com",
+  "apply_url": "https://mikeschanceanimalrescue.com/dogs-application.htm",
+  "foster_url": "https://mikeschanceanimalrescue.com/foster.htm",
+  "volunteer_url": "https://mikeschanceanimalrescue.com/involved.htm",
+  "donate_url": "https://mikeschanceanimalrescue.com/donate.htm",
+  "about": "Mike's Chance Animal Rescue is a small, growing volunteer rescue in Allen, Texas that takes in dogs and cats with little chance elsewhere, fosters and rehabilitates them and adopts them out after a screening process. It is named for a puppy that died young. The site has separate dog and cat adoption applications, a foster application and a sign-up for volunteer jobs such as transport, adoption fairs, vet runs and photography.",
+  "process": [
+   "Complete the dog or cat adoption application online.",
+   "The rescue screens the application, including household, yard and landlord details.",
+   "Meet the animal in a meet and greet before adoption."
+  ],
+  "volunteer_roles": [
+   "foster",
+   "transport from shelters",
+   "adoption fairs",
+   "vet appointments",
+   "photography",
+   "grooming",
+   "training",
+   "fundraising"
+  ],
+  "requirements": [
+   "landlord pet rules checked for renters",
+   "fence height and yard details reviewed"
+  ]
  },
  {
   "state": "TX",
@@ -14934,8 +15093,40 @@
   "adopt_url": "https://banderacatrescue.org/pets/",
   "animals": "Cats",
   "focus": "Feral cat spay/TNR and adoptable cats",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "foster_based": false,
+  "nonprofit": "Texas non-profit corporation",
+  "serves": "Bandera County, Texas and surrounding area",
+  "about": "Bandera County Cat Rescue and TNR is an all-volunteer Texas nonprofit in Bandera whose main work is free or low-cost spay and neuter for feral and stray cats, spaying all the females in a colony at once when funds allow. It also lists adoptable cats on its site. Adopters apply online and can ask to meet a cat, and the adoption fee covers spay or neuter, vaccinations, deworming and needed veterinary care. It is funded by private donors.",
+  "process": [
+   "Browse the available cats on the adoptable cats page.",
+   "Fill out the online adoption application.",
+   "Contact the rescue to arrange a time to meet a cat in person.",
+   "Pay the adoption fee and take the cat home."
+  ],
+  "fees": "Cats $75.",
+  "fee_table": [
+   {
+    "who": "Cats",
+    "fee": "$75"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "deworming",
+   "other necessary veterinary care"
+  ],
+  "requirements": [
+   "adopted cats must be allowed indoors",
+   "regular veterinary care",
+   "contact the rescue first if you ever need to rehome the cat"
+  ],
+  "services": [
+   "free and low-cost feral and stray cat spay/neuter",
+   "TNR colony help"
+  ]
  },
  {
   "state": "TX",
@@ -20386,7 +20577,7 @@
   "adopt_url": "https://www.casualcatcharities.org/events",
   "donate_url": "https://www.casualcatcharities.org/donate",
   "animals": "Cats",
-  "focus": "Café cat adoptions and vet bill help for cat owners",
+  "focus": "Caf\u00e9 cat adoptions and vet bill help for cat owners",
   "serves": "Cats in The Casual Cat Cafe, Euless, Texas",
   "nonprofit": "501(c)(3)",
   "email_main": "casualcatcharities@gmail.com",
@@ -20396,7 +20587,7 @@
   "instagram_url": "https://instagram.com/thecasualcatcafe",
   "services": [
    "help with vet bills for other rescues and cat owners",
-   "onsite cat food for the café"
+   "onsite cat food for the caf\u00e9"
   ]
  },
  {
