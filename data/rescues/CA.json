@@ -3080,14 +3080,21 @@
   "animals": "Dogs",
   "serves": "Kern County",
   "services": [
-   "spay/neuter clinics",
-   "transport assistance",
-   "community education"
+   "spay/neuter initiatives",
+   "transportation",
+   "networking"
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Kern County dogs: spay/neuter, transport, fostering and adoption networking",
+  "volunteer_roles": [
+   "transport",
+   "fostering",
+   "networking"
+  ],
+  "about": "Eos and the Beefs is a dog welfare group in Bakersfield, California, working to end overpopulation, abandonment and unnecessary euthanasia among Kern County's dogs. Its work covers spay/neuter initiatives, transportation, volunteering, fostering, networking and adopting. Visitors can reach it by email and see how to donate on its website."
  },
  {
   "ein": "392728257",
@@ -23561,14 +23568,16 @@
   "zip": "95762",
   "url": "https://kittyhavenrescue.com",
   "animals": "Cats",
-  "focus": "kittens",
-  "nonprofit": "501(c)(3)",
+  "focus": "Kittens and cats in foster care",
+  "nonprofit": "nonprofit",
   "phone": "650-678-5714",
   "email_main": "stacy@kittyhavenrescue.com",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "about": "Kitty Haven Rescue is a cat and kitten rescue in El Dorado Hills, California. Its website offers downloadable PDFs for available cats and kittens, an adoption application, a foster application, a volunteer request form and guidance on introducing a cat or kitten to a new environment. It asks for donations to care for and foster kittens."
  },
  {
   "ein": "822648358",
@@ -24403,12 +24412,21 @@
   "org": "Save Them Pawll",
   "city": "Los Angeles",
   "url": "https://savethempawll.com",
-  "phone": "310-916-7584",
+  "phone": "(310) 916-7584",
   "from_guess": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "animals": "Dogs, Cats",
+  "focus": "Rescue transport that moves dogs and cats from shelters to rescues and homes",
+  "nonprofit": "501(c)(3)",
+  "email_main": "info@savethempawll.com",
+  "transport": "Runs transport to move dogs from shelters, such as desert shelters, to rescues and adopters, and is building a transport app",
+  "services": [
+   "rescue transport"
+  ],
+  "about": "Save Them Pawll is a 501(c)(3) animal rescue association founded in Los Angeles, California, to save the lives of cats and dogs. Its work today centers on rescue logistics: moving dogs from shelters to rescues and homes, with an app being built to handle transport and tracking. It partners with small animal rescues and holds fundraising events."
  },
  {
   "ein": "333802114",
@@ -24587,7 +24605,7 @@
   "donate_url": "https://www.survivingcruelty.org/donate",
   "animals": "Dogs",
   "serves": "San Diego, Los Angeles, Riverside and San Bernardino counties",
-  "about": "Surviving Cruelty Animal Rescue is a dog rescue based in San Diego that serves San Diego, Los Angeles, Riverside and San Bernardino counties. Its site lists adoptable dogs, takes adoption applications and has volunteer sign-up.",
+  "about": "Surviving Cruelty Animal Rescue (SCAR) is a foster-based dog rescue in San Diego, California, and a 501(c)(3) nonprofit. It focuses on dogs that were abused, neglected, abandoned or misunderstood, giving them medical care and a chance at a home. Experienced people are encouraged to volunteer as fosters, and the site takes donations by card, Zeffy and Venmo.",
   "process": [
    "View the adoptables",
    "Apply to adopt",
@@ -24597,8 +24615,12 @@
   "from_guess": true,
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Dogs that were abused, neglected or abandoned",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "special": "Dogs coming from cruelty, neglect and abandonment"
  },
  {
   "ein": "471119172",

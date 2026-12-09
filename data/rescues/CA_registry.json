@@ -981,7 +981,8 @@
   "city": "Los Angeles",
   "ein": "393920746",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "render_done": true
  },
  {
   "name": "SCRAPYARD CATS",
@@ -2048,7 +2049,8 @@
   "city": "San Diego",
   "ein": "394081301",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "render_done": true
  },
  {
   "name": "TAILS OF MANA",
@@ -2773,7 +2775,8 @@
   "name": "EOS AND THE BEEFS COMPANY",
   "city": "Bakersfield",
   "ein": "392571219",
-  "status": "done"
+  "status": "done",
+  "render_done": true
  },
  {
   "name": "FAITH ACTION FOR ANIMALS",
@@ -6905,7 +6908,9 @@
   "name": "RUSTIC RANCH - RESCUE REHABILITATIO N REHOME",
   "city": "Ramona",
   "ein": "392856682",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "browser pass 2026-12-09: horse rescue, not dog or cat"
  },
  {
   "name": "SAVING ANIMALS & HEALING HEARTS INC",
@@ -20375,7 +20380,8 @@
   "name": "KITTY HAVEN RESCUE",
   "city": "El Dorado Hls",
   "ein": "394080823",
-  "status": "done"
+  "status": "done",
+  "render_done": true
  },
  {
   "name": "BABY KITTEN RESCUE",
@@ -24586,7 +24592,9 @@
   "name": "TAYLORS ANGELS",
   "city": "Alhambra",
   "ein": "393293291",
-  "status": "done"
+  "status": "done",
+  "render_done": true,
+  "note": "browser pass 2026-12-09: community cat TNR donations page, no adoption process; left as is"
  },
  {
   "name": "MOO HAVEN INC",
