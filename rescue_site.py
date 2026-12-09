@@ -392,6 +392,15 @@ def detail(r, kind=None, foster=False):
             f'<p>{esc(excerpt(r.get("about")))}</p>' + "".join(f'<p class="small">{b}</p>' for b in bits) + f'<p>{" &middot; ".join(links)}</p></li>')
 
 
+_LOWER_START = re.compile(r"^(Within|All|The|Most|Mainly|Primarily|Mostly|Local|Statewide|Nationwide|Parts|Much|Anywhere|Adopts|Adopters|Adoptions|Based|Areas?|Counties|Communities|Surrounding|Any|Both|Several|Many|About|Up|Around|Throughout|Across|Homes|Only|No|Not)\\b")
+
+
+def in_sentence(text):
+    """A phrase written as its own line ('Within an hour of Buffalo') reads wrongly after 'serving'; start it in lower case."""
+    t = str(text or "").strip().rstrip(".")
+    return t[0].lower() + t[1:] if _LOWER_START.match(t) else t
+
+
 def public_place(r):
     """A street address is shown only for a place the public visits: the rescue posts opening hours, or it is not run from
     foster homes. A foster-based group's address may be someone's home, so it is left off."""
@@ -791,7 +800,7 @@ def build_rescues():
         body = f"""<div class="crumbs"><a href="/">Home</a> / <a href="/{sslug}/">{sname}</a> / {esc(r['org'])}</div>
 <div class="titlerow">{kind_art(r)}<h1>{esc(r['org'])}</h1></div>
 {('<p class="small">Listed under: ' + ' &middot; '.join(f'<a href="{breed_path(k)}">{BREEDS[k]["name"]} rescues</a>' for k in r["_breeds"]) + '</p>') if r["_breeds"] else ''}
-<p class="lede">A {badge(st)} {aw} rescue in {city_link}, {sname}{(', serving ' + esc(r['serves'])) if r.get('serves') else ''}.</p>
+<p class="lede">A {badge(st)} {aw} rescue in {city_link}, {sname}{(', serving ' + esc(in_sentence(r['serves']))) if r.get('serves') else ''}.</p>
 <p>{' '.join(btns)}</p>
 <dl class="facts">{''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in facts)}</dl>
 <div class="prose"><h2>About {esc(r['org'])}</h2><p>{esc(r['about'])}</p>
