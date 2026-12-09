@@ -1297,5 +1297,19 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 7 done: no groups left. 0 todo, 0 guessed, 0 second reads in AZ and WV; no pre-read parts to write. Backlog clear."
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 7,
+  "states": [
+   "AZ",
+   "WV"
+  ],
+  "step": "backlog",
+  "groups_checked": 0,
+  "searches": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 7 done: no groups left. 0 todo rows, 0 guessed, 0 second reads in AZ and WV; all pre-read parts finished. HOLD left in place: this run's task forbids building the site."
  }
 ]
