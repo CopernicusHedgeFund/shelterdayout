@@ -9414,19 +9414,38 @@
   "foster_url": "https://www.saltydogsanctuary.com/foster",
   "donate_url": "https://www.saltydogsanctuary.com/donate",
   "email_main": "info@saltydogsanctuary.com",
-  "phone": "954-290-0510",
+  "phone": "954.290.0510",
   "animals": "Dogs",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "founded": 2000,
-  "focus": "abandoned and stray dogs",
+  "focus": "Abandoned and stray dogs placed through foster homes",
   "sources": "85 dogs rescued, about 50 from Florida and others from Georgia, Texas, California, Ohio, Arizona and Louisiana, per its own count",
   "placed": "57 adopted of 85 rescued, per the site",
-  "about": "Salty Dog Sanctuary is a volunteer-based dog rescue in Florida that takes in abandoned and stray dogs and places them through a foster-based system. The group says it has operated since 2000. Its site counts 85 dogs rescued, about 50 of them from Florida and the rest from states including Georgia, Texas and California, with 57 adopted, 13 in foster and 15 living in sanctuary care. It wants to buy land for temporary kennels. People can browse dogs on the adopt page, offer to foster, or donate.",
+  "about": "Salty Dog Sanctuary is a volunteer-based dog rescue in Florida that cares for abandoned and stray dogs and says it has worked to find them homes since 2000, always through foster homes. Every dog is spayed or neutered, up to date on vaccines and microchipped before adoption. Adopters apply online, meet the adoption team and pay a fee once approved; background checks, HOA pet rules and vet records may be needed. Its future goals include land for temporary kennels.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "included": [
+   "spay/neuter",
+   "vaccines",
+   "microchip"
+  ],
+  "requirements": [
+   "Background check",
+   "HOA pet policy check",
+   "Vet records if applicable",
+   "General application does not reserve a dog; first come, first served"
+  ],
+  "foster_terms": "The rescue covers medical expenses, food, a leash and collar, and a crate",
+  "process": [
+   "Select a dog",
+   "Complete the online application",
+   "Meet with the adoption team",
+   "Once approved, pay your adoption fee",
+   "Bring your new dog home"
+  ]
  },
  {
   "ein": "413550369",
@@ -9499,32 +9518,42 @@
   "org": "Fill The Void Rescue",
   "city": "Hollywood",
   "url": "https://fillthevoidrescue.com/",
-  "adopt_url": "https://fillthevoidrescue.com/adopt-2/available-cats/",
+  "adopt_url": "https://fillthevoidrescue.com/adopt-2/",
   "apply_url": "https://fillthevoidrescue.com/adopt-2/application-2/",
   "foster_url": "https://fillthevoidrescue.com/foster/",
   "donate_url": "https://fillthevoidrescue.com/about/support-pl-rescue/",
   "email_main": "Adopt@FilltheVoidRescue.com",
   "phone": "954-654-3606",
   "animals": "Cats",
-  "focus": "stray and feral cats: trap-neuter-return plus rescue and adoption",
+  "focus": "Stray cats and kittens through trap-neuter-return, rescue and adoption",
   "serves": "South Florida",
   "nonprofit": "501(c)(3)",
   "hours": "By appointment only",
-  "meet": "By appointment; the address is given out with an approved application or by call or text",
+  "meet": "Meet and greet at the rescue or at the adopter's home",
   "services": [
    "trap-neuter-return",
-   "foster program",
-   "flight buddy program"
+   "adopter resource guide",
+   "vaccination clinic list"
   ],
   "volunteer_roles": [
-   "remote volunteers"
+   "remote volunteers",
+   "flight buddies",
+   "fosters"
   ],
   "instagram_url": "",
-  "about": "Fill The Void Rescue is a cat rescue based in Hollywood, Florida, working to cut the stray cat population in South Florida. It traps, neuters and returns feral cats, and it takes in friendly stray and abandoned cats and kittens for adoption. Donations pay for spay and neuter surgery, vaccinations, emergency vet care, food and foster support. It runs an adoption application, a foster application and a flight buddy application, and it recruits remote volunteers from anywhere in the country.",
+  "about": "Fill The Void Rescue is a Hollywood nonprofit working to reduce South Florida's stray cat population through trap-neuter-return, rescue and adoption of cats and kittens. A single general application covers all available cats, and a volunteer reaches out within 24 hours. The rescue sends cats to cities with fewer cats through a flight buddy program in which volunteers fly with a cat and meet the adopter at the airport. It also publishes adopter resources and low-cost rabies vaccine clinic options.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "transport": "Flight buddy program: volunteers carry cats on flights to adopters in other cities, with the rescue paying airline costs and supplying kennel and supplies",
+  "process": [
+   "View the available cats",
+   "Fill out an adoption application",
+   "Schedule a meet and greet at the rescue or at your home",
+   "Think over the decision with your household",
+   "Take your new cat home"
+  ]
  },
  {
   "ein": "262312990",
@@ -9649,20 +9678,26 @@
   "donate_url": "https://www.getalifepetrescue.com/donations/",
   "email_main": "info@getalifepetrescue.com",
   "phone": "954-629-2445",
-  "mailing": "6919 Broward Blvd #183, Plantation, FL 33317",
+  "mailing": "6919 Broward Blvd, Plantation, FL 33317",
   "zip": "33317",
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
   "foster_based": true,
-  "surrender": "Surrender page on the site",
+  "surrender": "Has a Surrender page on the website",
   "services": [
-   "heartworm education",
-   "Safe for Life sanctuary"
+   "sanctuary for life",
+   "pet education"
   ],
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "founded": 2005,
+  "apply_url": "https://www.getalifepetrescue.com/application/",
+  "adopt_area_rule": "Adopters must live near Palm Beach and Broward counties",
+  "focus": "Small dogs from kill shelters, hoarding cases and owner surrenders; holistic, quality-of-life care",
+  "serves": "Palm Beach and Broward counties",
+  "about": "South Florida Pet Rescue and Rehabilitation, doing business as Get A Life Pet Rescue, is a Plantation nonprofit that has rescued dogs in Florida since 2005. It is a small-dog, foster-home-only, quality-of-life rescue that takes dogs from kill facilities, hoarding cases and owner surrenders, pays for veterinary care and rehabilitation, and adopts to qualified applicants. It has no facility and receives no grants or government funding. Adopters must live near Palm Beach and Broward counties and fill out an online application."
  },
  {
   "ein": "393320281",
@@ -9749,20 +9784,40 @@
   "apply_url": "https://doxierescue.wixsite.com/dsfh/adoption-form",
   "foster_url": "https://doxierescue.wixsite.com/dsfh/fostering",
   "email_main": "DachshundSeekingForeverHome@gmail.com",
-  "phone": "941-999-0077",
+  "phone": "(941) 999-0077",
   "animals": "Dogs",
   "breeds": [
    "Dachshund"
   ],
   "foster_based": true,
-  "focus": "dachshunds",
-  "serves": "Central Florida, other states as fosters are available",
+  "focus": "Dachshunds",
+  "serves": "Central Florida, and other states as fosters become available",
   "meet": "Foster homes and adoption events or expos; no physical shelter",
-  "about": "Dachshunds Seeking Forever Home Rescue is an all-volunteer, foster-home-based dachshund rescue in Central Florida that also works in other states when foster homes are available. It has no physical shelter and places dogs through foster homes, social media and adoption events or expos. Dogs get socialization and the veterinary care they need. The site has adoption and foster application forms, a success stories page and a donate page.",
+  "about": "Dachshunds Seeking Forever Home Rescue is an all-volunteer, foster-based dachshund rescue in Central Florida with no physical shelter. Most of its dogs come from owner surrenders, animal control shelters and other rescues, and are vetted, dewormed, heartworm tested and vaccinated before adoption. It finds homes through its foster families, social media and adoption events. Adopters complete an adoption form, which can be mailed or emailed, and go through pet and home verification.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "nonprofit": "501(c)(3)",
+  "zip": "33566",
+  "sources": "Owner surrenders, animal control shelters and other rescues",
+  "included": [
+   "deworming",
+   "heartworm test",
+   "flea and heartworm prevention",
+   "spay/neuter if needed",
+   "rabies and distemper-parvo vaccines and boosters"
+  ],
+  "requirements": [
+   "Pet verification: a vet or two personal references",
+   "Home verification"
+  ],
+  "foster_terms": "Fosters must know the dachshund breed, be at least 25 and head of household, and sign a fostering agreement",
+  "process": [
+   "Fill out the adoption form and mail or email it to the rescue",
+   "Pet verification with a vet or two personal references",
+   "Home verification"
+  ]
  },
  {
   "ein": "824948779",
@@ -9939,7 +9994,7 @@
   "volunteer_url": "https://www.happydayspetrescue.org/volunteer",
   "donate_url": "https://www.happydayspetrescue.org/donate",
   "email_main": "hdprapps@gmail.com",
-  "phone": "954-557-6934",
+  "phone": "(954) 557-6934",
   "animals": "Dogs, Cats",
   "foster_based": true,
   "volunteer_roles": [
@@ -9947,11 +10002,12 @@
    "transport",
    "pet sitting for fosters"
   ],
-  "about": "Happy Days Pet Rescue is a rescue based in Oakland Park, Florida that places cats and dogs through foster homes. Its website has an adoptable pets page with an online adoption application, plus a volunteer page asking for foster homes, transport help and pet sitting for fosters. Contact is by email and phone listed on the site. The group says it cannot help every cat and dog but works to end homelessness for the ones it can.",
+  "about": "Happy Days Pet Rescue is a small Oakland Park rescue that places cats and dogs through foster homes. Its adoptable pets page leads to a detailed adoption application used to match animals with the right homes, and its volunteer page asks for fosters, transporters and pet sitters who cover for fosters. It publishes an email address and phone number for questions and has social media pages for updates.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "apply_url": "https://www.happydayspetrescue.org/adoptions"
  },
  {
   "ein": "883357075",
@@ -9964,13 +10020,14 @@
   "phone": "954-205-0398",
   "animals": "Cats",
   "nonprofit": "501(c)(3)",
-  "special": "special-needs cats",
-  "focus": "cats, including special needs",
-  "about": "Last Chance Rescue is a 501(c)(3) cat rescue in Oakland Park, Florida. Its website has an adoptions page, an online application, a gallery, cat care information and a page about its special-needs cats. The group says it does not take cash donations so everything given can be tracked, and that 100 percent of donations go to the animals. Contact is by email or phone listed on the contact page.",
+  "special": "Special-needs cats and cat surgeries",
+  "focus": "No-kill cat shelter; special-needs cats",
+  "about": "Last Chance Rescue is a no-kill cat shelter in Oakland Park run entirely by volunteers, with unpaid board members. Its site has pages on cat care, special-needs cats, adoptions and an application, and says all proceeds go to cat surgeries and care. Interested adopters fill out the online application, and questions can go to its public email or phone.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "apply_url": "https://lastchancerescue.pet/application"
  },
  {
   "ein": "651048184",
@@ -9981,20 +10038,20 @@
   "url": "https://www.rescuedpekes.com/",
   "donate_url": "https://www.rescuedpekes.com/",
   "animals": "Dogs",
-  "focus": "small dogs, Pekingese",
+  "focus": "Pekingese through its Rescued Pekes program, and other rescued pets",
   "breeds": [
    "Pekingese"
   ],
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "founded": 2000,
-  "serves": "South Florida; networked with groups across Florida and other states",
+  "serves": "South Florida",
   "sources": "County shelter non-adoptive wards, owner death or abandonment, lost and found dogs",
-  "about": "Rescued Pets Are Wonderful is an all-volunteer 501(c)(3) dog rescue in South Florida that has been saving euthanasia-listed dogs since 2000. It focuses on small dogs, purebred or mixed, pulled from county shelters where they are on a countdown, and also helps dogs in crisis after an owner's death or abandonment. Dogs go to foster care, no-kill shelters, adoption centers or homes. Its sister site Rescued Pekes places Pekingese dogs, and the group works through social media posts and networking with other rescues in Florida and other states.",
+  "about": "Rescued Pets Are Wonderful is an all-volunteer South Florida nonprofit that has run for almost 20 years and says it has helped about 20,000 animals reach safety with volunteers, vets, shelter staff and adopters. Its smaller program, Rescued Pekes, places Pekingese and warns adopters that the breed is a lifelong commitment. The site asks for donations and describes the rescue's work with partner shelters.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09"
  },
  {
   "ein": "462601218",
@@ -10065,12 +10122,13 @@
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "ages": "dogs of all ages, sizes and breeds",
-  "foster_terms": "Rescue supplies collars, leashes, food and medical care",
-  "about": "Blessed Paws Animal Rescue is a 100 percent volunteer, foster-based dog rescue in Lake Worth, Florida. It takes in dogs of all ages, sizes and breeds that have been abandoned, abused or neglected, and places them from foster homes rather than a shelter. The rescue provides fosters with collars, leashes, food and medical care. Its site has an online adoption application, a printable application, a foster application, a gallery of happy tails, a Rainbow Bridge page and an Amazon wish list.",
+  "foster_terms": "Blessed Paws supplies collars, leashes, food and medical care; the foster gives love and gets the dog ready for a home",
+  "about": "Blessed Paws Animal Rescue is a 100 percent volunteer, foster-based dog rescue in Lake Worth that saves dogs of all ages, sizes and breeds from abandonment, abuse and neglect. Its site lists dogs available for adoption and has online adoption and foster application forms. Fosters receive collars, leashes, food and medical care from the rescue and are asked to give the dog love and prepare it for a home. It also keeps an Amazon wish list and a Rainbow Bridge page.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Dogs of all ages, sizes and breeds that were abandoned, abused or neglected"
  },
  {
   "ein": "843061238",
@@ -10081,10 +10139,10 @@
   "foster_url": "https://beyondthepackart.wixsite.com/beyondthepackanimalr/foster",
   "donate_url": "https://beyondthepackart.wixsite.com/beyondthepackanimalr/donate",
   "events_url": "https://beyondthepackart.wixsite.com/beyondthepackanimalr/events",
-  "animals": "Dogs, Rabbits, Ferrets, Birds",
+  "animals": "Dogs, small animals",
   "foster_based": true,
-  "serves": "Fort Myers area, Florida",
-  "trial_adoption": "2 week trial period before signing the adoption contract",
+  "serves": "Fort Myers, Florida area",
+  "trial_adoption": "2-week trial period before the contract is signed",
   "meet": "Meet and greet set up after the application is approved; not open to the public because it operates from a home",
   "included": [
    "vaccines",
@@ -10092,18 +10150,20 @@
    "heartworm prevention",
    "microchip"
   ],
-  "special": "keeps some unadoptable or medical animals as sanctuary residents for life",
-  "about": "Beyond the Pack Animal Rescue Team and Sanctuary is a foster-based rescue near Fort Myers, Florida that takes in dogs, rabbits, ferrets and birds. It does not house animals in a facility and is not open to the public because it works from a home, so it relies on foster homes and supplies everything fosters need. A few animals considered unadoptable or with health conditions stay in its care for life as sanctuary animals. Its mission includes rescue, education, networking and promoting spay and neuter programs. Adoptable pets are posted on its Facebook page.",
+  "special": "Sanctuary animals that are unadoptable or have health conditions stay for life",
+  "about": "Beyond the Pack Animal Rescue Team and Sanctuary is a foster-based rescue near Fort Myers that helps dogs, rabbits, ferrets, birds and other animals, with no facility open to the public. Adopters apply for a specific pet; once approved they meet the animal and, if it is a match, take it home for a two-week trial before signing the contract. Adoption fees cover vaccines, spay or neuter, heartworm prevention and a microchip. Some unadoptable animals stay in sanctuary care for life.",
   "process": [
-   "Apply for a specific pet you want to adopt",
-   "A volunteer processes the application",
-   "Meet and greet after approval",
-   "Take the pet home for a 2 week trial, then sign the contract"
+   "Fill out an application for the specific pet",
+   "A volunteer reviews the application",
+   "Meet and greet once approved",
+   "Two-week trial period at home",
+   "Sign the adoption contract"
   ],
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "email_main": "beyondthepack_art@yahoo.com"
  },
  {
   "ein": "800204675",
@@ -10115,13 +10175,14 @@
   "animals": "Dogs",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "serves": "Bradenton, Sarasota and Venice area",
-  "surrender": "Receives owner surrender requests but is limited by the number of foster homes",
-  "about": "Underdog Rescue of Florida is an all-volunteer 501(c)(3) dog rescue serving the Bradenton, Sarasota and Venice area. It has no shelter, and every dog lives in a foster home until a family is found, so the number of dogs it can save depends on the number of foster homes. The group reports a sharp rise in owner surrender requests and is asking for more fosters. Donations go toward vetting, safety and comfort. The site has online adoption and foster applications.",
+  "serves": "Bradenton, Sarasota and Venice, Florida; does not adopt out of state",
+  "surrender": "Seeing a sharp increase in owner surrender requests",
+  "about": "Underdog Rescue of Florida is an all-volunteer dog rescue in Bradenton with no shelter; every dog lives in a foster home in the Bradenton, Sarasota and Venice area. The group says the number of dogs it can save is limited by the number of foster homes and reports a sharp rise in owner surrender requests. Adoption applications ask which dog you want, and the rescue does not adopt out of state. A separate foster application asks about household, experience and time frames.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "adopt_area_rule": "Does not adopt out of state"
  },
  {
   "ein": "412676841",
@@ -10197,19 +10258,41 @@
   "focus": "critical medical, hospice and specially-abled dogs",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "serves": "Foster homes in Volusia, Seminole, Orange, Osceola and Lake counties, Florida",
-  "special": "critical medical, hospice, specially-abled dogs",
+  "serves": "Central Florida: Volusia, Seminole, Orange, Osceola and Lake counties",
+  "special": "Critical medical, hospice and specially-abled dogs",
   "services": [
    "resource list for low-cost vet care, spay/neuter, training and financial help",
    "pet owner resources"
   ],
-  "paused": "Not accepting new dogs into care at this time (seen 2026-12-05)",
+  "paused": "Not accepting new dogs or new volunteers (seen 2026-12-09)",
   "surrender": "Does not offer surrender intervention directly and often has no foster space; refers owners to resources and a no-kill shelter search",
-  "about": "METTA Rescue Family is a 501(c)(3), all-breed, foster-based dog rescue run by donations and volunteers, with a focus on critical medical, hospice and specially-abled dogs. Its foster homes are normally in Volusia, Seminole, Orange, Osceola and Lake counties in Florida, and the group works with other rescues, shelters and the central Florida community. At the time of reading it was not accepting new dogs. The site lists adoptable dogs, pups in progress, hospice dogs, happy tails and a set of resources for pet owners.",
+  "about": "METTA Rescue Family is an all-breed, foster-based dog rescue in Orange City focused on critical medical, hospice and specially-abled dogs, with foster homes across Volusia, Seminole, Orange, Osceola and Lake counties. The site says it is not taking in new dogs or volunteers at this time. Adopters fill out a screening form and must live in central Florida and be at least 23, with a home check, reference check and a meet and greet. Fees are $100 for adults and $200 for puppies.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "adopt_area_rule": "Adopters must live in central Florida, preferably within an hour of Lake Mary",
+  "fees": "$100 adult dogs, $200 puppies under 1 year",
+  "requirements": [
+   "Adopters at least 23 years old",
+   "Home check",
+   "Reference verification",
+   "Meet and greet with all family members including pets",
+   "Homeownership for bully breed adoptions"
+  ],
+  "home_visit": true,
+  "included": [
+   "spay/neuter",
+   "medical clearance",
+   "preliminary vaccinations",
+   "registered microchip"
+  ],
+  "process": [
+   "Fill out the adoption screening form",
+   "Reference verification",
+   "Home check",
+   "Meet and greet with all family members, including pets"
+  ]
  },
  {
   "ein": "413606623",
@@ -10471,22 +10554,25 @@
   "zip": "32082",
   "animals": "Cats",
   "serves": "North Florida",
-  "about": "Love Me True Rescue is a North Florida cat rescue in Ponte Vedra Beach that rescues, rehabilitates and finds forever homes for kittens and cats. It says it provides a safe and stress-free home for kittens and cats before adoption and invites visitors to its Palm Valley Road location. The website lists adoptable cats and has pages for donating, volunteering and contacting the group by email.",
+  "about": "Love Me True Rescue is a North Florida cat rescue in the Ponte Vedra area that rescues, rehabilitates and finds homes for cats. Most of its cats live in a cage-free communal shelter and kittens live in spacious pens, with a focus on health care and socialization. Because space is limited, the shelter does not accept drop-offs under any circumstances. Adoptable cats are listed online and visitors are invited to come and meet them.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "adopt_url": "https://lovemetruerescue.org/adoptable-cats",
+  "focus": "Cats and kittens in a cage-free communal shelter",
+  "meet": "Visitors are invited to come to the shelter to meet cats; the shelter does not accept drop-offs"
  },
  {
   "ein": "472553533",
   "org": "Sunshine State Animal Rescue",
   "city": "Navarre",
   "url": "https://sunshinestateanimalrescue.org/",
-  "adopt_url": "https://sunshinestateanimalrescue.org/",
+  "adopt_url": "https://sunshinestateanimalrescue.org/application",
   "mailing": "PO Box 5211, Navarre, FL 32566",
   "zip": "32566",
   "email_main": "SSAR2015@outlook.com",
-  "animals": "Dogs, Cats",
+  "animals": "Dogs",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "founded": 2015,
@@ -10496,11 +10582,23 @@
    "education on animal care",
    "placement of service, therapy and emotional support animals"
   ],
-  "about": "Sunshine State Animal Rescue is an all-volunteer, no-kill, foster-home-based rescue in Navarre, Northwest Florida, started in 2015. It offers sanctuary and rehoming for shelter animals and has a second purpose of putting working dogs back into working homes, including assessing candidates for service, therapy and emotional support roles. All care depends on donations and nobody is paid. The site has an application, a page explaining how its process works, a gallery and ways to help, and the group is always looking for volunteers and fosters.",
+  "about": "Sunshine State Animal Rescue is a no-kill, foster-based, all-volunteer dog rescue in the Navarre area of Northwest Florida, started in 2015. Dogs come from local shelters, owners who cannot keep them and unclaimed strays, and a licensed vet evaluates every dog at intake before it goes to a foster home. Dogs are microchipped, vaccinated, spayed or neutered and heartworm tested, and the rescue also assesses potential working dog candidates. Adoption, foster and owner surrender applications are on its website.",
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "apply_url": "https://sunshinestateanimalrescue.org/application",
+  "surrender": "Has an owner surrender application; it does not guarantee the dog will be taken",
+  "included": [
+   "microchip",
+   "deworming",
+   "age-appropriate vaccines",
+   "spay/neuter",
+   "heartworm test",
+   "flea, tick and heartworm prevention"
+  ],
+  "sources": "Local shelters, owner surrenders and unclaimed strays",
+  "focus": "Shelter dogs, including working dog candidates"
  },
  {
   "ein": "272752304",
