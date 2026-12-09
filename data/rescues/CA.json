@@ -2283,14 +2283,25 @@
   "sources": "San Bernardino City Animal Shelter dogs past their due-out date, strays and owner surrenders",
   "about": "Angels for Animals is a California 501(c)(3) dog and cat rescue in the Alta Loma and Rancho Cucamonga area that pulls animals from the San Bernardino City Animal Shelter, along with strays and owner surrenders. It considers any animal past its due-out date at risk of euthanasia. Rescued dogs live in foster homes where they are rehabilitated, socialized and given the medical treatment they need before being placed in a permanent home. Adoptable pets are listed through an online adoption page.",
   "process": [
-   "Browse the adoptable dogs and cats on the Adopt a Dog/Cat page",
-   "Contact the rescue by email or phone about an animal",
-   "Rescue places the animal from its foster home into a permanent home"
+   "Fill out the adoption application for the dog or cat you want",
+   "A team member reviews it and contacts you to set up a meet and greet",
+   "If the meet goes well, a house check confirms the home is safe for the pet",
+   "Sign the adoption contract for the pet's age group (puppy, adult or senior)"
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "home_visit": true,
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "vaccinations"
+  ],
+  "ages": "Puppies (8 weeks to 1 year), adults (1 to 7 years), seniors (7+ years)",
+  "foster_url": "https://angelsforanimalsrescue.org/",
+  "facebook_url": "https://www.facebook.com/aforarescue/",
+  "instagram_url": "https://www.instagram.com/angelsforanimalsrescue/"
  },
  {
   "ein": "330556497",
@@ -2416,14 +2427,28 @@
   "serves": "Southern California",
   "about": "Scottish Terrier Rescue of Southern California is a volunteer nonprofit breed rescue that finds homes for Scotties who become homeless in Southern California. It helps any Scottish Terrier in need and provides temporary foster care and medical attention when required before placement. The site has an FAQ page on waiting lists and puppies, a contact form that also points inquirers toward reputable breeders, and a forms page. Dogs are placed with the best fit for each Scottie.",
   "process": [
-   "Read the FAQs about the waiting list",
-   "Contact the rescue through the contact form or email",
-   "Rescue places each Scottie with the best-fit home"
+   "Fill out the adoption form on the Forms page",
+   "Complete a phone interview",
+   "When a Scottie becomes available, sign a written adoption agreement",
+   "Take your Scottie home after the rescue matches the best-fit dog"
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "Adoption fee varies by dog and covers costs such as shelter fees, grooming, veterinary care, food and travel",
+  "included": [
+   "grooming",
+   "spay/neuter",
+   "vaccinations"
+  ],
+  "ages": "Mostly adults, about 1 to 10 years old; puppies are rarely available",
+  "sources": "Mostly owner surrenders, plus some Scotties from Southern California shelters",
+  "requirements": [
+   "phone interview for all adopters",
+   "written adoption agreement",
+   "adoption form under Forms"
+  ]
  },
  {
   "ein": "331304997",
