@@ -1622,5 +1622,18 @@
   "skipped": 2,
   "todo_left": 0,
   "note": "2 second reads (EIN 273193425, 851499201) have empty pre-read pages, left as is; 383 thin records still in enrich list"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "CA",
+  "step": "lane 2 shared-state run: browser pass",
+  "groups_checked": 3,
+  "records_saved": 2,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 1,
+  "todo_left": 0,
+  "note": "CA no todo; completed 813117817 and 813503227 from browser-pass parts; 813277870 is a parked domain, left as is; 66 browser-pass rereads and 297 enrich records still left"
  }
 ]
