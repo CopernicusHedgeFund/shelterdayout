@@ -491,7 +491,8 @@
   "name": "KITTYMOMS RESCUE ORGANIZATION",
   "city": "Kalispell",
   "ein": "454867651",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "TOBYS LEGACY EQUINE RESCUE AND SANCTUARY INC",
@@ -542,7 +543,8 @@
   "city": "Billings",
   "ein": "462425453",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "BEAVERHEAD ANIMAL SHELTER",
@@ -842,7 +844,8 @@
   "name": "RESCUING CUJO",
   "city": "Superior",
   "ein": "811241408",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ALL HEARTS RESCUE",
@@ -871,7 +874,8 @@
   "name": "FRECKLES AND TOMCAT RESCUE",
   "city": "Hardin",
   "ein": "814060619",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SAVING ANIMALS FROM EUTHANASIA",
@@ -945,7 +949,8 @@
   "name": "PAWS TO PEAKS RESCUE LLC",
   "city": "Clancy",
   "ein": "831410562",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "NOCHICHIHUAN INC",
@@ -1223,7 +1228,8 @@
   "name": "HEIDIS KITTEN RESCUE",
   "city": "Stevensville",
   "ein": "932858842",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ADOPT-A-BULL UNDERDOGS",
@@ -1260,7 +1266,9 @@
   "name": "MONTANA ADVOCATS",
   "city": "Missoula",
   "ein": "991191908",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "ARK ANIMAL TRANSPORT AND RESCUE",

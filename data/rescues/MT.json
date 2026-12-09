@@ -115,8 +115,15 @@
   ],
   "state": "MT",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "partner_locations": [
+   {
+    "name": "Petco Kalispell",
+    "city": "Kalispell",
+    "when": "Monthly adoption days; cats also kept in cages in the store"
+   }
+  ]
  },
  {
   "ein": "811241408",
@@ -133,8 +140,13 @@
   "about": "Rescuing Cujo is a dog rescue in Superior, Montana that takes in abused, neglected and abandoned dogs and houses them in foster homes or at its facility until a home is found. It accepts dogs of any size or breed and was named to show that dogs with a scary reputation can be adopted. Its site invites people to adopt a rescue dog, foster, or donate, and gives a PO Box and phone number for contact.",
   "state": "MT",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Look at the dogs available for adoption on the site",
+   "Fill out the adoption application",
+   "Contact the rescue at its listed email or phone"
+  ]
  },
  {
   "ein": "814060619",
@@ -155,8 +167,13 @@
   "about": "Freckles and Tomcat Rescue is a volunteer-run non-profit animal rescue in Hardin, Montana, founded in 2016. It rescues, rehabilitates and rehomes needy animals and hosts several free spay and neuter clinics each year to cut overpopulation. The website offers adoption, foster and surrender forms, and adoptable animals are shown through the group's Facebook posts.",
   "state": "MT",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Look at the adoptable animals on the site and its Facebook page",
+   "Submit the online adoption application"
+  ],
+  "surrender": "Has an online surrender form"
  },
  {
   "ein": "831410562",
@@ -213,8 +230,10 @@
   ],
   "state": "MT",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "pawstopeaksrescue@gmail.com",
+  "apply_url": "https://www.pawstopeaksrescue.com/applyhere"
  },
  {
   "ein": "844234093",
@@ -308,8 +327,12 @@
   "about": "Heidi's Kittens is a small foster-based cat rescue in Stevensville, Montana, started in the summer of 2021 by a woman who had fostered kittens and helped transport dogs. It gives kittens and cats a second chance, fixes every cat before adoption, and uses adoption fees and donations for vet bills, medicine, food, litter and gas. Its adopt page profiles long-term residents such as shy cats, and points to its Facebook page for current cats.",
   "state": "MT",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "See adoptable cats on the adopt page and the rescue's Facebook page",
+   "Contact the rescue with what you are looking for; it replies as soon as possible"
+  ]
  },
  {
   "ein": "991160859",
@@ -467,8 +490,9 @@
   "transport": "Does not ship or transport dogs",
   "state": "MT",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://www.rezdogrescueofmontana.com/adopt"
  },
  {
   "ein": "710968906",

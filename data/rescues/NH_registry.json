@@ -157,7 +157,9 @@
   "city": "Salem",
   "ein": "392207334",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "enrich: pages give no adoption steps"
  },
  {
   "name": "SALEM ANIMAL RESCUE LEAGUE",
@@ -790,7 +792,8 @@
   "city": "Goshen",
   "ein": "393046099",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "NEW ENGLAND K9 SEARCH AND RESCUE",
@@ -827,7 +830,9 @@
   "name": "GRANITE STATE DOG RECOVERY",
   "city": "Hooksett",
   "ein": "453126509",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: mainly lost-dog recovery; pages give no adoption steps"
  },
  {
   "name": "MONADNOCK KITTY RESCUE AND ADOPTION",
