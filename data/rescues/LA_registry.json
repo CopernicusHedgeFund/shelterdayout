@@ -363,7 +363,9 @@
   "name": "SAVED BY GRACE ANIMAL RESCUE",
   "city": "Shreveport",
   "ein": "821481709",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages add nothing further"
  },
  {
   "name": "SB COMMUNITY CAT ASSISTANCE PROJECT",
@@ -480,7 +482,8 @@
   "name": "K9 ROUGE RESCUE",
   "city": "Baton Rouge",
   "ein": "862060763",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "LICKING FOR LOVE INC",
@@ -853,7 +856,9 @@
   "name": "LAKE CHARLES PIT BULL RESCUE",
   "city": "Lake Charles",
   "ein": "274078570",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved page was empty"
  },
  {
   "name": "TESSA AND COMPANY ANIMAL RESCUE",
@@ -1577,7 +1582,9 @@
   "name": "ROCKERS RESCUE",
   "city": "Greenwood",
   "ein": "475114853",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: pages give no organisation email or application link"
  },
  {
   "name": "SHOOKE UNLEASHED ANIMAL RESCUE",
@@ -1682,7 +1689,9 @@
   "name": "LIFE 4 PAWS",
   "city": "Napoleonville",
   "ein": "954827495",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved page was empty"
  },
  {
   "name": "WOMAN S BEST FRIEND INC",
@@ -1820,7 +1829,8 @@
   "name": "MEOWWOOF ANIMAL COLLECTIVE & CAFE",
   "city": "Carencro",
   "ein": "333526606",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "KITTY CITY SOS CHARITABLE FOUNDATION",
@@ -1966,7 +1976,8 @@
   "name": "CANE HAVEN",
   "city": "Jefferson",
   "ein": "830719968",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "GODS PAWS RESCUE AND SHELTER",
@@ -2229,7 +2240,8 @@
    "swampypaws.blogspot.com (2011 blog, unverified)"
   ],
   "reread_done": true,
-  "note": "blog last posted 2015; current details on its Facebook page"
+  "note": "enrich: old blog pages, no adoption steps",
+  "enrich_done": true
  },
  {
   "name": "LAMA ANIMAL RESCUE AND SUPPORT SERVICES",
@@ -2259,7 +2271,9 @@
   "name": "ACADIANA HUMANE SOCIETY INC",
   "city": "Sunset",
   "ein": "721468289",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "enrich: saved page is a short stub"
  },
  {
   "name": "LOST BALL CANINE RESCUE",
