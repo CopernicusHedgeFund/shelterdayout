@@ -18,8 +18,36 @@
   "about": "Kingdom Animal Shelter is a limited-admission cat shelter in St. Johnsbury, Vermont. Its website lists available cats, a happy tails section, surrender information and low-cost spay and neuter information, and offers foster and volunteer sign-ups. It raises money through events, sales, memorial tree lights, condo sponsorship and an online store, and publishes cat care articles.",
   "state": "VT",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "fees": "Kittens (3-12 months) $145; adult cats (1-8 years) $125; senior cats (9+ years) $75",
+  "fee_table": [
+   {
+    "who": "Kittens (3-12 months)",
+    "fee": "$145"
+   },
+   {
+    "who": "Adult cats (1-8 years)",
+    "fee": "$125"
+   },
+   {
+    "who": "Senior cats (9+ years)",
+    "fee": "$75"
+   }
+  ],
+  "included": [
+   "physical exam",
+   "deworming and defleaing",
+   "spay/neuter",
+   "rabies and distemper vaccinations",
+   "feline leukemia and FIV test",
+   "microchip"
+  ],
+  "address": "1161 Portland St, St. Johnsbury, VT 05819",
+  "zip": "05819",
+  "hours": "Regular adoption hours on most Saturdays; private visits by appointment",
+  "facebook_url": "https://www.facebook.com/KingdomAnimalShelter",
+  "special": "barn cat program for cats not suited to be house cats"
  },
  {
   "ein": "020795513",
@@ -120,8 +148,9 @@
   "about": "Good Karma Rescue Inc. is an animal rescue in Middlesex, Vermont whose mission is to rescue and give refuge to abandoned, stray and neglected animals and find them permanent homes with a lifetime commitment to care, gentle training, exercise and regular vet care. Its website lists available dogs, animals and successes, and an adoption page with FAQs.",
   "state": "VT",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_terms": "Looking for foster homes; contact by email"
  },
  {
   "ein": "261862470",
@@ -327,8 +356,13 @@
   "about": "Greta's Wish Animal Welfare is a Vermont group in Lyndonville whose mission is to eliminate euthanasia of homeless dogs and cats in shelters, mainly by funding neuter and spay efforts and promoting shelter adoption. Its adopt page features individual pets, there is an adoption interest application, and it runs Greta's Food Cupboard for pet owners.",
   "state": "VT",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "greta@gretaswishanimalwelfareinc.org",
+  "phone": "(802) 397-8085",
+  "mailing": "PO Box 1004, Lyndonville, VT 05851",
+  "zip": "05851",
+  "hours": "Monday-Friday 9am-5pm (office)"
  },
  {
   "ein": "884024171",
