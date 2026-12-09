@@ -139,11 +139,16 @@
   "url": "https://www.savedbyawhiskerrescue.com",
   "animals": "Cats",
   "foster_based": true,
-  "focus": "Cats, volunteer-run",
+  "focus": "Foster-based no-kill cat rescue",
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Saved By a Whisker Rescue is a volunteer-run, no-kill 501(c)(3) cat rescue in Eagan, Minnesota. It has no physical shelter and no paid staff: its cats live in foster homes until they are adopted. Every animal is spayed or neutered before adoption, and all adoption fees and donations go back into rescuing more cats. The group says it always needs foster homes, adopters and donations, and that fostering with it is free of cost to the foster.",
+  "nonprofit": "501(c)(3)",
+  "included": [
+   "spay/neuter"
+  ]
  },
  {
   "ein": "263844573",
@@ -330,8 +335,15 @@
   "url": "https://pawsitivetalesrescue.com",
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Pawsitive Tales Rescue is an animal rescue based in Sartell that works to rescue and rehabilitate animals in Central Minnesota. Its site describes medical care for animals, foster homes as the base of its rescue work, and adoption that connects animals with their people. It also lists a bulletin board and events page, a team page and available animals, and asks supporters to foster, adopt or donate.",
+  "focus": "Central Minnesota animal rescue with foster homes",
+  "mailing": "PO Box 1, Sartell, MN 56377",
+  "zip": "56377",
+  "email_main": "PawsitiveTalesRescue@gmail.com",
+  "phone": "651-441-9124",
+  "foster_based": true
  },
  {
   "ein": "393779466",
@@ -343,12 +355,29 @@
   "events_url": "https://www.nordicretreatandrescue.org/events",
   "email_main": "nordicretreatandrescue@gmail.com",
   "animals": "Dogs",
-  "focus": "Nordic and Spitz breeds",
+  "focus": "Nordic and spitz breeds (Samoyeds, Siberian Huskies, Alaskan Malamutes)",
   "founded": 2025,
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Nordic Retreat and Rescue is a 501(c)(3) dog rescue in the Minneapolis area, established in August 2025, that rescues and resocializes Nordic and spitz breeds such as Samoyeds, Siberian Huskies and Alaskan Malamutes. It currently runs as a foster-based rescue and plans a physical location later for classes, events and therapeutic experiences. It accepts adoption, foster, foster-to-adopt and owner surrender applications through its site.",
+  "foster_based": true,
+  "nonprofit": "501(c)(3)",
+  "breeds": [
+   "Samoyed",
+   "Siberian Husky",
+   "Alaskan Malamute"
+  ],
+  "phone": "651-509-7515",
+  "mailing": "PO Box 391, Anoka, MN 55303",
+  "zip": "55303",
+  "surrender": "Offers an owner surrender application",
+  "services": [
+   "dog therapy",
+   "classes (planned)"
+  ],
+  "trial_adoption": "Foster-to-adopt application offered"
  },
  {
   "ein": "393820686",
@@ -1017,8 +1046,13 @@
   "url": "https://www.gloriouspurrpose.com",
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "animals": "Dogs, Cats",
+  "foster_based": true,
+  "adopt_url": "https://www.petfinder.com/member/us/mn/burnsville/glorious-purrpose-animal-rescue-inc-mn518/",
+  "paused": "Site says it is on a hiatus from fostering and cannot take new animals (seen 2026-12-09)",
+  "about": "Glorious Purrpose Animal Rescue in Burnsville, Minnesota is a foster-based rescue whose site currently says it is taking a hiatus from fostering and cannot take new animals. The page says donations are not needed at this time and its GoFundMe has been frozen. It still links its animals on Petfinder and has a Facebook group and wish list."
  },
  {
   "ein": "933456776",
@@ -1027,8 +1061,15 @@
   "url": "https://www.finalchanceanimalrescue.org/",
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Final Chance Animal Rescue is a rehabilitation-first dog rescue that operates out of Blaine Kennels in Blaine, Minnesota. It mainly takes dogs with behavioral concerns from other rescue organizations and, when it has room, euthanasia-listed dogs from local shelter partners. It is not a quick-turn rescue: dogs stay at least a year and go through training or rehabilitation before adoption. The site recruits volunteers, including a foster coordinator.",
+  "animals": "Dogs",
+  "focus": "Behavioral rehabilitation dogs",
+  "special": "Dogs with behavioral concerns",
+  "sources": "Other rescue organizations and euthanasia-listed dogs from local shelter partners",
+  "volunteer_url": "https://www.finalchanceanimalrescue.org/volunteer",
+  "donate_url": "https://www.finalchanceanimalrescue.org/donate"
  },
  {
   "ein": "991417290",
@@ -1070,8 +1111,9 @@
   "focus": "Neglected, unwanted and surrendered animals; sanctuary for those that cannot be rehomed",
   "state": "MN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "about": "Salem's Acres in Hinckley, Minnesota describes itself as a rescue and sanctuary for neglected, unwanted and surrendered animals. Its site says it rescues and rehabilitates animals, tries to find loving homes for as many as it can, and keeps animals that cannot be placed in a sanctuary program for the rest of their lives. The pre-read pages give no adoption steps, fees or contact details."
  },
  {
   "ein": "994731362",
@@ -2613,21 +2655,22 @@
   "city": "Jackson",
   "ein": "332270067",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "foster_based": true,
   "url": "https://www.darcidogsanctuary.org/",
   "volunteer_url": "https://www.darcidogsanctuary.org/volunteer",
   "donate_url": "https://www.darcidogsanctuary.org/donate",
   "animals": "Dogs",
-  "focus": "Emergency placement, canine hospice and boarding for active military members",
+  "focus": "Emergency care, canine hospice and military boarding",
   "nonprofit": "501(c)",
-  "about": "DarciDog Sanctuary is a volunteer-run dog sanctuary in rural Jackson, Minnesota. It offers a safe place for pets that need emergency placement, canine hospice care in a quiet one-level home setting with a veterinary team, and extended boarding for the pets of active military members. It also works toward long-term placement when a dog needs a new home, and its site lists dogs placed in forever homes and an adoption application.",
+  "about": "DarciDog Sanctuary in Jackson, Minnesota is a volunteer-run 501(c) group that gives dogs a safe place in times of need. Its site lists emergent pet care, canine hospice and boarding for active military members as its main services, alongside a page of dogs in its care and dogs placed in forever homes. People can use its Get Involved page to offer to foster, adopt or volunteer, and an adoption application is linked there.",
   "services": [
+   "emergency pet care",
    "canine hospice",
-   "emergency pet placement",
-   "boarding for active military"
+   "boarding for active military members"
   ],
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "special": "Canine hospice"
  },
  {
   "state": "MN",
@@ -2927,17 +2970,25 @@
   "city": "Monticello",
   "ein": "411956351",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "foster_based": true,
   "url": "https://www.homewardboundrescue.com/",
   "adopt_url": "https://www.homewardboundrescue.com/adopt",
   "foster_url": "https://www.homewardboundrescue.com/foster",
   "animals": "Dogs, Cats",
-  "focus": "No-kill rescue working with local shelters and other rescues",
+  "focus": "No-kill dog rescue, mixed breeds and puppies",
   "nonprofit": "501(c)(3)",
-  "about": "Homeward Bound Dog Rescue in Monticello, Minnesota is a private no-kill 501(c)(3) that rescues and rehomes dogs, with some cats and kittens also listed. It works with local shelters and other rescue organizations to find dogs in need, gives them medical attention and training, and keeps a list of foster homes needed for specific animals. People apply online to adopt, and the rescue relies on donors and volunteers.",
+  "about": "Homeward Bound Dog Rescue in Monticello, Minnesota describes itself as a no-kill rescue that rehomes dogs, working with local shelters and other rescues to find dogs in need and give them medical care. Its adoptable list showed 47 animals at the time of the read, mostly dogs plus an occasional cat, with many in foster homes. Neutering is included in the fee for young animals, and adopters apply online and can also apply to foster.",
   "email_main": "rescue@homewardboundrescue.com",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://www.homewardboundrescue.com/application/dog",
+  "sources": "Local shelters and other rescue organizations",
+  "process": [
+   "Browse the adoptable animals on the site",
+   "Fill out the online dog (or cat) application",
+   "Rescue contacts you about the match",
+   "Neuter surgery included for young animals, done by a set deadline"
+  ]
  },
  {
   "state": "MN",
@@ -3034,7 +3085,7 @@
   "city": "Maple Grove",
   "ein": "263060303",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "foster_based": true,
   "url": "https://www.theadoptapetshop.org/",
   "nonprofit": "501(c)(3)",
@@ -3042,7 +3093,36 @@
   "animals": "Cats",
   "focus": "Support for partner rescues, trap-neuter-return and specialized cat and kitten foster homes",
   "about": "S.O.S. Rescue Relief is a Minnesota nonprofit started in 2012 that ran a retail adoption center in Plymouth called The Adopt-A-Pet Shop until closing it in July 2020. Since then it has worked with partner rescues, supports trap-neuter-return of community cats across Minnesota, and places fragile, sick and unsocialized cats and kittens in specialized foster homes. Its website still carries adoptable pet and adoption fee pages.",
-  "addr_pass": "2026-12-08"
+  "addr_pass": "2026-12-08",
+  "adopt_url": "https://www.theadoptapetshop.org/adopt",
+  "donate_url": "https://www.theadoptapetshop.org/donate",
+  "email_main": "s.o.s.rescuerelief@gmail.com",
+  "facebook_url": "https://www.facebook.com/AdoptAPetShop",
+  "instagram_url": "https://www.instagram.com/adoptapet_mn/",
+  "fees": "Adoption fees range from $150 to $275, depending on the cat or kitten's age and health",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "deworming",
+   "topical flea treatment",
+   "microchip"
+  ],
+  "meet": "After an application is approved, adopters meet the cat at its foster home.",
+  "process": [
+   "Browse the available cats and kittens, or its partner rescues' pets on Petfinder",
+   "Email to ask for an adoption application and send it back for volunteer review (up to 3 days)",
+   "Meet and greet the cat at its foster home",
+   "Take 24 hours to decide",
+   "Sign the adoption contract, pay the fee and take the cat home"
+  ],
+  "surrender": "Does not take owner surrenders or strays; it only takes animals from partner groups and shelters",
+  "sources": "Homeless pets from partner rescue groups and shelters",
+  "services": [
+   "trap-neuter-return support for community cats",
+   "community education",
+   "foster support for partner rescues"
+  ],
+  "special": "Fragile, sick and unsocialized cats and kittens"
  },
  {
   "state": "MN",
@@ -3527,12 +3607,12 @@
   "foster_url": "https://www.healingpawsrescue.com/fostering/",
   "animals": "Dogs",
   "foster_based": true,
-  "focus": "Dogs from high-kill shelters, with a therapy dog program",
+  "focus": "Foster-based dog and puppy rescue with therapy dogs",
   "sources": "High-kill shelters in any state, transported to Minnesota",
   "transport": "Based in Minnesota and transports dogs from any state",
   "email_main": "info@healingpawsrescue.com",
   "phone": "651-334-9223",
-  "about": "Healing Paws Rescue is a Minnesota dog rescue that takes adoptable and treatable dogs from high-kill shelters, transporting them from any state. It has no shelter building, so every dog stays in a private foster home while it is rehabilitated and prepared for adoption. Volunteers handle roles such as events, training and behavior, vetting, transport and spay and neuter, and the group also lists a therapy dogs program.",
+  "about": "Healing Paws Rescue in St. Paul Park, Minnesota is a foster-based dog rescue. Its site has an adoptable dogs and puppies page, separate adoption, fostering and volunteer applications, a therapy dogs page and an online store. The group explains that it uses foster homes so it can learn each dog's personality and needs and prepare the dog for a permanent home, and it recruits foster owners because it has no large facility.",
   "process": [
    "Look through the adoptable dogs",
    "Fill out the adoption application",
@@ -3542,20 +3622,23 @@
   "state": "MN",
   "ein": "884256068",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "apply_url": "https://healingpawsrescue.com/application/",
+  "volunteer_url": "https://www.healingpawsrescue.com/volunteer/",
+  "donate_url": "https://www.healingpawsrescue.com/donation/"
  },
  {
   "org": "Almost Home Foster & Rescue of MN",
   "city": "Albert Lea",
   "url": "https://almosthomefoster.com/",
-  "adopt_url": "https://almosthomefoster.com/adopt/",
-  "apply_url": "https://almosthomefoster.com/adopt/",
+  "adopt_url": "https://almosthomefoster.com/available-dogs/",
+  "apply_url": "https://almosthomefoster.com/",
   "animals": "Dogs",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "focus": "Foster-based dog rescue with an adoption and foster form",
-  "about": "Almost Home Foster & Rescue of MN is a small foster-based dog rescue in Albert Lea, Minnesota. Its website has an adoption and foster form that asks applicants whether they own or rent, for references and for their vet clinic, plus a list of available dogs and an adoption agreement.",
+  "focus": "Dogs transported from Oklahoma strays",
+  "about": "Almost Home Foster & Rescue of MN is a foster-based 501(c)(3) dog rescue in Albert Lea, Minnesota. Its available-dogs page shows dogs pulled from stray situations in Oklahoma, each with a short story and an adoption-pending marker once spoken for. People apply through one shared adoption/foster form that asks whether they want to foster or adopt, their preferred breed, gender and age, and their address. The site also has an adoption agreement page and a page of successes.",
   "process": [
    "Fill out the adoption or foster form",
    "Give three references and your vet clinic",
@@ -3564,8 +3647,10 @@
   "state": "MN",
   "ein": "832127146",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "sources": "Stray dogs found in Oklahoma",
+  "phone": "507-219-1751"
  },
  {
   "org": "Liberty K9 Rescue Ranch",
@@ -3683,11 +3768,11 @@
   "apply_url": "https://www.rainbowwhiskerskittens.org/adoption-application",
   "donate_url": "https://www.rainbowwhiskerskittens.org/donate-here",
   "animals": "Cats",
-  "focus": "Orphaned, neonatal and medically fragile kittens",
+  "focus": "Orphaned, neonatal and medically fragile kittens (0-8 weeks)",
   "foster_based": true,
   "facebook_url": "https://www.facebook.com/people/Rainbow-Whiskers-Kitten-Rescue/100090313841903/",
   "instagram_url": "https://www.instagram.com/rainbowwhiskers_mn/",
-  "about": "Rainbow Whiskers Kitten Rescue is based in Cambridge, Minnesota and takes in orphaned, neonatal and medically fragile kittens that might otherwise die or be euthanized in a traditional shelter. It works with volunteers, foster homes, shelters and veterinarians, and people interested in adopting start with its online adoption application.",
+  "about": "Rainbow Whiskers Kitten Rescue is a small 501(c)(3) kitten rescue in Cambridge, Minnesota, founded in 2015. It specializes in orphaned, neonatal and medically fragile kittens aged 0 to 8 weeks that would otherwise die or be euthanized in a traditional shelter, caring for them in trained foster homes around the clock. It also looks for sterilization options for feral colonies. Adopters apply online using an application that asks about the home, household and other pets.",
   "process": [
    "Submit the adoption application",
    "Review by the rescue",
@@ -3696,7 +3781,7 @@
   "state": "MN",
   "ein": "923605684",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "requirements": [
    "Online application with two personal references, one a non-family member",
@@ -3707,6 +3792,13 @@
    "vaccinations",
    "parasite control",
    "altered before adoption if of age"
+  ],
+  "nonprofit": "501(c)(3)",
+  "founded": 2015,
+  "special": "Neonatal and medically fragile kittens",
+  "adopt_url": "https://www.rainbowwhiskerskittens.org/our-graduates",
+  "services": [
+   "feral colony sterilization support"
   ]
  },
  {
@@ -3940,8 +4032,41 @@
   "ein": "423118507",
   "source": "irs",
   "url": "https://charliesrescue.square.site/",
-  "checked_on": "2026-12-08",
-  "note": "second read: page title only, \"Animal Rescue & Control\", Virginia & Eveleth, MN"
+  "checked_on": "2026-12-09",
+  "note": "second read: page title only, \"Animal Rescue & Control\", Virginia & Eveleth, MN",
+  "about": "Charlie's Rescue in Eveleth is a local nonprofit that rescues stray, abandoned and at-risk dogs and cats across Minnesota's Iron Range cities and also provides contracted animal control services in Virginia, Minnesota. Adoption starts with an application, followed by reference checks and a meet-and-greet, then pickup with a review of care and vet records. The site lists adoption fees and a special for adopters 50 and older.",
+  "animals": "Dogs, Cats",
+  "focus": "Iron Range stray and at-risk dogs and cats",
+  "adopt_url": "https://charliesrescue.square.site/adoptable-pets",
+  "apply_url": "https://charliesrescue.square.site/apply",
+  "phone": "218-994-4692",
+  "fees": "Kitten $205, puppy $305; adopters 50+ can adopt an adult cat for $50",
+  "fee_table": [
+   {
+    "who": "Kitten",
+    "fee": "$205"
+   },
+   {
+    "who": "Puppy",
+    "fee": "$305"
+   },
+   {
+    "who": "Adult cat (adopter 50+)",
+    "fee": "$50"
+   }
+  ],
+  "process": [
+   "Submit an adoption application",
+   "Reference checks",
+   "Meet-and-greet with the animal",
+   "Pickup, with a review of care and vet records"
+  ],
+  "services": [
+   "contracted animal control (Virginia, MN)",
+   "lost and found pet listings"
+  ],
+  "meet": "Meet-and-greet is arranged after the application and reference checks.",
+  "serves": "Iron Range cities, Minnesota"
  },
  {
   "state": "MN",
@@ -4094,12 +4219,22 @@
   "url": "https://www.jcapsmn.org/",
   "foster_based": true,
   "email_main": "contact@jcapsmn.org",
-  "about": "Jackson County Animal Protection Society in Jackson, Minnesota runs a program that is currently completely foster based and encourages spay and neuter of pets. People interested in fostering or adopting contact the group by email, and its adoptable animals are listed on Petfinder.",
+  "about": "Jackson County Animal Protection Society in Jackson, Minnesota is a 501(c)(3) group founded by volunteers to build an animal shelter for the county. Its adoption program is currently 100% foster based, so it can only take an animal when a foster home is free, and fosters must live in Jackson city limits. It runs a pet supply shop, A Pet's Tale, to raise money, and lists its adoptable animals on Petfinder with an online adoption application.",
   "state": "MN",
   "ein": "844708994",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "animals": "Dogs, Cats",
+  "nonprofit": "501(c)(3)",
+  "focus": "Foster-based program raising funds for a county shelter",
+  "adopt_url": "https://www.jcapsmn.org/adoptions",
+  "volunteer_url": "https://www.jcapsmn.org/volunteer",
+  "donate_url": "https://www.jcapsmn.org/donate",
+  "foster_terms": "Fosters get a 30% discount on pet supplies at the group's shop; fosters must live within Jackson city limits",
+  "services": [
+   "pet supply shop fundraiser"
+  ]
  },
  {
   "org": "Perry's Paws",
@@ -4108,24 +4243,29 @@
   "adopt_url": "https://perryspaws.org/adoptions/",
   "animals": "Cats",
   "nonprofit": "501(c)(3)",
-  "focus": "Stray and feral cats and kittens in Kittson County",
+  "focus": "Stray and feral cats and kittens, shy \"project\" cats",
   "serves": "Kittson County, Minnesota and surrounding areas",
   "email_main": "perryspaws.kittsoncounty@hotmail.com",
   "services": [
-   "trap-neuter-release",
-   "low-cost pet clinics"
+   "low-cost spay/neuter clinics",
+   "microchip clinics"
   ],
-  "about": "Perry's Paws is a registered nonprofit stray and feral cat and kitten rescue sanctuary in Kennedy, Minnesota. It aims to reduce the number of homeless and abandoned cats in Kittson County and nearby areas by rescuing and rehabilitating cats and, where needed, running a trap-neuter-release program. The group is renovating a family property in Kennedy into a shelter, and its adoptable cats are described on its adoption page with an adoption form for each.",
+  "about": "Perry's Paws is a registered 501(c)(3) stray and feral cat and kitten rescue sanctuary in Kennedy, in Kittson County, Minnesota. It is converting a family house into a shelter and is looking for volunteers and foster homes. Its shelter cats are spayed or neutered and vaccinated before adoption, and adopters start with an online adoption form. The group also runs low-cost spay/neuter and microchip clinics for Kittson County and nearby communities.",
   "process": [
-   "Read about the adoptable cats on the adoptions page",
-   "Fill out the adoption form for the cat you choose",
-   "Contact the group with questions about a cat"
+   "Browse the shelter cats on the adoptions page",
+   "Contact the group and complete the adoption form"
   ],
   "state": "MN",
   "ein": "990420785",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "donate_url": "https://perryspaws.org/donations/",
+  "included": [
+   "spay/neuter",
+   "vaccinations"
+  ],
+  "zip": "56733"
  },
  {
   "org": "Windmill Animal Rescue",
@@ -4176,7 +4316,7 @@
   "org": "Hiawatha Animal Humane Society",
   "city": "Lake City",
   "url": "https://hahumanesociety.org/",
-  "adopt_url": "https://hahumanesociety.org/",
+  "adopt_url": "https://hahumanesociety.org/our-adoptable-animals/",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
   "founded": 1971,
@@ -4186,10 +4326,9 @@
    "Seniors for Seniors",
    "Pets for Vets",
    "PAWS (Pet Adoption Without Surrender)",
-   "trap-neuter-return",
-   "spay/neuter rebates"
+   "trap-neuter-return"
   ],
-  "about": "Hiawatha Animal Humane Society has served the Lake City, Minnesota area since 1971. It has no facility, so every adoptable animal lives in a foster home until adopted. Its programs include Seniors for Seniors, Pets for Vets, Pet Adoption Without Surrender, and trap-neuter-return. Open membership meetings are held on the second Tuesday of each month at 6:30 PM at the Lake City Public Library.",
+  "about": "Hiawatha Animal Humane Society in Lake City, Minnesota is a foster-only humane society: it has no facility and depends on a network of foster homes for cats, kittens, dogs and puppies. It was established in 1971, began as a spay/neuter rebate program, and reorganized in 2004. Its programs include Seniors for Seniors, Pets for Vets, PAWS (Pet Adoption Without Surrender) and trap-neuter-return. Members meet on the second Tuesday of each month.",
   "process": [
    "Read the adoptable animals page",
    "Complete the adoption form",
@@ -4198,8 +4337,12 @@
   "state": "MN",
   "ein": "416172550",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "animals": "Dogs, Cats",
+  "focus": "Foster-only humane society with senior and veteran adoption programs",
+  "apply_url": "https://hahumanesociety.org/forms/",
+  "donate_url": "https://hahumanesociety.org/ways-to-donate/"
  },
  {
   "state": "MN",
