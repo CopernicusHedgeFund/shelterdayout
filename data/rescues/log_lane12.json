@@ -620,5 +620,22 @@
   "todo_left": 0,
   "note": "No todo rows in any lane-12 state. 7 second reads remain (IL 5, OH 2); their pre-read pages are empty (JS sites or wrong site). Searched each again by name: results were Petfinder, Adopt a Pet, GuideStar, Charity Navigator, nOkill only, no own-site address in any result, so nothing was opened or saved. Records left with reread:true.",
   "_run": "lane12-s43"
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 12,
+  "states": [
+   "OH",
+   "IL",
+   "MS",
+   "UT",
+   "WY"
+  ],
+  "step": "3b",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 12 done: no groups left (no todo rows in any lane 12 state; backlog reread/enrich rows left alone, outside this run's scope)"
  }
 ]
