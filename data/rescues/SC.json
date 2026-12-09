@@ -38,14 +38,15 @@
   "org": "Save the Strays Animal Rescue & Sanctuary",
   "city": "Camden",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2005-11",
   "url": "https://savethestrays.rescuegroups.org/",
   "animals": "Dogs",
   "foster_based": true,
   "founded": 2004,
-  "about": "Save the Strays Animal Rescue & Sanctuary is a dog rescue in Camden, South Carolina, founded in 2004. Its volunteers take abandoned and unwanted dogs into their own homes, restore their health, and then place them with carefully screened adoptive families. The group lists adopting, fostering and donating as the main ways to help, and it keeps a page of featured dogs, including long-term residents such as a nine-year-old female named Gilley."
+  "about": "Save the Strays Animal Rescue & Sanctuary is a dog rescue in Camden, South Carolina, founded in 2004. Its volunteers take abandoned and unwanted dogs into their own homes, restore their health, and then place them with carefully screened adoptive families. The group lists adopting, fostering and donating as the main ways to help, and it keeps a page of featured dogs, including long-term residents such as a nine-year-old female named Gilley.",
+  "donate_url": "https://savethestrays.rescuegroups.org/info/donate"
  },
  {
   "ein": "200931229",
@@ -246,7 +247,7 @@
   "org": "Shaduba Home For Life",
   "city": "Ridgeland",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2025-12",
   "url": "https://shadubahomeforlife.org",
@@ -260,7 +261,9 @@
    "Meet the dogs on the adopt page",
    "Complete the pet inquiry form to foster or adopt",
    "The group follows up by email"
-  ]
+  ],
+  "nonprofit": "501(c)(3)",
+  "focus": "permanent homes for dogs in need, plus micro-fostering of rescue dogs on their way to adoption"
  },
  {
   "ein": "334755436",
@@ -454,7 +457,7 @@
   "org": "Roman's Travel With Care",
   "city": "Little River",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2016-02",
   "url": "https://www.romanstravelwithcare.com/",
@@ -473,6 +476,16 @@
    "The rescue calls your references first, including your vet",
    "Once references check out you are notified",
    "Home check and follow-up after adoption"
+  ],
+  "volunteer_url": "https://www.romanstravelwithcare.com/become-a-foster-or-transporter.html",
+  "services": [
+   "dog walking",
+   "pet daycare and boarding",
+   "in-home pet visits",
+   "transport of rescued animals",
+   "home checks for adoptions and fosters",
+   "spay/neuter program",
+   "pet care education"
   ]
  },
  {
@@ -510,7 +523,7 @@
   "org": "Carolina Coonhound Rescue",
   "city": "Charleston",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04",
   "irs_since": "2014-11",
   "url": "https://www.carolinacoonhoundrescue.com/index.html",
@@ -535,7 +548,7 @@
    "adoption contract signed at adoption",
    "fees non-negotiable; cash, Venmo or card, no checks"
   ],
-  "fees": "Puppies 6 months and under $400-$500; adult dog fees listed on the adopt page (as of 2026-07-15)",
+  "fees": "$400-$500 for puppies 6 months and under; $400 for dogs and puppies over 6 months (as of 2026-07-15)",
   "events": [
    {
     "date": "2027-03-13",
@@ -550,7 +563,9 @@
    "Wait for approval, which is not guaranteed",
    "Provide a vet reference if applicable and meet the dog one on one",
    "Sign the contract and pay the fee at adoption"
-  ]
+  ],
+  "adopt_area_rule": "out-of-state adoptions allowed; adopters arrange and pay for transport",
+  "transport": "Adopters arrange transport with recommended transport companies and pay the transport company directly, in addition to the adoption fee"
  },
  {
   "ein": "813890292",

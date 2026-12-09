@@ -888,5 +888,19 @@
   "todo_left": 0,
   "searches": 0,
   "note": "no todo rows, no searching. Browser-pass second reads: 23 of 23 done (SC 3, AL 11, CT 2, LA 5, VT 2); about 17 records completed from saved pages, 6 left as they were with a note (not adoption rescues or empty pages). Enrich: VT 4 of 4 done. Still to enrich: SC 40, AL 39, CT 19, LA 9."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "SC,AL,CT,LA,VT",
+  "step": "enrich",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "searches": 0,
+  "note": "no todo rows in lane 14 states, so no searching; backlog clear (0 guessed, 0 second reads). Enrich pass started on SC: 8 records reviewed and marked enrich_done (4 got new fields, 4 had nothing more in their saved pages). Enrich still to do: SC about 32, AL 39, CT 19, LA 9."
  }
 ]
