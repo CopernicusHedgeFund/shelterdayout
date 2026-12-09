@@ -1336,5 +1336,19 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "Lane 6 (02:23 UTC): WI is the only state marked lane 6 (also_lanes); 0 todo, 0 guessed, 0 second reads, 0 enrich left. Lane 6 done: no groups left."
+ },
+ {
+  "date": "2026-12-09",
+  "state": "WA, SC, NE, AK",
+  "step": "3a-0 backlog (no todo pre-read parts left): 13 guessed rows cleared, enrich pass",
+  "groups_checked": 63,
+  "records_saved": 0,
+  "records_completed": "about 30 SC/NE records filled",
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": "records whose pages give no steps were noted, not padded",
+  "todo_left": 0,
+  "note": "backlog clear for WA, SC, NE, AK; AZ, NV, WI already 0"
  }
 ]

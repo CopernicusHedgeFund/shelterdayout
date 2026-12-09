@@ -228,8 +228,13 @@
   "about": "Homeless No More Cat Rescue is a chain of foster homes with a small adoption center that opened in downtown Fairbury, Nebraska in October 2012. All cats and kittens are spayed or neutered, vaccinated as fully as possible and tested for feline leukemia, FIV and heartworm before adoption. Some are special needs, and the rescue explains each one's needs. Visitors are asked to make an appointment to see the adoptable cats and kittens.",
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Look at the cats and kittens listed on the rescue's Adopt-a-Pet page",
+   "Make an appointment to visit the adoption center in Fairbury, Nebraska",
+   "Choose a cat and pay the adoption fee, which covers vet care such as vaccines and testing"
+  ]
  },
  {
   "ein": "470758414",
@@ -408,8 +413,10 @@
   ],
   "foster_based": true,
   "requirements": [
-   "bulldogs are indoor dogs needing premium food, daily cleaning and routine vet care",
-   "some bulldogs cannot live with other animals or small children"
+   "detailed application",
+   "reference and vet checks",
+   "home visit with all family members",
+   "regular vetting, vaccinations, spay/neuter and heartworm prevention after adoption"
   ],
   "services": [
    "pet food bank",
@@ -425,8 +432,23 @@
   "about": "Good Life Bulldog Rescue is a volunteer, foster-based rescue in Omaha for English and Olde English Bulldogs, working with Midwest rescues, vets, shelters and the Bulldog Club of America Rescue Network. It has no physical shelter, so every dog lives in a foster home paid for by the rescue. It also runs a pet food bank and helps owners keep bulldogs with training and medical aid. Adopters should research the breed first.",
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Submit the adoption application, which asks for detailed information",
+   "A volunteer reviews it, contacts you, and checks your references and veterinarian",
+   "Everyone in the household takes part in a home visit, including a check of yards and fences",
+   "Review available bulldogs and get matched; travel to the foster home to meet the dog",
+   "Finalize the adoption once approved"
+  ],
+  "home_visit": true,
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "up-to-date vaccinations"
+  ],
+  "fees": "Adoption fees depend on the dog's age, health and needs",
+  "meet": "Adopters typically travel to the foster home to meet the dog"
  },
  {
   "ein": "851768077",
@@ -517,8 +539,26 @@
   "about": "Haven Animal Rescue Nebraska is a foster-based, all-volunteer rescue in Omaha devoted to rescuing and rehoming abandoned, suffering and homeless dogs and cats of all breeds. Pets live in home-based fosters where they are socialized, trained and rehabilitated before adoption. The site lists current animals, takes adoption, foster and volunteer applications online, and has an intake request form for animals needing help.",
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Submit the adoption application (allow 5 to 7 days for processing)",
+   "If you are a match for an animal, the rescue contacts you to arrange an in-person meet-and-greet",
+   "Pass the home check, then complete the adoption"
+  ],
+  "home_visit": true,
+  "requirements": [
+   "animals are adopted only as indoor companions",
+   "home check approval"
+  ],
+  "included": [
+   "vaccinations including rabies",
+   "spay/neuter",
+   "microchip",
+   "heartworm test for dogs of age",
+   "FeLV test for cats"
+  ],
+  "meet": "In-person meet-and-greet with the foster after your application is approved"
  },
  {
   "ein": "933131339",
@@ -1059,8 +1099,9 @@
   ],
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://www.midwestdogrescuenetwork.com/adoptions"
  },
  {
   "ein": "264172369",
@@ -1091,8 +1132,16 @@
   ],
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "fees": "$400 adoption fee, paid with the signed adoption contract",
+  "fee_table": [
+   {
+    "who": "Adoption fee",
+    "fee": "$400"
+   }
+  ],
+  "home_visit": true
  },
  {
   "ein": "414431282",
@@ -1232,8 +1281,11 @@
   ],
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_url": "https://www.capitalhumanesociety.org/get-involved/foster-care/",
+  "events_url": "https://www.capitalhumanesociety.org/events/",
+  "donate_url": "https://www.capitalhumanesociety.org/donate/"
  },
  {
   "ein": "470493705",
@@ -1263,8 +1315,12 @@
   ],
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_url": "https://cnhs-gi.com/Get-Involved/Foster",
+  "events_url": "https://cnhs-gi.com/Get-Involved/Events",
+  "volunteer_url": "https://cnhs-gi.com/Get-Involved/Volunteer",
+  "donate_url": "https://cnhs-gi.com/Ways-to-Give/Donate-Now"
  },
  {
   "ein": "470596512",
@@ -1298,8 +1354,11 @@
   ],
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_url": "https://panhandlehumanesociety.org/get-involved/fostering",
+  "volunteer_url": "https://panhandlehumanesociety.org/get-involved/volunteer",
+  "donate_url": "https://panhandlehumanesociety.org/get-involved/donate"
  },
  {
   "ein": "470820810",
@@ -1326,8 +1385,11 @@
   ],
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "foster_url": "https://www.beatricehumanesociety.org/get-involved/foster.html",
+  "events_url": "https://www.beatricehumanesociety.org/events/",
+  "apply_url": "https://www.beatricehumanesociety.org/adopt/adoption-application.html"
  },
  {
   "ein": "470824571",
@@ -1356,8 +1418,9 @@
   ],
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://www.dobermanrescueofnebraska.org/apply"
  },
  {
   "ein": "471262338",
@@ -1393,8 +1456,10 @@
   ],
   "state": "NE",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "volunteer_url": "https://dollyslegacyanimalrescue.org/volunteer/",
+  "donate_url": "https://dollyslegacyanimalrescue.org/donate"
  },
  {
   "ein": "843359098",

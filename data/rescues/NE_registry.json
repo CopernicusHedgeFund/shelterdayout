@@ -186,7 +186,8 @@
    "petfinder.com",
    "zeffy.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "PUG PARTNERS OF NEBRASKA",
@@ -205,7 +206,8 @@
    "petfinder.com",
    "trustburn.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "HAPPY PAWS NONPROFIT",
@@ -346,7 +348,9 @@
   "city": "Hickman",
   "ein": "333559692",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Site gives too little detail for a fourth field."
  },
  {
   "name": "SAFE HAVEN ANIMAL RESCUE EFFORT",
@@ -477,7 +481,9 @@
    "adoptapet.com",
    "chewy.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Site text is general FAQ; too little specific detail."
  },
  {
   "name": "HIDDEN JEWEL ACRES",
@@ -530,7 +536,9 @@
    "adoptapet.com",
    "greatnonprofits.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Pages give no fee, service area or other fourth detail field."
  },
  {
   "name": "START OVER ROVER INC",
@@ -563,7 +571,9 @@
   "city": "Grand Island",
   "ein": "454578562",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Adoptable list is on Shelterluv; no steps or other detail on saved pages."
  },
  {
   "name": "REACHING OUT TO FUREVER FRIENDS RESCUE INC",
@@ -654,7 +664,8 @@
   "name": "HOMELESS NO MORE CAT RESCUE INC",
   "city": "Fairbury",
   "ein": "465067068",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "DAISYS DARLINGS ANIMAL RESCUE",
@@ -696,7 +707,8 @@
   "city": "Lincoln",
   "ein": "470376622",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "NEBRASKA HUMANE SOCIETY",
@@ -709,14 +721,16 @@
   "city": "Grand Island",
   "ein": "470493705",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "PANHANDLE HUMANE SOCIETY",
   "city": "Scottsbluff",
   "ein": "470596512",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "TOWN AND COUNTRY HUMANE SOCIETY",
@@ -787,7 +801,9 @@
   "name": "PAWS-ITIVE PARTNERS HUMANE SOCIETY",
   "city": "North Platte",
   "ein": "470813652",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "Pages only link dog and cat adoption forms; no steps given."
  },
  {
   "name": "SECOND CHANCE FELINE RESCUE",
@@ -806,7 +822,8 @@
   "city": "Beatrice",
   "ein": "470820810",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "CAT HOUSE",
@@ -831,7 +848,8 @@
    "petfinder.com",
    "guidestar.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "YORK ADOPT-A-PET",
@@ -878,7 +896,8 @@
   "city": "Lincoln",
   "ein": "471262338",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "SHELTERME NEBRASKA",
@@ -1079,7 +1098,8 @@
   "name": "GOOD LIFE BULLDOG RESCUE",
   "city": "Omaha",
   "ein": "822347858",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "FOSTER KITTEN PROJECT",
@@ -1174,7 +1194,9 @@
   "city": "Beatrice",
   "ein": "843359098",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Site gives too little detail for more fields."
  },
  {
   "name": "DOGGIE DO GOOD FOUNDATION INC",
@@ -1355,7 +1377,8 @@
   "name": "HAVEN ANIMAL RESCUE NEBRASKA",
   "city": "Omaha",
   "ein": "932989148",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "IRISH CAPITAL FELINE FOUNDATION INC",
