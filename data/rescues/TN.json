@@ -6340,8 +6340,24 @@
   "state": "TN",
   "ein": "621639736",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Browse the available animals online",
+   "Complete the adoption application, which the team reviews for a match",
+   "Schedule a meet and greet after approval; a home visit is required for dogs",
+   "Pay the adoption fee and take your pet home"
+  ],
+  "requirements": [
+   "Must be 18 or older",
+   "Willingness to provide regular veterinary care",
+   "All household members should meet the pet",
+   "Landlord approval if renting (written preferred)",
+   "Keep the pet indoors or in a secure yard",
+   "Spay/neuter commitment if not already done"
+  ],
+  "home_visit": true,
+  "fees": "Adoption fee $130 to $400 depending on the animal"
  },
  {
   "org": "Lucky's Cat House",
@@ -6425,8 +6441,12 @@
   "state": "TN",
   "ein": "811814064",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Download and print the adoption application (PDF)",
+   "Return the completed application by email or mail"
+  ]
  },
  {
   "org": "Two Ladies Caring Dog Rescue",
@@ -6456,8 +6476,19 @@
   "state": "TN",
   "ein": "464373498",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "services": [
+   "veterinary care",
+   "spay/neuter",
+   "microchip",
+   "basic training",
+   "fostering until adoption"
+  ],
+  "requirements": [
+   "Adopters are evaluated through an online adoption questionnaire",
+   "Approval is based on best fit, not first come first served"
+  ]
  },
  {
   "org": "Hardeman Adoptable Animals Inc",
@@ -6496,8 +6527,25 @@
   "state": "TN",
   "ein": "844478884",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "apply_url": "https://docs.google.com/forms/d/1lUGf-qd2V00UYrClG8nOqg8OeDKuugX-Cesc7Hqw_oc/edit",
+  "foster_url": "https://docs.google.com/forms/d/1E3TXjTi8BYtpYY7KU2RZHxxfYF9sVWavu40enKOzUVc/edit",
+  "fees": "A small adoption fee is listed on each animal's page",
+  "included": [
+   "vaccines",
+   "deworming",
+   "microchip",
+   "spay/neuter"
+  ],
+  "requirements": [
+   "All pets are spayed or neutered before adoption, no exceptions"
+  ],
+  "process": [
+   "Choose an animal from the dogs, cats or exotics pages",
+   "Complete the dog, cat or small animal adoption application",
+   "Sign the adoption contract"
+  ]
  },
  {
   "org": "Misfit Hounds",
@@ -6518,8 +6566,10 @@
   "state": "TN",
   "ein": "831446233",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "email_main": "misfithounds138@yahoo.com",
+  "special": "Pulls only hounds at risk of euthanasia from kill shelters; no owner surrenders or strays"
  },
  {
   "org": "For the Love of Woofers Inc",
@@ -6534,8 +6584,13 @@
   "state": "TN",
   "ein": "884078536",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "process": [
+   "Download the adoption application from the website",
+   "Complete it and email it to the rescue",
+   "After approval, sign the adoption contract"
+  ]
  },
  {
   "org": "MidSouth Pug Rescue",
@@ -6652,7 +6707,9 @@
   "state": "TN",
   "ein": "451103774",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "meet": "Adoptable animals are in foster homes and regularly brought to adoption events in and around Dickson County.",
+  "fees": "Vaccinations, spay/neuter and medical care are covered at no cost to adopting families"
  }
 ]
