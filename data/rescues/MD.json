@@ -3218,7 +3218,7 @@
   "city": "Frederick",
   "ein": "453320677",
   "source": "irs",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "email_main": "unitingtosaveanimals@gmail.com",
   "phone": "301-842-4559",
@@ -3232,7 +3232,13 @@
     "place": "Dutch's Daughter, 581 Himes Ave, Frederick, MD 21703",
     "url": "https://u2sa.org/events"
    }
-  ]
+  ],
+  "process": [
+   "Browse available dogs on the adopt page or contact U2SA",
+   "Talk with an adoption counselor who matches you to a dog by lifestyle, household and preferences",
+   "Arrange the adoption by appointment"
+  ],
+  "adopt_area_rule": "Adopters in the Frederick and Hagerstown, Maryland area"
  },
  {
   "org": "HoundPilot Inc",
@@ -3799,7 +3805,7 @@
   "source": "irs",
   "url": "https://www.purrhaven.org/",
   "adopt_url": "https://www.purrhaven.org/adopt.html",
-  "donate_url": "https://www.purrhaven.org/donate.html",
+  "donate_url": "https://www.paypal.com/donate?hosted_button_id=Q83WJ33PFKTYY&source=ur",
   "events_url": "https://www.purrhaven.org/events.html",
   "animals": "Cats",
   "focus": "outdoor and feral cats, trap-neuter-vaccinate-return, sanctuary",
@@ -3816,7 +3822,7 @@
    "trap-neuter-return help for colony caregivers",
    "sanctuary for cats that cannot return outdoors"
   ],
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08"
  },
  {
@@ -4342,7 +4348,7 @@
   "city": "Chesapeake City",
   "url": "https://pawsforlife.org",
   "adopt_url": "https://pawsforlife.org/adopt-a-dog/",
-  "donate_url": "https://pawsforlife.org/how-to-help/",
+  "donate_url": "https://www.paypal.com/donate/?hosted_button_id=8TWY5544PD8B8",
   "animals": "Dogs",
   "focus": "Pet-quality dogs rescued from shelters where they were scheduled for euthanasia",
   "mailing": "PO Box 407, Chesapeake City, MD 21915",
@@ -4358,8 +4364,9 @@
   "state": "MD",
   "ein": "522042769",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "special": "Pet-quality dogs rescued from death row at area shelters, socialized before leaving the kennels"
  },
  {
   "org": "The Emerald City Ranch Rescue, Inc.",
@@ -4370,7 +4377,7 @@
   "focus": "Disabled, special needs and elderly animals; hospice care",
   "nonprofit": "501(c)(3)",
   "serves": "Wicomico and Worcester Counties, Maryland",
-  "surrender": "Surrenders are approved only by the Board of Directors; cats must be up to date on immunizations and a surrender fee applies",
+  "surrender": "Surrenders can only be approved by the board and require a surrender fee",
   "facebook_url": "",
   "about": "The Emerald City Ranch Rescue is a small volunteer group in Pittsville, Maryland serving Wicomico and Worcester Counties. It runs a cage-free sanctuary for disabled, abandoned, special needs and elderly animals, including hospice care, and shows adoptable cats on its adoptions page and a weekly cat feature. It also helps seniors who can no longer keep a pet; every surrender needs board approval and a fee.",
   "process": [
@@ -4381,8 +4388,9 @@
   "state": "MD",
   "ein": "471608802",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "special": "Disabled, abandoned, special needs and elderly animals"
  },
  {
   "org": "Roxie's Fund, Inc.",
@@ -4397,7 +4405,8 @@
   "mailing": "11160 Veirs Mill Rd, Suite LLH-18 #272, Wheaton, MD 20902",
   "zip": "20902",
   "services": [
-   "low cost spay/neuter program"
+   "Low-cost sponsored spay/neuter",
+   "Adopter follow-up support"
   ],
   "placed": "More than 10,000 dogs helped since 2000, as the site states",
   "serves": "DC metro area and beyond",
@@ -4418,8 +4427,10 @@
   "state": "MD",
   "ein": "522275755",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "meet": "Contact the rescue about a dog; it reviews applications and arranges meetings.",
+  "special": "Abused and homeless dogs overlooked in shelters"
  },
  {
   "org": "HART for Animals, Inc.",
@@ -4501,7 +4512,7 @@
   "phone": "1-667-967-2700",
   "email_main": "HumphreyHouse4HomelessAnimals@gmail.com",
   "foster_based": false,
-  "fees": "Adoption donations range from $100 to $300 depending on age, posted with each animal",
+  "fees": "Adoption donations range from $100 to $300 depending on age",
   "return_policy": "Adopters who can no longer care for an animal are asked to call or email so the rescue can find a solution",
   "surrender": "Takes surrenders only as space allows; first tries to help owners keep the pet",
   "sources": "Animals pulled from euthanasia lists and high-kill shelters",
@@ -4515,8 +4526,9 @@
   "state": "MD",
   "ein": "824135683",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "meet": "Meetings by appointment only in Harford County, Maryland."
  },
  {
   "org": "Frogtown Fosters, Inc.",
