@@ -582,5 +582,16 @@
   "with_page": null,
   "todo_left": 0,
   "note": "No todo rows in lane 20 states, so no searching. FL second reads written from saved pages: 28 done, about 121 still to do, then enrich (CO 30, FL 107, OK 18, MN 22, HI 9). Non-adoption groups (wildlife foundation, prison training program) left as is with a registry note."
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 20,
+  "states": "CO, OK, MN, HI",
+  "step": "search method",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 20 done: no groups left. Backlog/browser-pass items not touched this run (prompt: search method only)."
  }
 ]
