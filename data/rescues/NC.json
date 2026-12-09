@@ -6415,7 +6415,7 @@
   "donate_url": "https://www.alliedpetbrigade.org/donate/",
   "animals": "Dogs",
   "serves": "Jackson County, NC",
-  "transport": "Transports unwanted dogs and puppies to no-kill shelters and rescues in other states",
+  "transport": "Runs animal transport out of Jackson County to partner rescues in other states, saying no other Jackson County rescue offers this",
   "about": "Allied Pet Brigade is a small rescue in Cullowhee, Jackson County, North Carolina started by a longtime volunteer of the county humane society. It rescues and fosters unwanted dogs and puppies, especially hard cases, and sends many by transport to no-kill groups in other states where animals are in short supply. The site describes a simple rescue and adoption process and shares rescue stories, and donations go to medical care and transport.",
   "process": [
    "Contact the rescue about a dog",
@@ -6423,13 +6423,15 @@
   ],
   "sources": "Jackson County and nearby counties",
   "services": [
-   "transport out of area"
+   "Animal transport",
+   "Spay of rescued mothers"
   ],
   "state": "NC",
   "ein": "424240205",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "special": "Focuses on transporting dogs out of Jackson County and the mountains to partner rescues; also takes in dogs from hoarding cases"
  },
  {
   "state": "NC",
@@ -6913,7 +6915,7 @@
   ],
   "serves": "North and South Carolina",
   "requirements": [
-   "completed application with copy of vet records and photos of where the dog will be kept"
+   "Vet records and photos of the place the dog will be kept must go with the application"
   ],
   "about": "Schnauzer Rescue of the Carolinas places abandoned and neglected Schnauzers. Dogs are vetted, altered and vaccinated, and each is evaluated by its foster family so it can go to an approved adoptive home. People ask for an application through Facebook, text or email and return it with veterinary records and photos of the place the dog will live. The group also lists owner placements, where the adopter is put in touch with the current owner.",
   "process": [
@@ -6927,8 +6929,21 @@
   "state": "NC",
   "ein": "270061326",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "fee_table": [
+   {
+    "who": "Example listed dog (young Mini Schnauzer, vetted)",
+    "fee": "$595 requested donation"
+   }
+  ],
+  "surrender": "Accepts owner surrenders of Schnauzers by email; a $20 processing fee applies if the dog is accepted, and the owner sends photos, vet records, the reason and a description of temperament",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "flea and tick and heartworm prevention"
+  ],
+  "placed": "Over 5,000 dogs placed"
  },
  {
   "state": "NC",
@@ -7850,14 +7865,16 @@
    "transport"
   ],
   "services": [
-   "foster program",
-   "adoption events"
+   "Animal transport volunteers",
+   "Foster program"
   ],
   "state": "NC",
   "ein": "422170831",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "meet": "Meet animals at the rescue's adoption events or through its adoptable-animals pages.",
+  "serves": "Lake Norman area, NC"
  },
  {
   "org": "Columbus Humane Society",
@@ -7951,15 +7968,18 @@
   ],
   "home_visit": true,
   "requirements": [
-   "vet check",
-   "landlord check for renters",
-   "home visit with all household members"
+   "Phone screening",
+   "Vet check to confirm current pets are up to date on medical care",
+   "Landlord check if renting",
+   "Home visit"
   ],
   "state": "NC",
   "ein": "843089476",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-07",
+  "serves": "Dogs and other pets from shelters, strays and rehomes across NC, NY, PA and VA",
+  "meet": "After approval, the rescue arranges a meeting with the animal you applied for."
  },
  {
   "org": "Hope for All Dogs Rescue",
@@ -8051,8 +8071,16 @@
   "state": "NC",
   "ein": "932190247",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "address": "5880 Loop Rd, Clemmons, NC 27012",
+  "zip": "27012",
+  "hours": "By appointment",
+  "meet": "Text the rescue to make an appointment to meet available dogs at its rescue and adoption center in Clemmons.",
+  "process": [
+   "Text the rescue to make an appointment",
+   "Meet the available rescue dogs at the Clemmons center"
+  ]
  },
  {
   "org": "Little Blue Tattoos",
@@ -9261,12 +9289,17 @@
   "ein": "991773311",
   "source": "irs",
   "org": "SPCA of the Carolinas",
-  "checked_on": "2026-12-08",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-08",
   "adopt_url": "https://www.spcaofthecarolinas.org/available-pets",
   "serves": "North Carolina and South Carolina",
   "nonprofit": "501(c)(3)",
-  "about": "SPCA of the Carolinas is a 501(c)(3) dog rescue based in Monroe, North Carolina, working in North Carolina and South Carolina. Its site says it rescues, rehabilitates and rehomes dogs of all sizes, taking calls from shelters and owners who need help with a dog. Visitors can browse adoptable dogs on its available pets page, apply to foster, or donate by Venmo, Zelle or PayPal. Questions go to its published email address."
+  "about": "SPCA of the Carolinas is a 501(c)(3) dog rescue based in Monroe, North Carolina, working in North Carolina and South Carolina. Its site says it rescues, rehabilitates and rehomes dogs of all sizes, taking calls from shelters and owners who need help with a dog. Visitors can browse adoptable dogs on its available pets page, apply to foster, or donate by Venmo, Zelle or PayPal. Questions go to its published email address.",
+  "process": [
+   "Browse the available dogs on the rescue's site",
+   "Apply to adopt through the site's application"
+  ],
+  "focus": "Dogs of all sizes"
  },
  {
   "city": "Monroe",

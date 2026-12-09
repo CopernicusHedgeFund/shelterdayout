@@ -1298,5 +1298,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "29 NC second reads done (0 left); 29 enrich-pass records handled (32 left in NC, 52 thin in AZ untouched); no todo groups in NC or AZ"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "NC",
+  "step": "3a / enrich pass",
+  "groups_checked": 32,
+  "records_saved": 21,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 11,
+  "todo_left": 0,
+  "note": "no pre-read parts or todo groups left in NC or AZ (0 todo, 0 guessed, 0 rereads); enrich pass finished for NC: 32 thin records handled (21 updated from their pages, 11 left unchanged because the pages give no more), 0 left; AZ 0 thin"
  }
 ]
