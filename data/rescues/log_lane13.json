@@ -630,11 +630,11 @@
   "date": "2026-12-09",
   "state": "GA/OR",
   "step": "enrich pass",
-  "groups_checked": 14,
+  "groups_checked": 13,
   "searches_run": 0,
-  "records_saved": 12,
+  "records_saved": 11,
   "todo_left": 0,
-  "note": "0 search todo in GA/OR. Enrich pass from saved pages: 14 rows read, 12 records updated (apply_url/mailing/adopt_url), 2 left as-is (pages give no steps); enrich_done set. About 58 enrich rows remain (GA 41, OR 17).",
+  "note": "0 search todo in GA/OR, no searches run. Enrich pass from saved pages: 13 rows read, 11 records updated (apply_url, mailing, adopt_url), 2 left thin (pages give no steps or contact); enrich_done set. 59 enrich rows remain (GA 41, OR 18).",
   "_run": "lane13-s49"
  }
 ]
