@@ -681,5 +681,16 @@
   "records_saved": 0,
   "todo_left": 0,
   "note": "lane 20 done: no groups left (0 todo in GA, HI; 0 guessed/second reads; enrich left: GA 31, HI 9). Prompt limited this run to the search method."
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 20,
+  "states": "none",
+  "step": "search method",
+  "groups_checked": 0,
+  "searches_run": 0,
+  "records_saved": 0,
+  "todo_left": 0,
+  "note": "lane 20 done: no groups left (irs_order.json search_lanes now marks no state 20; also_lanes has none either). Prompt limited this run to the search method."
  }
 ]
