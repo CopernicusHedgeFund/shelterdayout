@@ -1596,5 +1596,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "CA has no todo rows. 2 second reads (273193425 Westside Rescue, 851499201 Atlas Animal Rescue) re-read via page reader: sites are script-rendered, only a page title came back; records left with reread:true"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "CA",
+  "step": "backlog",
+  "groups_checked": 2,
+  "records_saved": 0,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "CA has no todo rows; 2 second reads (Westside Rescue, Atlas Animal Rescue) still only return a page title (script-rendered), left with reread:true"
  }
 ]
