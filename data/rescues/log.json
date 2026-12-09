@@ -1842,5 +1842,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "no todo rows; guessed/reread backlog 0 in all states; enrich backlog remains (PA 27, GA 31, HI 9, other lanes); MA/NY/RI rechecks not due; 1547 rows still carry a recheck marker (none todo), so HOLD kept, no build"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "-",
+  "step": "nothing due (lane 1)",
+  "groups_checked": 0,
+  "records_saved": 0,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "no todo rows; MA/NY/RI backlog 0 (0 guessed, 0 reread, 0 enrich); rechecks not due (confirmed Dec 1-4); all 51 states in registries.json; HOLD kept (other lanes still have enrich rows and recheck markers), no build"
  }
 ]
