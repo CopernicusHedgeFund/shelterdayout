@@ -729,5 +729,24 @@
   },
   "searches_run": 0,
   "note": "2 second reads done in DE; no todo groups left in NJ, IA, DE, DC; backlog clear"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "NJ,IA,DC",
+  "step": "browser pass",
+  "groups_checked": 65,
+  "records_saved": 63,
+  "with_page": 0,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 2,
+  "todo_left": {
+   "NJ": 0,
+   "IA": 0,
+   "DE": 0,
+   "DC": 0
+  },
+  "searches_run": 0,
+  "note": "No todo groups in NJ, IA, DE, DC, so no searches run. Browser pass: 49 NJ and 12 IA second reads written from pre-read pages and marked render_done (one NJ group, Penny Angels Beagle Rescue, marked gone because its own site says it closed). 6 enrich-pass records done in IA/DC. Still waiting: enrich NJ 15, DE 7, IA 2."
  }
 ]
