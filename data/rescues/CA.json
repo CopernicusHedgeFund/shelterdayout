@@ -6776,10 +6776,12 @@
    "Schedule a meet and greet in person",
    "Complete the adoption and welcome your cat home"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "donate_url": "https://www.serenityplacerescue.org/donate.php",
+  "meet": "Adopters schedule an in-person meet and greet with the cat they applied for."
  },
  {
   "ein": "810672869",
@@ -6872,10 +6874,23 @@
    "Contact the rescue by phone",
    "Foster to adopt the cat you choose"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "events_url": "https://alliespals.org/events/",
+  "volunteer_url": "https://alliespals.org/volunteer/",
+  "foster_url": "https://alliespals.org/volunteer/",
+  "mailing": "PO Box 1835, Pleasanton, CA 94566",
+  "zip": "94566",
+  "meet": "During kitten season it holds adoption events every Saturday 11-3 at PetSmart East in Dublin, and resident cats can be visited there during store hours.",
+  "partner_locations": [
+   {
+    "name": "PetSmart East Dublin",
+    "city": "Dublin",
+    "when": "Saturdays 11-3 in kitten season"
+   }
+  ]
  },
  {
   "ein": "811850216",
@@ -7001,10 +7016,19 @@
    "Contact the foundation about the cat you want",
    "Complete the adoption"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "events_url": "https://www.littlelionfoundation.org/events",
+  "foster_url": "https://www.littlelionfoundation.org/foster",
+  "partner_locations": [
+   {
+    "name": "PetSmart Signal Hill",
+    "city": "Signal Hill",
+    "when": "Adoption events, e.g. Saturday 12-3"
+   }
+  ]
  },
  {
   "ein": "813639145",
@@ -7025,10 +7049,18 @@
    "Email the group about a cat and include your phone number",
    "Complete the adoption from the foster home"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "included": [
+   "spay/neuter",
+   "vaccinations",
+   "microchip",
+   "flea treatment"
+  ],
+  "donate_url": "https://www.communitycatallies.org/donate",
+  "volunteer_url": "https://www.communitycatallies.org/volunteer"
  },
  {
   "ein": "813860722",
@@ -7053,10 +7085,13 @@
    "Contact the rescue about the dog you like",
    "Complete the adoption with the rescue"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "donate_url": "https://www.4dogsfarmrescue.org/donate",
+  "phone": "415-265-4331",
+  "foster_terms": "Foster homes are matched with a dog and the rescue provides everything the dog needs and covers all costs."
  },
  {
   "ein": "814193544",
@@ -7084,10 +7119,14 @@
    "Spend time with the dogs you like",
    "Submit an application to adopt the dog that fits"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "foster_url": "https://www.rhodiesrescue.org/volunteer",
+  "volunteer_url": "https://www.rhodiesrescue.org/volunteer",
+  "donate_url": "https://www.paypal.me/RhodiesRescue",
+  "email_main": "Rhodiesrescue@gmail.com"
  },
  {
   "ein": "814219561",
@@ -7110,10 +7149,13 @@
    "Submit the adoption application",
    "Complete the adoption once matched"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "apply_url": "https://jackrussellrescueca.org/application/",
+  "sources": "Shelters call the rescue to place Jack Russell Terriers, and it also takes dogs some shelters consider unadoptable, such as older dogs.",
+  "foster_terms": "The rescue provides veterinary care, food and supplies; the foster home provides love, positive reinforcement and a safe environment."
  },
  {
   "ein": "814381116",
@@ -7169,10 +7211,13 @@
    "Submit the adoption application",
    "Be matched with a socialized, vetted dog and complete the adoption"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "donate_url": "https://www.adoptarsi.org/donation",
+  "facebook_url": "https://www.facebook.com/AdoptArsi/",
+  "instagram_url": "https://www.instagram.com/adoptarsi/"
  },
  {
   "ein": "814859835",
@@ -7282,10 +7327,19 @@
    "Visit the Mendocino Coast Humane Society where most kittens are adopted",
    "Or contact the project about a cat or barn cat"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "sources": "Kittens rescued from sites where trap-neuter-return projects are starting, raised in foster care and mostly adopted out through the Mendocino Coast Humane Society.",
+  "partner_locations": [
+   {
+    "name": "Mendocino Coast Humane Society",
+    "city": "",
+    "when": "where most kittens are adopted"
+   }
+  ],
+  "special": "Barn cat program for at-risk feral cats"
  },
  {
   "ein": "821103050",
@@ -12262,7 +12316,7 @@
   "animals": "Cats",
   "focus": "cats and kittens",
   "foster_based": true,
-  "about": "Happy Strays Rescue is a cat rescue in La Ca\u00f1ada Flintridge, California that shows its cats at adoption events where fosters and volunteers answer questions. Every cat shown has been vaccinated, spayed or neutered, microchipped and tested for FIV and FeLV. The group asks for an adoption donation to cover vetting costs and looks for kitten fosters during kitten season, when it neutered 30 kittens in a single month.",
+  "about": "Happy Strays Rescue is a cat rescue in La Cañada Flintridge, California that shows its cats at adoption events where fosters and volunteers answer questions. Every cat shown has been vaccinated, spayed or neutered, microchipped and tested for FIV and FeLV. The group asks for an adoption donation to cover vetting costs and looks for kitten fosters during kitten season, when it neutered 30 kittens in a single month.",
   "process": [
    "Meet the cats at an adoption event",
    "Pick the cat you want and fill out the adoption contract",
@@ -26199,7 +26253,7 @@
  },
  {
   "ein": "331929453",
-  "org": "Flo\u00ebf Society",
+  "org": "Floëf Society",
   "city": "Santa Monica",
   "url": "https://www.floefsociety.com/",
   "adopt_url": "https://www.floefsociety.com/adopt",
@@ -26215,7 +26269,7 @@
    "reliable transportation",
    "single kittens go only to homes that already have a cat"
   ],
-  "about": "Flo\u00ebf Society is a Santa Monica cat and kitten rescue that works with homeless, stray and euthanasia-listed animals, mostly cats and dogs, in Los Angeles and the surrounding area. Its kittens live in foster homes around Los Angeles and are usually placed in bonded pairs, with single kittens going to homes that already have a cat. Besides adoptions it funds medical care and teaches responsible pet practices such as spay and neuter. People who want to adopt a rescue kitten in Los Angeles apply online first and are asked to live within eight hours' drive.",
+  "about": "Floëf Society is a Santa Monica cat and kitten rescue that works with homeless, stray and euthanasia-listed animals, mostly cats and dogs, in Los Angeles and the surrounding area. Its kittens live in foster homes around Los Angeles and are usually placed in bonded pairs, with single kittens going to homes that already have a cat. Besides adoptions it funds medical care and teaches responsible pet practices such as spay and neuter. People who want to adopt a rescue kitten in Los Angeles apply online first and are asked to live within eight hours' drive.",
   "process": [
    "Read the adoption information and confirm you live within 8 hours' drive of Santa Monica",
    "Submit the online adoption application",
