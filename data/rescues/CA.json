@@ -6351,16 +6351,19 @@
   ],
   "about": "Friends of Canines Animal Rescue is a dog rescue in Tracy, California that works with shelters in its area to save dogs at risk of euthanasia. It specializes in Rottweilers but is not breed specific and takes many mixed breeds, with a soft spot for black and tan dogs. Dogs are fostered in homes where they are housetrained and socialized, and a home check is done before every adoption.",
   "process": [
-   "Submit the online adoption application",
-   "Rescue reviews it and replies",
-   "Meet and greet: the rescue brings the dog to your home to meet your family and pets",
-   "Home check of the fenced yard, gate and household preparation",
-   "Complete the adoption"
+   "Fill out the online adoption application",
+   "The rescue reviews it and replies",
+   "Meet and greet: the rescue brings the dog to your home to meet your family and pets, with no obligation",
+   "Home check of the fenced yard, gate and readiness before the adoption is finalized"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "email_main": "rescue@friendsofcanines.org",
+  "phone": "(209) 832-2783",
+  "mailing": "PO Box 563, Tracy, CA 95376",
+  "zip": "95376"
  },
  {
   "ein": "660986861",
@@ -6373,10 +6376,18 @@
   "email_main": "info@felinegoodsocialclub.com",
   "meet": "Visitors book a session at the cat lounge to play with the adoptable cats; children ages 7 to 15 must come with a parent or guardian.",
   "about": "Feline Good Social Club is a cat lounge in Long Beach, California where visitors can relax and play with more than 40 adoptable cats. The lounge is run by volunteers who bring people and cats together for visits and adoptions. Sessions can be booked online, including private sessions, and the site explains how to help with daily essentials and volunteering.",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "address": "301 Atlantic Ave, Long Beach, CA 90802",
+  "zip": "90802",
+  "phone": "(562) 900-6127",
+  "hours": "Thursday to Monday 11am-6pm; closed Tuesday and Wednesday",
+  "volunteer_url": "https://www.felinegoodsocialclub.com/pages/volunteering-with-fgsc",
+  "volunteer_roles": [
+   "weekly shifts at the cat lounge (4 hours a month, after a 2-hour orientation)"
+  ]
  },
  {
   "ein": "680315905",
@@ -6389,11 +6400,12 @@
   "email_main": "palofnorcal@gmail.com",
   "about": "Pet Assistance League of Northern California is an animal rescue in Davis, California that aims to give animals in need compassionate care, temporary shelter and loving homes. It lists adoptable cats and dogs, has downloadable adoption forms and works with partners including the UC Davis veterinary hospital, Yolo County SPCA and Yolo County Animal Services. It promotes responsible pet ownership and community education.",
   "process": [
-   "Browse the adoptable cats and dogs",
-   "Fill out the adoption forms",
-   "Contact the league to complete the adoption"
+   "Browse the available animals on the website or Petfinder",
+   "Fill out the adoption application",
+   "A volunteer adoption counselor reviews it and, if a match looks good, contacts you to meet the animal",
+   "Interview with an adoption counselor; the animal may not go home the same day"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
   "addr_pass": "2026-12-05"
@@ -6424,7 +6436,7 @@
    "Fill out the adoption forms",
    "Meet the foster and the cat, then complete the adoption"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
   "addr_pass": "2026-12-05"
@@ -6510,15 +6522,22 @@
   ],
   "about": "Orange County Animal Rescue Coalition, known as OC-ARC, is a cat rescue in Irvine, California. Its Adoption Center page shows the cats and kittens in its care, which can be met at a PetSmart location. The site has an adoption application, adoption policies, a how-to-adopt page, fostering and volunteer information, a medical fund and guidance on bringing a new cat home or rehoming a cat.",
   "process": [
-   "Review the adoption policies and how-to-adopt page",
-   "Complete the online adoption application",
-   "Meet the cats at the adoption center",
-   "Finalize the adoption"
+   "Read the adoption policies and complete the adoption application",
+   "Meet the cats at the PetSmart adoption event or by appointment",
+   "Interview with an adoption counselor",
+   "Rescue approves the adoption (it may decline for any reason)"
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "requirements": [
+   "age 21 or older",
+   "valid photo ID",
+   "landlord confirms pets are allowed",
+   "interview with an adoption counselor"
+  ],
+  "hours": "Adoption events Saturdays 12-4pm or by appointment at PetSmart in the District, Tustin"
  },
  {
   "ein": "770398505",
@@ -6539,9 +6558,9 @@
   "special": "Senior cats, blind cats and special needs cats; 90+ non-adoptable sanctuary cats",
   "about": "POUNCE Cat Rescue and Sanctuary was formed in 1995 in Los Osos and moved in 2010 to a five-acre olive orchard in Oroville, California. It rescues, rehabilitates and adopts out homeless cats, houses special needs, senior and blind cats indoors, raises kittens until they are ready for adoption, and supports more than 90 non-adoptable cats at the sanctuary. Adoptable cats are fixed, tested and vaccinated.",
   "process": [
-   "See the adoptable cats at the Saturday Petco showing or call for an appointment",
-   "Choose a cat that fits your home",
-   "Complete the adoption of the neutered, tested and vaccinated cat"
+   "Meet the cats at the Saturday showing at Petco in Oroville or by appointment",
+   "Choose a cat and arrange the adoption with the rescue",
+   "Cats are adopted neutered, tested and vaccinated"
   ],
   "partner_locations": [
    {
@@ -6550,10 +6569,13 @@
     "when": "Most Saturdays 2-6 pm"
    }
   ],
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "state": "CA",
   "source": "irs",
-  "addr_pass": "2026-12-05"
+  "addr_pass": "2026-12-05",
+  "mailing": "PO Box 641, Oroville, CA 95965",
+  "zip": "95965",
+  "email_main": "pouncecats@att.net"
  },
  {
   "ein": "770493056",
