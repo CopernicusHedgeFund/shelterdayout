@@ -1519,7 +1519,8 @@
    "yahoo.com"
   ],
   "from_guess": true,
-  "note": "TNR group; kitten adoptions paused, placed through Grand Strand Humane Society"
+  "note": "TNR group; kitten adoptions paused, placed through Grand Strand Humane Society",
+  "enrich_done": true
  },
  {
   "name": "CEDAR CREEK CANINE RESCUE & REHAB",
@@ -4683,7 +4684,9 @@
   "city": "Columbia",
   "ein": "922539708",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Pages describe rehoming help and outreach, no adoption steps."
  },
  {
   "name": "LOWCOUNTRY FARM & RESCUE",
@@ -4702,7 +4705,9 @@
    "zeffy.com",
    "greatnonprofits.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Single short page; no steps, contact or detail given."
  },
  {
   "name": "SUNSHINE RESCUE OF SOUTH CAROLINA",
@@ -5047,7 +5052,8 @@
    "charitynavigator.org",
    "thedanielislandnews.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "OUTLAW ANIMAL RESCUE INCORPORATED",
@@ -5216,7 +5222,9 @@
    "chewy.com",
    "charitynavigator.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Adopt page only says to complete the application; no further steps."
  },
  {
   "name": "SICK AS A DOG RESCUE SC",
@@ -5344,6 +5352,8 @@
    "gofundme.com",
    "jotform.com"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true,
+  "note": "Feral-cat rescue; site gives no adoption steps."
  }
 ]
