@@ -16239,45 +16239,49 @@
   "org": "Siberian Husky Rescue/Referral of California",
   "city": "Campbell",
   "url": "https://shrrca.com/index.phtml",
-  "adopt_url": "https://shrrca.com/index.phtml",
+  "adopt_url": "https://shrrca.com/Available.phtml",
   "animals": "Dogs",
   "focus": "Siberian Huskies",
   "serves": "California, Oregon, Nevada and Arizona",
-  "about": "Siberian Husky Rescue/Referral of California is a long-running volunteer rescue and referral network that has helped Siberian Huskies find new homes for over 40 years. Its site covers California, Oregon, Nevada and Arizona, with listings of huskies available for adoption, lost and found huskies, a page for people placing their husky, adoption fairs and links to other rescue groups. It accepts donations and notes that its founder died in December 2022.",
+  "about": "Siberian Husky Rescue/Referral of California in Campbell has helped Siberian Huskies find new homes for over 40 years. Its website lets people add a husky that needs placing and search available, lost and found Siberian Huskies, and lists adoption fairs and other husky rescue groups.",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "irs_since": "2000-02"
+  "irs_since": "2000-02",
+  "events_url": "https://shrrca.com/Fairs.phtml"
  },
  {
   "ein": "813560708",
   "org": "Santa Barbara Vizsla Lovers Rescue",
   "city": "Goleta",
   "url": "https://www.santabarbaravizslarescue.com/about",
-  "adopt_url": "https://www.santabarbaravizslarescue.com/about",
+  "adopt_url": "https://www.santabarbaravizslarescue.com/adoption",
   "animals": "Dogs",
   "focus": "Vizslas",
   "nonprofit": "501(c)(3)",
-  "founded": 2008,
-  "serves": "Coastal California from San Luis Obispo to San Diego and inland to Bakersfield and San Bernardino",
+  "founded": 2010,
+  "serves": "Central Coast of California",
   "foster_based": true,
-  "about": "Santa Barbara Vizsla Lovers Rescue grew out of a social group of Vizsla families that began in 2008 and became a 501(c)(3) Vizsla rescue in October 2016. It supports Vizslas in need along the coast from San Luis Obispo to San Diego and inland to Bakersfield and San Bernardino, finding homes, providing transport and offering support to re-homed Vizslas and their families. The site has an available Vizslas page, an adoption and foster application, a relinquish form and happy tails.",
+  "about": "Santa Barbara Vizsla Lovers Group and Rescue in Goleta, California grew from a Vizsla families social group formed in 2008 and became an active rescue in 2010. It takes in Vizslas on the Central Coast, including owner surrenders, and finds adopters and foster homes through a reviewed application. Applications are a PDF emailed to the group, and review can take about a month when many arrive.",
   "process": [
-   "See the available Vizslas",
-   "Submit the adoption or foster application",
-   "The group reviews the application and arranges transport or a meeting"
+   "Download the adoption application PDF",
+   "Email the completed application to the rescue",
+   "Application is reviewed and the dog is matched to a home"
   ],
-  "surrender": "Relinquish a Vizsla form on the website",
+  "surrender": "Takes Vizslas from owners along the Central Coast who need to relinquish them.",
   "volunteer_roles": [
    "foster",
    "transport"
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "irs_since": "2016-10"
+  "irs_since": "2016-10",
+  "email_main": "santabarbaravizslarescue@gmail.com",
+  "apply_url": "https://www.santabarbaravizslarescue.com/adoption-foster-application",
+  "donate_url": "https://www.santabarbaravizslarescue.com/donate"
  },
  {
   "ein": "680463166",
@@ -16349,13 +16353,13 @@
   "org": "OC Pom Rescue",
   "city": "Huntington Beach",
   "url": "https://www.ocpomrescue.com/",
-  "adopt_url": "https://www.ocpomrescue.com/",
+  "adopt_url": "https://www.ocpomrescue.com/adopt",
   "animals": "Dogs",
-  "focus": "Pomeranians, including seniors and hospice care",
+  "focus": "Pomeranians",
   "nonprofit": "501(c)(3)",
   "foster_based": true,
   "serves": "Southern California",
-  "about": "OC Pom Rescue is a female-led, foster-based Pomeranian rescue in Southern California focused on rehabilitation. It works to make adoption accessible and positive while spreading awareness about responsible dog ownership. Its Seniors for Seniors program pairs older dogs with older adopters, and it offers hospice care, foster and volunteer programs, a high school club, a surrender option and a blog of Pomeranian care advice. The site has pages for the adoption process, home check and fees.",
+  "about": "OC Pom Rescue in Huntington Beach, California is a female-led, foster-based rescue for Pomeranians in Southern California, focused on rehabilitation. Its adoption process includes an application and a video home check, in which volunteers scan the home for safety. The website lists available Pomeranians and shows adopted dogs with their new families.",
   "surrender": "Surrender page on the website",
   "volunteer_roles": [
    "foster",
@@ -16365,9 +16369,18 @@
   "special": "Senior and hospice Pomeranians",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "irs_since": "2020-04"
+  "irs_since": "2020-04",
+  "foster_url": "https://www.ocpomrescue.com/foster",
+  "donate_url": "https://www.ocpomrescue.com/donate",
+  "home_visit": true,
+  "process": [
+   "Browse the available Pomeranians",
+   "Submit the adoption application",
+   "Complete a video home check",
+   "Meet the dog and finalize the adoption"
+  ]
  },
  {
   "ein": "953786746",
@@ -16476,7 +16489,7 @@
   "email_main": "adoptions@stcweb.com",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06"
  },
  {
@@ -16522,7 +16535,7 @@
   "org": "Inland Valley Humane Society and SPCA",
   "city": "Pomona",
   "url": "https://ivhsspca.org/our-mission/",
-  "adopt_url": "https://ivhsspca.org/contact-us/",
+  "adopt_url": "https://ivhsspca.org/adopt/",
   "animals": "Dogs, Cats",
   "focus": "Open-access shelter",
   "nonprofit": "501(c)(3)",
@@ -16541,9 +16554,10 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "irs_since": "1965-03"
+  "irs_since": "1965-03",
+  "foster_url": "https://ivhsspca.org/foster-care"
  },
  {
   "ein": "471918280",
@@ -16660,7 +16674,7 @@
   "org": "Santa Ynez Valley Humane Society",
   "city": "Buellton",
   "url": "https://syvhumane.org/about/",
-  "adopt_url": "https://syvhumane.org/about/",
+  "adopt_url": "https://syvhumane.org/adoptions/",
   "animals": "Dogs, Cats",
   "focus": "Shelter in partnership with Dog Adoption and Welfare Group",
   "nonprofit": "501(c)(3)",
@@ -16673,9 +16687,37 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "irs_since": "1980-03"
+  "irs_since": "1980-03",
+  "apply_url": "https://syvhumane.org/adoptions/how-to-adopt/",
+  "fee_table": [
+   {
+    "who": "Puppies under 1 year",
+    "fee": "$225"
+   },
+   {
+    "who": "Adult dogs 1-7 years",
+    "fee": "$175"
+   },
+   {
+    "who": "Senior dogs over 7",
+    "fee": "$100"
+   },
+   {
+    "who": "Kittens under 6 months",
+    "fee": "$150"
+   },
+   {
+    "who": "Adult cats 6 months-7 years",
+    "fee": "$125"
+   },
+   {
+    "who": "Senior cats over 7",
+    "fee": "$65"
+   }
+  ],
+  "fees": "Puppies $225, adult dogs $175, senior dogs $100, kittens $150, adult cats $125, senior cats $65; $25 off adult or senior fees for seniors over 65 and military"
  },
  {
   "ein": "463103205",
@@ -16718,15 +16760,15 @@
   "org": "Southland Collie Rescue",
   "city": "Dana Point",
   "url": "https://collie.org/about-1",
-  "adopt_url": "https://collie.org/",
+  "adopt_url": "https://collie.org/adopt",
   "apply_url": "https://collie.org/adoption-and-foster-application",
   "volunteer_url": "https://collie.org/get-involved",
   "animals": "Dogs",
-  "focus": "Collies",
+  "focus": "purebred collies and collie mixes",
   "foster_based": true,
   "serves": "Southern California",
   "email_main": "info.collie@gmail.com",
-  "about": "Southland Collie Rescue is an all-volunteer rescue whose mission is to rescue every Southern California collie in need, whether in shelters, abandoned or given up by owners. Operations are based at its Collie Haven property in Riverside, and collies also live in volunteer foster homes. Every dog is spayed or neutered, current on shots and checked for health and temperament, and the group interviews and visits potential adopters before placement.",
+  "about": "Southland Collie Rescue, based in Dana Point with operations in Riverside, California, takes in purebred collies and collie mixes from shelters, abandonment and owner surrenders across Southern California. Its website lists available collies with an adopt and foster application, and the group reserves the right to refuse any adoption.",
   "home_visit": true,
   "requirements": [
    "Interview and home visit by the group before adoption"
@@ -16742,9 +16784,10 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "irs_since": "1993-03"
+  "irs_since": "1993-03",
+  "donate_url": "https://collie.org/donate"
  },
  {
   "ein": "770392584",
@@ -16883,7 +16926,7 @@
   "city": "Diamond Spgs",
   "url": "https://www.eldoradohumanesociety.org/",
   "adopt_url": "https://www.eldoradohumanesociety.org/",
-  "animals": "Cats",
+  "animals": "Dogs, Cats",
   "focus": "Feral cat programs and barn cats",
   "zip": "95619",
   "address": "777 Pleasant Valley Road, Diamond Springs, CA 95619",
@@ -16897,9 +16940,15 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06",
-  "irs_since": "1992-11"
+  "irs_since": "1992-11",
+  "email_main": "eldoradohumanesociety@gmail.com",
+  "volunteer_url": "https://www.eldoradohumanesociety.org/volunteer.html",
+  "donate_url": "https://www.eldoradohumanesociety.org/donations.html",
+  "requirements": [
+   "cats must be in a plastic or metal carrier, no cardboard"
+  ]
  },
  {
   "ein": "473903701",
@@ -17042,7 +17091,7 @@
   "animals": "Dogs, Cats",
   "foster_based": true,
   "nonprofit": "501(c)(3)",
-  "phone": "(951) 295-3301",
+  "phone": "951-295-3301",
   "email_main": "kpprescue@gmail.com",
   "mailing": "300 S. Highland Springs Ave, Ste 6C #294, Banning, CA 92220",
   "zip": "92220",
@@ -17054,7 +17103,7 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06"
  },
  {
@@ -17461,7 +17510,7 @@
   "email_main": "animalrescuebyrickandeva@gmail.com",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06"
  },
  {
@@ -17667,13 +17716,16 @@
   "url": "https://www.sctailwaggers.org/",
   "animals": "Dogs",
   "email_main": "info@sctailwaggers.org",
-  "mailing": "P.O. Box 2506, Gilroy, CA 95021",
+  "mailing": "P.O. Box 2506, Gilroy, CA",
   "zip": "95021",
   "about": "South County Tail Waggers is a dog adoption rescue based in Gilroy with a mailing address at a PO Box. Its site offers pages to adopt, foster, donate and learn about events, and it features spotlight dogs, including a puppy adopted from the group who later needed a new home. The rescue follows its alumni dogs and invites supporters to follow it on Instagram and buy tickets to fundraising events.",
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "adopt_url": "https://www.sctailwaggers.org/adopt",
+  "foster_url": "https://www.sctailwaggers.org/foster",
+  "events_url": "https://www.sctailwaggers.org/copy-of-calendar-of-events"
  },
  {
   "org": "Forte Animal Rescue",
