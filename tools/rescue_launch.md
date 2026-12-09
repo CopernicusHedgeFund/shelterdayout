@@ -54,3 +54,13 @@ On launch day, once the site answers on its own address:
    `/sitemap.xml` and add `petrescuenearme.com` to `PROPS` in `tools/gsc_daily.py`.
 3. Run the IndexNow workflow once with all=1. After that it announces changed pages by itself (it skips this site until
    `data/rescues/rescue_live.json` exists).
+
+## LAUNCHED Dec 9, 2026 (about 6:55am Denver)
+- Hosting: GoDaddy plan upgraded by Ward to Maximum (50 sites). Site added, docroot `public_html/petrescuenearme.com`. Publishing is a
+  cPanel cron job at :52 every hour (git pull + copy `dist_rescue/.`); `.cpanel.yml` is NOT what publishes these sites.
+- Live build: 5,404 pages, 4,186 rescue pages; 0 broken links, 0 duplicate titles or descriptions. Page list frozen (`data/rescues/rescue_live.json`).
+- Bing Webmaster: verified by XML file, sitemap submitted. Google Search Console: domain property verified by a TXT record in GoDaddy DNS
+  (do not delete it), sitemap submitted, property added to `tools/gsc_daily.py`. IndexNow run with all=1.
+- Rescue research tasks 2 to 16 and 19 to 22 switched off. Lane 1 (trig_01EvdbpyzV35YJATsZwKJLye) could not be switched off from the launch session; it has no work left.
+- STILL TO DO: contact form test + reply; forward petrescuenearme.org; add `rescue` to the traffic reports; inbox task rules (tools/rescue_inbox.md);
+  weekly rebuild workflow; monthly and quarterly upkeep tasks; breed box and impact-line wording on ShelterAdoption only; copycat watch.
