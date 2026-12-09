@@ -2440,10 +2440,14 @@
   "state": "TX",
   "ein": "334441124",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "phone": "(903) 386-3483",
   "email_main": "ashleysanimalhavenrescue@gmail.com",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "special": "Dogs recovering from neglect and injury, including heartworm treatment",
+  "services": [
+   "lifelong sanctuary for animals that stay"
+  ]
  },
  {
   "org": "Paws Place Rescue Inc.",
@@ -2555,8 +2559,26 @@
   "state": "TX",
   "ein": "352421913",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "animals": "Dogs, Cats",
+  "about": "League of Animal Protectors is an all-volunteer 501(c)(3) dog and cat rescue and adoption group in Dallas, Texas. It describes rescue as more than taking an animal in: a safe place, personal attention, medical care, basic training, grooming and then placement in a loving home. Animals wait in foster homes, and the group limits how many animals any one foster home takes. It holds adoption events, including Sundays at a Dallas dog-friendly bar, and relies on donations to pay for veterinary care.",
+  "process": [
+   "Look through the adoptable cats and dogs on the pets page",
+   "Fill out the online adoption application, or the PDF version emailed to the rescue",
+   "The rescue reviews and verifies the application and replies within 48 to 72 hours",
+   "Meet the pet and finish the adoption, paying the fee through the donate button"
+  ],
+  "serves": "Dallas, Texas",
+  "foster_terms": "Foster homes are limited in how many animals they take; the group asks about home type, fenced yard, pets and size and age preferences on its foster application",
+  "volunteer_roles": [
+   "foster",
+   "events",
+   "transport to vets or events",
+   "fundraising",
+   "picking up pet food"
+  ],
+  "special": "Fosters needed for cats, dogs, puppies, kittens, litters, bottle babies and special needs pets"
  },
  {
   "org": "Barn Cats, Inc.",
@@ -2604,8 +2626,19 @@
   "state": "TX",
   "ein": "392426646",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "contact@rally-rescue.org",
+  "foster_terms": "Short-term fosters (about 72 hours) and long-term fosters; the rescue says it supports fosters along the way. Steps: apply, get matched, welcome the dog home, help find the forever home",
+  "volunteer_roles": [
+   "trapping",
+   "transport",
+   "digital presence"
+  ],
+  "transport": "Moves dogs to homes locally in the Austin area and across the country",
+  "services": [
+   "spay/neuter and medical care for rescued dogs"
+  ]
  },
  {
   "org": "Artimus Rescue Foundation",
@@ -3147,8 +3180,10 @@
   "foster_url": "https://www.lizzyshospice.com/adopt-or-foster",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "lizzyshospice@gmail.com",
+  "apply_url": "https://www.lizzyshospice.com/adopt-or-foster"
  },
  {
   "ein": "455314317",
@@ -3882,10 +3917,10 @@
   "founded": 2015,
   "home_visit": true,
   "included": [
-   "Spay/neuter",
-   "Microchip",
-   "Deworming",
-   "Current vaccinations"
+   "spay/neuter",
+   "microchip",
+   "deworming",
+   "vaccinations"
   ],
   "requirements": [
    "Vet reference check on previous pets",
@@ -3907,8 +3942,11 @@
   "ein": "473129442",
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "arcc.rescue@gmail.com",
+  "mailing": "PO Box 561, Crosbyton, TX 79322",
+  "zip": "79322"
  },
  {
   "org": "Acres of Love Animal Rescue",
@@ -6018,8 +6056,12 @@
   "state": "TX",
   "ein": "831431962",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "phone": "(830) 955-2670",
+  "mailing": "530 McDonald Loop, Center Point, TX 78010",
+  "zip": "78010",
+  "adopt_area_rule": "Adoptions are by appointment only and require an approved application"
  },
  {
   "org": "Llano Animal Rescue",
@@ -6381,8 +6423,9 @@
   "state": "TX",
   "ein": "842976856",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.bigloverescue.org/available-dogs.html"
  },
  {
   "org": "Acme Cats Rescue Ranch",
@@ -7437,8 +7480,9 @@
   ],
   "state": "TX",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "email_main": "adopt@soscatrescue.org"
  },
  {
   "ein": "932121034",
