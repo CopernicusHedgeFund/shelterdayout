@@ -585,7 +585,8 @@
   "city": "Arlington",
   "ein": "994278146",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "DOBERMAN ASSISTANCE RESCUE AND",
@@ -796,13 +797,15 @@
   "name": "NOVA PETS ALIVE",
   "city": "Fairfax",
   "ein": "475189520",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "PETS BRING JOY",
   "city": "Fairfax",
   "ein": "461292302",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SOMERSET COTTAGE POODLE RESCUE",
@@ -822,7 +825,8 @@
   "name": "AKITA RESCUE-MID ATLANTIC COAST INC",
   "city": "Manassas",
   "ein": "521889511",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ALLIES FOR COMMUNITY CATS INC",
@@ -1578,7 +1582,9 @@
   "name": "POPPYSEED PROJECT",
   "city": "Midlothian",
   "ein": "392319813",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "site text empty in pre-read"
  },
  {
   "name": "RICHMOND RUFF HOUSE",
@@ -1646,7 +1652,9 @@
   "name": "LUCKY PAWS PET RESCUE",
   "city": "Suffolk",
   "ein": "394288407",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "site text empty in pre-read"
  },
  {
   "name": "MUST LUV DOGS",
@@ -2007,7 +2015,8 @@
   "name": "ANIMAL CONNECTIONS",
   "city": "Louisa",
   "ein": "811100491",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "HOOVES & PAWS ANIMAL RESCUE",
@@ -2208,7 +2217,8 @@
   "name": "STAR CITY GREYHOUND ADOPTIONS",
   "city": "Roanoke",
   "ein": "161663312",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "AVELLO RESCUE",
@@ -2995,7 +3005,8 @@
   "name": "MAKING OF MIRACLE STORIES ANIMAL RESCUE OF VA INC",
   "city": "Glen Allen",
   "ein": "471629925",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SOCIETY FOR THE PREVENTION OF ANIMALS",
@@ -3168,7 +3179,8 @@
   "city": "Mechanicsvlle",
   "ein": "475320818",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "SAVE ANIMALS FROM EUTHANASIA",
@@ -3249,7 +3261,8 @@
   "name": "NEW HOPE RESCUE",
   "city": "Provdence Frg",
   "ein": "542051398",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "NEW KENT HUMANE SOCIETY INC",
@@ -3291,7 +3304,9 @@
   "name": "DEAF DOGS ROCK INC",
   "city": "Salem",
   "ein": "455509970",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "mainly an education and listing resource for deaf dogs; no own adoption steps found"
  },
  {
   "name": "HEART RESCUE",
@@ -4091,7 +4106,8 @@
   "name": "TANZIE PROJECT INC",
   "city": "Troy",
   "ein": "811006591",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ABBEYS CAT HOUSE",
@@ -4899,7 +4915,8 @@
    "guidestar.org",
    "charitynavigator.org"
   ],
-  "from_guess": true
+  "from_guess": true,
+  "enrich_done": true
  },
  {
   "name": "ANIMAL WELFARE LEAGUE INC OF THE NORTHERN NECK",
@@ -5150,7 +5167,8 @@
   "name": "LABRADOR RETRIEVER RESCUE INC",
   "city": "Burke",
   "ein": "521861479",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "180 DEGREE RESCUE",
@@ -5226,7 +5244,8 @@
   "name": "PHOENIX RISING BORDER COLLIE RESCUE OF SOUTH CAROLINA",
   "city": "Check",
   "ein": "134202754",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "SHIBUI NI",
@@ -5554,7 +5573,8 @@
   "name": "MADISON COMMUNITY CATS",
   "city": "Haywood",
   "ein": "832073006",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "CENTER FOR TIGER CONSERVATION",
@@ -6430,7 +6450,8 @@
   "city": "Charlottesvle",
   "ein": "372168696",
   "status": "done",
-  "note": "name suggests not a dog/cat adopting rescue"
+  "note": "name suggests not a dog/cat adopting rescue",
+  "enrich_done": true
  },
  {
   "name": "FAMILIAR HILL FARMS AND SANCTUARY",
