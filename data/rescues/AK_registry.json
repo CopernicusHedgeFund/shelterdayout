@@ -125,7 +125,8 @@
   "name": "HANGING UP THE HARNESS INC",
   "city": "Willow",
   "ein": "412854389",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true
  },
  {
   "name": "ARCTIC PAWS ANIMAL RESCUE",
@@ -253,7 +254,9 @@
   "name": "ALASKA ANIMAL ADVOCATES",
   "city": "Palmer",
   "ein": "464894730",
-  "status": "done"
+  "status": "done",
+  "enrich_done": true,
+  "note": "saved pages hold no further adoption detail"
  },
  {
   "name": "PAWS OF NOME",
