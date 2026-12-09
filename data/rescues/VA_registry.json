@@ -149,7 +149,11 @@
   "city": "Virginia Bch",
   "ein": "833425928",
   "status": "done",
-  "from_guess": true
+  "from_guess": true,
+  "reread_done": true,
+  "note": "saved page is an Adopt-a-Pet profile; its own site is a Facebook page",
+  "render_done": true,
+  "guess_rejected": true
  },
  {
   "name": "RAINBOWS AND REAWAKENINGS FOR THOROUGHBREDS",
@@ -161,7 +165,9 @@
   "name": "SAVE OUR SHEPS RESCUE",
   "city": "Virginia Bch",
   "ein": "921342117",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "SAVER OF SOULS PET RESCUE",
@@ -180,7 +186,10 @@
   "name": "SOUTHAMPTON COUNTY HUMANE SOCIETY INC",
   "city": "Virginia Bch",
   "ein": "850711513",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "note": "coordinates transfers to partner rescues; no direct adoption process",
+  "render_done": true
  },
  {
   "name": "VIRGINIA ALLIANCE FOR ANIMAL SHELTERS",
@@ -276,7 +285,9 @@
   "name": "HENRICO HUMANE SOCIETY INC",
   "city": "Richmond",
   "ein": "541598149",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "LIFELINE R&R",
@@ -410,7 +421,8 @@
   "q": 2,
   "saw": [
    "own-site-mentioned: alexandriaanimals.org (in results)"
-  ]
+  ],
+  "render_done": true
  },
  {
   "name": "KINGSTREET CATS INC",
@@ -507,7 +519,10 @@
   "name": "THREE LITTLE BEARS",
   "city": "Alexandria",
   "ein": "394130167",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "note": "site has no adoption steps, foster page says coming soon",
+  "render_done": true
  },
  {
   "name": "TRAINING RESCUE DOGS INC",
@@ -2269,7 +2284,9 @@
   "name": "FINALHOUR RESQ",
   "city": "Williamsburg",
   "ein": "990738856",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "GWENDOLYNNS WISH",
@@ -3224,7 +3241,9 @@
   "name": "ANNA RESCUES KITTENS",
   "city": "Provdence Frg",
   "ein": "873218442",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "NEW HOPE RESCUE",
@@ -4090,7 +4109,9 @@
   "name": "INDIAN RIVER HUMANE SOCIETY",
   "city": "Aylett",
   "ein": "541818901",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "BEDFORD HUMANE SOCIETY INC",
@@ -4181,7 +4202,9 @@
   "name": "MLCR",
   "city": "Bristow",
   "ein": "994102497",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "KATERINA AND OLGA FOUNDATION",
@@ -4381,7 +4404,10 @@
   "name": "SCOTT COUNTY HUMANE SOCIETYINCORPORATED",
   "city": "Gate City",
   "ein": "208655822",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "note": "spay/neuter and outreach focus; no adoption process published",
+  "render_done": true
  },
  {
   "name": "CAVALIER RESCUE COALITION INC",
@@ -4523,7 +4549,9 @@
   "name": "CAT LIVES ARE WORTH SAVING",
   "city": "Lebanon",
   "ein": "333169550",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "SAVED BY THE HEART COMPANION ANIMAL SERVICES",
@@ -4672,7 +4700,9 @@
   "ein": "813232722",
   "status": "done",
   "q": 1,
-  "note": "own site found; reader returned empty page, reread"
+  "note": "home page text empty in pre-read; nothing to add",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "PETERSBURG ANIMAL WELFARE SOCIETY",
@@ -5187,7 +5217,10 @@
   "city": "Charlottesville",
   "ein": "541896211",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true,
+  "note": "home page text empty in pre-read; nothing to add",
+  "render_done": true
  },
  {
   "name": "PHOENIX RISING BORDER COLLIE RESCUE OF SOUTH CAROLINA",
@@ -5391,7 +5424,9 @@
   "city": "Fancy Gap",
   "ein": "542031424",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "LEAGUE FOR ANIMAL PROTECTION",
@@ -6640,7 +6675,9 @@
   "city": "Front Royal",
   "ein": "392486365",
   "status": "done",
-  "note": "name suggests not a dog/cat adopting rescue"
+  "note": "sanctuary-style site, no adoption steps published",
+  "reread_done": true,
+  "render_done": true
  },
  {
   "name": "SUNSHINE SENIOR DOG SANCTUARY INC",
