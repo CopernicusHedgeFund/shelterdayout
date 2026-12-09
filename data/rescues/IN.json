@@ -1193,8 +1193,10 @@
   ],
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "meet": "Meet-and-greet and adoption happen at the same appointment, for approved applicants who have paid the refundable deposit",
+  "home_visit": false
  },
  {
   "ein": "462488147",
@@ -1316,8 +1318,9 @@
   ],
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://catsnipetc.org/adopt/"
  },
  {
   "ein": "473073236",
@@ -1343,8 +1346,9 @@
   ],
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.pawswapofgreaterlafayette.com/adopting.html"
  },
  {
   "ein": "542096491",
@@ -1524,8 +1528,11 @@
   ],
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "adopt_url": "http://www.circlecitykitties.com/cck/",
+  "apply_url": "http://www.circlecitykitties.com/cck/",
+  "serves": "Indiana"
  },
  {
   "ein": "815444866",
@@ -1558,8 +1565,9 @@
   ],
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.farfetcheddogrescue.org/adoptions"
  },
  {
   "ein": "820880775",
@@ -1616,8 +1624,16 @@
   "about": "Hoosier Bulldog Rescue is a bulldog rescue in Indianapolis, Indiana. Its website lists available dogs, an adoption application and adoption fee page, and a foster and adoption manual. It also publishes a large library about the breed, covering history, types, nutrition, common health problems and care, alongside a transport volunteer program and a page of alumni stories.",
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Fill out the adoption application on the rescue's website",
+   "The rescue reviews the application and holds a phone interview",
+   "A vet reference check and a home visit follow",
+   "Sign the adoption contract and pay the fee, which is set per dog"
+  ],
+  "fees": "Set per dog by age and health; average $650, range $250 to $850",
+  "home_visit": true
  },
  {
   "ein": "823054088",
@@ -1971,8 +1987,10 @@
   ],
   "state": "IN",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://new.shelterluv.com/matchme/adopt/TRCR/Cat",
+  "meet": "Approved applicants are invited to a meet and greet with the cats; same-day adoptions are not offered"
  },
  {
   "ein": "844999597",
