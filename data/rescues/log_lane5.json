@@ -1285,5 +1285,18 @@
   "skipped": 0,
   "todo_left": 0,
   "note": "lane 5 done: no groups left; backlog clear (0 guessed, 0 second reads, 0 browser-pass rereads in NC and AZ)"
+ },
+ {
+  "date": "2026-12-09",
+  "state": "NC",
+  "step": "3a pre-read backlog: second reads (parts 33-35) + enrich pass",
+  "groups_checked": 58,
+  "records_saved": 58,
+  "with_page": null,
+  "name_only": 0,
+  "existing": 0,
+  "skipped": 0,
+  "todo_left": 0,
+  "note": "29 NC second reads done (0 left); 29 enrich-pass records handled (32 left in NC, 52 thin in AZ untouched); no todo groups in NC or AZ"
  }
 ]
