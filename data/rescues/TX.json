@@ -11653,23 +11653,37 @@
   "animals": "Dogs, Cats",
   "foster_based": true,
   "email_main": "rebelrescuetx@gmail.com",
-  "meet": "Weekly adoption events at Petco, 2203 S Western St, Suite 300, Amarillo: Sundays 12 to 4 pm in June and July, otherwise Sundays 2 to 4 pm; limited private meet and greets.",
+  "meet": "Meet dogs and cats at the weekly Petco adoption event in Amarillo; private meet and greets are limited.",
   "partner_locations": [
    {
-    "name": "Petco, 2203 S Western St, Suite 300",
+    "name": "Petco (2203 S Western St, Suite 300)",
     "city": "Amarillo",
-    "when": "Sundays 2-4 pm (12-4 pm in June and July)"
+    "when": "Sundays 2-4 PM; June-July 12-4 PM"
    }
   ],
   "adopt_area_rule": "Most animals are available for local adoption; occasional partner transports",
-  "about": "Rebel Animal Rescue is a foster-based dog and cat rescue in Amarillo that describes itself as a Petco Love partner. It holds weekly adoption events on Sunday afternoons at the Petco on South Western Street and offers limited private meet and greets. Most animals are adopted locally, though the group sometimes works with partner rescues and transport programs. People interested in a specific animal are encouraged to submit the dog or cat application before attending an event.",
+  "about": "Rebel Animal Rescue is a foster-based dog and cat rescue in Amarillo, Texas, founded in 2024 and led by a team with over 20 years of animal welfare experience. It runs weekly adoption events at Petco as a Petco Love partner, uses Shelterluv for its adoptable pets, and sometimes partners with other rescues and transport programs. People can apply for a dog or a cat, and submitting an application before the event is recommended.",
   "process": [
-   "Submit the dog or cat adoption application, ideally before an event",
-   "Meet available pets at a weekly Sunday adoption event at Petco",
-   "Arrange a private meet and greet if needed"
+   "Submit the dog or cat adoption application, ideally before visiting",
+   "Come to the weekly Petco adoption event to meet the animals",
+   "Complete the adoption; no holds are placed on animals before it is finalized"
   ],
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Dogs and cats placed locally, with some transport partnerships",
+  "serves": "Amarillo and the Texas Panhandle",
+  "founded": 2024,
+  "nonprofit": "non-profit",
+  "foster_url": "https://www.rebelanimalrescue.org/foster",
+  "volunteer_url": "https://www.rebelanimalrescue.org/volunteer",
+  "events_url": "https://www.rebelanimalrescue.org/events",
+  "hours": "Weekly adoption events: Sundays 2:00-4:00 PM (June and July 12:00-4:00 PM)",
+  "return_policy": "No adoption holds are placed; animals stay available until an adoption is finalized.",
+  "volunteer_roles": [
+   "morning shift cleaning and feeding",
+   "playtime",
+   "animal care"
+  ]
  },
  {
   "state": "TX",
@@ -11680,17 +11694,36 @@
   "irs_since": "2024-07",
   "zip": "79101",
   "url": "https://www.scoutsstreetsmartrescue.org/",
-  "adopt_url": "https://www.scoutsstreetsmartrescue.org/",
+  "adopt_url": "https://www.scoutsstreetsmartrescue.org/adoptme",
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
   "email_main": "scoutsstreetsmartrescue@gmail.com",
-  "foster_url": "https://www.scoutsstreetsmartrescue.org/",
+  "foster_url": "https://www.scoutsstreetsmartrescue.org/become-a-foster",
   "services": [
-   "community shot clinic (parvo/distemper, bordetella, microchips)"
+   "community shot clinics",
+   "dog sponsorship"
   ],
-  "about": "Scout's Street Smart Rescue is a 501(c)(3) dog rescue in Amarillo, Texas started after its founder moved to the city in 2018 and saw how many homeless, abandoned, owner-surrendered and injured dogs and puppies there were. The group meets dogs' immediate medical needs, lines up foster homes and then places them with approved adopters. It also runs community shot clinics offering parvo and distemper shots, bordetella vaccines and microchips along with pet health education.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "Scout's Street Smart Rescue is a 501(c)(3) dog rescue in Amarillo, Texas, started by a founder who moved there in 2018 and found large numbers of homeless, abandoned and injured dogs and puppies. It gets each dog's urgent medical needs met, lines up foster homes, and places dogs in approved adoptive homes. Its site lists adoptable dogs on Petfinder and offers foster and adoption applications, dog sponsorship and volunteer help at events and shot clinics.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Homeless, abandoned, owner-surrendered and injured dogs and puppies",
+  "serves": "Amarillo, Texas",
+  "apply_url": "https://airtable.com/appklteyg5w2e0fmu/shrY8RxQc1KxQYCuv",
+  "volunteer_url": "https://www.scoutsstreetsmartrescue.org/volunteer",
+  "donate_url": "https://givebutter.com/KB4rjw",
+  "foster_terms": "The rescue provides all supplies and medical care; fosters provide the home.",
+  "volunteer_roles": [
+   "adoption events",
+   "shot clinics",
+   "meet and greets",
+   "transportation"
+  ],
+  "process": [
+   "Look at the adoptable dogs and puppies",
+   "Complete the online adoption application",
+   "The rescue reviews it and approves the home",
+   "Adopt the dog once it is ready"
+  ]
  },
  {
   "state": "TX",
@@ -11705,25 +11738,35 @@
   "focus": "Chesapeake Bay Retrievers",
   "email_main": "info@cbrrescue.org",
   "checked_on": "2026-12-09",
-  "addr_pass": "2026-12-05",
-  "about": "Chesapeake Bay Retriever Relief and Rescue is an all-volunteer, nationwide 501(c)(3) that rescues Chesapeake Bay Retrievers, a breed-specific dog rescue. Volunteers evaluate each dog, treat medical problems, and foster and socialize it until it goes to a vetted home. The group has been running for more than 27 years and works through regional volunteers, so adopters across the country can apply for a rescued Chessie online.",
-  "nonprofit": "501(c)(3)",
+  "addr_pass": "2026-12-09",
+  "about": "Chesapeake Bay Retriever Relief & Rescue is an all-volunteer breed rescue with 27 years of work placing Chesapeake Bay Retrievers across regions of the country, listed under Amarillo, Texas. Dogs are evaluated, fostered and vetted by volunteers before adoption. Applicants go through an online application, a home visit and vet reference check, and regional directors match them to dogs as they come into rescue.",
+  "nonprofit": "non-profit",
   "adopt_url": "https://cbrrescue.org/adopt/available-rescue-dogs/",
   "apply_url": "https://cbrrescue.org/adopt/the-adoption-process/",
   "foster_url": "https://cbrrescue.org/volunteer/foster-application/",
   "volunteer_url": "https://cbrrescue.org/volunteer/member-application/",
   "donate_url": "https://secure.givelively.org/donate/chesapeake-bay-retriever-relief-and-rescue-inc",
   "process": [
-   "Complete the online adoption application (the application fee is currently waived)",
-   "A volunteer contacts you when you are considered for a dog and arranges a home visit, in person or virtual, plus a vet reference check",
-   "The rescue's regional directors match the dog to your home and approve the application",
-   "Sign the adoption contract and pay the adoption fee when the match is made"
+   "Complete the online adoption application",
+   "A volunteer contacts you for a home visit and vet reference check",
+   "Regional directors review and approve your application",
+   "Sign the adoption contract and pay the fee when matched with a dog"
   ],
   "sources": "Chesapeake Bay Retrievers taken in across the country, evaluated, fostered and vetted by volunteers",
   "home_visit": true,
   "adopt_area_rule": "Adopts nationwide through regional volunteers",
-  "surrender": "Takes owner surrenders of Chesapeake Bay Retrievers through an online surrender process",
-  "foster_based": true
+  "surrender": "Takes surrenders through a surrender process page.",
+  "foster_based": true,
+  "breeds": [
+   "Chesapeake Bay Retriever"
+  ],
+  "serves": "National breed rescue run through regional directors",
+  "requirements": [
+   "home visit (in person or virtual)",
+   "veterinarian reference check",
+   "adoption contract and fee at adoption"
+  ],
+  "app_fee": "Application fee currently waived with a waiver code on the application page"
  },
  {
   "state": "TX",
@@ -11753,11 +11796,11 @@
   "serves": "Dallas/Fort Worth, Texas and Washington",
   "mailing": "PO Box 170182, Arlington, TX 76003",
   "zip": "76003",
-  "phone": "(817) 719-0227",
+  "phone": "817-719-0227",
   "email_main": "heartypawsgreatdanerescue@gmail.com",
-  "about": "Hearty Paws Great Dane Rescue is a 100 percent foster-based rescue established in 2024 to support Great Danes in need. It currently serves the Dallas-Fort Worth area and Washington state and describes its aim as building a community that rescues, shares knowledge, lends resources and helps with transport for the breed. The site lists adoptable dogs, an adoption process page, foster and rehoming programs, breed care guides on topics such as bloat and senior Danes, and volunteer teams. It is a registered 501(c)(3).",
+  "about": "Hearty Paws Great Dane Rescue is a 100 percent foster-based Great Dane rescue established in 2024, with a mailing address in Arlington, Texas. It currently serves Dallas/Fort Worth and Washington State. Adoptions follow an application and review, and adoption donations of $400 to $600 by age cover vaccines, alterations and other care. Fosters get first option to adopt, and the rescue attends adoption events in Dallas and Seattle.",
   "checked_on": "2026-12-09",
-  "addr_pass": "2026-12-05",
+  "addr_pass": "2026-12-09",
   "adopt_url": "https://www.heartypawsgreatdanerescue.org/adopt",
   "foster_url": "https://www.heartypawsgreatdanerescue.org/foster-1",
   "volunteer_url": "https://www.heartypawsgreatdanerescue.org/volunteer",
@@ -11765,15 +11808,14 @@
   "events_url": "https://www.heartypawsgreatdanerescue.org/team-4",
   "process": [
    "Submit the adoption application",
-   "The team reviews the application, checks references and does a home check",
-   "Once approved, you are matched with a Great Dane that suits your home, family and activity level",
-   "Pay the adoption donation, which covers vaccines, spay/neuter and other medical care"
+   "The team reviews and validates the application",
+   "Be matched with a Great Dane and complete the adoption",
+   "Pay the adoption donation; dogs 9 months or older are altered before adoption"
   ],
   "home_visit": true,
   "requirements": [
-   "references checked",
-   "home check",
-   "dogs 9 months or older are altered before adoption"
+   "application reviewed and validated by the team",
+   "dogs 9 months or older are altered before adoption; younger dogs need an alteration contract"
   ],
   "included": [
    "vaccines",
@@ -11781,12 +11823,31 @@
    "preventatives",
    "other required medical care"
   ],
-  "foster_terms": "Fosters complete an application; the rescue pays for vetting and can help with supplies. Fosters get first option to adopt their foster dog.",
+  "foster_terms": "The rescue covers all vetting and can help with supplies; fosters get first option to adopt their foster dog.",
   "volunteer_roles": [
    "fundraising",
    "vetting coordination",
    "intakes and placements"
-  ]
+  ],
+  "breeds": [
+   "Great Dane"
+  ],
+  "fees": "Puppies under 1 year $600; young dogs 1 to 5 years $500; adult dogs over 5 years $400",
+  "fee_table": [
+   {
+    "who": "Puppy under 1 year",
+    "fee": "$600"
+   },
+   {
+    "who": "Young dog 1-5 years",
+    "fee": "$500"
+   },
+   {
+    "who": "Adult dog over 5 years",
+    "fee": "$400"
+   }
+  ],
+  "surrender": "Has a rehome page for owners who need to rehome a Great Dane."
  },
  {
   "state": "TX",
@@ -11797,7 +11858,7 @@
   "irs_since": "2021-12",
   "zip": "76017",
   "url": "https://www.meowtownfortworth.org/",
-  "adopt_url": "https://www.meowtownfortworth.org/our-adoption-process",
+  "adopt_url": "https://www.meowtownfortworth.org/adopt",
   "animals": "Cats",
   "foster_based": true,
   "founded": 2021,
@@ -11806,27 +11867,33 @@
   "included": [
    "deworming",
    "flea treatment",
-   "bath",
    "vaccinations",
-   "spay/neuter"
+   "spay or neuter"
   ],
   "requirements": [
    "references checked",
-   "current pets spayed/neutered and up to date on vaccinations"
+   "current pets spayed or neutered and up to date on vaccines"
   ],
   "services": [
-   "trap-neuter-vaccinate-return of community cats"
+   "trap lending for TNVR",
+   "help with spay/neuter and vaccination costs"
   ],
   "meet": "Adopters meet the cat with its foster family, in person or virtually.",
-  "about": "Meowtown Animal Rescue of Fort Worth is a volunteer cat rescue founded in 2021 to serve Fort Worth and nearby communities by taking in neighborhood cats and kittens. It has no central facility; every cat lives in a volunteer foster home where it receives deworming, flea treatment, vaccinations and spay or neuter and is socialized for adoption. The group reports more than 1,500 cats and kittens rescued, over 1,300 placed in homes and more than 350 community cats trapped, neutered, vaccinated and returned.",
+  "about": "Meowtown Animal Rescue of Fort Worth is an all-volunteer, donation-funded 501(c)(3) cat rescue founded in 2021. It takes in abandoned, stray and at-risk cats and kittens, including pregnant mothers and newborns, and cares for them in foster homes with vaccinations, spay or neuter, deworming, flea treatment and socialization. It also lends traps and helps cover spay and neuter costs for local trap-neuter-vaccinate-return efforts.",
   "process": [
-   "Contact the rescue about an adoptable cat",
-   "Meet the cat and its foster family in person or virtually",
+   "Reach out with an inquiry about an adoptable cat",
+   "Meet the cat's foster family, in person or virtually",
    "Complete the adoption application",
-   "Pass screening, which includes reference checks and confirming current pets are vaccinated and spayed or neutered"
+   "Pass screening: references and spay/neuter and vaccine checks for current pets"
   ],
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Abandoned, stray and at-risk cats and kittens, including pregnant mothers and newborns",
+  "serves": "Fort Worth, Texas and surrounding communities",
+  "nonprofit": "501(c)(3)",
+  "foster_url": "https://www.meowtownfortworth.org/how-fostering-works",
+  "volunteer_url": "https://www.meowtownfortworth.org/volunteer",
+  "donate_url": "https://www.meowtownfortworth.org/donate"
  },
  {
   "state": "TX",
@@ -11836,7 +11903,7 @@
   "source": "irs",
   "irs_since": "2004-01",
   "url": "https://www.purrfectcats.org/",
-  "adopt_url": "https://www.purrfectcats.org/animals/browse",
+  "adopt_url": "https://www.purrfectcats.org/info/adoption",
   "apply_url": "https://www.purrfectcats.org/forms/",
   "events_url": "https://www.purrfectcats.org/info/events",
   "animals": "Cats",
@@ -11844,18 +11911,18 @@
   "zip": "76094",
   "email_main": "adoptions@purrfectcats.org",
   "checked_on": "2026-12-09",
-  "addr_pass": "2026-12-05",
-  "about": "Purrfect Cats is a volunteer-run 501(c)(3) cat rescue in Arlington, Texas that finds permanent homes for cats and kittens. Every cat is spayed or neutered, tested for FIV and leukemia and current on vaccinations before adoption. Cats can be met at a PetSmart in Arlington on weekends, and adopters receive a coupon book and goodie bag with the pet.",
+  "addr_pass": "2026-12-09",
+  "about": "Purrfect Cats is a volunteer-run 501(c)(3) cat rescue in Arlington, Texas. Its cats and kittens are spayed or neutered, tested for FIV and leukemia and current on vaccines before going to a home. Adoption fees run from $100 to $150 depending on age, and adopters receive a coupon discount book and goodie bag. Cats can be met at PetSmart on Saturdays and applications are filled out online.",
   "nonprofit": "501(c)(3)",
   "donate_url": "https://www.purrfectcats.org/info/donate",
-  "fees": "Kittens under 1 year 50, adult cats 1 to 4 years 25, cats 5 and up 00",
+  "fees": "Kittens under 1 year $150; adult cats 1 to 4 years $125; cats 5 and up $100",
   "fee_table": [
    {
     "who": "Kittens under 1 year",
     "fee": "$150"
    },
    {
-    "who": "Cats 1 to 4 years",
+    "who": "Adult cats 1-4 years",
     "fee": "$125"
    },
    {
@@ -11864,27 +11931,30 @@
    }
   ],
   "included": [
-   "spay/neuter",
+   "spay or neuter",
    "FIV/leukemia test",
    "vaccinations",
-   "coupon book and goodie bag"
+   "discount coupon book",
+   "goodie bag"
   ],
-  "meet": "Meet adoptable cats at the Highlands PetSmart in Arlington on Saturdays 12 to 3 pm and Sundays 1 to 3 pm.",
-  "hours": "Saturdays 12-3pm and Sundays 1-3pm at PetSmart",
+  "meet": "Cats are shown every Saturday at the Highlands PetSmart in Arlington.",
+  "hours": "Every Saturday at the Highlands PetSmart in Arlington",
   "partner_locations": [
    {
-    "name": "PetSmart (The Highlands)",
+    "name": "PetSmart, The Highlands (203 E Interstate 20, Ste 101)",
     "city": "Arlington",
-    "when": "Saturdays 12-3pm, Sundays 1-3pm"
+    "when": "Saturdays"
    }
   ],
   "process": [
    "Browse the available cats on the website",
    "Fill out the online adoption application",
-   "Meet the cat at the weekend PetSmart adoption hours",
-   "Pay the adoption fee and take your cat home"
+   "Meet the cat at the Saturday PetSmart event",
+   "Pay the fee based on the cat's age"
   ],
-  "phone": ""
+  "phone": "",
+  "focus": "Cats and kittens, all spayed or neutered and FIV/leukemia tested",
+  "serves": "Arlington, Texas area"
  },
  {
   "state": "TX",
@@ -11895,15 +11965,23 @@
   "irs_since": "2024-08",
   "zip": "76011",
   "url": "https://lighthousedogrescue.org/",
-  "adopt_url": "https://lighthousedogrescue.org/pages/adoption-page",
+  "adopt_url": "https://lighthousedogrescue.org/",
   "foster_url": "https://lighthousedogrescue.org/pages/foster-application",
   "animals": "Dogs",
   "nonprofit": "501(c)(3)",
   "serves": "Tarrant County, Texas",
   "special": "Focus on senior dogs and dogs with severe medical problems",
-  "about": "Lighthouse Dog Rescue is a 501(c)(3) dog rescue serving Tarrant County, Texas, launched to address the growing number of stray, abused and abandoned dogs in the area. Its site says it focuses on partnerships and on dogs that are hardest to place, including seniors and dogs with serious medical problems, alongside younger dogs and puppies. It has an adoption page, an adoption application and a foster application, and it takes donations.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "Lighthouse Dog Rescue is a 501(c)(3) dog rescue serving Tarrant County, Texas, listed in Arlington. It works to reduce the number of stray, abused and abandoned dogs, which it ties to the lack of spay and neuter laws, weak enforcement of anti-cruelty laws and puppy mills. Its site profiles current dogs by name and points adopters to an online adoption form.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Stray, abused and abandoned dogs in Tarrant County",
+  "apply_url": "https://lighthousedogrescue.org/pages/jot-form",
+  "donate_url": "https://www.zeffy.com/en-US/donation-form/55423f4e-4bf5-496b-b7d2-fac0e8da3489",
+  "process": [
+   "Choose a dog from the site",
+   "Fill out the online adoption form",
+   "The rescue follows up about next steps"
+  ]
  },
  {
   "state": "TX",
@@ -11918,25 +11996,26 @@
   "donate_url": "https://www.unleashthepaws.com/donate-now",
   "animals": "Dogs, Cats",
   "foster_based": true,
-  "transport": "Runs transports with drop-off locations listed on the site",
+  "transport": "Can pull a dog from local shelters and euthanasia lists and arrange transport to the adopter.",
   "sources": "Euthanasia lists at Fort Worth Animal Control and stray animals found along roads",
-  "about": "Unleash the Paws is a Texas dog and cat rescue run by two founders from their own property after they began pulling dogs from the euthanasia list at Fort Worth Animal Control and rescuing abandoned strays. The group raised about $8,000 from its community in 2024 to cover medical care for roughly 20 pets and hopes eventually to open a sanctuary for animals that cannot be adopted. Its site lists available dogs and cats, transport drop-off locations, rescue stories and ways to donate or give monthly.",
+  "about": "Unleash the Paws is a Tyler, Texas rescue that takes in dogs and cats other groups often cannot, including sick, injured, neglected, heartworm-positive animals and those fighting parvo. It began when its founders rescued dogs from the Fort Worth Animal Control euthanasia list. Because it cares for animals in its own home, it recently launched a foster program, and it keeps lists of available dogs and cats.",
   "checked_on": "2026-12-09",
-  "addr_pass": "2026-12-05",
+  "addr_pass": "2026-12-09",
   "apply_url": "https://www.unleashthepaws.com/adopt",
   "foster_url": "https://www.unleashthepaws.com/foster",
   "email_main": "info@unleashthepaws.com",
   "phone": "(903) 279-6115",
   "process": [
-   "Browse the available dogs and cats and complete the dog or cat adoption application",
-   "The rescue reviews the application to find a thoughtful match for you and the pet",
-   "Optionally try a foster-to-adopt stay of up to seven days to see if the pet fits",
-   "Finalize the adoption"
+   "Complete the adoption application, which asks detailed questions to find a fit",
+   "Look at the available dogs and cats or ask about a specific animal",
+   "The rescue can pull a dog from a shelter list and arrange transport"
   ],
   "trial_adoption": "Foster-to-adopt program lets you bring a pet home for up to seven days before deciding",
   "placed": "156 animals saved so far",
-  "special": "Takes sick, injured, neglected, heartworm-positive and parvo pets other rescues often cannot",
-  "foster_terms": "Foster families get full support from the rescue and any medical care for the pet; same-day fostering is offered"
+  "special": "Heartworm-positive, parvo and medical cases",
+  "foster_terms": "Foster families get full support from the rescue and any medical care for the pet; same-day fostering is offered",
+  "focus": "Sick, injured, neglected, heartworm-positive and parvo dogs and cats",
+  "serves": "East Texas, with transport arranged"
  },
  {
   "state": "TX",
@@ -11945,23 +12024,50 @@
   "ein": "756043942",
   "source": "irs",
   "irs_since": "1966-04",
-  "zip": "75711",
+  "zip": "75708",
   "url": "https://petsfurpeople.org/",
-  "adopt_url": "https://petsfurpeople.org/adoptable-dogs",
-  "apply_url": "https://petsfurpeople.org/",
+  "adopt_url": "https://petsfurpeople.org/adoption/",
+  "apply_url": "https://petsfurpeople.org/pre-application/",
   "animals": "Dogs, Cats",
   "nonprofit": "501(c)(3)",
   "phone": "(903) 597-2471",
-  "focus": "No-kill, selective-admission shelter for cats and dogs in Tyler",
+  "focus": "No-kill shelter for dogs and cats",
   "services": [
-   "boarding",
-   "spay/neuter information",
-   "heartworm protection program",
-   "lost and found reports"
+   "boarding"
   ],
-  "about": "The Humane Society's Pets Fur People is a 501(c)(3) no-kill animal shelter in Tyler, Texas that describes itself as the oldest no-kill shelter in East Texas. Its site says it has saved thousands of animals over about 50 years through adoptions and responsible pet ownership education. It admits animals selectively, provides a temporary haven for cats and dogs until they find the right home, and takes online adoption applications. The shelter also offers boarding, lost and found reporting and a heartworm program.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "The Humane Society's Pets Fur People is a 501(c)(3) no-kill shelter in Tyler, Texas that calls itself the oldest no-kill animal shelter in East Texas and says it has saved thousands of animals over about 50 years. Dogs cost $150 and cats $100, covering spay or neuter, microchip, vaccines including rabies and specialized testing. Applications are taken online and chosen by who is the best fit for each pet.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "serves": "Tyler and East Texas",
+  "address": "1823 County Road 386, Tyler, TX 75708",
+  "volunteer_url": "https://petsfurpeople.org/volunteer/",
+  "donate_url": "https://petsfurpeople.org/donate/",
+  "events_url": "https://petsfurpeople.org/events/",
+  "fees": "Dogs $150, cats $100",
+  "fee_table": [
+   {
+    "who": "Dogs",
+    "fee": "$150"
+   },
+   {
+    "who": "Cats",
+    "fee": "$100"
+   }
+  ],
+  "included": [
+   "spay/neuter or sterilization certificate",
+   "microchip",
+   "all vaccinations including rabies",
+   "specialized testing"
+  ],
+  "requirements": [
+   "applications judged on who is best qualified, not first come first served"
+  ],
+  "process": [
+   "Submit an online adoption application for the dog or cat you want",
+   "The shelter evaluates applicants by who is best qualified for the pet",
+   "Pay the adoption fee; younger pets go home with a sterilization certificate"
+  ]
  },
  {
   "state": "TX",
@@ -11975,17 +12081,25 @@
   "adopt_url": "https://www.angelpawsadvocates.com/pet-adoption-tyler-tx/",
   "apply_url": "https://www.angelpawsadvocates.com/pet-adoption-tyler-tx/",
   "foster_url": "https://www.angelpawsadvocates.com/about-us/",
-  "donate_url": "https://www.angelpawsadvocates.com/",
+  "donate_url": "https://www.angelpawsadvocates.com/donate/",
   "animals": "Dogs, Cats",
   "email_main": "angelpawsadvocates@gmail.com",
   "services": [
-   "transport of rescued animals",
-   "community education on animal health",
-   "spay/neuter promotion"
+   "community education"
   ],
-  "about": "Angel Paws Advocates is an East Texas animal rescue in the Tyler area whose stated goals are to rescue, rehabilitate and transport abandoned animals, educate owners on animal healthcare, provide food, shelter and medical care, promote spay and neuter, and adopt healthy animals into loving homes. Its site lists adoptable pets in Tyler, transport information, community education and FAQ pages, adoption forms and happy tails. It separates contacts for adoptions and for foster volunteers.",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "about": "Angel Paws Advocates is a 100 percent volunteer 501(c)(3) animal rescue in Tyler, East Texas. It rehabilitates abused and neglected domestic animals, works to reduce overpopulation and educates the community, with vaccine schedules and care advice on its site. Its adoptable dogs, including Labrador and Catahoula mixes and puppies, are listed on its Adopt Me page with an online form and transport options.",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "focus": "Abused and neglected domestic animals in East Texas, with transports",
+  "serves": "Tyler and East Texas",
+  "nonprofit": "501(c)(3)",
+  "sources": "abused, neglected and abandoned animals in East Texas",
+  "process": [
+   "Choose an animal on the Adopt Me page",
+   "Fill out the adoption form",
+   "The volunteers review it and arrange the adoption, with transport if needed"
+  ]
  },
  {
   "state": "TX",
