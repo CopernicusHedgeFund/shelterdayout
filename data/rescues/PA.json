@@ -346,13 +346,19 @@
   "serves": "Southwestern Pennsylvania",
   "nonprofit": "501(c)(3)",
   "founded": 2000,
-  "about": "SPARRO, the Southwest Pennsylvania Retriever Rescue Organization, is a no-kill dog rescue based in Plum, near Pittsburgh. It began in 2000 and became a recognized 501(c)(3) charity in 2003. Dogs that are abandoned, abused or unwanted are treated as family members, crate trained where possible and taught basic commands and leash walking. In 2001 it rehomed 133 dogs. Since 2009 it has also run Shades of Grey, a sanctuary where senior dogs retire for life rather than being adopted. Funding comes mainly from adoption fees. Anyone looking for a rescue dog near Pittsburgh can contact the group.",
+  "about": "Southwest Pennsylvania Retriever Rescue Organization, known as SPARRO, is a dog rescue in Plum near Pittsburgh that began in 2000 and became a 501(c)(3) in 2003. It rescues abused, abandoned and stray dogs, mostly retrievers, crate trains them and teaches basic commands, and says it has rescued over 2,500 dogs, including dogs from other states and disaster areas. Its adoption fees fund the work. Shades of Grey Sanctuary, a part of SPARRO, keeps senior dogs for life instead of adopting them out.",
   "email_main": "sparrok9adoption@yahoo.com",
   "ein": "251882926",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "services": [
+   "Sanctuary for senior dogs (Shades of Grey)"
+  ],
+  "placed": "Over 2,500 dogs rescued since 2000",
+  "sources": "Abused, abandoned and stray dogs, plus dogs from rescue partners in other states including West Virginia",
+  "zip": "15239"
  },
  {
   "org": "Whiskers In The Wild",
@@ -1105,7 +1111,7 @@
   "ein": "264478450",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "url": "https://poconoanimalwelfaresociety.org/",
   "apply_url": "https://poconoanimalwelfaresociety.org/adoption-application",
   "foster_based": true,
@@ -1114,11 +1120,23 @@
   "nonprofit": "501(c)(3)",
   "founded": 2009,
   "email_main": "info@poconoanimalwelfaresociety.org",
-  "about": "Pocono Animal Welfare Society, known as PAWS, is an all-volunteer group that helps abandoned, abused, lost and unwanted dogs and cats in the Pocono region. It has no shelter and relies on volunteer foster homes. Besides placing animals it pays for spay and neuter surgery and medical care, supports senior dogs and cats in long-term foster, and links owners who must give up a pet directly with new families. It has been incorporated since May 2009.",
+  "about": "Pocono Animal Welfare Society, or PAWS, is a volunteer foster-based dog and cat group in Stroudsburg that began in 2009 and has no shelter building. It pays for spay and neuter and medical care for local animals, supports senior dogs and cats and dogs that cannot be adopted in long-term foster, helps owners post pets they must give up and links owner surrenders directly with new families. It donates books on spay and neuter to local libraries. Adopters complete an online application that asks about housing, landlord approval, fencing, other pets and vaccines.",
   "mailing": "PO Box 787, Stroudsburg, PA 18360",
   "zip": "18360",
   "facebook_url": "https://www.facebook.com/pages/PAWS-Pocono-Animal-Welfare-Society/158098707578877",
-  "addr_pass": "2026-12-04"
+  "addr_pass": "2026-12-04",
+  "requirements": [
+   "Landlord approval if renting",
+   "Fenced yard or run questions for dogs",
+   "Current pets spayed or neutered and vaccinated"
+  ],
+  "services": [
+   "Spay and neuter help",
+   "Medical care for local animals",
+   "Owner surrender direct placement",
+   "Community education"
+  ],
+  "surrender": "Posts pets on behalf of owners who must give them up and links them directly with new families"
  },
  {
   "org": "Itty Bitty Kitty, Inc.",
@@ -1492,7 +1510,7 @@
   "ein": "262472348",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "url": "https://buddyrescue.org/",
   "adopt_url": "https://buddyrescue.org/available_for_adoption_-_dogs",
   "foster_based": true,
@@ -1501,7 +1519,7 @@
   "nonprofit": "501(c)(3)",
   "founded": 2008,
   "email_main": "Barbara@buddyrescue.org",
-  "about": "The Buddy Rescue Foundation is a charitable rescue set up in 2008 and named for Buddy, a beagle and basset mix rescued from the street. It describes itself as a last-chance refuge for animals in need, takes in dogs and horses and runs a foster network. The site lists adoptable dogs and horses, raises money for surgeries and medical care for individual animals, and holds an annual pet adoption day and family picnic.",
+  "about": "The Buddy Rescue Foundation is an all-volunteer 501(c)(3) formed in 2008 and named for a beagle-basset mix the founders rescued. It builds a network of volunteers and foster homes to take in abandoned, special-needs and last-chance dogs, and a few horses, that have no other safety net, then places them in permanent homes. It runs entirely on donations and posts adoptable dogs with vet details such as spay or neuter, vaccines and microchip. Interested adopters contact the group by email or phone to meet a dog.",
   "mailing": "P.O. Box 42, Limekiln, PA 19535",
   "zip": "19535",
   "facebook_url": "http://facebook.com/buddyrescue",
@@ -3928,8 +3946,8 @@
   "serves": "Columbia County area",
   "nonprofit": "501(c)(3)",
   "founded": 1999,
-  "about": "Animal Resource Center is a no-kill nonprofit in Bloomsburg, Pennsylvania for homeless cats and dogs. It was started in 1999 by community members and now sits on 20 acres of donated land. The center provides rescue, veterinary care, rehabilitation and adoption, supports spay and neuter initiatives and takes surrenders of dogs and cats. Its site lists adoptable cats and dogs and has a foster form for cats and kittens.",
-  "surrender": "Has surrender forms for dogs and cats",
+  "about": "Animal Resource Center is a no-kill nonprofit animal shelter serving the Bloomsburg and Millville area of Columbia County, Pennsylvania. Started in 1999 and now on 20 acres of donated land, it rescues homeless dogs and cats, provides veterinary care and rehabilitation, and adopts them out by appointment. Adopters can submit a pre-approval form for a cat or dog, renters need landlord approval, and the shelter also takes owner surrenders, runs a cat and kitten foster program and holds a yard sale and dinner auction.",
+  "surrender": "Cat or dog surrender form required before surrender",
   "services": [
    "Spay and neuter initiatives",
    "Cat and kitten foster program"
@@ -3942,8 +3960,27 @@
   "instagram_url": "https://www.instagram.com/animalresourcecenter_pa",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "foster_based": false,
+  "mailing": "PO Box 439, Bloomsburg, PA 17815",
+  "address": "80 Hogs Back Rd, Millville, PA 17846",
+  "zip": "17815",
+  "process": [
+   "Look through the adoptable cats or dogs pages and call to book an appointment to meet an animal",
+   "Complete the pre-approval form for a cat or dog; ARC contacts you within 48 hours",
+   "Renters or people living in someone else home also submit the landlord approval form",
+   "Meet the animal by appointment and finish the adoption"
+  ],
+  "requirements": [
+   "Landlord approval form if you rent or live in property someone else owns",
+   "Adoption pre-approval form completed in full"
+  ],
+  "meet": "All animals are shown by appointment only: call 570-784-3669 ext 1 for dogs or ext 2 for cats.",
+  "foster_terms": "Cat and kitten fostering is a 4 to 12 week commitment; needs a dedicated space, 2 weeks quarantine from household pets and transport to the shelter every 2 to 4 weeks for weighing, worming and vaccines.",
+  "hours": "Shelter donation drop-off 9-11 AM and 5-7 PM daily",
+  "adopt_url": "https://nokillarc.org/adoptable-cats",
+  "apply_url": "https://nokillarc.org/adoptable-cats"
  },
  {
   "org": "Tails Of The Rescued LLC",
@@ -4023,7 +4060,7 @@
   "facebook_url": "https://www.facebook.com/brooklinelabrescue/",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -6019,7 +6056,7 @@
   "serves": "Philadelphia area",
   "founded": 2009,
   "meet": "After an application is approved the rescue arranges a meet-up; all family members and resident dogs must come along.",
-  "about": "Phoenix Animal Rescue is a volunteer-run dog rescue serving the Philadelphia area, based in Chester Springs, Pennsylvania. Since 2009 it has taken in urgent local dogs and exotic pets, from puppy mill dogs to animals facing euthanasia in kill shelters, and its listings range from small mixed breeds to Huskies, Shepherds and Great Danes. Animals get routine and complex veterinary care, including spay or neuter surgery, before adoption. The rescue stresses mutual matches between pet and adopter and is raising money for its own veterinary clinic through a Future of Vet Care campaign.",
+  "about": "Phoenix Animal Rescue is a volunteer-run rescue serving the Philadelphia area from Chester Springs. It takes in urgent dogs and some exotic pets, including animals from puppy mills and crowded shelters, of all sizes and breeds, and moves them from rescue through rehabilitation to rehoming. Its adopt page lists dogs such as Malinois, Shiba Inu, Huskies, Chihuahuas and mixed breeds, and walks adopters through a five-step path: read the FAQ, meet the pets, apply, a first meeting and then home.",
   "process": [
    "Read the adoption FAQ about fees and process",
    "Browse the adoptable pets",
@@ -6043,7 +6080,7 @@
   ],
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-06"
  },
  {
@@ -6646,16 +6683,79 @@
   "animals": "Dogs, Cats, Farm animals",
   "focus": "County SPCA with two animal care centers, adoption, cruelty reporting and low-cost services",
   "serves": "Bucks County, Pennsylvania",
-  "nonprofit": "non-profit",
-  "about": "Bucks County SPCA runs two animal care centers, one at Lahaska near New Hope and one in Quakertown, and says it is not a chapter or affiliate of the ASPCA or other national groups. Its website lists adoptable pets, available farm animals and working cats, plus help for pet owners such as a behavior helpline, spay and neuter assistance, training classes, lost and found pet help and a cruelty reporting line. People can also foster, volunteer, and arrange surrenders by appointment. Adoptions need no appointment during open hours.",
+  "nonprofit": "501(c)(3)",
+  "about": "Bucks County SPCA has sheltered animals in Bucks County since 1912 and runs two animal care centers, in Lahaska and Quakertown, plus a network of trained foster homes. It takes in dogs, cats, rabbits and small animals, working cats and some farm animals, and says more than 1,700 pets are adopted each year with a live release rate of 90 percent or higher. It is independent and not affiliated with the ASPCA. The site also offers lost-pet help, cruelty reporting, owner re-homing help and subsidized spay and neuter for cats.",
   "hours": "Monday-Friday 12:00pm-6:00pm; Saturday and Sunday 12:00pm-3:00pm",
   "address": "1665 Street Road, New Hope, PA 18938",
   "zip": "18938",
   "phone": "215-794-7425",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "founded": 1912,
+  "process": [
+   "Come to a shelter and meet the animal; adoptions end 30 minutes before closing",
+   "Bring ID showing your current address, and a collar and leash or carrier",
+   "Complete a short adoption application at the shelter, or print one and bring it",
+   "Optionally place a 24-hour hold for a non-refundable $25 deposit, and bring a resident dog for a dog-to-dog meet and greet"
+  ],
+  "fees": "Puppies up to 6 months $450; dogs over 6 months $350; senior dogs $175; kittens $150 or two for $200; adult cats $75; senior cats $25; working cats $10; rabbits $75",
+  "fee_table": [
+   {
+    "who": "Puppies up to 6 months",
+    "fee": "$450"
+   },
+   {
+    "who": "Dogs over 6 months",
+    "fee": "$350"
+   },
+   {
+    "who": "Senior dogs",
+    "fee": "$175"
+   },
+   {
+    "who": "Kittens under 6 months",
+    "fee": "$150 or 2 for $200"
+   },
+   {
+    "who": "Adult cats over 6 months",
+    "fee": "$75"
+   },
+   {
+    "who": "Senior cats 7 and up",
+    "fee": "$25"
+   },
+   {
+    "who": "Working cats",
+    "fee": "$10"
+   },
+   {
+    "who": "Rabbits",
+    "fee": "$75"
+   }
+  ],
+  "included": [
+   "Spay or neuter",
+   "Health exam and age-appropriate vaccines including rabies",
+   "Worming",
+   "Feline leukemia test for all cats and FIV test for cats 6 months and older",
+   "Heartworm test for dogs over 6 months",
+   "Microchip and registration",
+   "Dog temperament evaluation"
+  ],
+  "hold_deposit": "24-hour hold for a non-refundable $25 deposit",
+  "apply_url": "https://buckscountyspca.org/adopt/",
+  "meet": "Visit either shelter during open hours; no appointment is needed to adopt.",
+  "foster_terms": "Provides all supplies, medical care and behavior support; fosters transport animals to shelter appointments, usually weekdays 3:00 to 4:30; orientation video and review first.",
+  "special": "Places seniors, special needs and farm animals",
+  "services": [
+   "Behavior helpline",
+   "Spay and neuter help",
+   "Lost and found help",
+   "Cruelty reporting",
+   "Owner surrender by appointment"
+  ]
  },
  {
   "ein": "824817925",
@@ -6735,7 +6835,7 @@
   "ein": "205403519",
   "org": "Treetops Animal Rescue",
   "city": "Kennett Square",
-  "foster_based": false,
+  "foster_based": true,
   "url": "https://www.treetopskittycafe.com/",
   "adopt_url": "https://treetopskittycafe.com/adoptions/",
   "volunteer_url": "https://treetopskittycafe.com/volunteer/",
@@ -6744,16 +6844,52 @@
   "animals": "Cats",
   "focus": "Cat rescue that runs the Treetops Kitty Cafe adoption and visitation center",
   "serves": "Kennett Square, Pennsylvania area",
-  "nonprofit": "non-profit",
-  "about": "Treetops Animal Rescue operates the Treetops Kitty Cafe & Animal Rescue in Kennett Square, where visitors can meet adoptable cats. Its mission, as described in a 2026 press release, is rescuing at-risk cats from high-kill shelters, giving them medical care and re-socializing them at the cafe. The website covers adoptions, the cats currently available, volunteering, events, a retail boutique, sponsors, cafe rules and several ways to donate including a wish list and monthly giving.",
+  "nonprofit": "501(c)(3)",
+  "about": "Treetops Animal Rescue began in 2006 as a home-based cat rescue and, since 2017, runs the Treetops Kitty Cafe, a cage-free cat cafe and adoption center in Kennett Square, Chester County. It takes in at-risk cats from crowded or high-kill shelters, gives them medical care and socializes them around visitors. The group says it has placed over 990 cats since the cafe opened and about 1,500 animals overall. A cat rescue in Kennett Square, it is run by a small staff and volunteers.",
   "address": "305 West State Street, Kennett Square, PA 19348",
   "zip": "19348",
   "phone": "484-238-0241",
   "email_main": "treetopskittycafe@gmail.com",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "hours": "11am-4pm Wednesday to Saturday, 12pm-4pm Sunday, closed Monday and Tuesday",
+  "founded": 2006,
+  "process": [
+   "Fill out the adoption application online",
+   "Staff run a basic background check that confirms home ownership or rental and checks for animal neglect charges",
+   "After approval, staff email next steps and you reserve a visit and pay the reservation fee",
+   "Visit the cafe with a carrier, complete the adoption and receive the cat vet records within 3 days of approval"
+  ],
+  "requirements": [
+   "Applicants must be at least 21",
+   "Consent to and pass a background check",
+   "A guardianship plan or a co-applicant if requested",
+   "Cats are not adopted out as gifts; a gift certificate lets the recipient choose their own cat",
+   "Adopter finishes any remaining booster vaccines"
+  ],
+  "included": [
+   "FVRCP vaccine booster, age-appropriate",
+   "Rabies vaccine",
+   "Vet records"
+  ],
+  "meet": "Visit the cat cafe lounge during open hours; a reservation fee is asked for a visit.",
+  "apply_url": "https://treetopskittycafe.com/adoptions/",
+  "volunteer_roles": [
+   "Cat care and cleaning shifts",
+   "Cafe support",
+   "Community events",
+   "Fundraising",
+   "Foster families",
+   "Marketing and design",
+   "Social media"
+  ],
+  "services": [
+   "Cat cafe visits",
+   "Retail boutique with cat supplies"
+  ],
+  "sources": "Cats from crowded or high-kill shelters, plus lost, abandoned or surrendered cats"
  },
  {
   "ein": "342029750",
@@ -6789,7 +6925,7 @@
   "ein": "251431378",
   "org": "Because You Care, Inc.",
   "city": "McKean",
-  "foster_based": false,
+  "foster_based": true,
   "url": "https://www.becauseyoucare.org/",
   "adopt_url": "https://www.becauseyoucare.org/pets",
   "foster_url": "https://www.becauseyoucare.org/get-involved/foster",
@@ -6799,8 +6935,8 @@
   "animals": "Dogs, Cats",
   "focus": "No-kill rescue and adoption center with a trap-neuter-return program",
   "serves": "Erie area, Pennsylvania",
-  "nonprofit": "non-profit",
-  "about": "Because You Care is a no-kill animal rescue and adoption center in McKean near Erie, run largely by volunteers. It invests in the health, rehabilitation and socialization of rescued dogs and cats before matching them with homes. The site lists cats and dogs for adoption, a trap-neuter-return program, events, a pet surrender page, foster and volunteer sign-ups, a cat cafe partnership and a fund named for one animal. The center is open several afternoons a week plus a Saturday window, and volunteers are especially needed for fundraising events.",
+  "nonprofit": "501(c)(3)",
+  "about": "Because You Care is a volunteer-run no-kill dog and cat rescue in McKean, near Erie, founded in 1981. Pets live in volunteer foster homes, and once ready some move to the adoption center in McKean where the public can visit them. It rescues strays and abandoned pets in Erie and surrounding areas, spays and neuters every adopted pet, microchips dogs, and runs a trap-neuter-return program for feral cats. Adoption is by application and animals go to the best fit rather than first come.",
   "hours": "Tuesday 1-5pm; Wednesday 1-5pm; Thursday 3-7pm; Friday 1-5pm; Saturday 11am-3pm; closed Monday and Sunday",
   "address": "6041 West Road, McKean, PA 16426",
   "zip": "16426",
@@ -6808,8 +6944,52 @@
   "email_main": "info@becauseyoucare.org",
   "state": "PA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-06",
+  "founded": 1981,
+  "mailing": "PO Box 54, McKean, PA 16426",
+  "process": [
+   "Browse the cats or dogs and submit an application for a specific pet, or a general cat or dog application",
+   "Wait a short time while BYC processes the application; filling it in does not guarantee an adoption",
+   "BYC places the animal with the applicant who is the best fit, not first come first served",
+   "Visit the adoption center during open hours to meet and finish the adoption"
+  ],
+  "fees": "Cats and kittens 6 months and under $100; 6 months to 1 year $85; 1 year and up $60; senior or special needs $25; multi-cat discount. Dog fees are on each dog profile.",
+  "fee_table": [
+   {
+    "who": "Kittens and cats 6 months and under",
+    "fee": "$100"
+   },
+   {
+    "who": "Cats 6 months to 1 year",
+    "fee": "$85"
+   },
+   {
+    "who": "Cats 1 year and up",
+    "fee": "$60"
+   },
+   {
+    "who": "Senior or special needs cats",
+    "fee": "$25"
+   }
+  ],
+  "included": [
+   "Spay or neuter",
+   "Age-appropriate vaccines",
+   "Microchip",
+   "FeLV/FIV test for cats",
+   "Heartworm and tick-borne disease test for dogs"
+  ],
+  "foster_terms": "BYC covers 100% of costs: food, treats, vet visits, medication, bowls and leashes; fosters apply online and are contacted for a discussion.",
+  "volunteer_roles": [
+   "Fundraiser planning and organizing",
+   "Event set up, clean up and serving"
+  ],
+  "services": [
+   "Trap-neuter-return for feral cats",
+   "Owner surrender help"
+  ],
+  "apply_url": "https://www.becauseyoucare.org/pets"
  },
  {
   "ein": "820590946",
