@@ -6683,8 +6683,10 @@
   "state": "FL",
   "ein": "934117083",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "meet": "Text or call the rescue to schedule an appointment for a meet and greet.",
+  "focus": "Cats and kittens in foster homes"
  },
  {
   "org": "Space Coast Frenchie Rescue",
@@ -6914,8 +6916,9 @@
   "state": "FL",
   "ein": "994023969",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "apply_url": "https://www.jollytailsanimalsanctuary.com/about-1"
  },
  {
   "org": "B.R.A.T.S. Alliance",
@@ -6983,8 +6986,13 @@
   "state": "FL",
   "ein": "994886882",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-04",
+  "process": [
+   "Browse the available cats, dogs and rabbits",
+   "Submit the application that matches the type of animal you want",
+   "The rescue guides you through the remaining steps"
+  ]
  },
  {
   "state": "FL",
@@ -7176,8 +7184,9 @@
   ],
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "apply_url": "https://ladyluckanimalrescue.com/adopt-foster/"
  },
  {
   "ein": "273257599",
@@ -7340,8 +7349,9 @@
   ],
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "focus": "Fostering and adopting out animals to reduce euthanasia in Collier County"
  },
  {
   "ein": "461393204",
@@ -7467,8 +7477,9 @@
   ],
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "apply_url": "http://www.greatdawgrescue.org/how-to-foster-adopt/"
  },
  {
   "ein": "753062410",
@@ -7594,8 +7605,9 @@
   ],
   "state": "FL",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-05",
+  "meet": "A home visit and meet and greet is scheduled after the application is submitted."
  },
  {
   "ein": "850846756",
@@ -17528,7 +17540,7 @@
   "city": "Windermere",
   "ein": "141866385",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://pugrescueflga.com/",
   "adopt_url": "https://pugrescueflga.com/adopt",
@@ -17554,7 +17566,8 @@
   "services": [
    "surrender intake"
   ],
-  "foster_terms": "Foster homes give rescued pugs a safe place; the rescue has no shelter facility"
+  "foster_terms": "Foster homes give rescued pugs a safe place; the rescue has no shelter facility",
+  "apply_url": "https://pugrescueflga.com/adopt"
  },
  {
   "state": "FL",
@@ -17798,7 +17811,7 @@
   "city": "Deerfield Beach",
   "ein": "273920183",
   "source": "irs",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-07",
   "url": "https://dogsrulerescue.org",
   "animals": "Dogs",
@@ -17812,7 +17825,19 @@
   "process": [
    "Meet the dogs on the Meet Our Pups page",
    "Submit the adoption application"
-  ]
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "rabies vaccine",
+   "parvo/distemper vaccine",
+   "Bordetella vaccine",
+   "heartworm test",
+   "deworming",
+   "monthly heartworm and flea/tick prevention"
+  ],
+  "meet": "Dogs are shown on the Meet Our Pups page; call to ask about a dog.",
+  "focus": "Dogs in the Broward community that can no longer be cared for or have been abandoned"
  },
  {
   "state": "FL",
