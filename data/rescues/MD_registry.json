@@ -221,7 +221,8 @@
   "city": "Frederick",
   "ein": "208218616",
   "status": "done",
-  "q": 1
+  "q": 1,
+  "reread_done": true
  },
  {
   "name": "ANIMALS ANGELS INCORPORATED",
@@ -749,7 +750,9 @@
   "name": "MULLIS MISSION",
   "city": "Abingdon",
   "ein": "333211617",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "note": "site under construction; sanctuary with adoptions email; record left as is"
  },
  {
   "name": "ZUZU RESCUE",
@@ -881,7 +884,8 @@
   "ein": "393060232",
   "status": "done",
   "q": 1,
-  "reread_done": true
+  "reread_done": true,
+  "note": "site pages hold almost no text (adoptable pets via embedded listing); contact added, record left thin"
  },
  {
   "name": "BAYSIDE FELINE FRIENDS",
@@ -1712,7 +1716,8 @@
   "name": "PUPPY PAWS RESCUE",
   "city": "Huntingtown",
   "ein": "466714235",
-  "status": "done"
+  "status": "done",
+  "reread_done": true
  },
  {
   "name": "FRIENDS OF FELINES INC",
@@ -2613,7 +2618,9 @@
   "name": "PLEASE INC",
   "city": "Randallstown",
   "ein": "593819953",
-  "status": "done"
+  "status": "done",
+  "reread_done": true,
+  "note": "site shows no adoptable animals or adoption steps; record left as is"
  },
  {
   "name": "GENTLE GIANTS DRAFT HORSE RESCUE SOCIETY LTD",
@@ -2836,7 +2843,8 @@
   "name": "FUREVER SAFE INC",
   "city": "Hughesville",
   "ein": "814550606",
-  "status": "done"
+  "status": "done",
+  "reread_done": true
  },
  {
   "name": "LABOR OF LOVE ANIMAL SANCTUARY INC",
@@ -3277,7 +3285,8 @@
   "name": "PARDONED PAWS RESCUE INC",
   "city": "Earleville",
   "ein": "832711832",
-  "status": "done"
+  "status": "done",
+  "reread_done": true
  },
  {
   "name": "KINDNESS MATTERS RESCUE INC",
@@ -3631,7 +3640,9 @@
   "name": "SAINTS FOR LIFE",
   "city": "Grantsville",
   "ein": "863844850",
-  "status": "done"
+  "status": "not_rescue",
+  "reread_done": true,
+  "note": "Saint Bernard sanctuary that does not rehome"
  },
  {
   "name": "MIRIS LEGACY INC",
@@ -3697,7 +3708,8 @@
   "name": "JUST ONE MORE KITTY",
   "city": "Odenton",
   "ein": "873617858",
-  "status": "done"
+  "status": "done",
+  "reread_done": true
  },
  {
   "name": "RACE FOR LIFE INC",
@@ -3776,7 +3788,8 @@
   "name": "FURRY PAWS FOSTER INN INC",
   "city": "Parkville",
   "ein": "882482163",
-  "status": "done"
+  "status": "done",
+  "reread_done": true
  },
  {
   "name": "CHESAPEAKE RESCUE ALLIANCE INC",
@@ -4056,7 +4069,9 @@
   "name": "5 SECOND PAWS INC",
   "city": "Salisbury",
   "ein": "932630600",
-  "status": "done"
+  "status": "not_rescue",
+  "reread_done": true,
+  "note": "heat-safety education campaign, not an adoption rescue"
  },
  {
   "name": "LEASH - LETS END ANIMAL SURRENDER AND HOMELESSNESS INC",
@@ -4080,7 +4095,9 @@
    "IRS-listed site whiskerwranglers.org shows Domain Not Valid on pre-read",
    "adoptapet.com",
    "nokillnetwork.org"
-  ]
+  ],
+  "reread_done": true,
+  "note": "site shows \"Domain Not Valid / temporarily unavailable\" on 2026-12-09; record left as is"
  },
  {
   "name": "BRUNO PROJECT RESCUE INC",

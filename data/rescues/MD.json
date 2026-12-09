@@ -864,12 +864,56 @@
   "ein": "466714235",
   "org": "Puppy Paws Rescue",
   "city": "Huntingtown",
-  "url": "https://puppypawsrescue.org",
+  "url": "https://puppypawsrescue.org/",
   "animals": "Dogs",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "adopt_url": "https://puppypawsrescue.org/pets",
+  "foster_url": "https://puppypawsrescue.org/foster",
+  "focus": "Puppies and dogs pulled from high-kill shelters",
+  "serves": "Maryland and northern Virginia",
+  "nonprofit": "501(c)(3)",
+  "founded": 2013,
+  "fees": "Dogs over 2 years $300; puppies under 2 years $400",
+  "fee_table": [
+   {
+    "who": "Dogs over 2 years old",
+    "fee": "$300"
+   },
+   {
+    "who": "Puppies under 2 years old",
+    "fee": "$400"
+   }
+  ],
+  "hold_deposit": "Young puppies that leave unaltered: refundable $100 spay/neuter deposit with a spay/neuter history, $200 without one",
+  "requirements": [
+   "Online adoption application",
+   "Vet reference check on current and past pets",
+   "Personal references",
+   "Phone interview",
+   "Virtual or in-person home visit including outdoor space"
+  ],
+  "home_visit": true,
+  "meet": "Meet and greets are set up only after an adoption application is approved; the dogs live in foster homes in the local area.",
+  "about": "Puppy Paws Rescue is a foster-based dog rescue in Huntingtown, Maryland, started in 2013 as a 501(c)(3). It pulls puppies and dogs from high-kill shelters in the eastern United States and places them from volunteer foster homes, mostly with adopters in Maryland and northern Virginia. Anyone who wants to meet a dog first submits an adoption application, which volunteers check against vet and personal references before a phone interview and a home visit.",
+  "process": [
+   "Submit the online adoption application",
+   "Volunteers call your vet and your references",
+   "Phone interview and a virtual or in-person home visit",
+   "Once approved, request a meet and greet with a dog",
+   "Sign the adoption agreement and pay the fee"
+  ],
+  "mailing": "PO Box 45, Huntingtown, MD 20639",
+  "zip": "20639",
+  "email_main": "information@puppypawsrescue.org",
+  "phone": "(202) 630-5874",
+  "sources": "High-kill shelters in the eastern United States",
+  "volunteer_roles": [
+   "foster home"
+  ]
  },
  {
   "ein": "471688759",
@@ -1297,8 +1341,23 @@
   "animals": "Dogs, Cats",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdXTMG7r0cQMEWxA7FJbStV-tYxkl-BTCKw28cuGojBa_Tq4Q/viewform",
+  "adopt_url": "https://www.petfinder.com/search/pets-for-adoption/?shelterRescue=0d40be3c-1f5e-4c2a-ae0d-7ac0a8352bd3&distance=anywhere",
+  "nonprofit": "501(c)(3)",
+  "hours": "Mon-Fri 9am-8pm; Saturday 9am-4pm (phone and email contact hours)",
+  "about": "Furever Safe Rescue is a small 501(c)(3) animal rescue in Hughesville, Maryland. Its companions are listed in a hub of available pets, and anyone interested in adopting or fostering starts with an online application. The group says all donations go to food, beds, toys and medicine for the animals in its care. Adopters and fosters can reach it by phone or email during posted weekday and Saturday hours.",
+  "process": [
+   "Browse the available rescues on the companion hub",
+   "Submit the adoption or foster application",
+   "Contact the rescue by email or phone about a specific pet",
+   "Pay the adoption fee online once matched"
+  ],
+  "email_main": "kpinkas@fureversafe.org",
+  "phone": "301-643-4723",
+  "donate_url": "https://www.paypal.com/ncp/payment/HLZ2HTT35HG8W"
  },
  {
   "ein": "820918923",
@@ -1561,8 +1620,20 @@
   "animals": "Dogs",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "focus": "Adult dogs overlooked because they are not puppies, seniors or special cases",
+  "nonprofit": "501(c)(3)",
+  "apply_url": "https://petstablished.com/adoption_form/17879/generic",
+  "donate_url": "https://www.pardonedpawsrescue.org/donations",
+  "events_url": "https://www.pardonedpawsrescue.org/events",
+  "email_main": "info@pardonedpawsrescue.org",
+  "foster_based": true,
+  "about": "Pardoned Paws Rescue is an all-volunteer dog rescue in Earleville, Maryland. It takes dogs from abusive, endangering or neglectful situations and dogs at risk of euthanasia, and focuses on the adult dogs that get overlooked because they are not puppies, seniors or special cases. Its dogs live in volunteer foster homes. The group also promotes spaying and neutering, and takes adoption applications through an online form.",
+  "process": [
+   "Submit the online adoption application",
+   "Pay adoption fees through the rescue's PayPal link"
+  ]
  },
  {
   "ein": "833122611",
@@ -1827,8 +1898,78 @@
   ],
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "apply_url": "https://thefurrypawsfosterinn.com/how-to-adopt",
+  "foster_url": "https://thefurrypawsfosterinn.com/foster-1",
+  "donate_url": "https://thefurrypawsfosterinn.com/",
+  "focus": "Cats, kittens and some small dogs from shelters and owner surrenders",
+  "nonprofit": "501(c)(3)",
+  "founded": 2021,
+  "serves": "Baltimore region",
+  "fees": "Kittens/cats under 1 yr $125 (pair $225); young adults 1.5-4 yrs $100 (pair $150); cats 5+ yrs $75; special needs cats $50-75; puppies $300; dogs 1-5 yrs $250; dogs 5-7 yrs $200; seniors 8+ $150",
+  "fee_table": [
+   {
+    "who": "Kitten/cat 1 yr and under",
+    "fee": "$125"
+   },
+   {
+    "who": "Kitten/cat pair",
+    "fee": "$225"
+   },
+   {
+    "who": "Young adult cats 1.5-4 yrs",
+    "fee": "$100"
+   },
+   {
+    "who": "Mature cats and seniors 5+ yrs",
+    "fee": "$75"
+   },
+   {
+    "who": "Puppies under 1 yr",
+    "fee": "$300"
+   },
+   {
+    "who": "Dogs 1-5 yrs",
+    "fee": "$250"
+   },
+   {
+    "who": "Dogs 5-7 yrs",
+    "fee": "$200"
+   },
+   {
+    "who": "Senior dogs 8+ yrs",
+    "fee": "$150"
+   }
+  ],
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "vaccinations",
+   "rabies when age appropriate",
+   "combo testing (cats)",
+   "heartworm test (dogs, age appropriate)",
+   "flea/tick prevention and deworming"
+  ],
+  "return_policy": "Adoption fee is non-refundable; the rescue will take an animal back if an adoption does not work out",
+  "requirements": [
+   "Adoption application approval",
+   "All household members attend the meet-and-greet",
+   "Up-to-date rabies vaccination for all pets in the home",
+   "Signed adoption contract",
+   "Animals must be spayed or neutered"
+  ],
+  "meet": "Approved applicants meet the animal at the foster home; every member of the household attends.",
+  "about": "The Furry Paws Foster Inn is an all-volunteer, foster-based cat and dog rescue in the Baltimore region, founded in 2021 as a 501(c)(3). It takes in abandoned, homeless and owner-surrender cats, kittens and dogs, and also teaches the community about trap-neuter-return for community cats. Every animal lives in a foster home until adopted. It recommends adopting kittens in pairs, and adoption fees include spay/neuter, a microchip and first vaccinations.",
+  "process": [
+   "Submit the adoption application",
+   "Wait for approval",
+   "Meet and greet at the foster home with the whole household",
+   "Review medical paperwork and sign the adoption contract",
+   "Pay the adoption fee and take your pet home"
+  ],
+  "foster_terms": "Fosters take cats, kittens or dogs into their home for a set period or until adopted",
+  "email_main": "thefurrypawsfosterinn@gmail.com"
  },
  {
   "ein": "873617858",
@@ -1838,8 +1979,35 @@
   "animals": "Cats",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "adopt_url": "https://www.justonemorekitty.org/adopt",
+  "apply_url": "https://www.justonemorekitty.org/adopt",
+  "focus": "Cats and kittens, including medical cases",
+  "nonprofit": "501(c)(3)",
+  "serves": "Local adopters within a reasonable distance of Odenton; no shipping of animals",
+  "adopt_area_rule": "Does not ship animals; distant applicants are encouraged to use local shelters",
+  "requirements": [
+   "Adoption application",
+   "All human members of the household attend the meet-and-greet",
+   "Children should be gentle and supervised"
+  ],
+  "meet": "Meet-and-greets take place at the regional foster coordinator's home, after the application is approved.",
+  "about": "Just One More Kitty is a foster-based cat rescue in Odenton, Maryland, and a 501(c)(3) nonprofit. It began after its founders tried to save one very sick kitten, and now covers vet care for cats and kittens that might otherwise be euthanized. All cats live in foster homes, so visits are limited to approved applicants. It also runs a Tiny Toes Fund for its most vulnerable kittens. Anyone wanting to adopt a rescue cat in Maryland starts with the online application.",
+  "process": [
+   "Family submits an adoption application",
+   "Rescue staff review applications",
+   "Approved family is contacted to schedule a meet-and-greet",
+   "Whole household meets the cat; sign the contract, pay the fee and adopt"
+  ],
+  "email_main": "justonemorekitty@gmail.com",
+  "donate_url": "https://www.justonemorekitty.org/",
+  "volunteer_url": "https://www.justonemorekitty.org/volunteer",
+  "events_url": "https://www.justonemorekitty.org/events",
+  "services": [
+   "Tiny Toes Fund for vulnerable kittens"
+  ]
  },
  {
   "ein": "850906683",
@@ -1847,16 +2015,6 @@
   "city": "Pittsville",
   "url": "https://mainstreetcats.com/",
   "animals": "Cats",
-  "state": "MD",
-  "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
- },
- {
-  "ein": "863844850",
-  "org": "Saints For Life",
-  "city": "Grantsville",
-  "url": "https://saintsforlife.net",
   "state": "MD",
   "source": "irs",
   "checked_on": "2026-12-04",
@@ -2060,16 +2218,6 @@
   ],
   "email_main": "breakfastclubcats@yahoo.com",
   "sources": "Neglected, abandoned and stray cats trapped in Baltimore City and surrounding counties",
-  "state": "MD",
-  "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
- },
- {
-  "ein": "932630600",
-  "org": "5 Second Paws",
-  "city": "Salisbury",
-  "url": "https://5secondpaws.org/",
   "state": "MD",
   "source": "irs",
   "checked_on": "2026-12-04",
@@ -2334,8 +2482,8 @@
   "animals": "Dogs, Cats",
   "state": "MD",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09"
  },
  {
   "org": "Adopt a Homeless Animal Rescue",
@@ -2658,13 +2806,55 @@
   "url": "https://www.friendsforlifecatrescue.org/",
   "events_url": "https://www.friendsforlifecatrescue.org/events",
   "animals": "Cats",
-  "reread": true,
   "state": "MD",
   "city": "Frederick",
   "ein": "208218616",
   "source": "irs",
-  "checked_on": "2026-12-07",
-  "addr_pass": "2026-12-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "foster_based": true,
+  "focus": "Cats and kittens, with sanctuary cats and a feral colony",
+  "nonprofit": "501(c)(3)",
+  "serves": "Frederick, Maryland area",
+  "volunteer_url": "https://www.friendsforlifecatrescue.org/",
+  "donate_url": "https://www.friendsforlifecatrescue.org/donate",
+  "email_main": "Friendsforlifecatrescue@gmail.com",
+  "mailing": "8150 Ball Rd., Frederick, MD 21704",
+  "zip": "21704",
+  "hours": "PetSmart North Frederick every Saturday 11:30-2:30; Petco Frederick every other Sunday 11:00-2:00",
+  "partner_locations": [
+   {
+    "name": "PetSmart North Frederick",
+    "city": "Frederick",
+    "when": "Saturdays 11:30-2:30"
+   },
+   {
+    "name": "Petco Frederick",
+    "city": "Frederick",
+    "when": "Every other Sunday 11:00-2:00"
+   }
+  ],
+  "meet": "Adoptable cats and kittens are at PetSmart and Petco adoption open houses in Frederick; same-day adoptions are available.",
+  "surrender": "Small and almost entirely foster-based with no physical facility; intake depends on available foster space, and the group offers advice or referrals when it cannot take a cat.",
+  "special": "Sanctuary cats with chronic health conditions live out their lives with the rescue",
+  "services": [
+   "Sanctuary cat sponsorship",
+   "Owner surrender and stray advice"
+  ],
+  "about": "Friends For Life Cat Rescue is a no-kill, mostly foster-based cat rescue in Frederick, Maryland, run as a 501(c)(3). It finds permanent homes for cats and kittens and keeps some sanctuary cats and a feral colony for life. With no physical shelter, adoptable cats are shown at weekly PetSmart and Petco adoption open houses in Frederick, where same-day adoptions are possible. Supporters can sponsor a sanctuary cat, foster or volunteer.",
+  "process": [
+   "Meet adoptable cats at a PetSmart or Petco adoption open house in Frederick",
+   "Choose a cat and complete the adoption",
+   "Same-day adoption is available at the events"
+  ],
+  "events": [
+   {
+    "date": "2026-10-11",
+    "title": "Black Cat Cash Bingo",
+    "place": "",
+    "url": "https://www.friendsforlifecatrescue.org/events"
+   }
+  ]
  },
  {
   "org": "House of Puddles",
@@ -2922,14 +3112,16 @@
   "city": "Westminster",
   "ein": "393060232",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-07",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "adopt_url": "https://www.themeetingplacemd.com/adoption-opportunities.html",
   "apply_url": "https://www.themeetingplacemd.com/applications.html",
   "foster_url": "https://www.themeetingplacemd.com/fostering-opportunities.html",
   "events_url": "https://www.themeetingplacemd.com/upcoming-events.html",
   "donate_url": "https://www.themeetingplacemd.com/general-donation.html",
-  "nonprofit": "501(c)(3)"
+  "nonprofit": "501(c)(3)",
+  "phone": "443.386.5393",
+  "email_main": "themeetingplacemd@gmail.com"
  },
  {
   "org": "Kuddles & Kisses K-9 Rescue",
