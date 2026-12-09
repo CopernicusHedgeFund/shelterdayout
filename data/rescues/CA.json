@@ -14122,8 +14122,8 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "org": "Mixed Mutts Rescue",
   "city": "Jurupa Valley",
   "ein": "451792681",
@@ -14135,7 +14135,17 @@
   "nonprofit": "501(c)(3)",
   "email_main": "mixedmutts@gmail.com",
   "founded": 2010,
-  "meet": "Dogs are shown at adoption events and at My Pet Garden in Pasadena, CA."
+  "meet": "Dogs are shown at adoption events and at My Pet Garden in Pasadena, CA.",
+  "focus": "Mixed breed dogs from streets and shelters",
+  "apply_url": "http://mixedmuttsrescue.com/contact",
+  "events_url": "http://mixedmuttsrescue.com/adopt",
+  "fees": "Adoption fees vary by dog.",
+  "about": "Mixed Mutts Rescue is a 501(c)(3) dog rescue in Jurupa Valley, California, whose mission is to save dogs from the streets and from shelters, promote spaying and neutering, and give people the tools to care for their pets. Its adopt page lists dogs though some are unlisted, so visitors are asked to contact the rescue or fill out an adoption application. Donations pay for food, veterinary care and adoption events.",
+  "process": [
+   "Browse the adopt page or ask about available dogs",
+   "Fill out an adoption application",
+   "The rescue follows up about the dog and fee"
+  ]
  },
  {
   "state": "CA",
@@ -14777,19 +14787,19 @@
  {
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "org": "California Labradors, Retrievers and More Rescue (Labs and More)",
   "city": "Valley Center",
   "ein": "451589323",
   "url": "https://labsandmore.org/",
-  "adopt_url": "https://labsandmore.org/dogs/",
+  "adopt_url": "https://labsandmore.org/adopt/",
   "apply_url": "https://labsandmore.org/apply-to-adopt/",
   "volunteer_url": "https://labsandmore.org/volunteer/",
   "donate_url": "https://labsandmore.org/donate/",
   "events_url": "https://labsandmore.org/events/",
   "animals": "Dogs",
-  "focus": "Labradors, retrievers and many other breeds and puppies",
+  "focus": "Labradors, retrievers and mixes, including puppies",
   "fees": "Puppy adoption donations $200-$300; adult dogs vary",
   "fee_table": [
    {
@@ -14807,7 +14817,11 @@
   ],
   "facebook_url": "https://www.facebook.com/LabsAndMore/",
   "instagram_url": "https://www.instagram.com/labsandmore/",
-  "surrender": "Has an owner turn-in application"
+  "surrender": "Has an owner turn-in application",
+  "serves": "San Diego County",
+  "email_main": "doginfo@labsandmore.org",
+  "foster_based": true,
+  "about": "California Labradors, Retrievers and More Rescue, known as Labs and More, is a dog rescue in Valley Center, California, serving San Diego County. It rescues Labradors, retrievers and other dogs and puppies, including litters born in foster homes and pups found abandoned. People adopt through an online application and an adoption donation, and the site lists available dogs, adoption events, volunteering and resources."
  },
  {
   "state": "CA",
@@ -16407,9 +16421,9 @@
   "url": "https://sonomacatrescue.org/",
   "adopt_url": "https://sonomacatrescue.org/",
   "animals": "Cats",
-  "focus": "Feral and community cats in Sonoma",
+  "focus": "Community kittens and cats of Sonoma",
   "serves": "Sonoma",
-  "about": "Sonoma Cat Rescue focuses on saving and improving the lives of feral and community cats in Sonoma through rescue, spay and neuter, adoption and other community programs. Its home page lists cats currently available for adoption. Although cats are its main mission, the group also helps people find local animal rescue services and responds when dogs and other wildlife need immediate help.",
+  "about": "Sonoma Cat Rescue is a cat rescue in Sonoma, California, that rescues community kitties and places them in homes through an online adoption form. Its website shows new arrivals, a gallery of rescues and its team, and points visitors to Pets Lifeline of Sonoma Valley for sheltering and adoption of cats and dogs.",
   "services": [
    "spay/neuter",
    "community cat programs",
@@ -16417,9 +16431,11 @@
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "irs_since": "2026-06"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2026-06",
+  "nonprofit": "nonprofit",
+  "apply_url": "https://sonomacatrescue.org/"
  },
  {
   "ein": "943023522",
@@ -16468,16 +16484,19 @@
   "nonprofit": "501(c)(3)",
   "zip": "93464",
   "address": "PO Box 1495, Solvang, CA 93464",
-  "about": "The Kerry Blue Terrier Foundation is a volunteer-run 501(c)(3) nonprofit that promotes the welfare of the Kerry Blue Terrier through rescue, education and health and genetics research. Its rescue work covers any Kerry in need, including those found in shelters or pounds, relinquished by owners, left homeless by a deceased or incapacitated owner, or found as strays. It is funded solely by tax-deductible donations and works closely with the Kerry Blue Terrier Foundation of Canada.",
-  "surrender": "Has a Surrender page",
+  "about": "The Kerry Blue Terrier Foundation is a 501(c)(3) nonprofit that promotes the welfare of the Kerry Blue Terrier breed through rescue, education, and health and genetics work. It runs adoption, owner surrender and foster programs for Kerry Blues, and its site has a breed guide covering size, life expectancy and health. The United States Kerry Blue Terrier Club was commended with a 2026 Westminster Kennel Club Breed Rescue Award for its rescue partnership.",
+  "surrender": "Accepts owner surrenders of Kerry Blue Terriers through a surrender page",
   "volunteer_roles": [
    "foster"
   ],
   "state": "CA",
   "source": "irs",
-  "checked_on": "2026-12-06",
-  "addr_pass": "2026-12-06",
-  "irs_since": "2002-07"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "irs_since": "2002-07",
+  "breeds": [
+   "Kerry Blue Terrier"
+  ]
  },
  {
   "ein": "272433114",
