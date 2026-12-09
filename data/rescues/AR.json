@@ -223,7 +223,7 @@
   "email_main": "pinkpawslr@gmail.com",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-04"
  },
  {
@@ -454,8 +454,27 @@
   "email_main": "forpetsake@hotmail.com",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "For Pets' Sake is a foster-based dog rescue in Springdale, Arkansas run as a 501(c)(3) nonprofit. Rescued dogs stay in temporary foster homes while the group looks for permanent families, and its available dogs are shown on its Facebook and Instagram pages. Adopters complete an application that asks about household, other pets, veterinarian and home details. Volunteers help by fostering, adopting and working local events.",
+  "mailing": "PO Box 8081, Springdale, AR 72766",
+  "zip": "72766",
+  "process": [
+   "Email or fill out the online application with household, pets, vet and home details",
+   "Rescue reviews the application and checks veterinarian reference",
+   "Meet the dog and agree to the adoption terms",
+   "Adopt the dog into a permanent home"
+  ],
+  "requirements": [
+   "application with employer, family and vet information",
+   "pets listed with spay/neuter status",
+   "rent or own and fenced yard details"
+  ],
+  "volunteer_roles": [
+   "fostering",
+   "events",
+   "donations"
+  ]
  },
  {
   "ein": "823196836",
@@ -750,7 +769,7 @@
  {
   "ein": "991532153",
   "org": "Newton County Animal Welfare",
-  "city": "Harrison",
+  "city": "Jasper",
   "url": "https://ncanimalwelfare.org",
   "adopt_url": "https://www.adoptapet.com/shelter/292853-newton-county-animal-welfare-",
   "apply_url": "https://form.jotform.com/241896349399175",
@@ -759,13 +778,23 @@
   "nonprofit": "501(c)(3)",
   "email_main": "info@ncanimalwelfare.org",
   "services": [
-   "Pet owner resources",
-   "Spay/neuter clinics"
+   "vaccinations and wellness clinics",
+   "dog and cat spay/neuter",
+   "pet food pantry",
+   "pet owner resources"
   ],
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Newton County Animal Welfare is a 501(c)(3) nonprofit working in Newton County, Arkansas, one of the only counties in Northwest Arkansas without a shelter. It saves lost, injured and abandoned dogs and cats and lists adoptable animals through its Adopt a Pet profile, with an online application to adopt. It also runs vaccination and wellness, spay/neuter and pet food pantry programs for local pet owners and welcomes volunteers and fosters.",
+  "mailing": "PO Box 164, Jasper, AR 72641",
+  "zip": "72641",
+  "volunteer_roles": [
+   "volunteer",
+   "foster"
+  ],
+  "donate_url": "https://secure.qgiv.com/for/newtoncountyanimalwelfare/"
  },
  {
   "org": "KC Pet Rescue",
@@ -808,8 +837,18 @@
   "ein": "474724955",
   "city": "Little Rock",
   "source": "irs",
-  "checked_on": "2026-12-05",
-  "addr_pass": "2026-12-05"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Arkansas Animal Alliance is a Little Rock based nonprofit that rescues dogs from across Arkansas, especially areas with no animal shelter where strays have nowhere to go. It combines dog rescue with advocacy, pushing counties to provide animal control, stronger spay/neuter and pet licensing laws, and working with municipal pounds and law enforcement. Adoptable dogs are listed on its Adopt a Dog page, where listings are vetted, spayed or neutered and microchipped, with fees such as $300 on recent listings.",
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "heartworm test"
+  ],
+  "services": [
+   "advocacy",
+   "rescue from areas without shelters"
+  ]
  },
  {
   "org": "Arkansas Network IMproving Animal Life (ANIMAL)",
@@ -821,7 +860,7 @@
   "ein": "843783494",
   "city": "Sheridan",
   "source": "irs",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-09",
   "addr_pass": "2026-12-05"
  },
  {
@@ -1389,10 +1428,25 @@
   "city": "Fayetteville",
   "state": "AR",
   "source": "irs",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08",
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
   "url": "https://smittenkittennwa.square.site/",
-  "note": "Website read Dec 8 2026 returned only its title (page builds content with scripts); nothing to save."
+  "note": "Website read Dec 8 2026 returned only its title (page builds content with scripts); nothing to save.",
+  "about": "The Smitten Kitten NWA is a nonprofit cat cafe in Fayetteville, Arkansas that helps overlooked, harder-to-adopt cats find homes. It partners with local rescues and shelters to show shy, senior, quirky and special-needs cats, and every adoption fee goes back to the partner rescue or shelter. Visitors pay a $12 entry fee that includes coffee and tea, with no time limit, and reservations are recommended. Guests must be 6 or older.",
+  "animals": "Cats",
+  "focus": "harder-to-adopt cats: shy, senior, medical or special needs",
+  "fees": "$12 cafe entry fee; adoption fees go to the partner rescue or shelter",
+  "address": "524 West Sycamore Street Suite D, Fayetteville, AR 72703",
+  "zip": "72703",
+  "hours": "Wednesday-Sunday 12pm-6pm; closed Monday and Tuesday",
+  "phone": "479-308-4046",
+  "email_main": "catparty@smittenkittennwa.org",
+  "sources": "cats from local rescues and shelters",
+  "meet": "Visit the cat cafe; reservations recommended, walk-ins welcome, ages 6 and up.",
+  "requirements": [
+   "visitors age 6 or older"
+  ],
+  "donate_url": "https://square.link/u/IvDsIwGs"
  },
  {
   "ein": "205222067",
@@ -2641,14 +2695,29 @@
  },
  {
   "org": "Stone County Humane Society",
-  "url": "https://www.schspets.org/",
+  "url": "https://stonecountyhumanesociety.org/",
   "ein": "710825609",
   "state": "AR",
   "source": "irs",
   "city": "Mountain View",
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08",
-  "note": "Website read Dec 8 2026 returned only the word Home (page builds content with scripts); nothing to save."
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "note": "Website read Dec 8 2026 returned only the word Home (page builds content with scripts); nothing to save.",
+  "about": "Stone County Humane Society is a nonprofit no-kill animal shelter in Mountain View, Arkansas, founded in 1999. It keeps adoptable dogs and cats at its shelter, promotes spay/neuter and offers low-cost spay/neuter programs to Stone County residents. A Second Chance Resale Shop on Main Street raises funds. People can apply to adopt through an online adoption application and can also volunteer, donate or become a member.",
+  "animals": "Dogs, Cats",
+  "founded": 1999,
+  "serves": "Stone County, Arkansas",
+  "services": [
+   "low-cost spay/neuter for Stone County residents",
+   "spay/neuter assistance",
+   "resale shop"
+  ],
+  "address": "17379 Hwy 9, Mountain View, AR 72560",
+  "hours": "Shelter Mon-Sat 2pm-4pm; Second Chance Resale Shop Tues-Sat 10am-4pm",
+  "phone": "870-269-5200",
+  "email_main": "schs@yelcot.net",
+  "zip": "72560",
+  "nonprofit": "nonprofit no-kill shelter"
  },
  {
   "org": "Ozark Homeward Bound",

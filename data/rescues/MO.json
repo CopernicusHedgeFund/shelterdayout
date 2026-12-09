@@ -506,8 +506,34 @@
   "irs_since": "2013-12",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Camp Chaos Puppy Rescue is a dog rescue in Imperial, Missouri that takes in litters of puppies and finds them homes through public adoption events. Adopters can look through the online animal listings, meet a pet at an event, and apply before the event to speed up paperwork. The rescue also recruits foster homes, who apply using the same dog application and choose Foster as the animal. It is a place to look if you want to adopt a rescue puppy near St. Louis.",
+  "process": [
+   "Look through the available animals on the website",
+   "Visit an adoption event and meet the pet; every household member should interact with the animal",
+   "Complete an adoption application, which can be filled out before the event but does not hold the animal",
+   "After approval, review the animal's medical and behavior notes and pay the adoption fee",
+   "Take your new pet home"
+  ],
+  "fees": "Adoption fee $300, additional processing fees may apply",
+  "included": [
+   "spay/neuter",
+   "microchip",
+   "deworming",
+   "fecal testing",
+   "veterinary health exam",
+   "heartworm test",
+   "age-appropriate vaccines (distemper/parvo, bordetella, rabies)"
+  ],
+  "meet": "At the rescue's adoption events; all household members should meet the animal before adoption is finalized.",
+  "foster_url": "https://www.campchaospuppyrescue.org/",
+  "adopt_url": "https://www.campchaospuppyrescue.org/info/adoption",
+  "donate_url": "https://www.campchaospuppyrescue.org/info/donate",
+  "requirements": [
+   "all household members meet the animal",
+   "current pets' vet records submitted with application"
+  ]
  },
  {
   "ein": "463514882",
@@ -647,8 +673,65 @@
   "irs_since": "2015-09",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Stray Paws Rescue is a foster-based dog and cat rescue serving the St. Louis metro area from St. Peters, Missouri. Its animals live in foster homes, and the site reports 605 animals taken in and 581 adopted in 2025. Adopters apply online, and a volunteer sends the application to the foster, who sets up a meet and greet; landlord, vet and reference checks and a home visit follow. Fosters receive food and supplies from the rescue.",
+  "foster_based": true,
+  "serves": "St. Louis metro area; adoptions prioritized within 50 miles of St. Louis",
+  "adopt_area_rule": "prioritizes adopters within 50 miles of St. Louis, exceptions possible",
+  "nonprofit": "501(c)(3)",
+  "process": [
+   "Submit an adoption application, reviewed by a volunteer",
+   "The foster contacts you within 48 hours to set up a meet and greet",
+   "Landlord, vet and three personal references are called",
+   "A home visit is done and the foster animal meets resident pets",
+   "Pay the adoption fee and finalize"
+  ],
+  "fees": "Puppies 6 months and younger $325; dogs 7 months to 6 years $300; dogs 7 years and older $200; cats and kittens $150; pair of cats/kittens $275",
+  "fee_table": [
+   {
+    "who": "Puppies 6 months and younger",
+    "fee": "$325"
+   },
+   {
+    "who": "Young adult dogs (7 months to 6 years)",
+    "fee": "$300"
+   },
+   {
+    "who": "Adult and senior dogs (7 years+)",
+    "fee": "$200"
+   },
+   {
+    "who": "Cats and kittens",
+    "fee": "$150"
+   },
+   {
+    "who": "Pair of cats/kittens",
+    "fee": "$275"
+   }
+  ],
+  "included": [
+   "age-appropriate vaccines",
+   "spay/neuter",
+   "microchip",
+   "heartworm testing (dogs 7 months and older)"
+  ],
+  "requirements": [
+   "applicants at least 20 years old",
+   "legal name on application",
+   "household pets vaccinated and spayed/neutered unless vet gives medical reason",
+   "three personal references and names of all adults in household",
+   "kittens adopted in pairs or to a home with a young playful cat",
+   "landlord approval if renting",
+   "home visit"
+  ],
+  "home_visit": true,
+  "foster_terms": "Rescue provides all food and supplies; fosters provide a safe home, time and patience",
+  "phone": "(314) 254-3466",
+  "volunteer_url": "https://www.straypawsrescue.com/volunteer",
+  "donate_url": "https://www.straypawsrescue.com/donate",
+  "placed": "581 adopted in 2025",
+  "meet": "By meet and greet arranged with the foster after an approved application."
  },
  {
   "ein": "474508003",
@@ -821,8 +904,28 @@
   "irs_since": "2013-01",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "Chinese Shar Pei Network is an all-volunteer nonprofit that rescues homeless and shelter death-row Chinese Shar Pei and Shar Pei mixes, based in Galena, Missouri. It works through a network of sponsors, volunteers and partner rescues, and takes in dogs from several states including Texas, California and Florida. Both purebred Shar Pei and mixes are adopted out. People can apply online to adopt or foster a Shar Pei rescue dog.",
+  "nonprofit": "501(c)(3)",
+  "sources": "Rescued dogs from states across the US, including Texas, California and Florida, and shelter death-row dogs",
+  "process": [
+   "Fill out the online adoption/foster application for a specific dog",
+   "Rescue reviews the application, which asks about housing, landlord, employment, other pets and five years of address history",
+   "Sign the adoption contract",
+   "Dog is placed with the adopter"
+  ],
+  "requirements": [
+   "online application with five years of address history",
+   "landlord contact and pet policy if renting",
+   "list of current pets",
+   "signed adoption contract"
+  ],
+  "email_main": "info@chinesesharpeinetwork.com",
+  "apply_url": "https://www.chinesesharpeinetwork.com/adoption--foster-application-online.html",
+  "foster_url": "https://www.chinesesharpeinetwork.com/foster--adoption.html",
+  "volunteer_url": "https://www.chinesesharpeinetwork.com/volunteer.html",
+  "donate_url": "https://www.chinesesharpeinetwork.com/donate.html"
  },
  {
   "ein": "800486007",
@@ -1117,8 +1220,19 @@
   "irs_since": "2019-05",
   "state": "MO",
   "source": "irs",
-  "checked_on": "2026-12-04",
-  "addr_pass": "2026-12-04"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-09",
+  "about": "People Helping Paws Cat Rescue is a nonprofit cat rescue and pet supply pantry serving the Mid-Missouri area from Jefferson City. It lists its adoptable cats online and takes adoption applications through an online form. The group also runs a cat-themed spot called Baristocats and a shop, and accepts donations through its website. Visit the cat rescue's page for current adoptable cats in Jefferson City.",
+  "serves": "Mid-Missouri",
+  "services": [
+   "pet supply pantry"
+  ],
+  "email_main": "adopt@phpcatrescue.org",
+  "address": "702 E McCarty St, Jefferson City, MO 65101",
+  "apply_url": "https://www.shelterluv.com/matchme/adopt/PHP/Cat",
+  "adopt_url": "https://www.phpcatrescue.org/available-cats",
+  "events_url": "https://www.phpcatrescue.org/news-and-events",
+  "donate_url": "https://www.phpcatrescue.org/"
  },
  {
   "ein": "832954802",
@@ -3767,8 +3881,10 @@
    "Look through the available dogs on the rescue's Petfinder and Facebook pages",
    "Fill in the interactive adoption application linked from the rescue page"
   ],
-  "checked_on": "2026-12-08",
-  "addr_pass": "2026-12-08"
+  "checked_on": "2026-12-09",
+  "addr_pass": "2026-12-08",
+  "email_main": "info@yuppypuppyspa.com",
+  "phone": "636-625-0030"
  },
  {
   "state": "MO",
