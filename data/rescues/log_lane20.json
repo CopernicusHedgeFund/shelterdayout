@@ -558,5 +558,17 @@
   "with_page": 0,
   "todo_left": 0,
   "note": "lane 20 done: no groups left. No todo rows in any lane 20 state; 0 guessed and 0 second reads left. Backlog clear."
+ },
+ {
+  "date": "2026-12-09",
+  "lane": 20,
+  "states": "CO, FL, OK, MN, HI",
+  "step": "browser pass",
+  "groups_checked": 46,
+  "searches_run": 0,
+  "records_saved": 46,
+  "with_page": null,
+  "todo_left": 0,
+  "note": "No todo rows in lane 20 states. Browser-pass reads written from saved pages: MN 19 (all), CO 4, OK 2, FL 21. Sanctuaries that do not adopt out and empty pages kept as-is with a registry note. FL still has about 150 browser-pass reads, then enrich."
  }
 ]
