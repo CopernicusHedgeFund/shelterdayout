@@ -334,5 +334,38 @@
   ],
   "suspects": [],
   "notes": "No exact-match copies found. Results were the shelters' own sites (Brother Wolf, Crumbs & Whiskers, Greenbelt/PG County, King County/Seattle shelter lists), news coverage (Finger Lakes Daily News, FingerLakes1, CBS, WTOP, Washingtonian), Adopt-a-Pet/Chewy/VCA/Petco/ASPCA/PetMD/Catster guides in their own wording, and unrelated cookieless-analytics pages for the privacy sentence. Title and brand searches returned only generic guides, day-out program pages, directories and Crumbs & Whiskers press; no site using our names. petrescuenearme.com not live yet (no rescue_live.json), so no PRN sentences. Nothing needed fetching or a tracer check. No email sent."
+ },
+ {
+  "date": "2026-12-10",
+  "sentences_checked": [
+   "Pima Animal Care Center's eastside adoption center at 7225 E Broadway Blvd, Suite 140 (holds up to 50 pets). (SDO eastside-pacc-adoption-center-epac-tucson)",
+   "Police-run city shelter at 808 2nd Street that places animals for adoption; visits by appointment with the Animal Control Officer, Mon-Fri 8am-5pm. (SDO orange-cove-animal-shelter-orange-cove-police-dept-animal-control-orange-cove)",
+   "Fill out the DDO volunteer agreement and info form, read the DDO manual, and bring the paperwork on your first visit; call 719-686-7707 at least 24 hours ahead. (SDO teller-county-regional-animal-shelter-tcras-divide)",
+   "Volunteers take an adoptable dog out for a walk, hike, pup cup and more; volunteers 7+ need a parent or guardian handling the dog. (SDO hearts-alive-village-joseph-mayo-rehabilitation-retreat-las-vegas)",
+   "76th Ave, Suite 1224, Anchorage, where cats roam free: open walk-in visiting Mon-Fri 7-9 PM with no appointment, weekends by appointment. (SDO alaska-humane-society-adopt-a-cat-anchorage)",
+   "Volunteer Adoption Ambassadors take adoptable dogs out into the community to raise their visibility; apply through the volunteer application. (SDO conway-area-humane-society-conway)",
+   "Listings show organizations' public business contact details (website, main phone and public email) as published on their own websites or government pages. (SA privacy)",
+   "If you travel often, rent with restrictions or aren't sure about a long-term pet, fostering or day outs are a great way to help and learn. (SA fostering-vs-adopting)",
+   "Anita's Stevens-Swan Humane Society runs Paws & Pages Reading Program: Reading to shelter animals (kids 6-15). (SA shelters/anita-s-stevens-swan-humane-society-utica)",
+   "Animal Care Centers of NYC - Manhattan Animal Care Center runs BoroughBreak: Day trip, short-term foster (3+ nights). (SA shelters/animal-care-centers-of-nyc-manhattan-animal-care-center-new-york)",
+   "Fulton County Animal Services runs Weekend Warrior (weekend foster): Weekend foster (Fri-Mon); Dog for the Day paused. (SA shelters/fulton-county-animal-services-atlanta)",
+   "Cincinnati Animal CARE - Colerain Campus (Hamilton County Animal Shelter) runs Day Trips: Day trip; short-term foster (2 weeks or less). (SA shelters/cincinnati-animal-care-colerain-campus-hamilton-county-animal-shelter-cincinnati)",
+   "It places kittens, cats, dogs and puppies, mostly through foster homes, and publishes its adoptable pets through a Petfinder page. (PRN rescue/central-coast-spca-orcutt-ca)",
+   "It places retired racing greyhounds as pets, therapy dogs and trained service dogs for veterans and first responders through its Hounds & Heroes program. (PRN rescue/awesome-greyhound-adoptions-boynton-beach-fl)",
+   "Each greyhound goes through foster care and rehabilitation to move from track life to life as a house pet, is screened for health, and is matched to an adopter by personality. (PRN rescue/greyhound-ranch-adoptions-inc-longwood-fl)",
+   "In its own words: Alongside the clinic, its Cat's House adoption center places kittens and adult cats who are spayed or neutered, vaccinated and tested before going home. (PRN kitten-rescues/west-virginia)"
+  ],
+  "titles_checked": [
+   "Teller County Regional Animal Shelter (TCRAS) (Divide, CO): Dog Day Out Program",
+   "Adopting a Senior Dog: What to Know Before You Bring One Home",
+   "Greyhound Ranch Adoptions Inc: Dog Rescue in Longwood, FL"
+  ],
+  "brands_checked": [
+   "ShelterDayOut",
+   "ShelterAdoption",
+   "PetRescueNearMe"
+  ],
+  "suspects": [],
+  "notes": "First run including petrescuenearme.com (data/rescues/rescue_live.json present): 4 PRN sentences added, PRN brand searched. No exact-match copies found. Results were shelters' own sites (NYC ACC, Fulton County, Cincinnati Animal CARE, PACC, cat cafes), news (KGUN, CBS, WSB), Adopt-a-Pet/Petfinder/Chewy/Best Friends/ASPCA pages in their own wording. Title search for the Greyhound Ranch PRN page surfaced petrescue.halepetdoor.com/?p=4884 (Hale Pet Door rescue-partner listing); fetched and checked: own wording paraphrasing the rescue's mission statement, none of our sentences, no PRN/SA/SDO marks or links, so cleared (page served as plain text, no tracer check possible). Brand searches found no site using our names. No email sent."
  }
 ]
