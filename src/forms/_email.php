@@ -80,6 +80,12 @@ function sdo_mail(string $to, string $subject, string $text, string $html, strin
     $brand = $from === 'hello@shelteradoption.com' ? 'ShelterAdoption' : 'ShelterDayOut';
     $b = 'sdo_' . bin2hex(random_bytes(8));
     $headers = ["From: $brand <$from>", 'MIME-Version: 1.0', 'Content-Type: multipart/alternative; boundary="' . $b . '"'];
+    // A person's name goes into Reply-To. Names with commas, periods, quotes, brackets or accents make an invalid header,
+    // and the mail server then refuses the whole email. Encode the name so any name is safe (Dec 10, 2026).
+    if ($replyTo !== '' && preg_match('/^(.*)<([^<>\s]+)>\s*$/s', $replyTo, $m)) {
+        $nm = trim(preg_replace('/\s+/', ' ', str_replace(["\r", "\n", '"'], ' ', $m[1])));
+        $replyTo = filter_var($m[2], FILTER_VALIDATE_EMAIL) ? (($nm !== '' ? '=?UTF-8?B?' . base64_encode($nm) . '?= ' : '') . '<' . $m[2] . '>') : '';
+    } elseif ($replyTo !== '' && !filter_var(trim($replyTo), FILTER_VALIDATE_EMAIL)) { $replyTo = ''; }
     if ($replyTo !== '') { $headers[] = 'Reply-To: ' . $replyTo; }
     if ($cc !== '') { $headers[] = 'Cc: ' . $cc; }
     $body = "--$b\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($text))

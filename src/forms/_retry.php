@@ -21,6 +21,9 @@ function retry_send(array $x): bool {
     $to = array_values(array_filter((array)($x['to'] ?? []), fn($e) => filter_var($e, FILTER_VALIDATE_EMAIL)));
     if (!$to) return false;
     if (sdo_mail(implode(', ', $to), (string)$x['subject'], (string)$x['body'], (string)$x['html'], (string)($x['reply'] ?? ''), 'hello@shelterdayout.com')) return true;
+    retry_log('fail ' . ($x['listing'] ?? '') . ' reason=' . substr((string)(error_get_last()['message'] ?? 'none given'), 0, 160));
+    // Last resort: same email with the bare reply address (no name), so one odd header can't hold a request back.
+    if (filter_var((string)($x['email'] ?? ''), FILTER_VALIDATE_EMAIL) && sdo_mail(implode(', ', $to), (string)$x['subject'], (string)$x['body'], (string)$x['html'], (string)$x['email'], 'hello@shelterdayout.com')) return true;
     $any = false;
     if (count($to) > 1) foreach ($to as $one) { if (sdo_mail($one, (string)$x['subject'], (string)$x['body'], (string)$x['html'], (string)($x['reply'] ?? ''), 'hello@shelterdayout.com')) $any = true; }
     return $any;
