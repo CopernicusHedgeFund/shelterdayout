@@ -220,7 +220,7 @@ function sdo_impact_summary(): array {
     }
     return ['since_launch' => $tot, 'daily' => $daily, 'top_shelters_by_clicks' => array_slice($shelters, 0, 25, true), 'shelters_clicked' => count($shelters), 'requests_check' => $check,
             'social_memory' => array_map(function ($site) use ($priv) { $j = json_decode((string)@file_get_contents("$priv/social_state_$site.json"), true) ?: []; $c = array_count_values($j['photos'] ?? []);
-                return ['day' => $j['day'] ?? null, 'photos_remembered' => count($j['photos'] ?? []), 'repeats' => count(array_filter($c, fn($n) => $n > 1)), 'today' => basename((string)($j['img'] ?? ''))]; }, ['dayout' => 'dayout', 'adopt' => 'adopt']), 'requests_retry' => ['waiting' => count(@file("$priv/retry_requests.jsonl", FILE_SKIP_EMPTY_LINES) ?: []), 'log_tail' => array_slice(@file("$priv/retry.log", FILE_IGNORE_NEW_LINES) ?: [], -4)]];
+                return ['day' => $j['day'] ?? null, 'photos_remembered' => count($j['photos'] ?? []), 'repeats' => count(array_filter($c, fn($n) => $n > 1)), 'today' => basename((string)($j['img'] ?? ''))]; }, ['dayout' => 'dayout', 'adopt' => 'adopt']), 'requests_retry' => ['waiting' => count(@file("$priv/retry_requests.jsonl", FILE_SKIP_EMPTY_LINES) ?: []), 'log_tail' => array_slice(@file("$priv/retry.log", FILE_IGNORE_NEW_LINES) ?: [], -8)]];
 }
 
 // Where real visitors (bots removed) came from, per day: each visitor counted once a day, under the

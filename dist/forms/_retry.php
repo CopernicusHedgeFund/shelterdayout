@@ -24,6 +24,25 @@ function retry_send(array $x): bool {
     retry_log('fail ' . ($x['listing'] ?? '') . ' reason=' . substr((string)(error_get_last()['message'] ?? 'none given'), 0, 160));
     // Last resort: same email with the bare reply address (no name), so one odd header can't hold a request back.
     if (filter_var((string)($x['email'] ?? ''), FILTER_VALIDATE_EMAIL) && sdo_mail(implode(', ', $to), (string)$x['subject'], (string)$x['body'], (string)$x['html'], (string)$x['email'], 'hello@shelterdayout.com')) return true;
+    // Still refused. Work out which part the mail server objects to, trying simpler versions of the same request (Dec 10, 2026).
+    $low = array_map('strtolower', $to); $dom = substr((string)strrchr($low[0], '@'), 1); $mx = [];
+    $hasMx = @getmxrr($dom, $mx) ? count($mx) : 0; $hasA = @checkdnsrr($dom, 'A') ? 1 : 0;
+    $rep = filter_var((string)($x['email'] ?? ''), FILTER_VALIDATE_EMAIL) ? (string)$x['email'] : '';
+    $plain = function (string $toAddr, string $subject, string $text) use ($rep): bool {
+        $h = ['From: ShelterDayOut <hello@shelterdayout.com>', 'MIME-Version: 1.0', 'Content-Type: text/plain; charset=UTF-8', 'Content-Transfer-Encoding: base64'];
+        if ($rep !== '') $h[] = 'Reply-To: ' . $rep;
+        return @mail($toAddr, '=?UTF-8?B?' . base64_encode(str_replace(["\r", "\n"], ' ', $subject)) . '?=', chunk_split(base64_encode($text)), implode("\r\n", $h), '-fhello@shelterdayout.com');
+    };
+    $s1 = $plain(implode(', ', $low), (string)$x['subject'], (string)$x['body']);
+    $s2 = false;
+    if (!$s1) { $s2 = $plain(implode(', ', $low), 'New outing request from ShelterDayOut.com',
+        "Hello,\n\nSomeone found your day-out program on ShelterDayOut.com (https://shelterdayout.com) and asked to take one of your animals on an outing.\n\n"
+        . "Name: " . (string)($x['name'] ?? '') . "\nEmail: " . $rep . "\nPhone: " . (string)($x['phone'] ?? '') . "\nPreferred date(s): " . (string)($x['when'] ?? '') . "\n\n"
+        . "Reply to this email to reach them directly. You decide whether to approve the outing under your own rules.\nTo stop receiving requests, reply STOP.\n\n"
+        . "ShelterDayOut.com, a free program of Charity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n"); }
+    retry_log('diag ' . ($x['listing'] ?? '') . " mx=$hasMx a=$hasA plain_text=" . ($s1 ? 'sent' : 'refused') . ' short_note=' . ($s1 ? 'n/a' : ($s2 ? 'sent' : 'refused'))
+        . ' text_len=' . strlen((string)$x['body']) . ' html_len=' . strlen((string)$x['html']) . ' links_in_text=' . preg_match_all('~https?://~', (string)$x['body']));
+    if ($s1 || $s2) return true;
     $any = false;
     if (count($to) > 1) foreach ($to as $one) { if (sdo_mail($one, (string)$x['subject'], (string)$x['body'], (string)$x['html'], (string)($x['reply'] ?? ''), 'hello@shelterdayout.com')) $any = true; }
     return $any;
