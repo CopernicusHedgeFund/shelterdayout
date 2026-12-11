@@ -21,62 +21,7 @@ function retry_send(array $x): bool {
     $to = array_values(array_filter((array)($x['to'] ?? []), fn($e) => filter_var($e, FILTER_VALIDATE_EMAIL)));
     if (!$to) return false;
     if (sdo_mail(implode(', ', $to), (string)$x['subject'], (string)$x['body'], (string)$x['html'], (string)($x['reply'] ?? ''), 'hello@shelterdayout.com')) return true;
-    retry_log('fail ' . ($x['listing'] ?? '') . ' reason=' . substr((string)(error_get_last()['message'] ?? 'none given'), 0, 160));
-    // Last resort: same email with the bare reply address (no name), so one odd header can't hold a request back.
-    if (filter_var((string)($x['email'] ?? ''), FILTER_VALIDATE_EMAIL) && sdo_mail(implode(', ', $to), (string)$x['subject'], (string)$x['body'], (string)$x['html'], (string)$x['email'], 'hello@shelterdayout.com')) return true;
-    // Still refused. Work out which part the mail server objects to, trying simpler versions of the same request (Dec 10, 2026).
-    $low = array_map('strtolower', $to); $dom = substr((string)strrchr($low[0], '@'), 1); $mx = [];
-    $hasMx = @getmxrr($dom, $mx) ? count($mx) : 0; $hasA = @checkdnsrr($dom, 'A') ? 1 : 0;
-    $rep = filter_var((string)($x['email'] ?? ''), FILTER_VALIDATE_EMAIL) ? (string)$x['email'] : '';
-    $plain = function (string $toAddr, string $subject, string $text) use ($rep): bool {
-        $h = ['From: ShelterDayOut <hello@shelterdayout.com>', 'MIME-Version: 1.0', 'Content-Type: text/plain; charset=UTF-8', 'Content-Transfer-Encoding: base64'];
-        if ($rep !== '') $h[] = 'Reply-To: ' . $rep;
-        return @mail($toAddr, '=?UTF-8?B?' . base64_encode(str_replace(["\r", "\n"], ' ', $subject)) . '?=', chunk_split(base64_encode($text)), implode("\r\n", $h), '-fhello@shelterdayout.com');
-    };
-    $s1 = $plain(implode(', ', $low), (string)$x['subject'], (string)$x['body']);
-    $s2 = false;
-    if (!$s1) { $s2 = $plain(implode(', ', $low), 'New outing request from ShelterDayOut.com',
-        "Hello,\n\nSomeone found your day-out program on ShelterDayOut.com (https://shelterdayout.com) and asked to take one of your animals on an outing.\n\n"
-        . "Name: " . (string)($x['name'] ?? '') . "\nEmail: " . $rep . "\nPhone: " . (string)($x['phone'] ?? '') . "\nPreferred date(s): " . (string)($x['when'] ?? '') . "\n\n"
-        . "Reply to this email to reach them directly. You decide whether to approve the outing under your own rules.\nTo stop receiving requests, reply STOP.\n\n"
-        . "ShelterDayOut.com, a free program of Charity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n"); }
-    retry_log('diag ' . ($x['listing'] ?? '') . " mx=$hasMx a=$hasA plain_text=" . ($s1 ? 'sent' : 'refused') . ' short_note=' . ($s1 ? 'n/a' : ($s2 ? 'sent' : 'refused'))
-        . ' text_len=' . strlen((string)$x['body']) . ' html_len=' . strlen((string)$x['html']) . ' links_in_text=' . preg_match_all('~https?://~', (string)$x['body']));
-    if ($s1 || $s2) return true;
-    // mail() gives no reason, so hand the short note to the server's mail program directly and record what it says.
-    if (function_exists('proc_open') && $rep !== '') {
-        $msg = "From: ShelterDayOut <hello@shelterdayout.com>\nTo: " . implode(', ', $low) . "\nReply-To: $rep\nSubject: New outing request from ShelterDayOut.com\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n\n"
-             . "Hello,\n\nSomeone found your day-out program on ShelterDayOut.com and asked to take one of your animals on an outing.\n\nName: " . (string)($x['name'] ?? '') . "\nEmail: $rep\nPhone: " . (string)($x['phone'] ?? '') . "\nPreferred date(s): " . (string)($x['when'] ?? '')
-             . "\n\nReply to this email to reach them directly. You decide whether to approve the outing under your own rules.\nTo stop receiving requests, reply STOP.\n\nShelterDayOut.com, a free program of Charity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n";
-        $bin = (string)(ini_get('sendmail_path') ?: '/usr/sbin/sendmail -t -i'); $bin = strtok($bin, ' ') ?: '/usr/sbin/sendmail';
-        $p = @proc_open([$bin, '-t', '-i', '-fhello@shelterdayout.com'], [0 => ['pipe', 'r'], 1 => ['pipe', 'w'], 2 => ['pipe', 'w']], $pipes);
-        if (is_resource($p)) {
-            fwrite($pipes[0], $msg); fclose($pipes[0]);
-            $out = trim((string)stream_get_contents($pipes[1]) . ' ' . (string)stream_get_contents($pipes[2])); fclose($pipes[1]); fclose($pipes[2]);
-            $code = proc_close($p);
-            $out = preg_replace('/[A-Za-z0-9._%+-]+@/', '***@', preg_replace('/\s+/', ' ', $out));   // no personal addresses in the log
-            retry_log('server ' . ($x['listing'] ?? '') . " exit=$code says=" . substr($out, 0, 400));
-            if ($code === 0) return true;
-        } else { retry_log('server ' . ($x['listing'] ?? '') . ' could not start the mail program'); }
-    } else { retry_log('server ' . ($x['listing'] ?? '') . ' direct check not available on this host'); }
-    // Which address does the server object to: the shelter's, or the requester's (it appears in every version above)?
-    $run = function (array $args, string $in = '') { $p = @proc_open($args, [0 => ['pipe', 'r'], 1 => ['pipe', 'w'], 2 => ['pipe', 'w']], $pp); if (!is_resource($p)) return [-1, ''];
-        fwrite($pp[0], $in); fclose($pp[0]); $o = trim((string)stream_get_contents($pp[1]) . ' ' . (string)stream_get_contents($pp[2])); fclose($pp[1]); fclose($pp[2]); $c = proc_close($p);
-        return [$c, substr(preg_replace('/[A-Za-z0-9._%+-]+@/', '***@', preg_replace('/\s+/', ' ', $o)), 0, 300)]; };
-    if (function_exists('proc_open')) {
-        $bin = strtok((string)(ini_get('sendmail_path') ?: '/usr/sbin/sendmail'), ' ') ?: '/usr/sbin/sendmail';
-        [$c1, $o1] = $run([$bin, '-bv', $low[0]]); [$c2, $o2] = $rep !== '' ? $run([$bin, '-bv', $rep]) : [-2, ''];
-        retry_log('check ' . ($x['listing'] ?? '') . ' path=' . (string)ini_get('sendmail_path') . " shelter_addr: exit=$c1 $o1 | requester_addr: exit=$c2 $o2");
-        $foot = "\n\nYou decide whether to approve the outing under your own rules. To stop receiving requests, reply STOP.\n\nShelterDayOut.com, a free program of Charity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n";
-        $head = "From: ShelterDayOut <hello@shelterdayout.com>\nTo: " . implode(', ', $low) . "\nSubject: New outing request from ShelterDayOut.com\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n";
-        $who = "Name: " . (string)($x['name'] ?? '') . "\nPhone: " . (string)($x['phone'] ?? '') . "\nPreferred date(s): " . (string)($x['when'] ?? '');
-        // A: requester's email only in the text, not in the reply line
-        [$ca, $oa] = $run([$bin, '-t', '-i', '-fhello@shelterdayout.com'], $head . "\nHello,\n\nSomeone found your day-out program on ShelterDayOut.com and asked to take one of your animals on an outing.\n\n$who\nEmail: $rep$foot");
-        retry_log('test_a ' . ($x['listing'] ?? '') . " (email in text only) exit=$ca $oa"); if ($ca === 0) return true;
-        // B: requester's email nowhere; the shelter replies to us and the inbox passes it on
-        [$cb, $ob] = $run([$bin, '-t', '-i', '-fhello@shelterdayout.com'], $head . "Reply-To: hello@shelterdayout.com\n\nHello,\n\nSomeone found your day-out program on ShelterDayOut.com and asked to take one of your animals on an outing.\n\n$who\n\nReply to this email and we will put you in touch with them straight away.$foot");
-        retry_log('test_b ' . ($x['listing'] ?? '') . " (no requester email) exit=$cb $ob"); if ($cb === 0) return true;
-    }
+    retry_log('fail ' . ($x['listing'] ?? '') . ' (the mail server refused it; trying again later)');
     $any = false;
     if (count($to) > 1) foreach ($to as $one) { if (sdo_mail($one, (string)$x['subject'], (string)$x['body'], (string)$x['html'], (string)($x['reply'] ?? ''), 'hello@shelterdayout.com')) $any = true; }
     return $any;

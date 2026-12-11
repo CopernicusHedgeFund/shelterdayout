@@ -72,3 +72,13 @@ On launch day, once the site answers on its own address:
 - The task named "ShelterAdoption rescue registry sweep" (trig_01EvdbpyzV35YJATsZwKJLye) is the old lane 1 and is still on.
 - STILL OPEN: the inbox task's stored instructions do not mention tools/rescue_inbox.md yet (the task was not found in the first 55
   scheduled tasks listed; it is older than Nov 28). Copycat watch does not cover the rescue site yet.
+
+## Dec 10, 2026: outing request stuck 7 hours (fixed)
+- An outing request to Oahu SPCA (requester on Hotmail) failed 13 sends. Cause found by A/B on the server: GoDaddy's mail program
+  exits 1 with no message when Reply-To is the requester's Hotmail address; the identical note without Reply-To sends.
+  Gmail, iCloud and .edu reply-to addresses had all sent fine. Both addresses verify (sendmail -bv).
+- Fix in forms/_email.php sdo_mail(): if mail() fails and a Reply-To was set, send again without it, with a banner
+  "Please answer this person at <address>". forms/_inbox.php adds a handling note so a shelter's reply that lands in
+  hello@ is passed on to the requester. The name in Reply-To is now encoded too.
+- Diagnostics kept: api _traffic.php requests_retry.items (listing, tries, address check; no personal details) and a
+  longer log_tail. The temporary test code in _retry.php was removed.

@@ -92,6 +92,19 @@ function sdo_mail(string $to, string $subject, string $text, string $html, strin
           . "--$b\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($html))
           . "--$b--\r\n";
     $subject = '=?UTF-8?B?' . base64_encode(str_replace(["\r", "\n"], ' ', $subject)) . '?=';
+    if (@mail($to, $subject, $body, implode("\r\n", $headers), '-f' . $from)) return true;
+    // Found Dec 10, 2026: this host's mail server refuses an email whose Reply-To is at some outside mail providers
+    // (a Hotmail requester's outing request sat unsent for 7 hours). Send it again without that reply line, and say
+    // clearly at the top who to answer, because a plain Reply would now come to us.
+    if ($replyTo === '' || !preg_match('/<?([^<>\s]+@[^<>\s]+)>?\s*$/', $replyTo, $m)) return false;
+    $addr = $m[1];
+    $text = "PLEASE ANSWER THIS PERSON AT: $addr\n(Replying to this email reaches $brand instead; we will pass your reply on.)\n\n" . $text;
+    $banner = '<p style="font:bold 15px Arial,sans-serif;background:#fff6d6;border:1px solid #e6c860;padding:10px 12px;margin:0 0 12px">Please answer this person at <a href="mailto:' . htmlspecialchars($addr, ENT_QUOTES) . '">' . htmlspecialchars($addr, ENT_QUOTES) . '</a>. Replying to this email reaches ' . $brand . ' instead; we will pass your reply on.</p>';
+    $n = 0; $html2 = preg_replace('/<body[^>]*>/i', '$0' . $banner, $html, 1, $n); if (!$n) $html2 = $banner . $html;
+    $headers = array_values(array_filter($headers, fn($h) => stripos($h, 'Reply-To:') !== 0));
+    $body = "--$b\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($text))
+          . "--$b\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($html2))
+          . "--$b--\r\n";
     return @mail($to, $subject, $body, implode("\r\n", $headers), '-f' . $from);
 }
 }

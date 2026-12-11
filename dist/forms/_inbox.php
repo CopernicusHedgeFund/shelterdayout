@@ -100,6 +100,7 @@ function inbox_receive(string $raw): string {
     $q[$id] = ['id' => $id, 'at' => gmdate('c'), 'from' => $from, 'name' => mb_substr($name, 0, 120), 'subject' => $subject,
         'text' => mb_substr($new !== '' ? $new : trim($text), 0, 8000), 'msgid' => inbox_header($head, 'Message-ID'), 'to' => $ours, 'status' => 'open'];
     // Items from the rescue site's contact form carry a note for the inbox task (set here by our own server, never by the sender).
+    if (stripos($subject, 'New outing request from ShelterDayOut.com') !== false) { $q[$id]['handling'] = 'A shelter is answering an outing request by replying to us instead of to the person (some requests go out without a reply-to line). Pass the shelter\'s answer on to the requester, whose address is in the quoted request ("Please answer this person at" or the Email line), and tell the shelter in one line that you did. "STOP" replies are opt-outs as usual.'; }
     if (strpos($subject, '[PetRescueNearMe]') === 0) { $q[$id]['site'] = 'PetRescueNearMe (petrescuenearme.com)'; $q[$id]['handling'] = 'Rescue directory item: handle it by the rules in tools/rescue_inbox.md (shelterdayout repo). Records live in data/rescues/<ST>.json.'; }
     inbox_save($q); inbox_log("queued $id from $from: $subject");
     return "queued $id";
