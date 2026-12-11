@@ -43,6 +43,22 @@ function retry_send(array $x): bool {
     retry_log('diag ' . ($x['listing'] ?? '') . " mx=$hasMx a=$hasA plain_text=" . ($s1 ? 'sent' : 'refused') . ' short_note=' . ($s1 ? 'n/a' : ($s2 ? 'sent' : 'refused'))
         . ' text_len=' . strlen((string)$x['body']) . ' html_len=' . strlen((string)$x['html']) . ' links_in_text=' . preg_match_all('~https?://~', (string)$x['body']));
     if ($s1 || $s2) return true;
+    // mail() gives no reason, so hand the short note to the server's mail program directly and record what it says.
+    if (function_exists('proc_open') && $rep !== '') {
+        $msg = "From: ShelterDayOut <hello@shelterdayout.com>\nTo: " . implode(', ', $low) . "\nReply-To: $rep\nSubject: New outing request from ShelterDayOut.com\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n\n"
+             . "Hello,\n\nSomeone found your day-out program on ShelterDayOut.com and asked to take one of your animals on an outing.\n\nName: " . (string)($x['name'] ?? '') . "\nEmail: $rep\nPhone: " . (string)($x['phone'] ?? '') . "\nPreferred date(s): " . (string)($x['when'] ?? '')
+             . "\n\nReply to this email to reach them directly. You decide whether to approve the outing under your own rules.\nTo stop receiving requests, reply STOP.\n\nShelterDayOut.com, a free program of Charity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n";
+        $bin = (string)(ini_get('sendmail_path') ?: '/usr/sbin/sendmail -t -i'); $bin = strtok($bin, ' ') ?: '/usr/sbin/sendmail';
+        $p = @proc_open([$bin, '-t', '-i', '-fhello@shelterdayout.com'], [0 => ['pipe', 'r'], 1 => ['pipe', 'w'], 2 => ['pipe', 'w']], $pipes);
+        if (is_resource($p)) {
+            fwrite($pipes[0], $msg); fclose($pipes[0]);
+            $out = trim((string)stream_get_contents($pipes[1]) . ' ' . (string)stream_get_contents($pipes[2])); fclose($pipes[1]); fclose($pipes[2]);
+            $code = proc_close($p);
+            $out = preg_replace('/[A-Za-z0-9._%+-]+@/', '***@', preg_replace('/\s+/', ' ', $out));   // no personal addresses in the log
+            retry_log('server ' . ($x['listing'] ?? '') . " exit=$code says=" . substr($out, 0, 400));
+            if ($code === 0) return true;
+        } else { retry_log('server ' . ($x['listing'] ?? '') . ' could not start the mail program'); }
+    } else { retry_log('server ' . ($x['listing'] ?? '') . ' direct check not available on this host'); }
     $any = false;
     if (count($to) > 1) foreach ($to as $one) { if (sdo_mail($one, (string)$x['subject'], (string)$x['body'], (string)$x['html'], (string)($x['reply'] ?? ''), 'hello@shelterdayout.com')) $any = true; }
     return $any;
