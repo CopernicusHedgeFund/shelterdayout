@@ -168,5 +168,22 @@
   "state": "down",
   "emailed": false,
   "note": "All post-drop days (Dec 6 551 at 64.52, 0 clicks; Dec 7 306 at 67.06, 0 clicks; Dec 8 240 at 67.18, 1 click). Far below both thresholds, no sign of recovery; incomplete Dec 9 352 at 67.47, Dec 10 76 at 66.47. ShelterDayOut not dropping by the rule (Dec 7 2295 is above the 40 percent line of 1679.14; Dec 8 1572 is below it), but it is close: daily impressions have fallen from 5355 on Dec 1 to 1572 on Dec 8, incomplete Dec 9 1442 at 23.22. Tomorrow's test is Dec 8 and Dec 9 against a line of 1545.71. Position steady (about 18 to 23), clicks 28 on Dec 8 against 60 on Dec 4."
+ },
+ {
+  "date": "2026-12-11",
+  "window": "2026-12-07..2026-12-09",
+  "adopt": {
+   "impr_3d": 299.33,
+   "pos_3d": 67.25,
+   "clicks_3d": 1
+  },
+  "dayout": {
+   "impr_3d": 1769.67,
+   "pos_3d": 20.13,
+   "clicks_3d": 81
+  },
+  "state": "down",
+  "emailed": false,
+  "note": "All post-drop days (Dec 7 306 at 67.06, 0 clicks; Dec 8 240 at 67.18, 1 click; Dec 9 352 at 67.47, 0 clicks). Far below both thresholds, no sign of recovery; incomplete Dec 10 142 at 67.64, Dec 11 62 at 72.89. ShelterDayOut not dropping by the rule (Dec 8 1572 is above the 40 percent line of 1545.71; Dec 9 1442 is below it), but it keeps falling: 5355 on Dec 1, 2295 on Dec 7, 1442 on Dec 9; incomplete Dec 10 993 at 23.12. Tomorrow's test is Dec 9 and Dec 10 against a line of 1329.54. Position steady (about 18 to 23), clicks 23 on Dec 9 against 60 on Dec 4."
  }
 ]
