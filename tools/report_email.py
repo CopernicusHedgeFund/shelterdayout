@@ -118,15 +118,17 @@ ax.yaxis.set_major_locator(MaxNLocator(integer=True)); ax.grid(axis="y", alpha=.
 c6 = save(fig, "impact.png")
 fig, ax = plt.subplots(figsize=(8, 2.6))
 a = [idays.get(x, {}).get("clicks_from_adopt", 0) for x in idates]; b = [idays.get(x, {}).get("clicks_from_dayout", 0) for x in idates]
-ax.bar([i - .2 for i in range(len(idates))], a, .4, color=PURPLE, label="From ShelterAdoption")
-ax.bar([i + .2 for i in range(len(idates))], b, .4, color=TEAL, label="From ShelterDayOut")
-ax.set_title("Click-throughs to shelters, by site"); ax.legend(frameon=False, loc="upper left")
+r = [idays.get(x, {}).get("clicks_from_rescue", 0) for x in idates]   # petrescuenearme.com, live Dec 9, 2026
+ax.bar([i - .27 for i in range(len(idates))], a, .27, color=PURPLE, label="From ShelterAdoption")
+ax.bar([i for i in range(len(idates))], b, .27, color=TEAL, label="From ShelterDayOut")
+ax.bar([i + .27 for i in range(len(idates))], r, .27, color=ORANGE, label="From PetRescueNearMe")
+ax.set_title("Click-throughs to shelters and rescues, by site"); ax.legend(frameon=False, loc="upper left")
 ax.set_xticks(range(0, len(idates), step)); ax.set_xticklabels(ilabels[::step]); ax.yaxis.set_major_locator(MaxNLocator(integer=True)); ax.grid(axis="y", alpha=.25)
 c7 = save(fig, "impact_sites.png")
 
 def isum(k, period=False): return sum(v.get(k, 0) for x, v in idays.items() if (not period or in_period(x)))
-clicks_p = sum(isum(k, True) for k in ("clicks_from_adopt", "clicks_from_dayout"))
-clicks_t = sum(isum(k) for k in ("clicks_from_adopt", "clicks_from_dayout"))
+clicks_p = sum(isum(k, True) for k in ("clicks_from_adopt", "clicks_from_dayout", "clicks_from_rescue"))
+clicks_t = sum(isum(k) for k in ("clicks_from_adopt", "clicks_from_dayout", "clicks_from_rescue"))
 req_p, req_t = isum("requests_sent", True), isum("requests_sent")
 helped_p = clicks_p + req_p
 ins_p = isum("insurance_clicks", True); ins_t = isum("insurance_clicks")   # pet-insurance guide link on Find a Vet pages (added Nov 30, 2026)

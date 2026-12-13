@@ -192,6 +192,16 @@ function sdo_impact_summary(): array {
             }
         }
     }
+    // Rescue directory (petrescuenearme.com): clicks out to a rescue's own site, animals, application, phone or email.
+    // Same exclusions as sdo_rescue_clicks() so the daily bars add up to the number on the impact counter.
+    foreach (glob("$priv/clicks/rescue/*.log") ?: [] as $file) {
+        $d = basename($file, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
+        foreach (file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [] as $line) {
+            $x = explode("\t", $line); $o = strtolower($x[4] ?? '');
+            if (preg_match('#paylinks\.godaddy\.com|charitygood\.org|\.gov(/|$)|shelterdayout\.com|shelteradoption\.com|chewy\.com|geonames\.org|petinsurancedatabase\.com#', $o)) continue;
+            $days[$d]['clicks_from_rescue'] = ($days[$d]['clicks_from_rescue'] ?? 0) + 1;
+        }
+    }
     ksort($days); arsort($shelters);
     $tot = []; $daily = [];
     foreach ($days as $d => $x) { foreach ($x as $k => $v) $tot[$k] = ($tot[$k] ?? 0) + $v; $daily[] = ['date' => $d] + $x; }
