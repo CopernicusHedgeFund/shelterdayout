@@ -60,3 +60,7 @@ Read-only comparison of Dec 1-5 against Dec 9-12 (`compare` block in gsc_daily.j
 - Reading: Google has stopped showing most of the bulk shelter pages and kept the pages that are unique to this site.
   Same family of automatic judgment as ShelterAdoption's, but partial. Decision for now: keep the freeze, change
   nothing, watch clicks and the day-out positions.
+- Dec 14 Search Console check (Ward's Chrome): Manual actions "No issues detected". Page indexing: 3.7K indexed (same as
+  Dec 11), "Discovered - currently not indexed" 2,274 (1,813 on Dec 11). URL Inspection of a page that lost all its
+  impressions (/listings/tri-city-animal-shelter-fremont/): "URL is on Google", "Page is indexed". So the lost pages are
+  still in the index and are simply no longer shown: a ranking judgment, not removal.
