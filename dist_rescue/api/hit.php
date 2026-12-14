@@ -19,7 +19,7 @@ $dev = ((int)($in['w'] ?? 0)) > 0 && ((int)$in['w']) < 760 ? 'm' : 'd';
 $tz = new DateTimeZone('America/Denver');
 $day = (new DateTime('now', $tz))->format('Y-m-d');          // files by Denver day
 $vid = substr(hash('sha256', $day . '|' . sdo_secret() . '|' . ($_SERVER['REMOTE_ADDR'] ?? '') . '|' . $ua), 0, 12);
-$os = preg_match('/Windows/', $ua) ? 'Windows' : (preg_match('/iPhone|iPad/', $ua) ? 'iOS' : (preg_match('/Android/', $ua) ? 'Android' : (preg_match('/Macintosh/', $ua) ? 'Mac' : (preg_match('/Linux|X11/', $ua) ? 'Linux' : 'other'))));
+$os = preg_match('/Windows/', $ua) ? 'Windows' : (preg_match('/iPhone|iPad/', $ua) ? 'iOS' : (preg_match('/Android/', $ua) ? 'Android' : (preg_match('/Macintosh/', $ua) ? 'Mac' : (preg_match('/CrOS/', $ua) ? 'ChromeOS' : (preg_match('/Linux|X11/', $ua) ? 'Linux' : 'other')))));
 $br = preg_match('/Edg\//', $ua) ? 'Edge' : (preg_match('/Firefox\//', $ua) ? 'Firefox' : (preg_match('/Chrome\//', $ua) ? 'Chrome' : (preg_match('/Safari\//', $ua) ? 'Safari' : 'other')));
 // Click-through to a shelter's own site, phone or email (o = the link clicked). Counted separately.
 if (!empty($in['o'])) {

@@ -290,6 +290,19 @@ function sdo_people_lines(string $key, string $f): array {
         }
         if ($scr) $bad++; else $keep[] = $x;
     }
+    // Linux-share rule (Dec 13 2026): some automated visitors arrive WITH a search referrer, so the rules above miss them
+    // (20 on the rescue site's launch night, one page each, all desktop Chrome on Linux). Real desktop-Linux visitors are
+    // a few in a hundred. When one-page desktop Chrome-on-Linux visitors number 8 or more in a day AND are a fifth or more
+    // of that day's remaining visitors, they are removed. Chromebooks are logged as ChromeOS from this date, so they are
+    // never caught by this rule going forward.
+    $kv = []; $kl = 0;
+    foreach ($keep as $x) $kv[$x[1]] = 1;
+    foreach ($keep as $x) { if ($x[4] === 'd' && $views[$x[1]] === 1 && ($x[5] ?? '') === 'Chrome Linux') $kl++; }
+    if ($kl >= 8 && $kl * 5 >= count($kv)) {
+        $k2 = [];
+        foreach ($keep as $x) { if ($x[4] === 'd' && $views[$x[1]] === 1 && ($x[5] ?? '') === 'Chrome Linux') $bad++; else $k2[] = $x; }
+        $keep = $k2;
+    }
     return $cache[$f] = [$keep, $bad];
 }
 // Counts only (no visitor ids): what the last 3 days of "real visitor" hits look like, to spot a crawler that
