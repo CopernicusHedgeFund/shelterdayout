@@ -28,14 +28,35 @@ site code, pages, titles or scheduled tasks. No subagents. No web pages. Do not 
    - `down`: neither of the above
    - plus `dayout_drop: true` if ShelterDayOut's last 2 complete days are both under 40% of the average of the 7 days
      before them.
+   - plus `dayout_clicks_low: true` if ShelterDayOut's last 3 complete days average under 15 clicks a day (added
+     Dec 13 2026; see "What the Dec 13 look found" below. Clicks, not impressions, are the number that matters there).
    Commit ("Google watch: <state>") with the attribution lines this session supplies, pull --rebase, push.
 5. Email Ward ONLY in these cases, and only once per case (check earlier lines' `emailed` field first):
    - first day the state is `recovered`: he needs to decide whether to start the slow release (about 25 rescue pages
      first, a week of watching, then the next batch; county pages the same way).
-   - `dayout_drop` is true: ShelterDayOut has dropped too.
+   - `dayout_drop` is true: ShelterDayOut has dropped too. (Emailed Dec 13 2026. Do not email this case again.)
+   - `dayout_clicks_low` is true: ShelterDayOut's real search visits have now fallen too, not just its impressions.
    - 21 days after Dec 1 2026 with the state still `down`: say so plainly and that the next options need his decision
      (keep waiting, or review the thinnest page types).
    One short plain email to mckinley@copernicushedgefund.com with the exact numbers (never rounded), what changed and
    the one decision needed. Sign it "ShelterAdoption Google watch" (an automatic notice: not his name). In every other
    case send nothing.
 6. Finish with one line: "google watch: <state>, adopt <impr_3d>/day at position <pos_3d>".
+
+## What the Dec 13 look found (ShelterDayOut impressions down about 80%, clicks down about 45%)
+Read-only comparison of Dec 1-5 against Dec 9-12 (`compare` block in gsc_daily.json, added to tools/gsc_daily.py):
+- Impressions per day 4,329.8 -> 893.75; clicks per day 50.2 -> 27.75. All of it is ordinary web search in the USA, on
+  phones and computers alike. Not image search, not one country, not one device.
+- Pages shown at all: 2,653 -> 733. Searches we were shown for: 4,857 -> 761.
+- What vanished: individual shelter pages (/listings/<shelter>/) that had been shown around position 8 to 12 for the
+  shelter's own name ("tri city animal shelter", "clinton county animal shelter") and broad searches ("animal shelter
+  near me", "humane society", "animal hospital"). Most went from 10-35 impressions a day to 0. They earned almost no
+  clicks, because the shelter's own site wins those searches.
+- What held: the day-out searches. "doggy day out" position 5.85 -> 6.55, "rent a dog for a day" 5.42 -> 5.76,
+  "dogs day out" 11.62 -> 7.14. The San Diego County page and the home page gained.
+- Nothing on our side blocks the lost pages: no noindex on any of the 4,066 listing pages, canonical tags point to
+  themselves, robots.txt blocks only /forms/ and /api/, they are in sitemap-listings.xml, and the daily rebuild
+  touches only a few dozen pages (past events removed). No manual action (checked Dec 11).
+- Reading: Google has stopped showing most of the bulk shelter pages and kept the pages that are unique to this site.
+  Same family of automatic judgment as ShelterAdoption's, but partial. Decision for now: keep the freeze, change
+  nothing, watch clicks and the day-out positions.
