@@ -49,6 +49,33 @@ def main():
             # fuller page can move. Used by the monthly search tune-up (tools/seo_tuneup.md).
             qp = query(s, prop, {"startDate": top_start, "endDate": str(end), "dimensions": ["query", "page"],
                                  "rowLimit": 5000, "dataState": "all"})
+            # Before/after comparison (Dec 13 2026): where did impressions go? The last 4 full days against the 5 days
+            # that ended 9 days ago, per day, by search, page, device, country and kind of search. Read-only.
+            a0, a1 = str(end - dt.timedelta(days=5)), str(end - dt.timedelta(days=2))
+            b0, b1 = str(end - dt.timedelta(days=13)), str(end - dt.timedelta(days=9))
+            cmp = {"after": [a0, a1, 4], "before": [b0, b1, 5], "by": {}, "types": {}}
+            for dim, lim in (("query", 5000), ("page", 5000), ("device", 10), ("country", 60)):
+                A = {r["keys"][0]: r for r in query(s, prop, {"startDate": a0, "endDate": a1, "dimensions": [dim], "rowLimit": lim, "dataState": "all"})}
+                B = {r["keys"][0]: r for r in query(s, prop, {"startDate": b0, "endDate": b1, "dimensions": [dim], "rowLimit": lim, "dataState": "all"})}
+                rows = []
+                for k in set(A) | set(B):
+                    a, b = A.get(k, {}), B.get(k, {})
+                    rows.append({"key": k, "before_impr_day": round(b.get("impressions", 0) / 5, 2), "after_impr_day": round(a.get("impressions", 0) / 4, 2),
+                                 "before_clicks_day": round(b.get("clicks", 0) / 5, 2), "after_clicks_day": round(a.get("clicks", 0) / 4, 2),
+                                 "before_pos": round(b["position"], 2) if b else None, "after_pos": round(a["position"], 2) if a else None})
+                rows.sort(key=lambda r: r["after_impr_day"] - r["before_impr_day"])
+                cmp["by"][dim] = {"keys_before": len(B), "keys_after": len(A),
+                                  "listed_impr_day_before": round(sum(r["impressions"] for r in B.values()) / 5, 2),
+                                  "listed_impr_day_after": round(sum(r["impressions"] for r in A.values()) / 4, 2),
+                                  "biggest_losers": rows[:60], "biggest_gainers": rows[::-1][:25]}
+            for typ in ("web", "image", "video", "news", "discover"):
+                try:
+                    ta = query(s, prop, {"startDate": a0, "endDate": a1, "dimensions": ["date"], "type": typ, "dataState": "all"})
+                    tb = query(s, prop, {"startDate": b0, "endDate": b1, "dimensions": ["date"], "type": typ, "dataState": "all"})
+                    cmp["types"][typ] = {"before_impr_day": round(sum(r["impressions"] for r in tb) / 5, 2), "after_impr_day": round(sum(r["impressions"] for r in ta) / 4, 2),
+                                         "before_clicks_day": round(sum(r["clicks"] for r in tb) / 5, 2), "after_clicks_day": round(sum(r["clicks"] for r in ta) / 4, 2)}
+                except Exception as e:
+                    cmp["types"][typ] = {"error": str(e)[:120]}
         except Exception as e:  # keep the other site's numbers if one fails
             out["errors"][site] = str(e)
             continue
@@ -64,6 +91,7 @@ def main():
                 [{"query": r["keys"][0], "page": r["keys"][1], "clicks": int(r["clicks"]), "impressions": int(r["impressions"]),
                   "position": round(r["position"], 2)} for r in qp if 4 <= r["position"] <= 25 and r["impressions"] >= 2],
                 key=lambda x: -x["impressions"])[:600],
+            "compare": cmp,
         }
     os.makedirs("out/data", exist_ok=True)
     json.dump(out, open("out/data/gsc_daily.json", "w"), indent=1)
