@@ -22,6 +22,6 @@ $n[$k] = ($n[$k] ?? 0) + 1; @file_put_contents($f, json_encode($n), LOCK_EX);
 foreach (glob($dir . '/*.json') ?: [] as $old) if (filemtime($old) < time() - 3 * 86400) @unlink($old);
 $labels = ['fix' => 'Fix a listing', 'add' => 'Add a rescue', 'remove' => 'Remove a listing', 'other' => 'Other'];
 $body = "Form: {$labels[$kind]}\nRescue: $rescue\nPage: $page\nReply to: $from\n\n$msg\n\n-- sent from the PetRescueNearMe contact form";
-$ok = @mail('hello@shelterdayout.com', '[PetRescueNearMe] ' . $labels[$kind] . ($rescue !== '' ? ': ' . $rescue : ''), $body,
+$ok = @mail('hello@petrescuenearme.com', '[PetRescueNearMe] ' . $labels[$kind] . ($rescue !== '' ? ': ' . $rescue : ''), $body,
             "From: PetRescueNearMe form <forms@petrescuenearme.com>\r\nReply-To: $from\r\nContent-Type: text/plain; charset=UTF-8", '-fforms@petrescuenearme.com');
 back($ok ? 'sent=1' : 'sent=0');
