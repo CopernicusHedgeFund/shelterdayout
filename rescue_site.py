@@ -453,6 +453,19 @@ if _LIVE_F.exists():
             r["_ok"] = False
     _live["slugs"] = sorted(_have)
     _LIVE_F.write_text(json.dumps(_live, indent=0))
+    # "You're listed" emails (Ward, Dec 15 2026): one row per live rescue page that publishes a contact email on its own
+    # website. build.py turns this into forms/_outreach_rescue_list.php; forms/_outreach.php sends a few each weekday.
+    # Fullest pages first. Organization name, town and the address the rescue publishes for contact: no person's name.
+    _ol = []
+    for r in ROWS:
+        _to = (r.get("email_main") or "").strip().lower()
+        if r["_ok"] and r["slug"] in _have and re.fullmatch(r"[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}", _to):
+            _host = re.sub(r"^www\.", "", re.sub(r"^https?://", "", (r.get("url") or "").lower()).split("/")[0])
+            _ol.append({"slug": r["slug"], "org": r["org"], "city": r.get("city") or "", "state": r["state"], "to": _to, "host": _host,
+                        "full": sum(1 for k in ("about", "process", "fees", "adopt_url", "apply_url", "foster_url", "phone") if r.get(k))})
+    _ol.sort(key=lambda x: (-x["full"], x["slug"]))
+    (ROOT / "data" / "outreach").mkdir(parents=True, exist_ok=True)
+    (ROOT / "data" / "outreach" / "rescue_list.json").write_text(json.dumps(_ol, ensure_ascii=False, separators=(",", ":")))
 BY = {}
 for r in ROWS:
     BY.setdefault(r["state"], []).append(r)

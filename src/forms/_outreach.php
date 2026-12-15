@@ -13,6 +13,8 @@ require_once __DIR__ . '/_email.php';
 const OUTREACH_PER_TICK = 5;
 const OUTREACH_SHELTERS_PER_DAY = 40;
 const OUTREACH_PRESS_PER_DAY = 15;
+const OUTREACH_RESCUES_PER_DAY = 30;   // petrescuenearme.com "you're listed" notes (Ward, Dec 15 2026: slow)
+const OUTREACH_RESCUES_PER_TICK = 4;
 const OUTREACH_REPEAT_DAYS = 365;   // a shelter that hasn't added the badge gets one friendly re-invite a year
 const OUTREACH_SIGNOFF = "Philip \"Ward\" McKinley III\nFounder, Charity Good";
 
@@ -44,11 +46,11 @@ function outreach_unsub_url(string $email): string {
     return 'https://shelterdayout.com/api/optout.php?e=' . $e . '&k=' . substr(hash_hmac('sha256', strtolower($email), sdo_secret()), 0, 20);
 }
 
-function outreach_mail(string $to, string $subject, string $text, string $html): bool {
+function outreach_mail(string $to, string $subject, string $text, string $html, string $who = 'ShelterDayOut'): bool {
     $from = 'hello@shelterdayout.com';
     $b = 'sdo_' . bin2hex(random_bytes(8));
     $unsub = outreach_unsub_url($to);
-    $headers = ["From: Ward McKinley, ShelterDayOut <$from>", 'Reply-To: ' . $from, 'MIME-Version: 1.0',
+    $headers = ["From: Ward McKinley, $who <$from>", 'Reply-To: ' . $from, 'MIME-Version: 1.0',
         'List-Unsubscribe: <' . $unsub . '>, <mailto:' . $from . '?subject=stop>', 'List-Unsubscribe-Post: List-Unsubscribe=One-Click',
         'Content-Type: multipart/alternative; boundary="' . $b . '"'];
     $body = "--$b\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($text))
@@ -109,6 +111,38 @@ function outreach_shelter_email(array $s): array {
     return [$subject, $text, $html];
 }
 
+// One rescue email (petrescuenearme.com). $s: slug, org, city, state, to. No badge page on that site (its pages are
+// frozen), so the link code is given in the email itself.
+function outreach_rescue_email(array $s): array {
+    $org = $s['org']; $to = $s['to'];
+    $page = "https://petrescuenearme.com/rescue/{$s['slug']}/";
+    $where = trim(($s['city'] !== '' ? $s['city'] . ', ' : '') . $s['state']);
+    $subject = "$org is listed free on PetRescueNearMe";
+    $intro = "Hi $org team,\n\nYour rescue has a free page on PetRescueNearMe.com, a new nonprofit directory that helps people find dog and cat rescue groups near them and reach the rescue directly to adopt, foster or volunteer.\n\nYour page:\n  $page";
+    $fix = "We wrote it from what your own website says, and we would like it to be right. If anything is wrong or out of date (how to adopt, fees, the animals you take, your contact details), just reply to this email and we will fix it. If you would rather not be listed, reply and we will take the page down.";
+    $ask = "One small ask: if you find the page useful, a link to it from your website helps people" . ($where !== '' ? " in $where" : '') . " find you. You can paste this into any page, or forward this email to whoever looks after your website:\n\n  <a href=\"$page\">Find us on PetRescueNearMe</a>";
+    $close = "It costs you nothing and there is no sign-up. We send adopters straight to you and never take applications or fees ourselves. Thank you for the work you do for the animals.\n\n" . OUTREACH_SIGNOFF;
+    $foot_t = "\n\n--\nPetRescueNearMe.com is a free program of Charity Good (charitygood.org), 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903, the nonprofit that also runs ShelterDayOut.com, which is why this email comes from that address.\n"
+            . "We email a rescue at most once a year. To stop, reply \"stop\" or use: " . outreach_unsub_url($to);
+    $text = "$intro\n\n$fix\n\n$ask\n\n$close" . $foot_t;
+    $p = fn($t) => '<p style="margin:0 0 14px;color:#2b2d42;font-size:15px;line-height:1.55">' . nl2br(sdo_linkify($t)) . '</p>';
+    $html = '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:0;background:#f3faf7;font-family:Helvetica,Arial,sans-serif">'
+        . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3faf7"><tr><td align="center" style="padding:24px 12px">'
+        . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:2px solid #d5ebe3;border-radius:18px"><tr><td style="padding:26px">'
+        . $p("Hi $org team,\n\nYour rescue has a free page on PetRescueNearMe.com, a new nonprofit directory that helps people find dog and cat rescue groups near them and reach the rescue directly to adopt, foster or volunteer.")
+        . '<p style="margin:0 0 18px;text-align:center"><a href="' . sdo_h($page) . '" style="display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;background:#2a9d8f;color:#ffffff">See your page</a></p>'
+        . $p($fix)
+        . '<div style="margin:18px 0;padding:16px 18px;background:#f3faf7;border:2px dashed #9fd1c2;border-radius:14px">'
+        . '<div style="font-size:16px;font-weight:800;color:#2b2d42;margin-bottom:6px">One small ask: link to your page</div>'
+        . '<div style="font-size:14px;color:#2b2d42;line-height:1.55">If you find the page useful, a link from your website helps people' . ($where !== '' ? ' in ' . sdo_h($where) : '') . ' find you. Paste this into any page, or forward this email to whoever looks after your website:</div>'
+        . '<pre style="white-space:pre-wrap;word-break:break-all;background:#ffffff;border:1px solid #d5ebe3;border-radius:8px;padding:10px;font-size:13px;color:#2b2d42;margin:10px 0 0">' . sdo_h('<a href="' . $page . '">Find us on PetRescueNearMe</a>') . '</pre></div>'
+        . $p($close)
+        . '<p style="margin:26px 0 0;padding-top:14px;border-top:1px solid #d5ebe3;color:#8a8fa3;font-size:12px;line-height:1.5">PetRescueNearMe.com is a free program of <a href="https://charitygood.org" style="color:#8a8fa3">Charity Good</a>, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903, the nonprofit that also runs ShelterDayOut.com, which is why this email comes from that address. '
+        . 'We email a rescue at most once a year. To stop, reply "stop" or <a href="' . sdo_h(outreach_unsub_url($to)) . '" style="color:#8a8fa3">unsubscribe here</a>.</p>'
+        . '</td></tr></table></td></tr></table></body></html>';
+    return [$subject, $text, $html];
+}
+
 function outreach_in_window(): bool {
     $now = new DateTime('now', new DateTimeZone('America/Denver'));
     $dow = (int)$now->format('N'); $h = (int)$now->format('G');
@@ -148,6 +182,21 @@ function outreach_tick(): array {
             $st['emails'][$to] = $day; $st['shelters'][$s['slug']] = $day; $st['days'][$day]['s']++; $sent++;
             outreach_log("shelter {$s['slug']} -> $to");
         } else { $fail++; outreach_log("FAILED shelter {$s['slug']}"); if ($fail >= 3) break; }
+    }
+    // rescues (petrescuenearme.com): one "you're listed" note each, fullest pages first, never twice within a year,
+    // never to an address the shelter emails already reached this year, never to a rescue whose site already links to us
+    $st += ['rescues' => []]; $st['days'][$day] += ['r' => 0]; $rs = 0;
+    foreach (outreach_load('_outreach_rescue_list.php') as $s) {
+        if ($rs >= OUTREACH_RESCUES_PER_TICK || $st['days'][$day]['r'] >= OUTREACH_RESCUES_PER_DAY) break;
+        $to = strtolower(trim($s['to'] ?? ''));
+        if ($to === '' || !filter_var($to, FILTER_VALIDATE_EMAIL) || isset($opt[$to]) || isset($st['rescues'][$s['slug']])) continue;
+        if (($s['host'] ?? '') !== '' && isset($linking[$s['host']])) continue;
+        if (($st['emails'][$to] ?? '') > $cut) continue;
+        [$subj, $text, $html] = outreach_rescue_email($s + ['to' => $to]);
+        if (outreach_mail($to, $subj, $text, $html, 'PetRescueNearMe')) {
+            $st['emails'][$to] = $day; $st['rescues'][$s['slug']] = $day; $st['days'][$day]['r']++; $rs++;
+            outreach_log("rescue {$s['slug']} -> $to");
+        } else { $fail++; outreach_log("FAILED rescue {$s['slug']}"); if ($fail >= 3) break; }
     }
     // press (pitches written by the weekly press task; each id once)
     foreach (outreach_load('_press_queue.php') as $p) {
@@ -194,5 +243,6 @@ function outreach_summary(): array {
     try { $h = outreach_linking_hosts(); define_once(); foreach (outreach_load('_outreach_list.php') as $s) if (($s['host'] ?? '') !== '' && isset($h[$s['host']])) $linking++; } catch (Throwable $e) {}
     return ['shelters_emailed' => count($st['shelters'] ?? []), 'shelter_sites_linking_to_us' => $linking, 'press_pitches_sent' => count($st['press'] ?? []),
             'press_followups_sent' => count(array_filter($st['press_fu'] ?? [], fn($v) => $v !== 'replied')), 'press_outlets_replied' => count(array_filter($st['press_fu'] ?? [], fn($v) => $v === 'replied')),
-            'by_day' => array_map(fn($v) => ['shelters' => $v['s'] ?? 0, 'press' => $v['p'] ?? 0], $st['days'] ?? [])];
+            'rescues_emailed' => count($st['rescues'] ?? []),
+            'by_day' => array_map(fn($v) => ['shelters' => $v['s'] ?? 0, 'press' => $v['p'] ?? 0, 'rescues' => $v['r'] ?? 0], $st['days'] ?? [])];
 }

@@ -1635,6 +1635,8 @@ def write_outreach(rows):
                     "program": (r.get("program") or "") if has_prog else "", "open": has_prog,
                     "events": len([e for e in r.get("events", []) if (e.get("end") or e.get("date") or "") >= today])})
     (DIST / "forms" / "_outreach_list.php").write_text(_php_data(out))
+    rl = ROOT / "data" / "outreach" / "rescue_list.json"      # written by rescue_site.py (weekly)
+    (DIST / "forms" / "_outreach_rescue_list.php").write_text(_php_data(json.loads(rl.read_text()) if rl.exists() else []))
     pq = ROOT / "data" / "outreach" / "press_queue.json"
     press = json.loads(pq.read_text()) if pq.exists() else []
     (DIST / "forms" / "_press_queue.php").write_text(_php_data([p for p in press if p.get("id") and p.get("to") and p.get("body")]))

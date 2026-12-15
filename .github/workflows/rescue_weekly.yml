@@ -32,7 +32,7 @@ jobs:
             python3 rescue_site.py | tail -1
             python3 tools/site_check.py dist_rescue petrescuenearme.com | tee /tmp/check.txt
             grep -q "^broken internal links 0" /tmp/check.txt && grep -q "^duplicate titles 0" /tmp/check.txt || { echo "audit failed: nothing published"; exit 1; }
-            git add dist_rescue data/rescues/rescue_live.json
+            git add dist_rescue data/rescues/rescue_live.json data/outreach/rescue_list.json
             git diff --cached --quiet && break
             git commit -qm "Rescue site weekly rebuild $(date -u +%F)"
             git pull -q --rebase -X theirs origin main || { git rebase --abort; git reset -q --hard origin/main; continue; }

@@ -101,7 +101,7 @@ function inbox_receive(string $raw): string {
         'text' => mb_substr($new !== '' ? $new : trim($text), 0, 8000), 'msgid' => inbox_header($head, 'Message-ID'), 'to' => $ours, 'status' => 'open'];
     // Items from the rescue site's contact form carry a note for the inbox task (set here by our own server, never by the sender).
     if (stripos($subject, 'New outing request from ShelterDayOut.com') !== false) { $q[$id]['handling'] = 'A shelter is answering an outing request by replying to us instead of to the person (some requests go out without a reply-to line). Pass the shelter\'s answer on to the requester, whose address is in the quoted request ("Please answer this person at" or the Email line), and tell the shelter in one line that you did. "STOP" replies are opt-outs as usual.'; }
-    if (strpos($subject, '[PetRescueNearMe]') === 0) { $q[$id]['site'] = 'PetRescueNearMe (petrescuenearme.com)'; $q[$id]['handling'] = 'Rescue directory item: handle it by the rules in tools/rescue_inbox.md (shelterdayout repo). Records live in data/rescues/<ST>.json.'; }
+    if ((strpos($subject, '[PetRescueNearMe]') === 0 || stripos($subject, 'listed free on PetRescueNearMe') !== false)) { $q[$id]['site'] = 'PetRescueNearMe (petrescuenearme.com)'; $q[$id]['handling'] = 'Rescue directory item: handle it by the rules in tools/rescue_inbox.md (shelterdayout repo). Records live in data/rescues/<ST>.json.'; }
     inbox_save($q); inbox_log("queued $id from $from: $subject");
     return "queued $id";
 }
@@ -149,7 +149,7 @@ function inbox_apply_replies(array $items): array {
             $txt = (string)$it['body'];
             if (($q[$id]['to'] ?? '') === 'hello@shelteradoption.com') $txt = str_replace('ShelterDayOut (a free directory run by Charity Good)', 'ShelterAdoption (a free directory run by Charity Good)', $txt);
             // a message that came through the rescue site's contact form is answered in that site's name
-            if (strpos((string)($q[$id]['subject'] ?? ''), '[PetRescueNearMe]') === 0) { $txt = str_replace('ShelterDayOut (a free directory run by Charity Good)', 'PetRescueNearMe (a free directory run by Charity Good)', $txt); $txt = str_replace('https://shelterdayout.com/ · https://shelteradoption.com/', 'https://petrescuenearme.com/', $txt); }
+            if ((strpos((string)($q[$id]['subject'] ?? ''), '[PetRescueNearMe]') === 0 || stripos((string)($q[$id]['subject'] ?? ''), 'listed free on PetRescueNearMe') !== false)) { $txt = str_replace('ShelterDayOut (a free directory run by Charity Good)', 'PetRescueNearMe (a free directory run by Charity Good)', $txt); $txt = str_replace('https://shelterdayout.com/ · https://shelteradoption.com/', 'https://petrescuenearme.com/', $txt); }
             if (!sdo_mail($to, $subj, $txt, nl2br(sdo_h($txt)), '', '', $q[$id]['to'] ?? 'hello@shelterdayout.com')) { $skip++; inbox_log("send failed $id"); continue; }
             $q[$id]['status'] = 'replied'; $q[$id]['done'] = gmdate('c'); $sent++; inbox_log("replied $id to $to");
         } else { $q[$id]['status'] = 'closed'; $q[$id]['done'] = gmdate('c'); $closed++; inbox_log("closed $id"); }

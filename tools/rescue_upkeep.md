@@ -52,3 +52,19 @@ Months 3, 6, 9, 12.
   the re-read pages and searches the new IRS groups under `tools/rescue_registry.md`; on the 15th it rebuilds, audits and pushes.
   One lane to start with: if it cannot finish in the window, tell Ward how much is left instead of adding lanes yourself.
 - None of these may raise `NEW_PER_WEEK`, delete `rescue_live.json`, add a page type, or email Ward unless he must act.
+
+## "You're listed" emails to rescues (started Dec 15, 2026, Ward: "the slow \"you're listed\" email to rescues")
+Why: Google demoted the site on Dec 14 (tools/google_watch.md). This is the one source of visitors and links that does
+not run through a search engine.
+- List: `data/outreach/rescue_list.json`, written by rescue_site.py on every build: live rescue pages whose rescue
+  publishes a contact email on its own website (2,685 on day one), fullest pages first. build.py turns it into
+  `forms/_outreach_rescue_list.php`.
+- Sender: `forms/_outreach.php` (same hourly tick as the shelter emails): at most 30 rescues a weekday, 4 per tick,
+  7am to 3pm Mountain; never twice within a year; never to an address a shelter email reached this year; never to a
+  rescue whose website already sends us visitors; opt-outs and bounces are never emailed.
+- The email: "<org> is listed free on PetRescueNearMe", their page, "reply with fixes or to be removed", one small ask
+  to link to the page (link code is in the email; the site has no badge page because its pages are frozen). Signed
+  Philip "Ward" McKinley III, Founder, Charity Good. From hello@shelterdayout.com, shown as PetRescueNearMe.
+- Replies land in the shared inbox and are marked as rescue-site items (tools/rescue_inbox.md). A removal request must
+  be honored: take the page out of the live list and the data.
+- Counts: outreach `rescues_emailed` and by_day `rescues` in the traffic snapshot.
