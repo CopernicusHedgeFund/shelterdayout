@@ -64,3 +64,18 @@ Read-only comparison of Dec 1-5 against Dec 9-12 (`compare` block in gsc_daily.j
   Dec 11), "Discovered - currently not indexed" 2,274 (1,813 on Dec 11). URL Inspection of a page that lost all its
   impressions (/listings/tri-city-animal-shelter-fremont/): "URL is on Google", "Page is indexed". So the lost pages are
   still in the index and are simply no longer shown: a ranking judgment, not removal.
+
+## Dec 14 2026: PetRescueNearMe demoted too (found Dec 15)
+Google's numbers for petrescuenearme.com (launched Dec 9 with 5,404 pages in the sitemap):
+Dec 10: 549 impressions, 4 clicks, position 17.13 | Dec 11: 3,229 / 33 / 19.62 | Dec 12: 4,259 / 28 / 19.39 |
+Dec 13: 2,987 / 17 / 21.4 | Dec 14: 496 / 0 / 62.72 | Dec 15 (incomplete): 110 / 0 / 66.24.
+Same shape as ShelterAdoption on Nov 30: position about 20 to about 60 overnight, clicks to zero, five days after
+launch. Search Console on Dec 15: Manual actions "No issues detected"; 3.77K pages indexed, 1,513 discovered not indexed,
+124 crawled not indexed. Nothing on our side changed that day (the weekly rebuild runs Tuesdays; Dec 13 changes were to
+the visit counter only).
+Pattern across the three sites: each was launched whole (thousands of similar directory pages at once), got about five
+days of good placement, then an automatic site-wide demotion. ShelterDayOut kept its unique day-out pages.
+Lesson for lowcostvetnearme.com (not launched): do NOT launch whole. Start with a small set of the strongest pages and
+add slowly. See dbsites NOTES.md, Dec 15.
+Rule for the rescue site now: same as the others. Freeze, change nothing, keep the weekly data rebuild (max 25 new
+rescues a week), watch.
