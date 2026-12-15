@@ -47,7 +47,7 @@ function outreach_unsub_url(string $email): string {
 }
 
 function outreach_mail(string $to, string $subject, string $text, string $html, string $who = 'ShelterDayOut'): bool {
-    $from = 'hello@shelterdayout.com';
+    $from = $who === 'PetRescueNearMe' ? 'hello@petrescuenearme.com' : 'hello@shelterdayout.com';   // the rescue site has its own address (Dec 15 2026)
     $b = 'sdo_' . bin2hex(random_bytes(8));
     $unsub = outreach_unsub_url($to);
     $headers = ["From: Ward McKinley, $who <$from>", 'Reply-To: ' . $from, 'MIME-Version: 1.0',
@@ -122,7 +122,7 @@ function outreach_rescue_email(array $s): array {
     $fix = "We wrote it from what your own website says, and we would like it to be right. If anything is wrong or out of date (how to adopt, fees, the animals you take, your contact details), just reply to this email and we will fix it. If you would rather not be listed, reply and we will take the page down.";
     $ask = "One small ask: if you find the page useful, a link to it from your website helps people" . ($where !== '' ? " in $where" : '') . " find you. You can paste this into any page, or forward this email to whoever looks after your website:\n\n  <a href=\"$page\">Find us on PetRescueNearMe</a>";
     $close = "It costs you nothing and there is no sign-up. We send adopters straight to you and never take applications or fees ourselves. Thank you for the work you do for the animals.\n\n" . OUTREACH_SIGNOFF;
-    $foot_t = "\n\n--\nPetRescueNearMe.com is a free program of Charity Good (charitygood.org), 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903, the nonprofit that also runs ShelterDayOut.com, which is why this email comes from that address.\n"
+    $foot_t = "\n\n--\nPetRescueNearMe.com is a free program of Charity Good (charitygood.org), 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903.\n"
             . "We email a rescue at most once a year. To stop, reply \"stop\" or use: " . outreach_unsub_url($to);
     $text = "$intro\n\n$fix\n\n$ask\n\n$close" . $foot_t;
     $p = fn($t) => '<p style="margin:0 0 14px;color:#2b2d42;font-size:15px;line-height:1.55">' . nl2br(sdo_linkify($t)) . '</p>';
@@ -137,7 +137,7 @@ function outreach_rescue_email(array $s): array {
         . '<div style="font-size:14px;color:#2b2d42;line-height:1.55">If you find the page useful, a link from your website helps people' . ($where !== '' ? ' in ' . sdo_h($where) : '') . ' find you. Paste this into any page, or forward this email to whoever looks after your website:</div>'
         . '<pre style="white-space:pre-wrap;word-break:break-all;background:#ffffff;border:1px solid #d5ebe3;border-radius:8px;padding:10px;font-size:13px;color:#2b2d42;margin:10px 0 0">' . sdo_h('<a href="' . $page . '">Find us on PetRescueNearMe</a>') . '</pre></div>'
         . $p($close)
-        . '<p style="margin:26px 0 0;padding-top:14px;border-top:1px solid #d5ebe3;color:#8a8fa3;font-size:12px;line-height:1.5">PetRescueNearMe.com is a free program of <a href="https://charitygood.org" style="color:#8a8fa3">Charity Good</a>, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903, the nonprofit that also runs ShelterDayOut.com, which is why this email comes from that address. '
+        . '<p style="margin:26px 0 0;padding-top:14px;border-top:1px solid #d5ebe3;color:#8a8fa3;font-size:12px;line-height:1.5">PetRescueNearMe.com is a free program of <a href="https://charitygood.org" style="color:#8a8fa3">Charity Good</a>, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903. '
         . 'We email a rescue at most once a year. To stop, reply "stop" or <a href="' . sdo_h(outreach_unsub_url($to)) . '" style="color:#8a8fa3">unsubscribe here</a>.</p>'
         . '</td></tr></table></td></tr></table></body></html>';
     return [$subject, $text, $html];

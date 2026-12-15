@@ -64,7 +64,18 @@ not run through a search engine.
   rescue whose website already sends us visitors; opt-outs and bounces are never emailed.
 - The email: "<org> is listed free on PetRescueNearMe", their page, "reply with fixes or to be removed", one small ask
   to link to the page (link code is in the email; the site has no badge page because its pages are frozen). Signed
-  Philip "Ward" McKinley III, Founder, Charity Good. From hello@shelterdayout.com, shown as PetRescueNearMe.
+  Philip "Ward" McKinley III, Founder, Charity Good. From hello@petrescuenearme.com (see below).
 - Replies land in the shared inbox and are marked as rescue-site items (tools/rescue_inbox.md). A removal request must
   be honored: take the page out of the live list and the data.
 - Counts: outreach `rescues_emailed` and by_day `rescues` in the traffic snapshot.
+
+## The rescue site's own email address (Dec 15, 2026, Ward: "dosn recue site needd it own email?")
+- hello@petrescuenearme.com is a cPanel forwarder piped to the same inbox program as the two shelter addresses
+  (public_html/shelterdayout.com/forms/_inbox_mail.php). Mail to it is queued as a PetRescueNearMe item and answered
+  from that address in that site's name.
+- DNS added at GoDaddy for petrescuenearme.com: MX @ -> mail.petrescuenearme.com (priority 0) and
+  TXT @ "v=spf1 a mx ptr include:secureserver.net ~all" (the same pair shelteradoption.com has). The domain's DMARC is
+  p=quarantine, so mail from this address needs that SPF record to be delivered.
+- forms/_email.php and forms/_outreach.php send rescue mail from hello@petrescuenearme.com.
+- NOT changed: the rescue site's pages still show hello@shelterdayout.com as the contact address, because the pages
+  are frozen. Both addresses reach the same inbox.

@@ -76,8 +76,8 @@ function sdo_html_email(array $o): string {
 
 /** Send text + HTML together. */
 function sdo_mail(string $to, string $subject, string $text, string $html, string $replyTo = '', string $cc = '', string $from = 'hello@shelterdayout.com'): bool {
-    $from = in_array($from, ['hello@shelterdayout.com', 'hello@shelteradoption.com'], true) ? $from : 'hello@shelterdayout.com';
-    $brand = $from === 'hello@shelteradoption.com' ? 'ShelterAdoption' : 'ShelterDayOut';
+    $from = in_array($from, ['hello@shelterdayout.com', 'hello@shelteradoption.com', 'hello@petrescuenearme.com'], true) ? $from : 'hello@shelterdayout.com';
+    $brand = $from === 'hello@shelteradoption.com' ? 'ShelterAdoption' : ($from === 'hello@petrescuenearme.com' ? 'PetRescueNearMe' : 'ShelterDayOut');
     $b = 'sdo_' . bin2hex(random_bytes(8));
     $headers = ["From: $brand <$from>", 'MIME-Version: 1.0', 'Content-Type: multipart/alternative; boundary="' . $b . '"'];
     // A person's name goes into Reply-To. Names with commas, periods, quotes, brackets or accents make an invalid header,
