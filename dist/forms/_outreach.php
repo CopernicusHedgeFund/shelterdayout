@@ -160,9 +160,44 @@ function outreach_replied(): array {
     return $out;
 }
 
+/**
+ * One-time repair (Dec 16 2026). From Nov 30 to Dec 16 the outreach sender line had a bare comma and mail servers refused
+ * nearly every email; each refusal was filed as a bounce and the address was put on the do-not-email list. This takes those
+ * addresses back off the list and forgets that we "emailed" them, so they are sent again at the normal daily pace.
+ * People who asked to stop (by reply or by the unsubscribe link) stay on the list. Runs once; logs counts only.
+ */
+function outreach_repair_dec16(): void {
+    $p = sdo_private(); $mark = $p . '/outreach_repair_dec16.json';
+    if (is_file($mark)) return;
+    $bounced = []; $asked = [];
+    foreach (@file($p . '/inbox.log', FILE_IGNORE_NEW_LINES) ?: [] as $ln) {
+        if (!preg_match('/^(\S{25}) optout (\S+) \((\w+)\)/', $ln, $m)) continue;
+        $e = strtolower($m[2]);
+        if ($m[3] !== 'bounce') { $asked[$e] = 1; continue; }
+        if ($m[1] >= '2026-11-30T00:00:00+00:00' && $m[1] < '2026-12-16T15:39:00+00:00') $bounced[$e] = 1;
+    }
+    foreach (@file($p . '/outreach.log', FILE_IGNORE_NEW_LINES) ?: [] as $ln)
+        if (preg_match('/ optout via link (\S+)/', $ln, $m)) $asked[strtolower($m[1])] = 1;
+    $bounced = array_diff_key($bounced, $asked);
+    @copy($p . '/optouts.txt', $p . '/optouts.bak_dec16.txt'); @copy($p . '/outreach_state.json', $p . '/outreach_state.bak_dec16.json');
+    $have = array_values(array_filter(array_map('trim', @file($p . '/optouts.txt') ?: [])));
+    $keep = array_values(array_filter($have, fn($e) => !isset($bounced[strtolower($e)])));
+    @file_put_contents($p . '/optouts.txt', $keep ? implode("\n", $keep) . "\n" : '', LOCK_EX);
+    $st = outreach_state(); $n = ['emails' => 0, 'shelters' => 0, 'rescues' => 0, 'press' => 0];
+    foreach (array_keys($st['emails'] ?? []) as $e) if (isset($bounced[strtolower($e)])) { unset($st['emails'][$e]); $n['emails']++; }
+    foreach (outreach_load('_outreach_list.php') as $s) { $to = strtolower(trim($s['to'] ?? '')); if (isset($bounced[$to]) && isset($st['shelters'][$s['slug']])) { unset($st['shelters'][$s['slug']]); $n['shelters']++; } }
+    foreach (outreach_load('_outreach_rescue_list.php') as $s) { $to = strtolower(trim($s['to'] ?? '')); if (isset($bounced[$to]) && isset($st['rescues'][$s['slug']])) { unset($st['rescues'][$s['slug']]); $n['rescues']++; } }
+    foreach (outreach_load('_press_queue.php') as $q) { $to = strtolower(trim($q['to'] ?? '')); $id = (string)($q['id'] ?? ''); if ($id !== '' && isset($bounced[$to]) && isset($st['press'][$id])) { unset($st['press'][$id], $st['press_fu'][$id]); $n['press']++; } }
+    outreach_save($st);
+    $res = ['when' => gmdate('c'), 'bounced_addresses' => count($bounced), 'kept_because_they_asked' => count($asked), 'taken_off_do_not_email' => count($have) - count($keep), 'left_on_do_not_email' => count($keep), 'to_send_again' => $n];
+    @file_put_contents($mark, json_encode($res), LOCK_EX);
+    outreach_log('repair dec16 ' . json_encode($res));
+}
+
 function outreach_tick(): array {
     if (!outreach_in_window()) return ['window' => false];
     $lock = @fopen(sdo_private() . '/outreach.lock', 'c'); if (!$lock || !flock($lock, LOCK_EX | LOCK_NB)) return ['busy' => true];
+    try { outreach_repair_dec16(); } catch (Throwable $e) { outreach_log('repair error: ' . $e->getMessage()); }
     $st = outreach_state(); $day = gmdate('Y-m-d');
     $st += ['emails' => [], 'shelters' => [], 'press' => [], 'days' => []];
     $st['days'][$day] = ($st['days'][$day] ?? []) + ['s' => 0, 'p' => 0];
@@ -246,5 +281,6 @@ function outreach_summary(): array {
     return ['shelters_emailed' => count($st['shelters'] ?? []), 'shelter_sites_linking_to_us' => $linking, 'press_pitches_sent' => count($st['press'] ?? []),
             'press_followups_sent' => count(array_filter($st['press_fu'] ?? [], fn($v) => $v !== 'replied')), 'press_outlets_replied' => count(array_filter($st['press_fu'] ?? [], fn($v) => $v === 'replied')),
             'rescues_emailed' => count($st['rescues'] ?? []),
+            'repair_dec16' => json_decode((string)@file_get_contents(sdo_private() . '/outreach_repair_dec16.json'), true),
             'by_day' => array_map(fn($v) => ['shelters' => $v['s'] ?? 0, 'press' => $v['p'] ?? 0, 'rescues' => $v['r'] ?? 0], $st['days'] ?? [])];
 }

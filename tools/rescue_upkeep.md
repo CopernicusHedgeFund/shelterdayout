@@ -79,3 +79,17 @@ not run through a search engine.
 - forms/_email.php and forms/_outreach.php send rescue mail from hello@petrescuenearme.com.
 - NOT changed: the rescue site's pages still show hello@shelterdayout.com as the contact address, because the pages
   are frozen. Both addresses reach the same inbox.
+
+## Dec 16 2026: outreach emails were bouncing (all sites), found and fixed
+
+- From Nov 30 to Dec 16 8:27am the outreach sender line was `Ward McKinley, ShelterDayOut <address>` with no quotes round the
+  name. Mail servers read the comma as two senders and refused the message. Bounces nearly matched sends every day (Dec 2: 51
+  bounces for 40 sends; Dec 16 first three batches: 33 sent, bounces within minutes). The first batch with the name in quotes
+  (8:39am Dec 16, 11 emails) had 0 bounces in the next 12 minutes.
+- Each refusal had been filed as a bounce and the address put on the do-not-email list. `outreach_repair_dec16()` in
+  forms/_outreach.php runs once: it takes those addresses off the list (people who asked to stop stay on it) and forgets the
+  sends, so shelters, rescues and press pitches go out again at the normal daily limits. Its counts show in the traffic
+  snapshot under outreach.repair_dec16. Backups: optouts.bak_dec16.txt, outreach_state.bak_dec16.json in the private folder.
+- Health rule from now on: "emailed" counts mean nothing without the bounce count. The relay log line "mail in last 24h" shows
+  bounces and `bounce_why` (the servers' refusal lines). If a day's bounces are more than a fifth of its sends, stop and find
+  out why before the next batch. Any sender name with a comma must be in quotes.
