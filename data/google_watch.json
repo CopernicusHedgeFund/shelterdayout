@@ -220,5 +220,23 @@
   "dayout_drop": true,
   "emailed": true,
   "note": "All post-drop days (Dec 9 352 at 67.47, 0 clicks; Dec 10 142 at 67.64, 0 clicks; Dec 11 109 at 70.26, 0 clicks). Far below both thresholds, no sign of recovery, still sliding; incomplete Dec 12 68 at 70.19, Dec 13 48 at 71.12. ShelterDayOut drop rule met for the first time: Dec 10 993 and Dec 11 608 are both under the 40 percent line of 1169.83 (Dec 3 to 9 averaged 2924.57 a day). Its impressions have fallen from 5355 on Dec 1 to 608 on Dec 11; incomplete Dec 12 532 at 18.49. Position has not moved (18.71 on Dec 11) and clicks have held (23, 27, 28 on Dec 9 to 11; incomplete Dec 12 33), so this is fewer searches shown, not a ranking demotion like ShelterAdoption's. Emailed Ward (dayout_drop)."
+ },
+ {
+  "date": "2026-12-15",
+  "window": "2026-12-11..2026-12-13",
+  "adopt": {
+   "impr_3d": 80.0,
+   "pos_3d": 70.63,
+   "clicks_3d": 0
+  },
+  "dayout": {
+   "impr_3d": 490.33,
+   "pos_3d": 17.82,
+   "clicks_3d": 83
+  },
+  "state": "down",
+  "dayout_drop": true,
+  "emailed": false,
+  "note": "No run was recorded on Dec 14. ShelterAdoption still at the bottom (Dec 11 109 at 70.26, Dec 12 68 at 70.19, Dec 13 63 at 71.76, 0 clicks each); incomplete Dec 14 40 at 64.75, Dec 15 24 at 64.25. No sign of recovery. ShelterDayOut drop rule still met (Dec 12 532 and Dec 13 331 are both under the 40 percent line of 796.06; Dec 5 to 11 averaged 1990.14 a day); already emailed Dec 13, not emailed again. ShelterDayOut clicks are holding: 28, 33, 22 on Dec 11 to 13, average 27.67 a day, above the 15 line; incomplete Dec 14 16, Dec 15 12, so the clicks rule could be met in the next few days if those do not rise. No email due today. The 21-day check falls on Dec 22."
  }
 ]
