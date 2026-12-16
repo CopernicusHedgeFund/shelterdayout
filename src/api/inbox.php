@@ -30,6 +30,7 @@ if ($op === 'pull') {
         $mail['last_any'] = $ts;
         if (strpos($ln, ' queued ') !== false) { $mail['queued']++; $mail['last_queued'] = $ts; }
         elseif (strpos($ln, ' received -> ') !== false) { $mail['received']++; $k = trim(substr($ln, strpos($ln, '-> ') + 3)); $mail['outcomes'][$k] = ($mail['outcomes'][$k] ?? 0) + 1; $mail['recent'][] = substr($ts, 11, 5) . ' ' . $k; }
+        elseif (strpos($ln, ' bounce-why ') !== false) { $w = mb_substr(preg_replace('/\d{1,3}(\.\d{1,3}){3}|[0-9a-f]{10,}/i', '#', substr($ln, strpos($ln, 'bounce-why ') + 11)), 0, 150); $mail['bounce_why'][$w] = ($mail['bounce_why'][$w] ?? 0) + 1; }
         elseif (strpos($ln, ' replied ') !== false) $mail['replied']++;
         elseif (strpos($ln, 'auto-reply filed') !== false) $mail['auto']++;
         elseif (strpos($ln, 'ignored own mail') !== false) $mail['own']++;
@@ -37,6 +38,7 @@ if ($op === 'pull') {
         else $mail['other']++;
     }
     $mail['recent'] = array_slice($mail['recent'] ?? [], -12);
+    if (!empty($mail['bounce_why'])) { arsort($mail['bounce_why']); $mail['bounce_why'] = array_slice($mail['bounce_why'], 0, 8, true); }
     $mail['pipe_errors'] = 0;
     foreach (array_slice(@file(sdo_private() . '/inbox_error.log', FILE_IGNORE_NEW_LINES) ?: [], -100) as $ln) if (substr($ln, 0, 25) >= $since) $mail['pipe_errors']++;
     $mail['pipe_last_run'] = ($t = @filemtime(sdo_private() . '/inbox_queue.json')) ? gmdate('c', $t) : null;

@@ -82,6 +82,11 @@ function inbox_receive(string $raw): string {
     if (preg_match('/^(mailer-daemon|postmaster|mail-daemon)@/i', $from) || preg_match('/(undeliverable|delivery status notification|mail delivery (failed|subsystem)|returned mail|delivery failure|failure notice)/i', $subject)) {
         if (preg_match_all('/(?:Final-Recipient:\s*rfc822;\s*|Original-Recipient:\s*rfc822;\s*|<)([\w.+-]+@[\w.-]+\.\w+)>?/i', $text . "\n" . $body, $mm))
             foreach (array_unique(array_map('strtolower', $mm[1])) as $bad) if (!in_array($bad, INBOX_OWN, true) && !preg_match('/^(mailer-daemon|postmaster)@/', $bad)) inbox_optout_add($bad, 'bounce');
+        // why it bounced, for the health check (the server's refusal line only; addresses removed)
+        if (preg_match('/Diagnostic-Code:\s*([^\n]*(?:\n[ \t]+[^\n]*){0,3})|\b(5\d\d[ -]\d\.\d+\.\d+[^\n]{0,220})/i', $text . "\n" . $body, $dm)) {
+            $why = trim(preg_replace('/\s+/', ' ', preg_replace('/[\w.+-]+@[\w.-]+\.\w+/', '***', (string)($dm[1] ?: ($dm[2] ?? '')))));
+            inbox_log('bounce-why ' . mb_substr($why, 0, 240));
+        } else inbox_log('bounce-why (no reason line found)');
         return 'bounce';
     }
     // 3. out-of-office / auto replies

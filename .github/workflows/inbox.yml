@@ -46,6 +46,8 @@ jobs:
           # The site updates itself hourly at :37; during that minute the server can answer with an empty page.
           # Retry a few times, and if it still isn't valid JSON just skip this run (the next one picks it up)
           # instead of failing the job, so no "Run failed" emails for a momentary blip.
+          # wait out the :37 site copy so the pull (and the hourly sending it starts) always runs on the fresh code
+          m=$((10#$(date -u +%M))); if [ $m -ge 35 ] && [ $m -le 38 ]; then sleep $(( (39 - m) * 60 + 25 - 10#$(date -u +%S) )); fi
           ok=0
           for try in 1 2 3 4; do
             T=$(tok || true); echo "::add-mask::$T"

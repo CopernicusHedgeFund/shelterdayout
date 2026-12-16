@@ -50,7 +50,9 @@ function outreach_mail(string $to, string $subject, string $text, string $html, 
     $from = $who === 'PetRescueNearMe' ? 'hello@petrescuenearme.com' : 'hello@shelterdayout.com';   // the rescue site has its own address (Dec 15 2026)
     $b = 'sdo_' . bin2hex(random_bytes(8));
     $unsub = outreach_unsub_url($to);
-    $headers = ["From: Ward McKinley, $who <$from>", 'Reply-To: ' . $from, 'MIME-Version: 1.0',
+    // The sender name holds a comma, so it MUST be in quotes: without them mail servers read the From line as two senders
+    // and refuse the message (found Dec 16 2026: nearly every outreach email since Nov 30 had bounced for this reason).
+    $headers = ["From: \"Ward McKinley, $who\" <$from>", 'Reply-To: ' . $from, 'MIME-Version: 1.0',
         'List-Unsubscribe: <' . $unsub . '>, <mailto:' . $from . '?subject=stop>', 'List-Unsubscribe-Post: List-Unsubscribe=One-Click',
         'Content-Type: multipart/alternative; boundary="' . $b . '"'];
     $body = "--$b\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($text))
