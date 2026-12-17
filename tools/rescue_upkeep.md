@@ -93,3 +93,13 @@ not run through a search engine.
 - Health rule from now on: "emailed" counts mean nothing without the bounce count. The relay log line "mail in last 24h" shows
   bounces and `bounce_why` (the servers' refusal lines). If a day's bounces are more than a fifth of its sends, stop and find
   out why before the next batch. Any sender name with a comma must be in quotes.
+
+## Dec 16 2026: private inbox log (all three sites)
+
+Ward asked to be able to read what people write to the hello@ addresses and what is answered ("yes! and find out what the
+email said"). The server (forms/_inbox.php, INBOX_LOG_NOTE) now adds a note to every queued item telling the inbox task to
+add an entry to the private Claude Doc "Site inbox log" (https://claude.ai/artifact/TfQjRC73cLpe6dLrWA1EeK): organization,
+gist, what was answered; never a person's name, personal phone or home address. `inbox_backfill_log()` ran once to put the
+already-answered messages of the last 30 days in front of the task as one read-only item. The server also keeps the text of
+each reply with the finished item for 30 days. The inbox task's own instructions were not changed (its task id was not
+found in the first 90 scheduled tasks listed); if entries stop appearing, that task's prompt needs the same line.

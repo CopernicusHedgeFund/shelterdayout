@@ -21,6 +21,7 @@ require dirname(__DIR__) . '/forms/_inbox.php';
 $op = (string)($_POST['op'] ?? '');
 try {
 if ($op === 'pull') {
+    try { inbox_backfill_log(); } catch (Throwable $e) { inbox_log('backfill error: ' . $e->getMessage()); }
     $open = array_values(array_filter(inbox_load(), fn($x) => ($x['status'] ?? '') === 'open'));
     // what the mail pipe did in the last 24 hours, as counts only (the workflow log is public: no names, no text)
     $mail = ['received' => 0, 'replied' => 0, 'queued' => 0, 'auto' => 0, 'own' => 0, 'optout' => 0, 'other' => 0, 'last_queued' => null, 'last_any' => null];

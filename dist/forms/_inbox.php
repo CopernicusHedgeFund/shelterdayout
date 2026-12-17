@@ -61,6 +61,30 @@ function inbox_optout_add(string $email, string $why): void {
     inbox_log("optout $email ($why)");
 }
 
+const INBOX_LOG_DOC = 'https://claude.ai/artifact/TfQjRC73cLpe6dLrWA1EeK';
+const INBOX_LOG_NOTE = 'LOG (asked for by Ward, Dec 16 2026): after you handle this item, add one entry at the top of the "Entries" section of the private Claude Doc "Site inbox log" (' . INBOX_LOG_DOC . ') with the Claude Docs tools: date and time (Denver), which site, who wrote (the organization, or "a member of the public"; never a person\'s name, personal phone number or home address), what they said in two or three plain sentences, and what you answered or did. Never paste the full message. If the doc tools are not available, say so in your last line and carry on.';
+
+/** One time (Dec 16 2026): put the messages already answered in the last 30 days in front of the inbox task once more,
+ *  as a single read-only item, so they can be written into the private log. Nobody is emailed. */
+function inbox_backfill_log(): void {
+    $mark = sdo_private() . '/inbox_backfill_dec16.done'; if (is_file($mark)) return;
+    $q = inbox_load(); $parts = []; $n = 0;
+    $done = array_filter($q, fn($v) => ($v['status'] ?? '') !== 'open' && strpos((string)($v['id'] ?? ''), 'backfill') === false);
+    uasort($done, fn($a, $b) => strcmp((string)($b['at'] ?? ''), (string)($a['at'] ?? '')));
+    foreach ($done as $v) {
+        if ($n >= 25) break; $n++;
+        $parts[] = '--- received ' . ($v['at'] ?? '') . ' at ' . ($v['to'] ?? 'hello@shelterdayout.com') . ' | from ' . ($v['from'] ?? '') . ' | subject: ' . ($v['subject'] ?? '')
+            . ' | outcome: ' . ($v['status'] ?? '') . ' ' . ($v['done'] ?? '') . "\n" . mb_substr((string)($v['text'] ?? ''), 0, 1200);
+    }
+    @file_put_contents($mark, gmdate('c') . " items=$n\n", LOCK_EX);
+    if (!$parts) return;
+    $id = 'backfill' . gmdate('md');
+    $q[$id] = ['id' => $id, 'at' => gmdate('c'), 'from' => 'hello@shelterdayout.com', 'name' => 'ShelterDayOut server', 'subject' => 'Past messages for the private inbox log (no reply to anyone)',
+        'text' => mb_substr(implode("\n\n", $parts), 0, 30000), 'msgid' => '', 'to' => 'hello@shelterdayout.com', 'status' => 'open',
+        'handling' => 'This item comes from our own server, not from a person. It lists messages that were ALREADY handled (newest first). Do not reply to anyone and do not change any listing because of it. For each message, add one entry to the "Entries" section of the private Claude Doc "Site inbox log" (' . INBOX_LOG_DOC . '), newest at the top: date and time (Denver), which site, who wrote (the organization, or "a member of the public"; never a person\'s name, personal phone number or home address), what they said in two or three plain sentences, and the outcome shown (replied or closed; the wording of our reply was not kept). Skip any that are plainly tests from the owner. Then close this item with action "close".'];
+    inbox_save($q); inbox_log("queued $id from server: past messages for the log ($n)");
+}
+
 function inbox_receive(string $raw): string {
     $sp = preg_split('/\r?\n\r?\n/', $raw, 2); $head = $sp[0]; $body = $sp[1] ?? '';
     $fromH = inbox_header($head, 'From'); $subject = mb_substr(inbox_header($head, 'Subject'), 0, 300);
@@ -109,6 +133,8 @@ function inbox_receive(string $raw): string {
     // Items from the rescue site's contact form carry a note for the inbox task (set here by our own server, never by the sender).
     if (stripos($subject, 'New outing request from ShelterDayOut.com') !== false) { $q[$id]['handling'] = 'A shelter is answering an outing request by replying to us instead of to the person (some requests go out without a reply-to line). Pass the shelter\'s answer on to the requester, whose address is in the quoted request ("Please answer this person at" or the Email line), and tell the shelter in one line that you did. "STOP" replies are opt-outs as usual.'; }
     if ($ours === 'hello@petrescuenearme.com' || strpos($subject, '[PetRescueNearMe]') === 0 || stripos($subject, 'listed free on PetRescueNearMe') !== false) { $q[$id]['site'] = 'PetRescueNearMe (petrescuenearme.com)'; $q[$id]['handling'] = 'Rescue directory item: handle it by the rules in tools/rescue_inbox.md (shelterdayout repo). Records live in data/rescues/<ST>.json.'; }
+    // Ward, Dec 16 2026 ("yes!"): keep a private running summary of every message and its answer.
+    $q[$id]['handling'] = trim(($q[$id]['handling'] ?? '') . ' ' . INBOX_LOG_NOTE);
     inbox_save($q); inbox_log("queued $id from $from: $subject");
     return "queued $id";
 }
@@ -158,7 +184,7 @@ function inbox_apply_replies(array $items): array {
             // a message that came through the rescue site's contact form is answered in that site's name
             if (($q[$id]['to'] ?? '') === 'hello@petrescuenearme.com' || strpos((string)($q[$id]['subject'] ?? ''), '[PetRescueNearMe]') === 0 || stripos((string)($q[$id]['subject'] ?? ''), 'listed free on PetRescueNearMe') !== false) { $txt = str_replace('ShelterDayOut (a free directory run by Charity Good)', 'PetRescueNearMe (a free directory run by Charity Good)', $txt); $txt = str_replace('https://shelterdayout.com/ · https://shelteradoption.com/', 'https://petrescuenearme.com/', $txt); }
             if (!sdo_mail($to, $subj, $txt, nl2br(sdo_h($txt)), '', '', $q[$id]['to'] ?? 'hello@shelterdayout.com')) { $skip++; inbox_log("send failed $id"); continue; }
-            $q[$id]['status'] = 'replied'; $q[$id]['done'] = gmdate('c'); $sent++; inbox_log("replied $id to $to");
+            $q[$id]['status'] = 'replied'; $q[$id]['done'] = gmdate('c'); $q[$id]['reply'] = mb_substr($txt, 0, 3000); $sent++; inbox_log("replied $id to $to");
         } else { $q[$id]['status'] = 'closed'; $q[$id]['done'] = gmdate('c'); $closed++; inbox_log("closed $id"); }
     }
     // keep finished items 30 days for reference, then drop them
