@@ -21,6 +21,7 @@ require dirname(__DIR__) . '/forms/_inbox.php';
 $op = (string)($_POST['op'] ?? '');
 try {
 if ($op === 'pull') {
+    try { inbox_backfill_log(); } catch (Throwable $e) { inbox_log('backfill error: ' . $e->getMessage()); }
     $open = array_values(array_filter(inbox_load(), fn($x) => ($x['status'] ?? '') === 'open'));
     // what the mail pipe did in the last 24 hours, as counts only (the workflow log is public: no names, no text)
     $mail = ['received' => 0, 'replied' => 0, 'queued' => 0, 'auto' => 0, 'own' => 0, 'optout' => 0, 'other' => 0, 'last_queued' => null, 'last_any' => null];
@@ -28,7 +29,16 @@ if ($op === 'pull') {
     foreach (array_slice(@file(sdo_private() . '/inbox.log', FILE_IGNORE_NEW_LINES) ?: [], -400) as $ln) {
         $ts = substr($ln, 0, 25); if ($ts < $since) continue;
         $mail['last_any'] = $ts;
-        if (strpos($ln, ' queued ') !== false) { $mail['queued']++; $mail['last_queued'] = $ts; }
+        if (strpos($ln, ' queued ') !== false) { $mail['queued']++; $mail['last_queued'] = $ts;
+            // what kind of message it was, by its subject line only (no names, addresses or wording leave the server)
+            $sj = (string)substr($ln, (int)strpos($ln, ': ', 30) + 2);
+            $kind = stripos($sj, 'listed free on PetRescueNearMe') !== false ? 'rescue answering the "you are listed" email'
+                : (stripos($sj, 'New outing request') !== false ? 'shelter answering an outing request'
+                : (strpos($sj, '[PetRescueNearMe]') !== false ? 'rescue site contact form'
+                : (preg_match('/listed|badge|featured on|yearly hello|free listing/i', $sj) ? 'shelter answering our listing email'
+                : (preg_match('/story idea|pitch|press/i', $sj) ? 'press answering a pitch'
+                : (preg_match('/^\s*(re|fwd?):/i', $sj) ? 'reply to another of our emails' : 'new message written to us')))));
+            $mail['queued_kinds'][] = substr($ts, 5, 11) . ' ' . $kind; }
         elseif (strpos($ln, ' received -> ') !== false) { $mail['received']++; $k = trim(substr($ln, strpos($ln, '-> ') + 3)); $mail['outcomes'][$k] = ($mail['outcomes'][$k] ?? 0) + 1; $mail['recent'][] = substr($ts, 11, 5) . ' ' . $k; }
         elseif (strpos($ln, ' bounce-why ') !== false) { $w = mb_substr(preg_replace('/\d{1,3}(\.\d{1,3}){3}|[0-9a-f]{10,}/i', '#', substr($ln, strpos($ln, 'bounce-why ') + 11)), 0, 150); $mail['bounce_why'][$w] = ($mail['bounce_why'][$w] ?? 0) + 1; }
         elseif (strpos($ln, ' replied ') !== false) $mail['replied']++;
@@ -38,6 +48,7 @@ if ($op === 'pull') {
         else $mail['other']++;
     }
     $mail['recent'] = array_slice($mail['recent'] ?? [], -12);
+    $mail['queued_kinds'] = array_slice($mail['queued_kinds'] ?? [], -10);
     if (!empty($mail['bounce_why'])) { arsort($mail['bounce_why']); $mail['bounce_why'] = array_slice($mail['bounce_why'], 0, 8, true); }
     $mail['pipe_errors'] = 0;
     foreach (array_slice(@file(sdo_private() . '/inbox_error.log', FILE_IGNORE_NEW_LINES) ?: [], -100) as $ln) if (substr($ln, 0, 25) >= $since) $mail['pipe_errors']++;
