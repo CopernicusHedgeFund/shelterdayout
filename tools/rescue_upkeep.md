@@ -20,6 +20,13 @@ model, free) lets the next 25 in; set it up at launch.
    - run the website-guess job (`rescue_prefetch.yml`, guess=true) for groups still without a website, and write full records
      for confirmed hits;
    - add ONE guide to `rescue_guides.py` (600+ words, plain and practical, no invented numbers, no new page type);
+     **Guide topic for the January 2027 run (Ward, Dec 18 2026: "what about veteran dog programs to add?"):** adopting or
+     getting a dog as a military veteran. Cover the three kinds of help and keep them apart: (1) companion-pet adoption
+     help for veterans (Pets for Patriots and shelters' or rescues' own veteran fee waivers), (2) service dogs trained for
+     veterans, many of them from shelters (K9s For Warriors, Working Dogs for Vets), (3) ways veterans volunteer with
+     shelter dogs. Take every fact (who qualifies, what it costs, how to apply) from each organization's OWN website on
+     the day you write, link to those pages, say plainly that a companion pet is not a service dog, and invent nothing.
+     Never use bestfriends.org, Petfinder or Adopt a Pet as a source. After January, go back to choosing the topic yourself.
    - `python3 rescue_site.py`, run the audit (0 duplicate titles, 0 broken links, every description 70 to 160 characters), push.
 
 ## Quarterly (the only part that uses real credits)
