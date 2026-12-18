@@ -14,6 +14,13 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import MaxNLocator
 
 SRC, OUT = sys.argv[1], sys.argv[2]
+# Optional third argument: a JSON file of short, nameless notes from people's outing requests, written by the report task
+# from the private inbox log (Ward, Dec 17 2026: "maybe add some of those to the monthly traffic reports").
+# Format: [{"date": "Dec 17", "shelter": "North Shore Animal League America (Port Washington, NY)", "text": "..."}]
+STORIES = []
+if len(sys.argv) > 3 and os.path.exists(sys.argv[3]):
+    try: STORIES = [x for x in json.load(open(sys.argv[3])) if isinstance(x, dict) and str(x.get("text", "")).strip()][:6]
+    except Exception: STORIES = []
 os.makedirs(OUT, exist_ok=True)
 d = json.load(open(SRC))
 SITES = [("shelterdayout.com", "ShelterDayOut"), ("shelteradoption.com", "ShelterAdoption"), ("petrescuenearme.com", "PetRescueNearMe")]
@@ -157,6 +164,12 @@ def card(num, label, color):
 period_label = f"{(period_start + dt.timedelta(days=1)).strftime('%B %-d')} to {today.strftime('%B %-d, %Y')}"
 _o = d.get("outreach") or {}
 _ob = [v for k, v in (_o.get("by_day") or {}).items() if k >= period_start.isoformat()]
+def _esc(x): return str(x).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+stories_html = "" if not STORIES else ('<h2 style="color:#e15779;margin:22px 0 6px">🐶 In their own words: why people asked</h2>'
+    '<p style="font-size:15px;margin-bottom:6px">A few of the outing requests people sent through ShelterDayOut (names left out):</p>'
+    + "".join(f'<div style="border-left:4px solid #f4b6c5;background:#fff6f8;padding:9px 12px;margin:8px 0;font-size:15px;line-height:1.5">'
+              f'{_esc(x.get("text", "").strip())}<div style="font-size:12.5px;color:#888;margin-top:3px">{_esc(" · ".join(v for v in (str(x.get("shelter", "")).strip(), str(x.get("date", "")).strip()) if v))}</div></div>'
+              for x in STORIES))
 outreach_html = "" if not _o else (f'<h2 style="color:#e15779;margin:22px 0 6px">📣 Outreach</h2><p style="font-size:15px">Last 15 days: <b>{sum(v.get("shelters", 0) for v in _ob)}</b> shelters invited to add our badge and <b>{sum(v.get("press", 0) for v in _ob)}</b> local press pitches sent. '
     f'Since the start: <b>{_o.get("shelters_emailed", 0)}</b> shelters invited and <b>{_o.get("press_pitches_sent", 0)}</b> press pitches. '
     f'Shelter websites now sending visitors to us (badge or link): <b>{_o.get("shelter_sites_linking_to_us", 0)}</b>.</p>')
@@ -181,6 +194,7 @@ html = f"""<!DOCTYPE html><html><body style="margin:0;background:#fff7ee;font-fa
 <img src="{c7}" width="600" style="width:100%;max-width:600px;display:block;margin:6px 0">
 <p style="font-size:15px;margin-bottom:4px"><b>Shelters people were sent to most:</b></p><ol style="font-size:14px;margin-top:4px">{top_html}</ol>
 
+{stories_html}
 {outreach_html}
 <h2 style="color:#1f9e89;margin:26px 0 6px">📈 Traffic, both sites</h2>
 <p style="font-size:15px">Last 15 days: <b>{P['pu']}</b> real people viewed <b>{P['pv']}</b> pages (including bots: <b>{P['visitors']}</b> visitors, <b>{P['views']}</b> page views).<br>
