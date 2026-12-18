@@ -709,6 +709,31 @@ GUIDES = {
 <h2>8. Share adoptable pets</h2><p>Share a shelter's posts, especially for animals that have waited longest. A single share often reaches the person who adopts.</p>
 <h2>9. Go to an adoption event</h2><p>Bring a friend who is thinking about a pet. See <a href="/events/this-weekend/">adoption events this weekend</a>.</p>
 <h2>Find your local shelter</h2><p><a href="/#find">Search by city or state</a> or browse <a href="/counties/">shelters by county</a>, then call and ask what they need most this month.</p>"""),
+    # Added Dec 18 2026 on Ward's say ("yes" to one veterans page on ShelterAdoption, an exception to the site hold).
+    # Every fact below comes from the organization's own website, read Dec 18 2026. Re-check them in the quarterly sweep.
+    "/pet-adoption-for-veterans/": ("Pet Adoption for Veterans: Discounts and Dog Programs", "How military veterans can adopt a shelter dog or cat for less, get a service dog at no cost, or volunteer with shelter dogs. Who qualifies and how to apply.",
+        "Pet adoption for veterans", """
+<p class="lede">If you served, there is real help for bringing a dog or cat home. It comes in three kinds, and they are easy to mix up: help adopting a companion pet, trained service dogs, and ways to spend time with shelter dogs without adopting. Details below are from each program's own website as of December 2026.</p>
+<h2>1. Adopting a companion pet: Pets for Patriots</h2>
+<p><a href="https://www.petsforpatriots.org/veterans/" rel="noopener">Pets for Patriots</a> is a national nonprofit that helps veterans adopt dogs and cats from its partner shelters and rescues. You join first, then adopt.</p>
+<ul><li><b>Who can join:</b> veterans with at least 190 days of military service (basic and active duty training do not count), from WWII to those serving now. If you have separated, the discharge must be honorable. One person per household, and you must live within 40 driving miles of a partner shelter.</li>
+<li><b>Which pets:</b> a dog or cat at least 2 years old, one with special needs, one that has been homeless 6 months or more, or a dog of 40 pounds or more. These are the animals shelters find hardest to place.</li>
+<li><b>What you get:</b> a discount or special from the partner shelter, a $200 pet retailer gift card for food and supplies, discounts from partner veterinarians, and member savings on pet food, supplies and pet insurance.</li>
+<li><b>How to apply:</b> fill in the <a href="https://www.petsforpatriots.org/veterans/pre-qual-application/" rel="noopener">online application</a> (about 5 minutes), send proof of service when asked, and wait for your approval email before you adopt. Check the <a href="https://www.petsforpatriots.org/veterans/program-map/" rel="noopener">partner map</a> for shelters near you.</li></ul>
+<p>Pets adopted this way are companions. Pets for Patriots says plainly that it does not provide or train service animals.</p>
+<h2>2. Ask your local shelter about a veteran discount</h2>
+<p>Many shelters run their own deal, with or without a national partner. Seminole County Animal Services in Florida, for example, <a href="https://www.seminolecountyfl.gov/departments-services/county-managers-office/animal-services/pets-for-patriots.stml" rel="noopener">offers free adoption</a> to veterans who adopt an eligible dog or cat through Pets for Patriots. Others waive or cut fees around Veterans Day and Memorial Day. <a href="/#find">Find shelters near you</a>, then call and ask: "Do you have a veteran or military discount?" Bring your military ID or DD-214. Also see <a href="/adoption-fees/">what adoption usually costs</a> and <a href="/fee-waived-adoption-events/">fee-waived adoption events</a>.</p>
+<h2>3. Service dogs for veterans: K9s For Warriors</h2>
+<p>A service dog is trained to do specific tasks for a disability; it is not the same as a pet. <a href="https://k9sforwarriors.org/warrior-journey/" rel="noopener">K9s For Warriors</a> trains service dogs, many of them rescued from shelters, for veterans of all eras with a verified clinical diagnosis of service-connected PTSD, traumatic brain injury or military sexual trauma. It does not have to be combat-related.</p>
+<ul><li><b>Cost:</b> the dog and training are free to the veteran. The only cost it names is travel to and from training.</li>
+<li><b>Training:</b> about three weeks living on campus with your dog, at its headquarters in Ponte Vedra, Florida, or its Warrior Ranch in Helotes, Texas. Housing and meals are included.</li>
+<li><b>The wait:</b> the organization gives a waiting period of 18 to 24 months, so apply early at <a href="https://apply.k9sforwarriors.org" rel="noopener">apply.k9sforwarriors.org</a>.</li></ul>
+<p>K9s For Warriors says it has rescued more than 2,500 dogs from 31 states since 2011.</p>
+<h2>4. Not ready to adopt? Spend a day with a shelter dog</h2>
+<p>Some shelters have programs built for veterans. Fort Worth Animal Care &amp; Control runs <a href="https://www.fortworthtexas.gov/departments/code-compliance/animals/paws-for-patriots" rel="noopener">P.A.W.S. for Patriots</a>, where veterans and active service members train and socialize shelter dogs, foster, and get them ready for adoption. And hundreds of shelters let anyone take a dog out for a hike, a pup cup or a sleepover. <a href="SDO/">Find a dog day out program near you</a>, or read about <a href="/fostering-vs-adopting/">fostering versus adopting</a>.</p>
+<h2>Before you choose</h2>
+<p>Think about your housing, your schedule and your budget for food and vet care, the same as any adopter would. The <a href="/questions-to-ask-before-adopting/">questions to ask before adopting</a> and the <a href="/adoption-checklist/">adoption checklist</a> will help. An adult dog whose personality is already known is often the easiest match; see <a href="/adopting-a-senior-dog/">adopting a senior dog</a>.</p>
+<p><small>Programs change their rules. Confirm the details on each organization's own site before you apply. ShelterAdoption is not connected to these programs.</small></p>"""),
 }
 
 
@@ -720,7 +745,7 @@ def build_shop():
 
 def build_guides():
     for path, (title, desc, h1, html_) in GUIDES.items():
-        ic = {"/how-to-adopt-a-dog/": "puppy", "/how-to-adopt-a-cat/": "kitten", "/adoption-checklist/": "checklist", "/adoption-fees/": "home", "/questions-to-ask-before-adopting/": "checklist", "/first-week-with-a-rescue-dog/": "puppy", "/adopting-a-senior-dog/": "puppy", "/fostering-vs-adopting/": "home", "/adopting-a-dog-with-kids/": "puppy"}.get(path, "home")
+        ic = {"/how-to-adopt-a-dog/": "puppy", "/pet-adoption-for-veterans/": "puppy", "/how-to-adopt-a-cat/": "kitten", "/adoption-checklist/": "checklist", "/adoption-fees/": "home", "/questions-to-ask-before-adopting/": "checklist", "/first-week-with-a-rescue-dog/": "puppy", "/adopting-a-senior-dog/": "puppy", "/fostering-vs-adopting/": "home", "/adopting-a-dog-with-kids/": "puppy"}.get(path, "home")
         body = f'<div class="crumbs"><a href="/">Home</a> / {esc(h1)}</div><img class="guide-ic" src="/assets/art/{ic}.svg" alt="" width="72" height="72"><h1>{esc(h1)}</h1><div class="prose">{html_.replace("SDO/", SDO + "/")}</div><p><a class="btn" href="/#find">Find a shelter near you</a></p>'
         write(path, page(f"{title} | {BRAND}", desc, body, path, crumbs_ld([("Home", "/"), (h1, path)])))
 
