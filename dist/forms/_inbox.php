@@ -22,12 +22,26 @@ function inbox_header(string $head, string $name): string {
     $v = preg_replace('/\r?\n[ \t]+/', ' ', trim($m[1]));
     return function_exists('iconv_mime_decode') ? (string)@iconv_mime_decode($v, ICONV_MIME_DECODE_CONTINUE_ON_ERROR, 'UTF-8') : $v;
 }
+/** Convert text to UTF-8 with whatever this PHP has. The command-line PHP that the mail pipe runs has no iconv, and calling it
+ *  stopped every message written in another character set (common from Outlook and county mail systems) until Dec 20 2026. */
+function inbox_to_utf8(string $s, string $cs): string {
+    $cs = strtoupper(trim($cs));
+    if ($cs === '' || $cs === 'UTF-8' || $cs === 'US-ASCII') return $s;
+    if (function_exists('mb_convert_encoding')) { $r = @mb_convert_encoding($s, 'UTF-8', $cs); if (is_string($r) && $r !== '') return $r; }
+    if (function_exists('iconv')) { $r = @iconv($cs, 'UTF-8//IGNORE', $s); if (is_string($r) && $r !== '') return $r; }
+    if (in_array($cs, ['ISO-8859-1', 'LATIN1', 'WINDOWS-1252', 'CP1252'], true)) {
+        $o = ''; $n = strlen($s);
+        for ($i = 0; $i < $n; $i++) { $b = ord($s[$i]); $o .= $b < 128 ? $s[$i] : (chr(0xC0 | ($b >> 6)) . chr(0x80 | ($b & 0x3F))); }
+        return $o;
+    }
+    return preg_replace('/[^\x09\x0A\x0D\x20-\x7E]/', '?', $s);
+}
 function inbox_decode(string $body, string $head): string {
     $enc = strtolower(inbox_header($head, 'Content-Transfer-Encoding'));
     if ($enc === 'base64') $body = (string)base64_decode(preg_replace('/\s+/', '', $body));
     elseif ($enc === 'quoted-printable') $body = quoted_printable_decode($body);
     if (preg_match('/charset="?([\w-]+)/i', inbox_header($head, 'Content-Type'), $c) && strtolower($c[1]) !== 'utf-8')
-        $body = (string)@iconv($c[1], 'UTF-8//IGNORE', $body);
+        $body = inbox_to_utf8($body, $c[1]);
     return $body;
 }
 // Returns [text, html] of the first readable parts.
