@@ -4,8 +4,15 @@
 // Must stay executable (755). Never prints anything: any output would bounce the mail back to the sender.
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 ob_start();
-$raw = '';
-try { require __DIR__ . '/_inbox.php'; $raw = stream_get_contents(STDIN); if ($raw) { $r = inbox_receive($raw); inbox_log(' received -> ' . preg_replace('/ .*/', '', (string)$r)); } }
+// Ward, Dec 20 2026: "those emails should be stored somewhere". Every message is written to the private archive FIRST,
+// before any other code runs, so nothing that reaches the address can ever be lost again (kept 365 days).
+$raw = (string)stream_get_contents(STDIN);
+if ($raw !== '') {
+    $arch = dirname(__DIR__, 3) . '/sdo_private/inbox_archive/' . gmdate('Y-m');
+    if (!is_dir($arch)) @mkdir($arch, 0700, true);
+    @file_put_contents($arch . '/' . gmdate('Ymd\THis') . '-' . substr(md5($raw), 0, 10) . '.eml', $raw);
+}
+try { require __DIR__ . '/_inbox.php'; if ($raw) { $r = inbox_receive($raw); inbox_log(' received -> ' . preg_replace('/ .*/', '', (string)$r)); } }
 catch (Throwable $e) {
     $p = dirname(__DIR__, 3) . '/sdo_private';
     @file_put_contents($p . '/inbox_error.log', gmdate('c') . ' ' . $e->getMessage() . "\n", FILE_APPEND);
