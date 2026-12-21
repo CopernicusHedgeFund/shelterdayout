@@ -163,6 +163,15 @@ function inbox_relog_recovered(): void {
     inbox_save($q); inbox_log("queued $id from server: recovered messages to log ($n)");
 }
 
+function inbox_reopen_relog(): void {
+    // one-time (Dec 21 2026): the inbox task closed the relog item without logging; reopen it once
+    $mark = sdo_private() . '/inbox_reopen_relog.done'; if (is_file($mark)) return;
+    $q = inbox_load(); $n = 0;
+    foreach ($q as $k => $v) if (strpos((string)$k, 'relog') === 0 && ($v['status'] ?? '') !== 'open') { $q[$k]['status'] = 'open'; unset($q[$k]['done']); $n++; }
+    @file_put_contents($mark, gmdate('c') . " reopened=$n\n", LOCK_EX);
+    if ($n) { inbox_save($q); inbox_log("reopened relog items ($n)"); }
+}
+
 function inbox_receive(string $raw): string {
     $sp = preg_split('/\r?\n\r?\n/', $raw, 2); $head = $sp[0]; $body = $sp[1] ?? '';
     $fromH = inbox_header($head, 'From'); $subject = mb_substr(inbox_header($head, 'Subject'), 0, 300);
