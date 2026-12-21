@@ -22,6 +22,17 @@ $op = (string)($_POST['op'] ?? '');
 try {
 if ($op === 'pull') {
     try { inbox_backfill_log(); } catch (Throwable $e) { inbox_log('backfill error: ' . $e->getMessage()); }
+    try { inbox_recover_dec20(); } catch (Throwable $e) { inbox_log('recover error: ' . $e->getMessage()); }
+    try { inbox_relog_recovered(); } catch (Throwable $e) { inbox_log('relog error: ' . $e->getMessage()); }
+    try { inbox_reopen_relog(); } catch (Throwable $e) { inbox_log('reopen error: ' . $e->getMessage()); }
+    // messages the mail pipe could not handle are kept in inbox_failed/; try each again (at most 3 times), then leave it for a person
+    foreach (glob(sdo_private() . '/inbox_failed/*.eml') ?: [] as $f) {
+        $tries = (int)@file_get_contents($f . '.tries');
+        if ($tries >= 3) continue;
+        @file_put_contents($f . '.tries', (string)($tries + 1));
+        try { $r = inbox_receive((string)@file_get_contents($f)); inbox_log(' received (retry) -> ' . preg_replace('/ .*/', '', (string)$r)); @unlink($f); @unlink($f . '.tries'); }
+        catch (Throwable $e) { @file_put_contents(sdo_private() . '/inbox_error.log', gmdate('c') . ' retry ' . $e->getMessage() . "\n", FILE_APPEND); }
+    }
     $open = array_values(array_filter(inbox_load(), fn($x) => ($x['status'] ?? '') === 'open'));
     // what the mail pipe did in the last 24 hours, as counts only (the workflow log is public: no names, no text)
     $mail = ['received' => 0, 'replied' => 0, 'queued' => 0, 'auto' => 0, 'own' => 0, 'optout' => 0, 'other' => 0, 'last_queued' => null, 'last_any' => null];
@@ -51,6 +62,8 @@ if ($op === 'pull') {
     $mail['queued_kinds'] = array_slice($mail['queued_kinds'] ?? [], -10);
     if (!empty($mail['bounce_why'])) { arsort($mail['bounce_why']); $mail['bounce_why'] = array_slice($mail['bounce_why'], 0, 8, true); }
     $mail['pipe_errors'] = 0;
+    $all = @file(sdo_private() . '/inbox_error.log', FILE_IGNORE_NEW_LINES) ?: []; $mail['pipe_errors_all_time'] = count($all); $mail['pipe_errors_first'] = $all ? substr($all[0], 0, 25) : null; $mail['pipe_errors_iconv'] = count(array_filter($all, fn($l) => strpos($l, 'iconv') !== false)); $mail['failed_kept'] = count(glob(sdo_private() . '/inbox_failed/*.eml') ?: []); $mail['pipe_error_times'] = array_map(fn($l) => substr($l, 0, 25), array_slice($all, -40)); $ar = glob(sdo_private() . '/inbox_archive/*/*.eml') ?: []; $mail['archived'] = count($ar); $mail['recover_dec20'] = json_decode((string)@file_get_contents(sdo_private() . '/inbox_recover_dec20.json'), true); $mail['archived_last'] = $ar ? basename(end($ar)) : null;
+    foreach (glob(sdo_private() . '/inbox_archive/*', GLOB_ONLYDIR) ?: [] as $dir) if (basename($dir) < gmdate('Y-m', strtotime('-13 months'))) { foreach (glob($dir . '/*') ?: [] as $f) @unlink($f); @rmdir($dir); }
     foreach (array_slice(@file(sdo_private() . '/inbox_error.log', FILE_IGNORE_NEW_LINES) ?: [], -100) as $ln) if (substr($ln, 0, 25) >= $since) { $mail['pipe_errors']++; $mail['pipe_error_last'] = mb_substr(preg_replace('/[\w.+-]+@[\w.-]+\.\w+/', '***', $ln), 0, 220); }
     $mail['pipe_last_run'] = ($t = @filemtime(sdo_private() . '/inbox_queue.json')) ? gmdate('c', $t) : null;
     $ans = ['n' => count($open), 'h' => substr(hash('sha256', json_encode(array_column($open, 'id'))), 0, 16), 'queue' => inbox_encrypt_for_task(json_encode($open, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE)), 'pubkey' => inbox_server_pub(), 'mail24h' => $mail, 'traffic' => (function () { try { require_once __DIR__ . '/_traffic.php'; return sdo_traffic_summary(); } catch (Throwable $e) { return null; } })()];
