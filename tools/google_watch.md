@@ -41,6 +41,14 @@ site code, pages, titles or scheduled tasks. No subagents. No web pages. Do not 
    One short plain email to mckinley@copernicushedgefund.com with the exact numbers (never rounded), what changed and
    the one decision needed. Sign it "ShelterAdoption Google watch" (an automatic notice: not his name). In every other
    case send nothing.
+5b. Mail health (added Dec 20 2026, after 24 incoming emails were lost Dec 4 to 20 because the mail pipe crashed on any
+   message not written in UTF-8, and nobody noticed for 16 days). Read the newest completed inbox.yml run:
+   `gh run view $(gh run list -R CopernicusHedgeFund/shelterdayout --workflow inbox.yml -L 5 --json databaseId,status -q '[.[]|select(.status=="completed")][0].databaseId') -R CopernicusHedgeFund/shelterdayout --log | grep "mail in last 24h"`.
+   If `pipe_errors` is above 0, or `failed_kept` is above 0, the sites are losing or holding mail. Email Ward once per
+   new `pipe_error_last` value (check earlier lines' `mail_alert` field in data/google_watch.json): subject "Site mail is
+   failing", body = the counts, the `pipe_error_last` line exactly as given, and one sentence that the messages are saved
+   and retried but the cause needs fixing in a chat with Claude. Record `"mail_alert": "<pipe_error_last>"` on today's line.
+   Sign it "ShelterAdoption Google watch". Do not change any code yourself.
 6. Finish with one line: "google watch: <state>, adopt <impr_3d>/day at position <pos_3d>".
 
 ## What the Dec 13 look found (ShelterDayOut impressions down about 80%, clicks down about 45%)
