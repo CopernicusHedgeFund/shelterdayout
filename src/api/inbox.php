@@ -23,6 +23,7 @@ try {
 if ($op === 'pull') {
     try { inbox_backfill_log(); } catch (Throwable $e) { inbox_log('backfill error: ' . $e->getMessage()); }
     try { inbox_recover_dec20(); } catch (Throwable $e) { inbox_log('recover error: ' . $e->getMessage()); }
+    try { inbox_relog_recovered(); } catch (Throwable $e) { inbox_log('relog error: ' . $e->getMessage()); }
     // messages the mail pipe could not handle are kept in inbox_failed/; try each again (at most 3 times), then leave it for a person
     foreach (glob(sdo_private() . '/inbox_failed/*.eml') ?: [] as $f) {
         $tries = (int)@file_get_contents($f . '.tries');

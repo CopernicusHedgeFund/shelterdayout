@@ -142,6 +142,27 @@ function inbox_recover_dec20(): void {
     inbox_log('recover dec20 ' . json_encode($res));
 }
 
+/** One time (Dec 20 2026, second pass): the 7 recovered messages were closed by the inbox task without a log entry or a
+ *  reply. Put them in front of it once more as one item, so each is written into the private log, and any that still
+ *  needs an answer is answered. */
+function inbox_relog_recovered(): void {
+    $mark = sdo_private() . '/inbox_relog_recovered.done'; if (is_file($mark)) return;
+    $q = inbox_load(); $parts = []; $n = 0;
+    foreach ($q as $v) {
+        if (strpos((string)($v['handling'] ?? ''), 'RECOVERED:') === false || ($v['status'] ?? '') === 'open') continue;
+        $n++;
+        $parts[] = '--- id ' . ($v['id'] ?? '') . ' | received ' . ($v['at'] ?? '') . ' at ' . ($v['to'] ?? '') . ' | from ' . ($v['from'] ?? '') . ' | subject: ' . ($v['subject'] ?? '')
+            . ' | outcome so far: ' . ($v['status'] ?? '') . "\n" . mb_substr((string)($v['text'] ?? ''), 0, 2500);
+    }
+    @file_put_contents($mark, gmdate('c') . " items=$n\n", LOCK_EX);
+    if (!$parts) return;
+    $id = 'relog' . gmdate('mdHi');
+    $q[$id] = ['id' => $id, 'at' => gmdate('c'), 'from' => 'hello@shelterdayout.com', 'name' => 'ShelterDayOut server', 'subject' => 'Recovered messages: log each one, and answer any that still needs it',
+        'text' => mb_substr(implode("\n\n", $parts), 0, 30000), 'msgid' => '', 'to' => 'hello@shelterdayout.com', 'status' => 'open',
+        'handling' => 'This item comes from our own server. It lists ' . $n . ' real messages that arrived Dec 4 to 20 while our mail system was failing; they were never seen until tonight and were closed without a log entry. (1) For EVERY one, add an entry at the top of the "Entries" section of the private Claude Doc "Site inbox log" (' . INBOX_LOG_DOC . ') with its original date, site, who wrote (organization, or "a member of the public"; never a person\'s name, personal phone or home address), what they said in two or three plain sentences, and what is done now, ending with "(recovered Dec 20)". (2) For each one that a person wrote and that still needs an answer (a question, a correction, a request to be listed or removed, an offer to link), send ONE reply to that sender from the address it was sent to, opening with: "Sorry for the slow reply: a fault in our mail system kept your message from reaching us until now." Then handle it as you normally would (make a listing fix, removal or note as the site rules say). If it no longer needs an answer (an expired date, a thank-you, an automatic notice), do not reply. Then close this item.'];
+    inbox_save($q); inbox_log("queued $id from server: recovered messages to log ($n)");
+}
+
 function inbox_receive(string $raw): string {
     $sp = preg_split('/\r?\n\r?\n/', $raw, 2); $head = $sp[0]; $body = $sp[1] ?? '';
     $fromH = inbox_header($head, 'From'); $subject = mb_substr(inbox_header($head, 'Subject'), 0, 300);
