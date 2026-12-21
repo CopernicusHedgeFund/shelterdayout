@@ -99,6 +99,49 @@ function inbox_backfill_log(): void {
     inbox_save($q); inbox_log("queued $id from server: past messages for the log ($n)");
 }
 
+/** One time (Dec 20 2026): find the messages the mail pipe dropped between Dec 4 and Dec 20 (it crashed on any message
+ *  not written in UTF-8). hello@shelterdayout.com and hello@shelteradoption.com are also real mailboxes, so the server
+ *  kept a copy of every message there. Match mailbox copies to the crash times, skip bounces, and hand the rest to the
+ *  inbox task as normal items, marked as recovered. Logs counts only. */
+function inbox_recover_dec20(): void {
+    $p = sdo_private(); $mark = $p . '/inbox_recover_dec20.json';
+    if (is_file($mark)) return;
+    $times = [];
+    foreach (@file($p . '/inbox_error.log', FILE_IGNORE_NEW_LINES) ?: [] as $l) if (strpos($l, 'iconv') !== false) { $t = strtotime(substr($l, 0, 25)); if ($t) $times[] = $t; }
+    $home = dirname($p);
+    $files = array_merge(glob($home . '/mail/shelterdayout.com/hello/{cur,new}/*', GLOB_BRACE) ?: [], glob($home . '/mail/shelteradoption.com/hello/{cur,new}/*', GLOB_BRACE) ?: []);
+    $seen = []; foreach (inbox_load() as $v) if (!empty($v['msgid'])) $seen[trim($v['msgid'])] = 1;
+    $res = ['crash_times' => count($times), 'mailbox_files' => count($files), 'matched' => 0, 'bounces_skipped' => 0, 'already_had' => 0, 'queued' => 0, 'other' => [], 'unmatched_times' => 0];
+    $used = [];
+    foreach ($times as $t) {
+        $best = null; $bd = 999;
+        foreach ($files as $f) { $ft = (int)basename($f); if (!$ft) $ft = (int)@filemtime($f); $d = abs($ft - $t); if ($d < $bd && !isset($used[$f])) { $bd = $d; $best = $f; } }
+        if ($best === null || $bd > 300) { $res['unmatched_times']++; continue; }
+        $used[$best] = 1; $res['matched']++;
+        $raw = (string)@file_get_contents($best);
+        $sp = preg_split('/\r?\n\r?\n/', $raw, 2); $head = $sp[0];
+        $from = strtolower(inbox_header($head, 'From')); $ct = strtolower(inbox_header($head, 'Content-Type'));
+        if (preg_match('/mailer-daemon|postmaster/', $from) || strpos($ct, 'multipart/report') !== false) { $res['bounces_skipped']++; continue; }
+        $mid = trim(inbox_header($head, 'Message-ID'));
+        if ($mid !== '' && isset($seen[$mid])) { $res['already_had']++; continue; }
+        try {
+            $r = inbox_receive($raw);
+            if (strpos($r, 'queued ') === 0) {
+                $id = substr($r, 7); $q = inbox_load();
+                if (isset($q[$id])) {
+                    $q[$id]['handling'] = trim(($q[$id]['handling'] ?? '') . ' RECOVERED: this message arrived on ' . gmdate('M j', (int)basename($best) ?: $t)
+                        . ' while our mail system was failing, so it was never seen or answered. If an answer is still useful, reply now and open with a short apology for the late reply (our mail system had a fault). If it no longer needs an answer (an old auto-reply, an expired date), close it. Mark the log entry "(recovered)".');
+                    inbox_save($q);
+                }
+                $res['queued']++;
+            } else { $k = preg_replace('/ .*/', '', $r); $res['other'][$k] = ($res['other'][$k] ?? 0) + 1; }
+        } catch (Throwable $e) { $res['other']['error'] = ($res['other']['error'] ?? 0) + 1; }
+    }
+    $res['when'] = gmdate('c');
+    @file_put_contents($mark, json_encode($res), LOCK_EX);
+    inbox_log('recover dec20 ' . json_encode($res));
+}
+
 function inbox_receive(string $raw): string {
     $sp = preg_split('/\r?\n\r?\n/', $raw, 2); $head = $sp[0]; $body = $sp[1] ?? '';
     $fromH = inbox_header($head, 'From'); $subject = mb_substr(inbox_header($head, 'Subject'), 0, 300);
