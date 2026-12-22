@@ -329,5 +329,22 @@
   "mail_alert": "2026-12-20T09:35:35+00:00 Call to undefined function iconv()",
   "mail_alert_emailed": false,
   "note": "ShelterAdoption still at the bottom (Dec 16 11 at 66.64, Dec 17 9 at 64.78, Dec 18 31 at 59.23, 0 clicks each); incomplete Dec 19 21 at 68.38, Dec 20 14 at 74.14. No sign of recovery. ShelterDayOut clicks 11, 23, 29 on Dec 16 to 18, average 21.0 a day, above the 15 line; impressions 279, 302, 478 (incomplete Dec 19 635, Dec 20 322), drop rule not met (40 percent line 187.09; Dec 10 to 16 averaged 467.71 a day). No Google email due today. The 21-day check falls on Dec 22. Mail health (first check): the newest completed inbox run (02:36 UTC Dec 21) was skipped as 'server busy' and printed no mail line, so the line was read from the run before it (02:07 UTC): pipe_errors 2, pipe_errors_all_time 24, failed_kept 0, pipe_error_last as recorded in mail_alert. Both errors (09:35 UTC Dec 20) happened before the iconv fix was committed (19:37 UTC Dec 20); since the fix the pipe has run without error (messages queued 22:59, 01:46 and 02:07 UTC, 7 lost messages recovered). This is the old, already fixed failure still inside the 24-hour window, so no 'Site mail is failing' email was sent: it would have told Ward the cause still needs fixing, which is not true. The value is recorded in mail_alert so it is not alerted later; any different pipe_error_last value is a new failure and must be emailed."
+ },
+ {
+  "date": "2026-12-21",
+  "window": "2026-12-17..2026-12-19",
+  "adopt": {
+   "impr_3d": 20.33,
+   "pos_3d": 63.2,
+   "clicks_3d": 0
+  },
+  "dayout": {
+   "impr_3d": 471.67,
+   "pos_3d": 14.09,
+   "clicks_3d": 70
+  },
+  "state": "down",
+  "emailed": false,
+  "note": "ShelterAdoption still at the bottom (Dec 17 9 at 64.78, Dec 18 31 at 59.23, Dec 19 21 at 68.38, 0 clicks each); incomplete Dec 20 32 at 71.22 (1 click), Dec 21 18 at 76.44. No sign of recovery. ShelterDayOut clicks 23, 29, 18 on Dec 17 to 19, average 23.33 a day, above the 15 line; impressions 302, 478, 635 (incomplete Dec 20 563, Dec 21 414), drop rule not met (40 percent line 147.60; Dec 11 to 17 averaged 369.00 a day). No Google email due today. The 21-day check falls on Dec 22. Mail health: newest completed inbox run (02:36 UTC Dec 22) shows pipe_errors 0, failed_kept 0, pipe_errors_all_time 24 (unchanged, last one 09:35 UTC Dec 20, before the fix); 10 received and 4 queued in the last 24 hours. Mail is healthy, no mail alert."
  }
 ]
