@@ -731,5 +731,38 @@
   ],
   "suspects": [],
   "notes": "No copies found. Results were shelters' own sites, government pages, news, and large directories/blogs (adoptapet, petfinder, bestfriends, aspcapro, chewy, rover). One lead checked: the Jim Wells County SA sentence surfaced two keyword-spam pages on unrelated hacked domains (owim.uek.krakow.pl/olivia-flaversham/jim-wells-county-animal-control and soleoconcept.de/xtcogh/jim-wells-county-animal-control). The page reader found scraped mashups of other directories (Alice City Animal Control text, Maine/Indiana listings, Zillow, job ads), none of our phrases checked and no mention of our sites, so not copies. No tracer run (reader returns converted text). Brand searches found no site using our names. No email sent."
+ },
+ {
+  "date": "2026-12-23",
+  "sentences_checked": [
+   "Confirmed by Mineral County government newsletter (mineralwv.gov); adoptable animals posted on its Facebook page; no website. (SDO listings/mineral-county-humane-society-keyser)",
+   "Complete the 10-15 minute online FURlough orientation and a FURlough Friend Profile, then book a pick-up appointment (usually available Monday through Sunday). (SDO listings/sacramento-spca-sacramento)",
+   "1149 Pike Springs Road, Chester Springs; adoptions open daily 10:30am-5:30pm, no appointment needed. (SDO listings/main-line-animal-rescue-pennsylvania-spca-chester-springs)",
+   "County shelter at 12468 McCreary's Ridge, Florence; adoptable animals listed via Adopt a Pet. (SDO listings/switzerland-county-animal-control-florence)",
+   "Joint city/county impound (979-323-1706); adoptions promoted by Friends of Bay City/Matagorda County Impound on Adopt-a-Pet. (SDO listings/bay-city-matagorda-county-animal-impound-bay-city)",
+   "Volunteers walk dogs and run playgroups, but no day-out or sleepover program is listed. (SDO listings/lodi-animal-services-lodi)",
+   "Because the site is free, these limits are a fair basis for providing it. (SA terms)",
+   "Some are inside the shelter, and some are separate storefronts or inside pet stores. (SA adoption-centers-near-me)",
+   "To count visits we use our own cookie-free counter: it records the page, the site you came from, your device type and browser family, and a daily anonymous code that can't be traced back to you. (SA privacy)",
+   "86 adoption days, open houses and fee-waived events at animal shelters in January 2027, by state. (SA events/2027-01)",
+   "Kent County Animal Shelter runs Field trips and overnight stays (volunteers) : Day trip, Sleepover. (SA shelters/kent-county-animal-shelter-grand-rapids)",
+   "Hancock County Humane Society runs Cat café lounge : Cat lounge visits (reservation). (SA shelters/hancock-county-humane-society-greenfield)",
+   "We're OK Foundation is a 501(c)(3) animal rescue in Edmond, Oklahoma that places dogs and cats in foster homes while looking for adopters. (PRN rescue/we-re-ok-foundation-edmond-ok)",
+   "Friends of Normie Rescue is an independent, foster-based cat rescue in Southern California, headquartered in Newport Beach and started in 2020. (PRN rescue/friends-of-normie-rescue-newport-beach-ca)",
+   "The Humane Society of Greenwood is a 501(c)(3) animal welfare group in Greenwood, South Carolina, started in 1958. (PRN surrender-a-pet/south-carolina)",
+   "Much of its work is on Molokai, which has no veterinary office or local spay and neuter service, so cats stay in foster homes until they can travel for treatment and adoption. (PRN foster/hawaii)"
+  ],
+  "titles_checked": [
+   "Sacramento SPCA (Sacramento, CA): Dog Day Out Program (SDO)",
+   "Adopting a Senior Dog: What to Know Before You Bring One Home (SA)",
+   "Foster a Dog or Cat in Hawaii: 17 Rescues | PetRescueNearMe (PRN)"
+  ],
+  "brands_checked": [
+   "ShelterDayOut",
+   "ShelterAdoption",
+   "PetRescueNearMe"
+  ],
+  "suspects": [],
+  "notes": "No copies found. 16 quoted sentences, 3 titles and 3 brand names searched. Results were shelters' own sites, government pages, news, and large directories (adoptapet, petfinder, bestfriends, chewy, getbuddy) plus unrelated pages (college orientations, SaaS fair-use policies, analytics plugins). getbuddy.com appeared for the We're OK Foundation sentence and the PetRescueNearMe brand search; it was cleared in earlier runs and showed nothing new, so not fetched. No page fetched, no tracer run. Brand searches found no site using our names. No email sent."
  }
 ]
