@@ -180,7 +180,7 @@ function inbox_reopen_relog(): void {
  *  Dec 20 recovery only covered crashes logged from Dec 4. Feed every such form email from the hello@ mailboxes to the
  *  inbox once, so each is acted on, answered (with an apology) where it still helps, and written into the private log. */
 function inbox_recover_forms(): void {
-    $p = sdo_private(); $mark = $p . '/inbox_recover_forms.json';
+    $p = sdo_private(); $mark = $p . '/inbox_recover_forms2.json';
     if (is_file($mark)) return;
     $home = dirname($p);
     $files = array_merge(glob($home . '/mail/shelterdayout.com/hello/{cur,new}/*', GLOB_BRACE) ?: [], glob($home . '/mail/shelteradoption.com/hello/{cur,new}/*', GLOB_BRACE) ?: []);
@@ -206,7 +206,7 @@ function inbox_recover_forms(): void {
                 $id = substr($r, 7); $q = inbox_load();
                 if (isset($q[$id])) {
                     $q[$id]['handling'] = trim(($q[$id]['handling'] ?? '') . ' RECOVERED FORM: a visitor sent this through our site form on ' . gmdate('M j', $ft)
-                        . '. A fault in our mail system kept it from reaching us until now. Act on it exactly as a fresh suggestion or shelter form (check the shelter\'s own site, update the listing if the report is right). If it carries the visitor\'s email (the from address) and they have not already been answered, reply once, opening with: "Sorry for the slow reply: a fault in our mail system kept your message from reaching us until now." Mark the log entry "(recovered form)".');
+                        . '. A fault in our mail system kept it from reaching us until now. Act on it exactly as a fresh suggestion or shelter form (check the shelter\'s own site, update the listing if the report is right). If it carries the visitor\'s email (the from address) and they have not already been answered, reply once, opening with: "Sorry for the slow reply: a fault in our mail system kept your message from reaching us until now." Mark the log entry "(recovered form)". NOTE: when this form arrived, our server wrongly took it for an unsubscribe and twice sent the visitor an automatic "Done. We\'ve removed you from our emails" reply (they answered "Thank you so much"). If the visitor asked us to remove or change a listing, do that now and reply once explaining the listing itself is now updated, with a short apology for the confusing automatic reply.');
                     inbox_save($q);
                 }
                 $res['queued']++;
@@ -246,12 +246,15 @@ function inbox_receive(string $raw): string {
         } else inbox_log('bounce-why (no reason line found)');
         return 'bounce';
     }
+    // Site-form emails (suggestion / For Shelters forms) come from our own server with the visitor as reply-to. They are
+    // reports to act on, never opt-outs or auto-replies (Dec 22 2026: a removal report was taken for an opt-out).
+    $isForm = (bool)preg_match('/^(Suggestion|Shelter): /', $subject) && strpos(strtolower($fromH), 'hello@') !== false;
     // 3. out-of-office / auto replies
-    if (($auto !== '' && stripos($auto, 'no') !== 0) || preg_match('/^(out of (the )?office|automatic reply|auto[- ]?reply|autoreply|away from|on vacation|thank you for (your email|contacting)|we (have )?received your)/i', $subject)) {
+    if (!$isForm && (($auto !== '' && stripos($auto, 'no') !== 0) || preg_match('/^(out of (the )?office|automatic reply|auto[- ]?reply|autoreply|away from|on vacation|thank you for (your email|contacting)|we (have )?received your)/i', $subject))) {
         inbox_log("auto-reply filed: $from $subject"); return 'auto';
     }
     // 4. opt-outs (short messages only, so a real question that mentions "stop" is not swallowed)
-    if (mb_strlen($new) < 400 && preg_match('/\b(unsubscribe|opt[- ]?out|stop (sending|emailing|the emails)|remove (me|us|our (shelter|email))|take (me|us) off|no more (emails|requests)|do not (email|contact))\b|^\s*stop\s*\.?\s*$/im', $new . "\n" . $subject)) {
+    if (!$isForm && mb_strlen($new) < 400 && preg_match('/\b(unsubscribe|opt[- ]?out|stop (sending|emailing|the emails)|remove (me|us|our (shelter|email))|take (me|us) off|no more (emails|requests)|do not (email|contact))\b|^\s*stop\s*\.?\s*$/im', $new . "\n" . $subject)) {
         inbox_optout_add($from, 'asked');
         $msg = "Hi,\n\nDone. We've removed $from, so $brandName won't send you any more emails. If this was a mistake, just reply and we'll turn them back on.\n\n$brandName (a free directory run by Charity Good)\n$brandLinks";
         sdo_mail($from, 'Re: ' . ($subject ?: "$brandName emails"), $msg, nl2br(sdo_h($msg)), '', '', $ours);
