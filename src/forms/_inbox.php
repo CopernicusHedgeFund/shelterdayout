@@ -20,7 +20,10 @@ function inbox_save(array $q): void { @file_put_contents(sdo_private() . '/inbox
 function inbox_header(string $head, string $name): string {
     if (!preg_match('/^' . preg_quote($name, '/') . ':\s*(.*(?:\r?\n[ \t].*)*)/mi', $head, $m)) return '';
     $v = preg_replace('/\r?\n[ \t]+/', ' ', trim($m[1]));
-    return function_exists('iconv_mime_decode') ? (string)@iconv_mime_decode($v, ICONV_MIME_DECODE_CONTINUE_ON_ERROR, 'UTF-8') : $v;
+    if (strpos($v, '=?') === false) return $v;
+    if (function_exists('iconv_mime_decode')) return (string)@iconv_mime_decode($v, ICONV_MIME_DECODE_CONTINUE_ON_ERROR, 'UTF-8');
+    if (function_exists('mb_decode_mimeheader')) return (string)@mb_decode_mimeheader($v);   // the mail pipe's PHP has no iconv (Dec 22 2026)
+    return preg_replace_callback('/=\?([\w-]+)\?([BQ])\?([^?]*)\?=/i', fn($m) => inbox_to_utf8(strtoupper($m[2]) === 'B' ? (string)base64_decode($m[3]) : quoted_printable_decode(str_replace('_', ' ', $m[3])), $m[1]), $v);
 }
 /** Convert text to UTF-8 with whatever this PHP has. The command-line PHP that the mail pipe runs has no iconv, and calling it
  *  stopped every message written in another character set (common from Outlook and county mail systems) until Dec 20 2026. */
@@ -170,6 +173,49 @@ function inbox_reopen_relog(): void {
     foreach ($q as $k => $v) if (strpos((string)$k, 'relog') === 0 && ($v['status'] ?? '') !== 'open') { $q[$k]['status'] = 'open'; unset($q[$k]['done']); $n++; }
     @file_put_contents($mark, gmdate('c') . " reopened=$n\n", LOCK_EX);
     if ($n) { inbox_save($q); inbox_log("reopened relog items ($n)"); }
+}
+
+/** One time (Dec 22 2026): every suggestion-form and For Shelters form email since Nov 26 crashed the mail pipe
+ *  (its subject is base64-encoded, and the decoder called iconv, which this PHP lacks) until the Dec 20 fix, and the
+ *  Dec 20 recovery only covered crashes logged from Dec 4. Feed every such form email from the hello@ mailboxes to the
+ *  inbox once, so each is acted on, answered (with an apology) where it still helps, and written into the private log. */
+function inbox_recover_forms(): void {
+    $p = sdo_private(); $mark = $p . '/inbox_recover_forms.json';
+    if (is_file($mark)) return;
+    $home = dirname($p);
+    $files = array_merge(glob($home . '/mail/shelterdayout.com/hello/{cur,new}/*', GLOB_BRACE) ?: [], glob($home . '/mail/shelteradoption.com/hello/{cur,new}/*', GLOB_BRACE) ?: []);
+    $seen = []; foreach (inbox_load() as $v) if (!empty($v['msgid'])) $seen[trim($v['msgid'])] = 1;
+    $res = ['mailbox_files' => count($files), 'form_mails' => 0, 'already_had' => 0, 'queued' => 0, 'other' => [], 'oldest' => '', 'newest' => ''];
+    $since = strtotime('2026-11-26T00:00:00Z'); $done = [];
+    usort($files, fn($a, $b) => ((int)basename($a) ?: @filemtime($a)) <=> ((int)basename($b) ?: @filemtime($b)));
+    foreach ($files as $f) {
+        $ft = (int)basename($f); if (!$ft) $ft = (int)@filemtime($f);
+        if ($ft < $since) continue;
+        $raw = (string)@file_get_contents($f, false, null, 0, 300000);
+        $sp = preg_split('/\r?\n\r?\n/', $raw, 2); $head = $sp[0];
+        $subj = inbox_header($head, 'Subject');
+        if (!preg_match('/^(Suggestion|Shelter): /', $subj)) continue;
+        if (strpos(strtolower(inbox_header($head, 'From')), 'hello@') === false) continue;
+        $mid = trim(inbox_header($head, 'Message-ID'));
+        if ($mid !== '' && (isset($seen[$mid]) || isset($done[$mid]))) { $res['already_had']++; continue; }
+        $done[$mid ?: $f] = 1; $res['form_mails']++;
+        if ($res['oldest'] === '') $res['oldest'] = gmdate('c', $ft); $res['newest'] = gmdate('c', $ft);
+        try {
+            $r = inbox_receive($raw);
+            if (strpos($r, 'queued ') === 0) {
+                $id = substr($r, 7); $q = inbox_load();
+                if (isset($q[$id])) {
+                    $q[$id]['handling'] = trim(($q[$id]['handling'] ?? '') . ' RECOVERED FORM: a visitor sent this through our site form on ' . gmdate('M j', $ft)
+                        . '. A fault in our mail system kept it from reaching us until now. Act on it exactly as a fresh suggestion or shelter form (check the shelter\'s own site, update the listing if the report is right). If it carries the visitor\'s email (the from address) and they have not already been answered, reply once, opening with: "Sorry for the slow reply: a fault in our mail system kept your message from reaching us until now." Mark the log entry "(recovered form)".');
+                    inbox_save($q);
+                }
+                $res['queued']++;
+            } else { $k = preg_replace('/ .*/', '', $r); $res['other'][$k] = ($res['other'][$k] ?? 0) + 1; }
+        } catch (Throwable $e) { $res['other']['error'] = ($res['other']['error'] ?? 0) + 1; }
+    }
+    $res['when'] = gmdate('c');
+    @file_put_contents($mark, json_encode($res), LOCK_EX);
+    inbox_log('recover forms ' . json_encode($res));
 }
 
 function inbox_receive(string $raw): string {
