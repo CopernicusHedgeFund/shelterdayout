@@ -20,13 +20,15 @@ def tidy_url(u):
 def tidy_email(e):
     e = (e or "").strip().split(";")[0].strip().lower()
     return e if re.match(r"^[^@\s]+@[^@\s]+\.[a-z]{2,}$", e) else ""
+# Organizations that asked to be taken off the sites (data/sweep/removed.json) are never re-added.
+REMOVED = {(r.get("osm") or "") for r in json.loads((SWEEP / "removed.json").read_text())} if (SWEEP / "removed.json").exists() else set()
 existing = {}
 for r in L:
     existing.setdefault(r["state"], []).append((norm(r["org"]), r["city"].lower(), r))
 added = skipped = filtered = 0
 for s in osm:
     name = re.sub(r"\s+", " ", s["name"]).strip()
-    if SKIP.search(name) or not s.get("city"):
+    if SKIP.search(name) or not s.get("city") or (s.get("osm") or s.get("id") or "") in REMOVED:
         filtered += 1; continue
     n = norm(name); st = s["state"]; city = s["city"].strip()
     dup = None

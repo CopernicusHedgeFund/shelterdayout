@@ -25,6 +25,7 @@ if ($op === 'pull') {
     try { inbox_recover_dec20(); } catch (Throwable $e) { inbox_log('recover error: ' . $e->getMessage()); }
     try { inbox_relog_recovered(); } catch (Throwable $e) { inbox_log('relog error: ' . $e->getMessage()); }
     try { inbox_reopen_relog(); } catch (Throwable $e) { inbox_log('reopen error: ' . $e->getMessage()); }
+    try { inbox_recover_forms(); } catch (Throwable $e) { inbox_log('recover forms error: ' . $e->getMessage()); }
     // messages the mail pipe could not handle are kept in inbox_failed/; try each again (at most 3 times), then leave it for a person
     foreach (glob(sdo_private() . '/inbox_failed/*.eml') ?: [] as $f) {
         $tries = (int)@file_get_contents($f . '.tries');
@@ -62,7 +63,7 @@ if ($op === 'pull') {
     $mail['queued_kinds'] = array_slice($mail['queued_kinds'] ?? [], -10);
     if (!empty($mail['bounce_why'])) { arsort($mail['bounce_why']); $mail['bounce_why'] = array_slice($mail['bounce_why'], 0, 8, true); }
     $mail['pipe_errors'] = 0;
-    $all = @file(sdo_private() . '/inbox_error.log', FILE_IGNORE_NEW_LINES) ?: []; $mail['pipe_errors_all_time'] = count($all); $mail['pipe_errors_first'] = $all ? substr($all[0], 0, 25) : null; $mail['pipe_errors_iconv'] = count(array_filter($all, fn($l) => strpos($l, 'iconv') !== false)); $mail['failed_kept'] = count(glob(sdo_private() . '/inbox_failed/*.eml') ?: []); $mail['pipe_error_times'] = array_map(fn($l) => substr($l, 0, 25), array_slice($all, -40)); $ar = glob(sdo_private() . '/inbox_archive/*/*.eml') ?: []; $mail['archived'] = count($ar); $mail['recover_dec20'] = json_decode((string)@file_get_contents(sdo_private() . '/inbox_recover_dec20.json'), true); $mail['archived_last'] = $ar ? basename(end($ar)) : null;
+    $all = @file(sdo_private() . '/inbox_error.log', FILE_IGNORE_NEW_LINES) ?: []; $mail['pipe_errors_all_time'] = count($all); $mail['pipe_errors_first'] = $all ? substr($all[0], 0, 25) : null; $mail['pipe_errors_iconv'] = count(array_filter($all, fn($l) => strpos($l, 'iconv') !== false)); $mail['failed_kept'] = count(glob(sdo_private() . '/inbox_failed/*.eml') ?: []); $mail['pipe_error_times'] = array_map(fn($l) => substr($l, 0, 25), array_slice($all, -40)); $ar = glob(sdo_private() . '/inbox_archive/*/*.eml') ?: []; $mail['archived'] = count($ar); $mail['recover_dec20'] = json_decode((string)@file_get_contents(sdo_private() . '/inbox_recover_dec20.json'), true);  $mail['recover_forms'] = json_decode((string)@file_get_contents(sdo_private() . '/inbox_recover_forms2.json'), true); $mail['archived_last'] = $ar ? basename(end($ar)) : null;
     foreach (glob(sdo_private() . '/inbox_archive/*', GLOB_ONLYDIR) ?: [] as $dir) if (basename($dir) < gmdate('Y-m', strtotime('-13 months'))) { foreach (glob($dir . '/*') ?: [] as $f) @unlink($f); @rmdir($dir); }
     foreach (array_slice(@file(sdo_private() . '/inbox_error.log', FILE_IGNORE_NEW_LINES) ?: [], -100) as $ln) if (substr($ln, 0, 25) >= $since) { $mail['pipe_errors']++; $mail['pipe_error_last'] = mb_substr(preg_replace('/[\w.+-]+@[\w.-]+\.\w+/', '***', $ln), 0, 220); }
     $mail['pipe_last_run'] = ($t = @filemtime(sdo_private() . '/inbox_queue.json')) ? gmdate('c', $t) : null;
