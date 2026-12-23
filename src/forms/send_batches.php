@@ -15,6 +15,7 @@ $optouts = array_map('strtolower', array_filter(array_map('trim', @file($PRIVATE
 
 function send_mail(string $to, string $subject, string $body): bool {
     $h = ['From: ' . BRAND . ' <' . SITE_EMAIL . '>', 'Reply-To: ' . SITE_EMAIL, 'MIME-Version: 1.0', 'Content-Type: text/plain; charset=UTF-8'];
+    if (!preg_match('/@(shelterdayout|shelteradoption|petrescuenearme)\.com/i', $to)) { $h[] = 'Bcc: allmail@shelterdayout.com'; }   // Ward's copy of everything the sites send (Dec 23 2026)
     return @mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', $body, implode("\r\n", $h), '-f' . SITE_EMAIL);
 }
 

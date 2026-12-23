@@ -58,6 +58,7 @@ function send(string $to, string $subject, string $body, string $replyTo = '', s
     if ($replyTo !== '') { $headers[] = 'Reply-To: ' . $replyTo; }
     if ($cc !== '') { $headers[] = 'Cc: ' . $cc; }
     $subject = '=?UTF-8?B?' . base64_encode(one_line($subject)) . '?=';
+    if (!preg_match('/@(shelterdayout|shelteradoption|petrescuenearme)\.com/i', $to)) { $headers[] = 'Bcc: allmail@shelterdayout.com'; }   // Ward's copy of everything the sites send (Dec 23 2026)
     return @mail($to, $subject, $body, implode("\r\n", $headers), '-f' . SITE_EMAIL);
 }
 

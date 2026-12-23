@@ -59,6 +59,7 @@ function outreach_mail(string $to, string $subject, string $text, string $html, 
           . "--$b\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($html))
           . "--$b--\r\n";
     $subject = '=?UTF-8?B?' . base64_encode(str_replace(["\r", "\n"], ' ', $subject)) . '?=';
+    if (!preg_match('/@(shelterdayout|shelteradoption|petrescuenearme)\.com/i', $to)) { $headers[] = 'Bcc: allmail@shelterdayout.com'; }   // Ward's copy of everything the sites send (Dec 23 2026)
     return @mail($to, $subject, $body, implode("\r\n", $headers), '-f' . $from);
 }
 
