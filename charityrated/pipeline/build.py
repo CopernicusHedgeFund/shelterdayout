@@ -316,3 +316,11 @@ top = cur.execute("SELECT * FROM charity WHERE depth='Full' ORDER BY revenue DES
 cols = [d[0] for d in cur.description]
 json.dump([dict(zip(cols, r)) for r in top], open("out/top_sample.json", "w"), indent=1)
 print(json.dumps({k: stats[k] for k in ("bmf_501c3", "pub78", "revocations", "soi_orgs", "postcards", "depth", "bands", "indexable")}, default=dict))
+
+# QA sample (small, for local page checks): the 3,000 largest charities plus every charity in Colorado, with count tables.
+qa = "out/qa_sample.db"
+if os.path.exists(qa): os.remove(qa)
+cur.execute(f"ATTACH DATABASE '{qa}' AS qa")
+cur.execute("CREATE TABLE qa.charity AS SELECT * FROM charity WHERE ein IN (SELECT ein FROM charity ORDER BY revenue DESC LIMIT 3000) OR state='CO'")
+for t in ("city_counts", "state_counts", "cause_counts"): cur.execute(f"CREATE TABLE qa.{t} AS SELECT * FROM {t}")
+con.commit(); cur.execute("DETACH DATABASE qa"); print("qa sample", os.path.getsize(qa))

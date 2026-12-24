@@ -59,7 +59,7 @@ jobs:
       - name: Save summary files
         if: always()
         run: |
-          mkdir -p /tmp/o && cp charityrated/out/*.json /tmp/o/ 2>/dev/null || true; tail -c 20000 charityrated/out/build_log.txt > /tmp/o/build_log.txt 2>/dev/null || true; free -m > /tmp/o/mem.txt
+          mkdir -p /tmp/o && cp charityrated/out/*.json /tmp/o/ 2>/dev/null || true; gzip -c charityrated/out/qa_sample.db > /tmp/o/qa_sample.db.gz 2>/dev/null || true; tail -c 20000 charityrated/out/build_log.txt > /tmp/o/build_log.txt 2>/dev/null || true; free -m > /tmp/o/mem.txt
           git config user.name "shelterdayout-bot" && git config user.email "bot@users.noreply.github.com"
           git checkout --orphan charityrated-data && git rm -rfq . && mkdir -p data && cp /tmp/o/* data/ 2>/dev/null || true
           git add data && git commit -qm "charityrated data summary $(date -u +%F)" && git push -f origin charityrated-data
