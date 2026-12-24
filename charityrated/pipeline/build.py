@@ -294,6 +294,21 @@ CREATE INDEX ix_name ON charity(name);
 """); con.commit()
 cur.execute("CREATE INDEX ix_state ON charity(state, city)"); cur.execute("CREATE INDEX ix_ntee ON charity(ntee)"); con.commit()
 
+# Accuracy check (every build): Part IX columns must add up to the Part IX total, and the Part IX total must match the
+# Part I total expenses, within $1 or 0.5%. Mismatches are counted and listed (first 50) in stats.json.
+chk = {"checked": 0, "sum_mismatch": 0, "total_mismatch": 0, "examples": []}
+for ein, f in latest.items():
+    if f.get("src") != "xml" or f.get("form") != "990" or f.get("func_total") is None: continue
+    chk["checked"] += 1
+    parts = (f.get("program_exp") or 0) + (f.get("mgmt_exp") or 0) + (f.get("fundraising_exp") or 0); tot = f["func_total"]
+    tol = max(1.0, abs(tot) * 0.005)
+    if abs(parts - tot) > tol:
+        chk["sum_mismatch"] += 1
+        if len(chk["examples"]) < 50: chk["examples"].append([ein, "parts", parts, tot])
+    if f.get("expenses") is not None and abs(f["expenses"] - tot) > tol:
+        chk["total_mismatch"] += 1
+        if len(chk["examples"]) < 50: chk["examples"].append([ein, "total", f["expenses"], tot])
+stats["accuracy_check"] = chk
 stats.update({"comp_peer_groups": len(comp_med), "depth": depth_ct, "bands": bands, "by_state": by_state, "indexable": idx_ct[1], "noindex": idx_ct[0],
               "peer_groups": len(peer_med)})
 json.dump(stats, open("out/stats.json", "w"), indent=1, default=lambda x: dict(x))
