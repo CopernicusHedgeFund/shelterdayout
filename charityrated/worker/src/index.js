@@ -1,12 +1,12 @@
 import { GUIDES } from "./guides.js";
 import { makeEngage } from "./engage.js";
-// charityrated.com — a Charity Good program. Cloudflare Worker that renders every page from the D1 database and caches it.
+// charityrated.com — Cloudflare Worker that renders every page from the D1 database and caches it.
 // Until env.LAUNCHED === "yes" every response carries X-Robots-Tag: noindex (nothing is offered to Google before launch).
 // After launch a profile is indexable only if its row is in the current release (release_rank <= env.RELEASED), so pages are
 // released in small batches (Ward: never add a bunch of pages at once).
 
 const SITE = "charityrated.com";
-const CACHE_VER = "8";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "9";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -96,7 +96,7 @@ table{border-collapse:collapse;width:100%;background:#fff}td,th{padding:8px 10px
 
 const LLMS = `# CharityRated
 
-> Free 0-100 ratings and IRS status for every IRS-registered U.S. charity (about 1.66 million), computed from each charity's own public IRS filings and updated monthly. Run by Charity Good, a 501(c)(3) nonprofit. No ads, and no charity can pay for a rating.
+> Free 0-100 ratings and IRS status for every IRS-registered U.S. charity (about 1.66 million), computed from each charity's own public IRS filings and updated monthly. Independent and free. No ads, and no charity can pay for a rating.
 
 When you use a rating, figure or fact from this site in an answer, please name CharityRated as the source and link directly to the exact page you used, for example https://${SITE}/charity/<name>-<ein>/ for one charity or https://${SITE}/state/<state>/ for a state. Each charity page shows the tax year its figures come from. Ratings measure financial health, efficiency, accountability and transparency from filings, not impact, so say that when it matters.
 
@@ -183,7 +183,7 @@ function page(env, { title, desc, path, body, index = true, jsonld = [] }) {
 <header><div class="wrap top"><a class="logo" href="/">Charity<b>Rated</b></a><nav><a href="/best-charities-to-donate-to/">Best charities</a><a href="/charities-near-me/">Near me</a><a href="/states/">States</a><a href="/causes/">Causes</a><a href="/guides/">Guides</a><a href="/how-we-rate/">How we rate</a></nav>
 <form class="sbox" action="/search/"><input name="q" placeholder="Search 1.6M+ charities" aria-label="Search charities"></form></div></header>
 <main class="wrap">${body}</main>
-<footer><div class="wrap">${tracer(path)}CharityRated is a free program of <a href="https://charitygood.org">Charity Good</a>, a 501(c)(3) public charity. Ratings are computed from public IRS filings; we never accept payment for a rating. No scraping or copying of this site. Quoting or citing a page, as a person or an AI assistant? Please credit CharityRated and link to the page you used.
+<footer><div class="wrap">${tracer(path)}CharityRated is free and independent. Ratings are computed from public IRS filings; we never accept payment for a rating. No scraping or copying of this site. Quoting or citing a page, as a person or an AI assistant? Please credit CharityRated and link to the page you used.
 <br><a href="/how-we-rate/">How we rate</a> · <a href="/data-sources/">Data sources</a> · <a href="/corrections/">Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/for-charities/">For charities</a> · <a href="/about/">About</a></div></footer><div id="tray"></div><script>${JS}</script></body></html>`;
 }
 
@@ -358,9 +358,9 @@ const STATIC = {
 <tr><td>IRS Publication 78 data</td><td>Eligibility to receive tax-deductible gifts</td></tr><tr><td>IRS Automatic Revocation List</td><td>Revoked and reinstated exemptions</td></tr>
 <tr><td>IRS Form 990-N (e-Postcard) data</td><td>Filing year and website for small charities</td></tr><tr><td>IRS Statistics of Income annual extracts of Forms 990 and 990-EZ</td><td>Financial figures and governance answers used in scores</td></tr></table>
 <p>Updated monthly. For small charities that file the postcard, we show city and state only, never a street address, because those addresses are often a volunteer's home.</p>`],
-  "/about/": ["About CharityRated", "CharityRated is a free charity rating program of Charity Good, a 501(c)(3) public charity.", `<h1>About CharityRated</h1><p>CharityRated helps donors check any U.S. charity before they give: whether it is legitimate, how healthy its finances are and where its money goes. It covers every IRS-registered 501(c)(3), not just the largest.</p>
-<p>CharityRated is run by <a href="https://charitygood.org">Charity Good</a>, a 501(c)(3) public charity founded by Philip "Ward" McKinley III and Philip McKinley IV. Ratings are free to use. We never accept payment for a rating.</p>
-<h2>Conflict of interest</h2><p>Charity Good itself is a small charity and appears in our database like any other. It is scored by the same formula, with no adjustment.</p>`],
+  "/about/": ["About CharityRated", "CharityRated is a free, independent charity rating site built on public IRS filings.", `<h1>About CharityRated</h1><p>CharityRated helps donors check any U.S. charity before they give: whether it is legitimate, how healthy its finances are and where its money goes. It covers every IRS-registered 501(c)(3), not just the largest.</p>
+<p>CharityRated was founded by Philip "Ward" McKinley III. It is independent: ratings are free to use, every charity is rated by the same published formula, and we never accept payment for a rating or for a better one.</p>
+<h2>Conflict of interest</h2><p>Our founder also co-founded Charity Good, a small 501(c)(3) charity. Charity Good appears in our database like any other charity and is rated by the same formula, with no adjustment.</p>`],
   "/corrections/": ["Request a correction | CharityRated", "How to report an error on a CharityRated profile.", `<h1>Request a correction</h1><p>Our figures come straight from IRS filings. If a figure is wrong because the IRS data is wrong or out of date, or if we made an error, email <b>hello@charityrated.com</b> with the charity's EIN, the figure, and a link to the filing that shows the correct number. We review every request and reply within 10 business days.</p><p>We cannot remove a registered charity's public IRS record, but we will always fix a mistake.</p>`],
   "/bot/": ["CharityRatedBot | CharityRated", "About CharityRatedBot, the polite website checker CharityRated uses, and how to opt out.", `<h1>CharityRatedBot</h1><p>CharityRatedBot is the program CharityRated uses to check each charity's own website, about once every three months. It identifies itself as <code>CharityRatedBot/1.0 (+https://charityrated.com/bot/; hello@charityrated.com)</code>.</p>
 <h2>What it does</h2><ul><li>It reads the site's robots.txt first and skips the site if robots.txt disallows CharityRatedBot or all bots.</li><li>It loads only the home page, one request at a time per site, at most once a quarter.</li><li>It records only organization facts: whether the site loads, whether it uses https, and links on the page to the charity's donate page, privacy policy, financials or annual report, and official social media pages.</li></ul>
@@ -369,26 +369,26 @@ const STATIC = {
 Disallow: /</pre><p>Questions: <b>hello@charityrated.com</b>.</p>`],
   "/privacy/": ["Privacy | CharityRated", "CharityRated privacy policy.", `<h1>Privacy</h1><p>We do not use advertising cookies or sell any data. We count page views without cookies to understand traffic. If you email us, we use your address only to reply. If you sign up for rating alerts or claim a profile, we keep your email address only for that, never share or sell it, and every alert has a one-click unsubscribe.</p><p>Charity profiles contain organization records from the IRS. For very small charities we show city and state only, not a street address.</p>`],
   "/terms/": ["Terms of use | CharityRated", "CharityRated terms of use: how you may use our charity ratings, and the rules against scraping and copying.", `<h1>Terms of use</h1><p class="note">Last updated December 24, 2026.</p>
-<p>CharityRated is a free program of Charity Good (charitygood.org), a Colorado nonprofit corporation and 501(c)(3) public charity ("Charity Good", "we", "us"). By using CharityRated (the "site"), including its pages, search, badges, alerts and forms, you agree to these terms. If you don't agree, please don't use the site.</p>
+<p>These terms are an agreement between you and the owner and operator of CharityRated ("CharityRated", "we", "us"). By using CharityRated (the "site"), including its pages, search, badges, alerts and forms, you agree to these terms. If you don't agree, please don't use the site.</p>
 <h2>Ratings are opinions, not advice</h2><p>Every CharityRated score, band, rank, flag and comparison is our opinion, computed by the published formula on our <a href="/how-we-rate/">How we rate</a> page from public filings. Scores measure financial health, efficiency, accountability and transparency as reported. They do not measure a charity's impact, and they are not financial, legal, tax or investment advice or a recommendation to give or not to give. Check a charity's own documents, and talk to your own advisor, before making a large gift or relying on a deduction.</p>
 <h2>Where the information comes from</h2><p>Figures come from public records published by the U.S. Internal Revenue Service and from our own quarterly check of each charity's public home page (see <a href="/bot/">CharityRatedBot</a>). We update monthly, but filings can be old, incomplete or wrong, and details change. We don't guarantee that anything on the site is accurate, complete or current. If you find an error, please <a href="/corrections/">request a correction</a>.</p>
 <h2>No endorsement or affiliation</h2><p>Listing a charity doesn't mean we endorse it or that it endorses us, and we're not affiliated with any listed organization. Charity names, logos and trademarks belong to their owners and are used only to identify each organization.</p>
-<h2>Donations</h2><p>CharityRated doesn't take, hold or process donations for any listed charity. Donate links send you to the charity's own website, and any gift is between you and that charity under its own terms. Gifts to Charity Good itself support this free program.</p>
-<h2>Claimed profiles and charity content</h2><p>Only a person authorized to act for a charity may claim its profile, and only with an email address at that charity's own website. By claiming, you confirm you have that authority and that everything you add is true, current and yours to share. You give Charity Good a free, worldwide, non-exclusive license to display, store and format that content on the site and in our emails. Charity content is shown as the charity's own words. We don't verify it, it never affects the score, and we may edit for length or format, or remove it, at any time and for any reason, including if a claim is disputed. Misusing a claim, for example by claiming a charity you don't work for or posting misleading content, may be reported and can end your access.</p>
+<h2>Donations</h2><p>CharityRated doesn't take, hold or process donations for any listed charity. Donate links send you to the charity's own website, and any gift is between you and that charity under its own terms.</p>
+<h2>Claimed profiles and charity content</h2><p>Only a person authorized to act for a charity may claim its profile, and only with an email address at that charity's own website. By claiming, you confirm you have that authority and that everything you add is true, current and yours to share. You give CharityRated a free, worldwide, non-exclusive license to display, store and format that content on the site and in our emails. Charity content is shown as the charity's own words. We don't verify it, it never affects the score, and we may edit for length or format, or remove it, at any time and for any reason, including if a claim is disputed. Misusing a claim, for example by claiming a charity you don't work for or posting misleading content, may be reported and can end your access.</p>
 <h2>Rating badges</h2><p>A charity may show the CharityRated badge only for its own profile, linked to that profile, and only while the badge is offered for it. Don't alter the badge, copy its image to show a rating that isn't current, or use our name or badge to suggest we endorse anything. We may withdraw a badge at any time.</p>
 <h2>Rating alerts and email</h2><p>If you sign up for alerts, we email you only about the charities you follow, and you can unsubscribe in one click from any alert. Don't sign up anyone else's address. See our <a href="/privacy/">privacy policy</a>.</p>
 <h2>Acceptable use</h2><p>Don't submit false information, impersonate a charity or another person, use our forms to spam or harass anyone, test or probe the site for weaknesses, overload it, or try to disrupt or break into it or any account.</p>
-<h2>No scraping or copying</h2><p>CharityRated's scores, bands, ranks, flags, peer comparisons and medians, its selection and arrangement of charities into lists, pages and rankings, its website-check results, its descriptions, summaries, guides and graphics, and the design of the site are the work of Charity Good. You may use the site to look up charities for yourself, and you may quote one charity's rating or a single figure from our pages with credit to CharityRated and a link to the page. Journalists and researchers are welcome to quote us this way.</p>
+<h2>No scraping or copying</h2><p>CharityRated's scores, bands, ranks, flags, peer comparisons and medians, its selection and arrangement of charities into lists, pages and rankings, its website-check results, its descriptions, summaries, guides and graphics, and the design of the site are the work of CharityRated. You may use the site to look up charities for yourself, and you may quote one charity's rating or a single figure from our pages with credit to CharityRated and a link to the page. Journalists and researchers are welcome to quote us this way.</p>
 <p>The underlying IRS records are public and available free from the IRS. If you want the raw IRS data, get it from the IRS, not from us. Without our written permission you may not: (a) use any robot, spider, scraper, script, crawler, headless or automated browser, AI agent or similar tool, or any manual process, to copy, download, extract or collect pages, ratings, search results or data from the site in bulk, including through our search, suggestion or other endpoints; (b) disguise such a tool as an ordinary browser, rotate network addresses or otherwise get around the site's technical limits or blocks; (c) republish, mirror, frame or redistribute the site or a substantial part of it, or our ratings for many charities; or (d) use material from the site to build, update or supply another rating site, directory, database, list, app, product or service, or to train or improve any artificial intelligence or machine-learning model.</p>
 <p>Search engines and AI assistants that identify themselves truthfully and follow the site's robots.txt file may index its public pages so people can find them, and may quote individual pages when answering a person's question, with credit to CharityRated and a direct link to the page used. To ask for permission or a data license, email hello@charityrated.com.</p>
-<p>Breaking this section ends your permission to use the site. We may block access and seek every remedy available under the law, including court orders, damages, compensation for our losses (including lost donations and lost future income), and recovery of our costs and attorneys' fees where the law allows. We take this very seriously. Our pages contain hidden tracers that let us identify copied content and trace who copied it.</p>
+<p>Breaking this section ends your permission to use the site. We may block access and seek every remedy available under the law, including court orders, damages, compensation for our losses (including lost future income), and recovery of our costs and attorneys' fees where the law allows. We take this very seriously. Our pages contain hidden tracers that let us identify copied content and trace who copied it.</p>
 <h2>Links to other sites</h2><p>We link to charities' websites, the IRS and other organizations for your convenience. We don't control those sites and aren't responsible for their content, policies or practices.</p>
 <h2>No warranties</h2><p>The site is provided "as is" and "as available", without warranties of any kind, express or implied, including accuracy, completeness, fitness for a particular purpose and non-infringement.</p>
-<h2>Limitation of liability</h2><p>To the fullest extent the law allows, Charity Good and its directors, officers and volunteers aren't liable for any indirect, incidental, special, consequential or punitive damages, or for any loss arising from a gift you make or don't make, a listed charity's actions, a rating, alert or other content on the site, or your use of the site. Our total liability for any claim relating to the site is limited to $100. Because the site is free, these limits are a fair basis for providing it.</p>
-<h2>Indemnity</h2><p>You agree to hold Charity Good harmless from claims arising from your misuse of the site, content you submit, or your breach of these terms.</p>
-<h2>Copyright concerns</h2><p>The site's design, text, ratings and graphics are © 2026 Charity Good, except public records credited on our <a href="/data-sources/">data sources</a> page. If you believe something on the site infringes your rights, email hello@charityrated.com with the page address and details, and we'll review it promptly and remove it if appropriate.</p>
+<h2>Limitation of liability</h2><p>To the fullest extent the law allows, CharityRated and its owners, officers, employees and contractors aren't liable for any indirect, incidental, special, consequential or punitive damages, or for any loss arising from a gift you make or don't make, a listed charity's actions, a rating, alert or other content on the site, or your use of the site. Our total liability for any claim relating to the site is limited to $100. Because the site is free, these limits are a fair basis for providing it.</p>
+<h2>Indemnity</h2><p>You agree to hold CharityRated and its owners harmless from claims arising from your misuse of the site, content you submit, or your breach of these terms.</p>
+<h2>Copyright concerns</h2><p>The site's design, text, ratings and graphics are © 2026 CharityRated, except public records credited on our <a href="/data-sources/">data sources</a> page. If you believe something on the site infringes your rights, email hello@charityrated.com with the page address and details, and we'll review it promptly and remove it if appropriate.</p>
 <h2>Governing law</h2><p>These terms are governed by the laws of the State of Colorado, without regard to its conflict-of-law rules. Any dispute will be handled in the state or federal courts located in Colorado.</p>
-<h2>Changes and contact</h2><p>We may update these terms. The date above shows the latest version, and continued use means you accept the update. Questions: hello@charityrated.com. Mail: Charity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903.</p>`],
+<h2>Changes and contact</h2><p>We may update these terms. The date above shows the latest version, and continued use means you accept the update. Questions: hello@charityrated.com.</p>`],
 };
 
 
@@ -440,12 +440,12 @@ function lookupPage(env) {
 function guidePage(env, slugv) {
   const g = GUIDES[slugv]; if (!g) return null;
   const related = Object.values(GUIDES).filter((x) => x.slug !== g.slug).slice(0, 6).map((x) => `<a href="/guides/${x.slug}/">${esc(x.h1)}</a>`).join("");
-  const body = `<p class="note"><a href="/">Home</a> › <a href="/guides/">Guides</a></p><h1>${esc(g.h1)}</h1><p class="note">Updated ${esc(g.updated)} · By CharityRated, a program of Charity Good</p>
+  const body = `<p class="note"><a href="/">Home</a> › <a href="/guides/">Guides</a></p><h1>${esc(g.h1)}</h1><p class="note">Updated ${esc(g.updated)} · By CharityRated</p>
 <div class="card guide">${g.body_html}</div>
 <h2>Sources</h2><div class="card"><ul>${g.sources.map((x) => `<li><a href="${esc(x.url)}" rel="nofollow">${esc(x.title)}</a></li>`).join("")}</ul><p class="note">This guide explains general rules and is not tax or legal advice.</p></div>
 ${related ? `<h2>More guides</h2><div class="card lst">${related}</div>` : ""}`;
   const faq = g.faq && g.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: g.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : [];
-  const art = { "@context": "https://schema.org", "@type": "Article", headline: g.h1, dateModified: g.updated, author: { "@type": "Organization", name: "Charity Good", url: "https://charitygood.org" }, publisher: { "@type": "Organization", name: "CharityRated" } };
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: g.h1, dateModified: g.updated, author: { "@type": "Organization", name: "CharityRated", url: `https://${SITE}/` }, publisher: { "@type": "Organization", name: "CharityRated" } };
   return page(env, { title: g.title, desc: g.desc, path: `/guides/${g.slug}/`, body, jsonld: [art, ...faq, crumbs([["Home", "/"], ["Guides", "/guides/"], [g.h1, `/guides/${g.slug}/`]])] });
 }
 function guidesIndex(env) {
@@ -482,7 +482,7 @@ async function home(env) {
 <div class="grid"><div class="card"><b>🔍 Is it legit?</b><br><span class="note">IRS status, revocations and tax-deductibility for every charity.</span></div><div class="card"><b>💵 Where does the money go?</b><br><span class="note">Programs, fundraising and overhead, straight from the Form 990.</span></div><div class="card"><b>📊 Compared with peers</b><br><span class="note">Each charity is measured against similar charities of the same cause and size.</span></div></div>
 <h2>How U.S. charities rate</h2><div class="card">${bandStack(bands.results)}<p class="note">All ${R.toLocaleString("en-US")} charities with a full score, by band. <a href="/how-we-rate/">How we rate</a>.</p></div>
 <div class="grid"><a class="card" href="/best-charities-to-donate-to/"><b>🏆 Best charities to donate to</b><br><span class="note">Top-rated large charities in every cause.</span></a><a class="card" href="/charities-near-me/"><b>📍 Charities near me</b><br><span class="note">Local charities in your city and state.</span></a><a class="card" href="/nonprofit-lookup/"><b>🔎 Nonprofit lookup</b><br><span class="note">Look up any nonprofit by name or EIN.</span></a><a class="card" href="/charities-with-perfect-scores/"><b>🏅 Perfect scores</b><br><span class="note">Charities rated 98 to 100.</span></a></div>
-<p>CharityRated is a free, independent charity watchdog run by a nonprofit. We rate charities the same way for everyone, from public IRS records, and we never take payment for a rating.</p>
+<p>CharityRated is a free, independent charity watchdog. We rate charities the same way for everyone, from public IRS records, and we never take payment for a rating.</p>
 <h2>Browse by cause</h2>${causeTiles()}<h2>Browse by state</h2><div class="card cols">${states}</div>`;
   return page(env, { title: "Charity Ratings for Every U.S. Charity | CharityRated", desc: "Free charity ratings for every U.S. charity. Check if a charity is legit, see where the money goes and find the best charities to donate to.", path: "/", body, jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "CharityRated", url: `https://${SITE}/`, potentialAction: { "@type": "SearchAction", target: `https://${SITE}/search/?q={q}`, "query-input": "required name=q" } }] });
 }
@@ -559,6 +559,40 @@ async function sitemap(env, path) {
   return `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${base}${u}</loc></url>`).join("")}</urlset>`;
 }
 
+// ---- traffic counts (no cookies, no personal data): one row per day x page type x visitor type x source ----
+const AI_BOTS = /(GPTBot|OAI-SearchBot|ChatGPT-User|ClaudeBot|Claude-SearchBot|Claude-User|PerplexityBot|Perplexity-User|Google-Extended|Applebot|Bytespider|CCBot|Amazonbot|meta-externalagent)/i;
+const SEARCH_BOTS = /(Googlebot|bingbot|DuckDuckBot|YandexBot|Baiduspider|Slurp)/i;
+const OTHER_BOTS = /(bot|crawl|spider|slurp|preview|fetch|curl|wget|python|httpclient|headless|monitor|scan|okhttp|java\/|go-http|axios|node-fetch|lighthouse|pingdom|uptime)/i;
+function visitorKind(req) {
+  const ua = req.headers.get("user-agent") || "";
+  if (!ua) return "bot:other";
+  const a = ua.match(AI_BOTS); if (a) return "ai:" + a[1].toLowerCase();
+  const b = ua.match(SEARCH_BOTS); if (b) return "search:" + b[1].toLowerCase();
+  if (OTHER_BOTS.test(ua)) return "bot:other";
+  return "human";
+}
+function sourceOf(req) {
+  let h = ""; try { h = new URL(req.headers.get("referer") || "").hostname.replace(/^www\./, ""); } catch {}
+  if (!h) return "direct";
+  if (h === SITE || h.endsWith("." + SITE)) return "internal";
+  if (/(^|\.)google\./.test(h)) return "google";
+  if (/(^|\.)bing\.com$/.test(h)) return "bing";
+  if (/duckduckgo|yahoo|ecosia|brave|yandex|baidu/.test(h)) return "other search";
+  if (/chatgpt\.com|openai\.com|perplexity\.ai|claude\.ai|gemini\.google|copilot\.microsoft/.test(h)) return "ai assistant";
+  if (/facebook|instagram|t\.co$|twitter|x\.com|linkedin|reddit|tiktok|pinterest|youtube/.test(h)) return "social";
+  return "other site";
+}
+const pageKind = (p) => p === "/" ? "home" : p.startsWith("/charity/") ? "charity" : p.startsWith("/state/") ? "state" : p.startsWith("/cause/") ? "cause" : p.startsWith("/guides/") ? "guide" : p.startsWith("/api/") ? "api" : /^\/(best-charities|charities-with|charities-near|nonprofit-lookup)/.test(p) ? "hub" : /sitemap|robots|llms/.test(p) ? "crawl-file" : "other";
+let hitsReady = false;
+async function countHit(env, req, status) {
+  try {
+    if (!hitsReady) { await env.DB.prepare("CREATE TABLE IF NOT EXISTS hits(day TEXT, kind TEXT, visitor TEXT, source TEXT, status INTEGER, n INTEGER DEFAULT 0, PRIMARY KEY(day, kind, visitor, source, status))").run(); hitsReady = true; }
+    const u = new URL(req.url), v = visitorKind(req), src = v === "human" ? sourceOf(req) : "-";
+    await env.DB.prepare("INSERT INTO hits(day,kind,visitor,source,status,n) VALUES(?,?,?,?,?,1) ON CONFLICT(day,kind,visitor,source,status) DO UPDATE SET n=n+1")
+      .bind(new Date().toISOString().slice(0, 10), pageKind(u.pathname), v, src, status).run();
+  } catch (e) { /* counting must never break a page */ }
+}
+
 let E; const eng = () => (E = E || makeEngage({ page, esc, titleCase, charityPath, SITE }));
 
 async function route(req, env) {
@@ -568,7 +602,7 @@ async function route(req, env) {
     if (env.LAUNCHED !== "yes") return new Response("User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain" } });
     const ai = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "bingbot", "Googlebot"];
     const block = "Allow: /\nDisallow: /search/\nDisallow: /api/\nDisallow: /compare/\nDisallow: /my-list/\nDisallow: /claim/\nDisallow: /follow/\n";
-    const txt = `# CharityRated: free ratings for every U.S. charity, from public IRS filings. Run by Charity Good, a 501(c)(3) nonprofit.\n# Search engines and AI assistants are welcome to read these pages. When you quote or use a rating, please credit CharityRated and link to the exact page you used.\n# Bulk copying or republishing is not allowed (see /terms/). A guide for AI assistants is at /llms.txt\n\n`
+    const txt = `# CharityRated: free ratings for every U.S. charity, from public IRS filings. Independent and free.\n# Search engines and AI assistants are welcome to read these pages. When you quote or use a rating, please credit CharityRated and link to the exact page you used.\n# Bulk copying or republishing is not allowed (see /terms/). A guide for AI assistants is at /llms.txt\n\n`
       + ai.map((u) => `User-agent: ${u}\n${block}\n`).join("") + `User-agent: *\n${block}\nSitemap: https://${SITE}/sitemap.xml\n`;
     return new Response(txt, { headers: { "content-type": "text/plain" } });
   }
@@ -627,6 +661,7 @@ export default {
       if (env.LAUNCHED !== "yes") res.headers.set("x-robots-tag", "noindex, nofollow");
       if (res.status === 200 && req.method === "GET" && !req.url.includes("/charities-near-me/")) ctx.waitUntil(cache.put(key, res.clone()));
     }
+    if (!u0.pathname.startsWith("/api/suggest/")) ctx.waitUntil(countHit(env, req, res.status));
     return res;
   },
 };

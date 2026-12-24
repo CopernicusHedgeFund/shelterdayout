@@ -31,7 +31,7 @@ export function makeEngage(H) {
 <table width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#fff;border:1px solid #e3e7ec;border-radius:12px"><tr><td style="padding:18px 24px;border-bottom:4px solid #1b6b5a"><a href="${base}/" style="text-decoration:none;font-size:22px;font-weight:800;color:#1d2430">Charity<span style="color:#1b6b5a">Rated</span></a></td></tr>
 <tr><td style="padding:24px;color:#1d2430;font-size:15px;line-height:1.55"><h1 style="font-size:21px;margin:0 0 12px">${esc(title)}</h1>${paras.map((p) => `<p style="margin:0 0 12px">${p}</p>`).join("")}
 ${button ? `<p style="margin:18px 0"><a href="${esc(button[1])}" style="display:inline-block;background:#1b6b5a;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700">${esc(button[0])}</a></p>` : ""}</td></tr>
-<tr><td style="padding:14px 24px;background:#f9fbfa;color:#5d6673;font-size:12px;border-top:1px solid #e3e7ec">${footer || ""}CharityRated is a free program of Charity Good, a 501(c)(3) public charity. Ratings come from public IRS filings.</td></tr></table></td></tr></table></body></html>`;
+<tr><td style="padding:14px 24px;background:#f9fbfa;color:#5d6673;font-size:12px;border-top:1px solid #e3e7ec">${footer || ""}CharityRated is free and independent. Ratings come from public IRS filings.</td></tr></table></td></tr></table></body></html>`;
   }
 
   async function send(env, kind, to, subject, html, text, extra = {}) {

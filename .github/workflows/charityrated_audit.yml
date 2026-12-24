@@ -1,0 +1,20 @@
+name: charityrated audit
+# Crawls the live charityrated.com and checks every page it reaches (status, links, titles, descriptions, canonical, JSON-LD).
+# Runs on demand and on the 5th of each month after the data refresh.
+on:
+  workflow_dispatch:
+    inputs:
+      pages: { description: "max pages", default: "3000" }
+  schedule:
+    - cron: "41 9 5 * *"
+permissions: { contents: read }
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q aiohttp
+      - run: python3 charityrated/tools/audit.py ${{ github.event.inputs.pages || '3000' }}
+      - uses: actions/upload-artifact@v4
+        with: { name: audit, path: audit.json }
