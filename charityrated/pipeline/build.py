@@ -8,10 +8,11 @@ Privacy rules (Master Plan, Data sources and legal rules):
 - Street address is kept ONLY for full 990 / 990-EZ filers (organizations with staff and offices). Small postcard filers
   get city + state only, because their address is often a volunteer's home. The 'in care of' name is never kept.
 - No people's names are stored in this step."""
-import csv, glob, io, json, os, re, sqlite3, statistics, sys, time, zipfile
+import csv, gc, glob, io, json, os, re, sqlite3, statistics, sys, time, zipfile
 from collections import Counter, defaultdict
 
 RAW = os.environ.get("RAW", "/tmp/cr/raw"); os.makedirs("out", exist_ok=True)
+csv.field_size_limit(1 << 30)
 DB = "out/charities.db"
 if os.path.exists(DB): os.remove(DB)
 con = sqlite3.connect(DB); cur = con.cursor()
@@ -53,7 +54,8 @@ def zrows(name):
             if first.strip(): break
     delim = "|" if first.count("|") > first.count(",") else ("\t" if first.count("\t") > first.count(",") else ",")
     with z.open(m) as fh:
-        for row in csv.reader(io.TextIOWrapper(fh, encoding="latin-1", newline=""), delimiter=delim):
+        rd = csv.reader(io.TextIOWrapper(fh, encoding="latin-1", newline=""), delimiter=delim, quoting=csv.QUOTE_NONE if delim == "|" else csv.QUOTE_MINIMAL)
+        for row in rd:
             if row and any(c.strip() for c in row): yield row
 
 # ---------- 2. Pub 78 (eligible to receive tax-deductible gifts) and auto-revocation list ----------
@@ -147,6 +149,9 @@ for xp in xml_files:
             years[ein][tp] = d
 for ein, ys in years.items():
     tp = max(ys); latest[ein] = ys[tp]
+    for k in list(ys):   # older years: keep only what the trend chart needs (memory)
+        if k != tp: ys[k] = {"revenue": ys[k].get("revenue"), "expenses": ys[k].get("expenses")}
+gc.collect()
 stats["xml_files"] = len(xml_files); stats["xml_returns"] = xml_ct; stats["orgs_with_xml"] = sum(1 for d in latest.values() if d.get("src") == "xml")
 
 # ---------- 4. Small-charity postcards (990-N): filing year + the website the charity gave, nothing else ----------
@@ -243,6 +248,7 @@ CREATE TABLE charity(ein TEXT PRIMARY KEY, name TEXT, city TEXT, state TEXT, zip
   voting_members REAL, independent_members REAL, audited INTEGER, coi_policy INTEGER, whistleblower INTEGER, doc_retention INTEGER, peer_prog_share REAL);
 """)
 bands = Counter(); depth_ct = Counter(); by_state = Counter(); idx_ct = Counter(); rows = []
+INS = f"INSERT INTO charity VALUES ({','.join('?'*48)})"
 for ein, o in orgs.items():
     f = latest.get(ein)
     if f and f["form"] == "990": depth = "Full"
@@ -271,8 +277,9 @@ for ein, o in orgs.items():
                  json.dumps([[tp, y.get("revenue"), y.get("expenses")] for tp, y in sorted(years.get(ein, {}).items())]) if years.get(ein) else None,
                  F.get("voting_members"), F.get("independent_members"), *[(int(yes(F[k])) if k in F and F[k] not in (None, "") else None) for k in ("audited", "coi_policy", "whistleblower", "doc_retention")],
                  peer_med.get(peer_key(o, F)) if F and F.get("form") == "990" else None))
+    if len(rows) >= 50000: cur.executemany(INS, rows); rows = []
     bands[b] += 1; depth_ct[depth] += 1; by_state[o["state"]] += 1; idx_ct[indexable] += 1
-cur.executemany(f"INSERT INTO charity VALUES ({','.join('?'*48)})", rows); con.commit()
+cur.executemany(INS, rows); rows = []; con.commit()
 # Release order for batch indexing: Full filers largest first, then Basic filers largest first (research check, Dec 23 2026).
 cur.execute("""UPDATE charity SET release_rank = (SELECT rk FROM (SELECT ein e, ROW_NUMBER() OVER (ORDER BY (depth='Full') DESC, revenue DESC) rk
   FROM charity WHERE indexable=1) WHERE e=charity.ein) WHERE indexable=1""")
