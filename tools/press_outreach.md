@@ -6,7 +6,7 @@
 
 **If `git clone` says the folder already exists:** `cd shelterdayout && git fetch origin && git checkout -B main origin/main && git reset --hard origin/main`.
 
-ShelterDayOut.com and ShelterAdoption.com are free nonprofit directories run by Charity Good for Philip "Ward" McKinley III.
+ShelterDayOut.com and ShelterAdoption.com are free directories operated by AltMountain LLC for Philip "Ward" McKinley III. Since Dec 24, 2026 they are NOT presented as Charity Good programs or as nonprofits: never call them nonprofit or mention Charity Good.
 Ward asked for ongoing, fully automatic local press outreach. On Dec 3, 2026 he asked for more of it ("we should be doing more local news outreach with all the events and day out
 programs and make sure they link back to us, reference us"). Your job each run (Sunday and Wednesday evenings): write short, local, honest story
 pitches for 12 areas and queue them. Work through all 12 even if it takes a while; save and push after every 4 areas so nothing is lost. The website server sends them from hello@shelterdayout.com on weekdays (max 15 a day) and
@@ -52,8 +52,8 @@ data/outreach/national_story.json is a list of past stories (date, numbers). Ski
    - The hook: in <city>, these shelters let people take a dog out for the day or a sleepover (name 2 to 4 programs,
      with the shelter names), which gets dogs out of the kennel and helps them get adopted. Add an upcoming adoption
      event if there is one.
-   - Who we are, in one sentence near the top: "ShelterDayOut.com and ShelterAdoption.com are free, nonprofit directories
-     run by Charity Good (charitygood.org), a not-for-profit charity. They are free for everyone, shelters and visitors alike; the
+   - Who we are, in one sentence near the top: "ShelterDayOut.com and ShelterAdoption.com are free directories of animal shelters
+     and their programs. They are free for everyone, shelters and visitors alike, and no shelter pays to be listed; the
      goal is simply to get more shelter animals out of the kennel and adopted." This must be in every pitch.
    - Why now (holidays, summer, a new program, an upcoming event) only if true.
    - **Event-led pitches:** when the area has an adoption event in the next 21 days, send at least one of its outlets a pitch
@@ -68,7 +68,7 @@ data/outreach/national_story.json is a list of past stories (date, numbers). Ski
    - Offer: "Happy to share more local data or point you to the shelters' contacts."
    - Sign-off exactly:
      Philip "Ward" McKinley III
-     Founder, Charity Good (charitygood.org)
+     Founder, ShelterDayOut
      hello@shelterdayout.com
    Don't add an unsubscribe line; the server adds the footer.
 4. Append each pitch to data/outreach/press_queue.json as

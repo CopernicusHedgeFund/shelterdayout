@@ -4,7 +4,7 @@ Ward, Dec 8 2026: "you should monitor and reply the same way you do for the shel
 its own address, hello@petrescuenearme.com ("the email should be monitored and autorespond to fixes, sign ups etc like the
 shelter sites"). The contact form, the address printed on the site's pages, and replies to the "you're listed" emails all
 arrive there. It is piped into the same inbox queue as shelter mail; the server tags these items PetRescueNearMe and sends the
-answer from hello@petrescuenearme.com, signed "PetRescueNearMe (a free directory run by Charity Good)". Form mail has a subject
+answer from hello@petrescuenearme.com, signed "PetRescueNearMe (a free directory)". Form mail has a subject
 starting `[PetRescueNearMe]` and a Reply-To of the sender.
 
 How the inbox task treats a PetRescueNearMe item (form mail, direct mail to the address, or a reply to a "you're listed" email; same tone and privacy rules as shelter mail):

@@ -81,7 +81,7 @@ if ($item) {
     $brandTags = $site === 'adopt' ? ['#shelteradoption', '#adoptdontshop', '#adoptashelterpet', '#rescuepets', '#shelterpets']
                                    : ['#shelterdayout', '#dogdayout', '#shelterdogs', '#rescuedogs', '#adoptdontshop'];
     $tags = [];
-    foreach (array_merge([$brandTags[0]], preg_split('/\s+/', trim($item['tags'] ?? '')), array_slice($brandTags, 1), ['#charitygood']) as $t) {
+    foreach (array_merge([$brandTags[0]], preg_split('/\s+/', trim($item['tags'] ?? '')), array_slice($brandTags, 1)) as $t) {
         if ($t !== '' && $t[0] === '#' && !in_array(strtolower($t), array_map('strtolower', $tags))) $tags[] = $t;
     }
     $tagLine = implode(' ', array_slice($tags, 0, 9));

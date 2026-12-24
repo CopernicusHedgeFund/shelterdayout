@@ -91,7 +91,7 @@ if ($form === 'request') {
         send($email, 'Your outing request for ' . $L['org'],
             "Hi " . $fields['name'] . ",\n\nThanks for asking to take a dog out from " . $L['org'] . " (" . $L['city'] . ", " . $L['state'] . ").\n\n"
             . "This shelter doesn't run a day-out program yet, so we don't forward requests one at a time. Once a month we send each shelter a note telling them how many people want to take their dogs out, with each person's name and contact details and a free guide to starting a program. If they start one, they may contact you directly.\n\n"
-            . "Your request:\n" . $summary . "\n\nIn the meantime, see programs you can join now at https://shelterdayout.com/\n\n" . BRAND . " (shelterdayout.com)\nCharity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n", SITE_EMAIL);
+            . "Your request:\n" . $summary . "\n\nIn the meantime, see programs you can join now at https://shelterdayout.com/\n\n" . BRAND . " (shelterdayout.com)\nAltMountain LLC, PO Box 2341, Vail, CO 81658\n", SITE_EMAIL);
         back($ok ? 'thanks' : 'oops');
     }
     $to = array_values(array_filter(array_unique(array_merge(
@@ -115,8 +115,8 @@ if ($form === 'request') {
         . "Free badge for your website: https://shelterdayout.com/for-shelters/badge/?listing=" . $listing . "\n"
         . "To stop receiving requests, reply STOP.\n\n"
         . "ShelterDayOut.com - https://shelterdayout.com\n"
-        . "A free program of Charity Good (charitygood.org). Sister site: ShelterAdoption.com - https://shelteradoption.com\n"
-        . "Charity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n";
+        . "A free directory. Sister site: ShelterAdoption.com - https://shelteradoption.com\n"
+        . "PO Box 2341, Vail, CO 81658\n";
     $html = sdo_html_email([
         'kicker' => 'New outing request from ShelterDayOut.com',
         'title' => $name . ' wants to take one of your animals out!',
@@ -145,7 +145,7 @@ if ($form === 'request') {
     }
     // Confirmation to the requester.
     send($email, 'Your outing request to ' . $L['org'],
-        "Hi " . $name . ",\n\nYour outing request " . ($ok ? 'was sent' : 'is on its way') . " to " . $L['org'] . " (" . $L['city'] . ", " . $L['state'] . "). The shelter will reply to you directly. Shelters are busy, so if you don't hear back in a few days, call them or use the sign-up link on their listing.\n\nYour request:\n" . $summary . "\n\nThanks for helping shelter animals!\n" . BRAND . " (shelterdayout.com)\nCharity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n", SITE_EMAIL);
+        "Hi " . $name . ",\n\nYour outing request " . ($ok ? 'was sent' : 'is on its way') . " to " . $L['org'] . " (" . $L['city'] . ", " . $L['state'] . "). The shelter will reply to you directly. Shelters are busy, so if you don't hear back in a few days, call them or use the sign-up link on their listing.\n\nYour request:\n" . $summary . "\n\nThanks for helping shelter animals!\n" . BRAND . " (shelterdayout.com)\nAltMountain LLC, PO Box 2341, Vail, CO 81658\n", SITE_EMAIL);
     back(($ok || $held) ? 'thanks' : 'oops');
 }
 

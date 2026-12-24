@@ -15,7 +15,7 @@ Also used by the QUARTERLY full sweeps (the 6th of February, May, August and Nov
 everything below the same way, but write "quarterly" instead of "round 5" in commit messages, set "checked" to the current
 month and year, and add events through the end of the second month after the current one (this replaces the fixed "through March 31, 2027" date in Pass A). Pass B (new shelters) is required in quarterly runs: do it for every state in your scope.
 
-ShelterDayOut.com and ShelterAdoption.com are free shelter directories run by Charity Good for Philip "Ward" McKinley III.
+ShelterDayOut.com and ShelterAdoption.com are free shelter directories operated by AltMountain LLC for Philip "Ward" McKinley III.
 This is the last big national pass and the foundation for both sites, so be thorough. Your trigger message names your
 SCOPE (states, sometimes a city range). Work in the cloud without asking questions.
 

@@ -1,7 +1,7 @@
 """Shop page for both sites (Ward, Dec 1 2026: "add a shop menu also for both sites so we can become an
-affiliate later on for income for Charity Good").
+affiliate later on").
 
-Today every link is an ordinary, unpaid link to a store search. When Charity Good is accepted into an
+Today every link is an ordinary, unpaid link to a store search. When the site is accepted into an
 affiliate program, set AFFILIATE below (one place) and the disclosure line changes on its own.
 """
 from html import escape
@@ -68,11 +68,11 @@ def shop_page(site, brand):
     """site: 'dayout' or 'adopt'. Returns (title, description, body html)."""
     rel = "sponsored noopener" if AFFILIATE else "nofollow noopener"
     if AFFILIATE:
-        note = (f"When you buy through these links, {STORE} pays a small commission to Charity Good, the 501(c)(3) "
-                f"nonprofit that runs {escape(brand)}. It costs you nothing extra and helps keep this site free.")
+        note = (f"When you buy through these links, {STORE} pays {escape(brand)} a small commission"
+                f". It costs you nothing extra and helps keep this site free.")
     else:
         note = (f"These are ordinary links to {STORE}. We don't earn anything from them today. In the future we may "
-                f"earn a small commission that supports Charity Good, the nonprofit that runs {escape(brand)}, and "
+                f"earn a small commission that helps keep {escape(brand)} running, and "
                 "this note will say so when that happens.")
     parts = [CSS, '<div class="crumbs"><a href="/">Home</a> / Shop</div>', "<h1>Shop: what you need for a shelter pet</h1>",
              '<p class="lede">Short, practical lists for a day out or a new pet. Buy anywhere you like, or ask your local '

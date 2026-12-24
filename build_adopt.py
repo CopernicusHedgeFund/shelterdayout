@@ -118,8 +118,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 <p>{BRAND} is a free directory of animal shelters. We don't place animals or handle adoptions; each shelter runs its own adoption process. Listings are checked monthly, but details change, so confirm with the shelter before you go.</p>
 <p>Not ready to adopt? <a href="{SDO}/" rel="noopener">ShelterDayOut</a>, our sister site, lists shelters that let you take a dog out for the day.</p>
 <p class="fine">Some shelter locations: &copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, available under the Open Database License. Distances use <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> city data (CC BY 4.0).</p>
-<p>💛 {BRAND} is free to use and always will be. It is run by Charity Good, a 501(c)(3) nonprofit, and needs your support. <a href="https://71f9a67c-ffd4-4eb1-b8d5-8a871022e9d6.paylinks.godaddy.com" rel="noopener" style="font-weight:700;text-decoration:underline">Please donate to help keep it running</a></p>
-<p>{BRAND} is a program of <a href="https://charitygood.org" rel="noopener">Charity Good</a>. &copy; {date.today().year} Charity Good. All rights reserved. Scraping or copying this site's content is not allowed; see <a href="/terms/#no-scraping">Terms</a>.</p>
+<p>{BRAND} is operated by AltMountain LLC. &copy; {date.today().year} AltMountain LLC. All rights reserved. Scraping or copying this site's content is not allowed; see <a href="/terms/#no-scraping">Terms</a>.</p>
 </div></footer>
 <script>(function(){{try{{var d={{p:location.pathname,r:document.referrer,w:innerWidth}},s=function(e){{d.e=e;var b=JSON.stringify(d);if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{{type:'application/json'}}));else fetch('/api/hit.php',{{method:'POST',body:b,keepalive:true}});}};s(0);document.addEventListener('click',function(v){{var a=v.target&&v.target.closest?v.target.closest('a[href]'):null;if(!a)return;var h=a.href||'';if(/^(mailto|tel):/i.test(h)||(a.host&&a.host!==location.host&&!/shelter(dayout|adoption)\\.com$/i.test(a.host))){{var b=JSON.stringify({{p:location.pathname,o:h.slice(0,300),w:innerWidth}});if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{{type:'application/json'}}));else fetch('/api/hit.php',{{method:'POST',body:b,keepalive:true}});}}}},true);var once=function(){{s(1);['scroll','click','touchstart','keydown','mousemove'].forEach(function(t){{removeEventListener(t,once,true)}})}};['scroll','click','touchstart','keydown','mousemove'].forEach(function(t){{addEventListener(t,once,{{capture:true,passive:true}})}})}}catch(e){{}}}})();</script>
 </body>
@@ -237,7 +236,7 @@ HOME_FAQ = [
     ("Can I spend time with a shelter dog before adopting?", "Often, yes. Many shelters let you take a dog out for the day or host a sleepover. Our sister site <a href=\"" + SDO + "/\">ShelterDayOut</a> lists those programs."),
     ("Where can I find rescue dogs, puppies or kittens near me?", "City and county shelters, humane societies and SPCAs all have rescue dogs, puppies, cats and kittens. Search by your city above; each shelter's website shows who is available today."),
     ("What's the difference between animal control, a humane society and an SPCA?", "Animal control is usually run by a city or county and takes in strays; many also adopt animals out. Humane societies and SPCAs are usually independent nonprofits, despite the shared names. All of them are listed here."),
-    ("Is ShelterAdoption free?", "Yes. It's a free directory run by the nonprofit Charity Good. We don't charge shelters or adopters and we don't handle adoptions."),
+    ("Is ShelterAdoption free?", "Yes. It's a free directory. We don't charge shelters or adopters and we don't handle adoptions."),
 ]
 
 
@@ -264,7 +263,7 @@ def build_home(rows):
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE + "/",
         "potentialAction": {"@type": "SearchAction", "target": SITE + "/?q={search_term_string}", "query-input": "required name=search_term_string"}})
     org_ld = json.dumps({"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": SITE + "/", "logo": SITE + "/assets/og.png",
-        "email": CONTACT, "parentOrganization": {"@type": "NGO", "name": "Charity Good", "url": "https://charitygood.org"}})
+        "email": CONTACT})
     lst = "".join(shelter_li(r) for r in sorted(rows, key=lambda r: (r["state_name"], r["city"], r["org"])))
     (DIST / "assets").mkdir(parents=True, exist_ok=True)
     (DIST / "assets" / "home-list.json").write_text(json.dumps(lst, ensure_ascii=False))
@@ -282,7 +281,6 @@ def build_home(rows):
 <div><b>Monthly</b><span>updated {date.today().strftime("%B %Y")}</span></div>
 </div>
 <p id="impact" hidden style="text-align:center;margin:-12px 0 26px;font-weight:700;color:var(--muted)">🐾 Impact from all our sites: <b id="impact-n" style="font-family:Fredoka,sans-serif;font-size:1.35rem;color:var(--accent)"></b> people used them to reach a shelter or rescue group, and counting</p>
-<p style="text-align:center;margin:-14px auto 26px;max-width:640px;color:var(--muted)">💛 This site is free to use, but it needs your support. <a href="https://71f9a67c-ffd4-4eb1-b8d5-8a871022e9d6.paylinks.godaddy.com" rel="noopener" style="font-weight:700">Please donate to help keep it running</a>. Gifts go to Charity Good, the 501(c)(3) nonprofit behind it.</p>
 <script>fetch('/api/impact.php').then(function(r){{return r.json()}}).then(function(d){{if(d&&d.n>0){{document.getElementById('impact-n').textContent=d.n.toLocaleString('en-US');document.getElementById('impact').hidden=false}}}}).catch(function(){{}});</script>
 <section id="find">
 <h2>Find a shelter</h2>
@@ -898,11 +896,11 @@ def build_intent_pages(rows):
 
 
 def build_static(rows):
-    write("/about/", page(f"About | {BRAND}", f"{BRAND} is a free nationwide directory of animal shelters, run by the nonprofit Charity Good.",
+    write("/about/", page(f"About | {BRAND}", f"{BRAND} is a free nationwide directory of animal shelters.",
         f"""<h1>About {BRAND}</h1><div class="prose">
 <p class="lede">{BRAND} helps people find animal shelters and adopt. We list {len(rows):,} shelters, humane societies and SPCAs across the country, link to each shelter's own adoptable animals, and gather upcoming adoption events.</p>
 <p>We check every state each month: shelters' own websites, government shelter lists and OpenStreetMap. We don't copy pet listings, because shelters update them daily; we send you straight to the source.</p>
-<p>{BRAND} is a program of <a href="https://charitygood.org">Charity Good</a>, a nonprofit, and the sister site of <a href="{SDO}/">ShelterDayOut</a>, the directory of shelter day-out and sleepover programs. It's free for adopters and shelters.</p>
+<p>{BRAND} is the sister site of <a href="{SDO}/">ShelterDayOut</a>, the directory of shelter day-out and sleepover programs. It's free for adopters and shelters.</p>
 <p>Questions or corrections: <a href="mailto:{CONTACT}">{CONTACT}</a>. Run a shelter? <a href="{SDO}/for-shelters/">Update your listing</a>.</p></div>""", "/about/"))
     write("/terms/", page(f"Terms of Use | {BRAND}", f"Terms of use for {BRAND}.", sdo.legal_terms(BRAND, "adopt", CONTACT, SDO), "/terms/"))
     write("/privacy/", page(f"Privacy Policy | {BRAND}", f"Privacy policy for {BRAND}.", sdo.legal_privacy(BRAND, "adopt", CONTACT, SDO), "/privacy/"))

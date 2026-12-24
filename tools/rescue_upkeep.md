@@ -71,7 +71,7 @@ not run through a search engine.
   rescue whose website already sends us visitors; opt-outs and bounces are never emailed.
 - The email: "<org> is listed free on PetRescueNearMe", their page, "reply with fixes or to be removed", one small ask
   to link to the page (link code is in the email; the site has no badge page because its pages are frozen). Signed
-  Philip "Ward" McKinley III, Founder, Charity Good. From hello@petrescuenearme.com (see below).
+  Philip "Ward" McKinley III, Founder, PetRescueNearMe. From hello@petrescuenearme.com (see below).
 - Replies land in the shared inbox and are marked as rescue-site items (tools/rescue_inbox.md). A removal request must
   be honored: take the page out of the live list and the data.
 - Counts: outreach `rescues_emailed` and by_day `rescues` in the traffic snapshot.

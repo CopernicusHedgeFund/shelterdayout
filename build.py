@@ -324,8 +324,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 <p>{BRAND} is a free directory. We don't run outings or handle bookings; each shelter sets its own rules. Listings are checked monthly, but details change, so confirm with the shelter before you go.</p>
 <p>Ready to adopt? <a href="https://shelteradoption.com/" rel="noopener">ShelterAdoption</a>, our sister site, lists every shelter near you plus upcoming adoption events.</p>
 <p class="fine">Some shelter locations: &copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, available under the Open Database License. Distances use <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> city data (CC BY 4.0).</p>
-<p>💛 {BRAND} is free to use and always will be. It is run by Charity Good, a 501(c)(3) nonprofit, and needs your support. <a href="https://71f9a67c-ffd4-4eb1-b8d5-8a871022e9d6.paylinks.godaddy.com" rel="noopener" style="font-weight:700;text-decoration:underline">Please donate to help keep it running</a></p>
-<p>{BRAND} is a program of <a href="https://charitygood.org" rel="noopener">Charity Good</a>. &copy; {date.today().year} Charity Good. All rights reserved. Scraping or copying this site's content is not allowed; see <a href="/terms/#no-scraping">Terms</a>.</p>
+<p>{BRAND} is operated by AltMountain LLC. &copy; {date.today().year} AltMountain LLC. All rights reserved. Scraping or copying this site's content is not allowed; see <a href="/terms/#no-scraping">Terms</a>.</p>
 </div></footer>
 <script>(function(){{try{{var d={{p:location.pathname,r:document.referrer,w:innerWidth}},s=function(e){{d.e=e;var b=JSON.stringify(d);if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{{type:'application/json'}}));else fetch('/api/hit.php',{{method:'POST',body:b,keepalive:true}});}};s(0);document.addEventListener('click',function(v){{var a=v.target&&v.target.closest?v.target.closest('a[href]'):null;if(!a)return;var h=a.href||'';if(/^(mailto|tel):/i.test(h)||(a.host&&a.host!==location.host&&!/shelter(dayout|adoption)\\.com$/i.test(a.host))){{var b=JSON.stringify({{p:location.pathname,o:h.slice(0,300),w:innerWidth}});if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{{type:'application/json'}}));else fetch('/api/hit.php',{{method:'POST',body:b,keepalive:true}});}}}},true);var once=function(){{s(1);['scroll','click','touchstart','keydown','mousemove'].forEach(function(t){{removeEventListener(t,once,true)}})}};['scroll','click','touchstart','keydown','mousemove'].forEach(function(t){{addEventListener(t,once,{{capture:true,passive:true}})}})}}catch(e){{}}}})();</script>
 </body>
@@ -556,7 +555,7 @@ def build_home(rows, all_rows=None):
     top = sorted(cc.items(), key=lambda kv: (-kv[1], kv[0]))[:30]
     city_links = " ".join(f'<a href="/cities/{slugify(c + " " + st)}/">{esc(c)}, {st}</a>' for (c, st), _ in sorted(top, key=lambda kv: kv[0]))
     org_ld = json.dumps({"@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": SITE + "/",
-        "logo": SITE + "/assets/og.png", "email": CONTACT, "parentOrganization": {"@type": "NGO", "name": "Charity Good", "url": "https://charitygood.org"}})
+        "logo": SITE + "/assets/og.png", "email": CONTACT})
     body = f"""<section class="hero">
 <div>
 <h1>Take a shelter dog out <span class="hl">for the day.</span></h1>
@@ -574,7 +573,6 @@ def build_home(rows, all_rows=None):
 <div><b>Monthly</b><span>updated {date.today().strftime("%B %Y")}</span></div>
 </div>
 <p id="impact" hidden style="text-align:center;margin:-12px 0 26px;font-weight:700;color:var(--muted)">🐾 Our impact: <b id="impact-n" style="font-family:Fredoka,sans-serif;font-size:1.35rem;color:var(--accent)"></b> people used our site to find a shelter, and counting</p>
-<p style="text-align:center;margin:-14px auto 26px;max-width:640px;color:var(--muted)">💛 This site is free to use, but it needs your support. <a href="https://71f9a67c-ffd4-4eb1-b8d5-8a871022e9d6.paylinks.godaddy.com" rel="noopener" style="font-weight:700">Please donate to help keep it running</a>. Gifts go to Charity Good, the 501(c)(3) nonprofit behind it.</p>
 <script>fetch('/api/impact.php').then(function(r){{return r.json()}}).then(function(d){{if(d&&d.n>0){{document.getElementById('impact-n').textContent=d.n.toLocaleString('en-US');document.getElementById('impact').hidden=false}}}}).catch(function(){{}});</script>
 <section id="find">
 {filters(True, STATES.keys())}
@@ -918,7 +916,7 @@ def is_dead(u):
     return bool(u) and u in DEAD
 
 
-LEGAL_ORG = "Charity Good"
+LEGAL_ORG = "AltMountain LLC"
 LEGAL_ADDR = "121 South Tejon Street, Suite 900, Colorado Springs, CO 80903"
 
 
@@ -944,7 +942,7 @@ def legal_terms(brand, kind, contact, sdo="https://shelterdayout.com"):
     return f"""<h1>Terms of use</h1>
 <div class="prose">
 <p>Last updated {upd}.</p>
-<p>{brand} is a free program of {LEGAL_ORG} (charitygood.org), a Colorado nonprofit corporation and 501(c)(3) public charity ("{LEGAL_ORG}", "we", "us"). By using {brand} (the "site") you agree to these terms. If you don't agree, please don't use the site.</p>
+<p>{brand} is a free online directory operated by {LEGAL_ORG}, a Colorado limited liability company ("{LEGAL_ORG}", "we", "us"). By using {brand} (the "site") you agree to these terms. If you don't agree, please don't use the site.</p>
 <h2>A free directory, not a service provider</h2>
 <p>{brand} is an information directory. {what} Listing a shelter doesn't mean the shelter endorses us or that we endorse it, and we're not affiliated with any listed organization unless its listing says so.</p>
 <h2>Where the information comes from</h2>
@@ -988,7 +986,7 @@ def legal_privacy(brand, kind, contact, sdo="https://shelterdayout.com"):
     return f"""<h1>Privacy policy</h1>
 <div class="prose">
 <p>Last updated {upd}.</p>
-<p>{brand} is a free program of {LEGAL_ORG} (charitygood.org), a nonprofit. This policy explains what we collect and how we use it.</p>
+<p>{brand} is a free online directory operated by {LEGAL_ORG}. This policy explains what we collect and how we use it.</p>
 <h2>What we collect</h2>
 <p>You can browse {brand} without an account and without giving us any personal information. {forms}</p>
 <p>Our web host keeps standard server logs (such as IP address, browser and pages requested) for security and troubleshooting. To count visits we use our own cookie-free counter: it records the page, the site you came from, your device type and browser family, and a daily anonymous code that can't be traced back to you. It stores no IP address and sets no cookies. One exception protects the directory from being copied: when a visit looks like an automated scraper pretending to be a person, we note the network range it came from (never the full address) so we can block it. The site sets no tracking cookies and uses no advertising trackers.</p>

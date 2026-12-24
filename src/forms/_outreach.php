@@ -16,7 +16,7 @@ const OUTREACH_PRESS_PER_DAY = 15;
 const OUTREACH_RESCUES_PER_DAY = 30;   // petrescuenearme.com "you're listed" notes (Ward, Dec 15 2026: slow)
 const OUTREACH_RESCUES_PER_TICK = 4;
 const OUTREACH_REPEAT_DAYS = 365;   // a shelter that hasn't added the badge gets one friendly re-invite a year
-const OUTREACH_SIGNOFF = "Philip \"Ward\" McKinley III\nFounder, Charity Good";
+const OUTREACH_SIGNOFF = "Philip \"Ward\" McKinley III\nFounder, ShelterDayOut";
 
 function outreach_state(): array { $j = json_decode((string)@file_get_contents(sdo_private() . '/outreach_state.json'), true); return is_array($j) ? $j : []; }
 function outreach_save(array $s): void { @file_put_contents(sdo_private() . '/outreach_state.json', json_encode($s, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE), LOCK_EX); }
@@ -64,12 +64,12 @@ function outreach_mail(string $to, string $subject, string $text, string $html, 
 }
 
 function outreach_footer_text(string $to): string {
-    return "\n\n--\nShelterDayOut.com and ShelterAdoption.com are free programs of Charity Good (charitygood.org), 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903.\n"
+    return "\n\n--\nShelterDayOut.com and ShelterAdoption.com are free directories operated by AltMountain LLC, PO Box 2341, Vail, CO 81658.\n"
          . "We email shelters at most once a year. To stop, reply \"stop\" or use: " . outreach_unsub_url($to);
 }
 function outreach_footer_html(string $to): string {
     return '<p style="margin:26px 0 0;padding-top:14px;border-top:1px solid #eadfce;color:#8a8fa3;font-size:12px;line-height:1.5">'
-        . 'ShelterDayOut.com and ShelterAdoption.com are free programs of <a href="https://charitygood.org" style="color:#8a8fa3">Charity Good</a>, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903. '
+        . 'ShelterDayOut.com and ShelterAdoption.com are free directories operated by AltMountain LLC, PO Box 2341, Vail, CO 81658. '
         . 'We email shelters at most once a year. To stop, reply "stop" or <a href="' . sdo_h(outreach_unsub_url($to)) . '" style="color:#8a8fa3">unsubscribe here</a>.</p>';
 }
 
@@ -84,8 +84,8 @@ function outreach_shelter_email(array $s): array {
     $subject = $again ? "A yearly hello from ShelterDayOut: a free badge for $org's website" : ($prog ? "Your {$s['program']} is featured on ShelterDayOut (free badge for your site)"
                      : "$org is listed free on ShelterAdoption and ShelterDayOut (free badge for your site)");
     $intro = $prog
-        ? "Hi $org team,\n\nWe feature your {$s['program']} on ShelterDayOut.com, a free nonprofit directory that helps people find shelter day-out, field trip and sleepover programs near them. Your shelter is also listed on our sister site, ShelterAdoption.com, which helps people find adoptable pets and adoption events."
-        : "Hi $org team,\n\nYour shelter is listed on ShelterAdoption.com and ShelterDayOut.com, two free nonprofit directories that help people find adoptable pets, adoption events and shelter day-out programs near them.";
+        ? "Hi $org team,\n\nWe feature your {$s['program']} on ShelterDayOut.com, a free directory that helps people find shelter day-out, field trip and sleepover programs near them. Your shelter is also listed on our sister site, ShelterAdoption.com, which helps people find adoptable pets and adoption events."
+        : "Hi $org team,\n\nYour shelter is listed on ShelterAdoption.com and ShelterDayOut.com, two free directories that help people find adoptable pets, adoption events and shelter day-out programs near them.";
     if ($again) $intro .= "\n\nWe check in once a year, in case things have changed on your end.";
     $ask = "Our one big ask: would you add our free badge to your shelter's website? It links straight to your own listing and helps more people in {$s['city']} find your animals. Open your badge page, click \"Copy code\", and paste it into your website (WordPress, Wix, Squarespace and most site builders have an HTML or embed block; there are step-by-step instructions on the page). It takes about 2 minutes, or forward the link to whoever runs your website. Your personal badge pages:\n"
          . "  ShelterDayOut badge: $b1\n  ShelterAdoption badge: $b2\n(Use either one, or both. Stuck? Reply and tell us your website platform and we'll walk you through it.)";
@@ -121,18 +121,18 @@ function outreach_rescue_email(array $s): array {
     $page = "https://petrescuenearme.com/rescue/{$s['slug']}/";
     $where = trim(($s['city'] !== '' ? $s['city'] . ', ' : '') . $s['state']);
     $subject = "$org is listed free on PetRescueNearMe";
-    $intro = "Hi $org team,\n\nYour rescue has a free page on PetRescueNearMe.com, a new nonprofit directory that helps people find dog and cat rescue groups near them and reach the rescue directly to adopt, foster or volunteer.\n\nYour page:\n  $page";
+    $intro = "Hi $org team,\n\nYour rescue has a free page on PetRescueNearMe.com, a new free directory that helps people find dog and cat rescue groups near them and reach the rescue directly to adopt, foster or volunteer.\n\nYour page:\n  $page";
     $fix = "We wrote it from what your own website says, and we would like it to be right. If anything is wrong or out of date (how to adopt, fees, the animals you take, your contact details), just reply to this email and we will fix it. If you would rather not be listed, reply and we will take the page down.";
     $ask = "One small ask: if you find the page useful, a link to it from your website helps people" . ($where !== '' ? " in $where" : '') . " find you. You can paste this into any page, or forward this email to whoever looks after your website:\n\n  <a href=\"$page\">Find us on PetRescueNearMe</a>";
     $close = "It costs you nothing and there is no sign-up. We send adopters straight to you and never take applications or fees ourselves. Thank you for the work you do for the animals.\n\n" . OUTREACH_SIGNOFF;
-    $foot_t = "\n\n--\nPetRescueNearMe.com is a free program of Charity Good (charitygood.org), 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903.\n"
+    $foot_t = "\n\n--\nPetRescueNearMe.com is a free directory operated by AltMountain LLC, PO Box 2341, Vail, CO 81658.\n"
             . "We email a rescue at most once a year. To stop, reply \"stop\" or use: " . outreach_unsub_url($to);
     $text = "$intro\n\n$fix\n\n$ask\n\n$close" . $foot_t;
     $p = fn($t) => '<p style="margin:0 0 14px;color:#2b2d42;font-size:15px;line-height:1.55">' . nl2br(sdo_linkify($t)) . '</p>';
     $html = '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:0;background:#f3faf7;font-family:Helvetica,Arial,sans-serif">'
         . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3faf7"><tr><td align="center" style="padding:24px 12px">'
         . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:2px solid #d5ebe3;border-radius:18px"><tr><td style="padding:26px">'
-        . $p("Hi $org team,\n\nYour rescue has a free page on PetRescueNearMe.com, a new nonprofit directory that helps people find dog and cat rescue groups near them and reach the rescue directly to adopt, foster or volunteer.")
+        . $p("Hi $org team,\n\nYour rescue has a free page on PetRescueNearMe.com, a new free directory that helps people find dog and cat rescue groups near them and reach the rescue directly to adopt, foster or volunteer.")
         . '<p style="margin:0 0 18px;text-align:center"><a href="' . sdo_h($page) . '" style="display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;background:#2a9d8f;color:#ffffff">See your page</a></p>'
         . $p($fix)
         . '<div style="margin:18px 0;padding:16px 18px;background:#f3faf7;border:2px dashed #9fd1c2;border-radius:14px">'
@@ -140,7 +140,7 @@ function outreach_rescue_email(array $s): array {
         . '<div style="font-size:14px;color:#2b2d42;line-height:1.55">If you find the page useful, a link from your website helps people' . ($where !== '' ? ' in ' . sdo_h($where) : '') . ' find you. Paste this into any page, or forward this email to whoever looks after your website:</div>'
         . '<pre style="white-space:pre-wrap;word-break:break-all;background:#ffffff;border:1px solid #d5ebe3;border-radius:8px;padding:10px;font-size:13px;color:#2b2d42;margin:10px 0 0">' . sdo_h('<a href="' . $page . '">Find us on PetRescueNearMe</a>') . '</pre></div>'
         . $p($close)
-        . '<p style="margin:26px 0 0;padding-top:14px;border-top:1px solid #d5ebe3;color:#8a8fa3;font-size:12px;line-height:1.5">PetRescueNearMe.com is a free program of <a href="https://charitygood.org" style="color:#8a8fa3">Charity Good</a>, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903. '
+        . '<p style="margin:26px 0 0;padding-top:14px;border-top:1px solid #d5ebe3;color:#8a8fa3;font-size:12px;line-height:1.5">PetRescueNearMe.com is a free directory operated by AltMountain LLC, PO Box 2341, Vail, CO 81658. '
         . 'We email a rescue at most once a year. To stop, reply "stop" or <a href="' . sdo_h(outreach_unsub_url($to)) . '" style="color:#8a8fa3">unsubscribe here</a>.</p>'
         . '</td></tr></table></td></tr></table></body></html>';
     return [$subject, $text, $html];
@@ -263,7 +263,7 @@ function outreach_tick(): array {
         $body = "Hello again,\n\nA quick follow-up on the story idea I sent last week about " . ($city !== '' ? $city . ' ' : 'local ') . "shelters that let people take a dog out for the day. "
               . "In case it's useful, every local program and how to sign up is listed at " . $page . ", and upcoming adoption events are at https://shelteradoption.com/events/.\n\n"
               . "Happy to share local numbers or the shelters' contacts if you'd like to look into it. If it's not a fit, there's no need to reply, and I won't follow up again.\n\n"
-              . "Philip \"Ward\" McKinley III\nFounder, Charity Good (charitygood.org)\nhello@shelterdayout.com";
+              . "Philip \"Ward\" McKinley III\nFounder, ShelterDayOut\nhello@shelterdayout.com";
         $text = $body . outreach_footer_text($to);
         $html = '<div style="font-family:Helvetica,Arial,sans-serif;font-size:15px;line-height:1.55;color:#2b2d42;max-width:640px">' . nl2br(sdo_linkify($body)) . outreach_footer_html($to) . '</div>';
         if (outreach_mail($to, 'Re: ' . (string)$p['subject'], $text, $html)) {

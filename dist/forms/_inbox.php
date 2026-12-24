@@ -256,7 +256,7 @@ function inbox_receive(string $raw): string {
     // 4. opt-outs (short messages only, so a real question that mentions "stop" is not swallowed)
     if (!$isForm && mb_strlen($new) < 400 && preg_match('/\b(unsubscribe|opt[- ]?out|stop (sending|emailing|the emails)|remove (me|us|our (shelter|email))|take (me|us) off|no more (emails|requests)|do not (email|contact))\b|^\s*stop\s*\.?\s*$/im', $new . "\n" . $subject)) {
         inbox_optout_add($from, 'asked');
-        $msg = "Hi,\n\nDone. We've removed $from, so $brandName won't send you any more emails. If this was a mistake, just reply and we'll turn them back on.\n\n$brandName (a free directory run by Charity Good)\n$brandLinks";
+        $msg = "Hi,\n\nDone. We've removed $from, so $brandName won't send you any more emails. If this was a mistake, just reply and we'll turn them back on.\n\n$brandName (a free directory)\n$brandLinks";
         sdo_mail($from, 'Re: ' . ($subject ?: "$brandName emails"), $msg, nl2br(sdo_h($msg)), '', '', $ours);
         return 'optout';
     }
@@ -315,10 +315,10 @@ function inbox_apply_replies(array $items): array {
         if (($it['action'] ?? '') === 'reply' && trim((string)($it['body'] ?? '')) !== '') {
             $to = $q[$id]['from'];                      // only ever the original sender
             $subj = trim((string)($it['subject'] ?? '')) ?: ('Re: ' . ($q[$id]['subject'] ?: 'Your message to ShelterDayOut'));
-            $txt = (string)$it['body'];
-            if (($q[$id]['to'] ?? '') === 'hello@shelteradoption.com') $txt = str_replace('ShelterDayOut (a free directory run by Charity Good)', 'ShelterAdoption (a free directory run by Charity Good)', $txt);
+            $txt = str_replace([' (a free directory run by Charity Good)', 'Founder, Charity Good (charitygood.org)', 'Founder, Charity Good'], [' (a free directory)', 'Founder, ShelterDayOut', 'Founder, ShelterDayOut'], (string)$it['body']);   // Dec 24 2026: no longer presented as Charity Good programs
+            if (($q[$id]['to'] ?? '') === 'hello@shelteradoption.com') $txt = str_replace('ShelterDayOut (a free directory)', 'ShelterAdoption (a free directory)', $txt);
             // a message that came through the rescue site's contact form is answered in that site's name
-            if (($q[$id]['to'] ?? '') === 'hello@petrescuenearme.com' || strpos((string)($q[$id]['subject'] ?? ''), '[PetRescueNearMe]') === 0 || stripos((string)($q[$id]['subject'] ?? ''), 'listed free on PetRescueNearMe') !== false) { $txt = str_replace('ShelterDayOut (a free directory run by Charity Good)', 'PetRescueNearMe (a free directory run by Charity Good)', $txt); $txt = str_replace('https://shelterdayout.com/ · https://shelteradoption.com/', 'https://petrescuenearme.com/', $txt); }
+            if (($q[$id]['to'] ?? '') === 'hello@petrescuenearme.com' || strpos((string)($q[$id]['subject'] ?? ''), '[PetRescueNearMe]') === 0 || stripos((string)($q[$id]['subject'] ?? ''), 'listed free on PetRescueNearMe') !== false) { $txt = str_replace('ShelterDayOut (a free directory)', 'PetRescueNearMe (a free directory)', $txt); $txt = str_replace('https://shelterdayout.com/ · https://shelteradoption.com/', 'https://petrescuenearme.com/', $txt); }
             if (!sdo_mail($to, $subj, $txt, nl2br(sdo_h($txt)), '', '', $q[$id]['to'] ?? 'hello@shelterdayout.com')) { $skip++; inbox_log("send failed $id"); continue; }
             $q[$id]['status'] = 'replied'; $q[$id]['done'] = gmdate('c'); $q[$id]['reply'] = mb_substr($txt, 0, 3000); $sent++; inbox_log("replied $id to $to");
         } else { $q[$id]['status'] = 'closed'; $q[$id]['done'] = gmdate('c'); $closed++; inbox_log("closed $id"); }

@@ -12,7 +12,7 @@
 **Stay in the foreground until the job is finished.** Do every step yourself in this one session. Never start background work: no Agent/Task tool, no subagents (the only exception: the foreground "web-fetch" page-reader agent, used just to read web pages when WebFetch is missing), no `run_in_background` commands, no Monitor, no sleeping until later. Do not end your reply (and so the session) until your whole scope is checked, saved and pushed. If you end early, everything still running is killed and nothing is saved. If the scope is too big, save and push every ~25 entries and keep going.
 
 
-ShelterDayOut.com and ShelterAdoption.com (free directories run by Charity Good for Philip "Ward" McKinley III) both have a
+ShelterDayOut.com and ShelterAdoption.com (free directories operated by AltMountain LLC for Philip "Ward" McKinley III) both have a
 "Find a vet" section. It lists 9,587 clinics from OpenStreetMap, but the US has roughly three times that many. Your job: add
 every missing veterinary clinic in your SCOPE (named in your trigger message). Work in the cloud without asking questions.
 

@@ -53,7 +53,7 @@ function retry_backfill(): void {
             . "Reply to this email to reach " . $name . " directly. ShelterDayOut doesn't arrange outings; you decide whether to approve this request under your own rules and agreements.\n\n"
             . "----- Request sent via ShelterDayOut.com -----\n" . $summary . "\n----------------------------------------------\n\n"
             . "Your listing: " . $page . "\nTo stop receiving requests, reply STOP.\n\n"
-            . "ShelterDayOut.com - https://shelterdayout.com\nA free program of Charity Good (charitygood.org).\nCharity Good, 121 South Tejon Street, Suite 900, Colorado Springs, CO 80903\n";
+            . "ShelterDayOut.com - https://shelterdayout.com\nAltMountain LLC, PO Box 2341, Vail, CO 81658\n";
         $html = sdo_html_email([
             'kicker' => 'New outing request from ShelterDayOut.com',
             'title' => $name . ' wants to take one of your animals out!',

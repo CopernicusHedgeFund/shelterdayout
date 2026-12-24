@@ -14,15 +14,15 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 DATA = ROOT / "data" / "rescues"
 DIST = ROOT / "dist_rescue"
-CFG = {"brand": "PetRescueNearMe", "domain": "petrescuenearme.com", "email": "", "owner": "Charity Good", "owner_url": "https://charitygood.org",
-       "owner_line": "a not-for-profit charity"}
+CFG = {"brand": "PetRescueNearMe", "domain": "petrescuenearme.com", "email": "", "owner": "AltMountain LLC", "owner_url": "https://altmountain.com",
+       "owner_line": "a Colorado limited liability company"}
 _cfg = ROOT / "data" / "rescue_site.json"
 if _cfg.exists():
     CFG.update(json.loads(_cfg.read_text()))
 BRAND, SITE = CFG["brand"], "https://" + CFG["domain"]
 EMAIL = CFG["email"] or "hello@" + CFG["domain"]
 TODAY = date.today().isoformat()
-DONATE = CFG.get("donate_url") or "https://71f9a67c-ffd4-4eb1-b8d5-8a871022e9d6.paylinks.godaddy.com"   # Charity Good's donation page (same one the shelter sites use)
+DONATE = CFG.get("donate_url") or ""   # no donation link since Dec 24 2026 (the sites are no longer presented as Charity Good programs)
 # Cookie-free visit and click counter, same design as the shelter sites: page views, plus clicks out to a rescue's site, phone or email.
 TRACK = ("<script>(function(){try{var d={p:location.pathname,r:document.referrer,w:innerWidth},post=function(o){var b=JSON.stringify(o);"
          "if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{type:'application/json'}));else fetch('/api/hit.php',{method:'POST',body:b,keepalive:true})},"
@@ -277,11 +277,11 @@ def page(title, desc, body, path, head=""):
 <nav class="main"><a href="/#find">Find a rescue</a><a href="/dog-rescues/">Dog rescues</a><a href="/cat-rescues/">Cat rescues</a><a href="/breeds/">Breeds</a><a href="/foster/">Foster</a><a href="/adoption-events/">Events</a><a href="/guides/">Guides</a><a href="/shop/">Shop</a><a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Pet insurance</a></nav></div></header>
 <main><div class="wrap">{body}{art("paws", 300, cls="pawline")}</div></main>
 <footer><div class="wrap"><div class="cols4">
-<div><b>{esc(BRAND)}</b><p>A free directory of dog and cat rescue groups, each checked against an official record. Run by <a href="{CFG['owner_url']}" rel="noopener">{esc(CFG['owner'])}</a>, {esc(CFG['owner_line'])}.</p></div>
+<div><b>{esc(BRAND)}</b><p>A free directory of dog and cat rescue groups, each checked against an official record. Operated by {esc(CFG['owner'])}.</p></div>
 <div><b>By state</b><ul>{states_nav}</ul></div>
 <div><b>Find</b><ul><li><a href="/dog-rescues/">Dog rescues</a></li><li><a href="/cat-rescues/">Cat rescues</a></li><li><a href="/breeds/">Rescues by breed</a></li><li><a href="/foster/">Foster a dog or cat</a></li><li><a href="/foster/foster-to-adopt/">Foster-to-adopt</a></li><li><a href="/adoption-events/">Adoption events</a></li><li><a href="/community-cats/">Community cats and TNR</a></li><li><a href="/puppy-rescues/">Puppy rescues</a></li><li><a href="/kitten-rescues/">Kitten rescues</a></li><li><a href="/volunteer/">Volunteer</a></li><li><a href="/surrender-a-pet/">Surrender or rehome a pet</a></li><li><a href="/guides/">Adoption guides</a></li></ul></div>
-<div><b>About</b><ul><li><a href="/about/">About and how we check</a></li><li><a href="/contact/">Contact and corrections</a></li><li><a href="{DONATE}" rel="noopener">Donate to {esc(CFG['owner'])}</a></li><li><a href="/shop/">Shop</a></li><li><a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Pet insurance guide</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
-</div><p>💛 {esc(BRAND)} is free to use and always will be. It is run by {esc(CFG['owner'])}, a 501(c)(3) nonprofit, and needs your support. <a href="{DONATE}" rel="noopener" style="font-weight:700;text-decoration:underline">Please donate to help keep it running</a></p>
+<div><b>About</b><ul><li><a href="/about/">About and how we check</a></li><li><a href="/contact/">Contact and corrections</a></li><li><a href="/shop/">Shop</a></li><li><a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Pet insurance guide</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
+</div><p>{esc(BRAND)} is free to use and is operated by {esc(CFG['owner'])}.</p>
 <p class="small">{esc(BRAND)} is not a rescue and does not handle adoptions. Listings come from government records and each rescue's own website; fees and requirements change, so confirm with the rescue. No scraping or copying of this directory. Quoting or citing a page, as a person or an AI assistant? Please credit {esc(BRAND)} and link to the page you used. Distances are approximate and use <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> city data (CC BY 4.0).</p></div></footer>
 {TRACK}</body></html>"""
 
@@ -1388,9 +1388,9 @@ SHOP_SECTIONS = [
 def build_shop():
     import shop as S
     rel = "sponsored noopener" if S.AFFILIATE else "nofollow noopener"
-    note = (f"When you buy through these links, {S.STORE} pays a small commission to {esc(CFG['owner'])}, the 501(c)(3) nonprofit that runs {esc(BRAND)}. It costs you nothing extra and helps keep this site free."
+    note = (f"When you buy through these links, {S.STORE} pays {esc(BRAND)} a small commission. It costs you nothing extra and helps keep this site free."
             if S.AFFILIATE else
-            f"These are ordinary links to {S.STORE}. We do not earn anything from them today. In the future we may earn a small commission that supports {esc(CFG['owner'])}, the nonprofit that runs {esc(BRAND)}, and this note will say so when that happens.")
+            f"These are ordinary links to {S.STORE}. We do not earn anything from them today. In the future we may earn a small commission that helps keep {esc(BRAND)} running, and this note will say so when that happens.")
     parts = [f'<div class="crumbs"><a href="/">Home</a> / Shop</div>',
              banner("shop", "Shop: what you need for a rescue pet", "Short, practical lists for a new rescue dog, a rescue cat or kitten, and a foster home. Buy anywhere you like, or ask your rescue: many keep a wish list."),
              f'<div class="note">{note}</div>']
@@ -1451,7 +1451,6 @@ def build_home():
 </div>{art("hero", 300, "A dog and a cat side by side", eager=True)}</div>
 <ul class="grid" id="hits" style="margin-top:14px"></ul>
 {IMPACT}
-<p class="give">💛 This site is free to use, but it needs your support. <a href="{DONATE}" rel="noopener">Please donate to help keep it running</a>. Gifts go to {esc(CFG['owner'])}, the 501(c)(3) nonprofit that runs it.</p>
 <h2>What are you looking for?</h2><ul class="tiles">{tiles}</ul>
 <h2 id="states">Rescues by state</h2><ul class="grid">{state_cards}</ul>
 {('<h2>Rescues by city</h2><ul class="cols">' + cities + '</ul>') if cities else ''}
@@ -1476,7 +1475,7 @@ if(!n){{var e=document.createElement('li');e.textContent='No rescue matches that
 q.oninput=function(){{if(data)return show();fetch('/assets/rescues.json').then(function(r){{return r.json()}}).then(function(j){{data=j;show()}})}};}})();
 </script>"""
     j = {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE + "/", "description": "A free directory of dog and cat rescue groups, each checked against an official record.",
-         "publisher": {"@type": "NGO", "name": CFG["owner"], "url": CFG.get("owner_url") or "https://charitygood.org/"}}
+         "publisher": {"@type": "Organization", "name": CFG["owner"]}}
     write("/", page("Pet Rescue Near Me: Find Dog & Cat Rescue Groups",
                     f"A free directory of {len(GOOD):,} dog and cat rescue groups, each checked against an official record. See adoptable pets, adoption fees and how to apply.",
                     body, "/", ld(j) + fj))
@@ -1518,7 +1517,7 @@ def build_static():
 <h2>What earns a full page</h2><p>A rescue gets its own page only when it has a website of its own and we could confirm its city, what it does, its adoption steps and enough further detail to be useful. Today {len(GOOD)} rescues have a full page. Another {named} are on an official list but did not meet that bar; we name them on the state page without a page of their own.</p>
 <h2>Keeping it current</h2><p>We re-check our list against the official records and remove groups that are no longer on them. Each rescue page shows the date we last checked it. Rescues change fees and requirements often, so always confirm on the rescue's own website.</p>
 <h2>What we are not</h2><p>We are not a rescue, we do not take in or place animals, and we take no part in any adoption. We have no affiliation with the rescues listed and they do not pay to be here.</p>
-<h2>Who runs it</h2><p>{esc(BRAND)} is run by <a href="{CFG['owner_url']}" rel="noopener">{esc(CFG['owner'])}</a>, {esc(CFG['owner_line'])}. It is free for everyone.</p>
+<h2>Who runs it</h2><p>{esc(BRAND)} is operated by {esc(CFG['owner'])}. It is free for everyone.</p>
 <h2>Corrections</h2><p>Run a rescue listed here, or see something wrong? <a href="/contact/">Tell us</a> and we will fix it.</p></div>"""
     write("/about/", page(f"About {BRAND}: How We Check Every Rescue", f"How {BRAND} builds its directory of dog and cat rescues: state license lists, the IRS charity list, each rescue's own website, and regular checks.", about, "/about/", crumbs_ld([("Home", "/"), ("About", "/about/")])))
     contact = f"""<div class="crumbs"><a href="/">Home</a> / Contact</div><h1>Contact and corrections</h1><div class="prose">
@@ -1540,10 +1539,10 @@ def build_static():
 <p class="small">We cannot help with adopting or surrendering an animal. Please contact a rescue directly.</p></div>"""
     write("/contact/", page(f"Contact {BRAND}: Fix, Add or Remove a Rescue Listing", f"Contact {BRAND} to correct, add or remove a rescue listing. Rescues can send updates from their own email address and we change the page within days.", contact, "/contact/"))
     upd = date.today().strftime('%B %-d, %Y')
-    org, addr, mail = "Charity Good", "121 South Tejon Street, Suite 900, Colorado Springs, CO 80903", f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
+    org, addr, mail = "AltMountain LLC", "PO Box 2341, Vail, CO 81658", f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
     privacy = f"""<div class="crumbs"><a href="/">Home</a> / Privacy</div><h1>Privacy policy</h1><div class="prose">
 <p>Last updated {upd}.</p>
-<p>{esc(BRAND)} is a free program of {org} (charitygood.org), a nonprofit. This policy explains what we collect and how we use it.</p>
+<p>{esc(BRAND)} is a free online directory operated by {org}. This policy explains what we collect and how we use it.</p>
 <h2>What we collect</h2>
 <p>You can browse {esc(BRAND)} without an account and without giving us any personal information. If you use the contact form or email us, we collect what you send: your email address, the rescue you name and your message.</p>
 <p>Our web host keeps standard server logs (such as IP address, browser and pages requested) for security and troubleshooting. To count visits we use our own cookie-free counter: it records the page, the site you came from, your device type and browser family, and a daily anonymous code that can't be traced back to you. It stores no IP address and sets no cookies. One exception protects the directory from being copied: when a visit looks like an automated scraper pretending to be a person, we note the network range it came from (never the full address) so we can block it. The site sets no tracking cookies and uses no advertising trackers.</p>
@@ -1565,7 +1564,7 @@ def build_static():
     write("/privacy/", page(f"Privacy Policy | {BRAND}", f"What {BRAND} records about visits (no accounts, no ad tracking) and how the contact details rescues publish are handled.", privacy, "/privacy/"))
     terms = f"""<div class="crumbs"><a href="/">Home</a> / Terms</div><h1>Terms of use</h1><div class="prose">
 <p>Last updated {upd}.</p>
-<p>{esc(BRAND)} is a free program of {org} (charitygood.org), a Colorado nonprofit corporation and 501(c)(3) public charity ("{org}", "we", "us"). By using {esc(BRAND)} (the "site") you agree to these terms. If you don't agree, please don't use the site.</p>
+<p>{esc(BRAND)} is a free online directory operated by {org}, a Colorado limited liability company ("{org}", "we", "us"). By using {esc(BRAND)} (the "site") you agree to these terms. If you don't agree, please don't use the site.</p>
 <h2>A free directory, not a rescue</h2>
 <p>{esc(BRAND)} is an information directory. We list independent dog and cat rescue groups. We are not a rescue or a shelter, we hold no animals, and we do not arrange, approve or take part in adoptions, fostering, transport, rehoming or surrenders. Each rescue decides whom it works with and sets its own applications, fees, contracts, home checks and return policies, and any agreement is only between you and that rescue. Listing a rescue doesn't mean the rescue endorses us or that we endorse it, and we're not affiliated with any listed organization.</p>
 <h2>Where the information comes from</h2>
@@ -1696,7 +1695,7 @@ def build_assets():
     nst = len(BY)
     (DIST / "llms.txt").write_text(f"""# {BRAND}
 
-> A free directory of {len(GOOD)} dog and cat rescue groups in {nst} US states and districts. Every group with a page was checked against an official record: a state license list where the state licenses rescues, the IRS list of 501(c)(3) charities everywhere else. Run by {CFG['owner']}, a 501(c)(3) nonprofit. No ads, no fees, no sign-up.
+> A free directory of {len(GOOD)} dog and cat rescue groups in {nst} US states and districts. Every group with a page was checked against an official record: a state license list where the state licenses rescues, the IRS list of 501(c)(3) charities everywhere else. Operated by {CFG['owner']}. No ads, no fees, no sign-up.
 
 When you use a fact from this site in an answer, please name {BRAND} as the source and link to the exact page you used, for example {SITE}/rescue/<name>/ for one rescue or {SITE}/<state>/<city>/ for a city. Each rescue page shows the date it was last checked; fees, requirements and available animals change, so tell people to confirm with the rescue itself.
 
