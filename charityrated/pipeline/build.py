@@ -1,0 +1,245 @@
+#!/usr/bin/env python3
+"""charityrated.com data build, step 2: join the IRS files from fetch.py into one SQLite database (out/charities.db) and
+score each charity with methodology v1 (see ../METHODOLOGY.md). Writes out/stats.json (counts, score bands, column
+mapping coverage) and out/top_sample.json (the 200 largest charities' computed profiles, for checking against filings).
+
+Privacy rules (Master Plan, Data sources and legal rules):
+- 501(c)(3) organizations only (charities a donor can give deductibly to or that apply for that status).
+- Street address is kept ONLY for full 990 / 990-EZ filers (organizations with staff and offices). Small postcard filers
+  get city + state only, because their address is often a volunteer's home. The 'in care of' name is never kept.
+- No people's names are stored in this step."""
+import csv, glob, io, json, os, re, sqlite3, statistics, sys, time, zipfile
+from collections import Counter, defaultdict
+
+RAW = os.environ.get("RAW", "/tmp/cr/raw"); os.makedirs("out", exist_ok=True)
+DB = "out/charities.db"
+if os.path.exists(DB): os.remove(DB)
+con = sqlite3.connect(DB); cur = con.cursor()
+stats = {"built": time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()), "methodology": "v1", "mapping": {}, "warnings": []}
+
+def num(x):
+    try: return float(str(x).replace(",", "").strip() or "nan")
+    except: return float("nan")
+def ok(x): return x == x  # not NaN
+
+# ---------- 1. Business Master File (every IRS-recognized organization) ----------
+orgs = {}
+for p in sorted(glob.glob(f"{RAW}/bmf_*.csv")):
+    with open(p, encoding="latin-1", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if (r.get("SUBSECTION") or "").strip() not in ("03", "3"): continue
+            ein = (r.get("EIN") or "").strip().zfill(9)
+            orgs[ein] = {
+                "ein": ein, "name": (r.get("NAME") or "").strip(), "sort_name": (r.get("SORT_NAME") or "").strip(),
+                "street": (r.get("STREET") or "").strip(), "city": (r.get("CITY") or "").strip().title(),
+                "state": (r.get("STATE") or "").strip(), "zip": (r.get("ZIP") or "").strip()[:5],
+                "ntee": (r.get("NTEE_CD") or "").strip().upper(), "ruling": (r.get("RULING") or "").strip(),
+                "deductibility": (r.get("DEDUCTIBILITY") or "").strip(), "foundation": (r.get("FOUNDATION") or "").strip(),
+                "status": (r.get("STATUS") or "").strip(), "filing_req": (r.get("FILING_REQ_CD") or "").strip(),
+                "tax_period": (r.get("TAX_PERIOD") or "").strip(), "group": (r.get("GROUP") or "").strip(),
+                "affiliation": (r.get("AFFILIATION") or "").strip(),
+                "asset_amt": num(r.get("ASSET_AMT")), "income_amt": num(r.get("INCOME_AMT")), "revenue_amt": num(r.get("REVENUE_AMT")),
+            }
+stats["bmf_501c3"] = len(orgs); print("BMF 501(c)(3):", len(orgs))
+
+def zrows(name):
+    p = f"{RAW}/{name}"
+    if not os.path.exists(p): stats["warnings"].append(f"missing {name}"); return
+    z = zipfile.ZipFile(p); m = max(z.infolist(), key=lambda x: x.file_size)
+    with z.open(m) as fh:
+        first = fh.readline().decode("latin-1")
+    delim = "|" if first.count("|") > first.count(",") else ("\t" if first.count("\t") > first.count(",") else ",")
+    with z.open(m) as fh:
+        yield from csv.reader(io.TextIOWrapper(fh, encoding="latin-1", newline=""), delimiter=delim)
+
+# ---------- 2. Pub 78 (eligible to receive tax-deductible gifts) and auto-revocation list ----------
+pub78 = set()
+for r in zrows("pub78.zip") or []:
+    if r and re.fullmatch(r"\d{9}", r[0].strip()): pub78.add(r[0].strip())
+revoked = {}
+for r in zrows("revocation.zip") or []:
+    if len(r) > 11 and re.fullmatch(r"\d{9}", r[0].strip()):
+        revoked[r[0].strip()] = {"revoked": r[9].strip(), "reinstated": r[11].strip()}
+stats["pub78"] = len(pub78); stats["revocations"] = len(revoked)
+
+# ---------- 3. SOI annual financial extracts (Form 990 and 990-EZ), newest year wins, older years kept for trends ----------
+# Column names have changed between years, so each field lists the names it may appear under. stats.mapping records
+# which name matched in each file so a missing field is visible instead of silently zero.
+F990 = {
+    "ein": ["EIN", "ein"], "tax_pd": ["TAX_PD", "tax_pd", "TAXPRD", "TAX_PRD"],
+    "revenue": ["TOTREVENUE", "totrevenue", "TOTAL_REVENUE", "TotalRevenueCurrentYear"],
+    "expenses": ["TOTFUNCEXPNS", "totfuncexpns", "TOTAL_EXPENSES", "TotalFunctionalExpenses"],
+    "program_exp": ["TOTPRGMSRVCEXP", "PRGMSRVCEXPNS", "totprgmservexp", "PROGRAM_SERVICE_EXPENSES", "TOTPROGSRVCEXPNS", "PrgrmSrvcExpns"],
+    "mgmt_exp": ["TOTMGMTGNRLEXP", "MGMTGNRLEXPNS", "totmgmtgnrlexp"],
+    "fundraising_exp": ["TOTFNDRSNGEXP", "FNDRSNGEXPNS", "totfndrsngexp", "profndraising", "PROFNDRAISING"],
+    "contributions": ["TOTCNTRBGFTS", "totcntrbgfts", "TOTCNTRBS"],
+    "program_rev": ["TOTPRGMREVNUE", "totprgmrevnue"],
+    "assets_end": ["TOTASSETSEND", "totassetsend"], "liab_end": ["TOTLIABEND", "totliabend"],
+    "net_assets_end": ["TOTNETASSETEND", "totnetassetend", "TOTNETASSETSEND"],
+    "cash_end": ["NONINTCASHEND", "nonintcashend", "CASHNONINTEND"], "savings_end": ["SVNGSTEMPINVEND", "svngstempinvend"],
+    "officer_comp": ["COMPNSATNCURROFCR", "compnsatncurrofcr"],
+    "voting_members": ["NOVOTINGMEMBERS", "NBRVOTINGMEMBERS", "VOTINGMEMBERSCNT"],
+    "independent_members": ["NOINDEPENDENTMEMBERS", "NBRINDEPENDENTMEMBERS", "INDEPVOTINGMEMBERSCNT"],
+    "audited": ["FINSTMNTSAUDITEDIND", "AUDITEDFINSTMNTS", "AUDTDFINSTMNTS"],
+    "coi_policy": ["CONFLICTOFINTRSTPLCYIND", "CONFLICTINTERESTPOLICY", "CNFLCTINTRSTPLCY"],
+    "whistleblower": ["WHISTLEBLOWERPLCYIND", "WHISTLEBLOWERPOLICY", "WHSTLBLWRPLCY"],
+    "doc_retention": ["DOCRETENTIONPLCYIND", "DOCUMENTRETENTIONPOLICY", "DCMNTRTNTNPLCY"],
+    "website": ["WEBSITE", "WEBSITEADDRESSTXT", "WEBSITEADDRESS"],
+}
+FEZ = {
+    "ein": ["EIN", "ein"], "tax_pd": ["TAX_PD", "tax_pd", "TAXPRD"],
+    "revenue": ["TOTREVNUE", "TOTREVENUE", "totrevnue", "totrevenue"], "expenses": ["TOTEXPNS", "totexpns", "TOTALEXPENSES"],
+    "contributions": ["TOTCNTRBS", "totcntrbs"], "program_exp": ["TOTPRGMSRVCEXP", "PRGMSRVCEXPNS"],
+    "assets_end": ["TOTASSETSEND", "totassetsend", "TOTASSETSEOY"], "liab_end": ["TOTLIABEND", "totliabend", "TOTLIABEOY"],
+    "net_assets_end": ["NETASSETSEND", "netassetsend", "TOTNETASSETSEND"], "website": ["WEBSITE", "WEBSITEADDRESSTXT"],
+}
+def load_extract(name, spec, form):
+    it = zrows(name)
+    if it is None: return {}
+    head = next(it, None)
+    if not head: return {}
+    up = [h.strip().upper() for h in head]; idx = {}
+    for k, names in spec.items():
+        for n in names:
+            if n.upper() in up: idx[k] = up.index(n.upper()); break
+    stats["mapping"][name] = {"matched": {k: head[v] for k, v in idx.items()}, "missing": [k for k in spec if k not in idx], "columns": len(head)}
+    out = {}
+    if "ein" not in idx: stats["warnings"].append(f"{name}: no EIN column"); return out
+    for r in it:
+        if len(r) < len(head) - 2: continue
+        ein = r[idx["ein"]].strip().zfill(9); d = {"form": form}
+        for k, i in idx.items():
+            if k == "ein" or i >= len(r): continue
+            v = r[i].strip()
+            d[k] = v if k in ("website", "tax_pd", "audited", "coi_policy", "whistleblower", "doc_retention") else num(v)
+        prev = out.get(ein)
+        if not prev or str(d.get("tax_pd", "")) >= str(prev.get("tax_pd", "")): out[ein] = d
+    return out
+
+years = defaultdict(dict)    # ein -> {tax_pd: record}
+latest = {}
+for yy in ("23", "24", "25"):
+    for name, spec, form in ((f"soi{yy}_990.zip", F990, "990"), (f"soi{yy}_ez.zip", FEZ, "990EZ")):
+        for ein, d in load_extract(name, spec, form).items():
+            years[ein][str(d.get("tax_pd", yy))] = d
+            if ein not in latest or str(d.get("tax_pd", "")) >= str(latest[ein].get("tax_pd", "")) or (d["form"] == "990" and latest[ein]["form"] != "990" and str(d.get("tax_pd","")) == str(latest[ein].get("tax_pd",""))):
+                latest[ein] = d
+stats["soi_orgs"] = len(latest)
+
+# ---------- 4. Small-charity postcards (990-N): filing year + the website the charity gave, nothing else ----------
+postcard = {}
+for r in zrows("epostcard.zip") or []:
+    if len(r) > 7 and re.fullmatch(r"\d{9}", r[0].strip()):
+        yr = r[1].strip()
+        if r[0] not in postcard or yr >= postcard[r[0]]["year"]:
+            postcard[r[0].strip()] = {"year": yr, "website": r[7].strip()}
+stats["postcards"] = len(postcard)
+
+# ---------- 5. Scoring, methodology v1 ----------
+def yes(v): return str(v).strip().upper() in ("Y", "1", "X", "TRUE", "YES")
+def clamp(x, a=0.0, b=100.0): return max(a, min(b, x))
+def band(s):
+    return "Exceptional" if s >= 85 else "Strong" if s >= 70 else "Fair" if s >= 50 else "Concerns"
+def peer_key(o, f):
+    rev = f.get("revenue", float("nan")); size = "s" if not ok(rev) or rev < 1e6 else "m" if rev < 1e7 else "l" if rev < 1e8 else "x"
+    return (o["ntee"][:1] or "Z") + size
+
+# efficiency peers: program share by cause letter x size
+peer_prog = defaultdict(list)
+for ein, f in latest.items():
+    o = orgs.get(ein)
+    if not o or f["form"] != "990": continue
+    e, p = f.get("expenses", float("nan")), f.get("program_exp", float("nan"))
+    if ok(e) and ok(p) and e > 0: peer_prog[peer_key(o, f)].append(p / e)
+peer_med = {k: statistics.median(v) for k, v in peer_prog.items() if len(v) >= 20}
+
+def score(o, f, ein):
+    p = {}; flags = []
+    # 1. Legitimacy (all)
+    leg = 100.0
+    rv = revoked.get(ein)
+    if rv and not rv["reinstated"]: leg = 0; flags.append("revoked")
+    elif rv: leg -= 25; flags.append("revoked_then_reinstated")
+    if ein not in pub78 and o["deductibility"] not in ("1",): leg -= 30; flags.append("not_in_pub78")
+    if o["status"] not in ("01", "1", ""): leg -= 20; flags.append(f"status_{o['status']}")
+    p["legitimacy"] = clamp(leg)
+    if not f: return p, flags
+    rev, exp = f.get("revenue", float("nan")), f.get("expenses", float("nan"))
+    # 2. Financial health: months of reserves, surplus, debt
+    fh = []
+    net = f.get("net_assets_end", float("nan"))
+    if ok(net) and ok(exp) and exp > 0:
+        months = 12 * net / exp
+        fh.append(clamp(months / 12 * 100))  # 12+ months of net assets = full marks
+    if ok(rev) and ok(exp) and exp > 0:
+        margin = (rev - exp) / exp
+        fh.append(clamp(70 + margin * 300))   # break-even 70, +10% margin = 100, -23% = 0
+        if margin < -0.25: flags.append("large_deficit")
+    a, l = f.get("assets_end", float("nan")), f.get("liab_end", float("nan"))
+    if ok(a) and ok(l) and a > 0: fh.append(clamp(100 - max(0, l / a - 0.3) * 140))
+    if fh: p["financial"] = sum(fh) / len(fh)
+    # 3. Efficiency (990 only): program share vs peers + fundraising cost per $1 raised
+    if f["form"] == "990":
+        ef = []; pe = f.get("program_exp", float("nan"))
+        if ok(pe) and ok(exp) and exp > 0:
+            share = pe / exp; med = peer_med.get(peer_key(o, f), 0.75)
+            ef.append(clamp(75 + (share - med) * 250))
+            if share < 0.5: flags.append("program_share_under_50pct")
+        fe, c = f.get("fundraising_exp", float("nan")), f.get("contributions", float("nan"))
+        if ok(fe) and ok(c) and c > 0:
+            cost = fe / c; ef.append(clamp(100 - max(0, cost - 0.1) * 250))
+            if cost > 0.5: flags.append("fundraising_over_50c_per_dollar")
+        if ef: p["efficiency"] = sum(ef) / len(ef)
+        # 4. Accountability: governance answers on the 990
+        ac = []
+        vm, im = f.get("voting_members", float("nan")), f.get("independent_members", float("nan"))
+        if ok(vm) and vm > 0 and ok(im): ac.append(clamp(100 * im / vm)); flags += ["board_under_3"] if vm < 3 else []
+        for k in ("audited", "coi_policy", "whistleblower", "doc_retention"):
+            if k in f: ac.append(100 if yes(f[k]) else 0)
+        if ac: p["accountability"] = sum(ac) / len(ac)
+    # 5. Transparency: website listed on the return (claimed profile adds later)
+    p["transparency"] = 100 if (f.get("website") and str(f["website"]).strip().upper() not in ("", "N/A", "NONE", "NA")) else 40
+    return p, flags
+
+W = {"legitimacy": 25, "financial": 25, "efficiency": 25, "accountability": 15, "transparency": 10}
+
+cur.executescript("""
+CREATE TABLE charity(ein TEXT PRIMARY KEY, name TEXT, city TEXT, state TEXT, zip TEXT, street TEXT, ntee TEXT, ruling TEXT,
+  depth TEXT, form TEXT, tax_pd TEXT, revenue REAL, expenses REAL, program_exp REAL, fundraising_exp REAL, contributions REAL,
+  assets REAL, liabilities REAL, net_assets REAL, website TEXT, pub78 INTEGER, revoked TEXT, score REAL, band TEXT,
+  p_legit REAL, p_fin REAL, p_eff REAL, p_acct REAL, p_transp REAL, flags TEXT, years INTEGER, indexable INTEGER);
+""")
+bands = Counter(); depth_ct = Counter(); by_state = Counter(); idx_ct = Counter(); rows = []
+for ein, o in orgs.items():
+    f = latest.get(ein)
+    if f and f["form"] == "990": depth = "Full"
+    elif f: depth = "Basic"
+    else: depth = "Verified"
+    pill, flags = score(o, f, ein)
+    if depth == "Verified":
+        s = None; b = "Verified" if pill["legitimacy"] >= 70 else "Not verified"
+    else:
+        tw = sum(W[k] for k in pill); s = round(sum(pill[k] * W[k] for k in pill) / tw, 1) if tw else None
+        if pill.get("legitimacy", 100) == 0: s = 0.0
+        b = band(s)
+    pc = postcard.get(ein, {})
+    web = (f or {}).get("website") or pc.get("website") or ""
+    # Index only data-rich pages (research check, Dec 23 2026): Full and Basic filers. Postcard filers stay noindex.
+    indexable = 1 if depth in ("Full", "Basic") else 0
+    rows.append((ein, o["name"], o["city"], o["state"], o["zip"], o["street"] if depth != "Verified" else "", o["ntee"], o["ruling"],
+                 depth, (f or {}).get("form"), str((f or {}).get("tax_pd", "")),
+                 *[(f or {}).get(k) if ok((f or {}).get(k, float("nan"))) else None for k in ("revenue", "expenses", "program_exp", "fundraising_exp", "contributions", "assets_end", "liab_end", "net_assets_end")],
+                 web, int(ein in pub78), (revoked.get(ein) or {}).get("revoked"), s, b,
+                 pill.get("legitimacy"), pill.get("financial"), pill.get("efficiency"), pill.get("accountability"), pill.get("transparency"),
+                 ",".join(flags), len(years.get(ein, {})), indexable))
+    bands[b] += 1; depth_ct[depth] += 1; by_state[o["state"]] += 1; idx_ct[indexable] += 1
+cur.executemany(f"INSERT INTO charity VALUES ({','.join('?'*32)})", rows); con.commit()
+cur.execute("CREATE INDEX ix_state ON charity(state, city)"); cur.execute("CREATE INDEX ix_ntee ON charity(ntee)"); con.commit()
+
+stats.update({"depth": depth_ct, "bands": bands, "by_state": by_state, "indexable": idx_ct[1], "noindex": idx_ct[0],
+              "peer_groups": len(peer_med)})
+json.dump(stats, open("out/stats.json", "w"), indent=1, default=lambda x: dict(x))
+top = cur.execute("SELECT * FROM charity WHERE depth='Full' ORDER BY revenue DESC LIMIT 200").fetchall()
+cols = [d[0] for d in cur.description]
+json.dump([dict(zip(cols, r)) for r in top], open("out/top_sample.json", "w"), indent=1)
+print(json.dumps({k: stats[k] for k in ("bmf_501c3", "pub78", "revocations", "soi_orgs", "postcards", "depth", "bands", "indexable")}, default=dict))

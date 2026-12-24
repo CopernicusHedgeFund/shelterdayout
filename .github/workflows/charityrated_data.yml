@@ -1,0 +1,36 @@
+name: charityrated data
+# charityrated.com (a Charity Good program): pulls the official IRS public files, builds and scores the charity database.
+# Monthly (IRS posts updates monthly), on demand, and whenever the pipeline code changes. Summary files go to the
+# charityrated-data branch; the full database is kept as a run artifact for the Cloudflare D1 load step.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 9 3 * *"
+  push:
+    branches: [main]
+    paths: ["charityrated/pipeline/**", ".github/workflows/charityrated_data.yml"]
+permissions:
+  contents: write
+concurrency: { group: charityrated-data, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download IRS files
+        working-directory: charityrated
+        run: python3 pipeline/fetch.py
+      - name: Build and score
+        working-directory: charityrated
+        run: python3 pipeline/build.py
+      - name: Keep the database for the site load
+        uses: actions/upload-artifact@v4
+        with: { name: charities-db, path: charityrated/out/charities.db, retention-days: 35 }
+      - name: Save summary files
+        if: always()
+        run: |
+          mkdir -p /tmp/o && cp charityrated/out/*.json /tmp/o/ 2>/dev/null || true
+          git config user.name "shelterdayout-bot" && git config user.email "bot@users.noreply.github.com"
+          git checkout --orphan charityrated-data && git rm -rfq . && mkdir -p data && cp /tmp/o/*.json data/ 2>/dev/null || true
+          git add data && git commit -qm "charityrated data summary $(date -u +%F)" && git push -f origin charityrated-data
