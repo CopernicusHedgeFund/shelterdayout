@@ -9,7 +9,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["charityrated/worker/**"]
+    paths: ["charityrated/worker/**", "charityrated/release.json"]
 permissions:
   contents: read
   actions: read
@@ -47,4 +47,9 @@ jobs:
           for f in /tmp/d1/0_schema.sql /tmp/d1/part*.sql /tmp/d1/zz_swap.sql; do echo "$f"; npx wrangler d1 execute charityrated --remote --yes --file="$f" > /dev/null || exit 1; done
       - if: steps.ok.outputs.go == '1'
         working-directory: charityrated/worker
-        run: python3 build_guides.py && npx wrangler deploy
+        run: |
+          python3 build_guides.py
+          L=$(python3 -c "import json;r=json.load(open('../release.json'));print('yes' if r['launched'] else 'no')")
+          N=$(python3 -c "import json;r=json.load(open('../release.json'));print(r['released'] if r['launched'] else 0)")
+          H=$(python3 -c "import json;r=json.load(open('../release.json'));print('yes' if r['launched'] and r['hubs2'] else 'no')")
+          npx wrangler deploy --var LAUNCHED:$L --var RELEASED:$N --var HUBS2:$H

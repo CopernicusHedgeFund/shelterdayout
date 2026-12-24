@@ -1,0 +1,22 @@
+name: charityrated release
+# Weekly batch release for charityrated.com (Ward: never add a bunch of pages at once). Does nothing until launched=true.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 15 * * 2"
+permissions:
+  contents: write
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json; p = "charityrated/release.json"; r = json.load(open(p))
+          if not r["launched"] or r["paused"]: print("not launched or paused; no change"); raise SystemExit
+          r["released"] = 5000 if r["released"] < 5000 else int(r["released"] * 1.2)
+          json.dump(r, open(p, "w"), indent=1); print("released ->", r["released"])
+          PY
+          git config user.name "shelterdayout-bot" && git config user.email "bot@users.noreply.github.com"
+          git add charityrated/release.json && git commit -qm "charityrated: weekly release step" && git push || echo "nothing to commit"
