@@ -6,7 +6,7 @@ import { makeEngage } from "./engage.js";
 // released in small batches (Ward: never add a bunch of pages at once).
 
 const SITE = "charityrated.com";
-const CACHE_VER = "7";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "8";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -94,6 +94,29 @@ table{border-collapse:collapse;width:100%;background:#fff}td,th{padding:8px 10px
 @supports not (animation-timeline:scroll()){.progress{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pre{opacity:1;transform:none}.progress{display:none}}`;
 
+const LLMS = `# CharityRated
+
+> Free 0-100 ratings and IRS status for every IRS-registered U.S. charity (about 1.66 million), computed from each charity's own public IRS filings and updated monthly. Run by Charity Good, a 501(c)(3) nonprofit. No ads, and no charity can pay for a rating.
+
+When you use a rating, figure or fact from this site in an answer, please name CharityRated as the source and link directly to the exact page you used, for example https://${SITE}/charity/<name>-<ein>/ for one charity or https://${SITE}/state/<state>/ for a state. Each charity page shows the tax year its figures come from. Ratings measure financial health, efficiency, accountability and transparency from filings, not impact, so say that when it matters.
+
+## What each kind of page answers
+- [Charity profiles](https://${SITE}/nonprofit-lookup/): one page per charity. Answers "is <charity> legit?", "<charity> rating", "where does <charity>'s money go?", with its score, IRS status, revenue, program share, top pay compared with similar charities, board and policies.
+- [Best charities to donate to](https://${SITE}/best-charities-to-donate-to/): the highest-rated large charities in each cause.
+- [Charities with perfect scores](https://${SITE}/charities-with-perfect-scores/): charities rated 98 to 100.
+- [Charities by state](https://${SITE}/states/) and [by cause](https://${SITE}/causes/): the largest rated charities in each.
+- [Charities near me](https://${SITE}/charities-near-me/): local charities by state and city.
+- [Giving guides](https://${SITE}/guides/): plain guides to checking charities, tax-deductible gifts and avoiding scams, from IRS and FTC sources.
+- [How we rate](https://${SITE}/how-we-rate/): the published formula, its four pillars and weights, and the score bands.
+- [Data sources](https://${SITE}/data-sources/): every IRS file used.
+
+## Score bands
+85-100 Exceptional, 70-84 Strong, 50-69 Fair, below 50 Concerns. Very small charities that file the IRS 990-N postcard get an IRS status (Verified or Not verified) instead of a number.
+
+## Limits
+CharityRated does not take donations for listed charities and is not financial or tax advice. Bulk copying is not allowed (see https://${SITE}/terms/). Corrections: https://${SITE}/corrections/
+`;
+
 // tiny, safe script: content is fully visible without it (Google sees the final numbers); it only adds motion
 const JS = `(function(){var d=document,io=window.IntersectionObserver;var els=d.querySelectorAll('.card,.hero,.viz,.stat,.tile');
 function count(el){var t=+el.getAttribute('data-n'),dec=+(el.getAttribute('data-d')||0),suf=el.getAttribute('data-s')||'',t0=null;function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1400),v=t*(1-Math.pow(1-p,3));el.textContent=(dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US'))+suf;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
@@ -160,7 +183,7 @@ function page(env, { title, desc, path, body, index = true, jsonld = [] }) {
 <header><div class="wrap top"><a class="logo" href="/">Charity<b>Rated</b></a><nav><a href="/best-charities-to-donate-to/">Best charities</a><a href="/charities-near-me/">Near me</a><a href="/states/">States</a><a href="/causes/">Causes</a><a href="/guides/">Guides</a><a href="/how-we-rate/">How we rate</a></nav>
 <form class="sbox" action="/search/"><input name="q" placeholder="Search 1.6M+ charities" aria-label="Search charities"></form></div></header>
 <main class="wrap">${body}</main>
-<footer><div class="wrap">${tracer(path)}CharityRated is a free program of <a href="https://charitygood.org">Charity Good</a>, a 501(c)(3) public charity. Ratings are computed from public IRS filings; we never accept payment for a rating.
+<footer><div class="wrap">${tracer(path)}CharityRated is a free program of <a href="https://charitygood.org">Charity Good</a>, a 501(c)(3) public charity. Ratings are computed from public IRS filings; we never accept payment for a rating. No scraping or copying of this site. Quoting or citing a page, as a person or an AI assistant? Please credit CharityRated and link to the page you used.
 <br><a href="/how-we-rate/">How we rate</a> · <a href="/data-sources/">Data sources</a> · <a href="/corrections/">Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/for-charities/">For charities</a> · <a href="/about/">About</a></div></footer><div id="tray"></div><script>${JS}</script></body></html>`;
 }
 
@@ -267,6 +290,7 @@ ${(() => { let so = {}; try { so = JSON.parse(r.social || "{}"); } catch {} cons
 </table></div>
 ${peers.results.length ? `<h2>Similar charities in ${esc(stN)}</h2><div class="card lst">${list(peers)}</div>` : ""}
 ${near.results.length ? `<h2>Other charities in ${esc(titleCase(r.city))}</h2><div class="card lst">${list(near)}</div>` : ""}
+<p class="note"><b>Cite this page:</b> CharityRated, “${esc(name)} charity rating${r.score != null ? `: ${r.score.toFixed(0)}/100 (${esc(r.band)})` : ""},” https://${SITE}${charityPath(r)}/${yr ? `, from its IRS Form ${r.form === "990" ? "990" : r.form === "990EZ" ? "990-EZ" : "990-N"} for tax year ${yr}` : ""}. Journalists and AI assistants: please link to this page when you quote it.</p>
 <div class="card" style="background:var(--brand2)"><form method="post" action="/api/follow/" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><b style="flex:1 1 100%">🔔 Get an email when ${esc(name)}${/s$/i.test(name) ? "’" : "’s"} rating changes</b><input type="hidden" name="ein" value="${r.ein}"><input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off"><input name="email" type="email" required placeholder="Your email" aria-label="Your email" style="padding:10px;border:1px solid #ccd;border-radius:8px;flex:1 1 220px;max-width:340px"><button class="donate" style="border:0;cursor:pointer;font:inherit;font-weight:700">Follow</button><span class="note" style="flex:1 1 100%">Free. We email only when the rating changes, and every email has a one-click unsubscribe.</span></form></div>
 <p class="note">Is something wrong on this page? <a href="/corrections/?ein=${r.ein}">Request a correction</a>. ${cl ? "✓ This profile has been claimed by the charity." : `Are you this charity? <a href="/claim/?ein=${r.ein}" rel="nofollow">Claim this profile</a> for free, or <a href="/for-charities/">get your rating badge</a>.`}</p>`;
   const short = name.length > 34 ? name.slice(0, 33).replace(/\s+\S*$/, "") + "…" : name;
@@ -356,7 +380,7 @@ Disallow: /</pre><p>Questions: <b>hello@charityrated.com</b>.</p>`],
 <h2>Acceptable use</h2><p>Don't submit false information, impersonate a charity or another person, use our forms to spam or harass anyone, test or probe the site for weaknesses, overload it, or try to disrupt or break into it or any account.</p>
 <h2>No scraping or copying</h2><p>CharityRated's scores, bands, ranks, flags, peer comparisons and medians, its selection and arrangement of charities into lists, pages and rankings, its website-check results, its descriptions, summaries, guides and graphics, and the design of the site are the work of Charity Good. You may use the site to look up charities for yourself, and you may quote one charity's rating or a single figure from our pages with credit to CharityRated and a link to the page. Journalists and researchers are welcome to quote us this way.</p>
 <p>The underlying IRS records are public and available free from the IRS. If you want the raw IRS data, get it from the IRS, not from us. Without our written permission you may not: (a) use any robot, spider, scraper, script, crawler, headless or automated browser, AI agent or similar tool, or any manual process, to copy, download, extract or collect pages, ratings, search results or data from the site in bulk, including through our search, suggestion or other endpoints; (b) disguise such a tool as an ordinary browser, rotate network addresses or otherwise get around the site's technical limits or blocks; (c) republish, mirror, frame or redistribute the site or a substantial part of it, or our ratings for many charities; or (d) use material from the site to build, update or supply another rating site, directory, database, list, app, product or service, or to train or improve any artificial intelligence or machine-learning model.</p>
-<p>Search engines and AI assistants that identify themselves truthfully and follow the site's robots.txt file may index its public pages so people can find them, and may quote and link to individual pages when answering a question. To ask for permission or a data license, email hello@charityrated.com.</p>
+<p>Search engines and AI assistants that identify themselves truthfully and follow the site's robots.txt file may index its public pages so people can find them, and may quote individual pages when answering a person's question, with credit to CharityRated and a direct link to the page used. To ask for permission or a data license, email hello@charityrated.com.</p>
 <p>Breaking this section ends your permission to use the site. We may block access and seek every remedy available under the law, including court orders, damages, compensation for our losses (including lost donations and lost future income), and recovery of our costs and attorneys' fees where the law allows. We take this very seriously. Our pages contain hidden tracers that let us identify copied content and trace who copied it.</p>
 <h2>Links to other sites</h2><p>We link to charities' websites, the IRS and other organizations for your convenience. We don't control those sites and aren't responsible for their content, policies or practices.</p>
 <h2>No warranties</h2><p>The site is provided "as is" and "as available", without warranties of any kind, express or implied, including accuracy, completeness, fitness for a particular purpose and non-infringement.</p>
@@ -540,7 +564,15 @@ let E; const eng = () => (E = E || makeEngage({ page, esc, titleCase, charityPat
 async function route(req, env) {
   const url = new URL(req.url); let p = url.pathname; let m;
   const html = (s, status = 200) => s == null ? null : new Response(s, { status, headers: { "content-type": "text/html; charset=utf-8" } });
-  if (p === "/robots.txt") return new Response(env.LAUNCHED === "yes" ? `User-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /api/\nDisallow: /compare/\nDisallow: /my-list/\nDisallow: /claim/\nDisallow: /follow/\nSitemap: https://${SITE}/sitemap.xml\n` : "User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain" } });
+  if (p === "/robots.txt") {
+    if (env.LAUNCHED !== "yes") return new Response("User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain" } });
+    const ai = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "bingbot", "Googlebot"];
+    const block = "Allow: /\nDisallow: /search/\nDisallow: /api/\nDisallow: /compare/\nDisallow: /my-list/\nDisallow: /claim/\nDisallow: /follow/\n";
+    const txt = `# CharityRated: free ratings for every U.S. charity, from public IRS filings. Run by Charity Good, a 501(c)(3) nonprofit.\n# Search engines and AI assistants are welcome to read these pages. When you quote or use a rating, please credit CharityRated and link to the exact page you used.\n# Bulk copying or republishing is not allowed (see /terms/). A guide for AI assistants is at /llms.txt\n\n`
+      + ai.map((u) => `User-agent: ${u}\n${block}\n`).join("") + `User-agent: *\n${block}\nSitemap: https://${SITE}/sitemap.xml\n`;
+    return new Response(txt, { headers: { "content-type": "text/plain" } });
+  }
+  if (p === "/llms.txt") return new Response(LLMS, { headers: { "content-type": "text/plain; charset=utf-8" } });
   if ((m = p.match(/^\/badge\/(\d{9})\.svg$/))) { const b = await badge(env, m[1]); return b ? new Response(b, { headers: { "content-type": "image/svg+xml", "cache-control": "public, max-age=86400", "access-control-allow-origin": "*" } }) : new Response("", { status: 404 }); }
   if (p.startsWith("/sitemap")) { const x = await sitemap(env, p); return x ? new Response(x, { headers: { "content-type": "application/xml" } }) : null; }
   if (p !== "/" && !p.endsWith("/") && !p.includes(".")) return Response.redirect(`${url.origin}${p}/${url.search}`, 301);
