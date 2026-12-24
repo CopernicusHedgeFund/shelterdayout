@@ -102,8 +102,8 @@ const calm = (t, max = 600, own = "") => {   // the IRS text is often ALL CAPS: 
   t = String(t || "").replace(/\s+/g, " ").trim();
   const letters = t.replace(/[^A-Za-z]/g, ""), up = letters.replace(/[^A-Z]/g, "").length;
   if (letters.length > 10 && up / letters.length > 0.6) t = t.toLowerCase().replace(/(^|[.!?]\s+)([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(i)\b/g, "I").replace(/\b(usa|us|u\.s\.|fy\d\d|ceo|hiv|aids|covid-19|covid)\b/gi, (m) => m.toUpperCase());
-  const keep = new Set(String(own).toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 3 && !SMALL.has(w)));
-  if (keep.size) t = t.replace(/\b([a-z]{4,})\b/g, (m) => (keep.has(m) ? m[0].toUpperCase() + m.slice(1) : m));
+  const keep = new Set(String(own).toLowerCase().split(/[^a-z]+/).filter((w) => w.length >= 3 && !SMALL.has(w) && !["inc","the","and","for","int"].includes(w)));
+  if (keep.size) t = t.replace(/\b([a-z]{3,})\b/g, (m) => (keep.has(m) ? m[0].toUpperCase() + m.slice(1) : m));
   if (t.length > max) { const cut = t.slice(0, max), end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("! ")); t = (end > max * 0.5 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, "") + "…"); }
   return t;
 };
