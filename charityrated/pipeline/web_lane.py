@@ -20,6 +20,9 @@ A_RE = re.compile(r"<a\b[^>]*?href\s*=\s*[\"']([^\"'#>]+)[\"'][^>]*>(.*?)</a>", 
 TAG = re.compile(r"<[^>]+>")
 
 def norm(u):
+    try: return _norm(u)
+    except Exception: return None      # malformed address in the IRS data: skip it
+def _norm(u):
     u = (u or "").strip().strip("/")
     if not u or " " in u or "@" in u: return None
     if not re.match(r"^https?://", u, re.I): u = "http://" + u
@@ -67,6 +70,8 @@ async def check(sess, sem, ein, url):
             r["error"] = "timeout"
         except Exception as e:
             r["error"] = type(e).__name__
+        except BaseException as e:      # never let one site stop the lane
+            r["error"] = "fatal:" + type(e).__name__
         return r
 
 async def main():

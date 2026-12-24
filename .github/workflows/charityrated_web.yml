@@ -9,6 +9,9 @@ on:
   workflow_run:
     workflows: ["charityrated data"]
     types: [completed]
+  push:
+    branches: [main]
+    paths: ["charityrated/web_retry.json"]     # rerun only the lanes listed there, merged into the existing results
 permissions:
   contents: write
   actions: write
@@ -16,12 +19,14 @@ concurrency: { group: charityrated-web, cancel-in-progress: false }
 jobs:
   need:
     runs-on: ubuntu-latest
-    outputs: { go: "${{ steps.c.outputs.go }}" }
+    outputs: { go: "${{ steps.c.outputs.go }}", lanes: "${{ steps.c.outputs.lanes }}", retry: "${{ steps.c.outputs.retry }}" }
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: charityrated/pipeline }
+        with: { sparse-checkout: charityrated }
       - id: c
         run: |
+          if [ "${{ github.event_name }}" = "push" ]; then echo "lanes=$(python3 -c "import json;print(json.dumps(json.load(open('charityrated/web_retry.json'))['lanes']))")" >> $GITHUB_OUTPUT; echo "retry=1" >> $GITHUB_OUTPUT; echo "go=1" >> $GITHUB_OUTPUT; exit 0; fi
+          echo 'lanes=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]' >> $GITHUB_OUTPUT; echo "retry=0" >> $GITHUB_OUTPUT
           if [ "${{ github.event_name }}" != "workflow_run" ]; then echo "go=1" >> $GITHUB_OUTPUT; exit 0; fi
           if [ "${{ github.event.workflow_run.conclusion }}" != "success" ]; then echo "go=0" >> $GITHUB_OUTPUT; exit 0; fi
           if git fetch -q --depth 1 origin charityrated-web; then
@@ -37,7 +42,7 @@ jobs:
       fail-fast: false
       max-parallel: 20
       matrix:
-        lane: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+        lane: ${{ fromJSON(needs.need.outputs.lanes) }}
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: charityrated/pipeline }
@@ -58,11 +63,17 @@ jobs:
       - run: |
           python3 - <<'PY'
           import glob, gzip, json
+          import os, subprocess
+          rows = {}
+          # keep earlier results (new ones replace them), so a retry of a few lanes merges in
+          if subprocess.run("git fetch -q --depth 1 origin charityrated-web && git show FETCH_HEAD:web/latest.jsonl.gz > /tmp/prev.jsonl.gz", shell=True).returncode == 0:
+              for line in gzip.open("/tmp/prev.jsonl.gz", "rt"): w = json.loads(line); rows[w["ein"]] = line
+          for p in sorted(glob.glob("/tmp/web/*.jsonl.gz")):
+              for line in gzip.open(p, "rt"): w = json.loads(line); rows[w["ein"]] = line
           n = ok = don = rb = 0
           with gzip.open("/tmp/latest.jsonl.gz", "wt") as out:
-              for p in sorted(glob.glob("/tmp/web/*.jsonl.gz")):
-                  for line in gzip.open(p, "rt"):
-                      w = json.loads(line); n += 1; ok += w.get("status") == 200; don += bool(w.get("donate")); rb += bool(w.get("robots_blocked")); out.write(line)
+              for line in rows.values():
+                  w = json.loads(line); n += 1; ok += w.get("status") == 200; don += bool(w.get("donate")); rb += bool(w.get("robots_blocked")); out.write(line)
           json.dump({"checked": n, "loaded": ok, "donate_link": don, "robots_blocked": rb}, open("/tmp/summary.json", "w"))
           print(n, ok, don, rb)
           PY
