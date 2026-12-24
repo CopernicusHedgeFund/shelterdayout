@@ -80,7 +80,7 @@ function page(env, { title, desc, path, body, index = true, jsonld = [] }) {
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canon}"><meta name="robots" content="${robots}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:type" content="website">
 <style>${CSS}</style>${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("")}</head><body>
-<header><div class="wrap top"><a class="logo" href="/">Charity<b>Rated</b></a><nav><a href="/states/">States</a><a href="/causes/">Causes</a><a href="/how-we-rate/">How we rate</a><a href="/about/">About</a></nav>
+<header><div class="wrap top"><a class="logo" href="/">Charity<b>Rated</b></a><nav><a href="/best-charities-to-donate-to/">Best charities</a><a href="/charities-near-me/">Near me</a><a href="/states/">States</a><a href="/causes/">Causes</a><a href="/how-we-rate/">How we rate</a><a href="/about/">About</a></nav>
 <form class="sbox" action="/search/"><input name="q" placeholder="Search 1.5M+ charities" aria-label="Search charities"></form></div></header>
 <main class="wrap">${body}</main>
 <footer><div class="wrap">CharityRated is a free program of <a href="https://charitygood.org">Charity Good</a>, a 501(c)(3) public charity. Ratings are computed from public IRS filings; we never accept payment for a rating.
@@ -146,7 +146,7 @@ ${r.peer_prog_share != null && r.expenses > 0 && r.program_exp != null ? `<tr><t
     { "@type": "Question", name: `What is ${name}'s charity rating?`, acceptedAnswer: { "@type": "Answer", text: verdict } }] };
   const org = { "@context": "https://schema.org", "@type": "NGO", name, taxID: fmtEin(r.ein), address: { "@type": "PostalAddress", addressLocality: titleCase(r.city), addressRegion: r.state, addressCountry: "US" }, ...(r.website ? { url: /^https?:/.test(r.website) ? r.website : "https://" + r.website } : {}), nonprofitStatus: "Nonprofit501c3" };
   const body = `<p class="note"><a href="/">Home</a> › <a href="/state/${slug(stN)}/">${esc(stN)}</a> › <a href="/state/${slug(stN)}/${slug(r.city)}/">${esc(titleCase(r.city))}</a></p>
-<div class="hero">${ring(r.score, r.band)}<div><h1>${esc(name)}</h1><div class="sub">${esc(titleCase(r.city))}, ${esc(stN)} · EIN ${fmtEin(r.ein)} · ${esc(cause[0])}</div>
+<div class="hero">${ring(r.score, r.band)}<div><h1>${esc(name)} <span style="font-weight:400;color:#5d6673;font-size:.7em">charity rating</span></h1><div class="sub">${esc(titleCase(r.city))}, ${esc(stN)} · EIN ${fmtEin(r.ein)} · ${esc(cause[0])}</div>
 <p><span class="pill" style="background:${bandColor[r.band] || "#888"}">${esc(r.band)}</span> <span class="note">Data depth: ${esc(r.depth)}${yr ? ` · latest filing: tax year ${yr}` : ""}</span></p></div></div>
 <div class="card"><p><strong>Rating summary.</strong> ${esc(verdict)}</p><p><strong>Is it legit?</strong> ${esc(legit)}</p></div>
 ${flags.length ? `<h2>Things to know</h2>${flags.map((f) => `<div class="flag">${esc(FLAG_TEXT[f])}</div>`).join("")}` : ""}
@@ -157,7 +157,7 @@ ${what}${money_html}${trend}${gov}
 <h2>Details</h2><div class="card"><table>
 <tr><td>Legal name</td><td>${esc(r.name)}</td></tr><tr><td>EIN</td><td>${fmtEin(r.ein)}</td></tr>
 <tr><td>Location</td><td>${r.street ? esc(titleCase(r.street)) + ", " : ""}${esc(titleCase(r.city))}, ${esc(r.state)} ${esc(r.zip)}</td></tr>
-<tr><td>Cause</td><td><a href="/cause/${cause[1]}/">${esc(cause[0])}</a>${r.ntee ? ` (NTEE ${esc(r.ntee)})` : ""}</td></tr>
+<tr><td>Cause</td><td><a href="/cause/${cause[1]}/">${esc(cause[0])}</a> · <a href="/cause/${cause[1]}/${slug(stN)}/">${esc(cause[2] || cause[0])} charities in ${esc(stN)}</a>${r.ntee ? ` (NTEE ${esc(r.ntee)})` : ""}</td></tr>
 <tr><td>IRS ruling year</td><td>${esc((r.ruling || "").slice(0, 4))}</td></tr>
 <tr><td>Tax-deductible gifts (Pub 78)</td><td>${r.pub78 ? "Yes" : "Not listed"}</td></tr>
 ${r.website ? `<tr><td>Website (as given to the IRS)</td><td>${esc(r.website)}</td></tr>` : ""}
@@ -166,8 +166,10 @@ ${r.website ? `<tr><td>Website (as given to the IRS)</td><td>${esc(r.website)}</
 ${peers.results.length ? `<h2>Similar charities in ${esc(stN)}</h2><div class="card lst">${list(peers)}</div>` : ""}
 ${near.results.length ? `<h2>Other charities in ${esc(titleCase(r.city))}</h2><div class="card lst">${list(near)}</div>` : ""}
 <p class="note">Is something wrong on this page? <a href="/corrections/?ein=${r.ein}">Request a correction</a>. Are you this charity? Claiming profiles is coming soon.</p>`;
-  const t = r.depth === "Verified" ? `${name} — Is it legit? IRS status | CharityRated` : `${name} Rating: ${r.score?.toFixed(0)}/100 | CharityRated`;
-  return page(env, { title: t, desc: verdict.slice(0, 155), path: charityPath(r), body, index: released, jsonld: [org, faq, crumbs([["Home", "/"], [stN, `/state/${slug(stN)}/`], [name, charityPath(r)]])] });
+  const short = name.length > 34 ? name.slice(0, 33).replace(/\s+\S*$/, "") + "…" : name;
+  const t = r.depth === "Verified" ? `Is ${short} Legit? Charity Rating & IRS Status` : `${short} Charity Rating: ${r.score?.toFixed(0)}/100 | CharityRated`;
+  const dsc = r.depth === "Verified" ? `Is ${name} legit? ${legit} City: ${titleCase(r.city)}, ${r.state}. Free charity rating from IRS records.` : `${name} charity rating: ${r.score?.toFixed(0)}/100 (${r.band}). Is it legit, where the money goes and how it compares with similar charities, from its IRS Form ${r.form === "990" ? "990" : "990-EZ"}.`;
+  return page(env, { title: t, desc: dsc.slice(0, 158), path: charityPath(r), body, index: released, jsonld: [org, faq, crumbs([["Home", "/"], [stN, `/state/${slug(stN)}/`], [name, charityPath(r)]])] });
 }
 
 const rowList = (rs) => `<table><tr><th>Charity</th><th>City</th><th class="num">Revenue</th><th>Rating</th></tr>${rs.map((p) => `<tr><td><a href="${charityPath(p)}">${esc(titleCase(p.name))}</a></td><td>${esc(titleCase(p.city))}</td><td class="num">${money(p.revenue)}</td><td><span class="pill" style="background:${bandColor[p.band] || "#888"}">${p.score != null ? p.score.toFixed(0) : esc(p.band)}</span></td></tr>`).join("")}</table>`;
@@ -181,23 +183,23 @@ async function statePage(env, st, citySlug) {
     const rated = rs.results.filter((x) => x.score != null).length;
     const body = `<p class="note"><a href="/">Home</a> › <a href="/state/${slug(stN)}/">${esc(stN)}</a></p><h1>Charities in ${esc(titleCase(c.city))}, ${esc(st)}</h1>
 <p class="sub">${c.n.toLocaleString("en-US")} IRS-registered 501(c)(3) charities are based in ${esc(titleCase(c.city))}. ${rated.toLocaleString("en-US")} of those shown file full financial returns and carry a CharityRated score.</p>${rowList(rs.results)}`;
-    return page(env, { title: `Best Charities in ${titleCase(c.city)}, ${st}: Ratings | CharityRated`, desc: `Ratings and IRS status for ${c.n} charities in ${titleCase(c.city)}, ${stN}.`, path: `/state/${slug(stN)}/${citySlug}/`, body, index: rated >= 3 && c.n >= 5, jsonld: [crumbs([["Home", "/"], [stN, `/state/${slug(stN)}/`], [titleCase(c.city), `/state/${slug(stN)}/${citySlug}/`]])] });
+    return page(env, { title: `Charities in ${titleCase(c.city)}, ${st}: Local Charity Ratings`, desc: `Local charities in ${titleCase(c.city)}, ${stN}: ratings and IRS status for all ${c.n.toLocaleString("en-US")} registered 501(c)(3) charities, largest first.`, path: `/state/${slug(stN)}/${citySlug}/`, body, index: env.HUBS2 === "yes" && rated >= 3 && c.n >= 5, jsonld: [crumbs([["Home", "/"], [stN, `/state/${slug(stN)}/`], [titleCase(c.city), `/state/${slug(stN)}/${citySlug}/`]])] });
   }
   const tot = await env.DB.prepare("SELECT n, rated FROM state_counts WHERE state=?").bind(st).first();
   const top = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE state=? AND depth='Full' ORDER BY revenue DESC LIMIT 50").bind(st).all();
   const cities = await env.DB.prepare("SELECT city, n FROM city_counts WHERE state=? AND n>=5 ORDER BY n DESC LIMIT 120").bind(st).all();
-  const body = `<p class="note"><a href="/">Home</a> › <a href="/states/">States</a></p><h1>Charities in ${esc(stN)}</h1>
+  const body = `<p class="note"><a href="/">Home</a> › <a href="/states/">States</a></p><h1>Best charities in ${esc(stN)}</h1>
 <p class="sub">${(tot?.n || 0).toLocaleString("en-US")} IRS-registered 501(c)(3) charities, ${(tot?.rated || 0).toLocaleString("en-US")} with a CharityRated score.</p>
 <h2>Largest rated charities in ${esc(stN)}</h2>${rowList(top.results)}<h2>Charities by city</h2><div class="card cols">${cities.results.map((c) => `<a href="/state/${slug(stN)}/${slug(c.city)}/">${esc(titleCase(c.city))} <span class="note">${c.n}</span></a>`).join("")}</div>`;
-  return page(env, { title: `${stN} Charity Ratings: ${(tot?.n || 0).toLocaleString("en-US")} Charities | CharityRated`, desc: `Ratings and IRS status for every 501(c)(3) charity in ${stN}.`, path: `/state/${slug(stN)}/`, body, jsonld: [crumbs([["Home", "/"], [stN, `/state/${slug(stN)}/`]])] });
+  return page(env, { title: `Best Charities in ${stN}: Ratings for ${(tot?.n || 0).toLocaleString("en-US")} Charities`, desc: `The best charities in ${stN} to donate to, with free ratings and IRS status for all ${(tot?.n || 0).toLocaleString("en-US")} registered charities in the state.`, path: `/state/${slug(stN)}/`, body, jsonld: [crumbs([["Home", "/"], [stN, `/state/${slug(stN)}/`]])] });
 }
 
 async function causePage(env, letter, cslug) {
   const [label] = NTEE[letter];
   const top = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE substr(ntee,1,1)=? AND depth='Full' AND score IS NOT NULL ORDER BY revenue DESC LIMIT 100").bind(letter).all();
   const n = await env.DB.prepare("SELECT n FROM cause_counts WHERE letter=?").bind(letter).first();
-  const body = `<p class="note"><a href="/">Home</a> › <a href="/causes/">Causes</a></p><h1>${esc(label)} charity ratings</h1><p class="sub">${(n?.n || 0).toLocaleString("en-US")} registered 501(c)(3) charities work in ${esc(label.toLowerCase())}. These are the 100 largest that file a full Form 990, with their CharityRated scores.</p>${rowList(top.results)}`;
-  return page(env, { title: `Best ${NTEE[letter][2] || label} Charities: Ratings | CharityRated`, desc: `Ratings for the largest ${label.toLowerCase()} charities, computed from their IRS filings.`, path: `/cause/${cslug}/`, body });
+  const body = `<p class="note"><a href="/">Home</a> › <a href="/causes/">Causes</a></p><h1>Best ${esc((NTEE[letter][2] || label).toLowerCase())} charities to donate to</h1><p class="sub">${(n?.n || 0).toLocaleString("en-US")} registered 501(c)(3) charities work in ${esc(label.toLowerCase())}. These are the 100 largest that file a full Form 990, with their CharityRated scores.</p>${rowList(top.results)}<h2>${esc(NTEE[letter][2] || label)} charities by state</h2><div class="card cols">${Object.values(STATES).map((v) => `<a href="/cause/${cslug}/${slug(v)}/">${esc(v)}</a>`).join("")}</div>`;
+  return page(env, { title: `Best ${NTEE[letter][2] || label} Charities to Donate To: Ratings`, desc: `The best ${(NTEE[letter][2] || label).toLowerCase()} charities to donate to, rated 0–100 from their IRS filings, plus ratings in every state.`, path: `/cause/${cslug}/`, body });
 }
 
 async function search(env, q) {
@@ -234,15 +236,62 @@ const STATIC = {
   "/terms/": ["Terms of use | CharityRated", "CharityRated terms of use.", `<h1>Terms of use</h1><p>CharityRated is provided for information. Scores are opinions computed by a published formula from public filings and are not financial, legal or tax advice. Check a charity's own documents before making a large gift.</p><p>You may link to and quote CharityRated pages with attribution. Automated copying, scraping or bulk downloading of the site is not permitted; the underlying IRS data is available free from the IRS.</p>`],
 };
 
+
+async function causeStatePage(env, letter, cslug, st) {
+  const stN = STATES[st], lab = NTEE[letter][2] || NTEE[letter][0];
+  const rs = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE state=? AND substr(ntee,1,1)=? AND depth<>'Verified' ORDER BY score DESC, revenue DESC LIMIT 100").bind(st, letter).all();
+  const n = await env.DB.prepare("SELECT COUNT(*) n FROM charity WHERE state=? AND substr(ntee,1,1)=?").bind(st, letter).first();
+  if (!n || !n.n) return null;
+  const body = `<p class="note"><a href="/">Home</a> › <a href="/cause/${cslug}/">${esc(lab)}</a> › ${esc(stN)}</p><h1>Best ${esc(lab.toLowerCase())} charities in ${esc(stN)}</h1>
+<p class="sub">${n.n.toLocaleString("en-US")} registered ${esc(lab.toLowerCase())} charities are based in ${esc(stN)}. These ${rs.results.length} file full or short-form returns and are ranked by CharityRated score.</p>${rowList(rs.results)}
+<p class="note">See also: <a href="/state/${slug(stN)}/">all charities in ${esc(stN)}</a> · <a href="/cause/${cslug}/">best ${esc(lab.toLowerCase())} charities nationwide</a>.</p>`;
+  return page(env, { title: `Best ${lab} Charities in ${stN}: Ratings`, desc: `The best ${lab.toLowerCase()} charities in ${stN} to donate to, ranked by CharityRated score from IRS filings.`, path: `/cause/${cslug}/${slug(stN)}/`, body, index: env.HUBS2 === "yes" && rs.results.length >= 10, jsonld: [crumbs([["Home", "/"], [lab, `/cause/${cslug}/`], [stN, `/cause/${cslug}/${slug(stN)}/`]])] });
+}
+
+async function bestPage(env) {
+  const rs = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band,ntee FROM charity WHERE depth='Full' AND revenue>=10000000 AND score>=85 AND flags='' ORDER BY score DESC, revenue DESC LIMIT 2000").all();
+  const by = {}; for (const r of rs.results) { const k = (r.ntee || "Z")[0]; (by[k] = by[k] || []).length < 10 && by[k].push(r); }
+  const sections = Object.keys(NTEE).filter((k) => by[k]).map((k) => `<h2 id="${NTEE[k][1]}">Best ${esc((NTEE[k][2] || NTEE[k][0]).toLowerCase())} charities</h2>${rowList(by[k])}<p class="note"><a href="/cause/${NTEE[k][1]}/">More ${esc((NTEE[k][2] || NTEE[k][0]).toLowerCase())} charity ratings</a></p>`).join("");
+  const body = `<h1>Best charities to donate to</h1><p class="sub">The highest-rated large U.S. charities in each cause, updated every month from IRS filings.</p>
+<div class="card"><p>Every charity listed here has more than $10 million in annual revenue, files a full Form 990, scores 85 or higher (Exceptional) on CharityRated, and has no warning flags. Rankings are by score, then size. Nobody can pay to be on this list.</p><p class="note">Looking closer to home? See <a href="/charities-near-me/">charities near me</a>. Want to check one charity? Use the <a href="/nonprofit-lookup/">nonprofit lookup</a>.</p></div>
+<div class="card cols">${Object.keys(NTEE).filter((k) => by[k]).map((k) => `<a href="#${NTEE[k][1]}">${esc(NTEE[k][2] || NTEE[k][0])}</a>`).join("")}</div>${sections}`;
+  return page(env, { title: `Best Charities to Donate To in ${new Date().getUTCFullYear() + (new Date().getUTCMonth() >= 10 ? 1 : 0)}: Top-Rated by Cause`, desc: "The best charities to donate to in every cause, chosen by score from IRS filings: top-rated large U.S. charities with no warning flags. Updated monthly.", path: "/best-charities-to-donate-to/", body });
+}
+
+async function nearMe(env, req) {
+  const cf = req.cf || {}, st = STATES[cf.regionCode] && cf.country === "US" ? cf.regionCode : null;
+  let local = "";
+  if (st) {
+    const city = cf.city ? await env.DB.prepare("SELECT city,n FROM city_counts WHERE state=? AND city=?").bind(st, String(cf.city).toUpperCase()).first() : null;
+    const rs = city ? await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE state=? AND city=? AND depth<>'Verified' ORDER BY revenue DESC LIMIT 20").bind(st, city.city).all() : null;
+    local = `<div class="card"><h2 style="margin-top:0">Charities near you${city ? ` in ${esc(titleCase(city.city))}, ${st}` : ` in ${esc(STATES[st])}`}</h2>${rs && rs.results.length ? rowList(rs.results) : ""}<p><a href="/state/${slug(STATES[st])}/${city ? slug(city.city) + "/" : ""}">See all ${city ? "local charities in " + esc(titleCase(city.city)) : "charities in " + esc(STATES[st])}</a></p><p class="note">Your approximate location comes from your internet connection and is not stored.</p></div>`;
+  }
+  const body = `<h1>Charities near me</h1><p class="sub">Find local charities in your city or town, with free ratings and IRS status for each one.</p>${local}
+<div class="card"><p>Giving locally means your money stays in your community. Pick your state below to see every registered local charity, city by city. Each charity page shows whether it is legit, how its money is spent and how it compares with similar charities.</p></div>
+<h2>Local charities by state</h2><div class="card cols">${Object.values(STATES).map((v) => `<a href="/state/${slug(v)}/">${v}</a>`).join("")}</div>`;
+  return page(env, { title: "Charities Near Me: Find Local Charities and Ratings", desc: "Find charities near you. Local charities in every U.S. city and town, with free ratings and IRS status for each.", path: "/charities-near-me/", body });
+}
+
+function lookupPage(env) {
+  const body = `<h1>Nonprofit lookup</h1><p class="sub">Look up any U.S. nonprofit or charity by name or EIN, free.</p>
+<form action="/search/"><input name="q" style="padding:14px;width:100%;max-width:620px;font-size:17px;border:1px solid #ccd;border-radius:8px" placeholder="Charity name or EIN (for example 13-1623829)"></form>
+<div class="card"><h2 style="margin-top:0">What the lookup shows</h2><ul><li>Whether the organization is a registered 501(c)(3) and eligible for tax-deductible donations</li><li>Whether the IRS ever revoked its tax-exempt status</li><li>Its CharityRated score, where the money goes and how it compares with similar charities</li><li>Its city, state, cause and the year the IRS recognized it</li></ul>
+<h2>How to look up a nonprofit's EIN</h2><p>An EIN (Employer Identification Number) is the nine-digit number the IRS gives every organization, written like 12-3456789. Search by name above and the EIN is shown on each charity's page. You can also enter an EIN to jump straight to that nonprofit.</p>
+<h2>Where the data comes from</h2><p>All records come from public IRS files, updated monthly. See <a href="/data-sources/">data sources</a> and <a href="/how-we-rate/">how we rate</a>.</p></div>`;
+  return page(env, { title: "Nonprofit Lookup: Search Any Charity by Name or EIN", desc: "Free nonprofit lookup. Search any U.S. charity by name or EIN to see if it is legit, its IRS status, rating and finances.", path: "/nonprofit-lookup/", body });
+}
+
 async function home(env) {
   const s = await env.DB.prepare("SELECT SUM(n) n, SUM(rated) rated FROM state_counts").first();
   const states = Object.entries(STATES).map(([k, v]) => `<a href="/state/${slug(v)}/">${v}</a>`).join("");
   const causes = Object.entries(NTEE).map(([, v]) => `<a href="/cause/${v[1]}/">${v[0]}</a>`).join("");
-  const body = `<div style="padding:34px 0 10px"><h1 style="font-size:38px">Check any charity before you give</h1><p class="sub" style="font-size:18px">Free ratings for all ${(s?.n || 0).toLocaleString("en-US")} IRS-registered charities in the U.S., computed from their own tax filings. ${(s?.rated || 0).toLocaleString("en-US")} have a full 0–100 score.</p>
+  const body = `<div style="padding:34px 0 10px"><h1 style="font-size:38px">Charity ratings for every U.S. charity</h1><p style="font-size:21px;margin:4px 0 10px">Check any charity before you give.</p><p class="sub" style="font-size:18px">Free ratings for all ${(s?.n || 0).toLocaleString("en-US")} IRS-registered charities in the U.S., computed from their own tax filings. ${(s?.rated || 0).toLocaleString("en-US")} have a full 0–100 score.</p>
 <form action="/search/"><input name="q" style="padding:14px;width:100%;max-width:620px;font-size:17px;border:1px solid #ccd;border-radius:8px" placeholder="Search by charity name or EIN"></form></div>
 <div class="grid"><div class="card"><b>Is it legit?</b><br><span class="note">IRS status, revocations and tax-deductibility for every charity.</span></div><div class="card"><b>Where does the money go?</b><br><span class="note">Programs, fundraising and overhead, straight from the Form 990.</span></div><div class="card"><b>Compared with peers</b><br><span class="note">Each charity is measured against similar charities of the same cause and size.</span></div></div>
+<div class="grid"><a class="card" href="/best-charities-to-donate-to/"><b>Best charities to donate to</b><br><span class="note">Top-rated large charities in every cause.</span></a><a class="card" href="/charities-near-me/"><b>Charities near me</b><br><span class="note">Local charities in your city and state.</span></a><a class="card" href="/nonprofit-lookup/"><b>Nonprofit lookup</b><br><span class="note">Look up any nonprofit by name or EIN.</span></a></div>
+<p>CharityRated is a free, independent charity watchdog run by a nonprofit. We rate charities the same way for everyone, from public IRS records, and we never take payment for a rating.</p>
 <h2>Browse by state</h2><div class="card cols">${states}</div><h2>Browse by cause</h2><div class="card cols">${causes}</div>`;
-  return page(env, { title: "CharityRated: Charity Ratings for Every U.S. Charity", desc: "Free charity ratings and IRS status for every U.S. 501(c)(3), computed from their tax filings. Check any charity before you give.", path: "/", body, jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "CharityRated", url: `https://${SITE}/`, potentialAction: { "@type": "SearchAction", target: `https://${SITE}/search/?q={q}`, "query-input": "required name=q" } }] });
+  return page(env, { title: "Charity Ratings for Every U.S. Charity | CharityRated", desc: "Free charity ratings for every U.S. charity. Check if a charity is legit, see where the money goes and find the best charities to donate to.", path: "/", body, jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "CharityRated", url: `https://${SITE}/`, potentialAction: { "@type": "SearchAction", target: `https://${SITE}/search/?q={q}`, "query-input": "required name=q" } }] });
 }
 
 async function sitemap(env, path) {
@@ -254,7 +303,9 @@ async function sitemap(env, path) {
   }
   let urls = [];
   if (path === "/sitemap-hubs.xml") {
-    urls = ["/", "/how-we-rate/", "/data-sources/", "/about/", "/states/", "/causes/", ...Object.values(STATES).map((v) => `/state/${slug(v)}/`), ...Object.values(NTEE).map((v) => `/cause/${v[1]}/`)];
+    urls = ["/", "/best-charities-to-donate-to/", "/charities-near-me/", "/nonprofit-lookup/", "/how-we-rate/", "/data-sources/", "/about/", "/states/", "/causes/", ...Object.values(STATES).map((v) => `/state/${slug(v)}/`), ...Object.values(NTEE).map((v) => `/cause/${v[1]}/`)];
+    const cities = env.HUBS2 === "yes" ? await env.DB.prepare("SELECT state, city FROM city_counts WHERE n>=5 AND rated>=3").all() : { results: [] };
+    urls.push(...cities.results.filter((c) => STATES[c.state]).map((c) => `/state/${slug(STATES[c.state])}/${slug(c.city)}/`));
   } else {
     const m = path.match(/^\/sitemap-charities-(\d+)\.xml$/); if (!m) return null;
     const i = Number(m[1]), lo = (i - 1) * 40000, hi = Math.min(i * 40000, Number(env.RELEASED || 0));
@@ -272,6 +323,9 @@ async function route(req, env) {
   if (p !== "/" && !p.endsWith("/") && !p.includes(".")) return Response.redirect(`${url.origin}${p}/${url.search}`, 301);
   if (p === "/") return html(await home(env));
   if (p === "/search/") return html(await search(env, url.searchParams.get("q")));
+  if (p === "/best-charities-to-donate-to/") return html(await bestPage(env));
+  if (p === "/charities-near-me/") return html(await nearMe(env, req));
+  if (p === "/nonprofit-lookup/") return html(lookupPage(env));
   if (STATIC[p]) { const [t, d, b] = STATIC[p]; return html(page(env, { title: t, desc: d, path: p, body: b })); }
   if (p === "/states/") return html(page(env, { title: "Charities by State | CharityRated", desc: "Browse charity ratings in every U.S. state.", path: p, body: `<h1>Charities by state</h1><div class="card cols">${Object.values(STATES).map((v) => `<a href="/state/${slug(v)}/">${v}</a>`).join("")}</div>` }));
   if (p === "/causes/") return html(page(env, { title: "Charities by Cause | CharityRated", desc: "Browse charity ratings by cause.", path: p, body: `<h1>Charities by cause</h1><div class="card cols">${Object.values(NTEE).map((v) => `<a href="/cause/${v[1]}/">${v[0]}</a>`).join("")}</div>` }));
@@ -283,6 +337,7 @@ async function route(req, env) {
   }
   if ((m = p.match(/^\/state\/([a-z-]+)\/(?:([a-z0-9-]+)\/)?$/)) && ST_SLUG[m[1]]) return html(await statePage(env, ST_SLUG[m[1]], m[2]));
   if ((m = p.match(/^\/cause\/([a-z-]+)\/$/)) && SLUG2NTEE[m[1]]) return html(await causePage(env, SLUG2NTEE[m[1]], m[1]));
+  if ((m = p.match(/^\/cause\/([a-z-]+)\/([a-z-]+)\/$/)) && SLUG2NTEE[m[1]] && ST_SLUG[m[2]]) return html(await causeStatePage(env, SLUG2NTEE[m[1]], m[1], ST_SLUG[m[2]]));
   return null;
 }
 
@@ -297,7 +352,7 @@ export default {
       res = new Response(res.body, res);
       if (res.status === 200) res.headers.set("cache-control", "public, max-age=3600, s-maxage=86400");
       if (env.LAUNCHED !== "yes") res.headers.set("x-robots-tag", "noindex, nofollow");
-      if (res.status === 200 && req.method === "GET") ctx.waitUntil(cache.put(key, res.clone()));
+      if (res.status === 200 && req.method === "GET" && !req.url.includes("/charities-near-me/")) ctx.waitUntil(cache.put(key, res.clone()));
     }
     return res;
   },
