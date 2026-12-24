@@ -4,7 +4,7 @@ Checks: HTTP status, broken internal links, one <h1>, <title> and meta descripti
 structured data (JSON-LD) parses, page weight, duplicate titles. Prints a summary and writes audit.json.
 Usage: python3 audit.py [max_pages]
 """
-import asyncio, json, re, sys, time, collections, urllib.parse
+import asyncio, json, re, sys, time, collections, urllib.parse, html
 import aiohttp
 
 BASE = "https://charityrated.com"
@@ -42,8 +42,8 @@ async def main():
                     if nxt and nxt not in seen: seen.add(nxt); queue.append(nxt)
                     continue
                 if st != 200: broken.append((path, st, loc)); continue
-                h1 = len(re.findall(r"<h1[\s>]", body)); title = (re.search(r"<title>(.*?)</title>", body, re.S) or [None, ""])[1]
-                desc = (re.search(r'<meta name="description" content="([^"]*)"', body) or [None, ""])[1]
+                h1 = len(re.findall(r"<h1[\s>]", body)); title = html.unescape((re.search(r"<title>(.*?)</title>", body, re.S) or [None, ""])[1])
+                desc = html.unescape((re.search(r'<meta name="description" content="([^"]*)"', body) or [None, ""])[1])
                 canon = (re.search(r'<link rel="canonical" href="([^"]+)"', body) or [None, ""])[1]
                 if h1 != 1: issues["h1 count != 1"].append(path)
                 if not title or len(title) > 70: issues["title missing or over 70 chars"].append(f"{path} ({len(title)})")
