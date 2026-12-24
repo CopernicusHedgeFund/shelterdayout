@@ -47,10 +47,14 @@ def zrows(name):
     if not os.path.exists(p): stats["warnings"].append(f"missing {name}"); return
     z = zipfile.ZipFile(p); m = max(z.infolist(), key=lambda x: x.file_size)
     with z.open(m) as fh:
-        first = fh.readline().decode("latin-1")
+        first = ""
+        for _ in range(5):
+            first = fh.readline().decode("latin-1")
+            if first.strip(): break
     delim = "|" if first.count("|") > first.count(",") else ("\t" if first.count("\t") > first.count(",") else ",")
     with z.open(m) as fh:
-        yield from csv.reader(io.TextIOWrapper(fh, encoding="latin-1", newline=""), delimiter=delim)
+        for row in csv.reader(io.TextIOWrapper(fh, encoding="latin-1", newline=""), delimiter=delim):
+            if row and any(c.strip() for c in row): yield row
 
 # ---------- 2. Pub 78 (eligible to receive tax-deductible gifts) and auto-revocation list ----------
 pub78 = set()
@@ -71,7 +75,7 @@ F990 = {
     "expenses": ["TOTFUNCEXPNS", "totfuncexpns", "TOTAL_EXPENSES", "TotalFunctionalExpenses"],
     "program_exp": ["TOTPRGMSRVCEXP", "PRGMSRVCEXPNS", "totprgmservexp", "PROGRAM_SERVICE_EXPENSES", "TOTPROGSRVCEXPNS", "PrgrmSrvcExpns"],
     "mgmt_exp": ["TOTMGMTGNRLEXP", "MGMTGNRLEXPNS", "totmgmtgnrlexp"],
-    "fundraising_exp": ["TOTFNDRSNGEXP", "FNDRSNGEXPNS", "totfndrsngexp", "profndraising", "PROFNDRAISING"],
+    "fundraising_exp": ["TOTFNDRSNGEXP", "FNDRSNGEXPNS", "totfndrsngexp"],   # NOT profndraising: that is only outside fundraiser fees
     "contributions": ["TOTCNTRBGFTS", "totcntrbgfts", "TOTCNTRBS"],
     "program_rev": ["TOTPRGMREVNUE", "totprgmrevnue"],
     "assets_end": ["TOTASSETSEND", "totassetsend"], "liab_end": ["TOTLIABEND", "totliabend"],
@@ -87,7 +91,7 @@ F990 = {
     "website": ["WEBSITE", "WEBSITEADDRESSTXT", "WEBSITEADDRESS"],
 }
 FEZ = {
-    "ein": ["EIN", "ein"], "tax_pd": ["TAX_PD", "tax_pd", "TAXPRD"],
+    "ein": ["EIN", "ein"], "tax_pd": ["TAX_PD", "tax_pd", "TAXPRD", "taxpd"],
     "revenue": ["TOTREVNUE", "TOTREVENUE", "totrevnue", "totrevenue"], "expenses": ["TOTEXPNS", "totexpns", "TOTALEXPENSES"],
     "contributions": ["TOTCNTRBS", "totcntrbs"], "program_exp": ["TOTPRGMSRVCEXP", "PRGMSRVCEXPNS"],
     "assets_end": ["TOTASSETSEND", "totassetsend", "TOTASSETSEOY"], "liab_end": ["TOTLIABEND", "totliabend", "TOTLIABEOY"],
@@ -126,6 +130,25 @@ for yy in ("23", "24", "25"):
                 latest[ein] = d
 stats["soi_orgs"] = len(latest)
 
+# ---------- 3b. Full e-file returns from the XML lanes (preferred: functional expenses + governance answers) ----------
+import gzip
+XML = os.environ.get("XML", "/tmp/cr/xml"); xml_ct = 0; xml_files = sorted(glob.glob(f"{XML}/**/*.jsonl.gz", recursive=True))
+for xp in xml_files:
+    with gzip.open(xp, "rt", encoding="utf-8") as fh:
+        for line in fh:
+            d = json.loads(line); xml_ct += 1
+            ein = d["ein"]; tp = (d.get("tax_end") or "").replace("-", "")[:6]
+            if not tp: continue
+            d["tax_pd"] = tp; d["src"] = "xml"
+            old = years[ein].get(tp)
+            if old and old.get("src") == "xml" and (old.get("amended", 0) > d.get("amended", 0) or (old["form"] == "990" and d["form"] != "990")): continue
+            if old and old.get("src") != "xml":
+                for k, v in old.items(): d.setdefault(k, v)   # SOI extract fills any gap in the same return
+            years[ein][tp] = d
+for ein, ys in years.items():
+    tp = max(ys); latest[ein] = ys[tp]
+stats["xml_files"] = len(xml_files); stats["xml_returns"] = xml_ct; stats["orgs_with_xml"] = sum(1 for d in latest.values() if d.get("src") == "xml")
+
 # ---------- 4. Small-charity postcards (990-N): filing year + the website the charity gave, nothing else ----------
 postcard = {}
 for r in zrows("epostcard.zip") or []:
@@ -152,6 +175,11 @@ for ein, f in latest.items():
     e, p = f.get("expenses", float("nan")), f.get("program_exp", float("nan"))
     if ok(e) and ok(p) and e > 0: peer_prog[peer_key(o, f)].append(p / e)
 peer_med = {k: statistics.median(v) for k, v in peer_prog.items() if len(v) >= 20}
+peer_comp = defaultdict(list)
+for ein, f in latest.items():
+    o = orgs.get(ein)
+    if o and f.get("top_comp", 0) and f["top_comp"] > 0: peer_comp[peer_key(o, f)].append(f["top_comp"])
+comp_med = {k: statistics.median(v) for k, v in peer_comp.items() if len(v) >= 20}
 
 def score(o, f, ein):
     p = {}; flags = []
@@ -196,6 +224,9 @@ def score(o, f, ein):
         if ok(vm) and vm > 0 and ok(im): ac.append(clamp(100 * im / vm)); flags += ["board_under_3"] if vm < 3 else []
         for k in ("audited", "coi_policy", "whistleblower", "doc_retention"):
             if k in f: ac.append(100 if yes(f[k]) else 0)
+        if f.get("material_diversion") == 1: ac.append(0); flags.append("material_diversion")
+        if f.get("excess_benefit") == 1: ac.append(0); flags.append("excess_benefit")
+        if f.get("loan_to_officer") == 1: flags.append("loan_to_officer")
         if ac: p["accountability"] = sum(ac) / len(ac)
     # 5. Transparency: website listed on the return (claimed profile adds later)
     p["transparency"] = 100 if (f.get("website") and str(f["website"]).strip().upper() not in ("", "N/A", "NONE", "NA")) else 40
@@ -207,7 +238,9 @@ cur.executescript("""
 CREATE TABLE charity(ein TEXT PRIMARY KEY, name TEXT, city TEXT, state TEXT, zip TEXT, street TEXT, ntee TEXT, ruling TEXT,
   depth TEXT, form TEXT, tax_pd TEXT, revenue REAL, expenses REAL, program_exp REAL, fundraising_exp REAL, contributions REAL,
   assets REAL, liabilities REAL, net_assets REAL, website TEXT, pub78 INTEGER, revoked TEXT, score REAL, band TEXT,
-  p_legit REAL, p_fin REAL, p_eff REAL, p_acct REAL, p_transp REAL, flags TEXT, years INTEGER, indexable INTEGER);
+  p_legit REAL, p_fin REAL, p_eff REAL, p_acct REAL, p_transp REAL, flags TEXT, years INTEGER, indexable INTEGER, release_rank INTEGER,
+  mission TEXT, programs TEXT, employees REAL, volunteers REAL, top_comp REAL, top_comp_peer REAL, formation_yr TEXT, history TEXT,
+  voting_members REAL, independent_members REAL, audited INTEGER, coi_policy INTEGER, whistleblower INTEGER, doc_retention INTEGER, peer_prog_share REAL);
 """)
 bands = Counter(); depth_ct = Counter(); by_state = Counter(); idx_ct = Counter(); rows = []
 for ein, o in orgs.items():
@@ -222,6 +255,7 @@ for ein, o in orgs.items():
         tw = sum(W[k] for k in pill); s = round(sum(pill[k] * W[k] for k in pill) / tw, 1) if tw else None
         if pill.get("legitimacy", 100) == 0: s = 0.0
         b = band(s)
+    F = f or {}
     pc = postcard.get(ein, {})
     web = (f or {}).get("website") or pc.get("website") or ""
     # Index only data-rich pages (research check, Dec 23 2026): Full and Basic filers. Postcard filers stay noindex.
@@ -231,12 +265,28 @@ for ein, o in orgs.items():
                  *[(f or {}).get(k) if ok((f or {}).get(k, float("nan"))) else None for k in ("revenue", "expenses", "program_exp", "fundraising_exp", "contributions", "assets_end", "liab_end", "net_assets_end")],
                  web, int(ein in pub78), (revoked.get(ein) or {}).get("revoked"), s, b,
                  pill.get("legitimacy"), pill.get("financial"), pill.get("efficiency"), pill.get("accountability"), pill.get("transparency"),
-                 ",".join(flags), len(years.get(ein, {})), indexable))
+                 ",".join(flags), len(years.get(ein, {})), indexable, None,
+                 F.get("mission"), json.dumps(F["programs"]) if F.get("programs") else None, F.get("employees"), F.get("volunteers"), F.get("top_comp"),
+                 comp_med.get(peer_key(o, F)) if F else None, F.get("formation_yr"),
+                 json.dumps([[tp, y.get("revenue"), y.get("expenses")] for tp, y in sorted(years.get(ein, {}).items())]) if years.get(ein) else None,
+                 F.get("voting_members"), F.get("independent_members"), *[(int(yes(F[k])) if k in F and F[k] not in (None, "") else None) for k in ("audited", "coi_policy", "whistleblower", "doc_retention")],
+                 peer_med.get(peer_key(o, F)) if F and F.get("form") == "990" else None))
     bands[b] += 1; depth_ct[depth] += 1; by_state[o["state"]] += 1; idx_ct[indexable] += 1
-cur.executemany(f"INSERT INTO charity VALUES ({','.join('?'*32)})", rows); con.commit()
+cur.executemany(f"INSERT INTO charity VALUES ({','.join('?'*48)})", rows); con.commit()
+# Release order for batch indexing: Full filers largest first, then Basic filers largest first (research check, Dec 23 2026).
+cur.execute("""UPDATE charity SET release_rank = (SELECT rk FROM (SELECT ein e, ROW_NUMBER() OVER (ORDER BY (depth='Full') DESC, revenue DESC) rk
+  FROM charity WHERE indexable=1) WHERE e=charity.ein) WHERE indexable=1""")
+cur.executescript("""
+CREATE TABLE city_counts AS SELECT state, city, COUNT(*) n, SUM(score IS NOT NULL) rated FROM charity GROUP BY state, city;
+CREATE TABLE state_counts AS SELECT state, COUNT(*) n, SUM(score IS NOT NULL) rated FROM charity GROUP BY state;
+CREATE TABLE cause_counts AS SELECT substr(COALESCE(NULLIF(ntee,''),'Z'),1,1) letter, COUNT(*) n FROM charity GROUP BY 1;
+CREATE INDEX ix_city ON city_counts(state);
+CREATE INDEX ix_release ON charity(release_rank);
+CREATE INDEX ix_name ON charity(name);
+"""); con.commit()
 cur.execute("CREATE INDEX ix_state ON charity(state, city)"); cur.execute("CREATE INDEX ix_ntee ON charity(ntee)"); con.commit()
 
-stats.update({"depth": depth_ct, "bands": bands, "by_state": by_state, "indexable": idx_ct[1], "noindex": idx_ct[0],
+stats.update({"comp_peer_groups": len(comp_med), "depth": depth_ct, "bands": bands, "by_state": by_state, "indexable": idx_ct[1], "noindex": idx_ct[0],
               "peer_groups": len(peer_med)})
 json.dump(stats, open("out/stats.json", "w"), indent=1, default=lambda x: dict(x))
 top = cur.execute("SELECT * FROM charity WHERE depth='Full' ORDER BY revenue DESC LIMIT 200").fetchall()

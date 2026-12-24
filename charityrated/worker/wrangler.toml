@@ -1,0 +1,13 @@
+name = "charityrated"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+LAUNCHED = "no"     # Ward, Dec 23 2026: "dont go live yet". Change to "yes" only on his go-ahead.
+RELEASED = "0"      # how many profiles (by release_rank) are offered to search engines; raised in small weekly batches
+
+[[d1_databases]]
+binding = "DB"
+database_name = "charityrated"
+database_id = "TO-BE-CREATED"

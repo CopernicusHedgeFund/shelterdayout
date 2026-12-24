@@ -1,7 +1,9 @@
 name: charityrated data
-# charityrated.com (a Charity Good program): pulls the official IRS public files, builds and scores the charity database.
-# Monthly (IRS posts updates monthly), on demand, and whenever the pipeline code changes. Summary files go to the
-# charityrated-data branch; the full database is kept as a run artifact for the Cloudflare D1 load step.
+# charityrated.com (a Charity Good program). Monthly, on demand, and when the pipeline code changes:
+#  1) xml lanes: one parallel job per IRS Form 990 e-file zip (public domain). A finished zip is cached by name, so a
+#     monthly run only reads zips it has not read before. New IRS zips must be added to the list (zips.json check below).
+#  2) build: IRS Business Master File, Pub 78, revocations, postcards, SOI extracts + lane results -> scored database.
+# Summary files go to the charityrated-data branch; the database is a run artifact for the Cloudflare D1 load.
 on:
   workflow_dispatch:
   schedule:
@@ -13,11 +15,35 @@ permissions:
   contents: write
 concurrency: { group: charityrated-data, cancel-in-progress: false }
 jobs:
-  build:
+  xml:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        zip: [ "2024_TEOS_XML_01A", "2024_TEOS_XML_02A", "2024_TEOS_XML_03A", "2024_TEOS_XML_04A", "2024_TEOS_XML_05A", "2024_TEOS_XML_06A", "2024_TEOS_XML_07A", "2024_TEOS_XML_08A", "2024_TEOS_XML_09A", "2024_TEOS_XML_10A", "2024_TEOS_XML_11A", "2024_TEOS_XML_12A", "2025_TEOS_XML_01A", "2025_TEOS_XML_02A", "2025_TEOS_XML_03A", "2025_TEOS_XML_04A", "2025_TEOS_XML_05A", "2025_TEOS_XML_05B", "2025_TEOS_XML_06A", "2025_TEOS_XML_07A", "2025_TEOS_XML_08A", "2025_TEOS_XML_09A", "2025_TEOS_XML_10A", "2025_TEOS_XML_11A", "2025_TEOS_XML_11B", "2025_TEOS_XML_11C", "2025_TEOS_XML_11D", "2025_TEOS_XML_12A", "2026_TEOS_XML_01A", "2026_TEOS_XML_02A", "2026_TEOS_XML_03A", "2026_TEOS_XML_04A", "2026_TEOS_XML_05A", "2026_TEOS_XML_05B", "2026_TEOS_XML_06A", "2026_TEOS_XML_07A", "2026_TEOS_XML_08A", "2026_TEOS_XML_09A", "2026_TEOS_XML_10A", "2026_TEOS_XML_11A", "2026_TEOS_XML_11B", "2026_TEOS_XML_11C", "2026_TEOS_XML_11D" ]
     steps:
       - uses: actions/checkout@v4
+        with: { sparse-checkout: charityrated/pipeline }
+      - id: c
+        uses: actions/cache@v4
+        with: { path: "lane/${{ matrix.zip }}.jsonl.gz", key: "xml-v1-${{ matrix.zip }}" }
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p lane; y=$(echo "${{ matrix.zip }}" | cut -c1-4)
+          python3 charityrated/pipeline/xml_lane.py "https://apps.irs.gov/pub/epostcard/990/xml/$y/${{ matrix.zip }}.zip" "lane/${{ matrix.zip }}.jsonl.gz"
+      - uses: actions/upload-artifact@v4
+        with: { name: "xml-${{ matrix.zip }}", path: "lane/${{ matrix.zip }}.jsonl.gz", retention-days: 7 }
+  build:
+    needs: xml
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "xml-*", path: /tmp/cr/xml }
       - name: Download IRS files
         working-directory: charityrated
         run: python3 pipeline/fetch.py
