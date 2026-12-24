@@ -5,6 +5,7 @@ import { GUIDES } from "./guides.js";
 // released in small batches (Ward: never add a bunch of pages at once).
 
 const SITE = "charityrated.com";
+const CACHE_VER = "2";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -474,7 +475,7 @@ export default {
     if (req.method !== "GET" && req.method !== "HEAD") return new Response("Method not allowed", { status: 405 });
     const u0 = new URL(req.url);
     if (u0.hostname !== SITE || u0.protocol === "http:") { u0.hostname = SITE; u0.protocol = "https:"; u0.port = ""; return Response.redirect(u0.toString(), 301); }   // one canonical address
-    const cache = caches.default, key = new Request(new URL(req.url).toString(), { method: "GET" });
+    const cache = caches.default, ku = new URL(req.url); ku.searchParams.set("__v", CACHE_VER); const key = new Request(ku.toString(), { method: "GET" });
     let res = await cache.match(key);
     if (!res) {
       try { res = await route(req, env); } catch (e) { console.log("ERR", req.url, e && e.stack); res = new Response("Temporary error", { status: 503, headers: { "retry-after": "60" } }); }
