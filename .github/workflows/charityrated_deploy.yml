@@ -1,0 +1,50 @@
+name: charityrated deploy
+# Loads the newest scored database into Cloudflare D1 and publishes the Worker. The site stays locked (LAUNCHED="no" in
+# wrangler.toml, noindex on every page) until Ward says to launch. Needs repo secrets CLOUDFLARE_API_TOKEN and
+# CLOUDFLARE_ACCOUNT_ID; without them it stops quietly.
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["charityrated data"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["charityrated/worker/**"]
+permissions:
+  contents: read
+  actions: read
+concurrency: { group: charityrated-deploy, cancel-in-progress: false }
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check Cloudflare access
+        id: ok
+        run: if [ -n "$CLOUDFLARE_API_TOKEN" ]; then echo "go=1" >> $GITHUB_OUTPUT; else echo "No Cloudflare token yet; nothing to do."; fi
+      - if: steps.ok.outputs.go == '1'
+        uses: actions/checkout@v4
+      - if: steps.ok.outputs.go == '1'
+        working-directory: charityrated/worker
+        run: |
+          npm install --silent
+          ID=$(npx wrangler d1 list --json | python3 -c "import json,sys;print(next((d['uuid'] for d in json.load(sys.stdin) if d['name']=='charityrated'),''))")
+          if [ -z "$ID" ]; then npx wrangler d1 create charityrated; ID=$(npx wrangler d1 list --json | python3 -c "import json,sys;print(next(d['uuid'] for d in json.load(sys.stdin) if d['name']=='charityrated'))"); fi
+          sed -i "s/TO-BE-CREATED/$ID/" wrangler.toml
+          echo "D1 database $ID"
+      - if: steps.ok.outputs.go == '1' && github.event_name != 'push'
+        name: Load newest database into D1
+        run: |
+          RUN=$(gh run list -R ${{ github.repository }} -w "charityrated data" -s success -L 1 --json databaseId -q '.[0].databaseId')
+          gh run download $RUN -R ${{ github.repository }} -n charities-db -D /tmp/db
+          python3 charityrated/pipeline/to_d1.py /tmp/db/charities.db /tmp/d1
+          cd charityrated/worker
+          for f in /tmp/d1/0_schema.sql /tmp/d1/part*.sql /tmp/d1/zz_swap.sql; do echo "$f"; npx wrangler d1 execute charityrated --remote --yes --file="$f" > /dev/null || exit 1; done
+      - if: steps.ok.outputs.go == '1'
+        working-directory: charityrated/worker
+        run: npx wrangler deploy
