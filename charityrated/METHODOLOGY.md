@@ -1,4 +1,12 @@
-# charityrated.com rating methodology v1 (Dec 23, 2026)
+# charityrated.com rating methodology v1.1 (Dec 23, 2026)
+
+v1.1 change (same day, after checking the real Colorado distribution): under v1 every legitimate charity got 25 free points,
+so 38% of rated Colorado charities were Exceptional. Legitimacy is now a pass/fail gate and the score is Financial health 30,
+Efficiency 30, Accountability 25, Transparency 15. Colorado test: 24% Exceptional, 39% Strong, 30% Fair, 6.5% Concerns.
+Also: a return whose Part IX columns don't add up to the total (more than 2% off) is not used for efficiency (rated Basic).
+Display name = the filer's own name on its latest e-filed return (local chapters are listed under the parent's name in the BMF).
+
+(v1 text below kept for the record)
 
 Score 0-100 from five pillars, weighted Legitimacy 25, Financial health 25, Efficiency 25, Accountability 15, Transparency 10.
 When a pillar has no data (for example a 990-EZ filer has no governance answers), the other pillars are re-weighted and the

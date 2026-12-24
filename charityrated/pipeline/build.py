@@ -16,7 +16,7 @@ csv.field_size_limit(1 << 30)
 DB = "out/charities.db"
 if os.path.exists(DB): os.remove(DB)
 con = sqlite3.connect(DB); cur = con.cursor()
-stats = {"built": time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()), "methodology": "v1", "mapping": {}, "warnings": []}
+stats = {"built": time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()), "methodology": "v1.1", "mapping": {}, "warnings": []}
 
 def num(x):
     try: return float(str(x).replace(",", "").strip() or "nan")
@@ -236,7 +236,7 @@ def score(o, f, ein):
     p["transparency"] = 100 if (f.get("website") and str(f["website"]).strip().upper() not in ("", "N/A", "NONE", "NA")) else 40
     return p, flags
 
-W = {"legitimacy": 25, "financial": 25, "efficiency": 25, "accountability": 15, "transparency": 10}
+W = {"financial": 30, "efficiency": 30, "accountability": 25, "transparency": 15}   # v1.1: legitimacy is a pass/fail gate, not points
 
 cur.executescript("""
 CREATE TABLE charity(ein TEXT PRIMARY KEY, name TEXT, city TEXT, state TEXT, zip TEXT, street TEXT, ntee TEXT, ruling TEXT,
@@ -252,14 +252,21 @@ for ein, o in orgs.items():
     f = latest.get(ein)
     # Full needs the Part IX functional expense split (program / management / fundraising); without it the efficiency
     # pillar can't be scored, so the charity is rated at Basic depth instead of getting a re-weighted Full score.
-    if f and f["form"] == "990" and ok(f.get("program_exp", float("nan"))): depth = "Full"
+    parts_ok = True
+    if f and f.get("func_total") and ok(f.get("program_exp", float("nan"))):
+        parts = (f.get("program_exp") or 0) + (f.get("mgmt_exp") or 0) + (f.get("fundraising_exp") or 0)
+        parts_ok = abs(parts - f["func_total"]) <= max(1.0, abs(f["func_total"]) * 0.02)
+    if f and f["form"] == "990" and ok(f.get("program_exp", float("nan"))) and parts_ok: depth = "Full"
     elif f: depth = "Basic"
     else: depth = "Verified"
+    if f and not parts_ok: f = {k: v for k, v in f.items() if k not in ("program_exp", "mgmt_exp", "fundraising_exp")}   # columns don't add up: don't use them
     pill, flags = score(o, f, ein)
     if depth == "Verified":
         s = None; b = "Verified" if pill["legitimacy"] >= 70 else "Not verified"
     else:
-        tw = sum(W[k] for k in pill); s = round(sum(pill[k] * W[k] for k in pill) / tw, 1) if tw else None
+        sc = {k: v for k, v in pill.items() if k in W}
+        tw = sum(W[k] for k in sc); s = round(sum(sc[k] * W[k] for k in sc) / tw, 1) if tw else None
+        if s is not None and pill.get("legitimacy", 100) < 70: s = min(s, 49.0)   # failed legitimacy gate: capped at Concerns
         if pill.get("legitimacy", 100) == 0: s = 0.0
         b = band(s)
     F = f or {}
@@ -267,7 +274,8 @@ for ein, o in orgs.items():
     web = (f or {}).get("website") or pc.get("website") or ""
     # Index only data-rich pages (research check, Dec 23 2026): Full and Basic filers. Postcard filers stay noindex.
     indexable = 1 if depth in ("Full", "Basic") else 0
-    rows.append((ein, o["name"], o["city"], o["state"], o["zip"], o["street"] if depth != "Verified" else "", o["ntee"], o["ruling"],
+    disp = (F.get("filer_name") or "").strip() or o["name"]
+    rows.append((ein, disp, o["city"], o["state"], o["zip"], o["street"] if depth != "Verified" else "", o["ntee"], o["ruling"],
                  depth, (f or {}).get("form"), str((f or {}).get("tax_pd", "")),
                  *[(f or {}).get(k) if ok((f or {}).get(k, float("nan"))) else None for k in ("revenue", "expenses", "program_exp", "fundraising_exp", "contributions", "assets_end", "liab_end", "net_assets_end")],
                  web, int(ein in pub78), (revoked.get(ein) or {}).get("revoked"), s, b,

@@ -55,7 +55,8 @@ with gzip.open(outp, "wt", encoding="utf-8") as out:
         ein = txt(hdr, "Filer/EIN")
         if not ein or rtype not in ("990", "990EZ"): continue
         d = {"ein": ein.zfill(9), "form": rtype, "tax_end": txt(hdr, "TaxPeriodEndDt"), "tax_yr": txt(hdr, "TaxYr"),
-             "amended": 1 if root.find(".//AmendedReturnInd") is not None else 0, "obj": m.filename.rsplit("/", 1)[-1][:-4]}
+             "amended": 1 if root.find(".//AmendedReturnInd") is not None else 0,
+             "filer_name": " ".join(x for x in (txt(hdr, "Filer/BusinessName/BusinessNameLine1Txt"), txt(hdr, "Filer/BusinessName/BusinessNameLine2Txt")) if x) or None, "obj": m.filename.rsplit("/", 1)[-1][:-4]}
         if rtype == "990":
             f = data.find("IRS990")
             if f is None: continue

@@ -152,8 +152,8 @@ ${r.peer_prog_share != null && r.expenses > 0 && r.program_exp != null ? `<tr><t
 <div class="card"><p><strong>Rating summary.</strong> ${esc(verdict)}</p><p><strong>Is it legit?</strong> ${esc(legit)}</p></div>
 ${flags.length ? `<h2>Things to know</h2>${flags.map((f) => `<div class="flag">${esc(FLAG_TEXT[f])}</div>`).join("")}` : ""}
 ${r.score != null ? `<h2>How the score breaks down</h2><div class="card"><table><tr><th>Pillar</th><th></th><th class="num">Score</th><th>Weight</th></tr>
-${pill("Legitimacy", r.p_legit, "25%")}${pill("Financial health", r.p_fin, "25%")}${pill("Efficiency vs similar charities", r.p_eff, "25%")}${pill("Accountability", r.p_acct, "15%")}${pill("Transparency", r.p_transp, "10%")}
-</table><p class="note">Pillars without data are left out and the rest re-weighted. <a href="/how-we-rate/">How we rate</a>.</p></div>` : ""}
+${pill("Financial health", r.p_fin, "30%")}${pill("Efficiency vs similar charities", r.p_eff, "30%")}${pill("Accountability", r.p_acct, "25%")}${pill("Transparency", r.p_transp, "15%")}
+</table><p class="note">Legitimacy check: ${r.p_legit >= 70 ? "passed" : "not passed (score capped below 50)"}. Pillars without data are left out and the rest re-weighted. <a href="/how-we-rate/">How we rate</a>.</p></div>` : ""}
 ${what}${money_html}${trend}${gov}
 <h2>Details</h2><div class="card"><table>
 <tr><td>Legal name</td><td>${esc(r.name)}</td></tr><tr><td>EIN</td><td>${fmtEin(r.ein)}</td></tr>
@@ -214,14 +214,14 @@ async function search(env, q) {
 
 const STATIC = {
   "/how-we-rate/": ["How CharityRated rates charities", "Our 0–100 score, its five pillars and exactly where each number comes from.", `<h1>How we rate charities</h1>
-<p>Every CharityRated score is computed from the charity's own filings with the IRS. No charity can pay for a rating or pay to change one.</p>
-<h2>The five pillars</h2><table><tr><th>Pillar</th><th>Weight</th><th>What it checks</th></tr>
-<tr><td>Legitimacy</td><td>25%</td><td>Recognized 501(c)(3); never had its exemption revoked; listed in IRS Publication 78 as eligible for tax-deductible gifts; active IRS status.</td></tr>
-<tr><td>Financial health</td><td>25%</td><td>Months of spending covered by net assets (12 months or more earns full marks), surplus or deficit, and liabilities compared with assets.</td></tr>
-<tr><td>Efficiency</td><td>25%</td><td>Share of spending that goes to programs, compared with the median of similar charities (same cause and size), and fundraising cost per dollar raised.</td></tr>
-<tr><td>Accountability</td><td>15%</td><td>Independent board members, audited financial statements, and conflict-of-interest, whistleblower and document-retention policies, as answered on Form 990.</td></tr>
-<tr><td>Transparency</td><td>10%</td><td>Whether the charity lists a website with the IRS. Claimed and completed profiles will count here when claiming opens.</td></tr></table>
-<h2>Score bands</h2><p><b>85–100 Exceptional</b> · <b>70–84 Strong</b> · <b>50–69 Fair</b> · <b>below 50 Concerns</b>. A charity whose exemption is revoked scores 0.</p>
+<p>Methodology version 1.1 (December 2026). Every CharityRated score is computed from the charity's own filings with the IRS. No charity can pay for a rating or pay to change one.</p>
+<h2>Step 1: the legitimacy check (pass or fail)</h2><p>Before anything is scored, every charity must pass a legitimacy check: recognized as a 501(c)(3), its exemption never revoked (or since reinstated), listed in IRS Publication 78 as eligible for tax-deductible gifts, and an active IRS status. Legitimacy is a requirement, not a reward, so it adds no points. A charity that fails is capped below 50 (Concerns), and one whose exemption is revoked scores 0.</p>
+<h2>Step 2: the four scored pillars</h2><table><tr><th>Pillar</th><th>Weight</th><th>What it checks</th></tr>
+<tr><td>Financial health</td><td>30%</td><td>Months of spending covered by net assets (12 months or more earns full marks), surplus or deficit, and liabilities compared with assets.</td></tr>
+<tr><td>Efficiency</td><td>30%</td><td>Share of spending that goes to programs, compared with the median of similar charities (same cause and size), and fundraising cost per dollar raised. Uses the program, management and fundraising columns of Form 990 Part IX; if they don't add up to the total, efficiency isn't scored.</td></tr>
+<tr><td>Accountability</td><td>25%</td><td>Independent board members, audited financial statements, and conflict-of-interest, whistleblower and document-retention policies, as answered on Form 990. A reported diversion of assets or excess benefit transaction counts against it.</td></tr>
+<tr><td>Transparency</td><td>15%</td><td>Whether the charity lists a website with the IRS. Claimed and completed profiles will count here when claiming opens.</td></tr></table>
+<h2>Score bands</h2><p><b>85–100 Exceptional</b> · <b>70–84 Strong</b> · <b>50–69 Fair</b> · <b>below 50 Concerns</b>.</p>
 <h2>Data depth</h2><p><b>Full</b>: files Form 990, all five pillars. <b>Basic</b>: files Form 990-EZ, so no functional expense or governance answers; those pillars are left out and the others re-weighted. <b>Verified</b>: very small charities that file the 990-N postcard. There are no financial figures to judge, so we show IRS standing only (Verified / Not verified) and no number.</p>
 <h2>What a score is not</h2><p>A score measures financial health and accountability from public filings. It does not measure a charity's impact, and a small or new charity can do excellent work with a modest score. We update every month as the IRS publishes new data.</p>`],
   "/data-sources/": ["Data sources | CharityRated", "Every source CharityRated uses, all public IRS records.", `<h1>Data sources</h1><p>All data comes from public records published by the U.S. Internal Revenue Service, which are U.S. government works free to reuse. We do not copy data from other rating sites.</p>

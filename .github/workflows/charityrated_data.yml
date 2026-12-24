@@ -28,7 +28,7 @@ jobs:
         with: { sparse-checkout: charityrated/pipeline }
       - id: c
         uses: actions/cache@v4
-        with: { path: "lane/${{ matrix.zip }}.jsonl.gz", key: "xml-v1-${{ matrix.zip }}" }
+        with: { path: "lane/${{ matrix.zip }}.jsonl.gz", key: "xml-v2-${{ matrix.zip }}" }
       - if: steps.c.outputs.cache-hit != 'true'
         run: |
           mkdir -p lane; y=$(echo "${{ matrix.zip }}" | cut -c1-4)
