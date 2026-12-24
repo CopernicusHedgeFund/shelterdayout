@@ -1,0 +1,535 @@
+{
+ "built": "2026-12-24 22:00:54 UTC",
+ "methodology": "v1.1",
+ "mapping": {
+  "soi23_990.zip": {
+   "matched": {
+    "ein": "ein",
+    "tax_pd": "tax_pd",
+    "revenue": "totrevenue",
+    "expenses": "totfuncexpns",
+    "contributions": "totcntrbgfts",
+    "program_rev": "totprgmrevnue",
+    "assets_end": "totassetsend",
+    "liab_end": "totliabend",
+    "net_assets_end": "totnetassetend",
+    "cash_end": "nonintcashend",
+    "savings_end": "svngstempinvend",
+    "officer_comp": "compnsatncurrofcr"
+   },
+   "missing": [
+    "program_exp",
+    "mgmt_exp",
+    "fundraising_exp",
+    "voting_members",
+    "independent_members",
+    "audited",
+    "coi_policy",
+    "whistleblower",
+    "doc_retention",
+    "website"
+   ],
+   "columns": 246
+  },
+  "soi23_ez.zip": {
+   "matched": {
+    "ein": "EIN",
+    "tax_pd": "taxpd",
+    "revenue": "totrevnue",
+    "expenses": "totexpns",
+    "contributions": "totcntrbs",
+    "assets_end": "totassetsend",
+    "liab_end": "totliabend",
+    "net_assets_end": "totnetassetsend"
+   },
+   "missing": [
+    "program_exp",
+    "website"
+   ],
+   "columns": 72
+  },
+  "soi24_990.zip": {
+   "matched": {
+    "ein": "EIN",
+    "tax_pd": "tax_pd",
+    "revenue": "totrevenue",
+    "expenses": "totfuncexpns",
+    "contributions": "totcntrbgfts",
+    "program_rev": "totprgmrevnue",
+    "assets_end": "totassetsend",
+    "liab_end": "totliabend",
+    "net_assets_end": "totnetassetend",
+    "cash_end": "nonintcashend",
+    "savings_end": "svngstempinvend",
+    "officer_comp": "compnsatncurrofcr"
+   },
+   "missing": [
+    "program_exp",
+    "mgmt_exp",
+    "fundraising_exp",
+    "voting_members",
+    "independent_members",
+    "audited",
+    "coi_policy",
+    "whistleblower",
+    "doc_retention",
+    "website"
+   ],
+   "columns": 246
+  },
+  "soi24_ez.zip": {
+   "matched": {
+    "ein": "EIN",
+    "tax_pd": "taxpd",
+    "revenue": "totrevnue",
+    "expenses": "totexpns",
+    "contributions": "totcntrbs",
+    "assets_end": "totassetsend",
+    "liab_end": "totliabend",
+    "net_assets_end": "totnetassetsend"
+   },
+   "missing": [
+    "program_exp",
+    "website"
+   ],
+   "columns": 72
+  },
+  "soi25_990.zip": {
+   "matched": {
+    "ein": "EIN",
+    "tax_pd": "tax_pd",
+    "revenue": "totrevenue",
+    "expenses": "totfuncexpns",
+    "contributions": "totcntrbgfts",
+    "program_rev": "totprgmrevnue",
+    "assets_end": "totassetsend",
+    "liab_end": "totliabend",
+    "net_assets_end": "totnetassetend",
+    "cash_end": "nonintcashend",
+    "savings_end": "svngstempinvend",
+    "officer_comp": "compnsatncurrofcr"
+   },
+   "missing": [
+    "program_exp",
+    "mgmt_exp",
+    "fundraising_exp",
+    "voting_members",
+    "independent_members",
+    "audited",
+    "coi_policy",
+    "whistleblower",
+    "doc_retention",
+    "website"
+   ],
+   "columns": 246
+  },
+  "soi25_ez.zip": {
+   "matched": {
+    "ein": "EIN",
+    "tax_pd": "taxpd",
+    "revenue": "totrevnue",
+    "expenses": "totexpns",
+    "contributions": "totcntrbs",
+    "assets_end": "totassetsend",
+    "liab_end": "totliabend",
+    "net_assets_end": "totnetassetsend"
+   },
+   "missing": [
+    "program_exp",
+    "website"
+   ],
+   "columns": 72
+  }
+ },
+ "warnings": [],
+ "bmf_501c3": 1662265,
+ "pub78": 1442557,
+ "revocations": 1229612,
+ "soi_orgs": 608536,
+ "xml_files": 43,
+ "xml_returns": 1440710,
+ "orgs_with_xml": 553499,
+ "postcards": 1560763,
+ "web_checked": 417562,
+ "web_ok": 311897,
+ "web_donate": 45682,
+ "web_robots_blocked": 3436,
+ "accuracy_check": {
+  "checked": 251141,
+  "sum_mismatch": 3396,
+  "total_mismatch": 109,
+  "examples": [
+   [
+    "010227440",
+    "parts",
+    7218.0,
+    149731.0
+   ],
+   [
+    "010267988",
+    "parts",
+    118460.0,
+    103225.0
+   ],
+   [
+    "010371166",
+    "parts",
+    48403.0,
+    1492061.0
+   ],
+   [
+    "010385416",
+    "parts",
+    183390.0,
+    229598.0
+   ],
+   [
+    "010433636",
+    "parts",
+    0,
+    62550.0
+   ],
+   [
+    "010486407",
+    "parts",
+    49929.0,
+    60646.0
+   ],
+   [
+    "010566012",
+    "parts",
+    0,
+    149106.0
+   ],
+   [
+    "010577111",
+    "parts",
+    0,
+    1044704.0
+   ],
+   [
+    "010620340",
+    "parts",
+    11476.0,
+    256097.0
+   ],
+   [
+    "010972801",
+    "parts",
+    437622.0,
+    426788.0
+   ],
+   [
+    "020333946",
+    "parts",
+    0,
+    445815.0
+   ],
+   [
+    "020547930",
+    "parts",
+    0,
+    184537.0
+   ],
+   [
+    "020625049",
+    "parts",
+    460293.0,
+    597834.0
+   ],
+   [
+    "020644795",
+    "parts",
+    260318.0,
+    276262.0
+   ],
+   [
+    "020753641",
+    "parts",
+    0,
+    389563.0
+   ],
+   [
+    "020770534",
+    "parts",
+    0,
+    2247.0
+   ],
+   [
+    "026012357",
+    "parts",
+    544989.0,
+    565171.0
+   ],
+   [
+    "026019346",
+    "parts",
+    111993.0,
+    37331.0
+   ],
+   [
+    "030263945",
+    "parts",
+    5881.0,
+    70995.0
+   ],
+   [
+    "030353738",
+    "parts",
+    4178.0,
+    21304.0
+   ],
+   [
+    "030355124",
+    "parts",
+    0,
+    227035.0
+   ],
+   [
+    "030411001",
+    "parts",
+    0,
+    242989.0
+   ],
+   [
+    "030411054",
+    "parts",
+    162105.0,
+    204105.0
+   ],
+   [
+    "030451515",
+    "parts",
+    0,
+    997555.0
+   ],
+   [
+    "030475299",
+    "parts",
+    70738.0,
+    83815.0
+   ],
+   [
+    "030517199",
+    "parts",
+    534691.0,
+    555425.0
+   ],
+   [
+    "030525494",
+    "parts",
+    901205.0,
+    912106.0
+   ],
+   [
+    "030547048",
+    "parts",
+    603870.0,
+    618660.0
+   ],
+   [
+    "030611820",
+    "parts",
+    0,
+    246155.0
+   ],
+   [
+    "036010836",
+    "parts",
+    0,
+    130858.0
+   ],
+   [
+    "042130855",
+    "parts",
+    77353.0,
+    95154.0
+   ],
+   [
+    "042453412",
+    "parts",
+    311975.0,
+    330042.0
+   ],
+   [
+    "042580285",
+    "parts",
+    0,
+    40220.0
+   ],
+   [
+    "042697330",
+    "parts",
+    453281.0,
+    463781.0
+   ],
+   [
+    "043252311",
+    "parts",
+    132580.0,
+    99390.0
+   ],
+   [
+    "043290504",
+    "parts",
+    222957.0,
+    215811.0
+   ],
+   [
+    "043521279",
+    "parts",
+    5807.0,
+    178088.0
+   ],
+   [
+    "043578247",
+    "parts",
+    0,
+    463760.0
+   ],
+   [
+    "043594464",
+    "parts",
+    132697.0,
+    176282.0
+   ],
+   [
+    "043708585",
+    "parts",
+    0,
+    318545.0
+   ],
+   [
+    "043749201",
+    "parts",
+    310800.0,
+    313600.0
+   ],
+   [
+    "043795644",
+    "total",
+    147316.0,
+    0.0
+   ],
+   [
+    "043798125",
+    "parts",
+    0,
+    650.0
+   ],
+   [
+    "046066296",
+    "parts",
+    70809.0,
+    70254.0
+   ],
+   [
+    "046069672",
+    "parts",
+    7067.0,
+    51434.0
+   ],
+   [
+    "046731306",
+    "parts",
+    393385.0,
+    277547.0
+   ],
+   [
+    "050459657",
+    "parts",
+    0,
+    255451.0
+   ],
+   [
+    "050476404",
+    "parts",
+    155595.0,
+    269749.0
+   ],
+   [
+    "060258192",
+    "parts",
+    220492.0,
+    239650.0
+   ],
+   [
+    "060343290",
+    "parts",
+    2246.0,
+    93535.0
+   ]
+  ]
+ },
+ "comp_peer_groups": 91,
+ "depth": {
+  "Verified": 1170869,
+  "Basic": 243306,
+  "Full": 248090
+ },
+ "bands": {
+  "Verified": 1158341,
+  "Fair": 172312,
+  "Concerns": 78620,
+  "Strong": 178451,
+  "Exceptional": 62013,
+  "Not verified": 12528
+ },
+ "by_state": {
+  "AK": 4793,
+  "AL": 22408,
+  "AR": 13740,
+  "AZ": 28086,
+  "CA": 179787,
+  "CO": 31381,
+  "CT": 19393,
+  "DC": 11019,
+  "DE": 9420,
+  "FL": 104626,
+  "GA": 56857,
+  "HI": 8489,
+  "IA": 18389,
+  "ID": 8699,
+  "IL": 59161,
+  "IN": 35161,
+  "KS": 14847,
+  "KY": 18538,
+  "LA": 19677,
+  "MA": 37671,
+  "MD": 37737,
+  "ME": 8241,
+  "MI": 46991,
+  "MN": 32648,
+  "MO": 35464,
+  "MS": 12970,
+  "MT": 9895,
+  "NC": 52433,
+  "ND": 5100,
+  "NE": 11266,
+  "NH": 7695,
+  "NJ": 46017,
+  "NM": 9461,
+  "NV": 12044,
+  "NY": 107879,
+  "OH": 61781,
+  "OK": 19098,
+  "OR": 22559,
+  "PA": 65882,
+  "PR": 2465,
+  "RI": 5436,
+  "SC": 28949,
+  "SD": 5532,
+  "TN": 33758,
+  "TX": 135318,
+  "UT": 11530,
+  "VA": 45883,
+  "VT": 5324,
+  "WA": 35786,
+  "WI": 30672,
+  "WV": 9293,
+  "WY": 5016
+ },
+ "indexable": 491396,
+ "noindex": 1170869,
+ "peer_groups": 96
+}
