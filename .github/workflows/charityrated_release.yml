@@ -1,6 +1,6 @@
 name: charityrated release
 # Weekly batch release for charityrated.com (Ward: never add a bunch of pages at once). Does nothing until launched=true.
-# Grows "released" (5,000 at launch, then +20% a week), deploys the Worker with the new number, then tells IndexNow
+# Grows "released" only when Google has indexed most earlier pages (+10% a week, max 10,000; see tools/release_step.py), deploys the Worker with the new number, then tells IndexNow
 # (Bing, Yandex, Seznam, Naver) about exactly the newly released pages. Google finds them through the sitemap.
 on:
   workflow_dispatch:
@@ -9,6 +9,7 @@ on:
 permissions:
   contents: write
   actions: write
+  id-token: write
 concurrency: { group: charityrated-release, cancel-in-progress: false }
 jobs:
   grow:
@@ -18,16 +19,13 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/851892333075/locations/global/workloadIdentityPools/github/providers/github
+          service_account: gsc-reader@altmountain-gsc.iam.gserviceaccount.com
+      - run: pip install -q google-auth requests
       - id: bump
-        run: |
-          python3 - <<'PY'
-          import json, os; p = "charityrated/release.json"; r = json.load(open(p))
-          old = int(r.get("released", 0))
-          if not r["launched"] or r["paused"]: print("not launched or paused; no change"); new = old
-          else: new = 5000 if old < 5000 else int(old * 1.2)
-          r["released"] = new; json.dump(r, open(p, "w"), indent=1)
-          open(os.environ["GITHUB_OUTPUT"], "a").write(f"old={old}\nnew={new}\n"); print("released", old, "->", new)
-          PY
+        run: python3 charityrated/tools/release_step.py
       - if: steps.bump.outputs.new != steps.bump.outputs.old
         run: |
           git config user.name "shelterdayout-bot" && git config user.email "bot@users.noreply.github.com"
