@@ -364,5 +364,22 @@
   "emailed": true,
   "emailed_case": "21_days_down",
   "note": "21 days after Dec 1 with the state still down: the 21-day email was sent to Ward today (keep waiting, or review the thinnest page types). Do not email this case again. ShelterAdoption Dec 18 31 at 59.23, Dec 19 21 at 68.38, Dec 20 32 at 71.22 (1 click); incomplete Dec 21 29 at 70.59, Dec 22 15 at 55.67. No sign of recovery. ShelterDayOut clicks 29, 18, 22 on Dec 18 to 20, average 23.00 a day, above the 15 line; impressions 478, 635, 563 (incomplete Dec 21 639, Dec 22 420), drop rule not met (40 percent line 140.17). Mail health: newest completed inbox run (02:43 UTC Dec 23) shows pipe_errors 0, failed_kept 0, pipe_errors_all_time 24 (unchanged); 15 received and 3 queued in the last 24 hours. Mail is healthy, no mail alert."
+ },
+ {
+  "date": "2026-12-23",
+  "window": "2026-12-19..2026-12-21",
+  "adopt": {
+   "impr_3d": 27.33,
+   "pos_3d": 70.27,
+   "clicks_3d": 1
+  },
+  "dayout": {
+   "impr_3d": 612.33,
+   "pos_3d": 13.0,
+   "clicks_3d": 55
+  },
+  "state": "down",
+  "emailed": false,
+  "note": "ShelterAdoption Dec 19 21 at 68.38, Dec 20 32 at 71.22 (1 click), Dec 21 29 at 70.59; incomplete Dec 22 35 at 62.74, Dec 23 38 at 67.66. No sign of recovery. The 21-day email went out Dec 22; not repeated. ShelterDayOut clicks 18, 22, 15 on Dec 19 to 21, average 18.33 a day, above the 15 line; impressions 635, 563, 639 (incomplete Dec 22 720, Dec 23 434), drop rule not met (40 percent line 146.06). No Google email due today. Mail health: newest completed inbox run (02:36 UTC Dec 24) shows pipe_errors 0, failed_kept 0, pipe_errors_all_time 24 (unchanged); 6 received and 1 queued in the last 24 hours. Mail is healthy, no mail alert."
  }
 ]
