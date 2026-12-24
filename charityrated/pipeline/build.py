@@ -8,7 +8,7 @@ Privacy rules (Master Plan, Data sources and legal rules):
 - Street address is kept ONLY for full 990 / 990-EZ filers (organizations with staff and offices). Small postcard filers
   get city + state only, because their address is often a volunteer's home. The 'in care of' name is never kept.
 - No people's names are stored in this step."""
-import csv, gc, glob, io, json, os, re, sqlite3, statistics, sys, time, zipfile
+import csv, gc, glob, gzip, io, json, os, re, sqlite3, statistics, sys, time, zipfile
 from collections import Counter, defaultdict
 
 RAW = os.environ.get("RAW", "/tmp/cr/raw"); os.makedirs("out", exist_ok=True)
@@ -140,7 +140,6 @@ for yy in ("23", "24", "25"):
 stats["soi_orgs"] = len(latest)
 
 # ---------- 3b. Full e-file returns from the XML lanes (preferred: functional expenses + governance answers) ----------
-import gzip
 XML = os.environ.get("XML", "/tmp/cr/xml"); xml_ct = 0; xml_files = sorted(glob.glob(f"{XML}/**/*.jsonl.gz", recursive=True))
 for xp in xml_files:
     with gzip.open(xp, "rt", encoding="utf-8") as fh:
@@ -169,6 +168,16 @@ for r in zrows("epostcard.zip") or []:
         if r[0] not in postcard or yr >= postcard[r[0]]["year"]:
             postcard[r[0].strip()] = {"year": yr, "website": r[7].strip()}
 stats["postcards"] = len(postcard)
+
+# ---------- 4b. Website check results (CharityRatedBot, robots.txt respected; organization facts only) ----------
+webchk = {}
+WEB = os.environ.get("WEB", "/tmp/cr/web")
+for wp in sorted(glob.glob(f"{WEB}/*.jsonl.gz")):
+    with gzip.open(wp, "rt", encoding="utf-8") as fh:
+        for line in fh:
+            w = json.loads(line); webchk[w["ein"]] = w
+stats["web_checked"] = len(webchk); stats["web_ok"] = sum(1 for w in webchk.values() if w.get("status") == 200)
+stats["web_donate"] = sum(1 for w in webchk.values() if w.get("donate")); stats["web_robots_blocked"] = sum(1 for w in webchk.values() if w.get("robots_blocked"))
 
 # ---------- 5. Scoring, methodology v1 ----------
 def yes(v): return str(v).strip().upper() in ("Y", "1", "X", "TRUE", "YES")
@@ -240,7 +249,14 @@ def score(o, f, ein):
         if f.get("excess_benefit") == 1: ac.append(0); flags.append("excess_benefit")
         if ac: p["accountability"] = sum(ac) / len(ac)
     # 5. Transparency: website listed on the return (claimed profile adds later)
-    p["transparency"] = 100 if (f.get("website") and str(f["website"]).strip().upper() not in ("", "N/A", "NONE", "NA")) else 40
+    listed = bool(f.get("website") and str(f["website"]).strip().upper() not in ("", "N/A", "NONE", "NA"))
+    w = webchk.get(ein)
+    if w and not w.get("robots_blocked"):
+        # v1.2: checked website facts. listed 30, loads 20, https 10, donate page 15, privacy policy 10, financials/annual report 15
+        t = 30 * listed + 20 * (w.get("status") == 200) + 10 * bool(w.get("https")) + 15 * bool(w.get("donate")) + 10 * bool(w.get("privacy")) + 15 * bool(w.get("financials"))
+        p["transparency"] = float(max(t, 40 if listed else 0))
+    else:
+        p["transparency"] = 100 if listed else 40   # not checked yet (or the site's robots.txt says no): v1 rule
     return p, flags
 
 W = {"financial": 30, "efficiency": 30, "accountability": 25, "transparency": 15}   # v1.1: legitimacy is a pass/fail gate, not points
@@ -251,10 +267,14 @@ CREATE TABLE charity(ein TEXT PRIMARY KEY, name TEXT, city TEXT, state TEXT, zip
   assets REAL, liabilities REAL, net_assets REAL, website TEXT, pub78 INTEGER, revoked TEXT, score REAL, band TEXT,
   p_legit REAL, p_fin REAL, p_eff REAL, p_acct REAL, p_transp REAL, flags TEXT, years INTEGER, indexable INTEGER, release_rank INTEGER,
   mission TEXT, programs TEXT, employees REAL, volunteers REAL, top_comp REAL, top_comp_peer REAL, formation_yr TEXT, history TEXT,
-  voting_members REAL, independent_members REAL, audited INTEGER, coi_policy INTEGER, whistleblower INTEGER, doc_retention INTEGER, peer_prog_share REAL);
+  voting_members REAL, independent_members REAL, audited INTEGER, coi_policy INTEGER, whistleblower INTEGER, doc_retention INTEGER, peer_prog_share REAL,
+  web_final TEXT, web_ok INTEGER, web_https INTEGER, donate_url TEXT, social TEXT, has_privacy INTEGER, has_financials INTEGER, web_checked TEXT);
 """)
 bands = Counter(); depth_ct = Counter(); by_state = Counter(); idx_ct = Counter(); rows = []
-INS = f"INSERT INTO charity VALUES ({','.join('?'*48)})"
+INS = f"INSERT INTO charity VALUES ({','.join('?'*56)})"
+def web_cols(w):
+    if not w or w.get('robots_blocked'): return (None,) * 7 + ((w or {}).get('t'),)
+    return (w.get('final'), int(w.get('status') == 200), w.get('https'), w.get('donate'), json.dumps(w['social']) if w.get('social') else None, w.get('privacy'), w.get('financials'), w.get('t'))
 for ein, o in orgs.items():
     f = latest.get(ein)
     # Full needs the Part IX functional expense split (program / management / fundraising); without it the efficiency
@@ -292,7 +312,8 @@ for ein, o in orgs.items():
                  comp_med.get(peer_key(o, F)) if F else None, F.get("formation_yr"),
                  json.dumps([[tp, y.get("revenue"), y.get("expenses")] for tp, y in sorted(years.get(ein, {}).items())]) if years.get(ein) else None,
                  F.get("voting_members"), F.get("independent_members"), *[(int(yes(F[k])) if k in F and F[k] not in (None, "") else None) for k in ("audited", "coi_policy", "whistleblower", "doc_retention")],
-                 peer_med.get(peer_key(o, F)) if F and F.get("form") == "990" else None))
+                 peer_med.get(peer_key(o, F)) if F and F.get("form") == "990" else None,
+                 *web_cols(webchk.get(ein))))
     if len(rows) >= 50000: cur.executemany(INS, rows); rows = []
     bands[b] += 1; depth_ct[depth] += 1; by_state[o["state"]] += 1; idx_ct[indexable] += 1
 cur.executemany(INS, rows); rows = []; con.commit()
@@ -331,6 +352,11 @@ top = cur.execute("SELECT * FROM charity WHERE depth='Full' ORDER BY revenue DES
 cols = [d[0] for d in cur.description]
 json.dump([dict(zip(cols, r)) for r in top], open("out/top_sample.json", "w"), indent=1)
 print(json.dumps({k: stats[k] for k in ("bmf_501c3", "pub78", "revocations", "soi_orgs", "postcards", "depth", "bands", "indexable")}, default=dict))
+
+# Website list for the website-check lanes: every charity with a website on its return or postcard
+with gzip.open("out/websites.csv.gz", "wt", encoding="utf-8", newline="") as fh:
+    wr = csv.writer(fh)
+    for ein, wsite in cur.execute("SELECT ein, website FROM charity WHERE website IS NOT NULL AND website<>''"): wr.writerow([ein, wsite])
 
 # QA sample (small, for local page checks): the 3,000 largest charities plus every charity in Colorado, with count tables.
 qa = "out/qa_sample.db"

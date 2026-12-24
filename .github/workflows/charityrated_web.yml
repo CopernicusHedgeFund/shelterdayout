@@ -1,0 +1,74 @@
+name: charityrated website check
+# Quarterly polite check of each charity's OWN website (CharityRatedBot; robots.txt respected; home page only, one request
+# at a time per site). Keeps organization facts only: site loads, https, donate page link, privacy policy, financials link,
+# official social profiles. Results go to the charityrated-web branch; the monthly data build reads them.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 6 10 1,4,7,10 *"
+  workflow_run:
+    workflows: ["charityrated data"]
+    types: [completed]
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: charityrated-web, cancel-in-progress: false }
+jobs:
+  need:
+    runs-on: ubuntu-latest
+    outputs: { go: "${{ steps.c.outputs.go }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: charityrated/pipeline }
+      - id: c
+        run: |
+          if [ "${{ github.event_name }}" != "workflow_run" ]; then echo "go=1" >> $GITHUB_OUTPUT; exit 0; fi
+          if [ "${{ github.event.workflow_run.conclusion }}" != "success" ]; then echo "go=0" >> $GITHUB_OUTPUT; exit 0; fi
+          if git fetch -q --depth 1 origin charityrated-web; then
+            AGE=$(( ( $(date +%s) - $(git log -1 --format=%ct FETCH_HEAD) ) / 86400 ))
+            echo "last check $AGE days ago"; [ $AGE -ge 85 ] && echo "go=1" >> $GITHUB_OUTPUT || echo "go=0" >> $GITHUB_OUTPUT
+          else echo "go=1" >> $GITHUB_OUTPUT; fi
+  lane:
+    needs: need
+    if: needs.need.outputs.go == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        lane: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: charityrated/pipeline }
+      - run: |
+          pip install -q aiohttp
+          git fetch -q --depth 1 origin charityrated-data && git show FETCH_HEAD:data/websites.csv.gz > /tmp/websites.csv.gz
+          python3 charityrated/pipeline/web_lane.py /tmp/websites.csv.gz ${{ matrix.lane }} 20 /tmp/web_${{ matrix.lane }}.jsonl.gz
+      - uses: actions/upload-artifact@v4
+        with: { name: "web-${{ matrix.lane }}", path: "/tmp/web_${{ matrix.lane }}.jsonl.gz", retention-days: 7 }
+  merge:
+    needs: [need, lane]
+    if: always() && needs.need.outputs.go == '1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "web-*", path: /tmp/web, merge-multiple: true }
+      - run: |
+          python3 - <<'PY'
+          import glob, gzip, json
+          n = ok = don = rb = 0
+          with gzip.open("/tmp/latest.jsonl.gz", "wt") as out:
+              for p in sorted(glob.glob("/tmp/web/*.jsonl.gz")):
+                  for line in gzip.open(p, "rt"):
+                      w = json.loads(line); n += 1; ok += w.get("status") == 200; don += bool(w.get("donate")); rb += bool(w.get("robots_blocked")); out.write(line)
+          json.dump({"checked": n, "loaded": ok, "donate_link": don, "robots_blocked": rb}, open("/tmp/summary.json", "w"))
+          print(n, ok, don, rb)
+          PY
+          git config user.name "shelterdayout-bot" && git config user.email "bot@users.noreply.github.com"
+          git checkout --orphan charityrated-web && git rm -rfq . && mkdir -p web && cp /tmp/latest.jsonl.gz /tmp/summary.json web/
+          git add web && git commit -qm "charityrated website check $(date -u +%F)" && git push -f origin charityrated-web
+      - name: Rebuild ratings with the new website facts
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run "charityrated data" --ref main -R ${{ github.repository }}

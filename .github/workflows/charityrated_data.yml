@@ -44,6 +44,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with: { pattern: "xml-*", path: /tmp/cr/xml }
+      - name: Get the latest website-check results (if any)
+        run: |
+          mkdir -p /tmp/cr/web
+          git fetch -q --depth 1 origin charityrated-web && git show FETCH_HEAD:web/latest.jsonl.gz > /tmp/cr/web/latest.jsonl.gz || echo "no website-check results yet"
       - name: Download IRS files
         working-directory: charityrated
         run: python3 pipeline/fetch.py
@@ -59,7 +63,7 @@ jobs:
       - name: Save summary files
         if: always()
         run: |
-          mkdir -p /tmp/o && cp charityrated/out/*.json /tmp/o/ 2>/dev/null || true; gzip -c charityrated/out/qa_sample.db > /tmp/o/qa_sample.db.gz 2>/dev/null || true; tail -c 20000 charityrated/out/build_log.txt > /tmp/o/build_log.txt 2>/dev/null || true; free -m > /tmp/o/mem.txt
+          mkdir -p /tmp/o && cp charityrated/out/*.json /tmp/o/ 2>/dev/null || true; gzip -c charityrated/out/qa_sample.db > /tmp/o/qa_sample.db.gz 2>/dev/null || true; cp charityrated/out/websites.csv.gz /tmp/o/ 2>/dev/null || true; tail -c 20000 charityrated/out/build_log.txt > /tmp/o/build_log.txt 2>/dev/null || true; free -m > /tmp/o/mem.txt
           git config user.name "shelterdayout-bot" && git config user.email "bot@users.noreply.github.com"
           git checkout --orphan charityrated-data && git rm -rfq . && mkdir -p data && cp /tmp/o/* data/ 2>/dev/null || true
           git add data && git commit -qm "charityrated data summary $(date -u +%F)" && git push -f origin charityrated-data
