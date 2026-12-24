@@ -82,7 +82,7 @@ function page(env, { title, desc, path, body, index = true, jsonld = [] }) {
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:type" content="website">
 <style>${CSS}</style>${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("")}</head><body>
 <header><div class="wrap top"><a class="logo" href="/">Charity<b>Rated</b></a><nav><a href="/best-charities-to-donate-to/">Best charities</a><a href="/charities-near-me/">Near me</a><a href="/states/">States</a><a href="/causes/">Causes</a><a href="/guides/">Guides</a><a href="/how-we-rate/">How we rate</a></nav>
-<form class="sbox" action="/search/"><input name="q" placeholder="Search 1.5M+ charities" aria-label="Search charities"></form></div></header>
+<form class="sbox" action="/search/"><input name="q" placeholder="Search 1.6M+ charities" aria-label="Search charities"></form></div></header>
 <main class="wrap">${body}</main>
 <footer><div class="wrap">CharityRated is a free program of <a href="https://charitygood.org">Charity Good</a>, a 501(c)(3) public charity. Ratings are computed from public IRS filings; we never accept payment for a rating.
 <br><a href="/how-we-rate/">How we rate</a> · <a href="/data-sources/">Data sources</a> · <a href="/corrections/">Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/for-charities/">For charities</a> · <a href="/about/">About</a></div></footer></body></html>`;
@@ -399,6 +399,8 @@ async function route(req, env) {
 export default {
   async fetch(req, env, ctx) {
     if (req.method !== "GET" && req.method !== "HEAD") return new Response("Method not allowed", { status: 405 });
+    const u0 = new URL(req.url);
+    if (u0.hostname !== SITE) { u0.hostname = SITE; u0.protocol = "https:"; u0.port = ""; return Response.redirect(u0.toString(), 301); }   // one canonical address
     const cache = caches.default, key = new Request(new URL(req.url).toString(), { method: "GET" });
     let res = await cache.match(key);
     if (!res) {

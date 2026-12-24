@@ -46,6 +46,19 @@ jobs:
           cd charityrated/worker
           for f in /tmp/d1/0_schema.sql /tmp/d1/part*.sql /tmp/d1/zz_swap.sql; do echo "$f"; npx wrangler d1 execute charityrated --remote --yes --file="$f" > /dev/null || exit 1; done
       - if: steps.ok.outputs.go == '1'
+        name: Clear old parking-page DNS records so the Worker can own charityrated.com
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          T = os.environ["CLOUDFLARE_API_TOKEN"]; H = {"Authorization": f"Bearer {T}", "Content-Type": "application/json"}
+          def api(path, method="GET"):
+              return json.load(urllib.request.urlopen(urllib.request.Request("https://api.cloudflare.com/client/v4" + path, headers=H, method=method)))
+          z = api("/zones?name=charityrated.com")["result"][0]["id"]
+          for r in api(f"/zones/{z}/dns_records?per_page=100")["result"]:
+              if r["name"] in ("charityrated.com", "www.charityrated.com") and r["type"] in ("A", "AAAA", "CNAME") and not r.get("meta", {}).get("read_only"):
+                  print("removing", r["type"], r["name"], r["content"]); api(f"/zones/{z}/dns_records/{r['id']}", "DELETE")
+          PY
+      - if: steps.ok.outputs.go == '1'
         working-directory: charityrated/worker
         run: |
           python3 build_guides.py
