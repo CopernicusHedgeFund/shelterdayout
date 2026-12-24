@@ -6,6 +6,10 @@ Efficiency 30, Accountability 25, Transparency 15. Colorado test: 24% Exceptiona
 Also: a return whose Part IX columns don't add up to the total (more than 2% off) is not used for efficiency (rated Basic).
 Display name = the filer's own name on its latest e-filed return (local chapters are listed under the parent's name in the BMF).
 
+v1.2 (Dec 23, 2026): Transparency uses the quarterly website check: listed on the return 40, site loads 30, https 15, plus 5 each
+for a donate page, privacy policy and financials link found on the home page (no penalty when not found). Sites whose robots.txt
+blocks CharityRatedBot keep the v1 rule (listed = 100).
+
 (v1 text below kept for the record)
 
 Score 0-100 from five pillars, weighted Legitimacy 25, Financial health 25, Efficiency 25, Accountability 15, Transparency 10.

@@ -252,8 +252,9 @@ def score(o, f, ein):
     listed = bool(f.get("website") and str(f["website"]).strip().upper() not in ("", "N/A", "NONE", "NA"))
     w = webchk.get(ein)
     if w and not w.get("robots_blocked"):
-        # v1.2: checked website facts. listed 30, loads 20, https 10, donate page 15, privacy policy 10, financials/annual report 15
-        t = 30 * listed + 20 * (w.get("status") == 200) + 10 * bool(w.get("https")) + 15 * bool(w.get("donate")) + 10 * bool(w.get("privacy")) + 15 * bool(w.get("financials"))
+        # v1.2: checked website facts. Many sites draw their menus with scripts, so a missing link is not proof it's absent:
+        # the site working is the main signal (listed 40, loads 30, https 15 = 85) and found links only add a bonus (5 each).
+        t = 40 * listed + 30 * (w.get("status") == 200) + 15 * bool(w.get("https") and w.get("status") == 200) + 5 * bool(w.get("donate")) + 5 * bool(w.get("privacy")) + 5 * bool(w.get("financials"))
         p["transparency"] = float(max(t, 40 if listed else 0))
     else:
         p["transparency"] = 100 if listed else 40   # not checked yet (or the site's robots.txt says no): v1 rule
