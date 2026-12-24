@@ -49,14 +49,17 @@ jobs:
         run: python3 pipeline/fetch.py
       - name: Build and score
         working-directory: charityrated
-        run: python3 pipeline/build.py
+        run: |
+          set -o pipefail
+          ( /usr/bin/time -v python3 pipeline/build.py ) 2>&1 | tee out/build_log.txt
+          tail -c 4000 out/build_log.txt > /dev/null
       - name: Keep the database for the site load
         uses: actions/upload-artifact@v4
         with: { name: charities-db, path: charityrated/out/charities.db, retention-days: 35 }
       - name: Save summary files
         if: always()
         run: |
-          mkdir -p /tmp/o && cp charityrated/out/*.json /tmp/o/ 2>/dev/null || true
+          mkdir -p /tmp/o && cp charityrated/out/*.json /tmp/o/ 2>/dev/null || true; tail -c 20000 charityrated/out/build_log.txt > /tmp/o/build_log.txt 2>/dev/null || true; free -m > /tmp/o/mem.txt
           git config user.name "shelterdayout-bot" && git config user.email "bot@users.noreply.github.com"
-          git checkout --orphan charityrated-data && git rm -rfq . && mkdir -p data && cp /tmp/o/*.json data/ 2>/dev/null || true
+          git checkout --orphan charityrated-data && git rm -rfq . && mkdir -p data && cp /tmp/o/* data/ 2>/dev/null || true
           git add data && git commit -qm "charityrated data summary $(date -u +%F)" && git push -f origin charityrated-data
