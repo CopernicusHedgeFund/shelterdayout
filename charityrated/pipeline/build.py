@@ -231,7 +231,6 @@ def score(o, f, ein):
             if k in f: ac.append(100 if yes(f[k]) else 0)
         if f.get("material_diversion") == 1: ac.append(0); flags.append("material_diversion")
         if f.get("excess_benefit") == 1: ac.append(0); flags.append("excess_benefit")
-        if f.get("loan_to_officer") == 1: flags.append("loan_to_officer")
         if ac: p["accountability"] = sum(ac) / len(ac)
     # 5. Transparency: website listed on the return (claimed profile adds later)
     p["transparency"] = 100 if (f.get("website") and str(f["website"]).strip().upper() not in ("", "N/A", "NONE", "NA")) else 40
@@ -251,7 +250,9 @@ bands = Counter(); depth_ct = Counter(); by_state = Counter(); idx_ct = Counter(
 INS = f"INSERT INTO charity VALUES ({','.join('?'*48)})"
 for ein, o in orgs.items():
     f = latest.get(ein)
-    if f and f["form"] == "990": depth = "Full"
+    # Full needs the Part IX functional expense split (program / management / fundraising); without it the efficiency
+    # pillar can't be scored, so the charity is rated at Basic depth instead of getting a re-weighted Full score.
+    if f and f["form"] == "990" and ok(f.get("program_exp", float("nan"))): depth = "Full"
     elif f: depth = "Basic"
     else: depth = "Verified"
     pill, flags = score(o, f, ein)

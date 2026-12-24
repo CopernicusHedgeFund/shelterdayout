@@ -5,7 +5,7 @@ When a pillar has no data (for example a 990-EZ filer has no governance answers)
 profile says which pillars were scored. Bands: 85+ Exceptional, 70-84 Strong, 50-69 Fair, under 50 Concerns.
 No stars (Charity Navigator holds star marks).
 
-Data depth: Full (Form 990), Basic (990-EZ), Verified (990-N postcard filers and others with no financial extract).
+Data depth: Full (Form 990 with the functional expense split from the e-filed return), Basic (990-EZ, or a 990 known only from the IRS summary extract), Verified (990-N postcard filers and others with no financial extract).
 Verified charities get a status (Verified / Not verified) from the legitimacy checks only, never a number.
 
 1. Legitimacy: never revoked (revoked and not reinstated = score 0), listed in Pub 78, active IRS status.

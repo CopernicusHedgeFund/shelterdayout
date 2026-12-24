@@ -48,7 +48,7 @@ const FLAG_TEXT = {
   board_under_3: "Reported fewer than three voting board members.",
   material_diversion: "Reported on its Form 990 that it became aware of a significant diversion or misuse of its assets.",
   excess_benefit: "Reported on its Form 990 that it engaged in an excess benefit transaction with a disqualified person.",
-  loan_to_officer: "Reported a loan outstanding to or from a current or former officer, director, trustee or key employee.",
+  
 };
 
 const CSS = `:root{--ink:#1d2430;--muted:#5d6673;--line:#e3e7ec;--bg:#fbfcfd;--brand:#1b6b5a;--brand2:#e8f3ef}
