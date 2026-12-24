@@ -7,7 +7,7 @@ import { makeEngage } from "./engage.js";
 
 const SITE = "charityrated.com";
 export const INDEXNOW_KEY = "980c09a22558c9e72f6465a8a603e9b0";
-const CACHE_VER = "13";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "14";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -323,6 +323,7 @@ async function statePage(env, st, citySlug) {
   const body = `<p class="note"><a href="/">Home</a> › <a href="/states/">States</a></p><h1>Best charities in ${esc(stN)}</h1>
 <p class="sub">${(tot?.n || 0).toLocaleString("en-US")} IRS-registered 501(c)(3) charities, ${(tot?.rated || 0).toLocaleString("en-US")} with a CharityRated score.</p>
 <div class="stats"><div class="stat"><b data-n="${tot?.n || 0}">${(tot?.n || 0).toLocaleString("en-US")}</b><span>charities in ${esc(stN)}</span></div><div class="stat"><b data-n="${tot?.rated || 0}">${(tot?.rated || 0).toLocaleString("en-US")}</b><span>with a full score</span></div><div class="stat"><b data-n="${sexc}">${sexc.toLocaleString("en-US")}</b><span>rated Exceptional</span></div><div class="stat"><b data-n="${ncity}">${ncity.toLocaleString("en-US")}</b><span>cities and towns</span></div></div>
+${cityForm("", st, `🔎 Find charities in a ${esc(stN)} city or town`)}
 <h2>How ${esc(stN)} charities rate</h2><div class="card">${bandStack(sb.results)}</div>
 <h2>Largest rated charities in ${esc(stN)}</h2>${rowList(top.results)}<h2>Charities by city</h2><div class="card cols">${cities.results.map((c) => `<a href="/state/${slug(stN)}/${slug(c.city)}/">${esc(titleCase(c.city))} <span class="note">${c.n}</span></a>`).join("")}</div>`;
   return page(env, { title: `Best Charities in ${stN}: Ratings for ${(tot?.n || 0).toLocaleString("en-US")} Charities`, desc: `The best charities in ${stN} to donate to, with free ratings and IRS status for all ${(tot?.n || 0).toLocaleString("en-US")} registered charities in the state.`, path: `/state/${slug(stN)}/`, body, jsonld: [crumbs([["Home", "/"], [stN, `/state/${slug(stN)}/`]])] });
@@ -439,6 +440,8 @@ async function findCities(env, raw, stIn, limit = 30) {
   const rows = [...seen.values()].sort((a, b) => (variants.includes(b.city) - variants.includes(a.city)) || b.n - a.n).slice(0, limit);
   return { q, st, rows };
 }
+// the "Search by city" box, used on Charities near me, the states index and every state page (results show on Charities near me)
+const cityForm = (cq = "", cst = "", label = "🔎 Search by city") => `<form action="/charities-near-me/" class="card" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><b style="flex:1 1 100%">${label}</b><input name="city" list="citylist" value="${esc(cq)}" required autocomplete="off" placeholder="City or town, for example Boulder or St. Louis, MO" aria-label="City or town" style="padding:12px;border:1px solid #ccd;border-radius:8px;flex:1 1 280px;font-size:16px"><datalist id="citylist"></datalist><select name="state" aria-label="State (optional)" style="padding:12px;border:1px solid #ccd;border-radius:8px;font-size:16px"><option value="">Any state</option>${Object.entries(STATES).map(([k, v]) => `<option value="${k}"${cst.toUpperCase() === k ? " selected" : ""}>${v}</option>`).join("")}</select><button class="donate" style="border:0;cursor:pointer;font:inherit;font-weight:700">Find charities</button></form>`;
 const cityUrl = (r) => `/state/${slug(STATES[r.state])}/${slug(r.city)}/`;
 
 async function nearMe(env, req) {
@@ -455,7 +458,7 @@ async function nearMe(env, req) {
       found = `<div class="card"><h2 style="margin-top:0">${top ? `Charities in ${esc(titleCase(top.city))}, ${top.state}` : `Cities matching “${esc(cq)}”`}</h2>${list}${!top || rows.length > 1 ? `<div class="cols">${rows.map((r) => `<a href="${cityUrl(r)}">${esc(titleCase(r.city))}, ${r.state} <span class="note">${r.n.toLocaleString("en-US")}</span></a>`).join("")}</div>` : ""}</div>`;
     }
   }
-  const form = `<form action="/charities-near-me/" class="card" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><b style="flex:1 1 100%">🔎 Search by city</b><input name="city" list="citylist" value="${esc(cq)}" required autocomplete="off" placeholder="City or town, for example Boulder or St. Louis, MO" aria-label="City or town" style="padding:12px;border:1px solid #ccd;border-radius:8px;flex:1 1 280px;font-size:16px"><datalist id="citylist"></datalist><select name="state" aria-label="State (optional)" style="padding:12px;border:1px solid #ccd;border-radius:8px;font-size:16px"><option value="">Any state</option>${Object.entries(STATES).map(([k, v]) => `<option value="${k}"${cst.toUpperCase() === k ? " selected" : ""}>${v}</option>`).join("")}</select><button class="donate" style="border:0;cursor:pointer;font:inherit;font-weight:700">Find charities</button></form>`;
+  const form = cityForm(cq, cst);
   const cf = req.cf || {}, st = STATES[cf.regionCode] && cf.country === "US" ? cf.regionCode : null;
   let local = "";
   if (st) {
@@ -683,7 +686,7 @@ async function route(req, env) {
   if (p === "/for-charities/") return html(forCharities(env));
   if ((m = p.match(/^\/guides\/([a-z0-9-]+)\/$/))) return html(guidePage(env, m[1]));
   if (STATIC[p]) { const [t, d, b] = STATIC[p]; return html(page(env, { title: t, desc: d, path: p, body: b })); }
-  if (p === "/states/") return html(page(env, { title: "Charities by State | CharityRated", desc: "Browse charity ratings in every U.S. state: the best-rated charities, local charities by city, and IRS status for each one.", path: p, body: `<h1>Charities by state</h1><div class="card cols">${Object.values(STATES).map((v) => `<a href="/state/${slug(v)}/">${v}</a>`).join("")}</div>` }));
+  if (p === "/states/") return html(page(env, { title: "Charities by State | CharityRated", desc: "Browse charity ratings in every U.S. state: the best-rated charities, local charities by city, and IRS status for each one.", path: p, body: `<h1>Charities by state</h1><p class="sub">Pick a state, or search for any U.S. city or town.</p>${cityForm()}<h2>Browse by state</h2><div class="card cols">${Object.values(STATES).map((v) => `<a href="/state/${slug(v)}/">${v}</a>`).join("")}</div>` }));
   if (p === "/causes/") return html(page(env, { title: "Charities by Cause | CharityRated", desc: "Browse charity ratings by cause, from animals and education to health and disaster relief, with the best-rated charities in each.", path: p, body: `<h1>Charities by cause</h1><p class="sub">Pick a cause to see its best-rated charities.</p>${causeTiles()}` }));
   if ((m = p.match(/^\/charity\/(?:[a-z0-9-]*-)?(\d{9})\/$/))) {
     const r = await env.DB.prepare("SELECT ein,name FROM charity WHERE ein=?").bind(m[1]).first();
