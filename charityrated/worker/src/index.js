@@ -5,7 +5,7 @@ import { GUIDES } from "./guides.js";
 // released in small batches (Ward: never add a bunch of pages at once).
 
 const SITE = "charityrated.com";
-const CACHE_VER = "2";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "3";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -85,6 +85,11 @@ table{border-collapse:collapse;width:100%;background:#fff}td,th{padding:8px 10px
 .split{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.split>svg{flex:0 0 190px}.legend span{display:inline-block;margin-right:14px;font-size:14px}.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .stack{display:flex;height:26px;border-radius:8px;overflow:hidden;margin:8px 0}.stack i{display:block;height:100%;transform-origin:left;transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}html.js :is(.card,.viz):not(.in) .stack i{transform:scaleX(0)}
 .progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--brand);transform-origin:left;transform:scaleX(0);z-index:9;animation:grow linear both;animation-timeline:scroll()}@keyframes grow{to{transform:scaleX(1)}}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 2px}.acts button{font:inherit;font-size:14px;padding:7px 13px;border:1px solid var(--line);border-radius:20px;background:#fff;cursor:pointer;transition:transform .15s,background .2s}.acts button:hover{transform:scale(1.05);background:var(--brand2)}.acts button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.acts button.on .hrt{animation:wiggle .5s}#tray{position:fixed;right:16px;bottom:16px;display:none;gap:8px;z-index:8}#tray a{background:var(--ink);color:#fff;padding:10px 15px;border-radius:24px;text-decoration:none;font-size:14px;box-shadow:0 6px 18px rgba(0,0,0,.2);animation:fadeUp .4s both}
+.sug{position:absolute;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 28px rgba(0,0,0,.12);z-index:20;max-height:360px;overflow:auto;min-width:280px}.sug a{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;text-decoration:none;color:var(--ink);font-size:14px;border-bottom:1px solid var(--line)}.sug a:hover,.sug a.k{background:var(--brand2)}.sug small{color:var(--muted)}
+.calc{background:var(--brand2);border-radius:10px;padding:14px 16px;margin:14px 0}.calc input[type=range]{width:100%;accent-color:#1b6b5a}.calc b{font-size:22px;color:#1b7f4b}
+.cmp td,.cmp th{text-align:center}.cmp td:first-child,.cmp th:first-child{text-align:left}
 @supports not (animation-timeline:scroll()){.progress{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pre{opacity:1;transform:none}.progress{display:none}}`;
 
@@ -94,7 +99,20 @@ function count(el){var t=+el.getAttribute('data-n'),dec=+(el.getAttribute('data-
 function show(e){e.classList.add('in');var c=e.querySelectorAll('[data-n]');for(var i=0;i<c.length;i++)count(c[i]);if(e.hasAttribute('data-n'))count(e)}
 if(!io||matchMedia('(prefers-reduced-motion: reduce)').matches){for(var i=0;i<els.length;i++)els[i].classList.add('in');return}
 var o=new io(function(es){es.forEach(function(x){if(x.isIntersecting){show(x.target);o.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
-for(var i=0;i<els.length;i++){var e=els[i];if(e.getBoundingClientRect().top>innerHeight)e.classList.add('pre');o.observe(e)}})();`;
+for(var i=0;i<els.length;i++){var e=els[i];if(e.getBoundingClientRect().top>innerHeight)e.classList.add('pre');o.observe(e)}})();
+(function(){var d=document;function ld(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}}function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function tray(){var t=d.getElementById('tray');if(!t)return;var s=ld('cr_saved'),c=ld('cr_cmp'),h='';if(c.length)h+='<a href="/compare/?e='+c.map(function(x){return x.e}).join(',')+'">⇄ Compare ('+c.length+')</a>';if(s.length)h+='<a href="/my-list/">♥ My list ('+s.length+')</a>';t.innerHTML=h;t.style.display=h?'flex':'none'}
+var a=d.querySelector('.acts');if(a){var me={e:a.dataset.e,n:a.dataset.nm,s:a.dataset.sc,b:a.dataset.bd,p:location.pathname};
+function has(k){return ld(k).some(function(x){return x.e===me.e})}function tog(k,max){var l=ld(k),i=l.findIndex(function(x){return x.e===me.e});if(i>=0)l.splice(i,1);else{l.push(me);if(max&&l.length>max)l.shift()}sv(k,l);paint()}
+function paint(){var s=a.querySelector('[data-a=save]'),c=a.querySelector('[data-a=cmp]');s.classList.toggle('on',has('cr_saved'));s.innerHTML='<span class=hrt>'+(has('cr_saved')?'♥':'♡')+'</span> '+(has('cr_saved')?'Saved':'Save');c.classList.toggle('on',has('cr_cmp'));c.textContent=has('cr_cmp')?'✓ In compare':'⇄ Compare';tray()}
+a.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;var x=b.dataset.a;if(x==='save')tog('cr_saved');if(x==='cmp')tog('cr_cmp',4);if(x==='share'){var u=location.href,t=d.title;if(navigator.share){navigator.share({title:t,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u);b.textContent='✓ Link copied';setTimeout(function(){b.textContent='↗ Share'},1800)}catch(e){}}}});paint()}else tray();
+var ml=d.getElementById('mylist');if(ml){var s=ld('cr_saved');ml.innerHTML=s.length?'<div class="card lst">'+s.map(function(x){return '<a href="'+x.p+'">'+x.n.replace(/</g,'&lt;')+' <span class=note>'+(x.s||x.b)+'</span></a>'}).join('')+'</div><p><a class=donate href="/compare/?e='+s.slice(0,4).map(function(x){return x.e}).join(',')+'">⇄ Compare '+(s.length>4?'the first 4':'them')+' side by side</a></p>':'<div class=card><p>Nothing saved yet. Tap <b>♡ Save</b> on any charity page and it will appear here. Your list stays on this device only; we never see it.</p></div>'}
+var cl=d.querySelector('.calc');if(cl){var r=cl.querySelector('input'),o=cl.querySelector('output'),p=+cl.dataset.p;function up(){var v=+r.value;o.innerHTML='Give <b>$'+v.toLocaleString('en-US')+'</b> and about <b>$'+Math.round(v*p).toLocaleString('en-US')+'</b> goes to programs'}r.addEventListener('input',up);up()}
+d.querySelectorAll('input[name=q]').forEach(function(inp){inp.setAttribute('autocomplete','off');var box=d.createElement('div');box.className='sug';box.style.display='none';d.body.appendChild(box);var tm,k=-1;
+function place(){var r=inp.getBoundingClientRect();box.style.left=(r.left+scrollX)+'px';box.style.top=(r.bottom+scrollY+4)+'px';box.style.width=Math.max(280,r.width)+'px'}
+inp.addEventListener('input',function(){clearTimeout(tm);var q=inp.value.trim();if(q.length<3){box.style.display='none';return}tm=setTimeout(function(){fetch('/api/suggest/?q='+encodeURIComponent(q)).then(function(r){return r.json()}).then(function(j){if(inp.value.trim()!==q)return;k=-1;box.innerHTML=j.map(function(x){return '<a href="'+x.p+'"><span>'+x.n.replace(/</g,'&lt;')+'<br><small>'+x.c+'</small></span><small>'+x.r+'</small></a>'}).join('');place();box.style.display=j.length?'block':'none'})},160)});
+inp.addEventListener('keydown',function(e){var l=box.querySelectorAll('a');if(!l.length||box.style.display==='none')return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();k=(k+(e.key==='ArrowDown'?1:-1)+l.length)%l.length;l.forEach(function(x,i){x.classList.toggle('k',i===k)})}if(e.key==='Enter'&&k>=0){e.preventDefault();location.href=l[k].href}if(e.key==='Escape')box.style.display='none'});
+inp.addEventListener('blur',function(){setTimeout(function(){box.style.display='none'},200)})})})();`;
 
 const CAUSE_ICON = { A: "🎭", B: "🎓", C: "🌳", D: "🐾", E: "🏥", F: "🧠", G: "🎗️", H: "🔬", I: "⚖️", J: "💼", K: "🍎", L: "🏠", M: "🚒", N: "⚽", O: "🧒", P: "🤝", Q: "🌍", R: "✊", S: "🏘️", T: "🎁", U: "🧪", V: "📊", W: "🏛️", X: "🕊️", Y: "👥", Z: "📁" };
 const causeTiles = () => `<div class="tiles">${Object.entries(NTEE).map(([k, v]) => `<a class="tile" href="/cause/${v[1]}/"><span class="e" aria-hidden="true">${CAUSE_ICON[k]}</span>${esc(v[0])}</a>`).join("")}</div>`;
@@ -140,7 +158,7 @@ function page(env, { title, desc, path, body, index = true, jsonld = [] }) {
 <form class="sbox" action="/search/"><input name="q" placeholder="Search 1.6M+ charities" aria-label="Search charities"></form></div></header>
 <main class="wrap">${body}</main>
 <footer><div class="wrap">CharityRated is a free program of <a href="https://charitygood.org">Charity Good</a>, a 501(c)(3) public charity. Ratings are computed from public IRS filings; we never accept payment for a rating.
-<br><a href="/how-we-rate/">How we rate</a> · <a href="/data-sources/">Data sources</a> · <a href="/corrections/">Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/for-charities/">For charities</a> · <a href="/about/">About</a></div></footer><script>${JS}</script></body></html>`;
+<br><a href="/how-we-rate/">How we rate</a> · <a href="/data-sources/">Data sources</a> · <a href="/corrections/">Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/for-charities/">For charities</a> · <a href="/about/">About</a></div></footer><div id="tray"></div><script>${JS}</script></body></html>`;
 }
 
 const crumbs = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([n, p], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: `https://${SITE}${p}` })) });
@@ -189,7 +207,7 @@ async function charityPage(env, ein) {
       const peer = r.peer_prog_share != null ? `<p style="margin:14px 0 4px"><b>Compared with similar charities</b></p>
 <div style="display:grid;grid-template-columns:150px 1fr 56px;gap:6px 10px;align-items:center;font-size:14px"><span>${esc(short0(name))}</span><div class="bar"><i style="width:${Math.min(100, (100 * prog) / r.expenses).toFixed(1)}%;background:#1b7f4b"></i></div><span class="num">${pct(prog / r.expenses)}</span>
 <span>Similar charities (median)</span><div class="bar"><i style="width:${Math.min(100, 100 * r.peer_prog_share).toFixed(1)}%;background:#b9c7d3;transition-delay:.3s"></i></div><span class="num">${pct(r.peer_prog_share)}</span></div><p class="note">Share of spending that went to programs.</p>` : "";
-      viz = `<div class="split">${donut(segs, `<tspan data-n="${cents}" data-s="¢">${cents}¢</tspan>`, "of $1 to programs")}<div style="flex:1 1 280px"><p style="font-size:19px;margin:0 0 6px">Out of every dollar it spent, <b style="color:#1b7f4b"><span data-n="${cents}">${cents}</span> cents</b> went to programs.</p>${legend(segs)}${peer}</div></div>`;
+      viz = `<div class="split">${donut(segs, `<tspan data-n="${cents}" data-s="¢">${cents}¢</tspan>`, "of $1 to programs")}<div style="flex:1 1 280px"><p style="font-size:19px;margin:0 0 6px">Out of every dollar it spent, <b style="color:#1b7f4b"><span data-n="${cents}">${cents}</span> cents</b> went to programs.</p>${legend(segs)}${peer}</div></div><div class="calc" data-p="${(prog / r.expenses).toFixed(4)}"><label for="gift" style="font-weight:700">Gift calculator</label><input id="gift" type="range" min="10" max="1000" step="10" value="100"><output for="gift">Give $100 and about $${Math.round(100 * prog / r.expenses)} goes to programs</output><p class="note" style="margin:4px 0 0">Based on how ${esc(short0(name))} spent its money in tax year ${yr}.</p></div>`;
     }
     money_html = `<h2>Where the money goes (tax year ${yr})</h2><div class="card">${viz}<table>
 <tr><th>Item</th><th class="num">Amount</th><th class="num">Share</th></tr>
@@ -222,7 +240,8 @@ ${r.peer_prog_share != null && r.expenses > 0 && r.program_exp != null ? `<tr><t
   const org = { "@context": "https://schema.org", "@type": "NGO", name, taxID: fmtEin(r.ein), address: { "@type": "PostalAddress", addressLocality: titleCase(r.city), addressRegion: r.state, addressCountry: "US" }, ...(r.website ? { url: /^https?:/.test(r.website) ? r.website : "https://" + r.website } : {}), nonprofitStatus: "Nonprofit501c3", ...(() => { try { const so = Object.values(JSON.parse(r.social || "{}")); return so.length ? { sameAs: so } : {}; } catch { return {}; } })() };
   const body = `<p class="note"><a href="/">Home</a> › <a href="/state/${slug(stN)}/">${esc(stN)}</a> › <a href="/state/${slug(stN)}/${slug(r.city)}/">${esc(titleCase(r.city))}</a></p>
 <div class="hero">${ring(r.score, r.band)}<div><h1>${esc(name)} <span style="font-weight:400;color:#5d6673;font-size:.7em">charity rating</span></h1><div class="sub">${esc(titleCase(r.city))}, ${esc(stN)} · EIN ${fmtEin(r.ein)} · ${esc(cause[0])}</div>
-<p><span class="pill" style="background:${bandColor[r.band] || "#888"}">${esc(r.band)}</span> <span class="note">Data depth: ${esc(r.depth)}${yr ? ` · latest filing: tax year ${yr}` : ""}</span></p></div></div>
+<p><span class="pill" style="background:${bandColor[r.band] || "#888"}">${esc(r.band)}</span> <span class="note">Data depth: ${esc(r.depth)}${yr ? ` · latest filing: tax year ${yr}` : ""}</span></p>
+<div class="acts" data-e="${r.ein}" data-nm="${esc(name)}" data-sc="${r.score != null ? r.score.toFixed(0) + "/100" : ""}" data-bd="${esc(r.band)}"><button data-a="save" type="button">♡ Save</button><button data-a="cmp" type="button">⇄ Compare</button><button data-a="share" type="button">↗ Share</button></div></div></div>
 ${r.donate_url && r.web_ok ? `<p><a href="${esc(r.donate_url)}" rel="nofollow noopener" target="_blank" class="donate">❤ Donate on ${esc(name)}'s own website</a> <span class="note">You give directly to the charity. CharityRated takes nothing.</span></p>` : ""}
 <div class="card"><p><strong>Rating summary.</strong> ${esc(verdict)}</p><p><strong>Is it legit?</strong> ${esc(legit)}</p></div>
 ${flags.length ? `<h2>Things to know</h2>${flags.map((f) => `<div class="flag">${esc(FLAG_TEXT[f])}</div>`).join("")}` : ""}
@@ -289,7 +308,7 @@ async function search(env, q) {
   q = (q || "").trim().slice(0, 80);
   let rs = { results: [] };
   if (/^\d{2}-?\d{7}$/.test(q)) rs = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE ein=?").bind(q.replace("-", "")).all();
-  else if (q.length >= 3) rs = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE name LIKE ? ORDER BY (depth='Verified'), revenue DESC LIMIT 50").bind(q.toUpperCase().replace(/[%_]/g, "") + "%").all();
+  else if (q.length >= 3) { const u = q.toUpperCase(); rs = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE name >= ?1 AND name < ?2 ORDER BY (depth='Verified'), revenue DESC LIMIT 50").bind(u, u + "\uffff").all(); }
   const body = `<h1>Search charities</h1><form action="/search/"><input name="q" value="${esc(q)}" style="padding:10px;width:100%;max-width:520px;border:1px solid #ccd;border-radius:6px" placeholder="Charity name or EIN"></form>${q ? `<p class="sub">${rs.results.length} result(s) for “${esc(q)}”. Names starting with these words, largest first.</p>${rowList(rs.results)}` : ""}`;
   return page(env, { title: "Search charities | CharityRated", desc: "Search IRS-registered charities by name or EIN.", path: "/search/", body, index: false });
 }
@@ -341,7 +360,7 @@ async function bestPage(env) {
   const by = {}; for (const r of rs.results) { const k = (r.ntee || "Z")[0]; (by[k] = by[k] || []).length < 10 && by[k].push(r); }
   const sections = Object.keys(NTEE).filter((k) => by[k]).map((k) => `<h2 id="${NTEE[k][1]}">Best ${esc((NTEE[k][2] || NTEE[k][0]).toLowerCase())} charities</h2>${rowList(by[k])}<p class="note"><a href="/cause/${NTEE[k][1]}/">More ${esc((NTEE[k][2] || NTEE[k][0]).toLowerCase())} charity ratings</a></p>`).join("");
   const body = `<h1>Best charities to donate to</h1><p class="sub">The highest-rated large U.S. charities in each cause, updated every month from IRS filings.</p>
-<div class="card"><p>Every charity listed here has more than $10 million in annual revenue, files a full Form 990, scores 85 or higher (Exceptional) on CharityRated, and has no warning flags. Rankings are by score, then size. Nobody can pay to be on this list.</p><p class="note">Looking closer to home? See <a href="/charities-near-me/">charities near me</a>. Want to check one charity? Use the <a href="/nonprofit-lookup/">nonprofit lookup</a>.</p></div>
+<div class="card"><p>Every charity listed here has more than $10 million in annual revenue, files a full Form 990, scores 85 or higher (Exceptional) on CharityRated, and has no warning flags. Rankings are by score, then size. Nobody can pay to be on this list.</p><p class="note">See also <a href="/charities-with-perfect-scores/">charities with perfect scores</a>. Looking closer to home? See <a href="/charities-near-me/">charities near me</a>. Want to check one charity? Use the <a href="/nonprofit-lookup/">nonprofit lookup</a>.</p></div>
 <div class="card cols">${Object.keys(NTEE).filter((k) => by[k]).map((k) => `<a href="#${NTEE[k][1]}">${esc(NTEE[k][2] || NTEE[k][0])}</a>`).join("")}</div>${sections}`;
   return page(env, { title: `Best Charities to Donate To in ${new Date().getUTCFullYear() + (new Date().getUTCMonth() >= 10 ? 1 : 0)}: Top-Rated by Cause`, desc: "The best charities to donate to in every cause, chosen by score from IRS filings: top-rated large U.S. charities with no warning flags. Updated monthly.", path: "/best-charities-to-donate-to/", body });
 }
@@ -414,10 +433,45 @@ async function home(env) {
 <div class="stats"><div class="stat"><b data-n="${N}">${N.toLocaleString("en-US")}</b><span>charities checked</span></div><div class="stat"><b data-n="${R}">${R.toLocaleString("en-US")}</b><span>with a full 0–100 score</span></div><div class="stat"><b data-n="${exc}">${exc.toLocaleString("en-US")}</b><span>rated Exceptional</span></div><div class="stat"><b>$0</b><span>to use, always</span></div></div>
 <div class="grid"><div class="card"><b>🔍 Is it legit?</b><br><span class="note">IRS status, revocations and tax-deductibility for every charity.</span></div><div class="card"><b>💵 Where does the money go?</b><br><span class="note">Programs, fundraising and overhead, straight from the Form 990.</span></div><div class="card"><b>📊 Compared with peers</b><br><span class="note">Each charity is measured against similar charities of the same cause and size.</span></div></div>
 <h2>How U.S. charities rate</h2><div class="card">${bandStack(bands.results)}<p class="note">All ${R.toLocaleString("en-US")} charities with a full score, by band. <a href="/how-we-rate/">How we rate</a>.</p></div>
-<div class="grid"><a class="card" href="/best-charities-to-donate-to/"><b>🏆 Best charities to donate to</b><br><span class="note">Top-rated large charities in every cause.</span></a><a class="card" href="/charities-near-me/"><b>📍 Charities near me</b><br><span class="note">Local charities in your city and state.</span></a><a class="card" href="/nonprofit-lookup/"><b>🔎 Nonprofit lookup</b><br><span class="note">Look up any nonprofit by name or EIN.</span></a></div>
+<div class="grid"><a class="card" href="/best-charities-to-donate-to/"><b>🏆 Best charities to donate to</b><br><span class="note">Top-rated large charities in every cause.</span></a><a class="card" href="/charities-near-me/"><b>📍 Charities near me</b><br><span class="note">Local charities in your city and state.</span></a><a class="card" href="/nonprofit-lookup/"><b>🔎 Nonprofit lookup</b><br><span class="note">Look up any nonprofit by name or EIN.</span></a><a class="card" href="/charities-with-perfect-scores/"><b>🏅 Perfect scores</b><br><span class="note">Charities rated 98 to 100.</span></a></div>
 <p>CharityRated is a free, independent charity watchdog run by a nonprofit. We rate charities the same way for everyone, from public IRS records, and we never take payment for a rating.</p>
 <h2>Browse by cause</h2>${causeTiles()}<h2>Browse by state</h2><div class="card cols">${states}</div>`;
   return page(env, { title: "Charity Ratings for Every U.S. Charity | CharityRated", desc: "Free charity ratings for every U.S. charity. Check if a charity is legit, see where the money goes and find the best charities to donate to.", path: "/", body, jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "CharityRated", url: `https://${SITE}/`, potentialAction: { "@type": "SearchAction", target: `https://${SITE}/search/?q={q}`, "query-input": "required name=q" } }] });
+}
+
+async function suggest(env, q) {
+  q = String(q || "").trim().slice(0, 60).toUpperCase().replace(/[%_]/g, "");
+  if (q.length < 3) return [];
+  const rs = /^\d{2}-?\d{7}$/.test(q) ? await env.DB.prepare("SELECT ein,name,city,state,score,band FROM charity WHERE ein=?").bind(q.replace("-", "")).all()
+    : await env.DB.prepare("SELECT ein,name,city,state,score,band FROM charity WHERE name >= ?1 AND name < ?2 ORDER BY (depth='Verified'), revenue DESC LIMIT 8").bind(q, q + "\uffff").all();
+  return rs.results.map((r) => ({ p: charityPath(r) + "/", n: titleCase(r.name), c: `${titleCase(r.city)}, ${r.state}`, r: r.score != null ? `${r.score.toFixed(0)}/100` : r.band }));
+}
+
+async function comparePage(env, list) {
+  const eins = [...new Set(String(list || "").split(",").map((x) => x.replace(/\D/g, "")).filter((x) => x.length === 9))].slice(0, 4);
+  const rows = (await Promise.all(eins.map((e) => env.DB.prepare("SELECT * FROM charity WHERE ein=?").bind(e).first()))).filter(Boolean);
+  if (!rows.length) return page(env, { title: "Compare charities | CharityRated", desc: "Compare charities side by side.", path: "/compare/", index: false, body: `<h1>Compare charities</h1><div class="card"><p>Open any charity page and tap <b>⇄ Compare</b>. Add up to four, then come back here to see them side by side.</p><form action="/search/"><input name="q" style="padding:12px;width:100%;max-width:520px;border:1px solid #ccd;border-radius:8px" placeholder="Find a charity to add"></form></div>` });
+  const cell = (f) => rows.map((r) => `<td>${f(r)}</td>`).join("");
+  const share = (r, v) => (r.expenses > 0 && v != null ? v / r.expenses : null);
+  const barc = (x, c = "#1b7f4b", pts = false) => (x == null ? "—" : `<div class="bar" style="max-width:140px;margin:0 auto 4px"><i style="width:${Math.max(2, Math.min(100, x * 100)).toFixed(1)}%;background:${c}"></i></div>${pts ? (x * 100).toFixed(0) + " / 100" : pct(x)}`);
+  const body = `<h1>Compare charities</h1><p class="sub">Side by side, from each charity's latest IRS filing.</p><div class="card" style="overflow-x:auto"><table class="cmp">
+<tr><th></th>${rows.map((r) => `<th><a href="${charityPath(r)}/">${esc(titleCase(r.name))}</a><br><span class="note">${esc(titleCase(r.city))}, ${r.state}</span></th>`).join("")}</tr>
+<tr><td>Rating</td>${cell((r) => `<div style="display:flex;justify-content:center">${ring(r.score, r.band)}</div><span class="pill" style="background:${bandColor[r.band] || "#888"}">${esc(r.band)}</span>`)}</tr>
+<tr><td>Financial health</td>${cell((r) => (r.p_fin == null ? "—" : barc(r.p_fin / 100, "#2f8f9d", true)))}</tr><tr><td>Efficiency</td>${cell((r) => (r.p_eff == null ? "—" : barc(r.p_eff / 100, "#2f8f9d", true)))}</tr>
+<tr><td>Accountability</td>${cell((r) => (r.p_acct == null ? "—" : barc(r.p_acct / 100, "#2f8f9d", true)))}</tr><tr><td>Transparency</td>${cell((r) => (r.p_transp == null ? "—" : barc(r.p_transp / 100, "#2f8f9d", true)))}</tr>
+<tr><td>Spent on programs</td>${cell((r) => barc(share(r, r.program_exp)))}</tr><tr><td>Spent on fundraising</td>${cell((r) => barc(share(r, r.fundraising_exp), "#c98a12"))}</tr>
+<tr><td>Total revenue</td>${cell((r) => money(r.revenue))}</tr><tr><td>Total expenses</td>${cell((r) => money(r.expenses))}</tr>
+<tr><td>Months of spending in reserve</td>${cell((r) => (r.net_assets != null && r.expenses > 0 ? (12 * r.net_assets / r.expenses).toFixed(1) : "—"))}</tr>
+<tr><td>Independent audit</td>${cell((r) => yesno(r.audited))}</tr><tr><td>Tax-deductible gifts</td>${cell((r) => (r.pub78 ? "Yes" : "Not listed"))}</tr><tr><td>Tax year</td>${cell((r) => taxYear(r.tax_pd) || "—")}</tr>
+</table></div><p class="note">Add or remove charities with the ⇄ Compare button on each charity page (up to four).</p>`;
+  return page(env, { title: "Compare charities | CharityRated", desc: "Compare charities side by side.", path: "/compare/", body, index: false });
+}
+
+async function perfectPage(env) {
+  const rs = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE depth='Full' AND score>=98 AND flags='' AND revenue>=1000000 ORDER BY score DESC, revenue DESC LIMIT 300").all();
+  const body = `<p class="note"><a href="/">Home</a> › <a href="/best-charities-to-donate-to/">Best charities</a></p><h1>🏅 Charities with perfect scores</h1><p class="sub">${rs.results.length.toLocaleString("en-US")} charities with more than $1 million in revenue score 98 or higher on CharityRated, with no warning flags.</p>
+<div class="card"><p>A near-perfect score means strong reserves, efficient spending compared with similar charities, an independent board with the key policies in place, and a working, secure website, all from the charity's own Form 990. Nobody can pay to be on this list.</p></div>${rowList(rs.results)}`;
+  return page(env, { title: "Charities With Perfect Scores: 98–100 Rated | CharityRated", desc: "Charities with perfect or near-perfect CharityRated scores (98–100), from their IRS Form 990 filings. Updated monthly.", path: "/charities-with-perfect-scores/", body, jsonld: [crumbs([["Home", "/"], ["Best charities", "/best-charities-to-donate-to/"], ["Perfect scores", "/charities-with-perfect-scores/"]])] });
 }
 
 async function sitemap(env, path) {
@@ -429,7 +483,7 @@ async function sitemap(env, path) {
   }
   let urls = [];
   if (path === "/sitemap-hubs.xml") {
-    urls = ["/", "/guides/", ...Object.keys(GUIDES).map((k) => `/guides/${k}/`), "/best-charities-to-donate-to/", "/charities-near-me/", "/nonprofit-lookup/", "/for-charities/", "/how-we-rate/", "/data-sources/", "/about/", "/states/", "/causes/", ...Object.values(STATES).map((v) => `/state/${slug(v)}/`), ...Object.values(NTEE).map((v) => `/cause/${v[1]}/`)];
+    urls = ["/", "/guides/", ...Object.keys(GUIDES).map((k) => `/guides/${k}/`), "/best-charities-to-donate-to/", "/charities-with-perfect-scores/", "/charities-near-me/", "/nonprofit-lookup/", "/for-charities/", "/how-we-rate/", "/data-sources/", "/about/", "/states/", "/causes/", ...Object.values(STATES).map((v) => `/state/${slug(v)}/`), ...Object.values(NTEE).map((v) => `/cause/${v[1]}/`)];
     const cities = env.HUBS2 === "yes" ? await env.DB.prepare("SELECT state, city FROM city_counts WHERE n>=5 AND rated>=3").all() : { results: [] };
     urls.push(...cities.results.filter((c) => STATES[c.state]).map((c) => `/state/${slug(STATES[c.state])}/${slug(c.city)}/`));
   } else {
@@ -444,7 +498,7 @@ async function sitemap(env, path) {
 async function route(req, env) {
   const url = new URL(req.url); let p = url.pathname; let m;
   const html = (s, status = 200) => s == null ? null : new Response(s, { status, headers: { "content-type": "text/html; charset=utf-8" } });
-  if (p === "/robots.txt") return new Response(env.LAUNCHED === "yes" ? `User-agent: *\nAllow: /\nDisallow: /search/\nSitemap: https://${SITE}/sitemap.xml\n` : "User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain" } });
+  if (p === "/robots.txt") return new Response(env.LAUNCHED === "yes" ? `User-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /api/\nDisallow: /compare/\nDisallow: /my-list/\nSitemap: https://${SITE}/sitemap.xml\n` : "User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain" } });
   if ((m = p.match(/^\/badge\/(\d{9})\.svg$/))) { const b = await badge(env, m[1]); return b ? new Response(b, { headers: { "content-type": "image/svg+xml", "cache-control": "public, max-age=86400", "access-control-allow-origin": "*" } }) : new Response("", { status: 404 }); }
   if (p.startsWith("/sitemap")) { const x = await sitemap(env, p); return x ? new Response(x, { headers: { "content-type": "application/xml" } }) : null; }
   if (p !== "/" && !p.endsWith("/") && !p.includes(".")) return Response.redirect(`${url.origin}${p}/${url.search}`, 301);
@@ -452,6 +506,10 @@ async function route(req, env) {
   if (p === "/search/") return html(await search(env, url.searchParams.get("q")));
   if (p === "/best-charities-to-donate-to/") return html(await bestPage(env));
   if (p === "/charities-near-me/") return html(await nearMe(env, req));
+  if (p === "/api/suggest/") return new Response(JSON.stringify(await suggest(env, url.searchParams.get("q"))), { headers: { "content-type": "application/json", "x-robots-tag": "noindex" } });
+  if (p === "/compare/") return html(await comparePage(env, url.searchParams.get("e")));
+  if (p === "/charities-with-perfect-scores/") return html(await perfectPage(env));
+  if (p === "/my-list/") return html(page(env, { title: "My list | CharityRated", desc: "Charities you saved.", path: p, index: false, body: `<h1>♥ My list</h1><p class="sub">Charities you saved on this device.</p><div id="mylist"></div>` }));
   if (p === "/nonprofit-lookup/") return html(lookupPage(env));
   if (p === "/guides/") return html(guidesIndex(env));
   if (p === "/for-charities/") return html(forCharities(env));
