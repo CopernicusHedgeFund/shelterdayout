@@ -5,7 +5,7 @@ import { GUIDES } from "./guides.js";
 // released in small batches (Ward: never add a bunch of pages at once).
 
 const SITE = "charityrated.com";
-const CACHE_VER = "3";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "4";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -306,10 +306,8 @@ async function causePage(env, letter, cslug) {
 
 async function search(env, q) {
   q = (q || "").trim().slice(0, 80);
-  let rs = { results: [] };
-  if (/^\d{2}-?\d{7}$/.test(q)) rs = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE ein=?").bind(q.replace("-", "")).all();
-  else if (q.length >= 3) { const u = q.toUpperCase(); rs = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE name >= ?1 AND name < ?2 ORDER BY (depth='Verified'), revenue DESC LIMIT 50").bind(u, u + "\uffff").all(); }
-  const body = `<h1>Search charities</h1><form action="/search/"><input name="q" value="${esc(q)}" style="padding:10px;width:100%;max-width:520px;border:1px solid #ccd;border-radius:6px" placeholder="Charity name or EIN"></form>${q ? `<p class="sub">${rs.results.length} result(s) for “${esc(q)}”. Names starting with these words, largest first.</p>${rowList(rs.results)}` : ""}`;
+  const rs = { results: q.length >= 3 ? await findCharities(env, q, 50, "ein,name,city,state,revenue,score,band") : [] };
+  const body = `<h1>Search charities</h1><form action="/search/"><input name="q" value="${esc(q)}" style="padding:10px;width:100%;max-width:520px;border:1px solid #ccd;border-radius:6px" placeholder="Charity name or EIN"></form>${q ? `<p class="sub">${rs.results.length} result(s) for “${esc(q)}”, largest first.</p>${rowList(rs.results)}` : ""}`;
   return page(env, { title: "Search charities | CharityRated", desc: "Search IRS-registered charities by name or EIN.", path: "/search/", body, index: false });
 }
 
@@ -439,12 +437,28 @@ async function home(env) {
   return page(env, { title: "Charity Ratings for Every U.S. Charity | CharityRated", desc: "Free charity ratings for every U.S. charity. Check if a charity is legit, see where the money goes and find the best charities to donate to.", path: "/", body, jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "CharityRated", url: `https://${SITE}/`, potentialAction: { "@type": "SearchAction", target: `https://${SITE}/search/?q={q}`, "query-input": "required name=q" } }] });
 }
 
+const STOPW = new Set(["THE", "OF", "AND", "INC", "A", "AN", "FOR", "IN", "AT", "TO", "CO", "LLC", "CORP"]);
+async function findCharities(env, q, limit, cols) {
+  const u = String(q || "").toUpperCase().replace(/[%_]/g, "").trim();
+  if (/^\d{2}-?\d{7}$/.test(u)) return (await env.DB.prepare(`SELECT ${cols} FROM charity WHERE ein=?`).bind(u.replace("-", "")).all()).results;
+  const toks = u.split(/[^A-Z0-9]+/).filter(Boolean), words = toks.filter((t) => !STOPW.has(t)).slice(0, 6);
+  if (words.length) {
+    const last = words[words.length - 1], m = words.map((w, i) => (i === words.length - 1 && /[A-Z0-9]$/i.test(u) && w === last && w.length >= 2 ? `"${w}"*` : `"${w}"`)).join(" ");
+    try {
+      const rs = await env.DB.prepare(`SELECT ${cols} FROM charity WHERE rowid IN (SELECT rowid FROM charity_fts WHERE charity_fts MATCH ?1) ORDER BY (depth='Verified'), revenue DESC LIMIT ?2`).bind(m, limit).all();
+      if (rs.results.length) return rs.results;
+    } catch (e) { /* word index not built yet: fall back to name prefix */ }
+  }
+  const pre = (await env.DB.prepare(`SELECT ${cols} FROM charity WHERE name >= ?1 AND name < ?2 ORDER BY (depth='Verified'), revenue DESC LIMIT ?3`).bind(u, u + "\uffff", limit).all()).results;
+  if (pre.length || u.startsWith("THE ")) return pre;
+  return (await env.DB.prepare(`SELECT ${cols} FROM charity WHERE name >= ?1 AND name < ?2 ORDER BY (depth='Verified'), revenue DESC LIMIT ?3`).bind("THE " + u, "THE " + u + "\uffff", limit).all()).results;
+}
+
 async function suggest(env, q) {
-  q = String(q || "").trim().slice(0, 60).toUpperCase().replace(/[%_]/g, "");
+  q = String(q || "").trim().slice(0, 60);
   if (q.length < 3) return [];
-  const rs = /^\d{2}-?\d{7}$/.test(q) ? await env.DB.prepare("SELECT ein,name,city,state,score,band FROM charity WHERE ein=?").bind(q.replace("-", "")).all()
-    : await env.DB.prepare("SELECT ein,name,city,state,score,band FROM charity WHERE name >= ?1 AND name < ?2 ORDER BY (depth='Verified'), revenue DESC LIMIT 8").bind(q, q + "\uffff").all();
-  return rs.results.map((r) => ({ p: charityPath(r) + "/", n: titleCase(r.name), c: `${titleCase(r.city)}, ${r.state}`, r: r.score != null ? `${r.score.toFixed(0)}/100` : r.band }));
+  const rows = await findCharities(env, q, 8, "ein,name,city,state,score,band");
+  return rows.map((r) => ({ p: charityPath(r) + "/", n: titleCase(r.name), c: `${titleCase(r.city)}, ${r.state}`, r: r.score != null ? `${r.score.toFixed(0)}/100` : r.band }));
 }
 
 async function comparePage(env, list) {

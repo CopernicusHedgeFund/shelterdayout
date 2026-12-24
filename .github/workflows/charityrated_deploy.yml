@@ -45,6 +45,17 @@ jobs:
           python3 charityrated/pipeline/to_d1.py /tmp/db/charities.db /tmp/d1
           cd charityrated/worker
           for f in /tmp/d1/0_schema.sql /tmp/d1/part*.sql /tmp/d1/zz_swap.sql; do echo "$f"; npx wrangler d1 execute charityrated --remote --yes --file="$f" > /dev/null || exit 1; done
+      - if: steps.ok.outputs.go == '1' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[load-d1]') || contains(github.event.head_commit.message, '[fts]'))
+        name: Build the whole-word search index (FTS5) in D1
+        working-directory: charityrated/worker
+        run: |
+          X() { npx wrangler d1 execute charityrated --remote --yes --command="$1"; }
+          MAX=$(npx wrangler d1 execute charityrated --remote --yes --json --command="SELECT max(rowid) m FROM charity" | python3 -c "import json,sys;print(json.load(sys.stdin)[0]['results'][0]['m'])")
+          echo "charity rows up to rowid $MAX"
+          X "DROP TABLE IF EXISTS charity_fts_new; CREATE VIRTUAL TABLE charity_fts_new USING fts5(name, content='', tokenize='unicode61 remove_diacritics 2');" > /dev/null
+          for ((lo=0; lo<=MAX; lo+=100000)); do hi=$((lo+100000)); X "INSERT INTO charity_fts_new(rowid, name) SELECT rowid, name FROM charity WHERE rowid > $lo AND rowid <= $hi;" > /dev/null || exit 1; echo "indexed to $hi"; done
+          X "DROP TABLE IF EXISTS charity_fts; ALTER TABLE charity_fts_new RENAME TO charity_fts;" > /dev/null
+          X "SELECT name FROM charity WHERE rowid IN (SELECT rowid FROM charity_fts WHERE charity_fts MATCH 'winston salem foundation') LIMIT 3;"
       - if: steps.ok.outputs.go == '1'
         name: Clear old parking-page DNS records so the Worker can own charityrated.com
         run: |
