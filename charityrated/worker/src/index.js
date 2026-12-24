@@ -23,11 +23,12 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const slug = (s) => String(s || "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70);
 export const charityPath = (r) => `/charity/${slug(r.name)}-${r.ein}`;
 const ACR = new Set("USA US ASPCA SPCA YMCA YWCA NAACP UNICEF AARP ACLU PTA PTO PTSA VFW BSA NFL NBA MLB NHL AIDS HIV ALS JDRF UCLA USC NYU MIT LGBT LGBTQ CEO II III IV DBA NW NE SW SE".split(" "));
+const STREETW = new Set("ST RD DR LN CT PL BLVD PKWY HWY STE FL SQ TRL CTR MT FT".split(" "));
 const SMALL = new Set("of and the for in to a an at on by with".split(" "));
 const titleCase = (s) => String(s || "").split(/(\s+|-|\/)/).map((w, i) => {
   const u = w.toUpperCase(), l = w.toLowerCase();
   if (ACR.has(u.replace(/[^A-Z]/g, ""))) return u;
-  if (/^[A-Z]{2,4}$/.test(u) && !/[AEIOUY]/.test(u)) return u;
+  if (/^[A-Z]{2,4}$/.test(u) && !/[AEIOUY]/.test(u) && !STREETW.has(u)) return u;
   if (i > 0 && SMALL.has(l)) return l;
   return l.charAt(0).toUpperCase() + l.slice(1);
 }).join("");
@@ -45,6 +46,9 @@ const FLAG_TEXT = {
   program_share_under_50pct: "Less than half of its spending went to programs in the latest year on file.",
   fundraising_over_50c_per_dollar: "Spent more than 50 cents to raise each dollar of contributions.",
   board_under_3: "Reported fewer than three voting board members.",
+  material_diversion: "Reported on its Form 990 that it became aware of a significant diversion or misuse of its assets.",
+  excess_benefit: "Reported on its Form 990 that it engaged in an excess benefit transaction with a disqualified person.",
+  loan_to_officer: "Reported a loan outstanding to or from a current or former officer, director, trustee or key employee.",
 };
 
 const CSS = `:root{--ink:#1d2430;--muted:#5d6673;--line:#e3e7ec;--bg:#fbfcfd;--brand:#1b6b5a;--brand2:#e8f3ef}
@@ -85,6 +89,16 @@ function page(env, { title, desc, path, body, index = true, jsonld = [] }) {
 
 const crumbs = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([n, p], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: `https://${SITE}${p}` })) });
 
+
+function trendSvg(hist) {
+  const h = (hist || []).filter((x) => x[1] != null).slice(-6); if (h.length < 2) return "";
+  const max = Math.max(...h.map((x) => Math.max(x[1] || 0, x[2] || 0))) || 1, W = 560, H = 170, bw = W / h.length;
+  const bars = h.map((x, i) => { const r = (x[1] || 0) / max * 120, e = (x[2] || 0) / max * 120, X = i * bw + 14;
+    return `<rect x="${X}" y="${140 - r}" width="${bw / 2 - 10}" height="${r}" fill="#1b6b5a"><title>Revenue ${money(x[1])}</title></rect><rect x="${X + bw / 2 - 8}" y="${140 - e}" width="${bw / 2 - 10}" height="${e}" fill="#b9c7d3"><title>Expenses ${money(x[2])}</title></rect><text x="${X + bw / 2 - 12}" y="158" font-size="12" text-anchor="middle" fill="#5d6673">${String(x[0]).slice(0, 4)}</text>`; }).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Revenue and expenses by year">${bars}</svg><p class="note"><span style="color:#1b6b5a">■</span> Revenue <span style="color:#b9c7d3">■</span> Expenses, by tax period, as filed.</p>`;
+}
+const yesno = (v) => (v == null ? "Not reported" : v ? "Yes" : "No");
+
 async function charityPage(env, ein) {
   const r = await env.DB.prepare("SELECT * FROM charity WHERE ein=?").bind(ein).first();
   if (!r) return null;
@@ -111,8 +125,21 @@ ${fund != null ? `<tr><td>Fundraising</td><td class="num">${money(fund)}</td><td
 ${other != null && other >= 0 ? `<tr><td>Management and general</td><td class="num">${money(other)}</td><td class="num">${pct(other / r.expenses)}</td></tr>` : ""}
 <tr><td>Net assets at year end</td><td class="num">${money(r.net_assets)}</td><td></td></tr>
 ${r.net_assets != null ? `<tr><td>Months of spending covered by net assets</td><td class="num">${(12 * r.net_assets / r.expenses).toFixed(1)}</td><td></td></tr>` : ""}
-</table><p class="note">Source: IRS Statistics of Income extract of the organization's return for tax year ${yr}. Figures are as filed.</p></div>`;
+</table><p class="note">Source: the organization's Form ${r.form === "990" ? "990" : "990-EZ"} for tax year ${yr}, from IRS public e-file and Statistics of Income data. Figures are as filed.</p></div>`;
   }
+  let hist = []; try { hist = JSON.parse(r.history || "[]"); } catch {}
+  let progs = []; try { progs = JSON.parse(r.programs || "[]"); } catch {}
+  const what = r.mission || progs.length ? `<h2>What ${esc(name)} does</h2><div class="card">${r.mission ? `<p>In its own words on its tax return: “${esc(r.mission)}”</p>` : ""}${progs.length ? `<table><tr><th>Largest programs reported</th><th class="num">Spending</th></tr>${progs.map((g) => `<tr><td>${esc(g.desc)}</td><td class="num">${money(g.exp)}</td></tr>`).join("")}</table>` : ""}</div>` : "";
+  const gov = r.form === "990" ? `<h2>Board and policies</h2><div class="card"><table>
+<tr><td>Voting board members</td><td>${r.voting_members ?? "Not reported"}${r.independent_members != null ? ` (${r.independent_members} independent)` : ""}</td></tr>
+<tr><td>Financial statements audited by an independent accountant</td><td>${yesno(r.audited)}</td></tr>
+<tr><td>Conflict-of-interest policy</td><td>${yesno(r.coi_policy)}</td></tr><tr><td>Whistleblower policy</td><td>${yesno(r.whistleblower)}</td></tr>
+<tr><td>Document retention policy</td><td>${yesno(r.doc_retention)}</td></tr>
+${r.employees != null ? `<tr><td>Employees</td><td>${Number(r.employees).toLocaleString("en-US")}</td></tr>` : ""}${r.volunteers ? `<tr><td>Volunteers</td><td>${Number(r.volunteers).toLocaleString("en-US")}</td></tr>` : ""}
+${r.top_comp ? `<tr><td>Highest compensation reported for one person</td><td>${money(r.top_comp)}${r.top_comp_peer ? ` (median for similar charities: ${money(r.top_comp_peer)})` : ""}</td></tr>` : ""}
+${r.peer_prog_share != null && r.expenses > 0 && r.program_exp != null ? `<tr><td>Program spending share vs similar charities</td><td>${pct(r.program_exp / r.expenses)} vs median ${pct(r.peer_prog_share)}</td></tr>` : ""}
+</table><p class="note">Answers as reported on Form 990, Parts VI, VII, IX and XII.</p></div>` : "";
+  const trend = hist.length >= 2 ? `<h2>Revenue and expenses over time</h2><div class="card">${trendSvg(hist)}</div>` : "";
   const list = (rows) => rows.results.map((p) => `<a href="${charityPath(p)}">${esc(titleCase(p.name))} <span class="note">${esc(titleCase(p.city))}, ${p.state} · ${p.score != null ? p.score.toFixed(0) + "/100" : esc(p.band)}</span></a>`).join("");
   const faq = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
     { "@type": "Question", name: `Is ${name} a legitimate charity?`, acceptedAnswer: { "@type": "Answer", text: legit } },
@@ -126,7 +153,7 @@ ${flags.length ? `<h2>Things to know</h2>${flags.map((f) => `<div class="flag">$
 ${r.score != null ? `<h2>How the score breaks down</h2><div class="card"><table><tr><th>Pillar</th><th></th><th class="num">Score</th><th>Weight</th></tr>
 ${pill("Legitimacy", r.p_legit, "25%")}${pill("Financial health", r.p_fin, "25%")}${pill("Efficiency vs similar charities", r.p_eff, "25%")}${pill("Accountability", r.p_acct, "15%")}${pill("Transparency", r.p_transp, "10%")}
 </table><p class="note">Pillars without data are left out and the rest re-weighted. <a href="/how-we-rate/">How we rate</a>.</p></div>` : ""}
-${money_html}
+${what}${money_html}${trend}${gov}
 <h2>Details</h2><div class="card"><table>
 <tr><td>Legal name</td><td>${esc(r.name)}</td></tr><tr><td>EIN</td><td>${fmtEin(r.ein)}</td></tr>
 <tr><td>Location</td><td>${r.street ? esc(titleCase(r.street)) + ", " : ""}${esc(titleCase(r.city))}, ${esc(r.state)} ${esc(r.zip)}</td></tr>
