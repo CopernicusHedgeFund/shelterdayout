@@ -19,6 +19,8 @@ def out(new, why):
     print(why); print("released", old, "->", new)
     if os.environ.get("GITHUB_OUTPUT"): open(os.environ["GITHUB_OUTPUT"], "a").write(f"old={old}\nnew={new}\n")
     sys.exit(0)
+PROBE = "--probe" in sys.argv   # check Search Console access on 3 pages, change nothing
+if PROBE: hist = [{"date": "2000-01-01", "released": old}]
 if not r.get("launched") or r.get("paused"): out(old, "not launched or paused: no change")
 if old < 5000: out(5000, "first release: 5,000 pages")
 cutoff = today - dt.timedelta(days=21)
@@ -32,7 +34,7 @@ for sm in re.findall(r"<loc>([^<]+)</loc>", get("https://charityrated.com/sitema
     if "charities-" in sm: urls += re.findall(r"<loc>([^<]+)</loc>", get(sm))
 pool = urls[:mature]
 recent = pool[max(0, mature - 20000):]          # weight the sample toward the newest mature batch
-sample = random.sample(recent, min(60, len(recent)))
+sample = random.sample(recent, min(3 if PROBE else 60, len(recent)))
 import google.auth
 from google.auth.transport.requests import AuthorizedSession
 creds, _ = google.auth.default(scopes=["https://www.googleapis.com/auth/webmasters.readonly"])
@@ -49,6 +51,7 @@ for u in sample:
         checked += 1; idx += st.startswith("Submitted and indexed") or st.startswith("Indexed")
 share = idx / checked if checked else 0
 print("inspection results:", states)
+if PROBE: print(f"probe ok: {checked} of {len(sample)} checked, {idx} indexed"); sys.exit(0)
 if checked < 20: out(old, f"hold: only {checked} pages could be checked in Search Console")
 if share < 0.60: out(old, f"hold: {idx} of {checked} sampled pages released 21+ days ago are indexed ({share:.0%}), below 60%")
 new = min(old + max(1, int(old * 0.10)), old + 10000, 491396)
