@@ -6,7 +6,7 @@ import { makeEngage } from "./engage.js";
 // released in small batches (Ward: never add a bunch of pages at once).
 
 const SITE = "charityrated.com";
-const CACHE_VER = "9";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "10";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
