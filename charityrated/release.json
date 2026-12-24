@@ -1,2 +1,7 @@
-{"launched": false, "released": 0, "hubs2": false, "paused": false,
- "note": "Ward Dec 23 2026: dont go live yet. Set launched=true only on his go-ahead. After launch the weekly job grows 'released' (profiles offered to Google, largest Full filers first): 5,000 at launch, then +20% a week. Set paused=true if Search Console 'Crawled - currently not indexed' climbs. hubs2=true (city + cause-by-state pages) in phase 3, months 3-12."}
+{
+ "launched": true,
+ "released": 0,
+ "hubs2": false,
+ "paused": false,
+ "note": "LAUNCHED Dec 24 2026 on Ward's go-ahead ('lets finish the check list and launch it'). The weekly job grows 'released' (profiles offered to Google, largest Full filers first): 5,000 at launch, then +20% a week, and pings IndexNow for the new pages. Set paused=true if Search Console 'Crawled - currently not indexed' climbs. hubs2=true (city + cause-by-state pages) in phase 3, months 3-12."
+}
