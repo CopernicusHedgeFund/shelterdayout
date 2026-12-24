@@ -62,30 +62,84 @@ h1{font-size:30px;line-height:1.2;margin:26px 0 6px}h2{font-size:21px;margin:30p
 table{border-collapse:collapse;width:100%;background:#fff}td,th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;font-size:15px}th{color:var(--muted);font-weight:600}
 .num{text-align:right;font-variant-numeric:tabular-nums}.pill{display:inline-block;padding:2px 9px;border-radius:20px;color:#fff;font-size:13px;font-weight:700}
 .bar{height:10px;background:#edf0f3;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--brand)}
-.hero{display:flex;gap:26px;align-items:center;flex-wrap:wrap}.flag{border-left:4px solid #b3412e;padding:8px 12px;background:#fff5f3;margin:8px 0}
+.hero{display:flex;gap:26px;align-items:center;flex-wrap:wrap}.hero>svg:first-child{flex:0 0 120px}.hero>div{flex:1 1 320px}.flag{border-left:4px solid #b3412e;padding:8px 12px;background:#fff5f3;margin:8px 0}
 .note{font-size:13px;color:var(--muted)}footer{margin-top:50px;padding:26px 0;border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
 .guide table{margin:12px 0}.guide h2{margin-top:26px}.lst a{display:block;padding:7px 0;border-bottom:1px solid var(--line);text-decoration:none}.cols{columns:3 210px}.cols a{display:block;padding:3px 0}
-@media(max-width:640px){nav,.sbox{display:none}h1{font-size:25px}}`;
+@media(max-width:640px){nav,.sbox{display:none}h1{font-size:25px}}
+.card{transition:transform .25s ease,box-shadow .25s ease}a.card{display:block;text-decoration:none;color:inherit}a.card:hover,.tile:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(27,107,90,.14)}
+.pre{opacity:0;transform:translateY(22px)}.pre.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.bar i{transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}html.js :is(.card,.hero,.viz):not(.in) .bar i{transform:scaleX(0)}
+.arc{transition:stroke-dasharray 1.6s cubic-bezier(.2,.8,.2,1)}html.js :is(.card,.hero,.viz):not(.in) .arc{stroke-dasharray:0 999}
+.rb{transform-box:fill-box;transform-origin:bottom;transition:transform 1s cubic-bezier(.2,.8,.2,1)}html.js :is(.card,.viz):not(.in) .rb{transform:scaleY(0)}
+.in tr:nth-child(-n+14){animation:fadeUp .6s both}.in tr:nth-child(2){animation-delay:.04s}.in tr:nth-child(3){animation-delay:.08s}.in tr:nth-child(4){animation-delay:.12s}.in tr:nth-child(5){animation-delay:.16s}.in tr:nth-child(6){animation-delay:.2s}.in tr:nth-child(7){animation-delay:.24s}.in tr:nth-child(8){animation-delay:.28s}.in tr:nth-child(9){animation-delay:.32s}.in tr:nth-child(n+10){animation-delay:.36s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes floatUp{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:1}100%{transform:translateY(-120px) scale(1.1);opacity:0}}
+@keyframes orbit{to{transform:rotate(360deg)}}@keyframes bob{50%{transform:translateY(-8px)}}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(27,107,90,.45)}60%{box-shadow:0 0 0 12px rgba(27,107,90,0)}}
+@keyframes shine{from{background-position:-200% 0}to{background-position:200% 0}}@keyframes wiggle{25%{transform:rotate(-10deg) scale(1.15)}75%{transform:rotate(10deg) scale(1.15)}}
+.heroart{flex:1 1 300px;max-width:380px}.heroart .h{animation:floatUp 5s ease-in infinite;transform-box:fill-box;transform-origin:center}.heroart .h2{animation-delay:1.7s}.heroart .h3{animation-delay:3.3s}
+.heroart .orb{transform-origin:190px 170px;animation:orbit 14s linear infinite}.heroart .glass{animation:bob 4s ease-in-out infinite}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:22px 0}.stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;text-align:center}.stat b{display:block;font-size:28px;color:var(--brand);font-variant-numeric:tabular-nums}.stat span{font-size:14px;color:var(--muted)}
+.donate{display:inline-block;color:#fff!important;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:700;background:linear-gradient(110deg,#1b6b5a 40%,#2c8c76 50%,#1b6b5a 60%);background-size:200% 100%;animation:shine 3.5s linear infinite,pulse 2.6s ease-out infinite}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}.tile{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;text-decoration:none;color:var(--ink);font-size:15px;transition:transform .25s,box-shadow .25s}.tile .e{font-size:24px;display:inline-block}.tile:hover .e{animation:wiggle .5s}
+.split{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.split>svg{flex:0 0 190px}.legend span{display:inline-block;margin-right:14px;font-size:14px}.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.stack{display:flex;height:26px;border-radius:8px;overflow:hidden;margin:8px 0}.stack i{display:block;height:100%;transform-origin:left;transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}html.js :is(.card,.viz):not(.in) .stack i{transform:scaleX(0)}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--brand);transform-origin:left;transform:scaleX(0);z-index:9;animation:grow linear both;animation-timeline:scroll()}@keyframes grow{to{transform:scaleX(1)}}
+@supports not (animation-timeline:scroll()){.progress{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pre{opacity:1;transform:none}.progress{display:none}}`;
+
+// tiny, safe script: content is fully visible without it (Google sees the final numbers); it only adds motion
+const JS = `(function(){var d=document,io=window.IntersectionObserver;var els=d.querySelectorAll('.card,.hero,.viz,.stat,.tile');
+function count(el){var t=+el.getAttribute('data-n'),dec=+(el.getAttribute('data-d')||0),suf=el.getAttribute('data-s')||'',t0=null;function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1400),v=t*(1-Math.pow(1-p,3));el.textContent=(dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US'))+suf;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+function show(e){e.classList.add('in');var c=e.querySelectorAll('[data-n]');for(var i=0;i<c.length;i++)count(c[i]);if(e.hasAttribute('data-n'))count(e)}
+if(!io||matchMedia('(prefers-reduced-motion: reduce)').matches){for(var i=0;i<els.length;i++)els[i].classList.add('in');return}
+var o=new io(function(es){es.forEach(function(x){if(x.isIntersecting){show(x.target);o.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
+for(var i=0;i<els.length;i++){var e=els[i];if(e.getBoundingClientRect().top>innerHeight)e.classList.add('pre');o.observe(e)}})();`;
+
+const CAUSE_ICON = { A: "🎭", B: "🎓", C: "🌳", D: "🐾", E: "🏥", F: "🧠", G: "🎗️", H: "🔬", I: "⚖️", J: "💼", K: "🍎", L: "🏠", M: "🚒", N: "⚽", O: "🧒", P: "🤝", Q: "🌍", R: "✊", S: "🏘️", T: "🎁", U: "🧪", V: "📊", W: "🏛️", X: "🕊️", Y: "👥", Z: "📁" };
+const causeTiles = () => `<div class="tiles">${Object.entries(NTEE).map(([k, v]) => `<a class="tile" href="/cause/${v[1]}/"><span class="e" aria-hidden="true">${CAUSE_ICON[k]}</span>${esc(v[0])}</a>`).join("")}</div>`;
+
+// animated donut: segs = [[label, value, color]]
+function donut(segs, big, small, size = 190) {
+  const tot = segs.reduce((a, s) => a + Math.max(0, s[1]), 0) || 1, L = 2 * Math.PI * 70; let off = 0;
+  const arcs = segs.filter((s) => s[1] > 0).map(([lab, v, c], i) => { const d = (L * v) / tot; const el = `<circle class="arc" cx="95" cy="95" r="70" fill="none" stroke="${c}" stroke-width="26" stroke-dasharray="${Math.max(0, d - 1.5).toFixed(1)} ${L.toFixed(1)}" stroke-dashoffset="${(-off).toFixed(1)}" transform="rotate(-90 95 95)" style="transition-delay:${(i * 0.25).toFixed(2)}s"><title>${esc(lab)}: ${((100 * v) / tot).toFixed(1)}%</title></circle>`; off += d; return el; }).join("");
+  return `<svg width="${size}" height="${size}" viewBox="0 0 190 190" role="img" aria-label="${esc(segs.map((s) => `${s[0]} ${((100 * s[1]) / tot).toFixed(1)}%`).join(", "))}"><circle cx="95" cy="95" r="70" fill="none" stroke="#edf0f3" stroke-width="26"/>${arcs}<text x="95" y="96" text-anchor="middle" font-size="30" font-weight="800" fill="#1d2430">${big}</text><text x="95" y="117" text-anchor="middle" font-size="11" fill="#5d6673">${esc(small)}</text></svg>`;
+}
+const legend = (segs) => `<p class="legend">${segs.filter((s) => s[1] > 0).map(([l, v, c]) => `<span><i style="background:${c}"></i>${esc(l)}</span>`).join("")}</p>`;
+const BANDS = ["Exceptional", "Strong", "Fair", "Concerns"];
+function bandStack(rows) {   // rows: [{band, n}]
+  const m = Object.fromEntries(rows.map((r) => [r.band, r.n])), tot = BANDS.reduce((a, b) => a + (m[b] || 0), 0); if (!tot) return "";
+  let left = 0;
+  const parts = BANDS.filter((b) => m[b]).map((b, i) => { const w = (100 * m[b]) / tot; const s = `<i style="width:${w.toFixed(2)}%;background:${bandColor[b]};transition-delay:${(i * 0.15).toFixed(2)}s" title="${b}: ${m[b].toLocaleString("en-US")}"></i>`; left += w; return s; }).join("");
+  return `<div class="stack" role="img" aria-label="${BANDS.filter((b) => m[b]).map((b) => `${b} ${m[b].toLocaleString("en-US")}`).join(", ")}">${parts}</div><p class="legend">${BANDS.filter((b) => m[b]).map((b) => `<span><i style="background:${bandColor[b]}"></i>${b} <b data-n="${m[b]}">${m[b].toLocaleString("en-US")}</b> (${((100 * m[b]) / tot).toFixed(1)}%)</span>`).join("")}</p>`;
+}
+
+const HERO_ART = `<svg class="heroart" viewBox="0 0 380 340" role="img" aria-label="A charity score gauge with rising hearts">
+<defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#2f8f9d"/><stop offset="1" stop-color="#1b7f4b"/></linearGradient></defs>
+<circle cx="190" cy="170" r="128" fill="#e8f3ef"/><g class="orb"><circle cx="190" cy="34" r="7" fill="#c98a12"/><circle cx="326" cy="170" r="5" fill="#2f6db3"/><circle cx="72" cy="250" r="6" fill="#2f8f9d"/></g>
+<circle cx="190" cy="170" r="92" fill="#fff" stroke="#edf0f3" stroke-width="18"/><circle class="arc" cx="190" cy="170" r="92" fill="none" stroke="url(#g1)" stroke-width="18" stroke-linecap="round" stroke-dasharray="532 578" transform="rotate(-90 190 170)"/>
+<text x="190" y="178" text-anchor="middle" font-size="58" font-weight="800" fill="#1b7f4b" data-n="92">92</text><text x="190" y="206" text-anchor="middle" font-size="15" fill="#5d6673">Exceptional</text>
+<g class="glass"><circle cx="300" cy="268" r="26" fill="none" stroke="#1d2430" stroke-width="8"/><path d="M318 287l24 24" stroke="#1d2430" stroke-width="10" stroke-linecap="round"/><path d="M289 268l8 8 14-16" fill="none" stroke="#1b7f4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path class="h" d="M80 120c-6-10-22-6-20 6 2 9 20 20 20 20s18-11 20-20c2-12-14-16-20-6z" fill="#e0526b"/><path class="h h2" d="M300 110c-5-8-17-5-16 5 1 7 16 16 16 16s15-9 16-16c1-10-11-13-16-5z" fill="#e0526b"/><path class="h h3" d="M120 300c-4-7-14-4-13 4 1 6 13 13 13 13s12-7 13-13c1-8-9-11-13-4z" fill="#e0526b"/></svg>`;
 
 function ring(score, band) {
   const c = bandColor[band] || "#888";
   if (score == null) return `<svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="${esc(band)}"><circle cx="60" cy="60" r="50" fill="none" stroke="${c}" stroke-width="10"/><path d="M38 61l15 15 30-32" fill="none" stroke="${c}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   const L = 2 * Math.PI * 50, d = (L * score) / 100;
-  return `<svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Score ${score} out of 100"><circle cx="60" cy="60" r="50" fill="none" stroke="#edf0f3" stroke-width="10"/><circle cx="60" cy="60" r="50" fill="none" stroke="${c}" stroke-width="10" stroke-dasharray="${d.toFixed(1)} ${L.toFixed(1)}" transform="rotate(-90 60 60)" stroke-linecap="round"/><text x="60" y="66" text-anchor="middle" font-size="30" font-weight="800" fill="${c}">${Number(score).toFixed(0)}</text><text x="60" y="84" text-anchor="middle" font-size="11" fill="#5d6673">out of 100</text></svg>`;
+  return `<svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Score ${score} out of 100"><circle cx="60" cy="60" r="50" fill="none" stroke="#edf0f3" stroke-width="10"/><circle class="arc" cx="60" cy="60" r="50" fill="none" stroke="${c}" stroke-width="10" stroke-dasharray="${d.toFixed(1)} ${L.toFixed(1)}" transform="rotate(-90 60 60)" stroke-linecap="round"/><text x="60" y="66" text-anchor="middle" font-size="30" font-weight="800" fill="${c}" data-n="${Number(score).toFixed(0)}">${Number(score).toFixed(0)}</text><text x="60" y="84" text-anchor="middle" font-size="11" fill="#5d6673">out of 100</text></svg>`;
 }
 
 function page(env, { title, desc, path, body, index = true, jsonld = [] }) {
   const canon = `https://${SITE}${path}`;
   const robots = env.LAUNCHED === "yes" && index ? "index,follow" : "noindex,follow";
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><script>document.documentElement.className="js"</script><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canon}"><meta name="robots" content="${robots}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:type" content="website">
-<style>${CSS}</style>${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("")}</head><body>
+<style>${CSS}</style>${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("")}</head><body><div class="progress" aria-hidden="true"></div>
 <header><div class="wrap top"><a class="logo" href="/">Charity<b>Rated</b></a><nav><a href="/best-charities-to-donate-to/">Best charities</a><a href="/charities-near-me/">Near me</a><a href="/states/">States</a><a href="/causes/">Causes</a><a href="/guides/">Guides</a><a href="/how-we-rate/">How we rate</a></nav>
 <form class="sbox" action="/search/"><input name="q" placeholder="Search 1.6M+ charities" aria-label="Search charities"></form></div></header>
 <main class="wrap">${body}</main>
 <footer><div class="wrap">CharityRated is a free program of <a href="https://charitygood.org">Charity Good</a>, a 501(c)(3) public charity. Ratings are computed from public IRS filings; we never accept payment for a rating.
-<br><a href="/how-we-rate/">How we rate</a> · <a href="/data-sources/">Data sources</a> · <a href="/corrections/">Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/for-charities/">For charities</a> · <a href="/about/">About</a></div></footer></body></html>`;
+<br><a href="/how-we-rate/">How we rate</a> · <a href="/data-sources/">Data sources</a> · <a href="/corrections/">Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/for-charities/">For charities</a> · <a href="/about/">About</a></div></footer><script>${JS}</script></body></html>`;
 }
 
 const crumbs = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([n, p], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: `https://${SITE}${p}` })) });
@@ -95,7 +149,7 @@ function trendSvg(hist) {
   const h = (hist || []).filter((x) => x[1] != null).slice(-6); if (h.length < 2) return "";
   const max = Math.max(...h.map((x) => Math.max(x[1] || 0, x[2] || 0))) || 1, W = 560, H = 170, bw = W / h.length;
   const bars = h.map((x, i) => { const r = (x[1] || 0) / max * 120, e = (x[2] || 0) / max * 120, X = i * bw + 14;
-    return `<rect x="${X}" y="${140 - r}" width="${bw / 2 - 10}" height="${r}" fill="#1b6b5a"><title>Revenue ${money(x[1])}</title></rect><rect x="${X + bw / 2 - 8}" y="${140 - e}" width="${bw / 2 - 10}" height="${e}" fill="#b9c7d3"><title>Expenses ${money(x[2])}</title></rect><text x="${X + bw / 2 - 12}" y="158" font-size="12" text-anchor="middle" fill="#5d6673">${String(x[0]).slice(0, 4)}</text>`; }).join("");
+    return `<rect x="${X}" y="${140 - r}" width="${bw / 2 - 10}" height="${r}" fill="#1b6b5a" class="rb" style="transition-delay:${(i*0.12).toFixed(2)}s"><title>Revenue ${money(x[1])}</title></rect><rect x="${X + bw / 2 - 8}" y="${140 - e}" width="${bw / 2 - 10}" height="${e}" fill="#b9c7d3" class="rb" style="transition-delay:${(i*0.12+0.06).toFixed(2)}s"><title>Expenses ${money(x[2])}</title></rect><text x="${X + bw / 2 - 12}" y="158" font-size="12" text-anchor="middle" fill="#5d6673">${String(x[0]).slice(0, 4)}</text>`; }).join("");
   return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Revenue and expenses by year">${bars}</svg><p class="note"><span style="color:#1b6b5a">■</span> Revenue <span style="color:#b9c7d3">■</span> Expenses, by tax period, as filed.</p>`;
 }
 const calm = (t, max = 600, own = "") => {   // the IRS text is often ALL CAPS: show it in sentence case, trimmed at a sentence end
@@ -107,6 +161,7 @@ const calm = (t, max = 600, own = "") => {   // the IRS text is often ALL CAPS: 
   if (t.length > max) { const cut = t.slice(0, max), end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("! ")); t = (end > max * 0.5 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, "") + "…"); }
   return t;
 };
+const short0 = (n) => (n.length > 22 ? n.slice(0, 21).replace(/\s+\S*$/, "") + "…" : n);
 const yesno = (v) => (v == null ? "Not reported" : v ? "Yes" : "No");
 
 async function charityPage(env, ein) {
@@ -126,7 +181,16 @@ async function charityPage(env, ein) {
   let money_html = "";
   if (r.expenses > 0) {
     const prog = r.program_exp, fund = r.fundraising_exp, other = r.program_exp != null ? r.expenses - r.program_exp - (fund || 0) : null;
-    money_html = `<h2>Where the money goes (tax year ${yr})</h2><div class="card"><table>
+    let viz = "";
+    if (prog != null && fund != null && other != null && other >= 0) {
+      const segs = [["Programs", prog, "#1b7f4b"], ["Management and general", other, "#2f8f9d"], ["Fundraising", fund, "#c98a12"]];
+      const cents = Math.round((100 * prog) / r.expenses);
+      const peer = r.peer_prog_share != null ? `<p style="margin:14px 0 4px"><b>Compared with similar charities</b></p>
+<div style="display:grid;grid-template-columns:150px 1fr 56px;gap:6px 10px;align-items:center;font-size:14px"><span>${esc(short0(name))}</span><div class="bar"><i style="width:${Math.min(100, (100 * prog) / r.expenses).toFixed(1)}%;background:#1b7f4b"></i></div><span class="num">${pct(prog / r.expenses)}</span>
+<span>Similar charities (median)</span><div class="bar"><i style="width:${Math.min(100, 100 * r.peer_prog_share).toFixed(1)}%;background:#b9c7d3;transition-delay:.3s"></i></div><span class="num">${pct(r.peer_prog_share)}</span></div><p class="note">Share of spending that went to programs.</p>` : "";
+      viz = `<div class="split">${donut(segs, `<tspan data-n="${cents}" data-s="¢">${cents}¢</tspan>`, "of $1 to programs")}<div style="flex:1 1 280px"><p style="font-size:19px;margin:0 0 6px">Out of every dollar it spent, <b style="color:#1b7f4b"><span data-n="${cents}">${cents}</span> cents</b> went to programs.</p>${legend(segs)}${peer}</div></div>`;
+    }
+    money_html = `<h2>Where the money goes (tax year ${yr})</h2><div class="card">${viz}<table>
 <tr><th>Item</th><th class="num">Amount</th><th class="num">Share</th></tr>
 <tr><td>Total revenue</td><td class="num">${money(r.revenue)}</td><td></td></tr>
 <tr><td>Total expenses</td><td class="num">${money(r.expenses)}</td><td class="num">100.0%</td></tr>
@@ -158,7 +222,7 @@ ${r.peer_prog_share != null && r.expenses > 0 && r.program_exp != null ? `<tr><t
   const body = `<p class="note"><a href="/">Home</a> › <a href="/state/${slug(stN)}/">${esc(stN)}</a> › <a href="/state/${slug(stN)}/${slug(r.city)}/">${esc(titleCase(r.city))}</a></p>
 <div class="hero">${ring(r.score, r.band)}<div><h1>${esc(name)} <span style="font-weight:400;color:#5d6673;font-size:.7em">charity rating</span></h1><div class="sub">${esc(titleCase(r.city))}, ${esc(stN)} · EIN ${fmtEin(r.ein)} · ${esc(cause[0])}</div>
 <p><span class="pill" style="background:${bandColor[r.band] || "#888"}">${esc(r.band)}</span> <span class="note">Data depth: ${esc(r.depth)}${yr ? ` · latest filing: tax year ${yr}` : ""}</span></p></div></div>
-${r.donate_url && r.web_ok ? `<p><a href="${esc(r.donate_url)}" rel="nofollow noopener" target="_blank" style="display:inline-block;background:#1b6b5a;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:700">Donate on ${esc(name)}'s own website</a> <span class="note">You give directly to the charity. CharityRated takes nothing.</span></p>` : ""}
+${r.donate_url && r.web_ok ? `<p><a href="${esc(r.donate_url)}" rel="nofollow noopener" target="_blank" class="donate">❤ Donate on ${esc(name)}'s own website</a> <span class="note">You give directly to the charity. CharityRated takes nothing.</span></p>` : ""}
 <div class="card"><p><strong>Rating summary.</strong> ${esc(verdict)}</p><p><strong>Is it legit?</strong> ${esc(legit)}</p></div>
 ${flags.length ? `<h2>Things to know</h2>${flags.map((f) => `<div class="flag">${esc(FLAG_TEXT[f])}</div>`).join("")}` : ""}
 ${r.score != null ? `<h2>How the score breaks down</h2><div class="card"><table><tr><th>Pillar</th><th></th><th class="num">Score</th><th>Weight</th></tr>
@@ -201,8 +265,13 @@ async function statePage(env, st, citySlug) {
   const tot = await env.DB.prepare("SELECT n, rated FROM state_counts WHERE state=?").bind(st).first();
   const top = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE state=? AND depth='Full' ORDER BY revenue DESC LIMIT 50").bind(st).all();
   const cities = await env.DB.prepare("SELECT city, n FROM city_counts WHERE state=? AND n>=5 ORDER BY n DESC LIMIT 120").bind(st).all();
+  const sb = await env.DB.prepare("SELECT band, COUNT(*) n FROM charity WHERE state=? AND score IS NOT NULL GROUP BY band").bind(st).all();
+  const ncity = (await env.DB.prepare("SELECT COUNT(*) n FROM city_counts WHERE state=?").bind(st).first())?.n || 0;
+  const sexc = (sb.results.find((b) => b.band === "Exceptional") || {}).n || 0;
   const body = `<p class="note"><a href="/">Home</a> › <a href="/states/">States</a></p><h1>Best charities in ${esc(stN)}</h1>
 <p class="sub">${(tot?.n || 0).toLocaleString("en-US")} IRS-registered 501(c)(3) charities, ${(tot?.rated || 0).toLocaleString("en-US")} with a CharityRated score.</p>
+<div class="stats"><div class="stat"><b data-n="${tot?.n || 0}">${(tot?.n || 0).toLocaleString("en-US")}</b><span>charities in ${esc(stN)}</span></div><div class="stat"><b data-n="${tot?.rated || 0}">${(tot?.rated || 0).toLocaleString("en-US")}</b><span>with a full score</span></div><div class="stat"><b data-n="${sexc}">${sexc.toLocaleString("en-US")}</b><span>rated Exceptional</span></div><div class="stat"><b data-n="${ncity}">${ncity.toLocaleString("en-US")}</b><span>cities and towns</span></div></div>
+<h2>How ${esc(stN)} charities rate</h2><div class="card">${bandStack(sb.results)}</div>
 <h2>Largest rated charities in ${esc(stN)}</h2>${rowList(top.results)}<h2>Charities by city</h2><div class="card cols">${cities.results.map((c) => `<a href="/state/${slug(stN)}/${slug(c.city)}/">${esc(titleCase(c.city))} <span class="note">${c.n}</span></a>`).join("")}</div>`;
   return page(env, { title: `Best Charities in ${stN}: Ratings for ${(tot?.n || 0).toLocaleString("en-US")} Charities`, desc: `The best charities in ${stN} to donate to, with free ratings and IRS status for all ${(tot?.n || 0).toLocaleString("en-US")} registered charities in the state.`, path: `/state/${slug(stN)}/`, body, jsonld: [crumbs([["Home", "/"], [stN, `/state/${slug(stN)}/`]])] });
 }
@@ -211,7 +280,7 @@ async function causePage(env, letter, cslug) {
   const [label] = NTEE[letter];
   const top = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE substr(ntee,1,1)=? AND depth='Full' AND score IS NOT NULL ORDER BY revenue DESC LIMIT 100").bind(letter).all();
   const n = await env.DB.prepare("SELECT n FROM cause_counts WHERE letter=?").bind(letter).first();
-  const body = `<p class="note"><a href="/">Home</a> › <a href="/causes/">Causes</a></p><h1>Best ${esc((NTEE[letter][2] || label).toLowerCase())} charities to donate to</h1><p class="sub">${(n?.n || 0).toLocaleString("en-US")} registered 501(c)(3) charities work in ${esc(label.toLowerCase())}. These are the 100 largest that file a full Form 990, with their CharityRated scores.</p>${rowList(top.results)}<h2>${esc(NTEE[letter][2] || label)} charities by state</h2><div class="card cols">${Object.values(STATES).map((v) => `<a href="/cause/${cslug}/${slug(v)}/">${esc(v)}</a>`).join("")}</div>`;
+  const body = `<p class="note"><a href="/">Home</a> › <a href="/causes/">Causes</a></p><h1><span aria-hidden="true" style="display:inline-block;animation:bob 3s ease-in-out infinite">${CAUSE_ICON[letter]}</span> Best ${esc((NTEE[letter][2] || label).toLowerCase())} charities to donate to</h1><p class="sub">${(n?.n || 0).toLocaleString("en-US")} registered 501(c)(3) charities work in ${esc(label.toLowerCase())}. These are the 100 largest that file a full Form 990, with their CharityRated scores.</p>${rowList(top.results)}<h2>${esc(NTEE[letter][2] || label)} charities by state</h2><div class="card cols">${Object.values(STATES).map((v) => `<a href="/cause/${cslug}/${slug(v)}/">${esc(v)}</a>`).join("")}</div>`;
   return page(env, { title: `Best ${NTEE[letter][2] || label} Charities to Donate To: Ratings`, desc: `The best ${(NTEE[letter][2] || label).toLowerCase()} charities to donate to, rated 0–100 from their IRS filings, plus ratings in every state.`, path: `/cause/${cslug}/`, body });
 }
 
@@ -228,7 +297,7 @@ const STATIC = {
   "/how-we-rate/": ["How CharityRated rates charities", "Our 0–100 score, its five pillars and exactly where each number comes from.", `<h1>How we rate charities</h1>
 <p>Methodology version 1.1 (December 2026). Every CharityRated score is computed from the charity's own filings with the IRS. No charity can pay for a rating or pay to change one.</p>
 <h2>Step 1: the legitimacy check (pass or fail)</h2><p>Before anything is scored, every charity must pass a legitimacy check: recognized as a 501(c)(3), its exemption never revoked (or since reinstated), listed in IRS Publication 78 as eligible for tax-deductible gifts, and an active IRS status. Legitimacy is a requirement, not a reward, so it adds no points. A charity that fails is capped below 50 (Concerns), and one whose exemption is revoked scores 0.</p>
-<h2>Step 2: the four scored pillars</h2><table><tr><th>Pillar</th><th>Weight</th><th>What it checks</th></tr>
+<h2>Step 2: the four scored pillars</h2><div class="card split">${donut([["Financial health", 30, "#1b7f4b"], ["Efficiency", 30, "#2f8f9d"], ["Accountability", 25, "#2f6db3"], ["Transparency", 15, "#c98a12"]], "100", "points in all")}<div>${legend([["Financial health 30%", 1, "#1b7f4b"], ["Efficiency 30%", 1, "#2f8f9d"], ["Accountability 25%", 1, "#2f6db3"], ["Transparency 15%", 1, "#c98a12"]])}<p class="note">Legitimacy is checked first as pass or fail, then these four pillars make up the score.</p></div></div><table><tr><th>Pillar</th><th>Weight</th><th>What it checks</th></tr>
 <tr><td>Financial health</td><td>30%</td><td>Months of spending covered by net assets (12 months or more earns full marks), surplus or deficit, and liabilities compared with assets.</td></tr>
 <tr><td>Efficiency</td><td>30%</td><td>Share of spending that goes to programs, compared with the median of similar charities (same cause and size), and fundraising cost per dollar raised. Uses the program, management and fundraising columns of Form 990 Part IX; if they don't add up to the total, efficiency isn't scored.</td></tr>
 <tr><td>Accountability</td><td>25%</td><td>Independent board members, audited financial statements, and conflict-of-interest, whistleblower and document-retention policies, as answered on Form 990. A reported diversion of assets or excess benefit transaction counts against it.</td></tr>
@@ -335,14 +404,18 @@ function forCharities(env) {
 
 async function home(env) {
   const s = await env.DB.prepare("SELECT SUM(n) n, SUM(rated) rated FROM state_counts").first();
+  const bands = await env.DB.prepare("SELECT band, COUNT(*) n FROM charity WHERE score IS NOT NULL GROUP BY band").all();
+  const exc = (bands.results.find((b) => b.band === "Exceptional") || {}).n || 0;
   const states = Object.entries(STATES).map(([k, v]) => `<a href="/state/${slug(v)}/">${v}</a>`).join("");
-  const causes = Object.entries(NTEE).map(([, v]) => `<a href="/cause/${v[1]}/">${v[0]}</a>`).join("");
-  const body = `<div style="padding:34px 0 10px"><h1 style="font-size:38px">Charity ratings for every U.S. charity</h1><p style="font-size:21px;margin:4px 0 10px">Check any charity before you give.</p><p class="sub" style="font-size:18px">Free ratings for all ${(s?.n || 0).toLocaleString("en-US")} IRS-registered charities in the U.S., computed from their own tax filings. ${(s?.rated || 0).toLocaleString("en-US")} have a full 0–100 score.</p>
-<form action="/search/"><input name="q" style="padding:14px;width:100%;max-width:620px;font-size:17px;border:1px solid #ccd;border-radius:8px" placeholder="Search by charity name or EIN"></form></div>
-<div class="grid"><div class="card"><b>Is it legit?</b><br><span class="note">IRS status, revocations and tax-deductibility for every charity.</span></div><div class="card"><b>Where does the money go?</b><br><span class="note">Programs, fundraising and overhead, straight from the Form 990.</span></div><div class="card"><b>Compared with peers</b><br><span class="note">Each charity is measured against similar charities of the same cause and size.</span></div></div>
-<div class="grid"><a class="card" href="/best-charities-to-donate-to/"><b>Best charities to donate to</b><br><span class="note">Top-rated large charities in every cause.</span></a><a class="card" href="/charities-near-me/"><b>Charities near me</b><br><span class="note">Local charities in your city and state.</span></a><a class="card" href="/nonprofit-lookup/"><b>Nonprofit lookup</b><br><span class="note">Look up any nonprofit by name or EIN.</span></a></div>
+  const N = s?.n || 0, R = s?.rated || 0;
+  const body = `<div class="hero" style="padding:28px 0 6px;justify-content:space-between"><div style="flex:1 1 420px"><h1 style="font-size:38px">Charity ratings for every U.S. charity</h1><p style="font-size:21px;margin:4px 0 10px">Check any charity before you give.</p><p class="sub" style="font-size:18px">Free ratings for all ${N.toLocaleString("en-US")} IRS-registered charities in the U.S., computed from their own tax filings. ${R.toLocaleString("en-US")} have a full 0–100 score.</p>
+<form action="/search/"><input name="q" style="padding:14px;width:100%;max-width:560px;font-size:17px;border:1px solid #ccd;border-radius:8px" placeholder="Search by charity name or EIN"></form></div>${HERO_ART}</div>
+<div class="stats"><div class="stat"><b data-n="${N}">${N.toLocaleString("en-US")}</b><span>charities checked</span></div><div class="stat"><b data-n="${R}">${R.toLocaleString("en-US")}</b><span>with a full 0–100 score</span></div><div class="stat"><b data-n="${exc}">${exc.toLocaleString("en-US")}</b><span>rated Exceptional</span></div><div class="stat"><b>$0</b><span>to use, always</span></div></div>
+<div class="grid"><div class="card"><b>🔍 Is it legit?</b><br><span class="note">IRS status, revocations and tax-deductibility for every charity.</span></div><div class="card"><b>💵 Where does the money go?</b><br><span class="note">Programs, fundraising and overhead, straight from the Form 990.</span></div><div class="card"><b>📊 Compared with peers</b><br><span class="note">Each charity is measured against similar charities of the same cause and size.</span></div></div>
+<h2>How U.S. charities rate</h2><div class="card">${bandStack(bands.results)}<p class="note">All ${R.toLocaleString("en-US")} charities with a full score, by band. <a href="/how-we-rate/">How we rate</a>.</p></div>
+<div class="grid"><a class="card" href="/best-charities-to-donate-to/"><b>🏆 Best charities to donate to</b><br><span class="note">Top-rated large charities in every cause.</span></a><a class="card" href="/charities-near-me/"><b>📍 Charities near me</b><br><span class="note">Local charities in your city and state.</span></a><a class="card" href="/nonprofit-lookup/"><b>🔎 Nonprofit lookup</b><br><span class="note">Look up any nonprofit by name or EIN.</span></a></div>
 <p>CharityRated is a free, independent charity watchdog run by a nonprofit. We rate charities the same way for everyone, from public IRS records, and we never take payment for a rating.</p>
-<h2>Browse by state</h2><div class="card cols">${states}</div><h2>Browse by cause</h2><div class="card cols">${causes}</div>`;
+<h2>Browse by cause</h2>${causeTiles()}<h2>Browse by state</h2><div class="card cols">${states}</div>`;
   return page(env, { title: "Charity Ratings for Every U.S. Charity | CharityRated", desc: "Free charity ratings for every U.S. charity. Check if a charity is legit, see where the money goes and find the best charities to donate to.", path: "/", body, jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", name: "CharityRated", url: `https://${SITE}/`, potentialAction: { "@type": "SearchAction", target: `https://${SITE}/search/?q={q}`, "query-input": "required name=q" } }] });
 }
 
@@ -384,7 +457,7 @@ async function route(req, env) {
   if ((m = p.match(/^\/guides\/([a-z0-9-]+)\/$/))) return html(guidePage(env, m[1]));
   if (STATIC[p]) { const [t, d, b] = STATIC[p]; return html(page(env, { title: t, desc: d, path: p, body: b })); }
   if (p === "/states/") return html(page(env, { title: "Charities by State | CharityRated", desc: "Browse charity ratings in every U.S. state.", path: p, body: `<h1>Charities by state</h1><div class="card cols">${Object.values(STATES).map((v) => `<a href="/state/${slug(v)}/">${v}</a>`).join("")}</div>` }));
-  if (p === "/causes/") return html(page(env, { title: "Charities by Cause | CharityRated", desc: "Browse charity ratings by cause.", path: p, body: `<h1>Charities by cause</h1><div class="card cols">${Object.values(NTEE).map((v) => `<a href="/cause/${v[1]}/">${v[0]}</a>`).join("")}</div>` }));
+  if (p === "/causes/") return html(page(env, { title: "Charities by Cause | CharityRated", desc: "Browse charity ratings by cause.", path: p, body: `<h1>Charities by cause</h1><p class="sub">Pick a cause to see its best-rated charities.</p>${causeTiles()}` }));
   if ((m = p.match(/^\/charity\/(?:[a-z0-9-]*-)?(\d{9})\/$/))) {
     const r = await env.DB.prepare("SELECT ein,name FROM charity WHERE ein=?").bind(m[1]).first();
     if (r && charityPath(r) + "/" !== p) return Response.redirect(`${url.origin}${charityPath(r)}/`, 301);
