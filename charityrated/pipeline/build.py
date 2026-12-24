@@ -339,6 +339,7 @@ CREATE INDEX ix_city ON city_counts(state);
 CREATE INDEX ix_release ON charity(release_rank);
 CREATE INDEX ix_name ON charity(name);
 """); con.commit()
+cur.execute("CREATE INDEX IF NOT EXISTS ix_cc_city ON city_counts(city, state)")   # city search on /charities-near-me/
 cur.execute("CREATE INDEX ix_state ON charity(state, city)"); cur.execute("CREATE INDEX ix_ntee ON charity(ntee)"); con.commit()
 # Fast page queries on D1 (Dec 24 2026 audit: pages that scanned the whole table timed out under parallel crawling).
 for ix in IDX_SQL: cur.execute(ix)

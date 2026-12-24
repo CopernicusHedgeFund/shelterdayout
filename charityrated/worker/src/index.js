@@ -7,7 +7,7 @@ import { makeEngage } from "./engage.js";
 
 const SITE = "charityrated.com";
 export const INDEXNOW_KEY = "980c09a22558c9e72f6465a8a603e9b0";
-const CACHE_VER = "11";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "13";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -133,6 +133,7 @@ function paint(){var s=a.querySelector('[data-a=save]'),c=a.querySelector('[data
 a.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;var x=b.dataset.a;if(x==='save')tog('cr_saved');if(x==='cmp')tog('cr_cmp',4);if(x==='share'){var u=location.href,t=d.title;if(navigator.share){navigator.share({title:t,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u);b.textContent='✓ Link copied';setTimeout(function(){b.textContent='↗ Share'},1800)}catch(e){}}}});paint()}else tray();
 var ml=d.getElementById('mylist');if(ml){var s=ld('cr_saved');ml.innerHTML=s.length?'<div class="card lst">'+s.map(function(x){return '<a h'+'ref="'+x.p+'">'+x.n.replace(/</g,'&lt;')+' <span class=note>'+(x.s||x.b)+'</span></a>'}).join('')+'</div><p><a class=donate href="/compare/?e='+s.slice(0,4).map(function(x){return x.e}).join(',')+'">⇄ Compare '+(s.length>4?'the first 4':'them')+' side by side</a></p>':'<div class=card><p>Nothing saved yet. Tap <b>♡ Save</b> on any charity page and it will appear here. Your list stays on this device only; we never see it.</p></div>'}
 var cl=d.querySelector('.calc');if(cl){var r=cl.querySelector('input'),o=cl.querySelector('output'),p=+cl.dataset.p;function up(){var v=+r.value;o.innerHTML='Give <b>$'+v.toLocaleString('en-US')+'</b> and about <b>$'+Math.round(v*p).toLocaleString('en-US')+'</b> goes to programs'}r.addEventListener('input',up);up()}
+var ci=d.querySelector('input[name=city]'),dl=d.getElementById('citylist');if(ci&&dl){var ct;ci.addEventListener('input',function(){clearTimeout(ct);var q=ci.value.trim();if(q.length<2)return;ct=setTimeout(function(){fetch('/api/cities/?q='+encodeURIComponent(q)+'&state='+encodeURIComponent((d.querySelector('select[name=state]')||{}).value||'')).then(function(r){return r.json()}).then(function(j){dl.innerHTML=j.map(function(x){var o=d.createElement('option');o.value=x;return o.outerHTML}).join('')})},150)})}
 d.querySelectorAll('input[name=q]').forEach(function(inp){inp.setAttribute('autocomplete','off');var box=d.createElement('div');box.className='sug';box.style.display='none';d.body.appendChild(box);var tm,k=-1;
 function place(){var r=inp.getBoundingClientRect();box.style.left=(r.left+scrollX)+'px';box.style.top=(r.bottom+scrollY+4)+'px';box.style.width=Math.max(280,r.width)+'px'}
 inp.addEventListener('input',function(){clearTimeout(tm);var q=inp.value.trim();if(q.length<3){box.style.display='none';return}tm=setTimeout(function(){fetch('/api/suggest/?q='+encodeURIComponent(q)).then(function(r){return r.json()}).then(function(j){if(inp.value.trim()!==q)return;k=-1;box.innerHTML=j.map(function(x){return '<a h'+'ref="'+x.p+'"><span>'+x.n.replace(/</g,'&lt;')+'<br><small>'+x.c+'</small></span><small>'+x.r+'</small></a>'}).join('');place();box.style.display=j.length?'block':'none'})},160)});
@@ -414,18 +415,58 @@ async function bestPage(env) {
   return page(env, { title: `Best Charities to Donate To in ${new Date().getUTCFullYear() + (new Date().getUTCMonth() >= 10 ? 1 : 0)}: Top-Rated by Cause`, desc: "The best charities to donate to in every cause, chosen by score from IRS filings: top-rated large U.S. charities with no warning flags. Updated monthly.", path: "/best-charities-to-donate-to/", body });
 }
 
+// "St. Louis", "saint louis, mo", "Colorado Springs CO" -> city name variants as the IRS writes them, plus an optional state
+const STATE_BY_NAME = Object.fromEntries(Object.entries(STATES).map(([k, v]) => [v.toUpperCase(), k]));
+// city names are stored the way Python's str.title() writes them: "Fort Collins", "Winston-Salem", "O'Fallon", "St Marys"
+const pyTitle = (x) => String(x).toLowerCase().replace(/(^|[^a-z])([a-z])/g, (m, a, b) => a + b.toUpperCase());
+function parseCityQuery(raw, stIn) {
+  let q = String(raw || "").toUpperCase().replace(/\./g, "").replace(/[^A-Z0-9 ,'-]/g, " ").replace(/\s+/g, " ").trim().slice(0, 60), st = STATES[String(stIn || "").toUpperCase()] ? String(stIn).toUpperCase() : null;
+  const m = q.match(/^(.*?)[ ,]+([A-Z]{2})$/); if (m && STATES[m[2]] && m[1].length >= 2) { q = m[1]; st = st || m[2]; }
+  for (const [nm, code] of Object.entries(STATE_BY_NAME)) if (q.endsWith(" " + nm) || q.endsWith("," + nm)) { q = q.slice(0, -nm.length).replace(/[ ,]+$/, ""); st = st || code; break; }
+  q = q.replace(/,/g, " ").replace(/\s+/g, " ").trim();
+  const v = new Set([q]);
+  for (const [a, b] of [["ST ", "SAINT "], ["MT ", "MOUNT "], ["FT ", "FORT "], ["PT ", "PORT "]]) { if (q.startsWith(a)) v.add(b + q.slice(a.length)); if (q.startsWith(b)) v.add(a + q.slice(b.length)); }
+  return { q, st, variants: [...v].filter((x) => x.length >= 2).map(pyTitle) };
+}
+async function findCities(env, raw, stIn, limit = 30) {
+  const { q, st, variants } = parseCityQuery(raw, stIn);
+  if (!variants.length) return { q, st, rows: [] };
+  const seen = new Map();
+  for (const v of variants) {
+    const rs = await env.DB.prepare(`SELECT city, state, n, rated FROM city_counts WHERE city >= ?1 AND city < ?2 ${st ? "AND state = ?3" : ""} ORDER BY n DESC LIMIT ${limit}`).bind(...(st ? [v, v + "\uffff", st] : [v, v + "\uffff"])).all();
+    for (const r of rs.results) seen.set(r.state + "|" + r.city, r);
+  }
+  const rows = [...seen.values()].sort((a, b) => (variants.includes(b.city) - variants.includes(a.city)) || b.n - a.n).slice(0, limit);
+  return { q, st, rows };
+}
+const cityUrl = (r) => `/state/${slug(STATES[r.state])}/${slug(r.city)}/`;
+
 async function nearMe(env, req) {
+  const u = new URL(req.url), cq = (u.searchParams.get("city") || "").trim(), cst = u.searchParams.get("state") || "";
+  let found = "";
+  if (cq) {
+    const { rows } = await findCities(env, cq, cst);
+    if (!rows.length) found = `<div class="card"><p>We couldn't find a city called <b>${esc(cq)}</b>${STATES[cst.toUpperCase()] ? ` in ${esc(STATES[cst.toUpperCase()])}` : ""}. Check the spelling, try the nearest larger town, or pick your state below.</p></div>`;
+    else {
+      const exact = rows.filter((r) => parseCityQuery(cq, cst).variants.includes(r.city));
+      const top = exact.length === 1 ? exact[0] : rows.length === 1 ? rows[0] : null;
+      let list = "";
+      if (top) { const rs = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE state=? AND city=? ORDER BY revenue DESC LIMIT 20").bind(top.state, top.city).all(); list = rowList(rs.results) + `<p><a href="${cityUrl(top)}">See all ${top.n.toLocaleString("en-US")} charities in ${esc(titleCase(top.city))}, ${top.state}</a></p>`; }
+      found = `<div class="card"><h2 style="margin-top:0">${top ? `Charities in ${esc(titleCase(top.city))}, ${top.state}` : `Cities matching “${esc(cq)}”`}</h2>${list}${!top || rows.length > 1 ? `<div class="cols">${rows.map((r) => `<a href="${cityUrl(r)}">${esc(titleCase(r.city))}, ${r.state} <span class="note">${r.n.toLocaleString("en-US")}</span></a>`).join("")}</div>` : ""}</div>`;
+    }
+  }
+  const form = `<form action="/charities-near-me/" class="card" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><b style="flex:1 1 100%">🔎 Search by city</b><input name="city" list="citylist" value="${esc(cq)}" required autocomplete="off" placeholder="City or town, for example Boulder or St. Louis, MO" aria-label="City or town" style="padding:12px;border:1px solid #ccd;border-radius:8px;flex:1 1 280px;font-size:16px"><datalist id="citylist"></datalist><select name="state" aria-label="State (optional)" style="padding:12px;border:1px solid #ccd;border-radius:8px;font-size:16px"><option value="">Any state</option>${Object.entries(STATES).map(([k, v]) => `<option value="${k}"${cst.toUpperCase() === k ? " selected" : ""}>${v}</option>`).join("")}</select><button class="donate" style="border:0;cursor:pointer;font:inherit;font-weight:700">Find charities</button></form>`;
   const cf = req.cf || {}, st = STATES[cf.regionCode] && cf.country === "US" ? cf.regionCode : null;
   let local = "";
   if (st) {
-    const city = cf.city ? await env.DB.prepare("SELECT city,n FROM city_counts WHERE state=? AND city=?").bind(st, String(cf.city).toUpperCase()).first() : null;
+    const city = cf.city ? await env.DB.prepare("SELECT city,n FROM city_counts WHERE state=? AND city=?").bind(st, pyTitle(cf.city)).first() : null;
     const rs = city ? await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE state=? AND city=? AND depth<>'Verified' ORDER BY revenue DESC LIMIT 20").bind(st, city.city).all() : null;
     local = `<div class="card"><h2 style="margin-top:0">Charities near you${city ? ` in ${esc(titleCase(city.city))}, ${st}` : ` in ${esc(STATES[st])}`}</h2>${rs && rs.results.length ? rowList(rs.results) : ""}<p><a href="/state/${slug(STATES[st])}/${city ? slug(city.city) + "/" : ""}">See all ${city ? "local charities in " + esc(titleCase(city.city)) : "charities in " + esc(STATES[st])}</a></p><p class="note">Your approximate location comes from your internet connection and is not stored.</p></div>`;
   }
-  const body = `<h1>Charities near me</h1><p class="sub">Find local charities in your city or town, with free ratings and IRS status for each one.</p>${local}
+  const body = `<h1>Charities near me</h1><p class="sub">Find local charities in your city or town, with free ratings and IRS status for each one.</p>${form}${found}${cq ? "" : local}
 <div class="card"><p>Giving locally means your money stays in your community. Pick your state below to see every registered local charity, city by city. Each charity page shows whether it is legit, how its money is spent and how it compares with similar charities.</p></div>
 <h2>Local charities by state</h2><div class="card cols">${Object.values(STATES).map((v) => `<a href="/state/${slug(v)}/">${v}</a>`).join("")}</div>`;
-  return page(env, { title: "Charities Near Me: Find Local Charities and Ratings", desc: "Find charities near you. Local charities in every U.S. city and town, with free ratings and IRS status for each.", path: "/charities-near-me/", body });
+  return page(env, { title: "Charities Near Me: Find Local Charities and Ratings", desc: "Find charities near you. Local charities in every U.S. city and town, with free ratings and IRS status for each.", path: "/charities-near-me/", body, index: !cq });
 }
 
 function lookupPage(env) {
@@ -626,6 +667,7 @@ async function route(req, env) {
   if (p === "/search/") return html(await search(env, url.searchParams.get("q")));
   if (p === "/best-charities-to-donate-to/") return html(await bestPage(env));
   if (p === "/charities-near-me/") return html(await nearMe(env, req));
+  if (p === "/api/cities/") { const { rows } = await findCities(env, url.searchParams.get("q"), url.searchParams.get("state"), 10); return new Response(JSON.stringify(rows.map((r) => `${titleCase(r.city)}, ${r.state}`)), { headers: { "content-type": "application/json", "x-robots-tag": "noindex" } }); }
   if (p === "/api/suggest/") return new Response(JSON.stringify(await suggest(env, url.searchParams.get("q"))), { headers: { "content-type": "application/json", "x-robots-tag": "noindex" } });
   if (p === "/compare/") return html(await comparePage(env, url.searchParams.get("e")));
   if (p === "/claim/") return req.method === "POST" ? eng().claimStart(req, env) : eng().claimForm(env, String(url.searchParams.get("ein") || "").replace(/\D/g, ""));
