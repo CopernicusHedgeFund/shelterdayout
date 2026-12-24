@@ -18,6 +18,13 @@ if os.path.exists(DB): os.remove(DB)
 con = sqlite3.connect(DB); cur = con.cursor()
 stats = {"built": time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()), "methodology": "v1.1", "mapping": {}, "warnings": []}
 
+CITY_FIX = {"SPGS": "SPRINGS", "SPGS.": "SPRINGS", "SPRGS": "SPRINGS", "SPRNGS": "SPRINGS", "HTS": "HEIGHTS", "HGTS": "HEIGHTS",
+            "BCH": "BEACH", "VLY": "VALLEY", "MTN": "MOUNTAIN", "FT": "FORT", "MT": "MOUNT", "PK": "PARK", "VLG": "VILLAGE",
+            "LK": "LAKE", "CY": "CITY", "TWP": "TOWNSHIP", "JCT": "JUNCTION", "CTR": "CENTER", "GDNS": "GARDENS", "SPG": "SPRING"}
+def fix_city(c):
+    # IRS master file abbreviates long city names ("COLORADO SPGS"); expand the unambiguous abbreviations
+    return " ".join(CITY_FIX.get(w, w) for w in c.upper().split())
+
 def num(x):
     try: return float(str(x).replace(",", "").strip() or "nan")
     except: return float("nan")
@@ -32,7 +39,7 @@ for p in sorted(glob.glob(f"{RAW}/bmf_*.csv")):
             ein = (r.get("EIN") or "").strip().zfill(9)
             orgs[ein] = {
                 "ein": ein, "name": (r.get("NAME") or "").strip(), "sort_name": (r.get("SORT_NAME") or "").strip(),
-                "street": (r.get("STREET") or "").strip(), "city": (r.get("CITY") or "").strip().title(),
+                "street": (r.get("STREET") or "").strip(), "city": fix_city((r.get("CITY") or "").strip()).title(),
                 "state": (r.get("STATE") or "").strip(), "zip": (r.get("ZIP") or "").strip()[:5],
                 "ntee": (r.get("NTEE_CD") or "").strip().upper(), "ruling": (r.get("RULING") or "").strip(),
                 "deductibility": (r.get("DEDUCTIBILITY") or "").strip(), "foundation": (r.get("FOUNDATION") or "").strip(),

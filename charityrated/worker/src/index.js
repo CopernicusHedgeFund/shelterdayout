@@ -98,6 +98,15 @@ function trendSvg(hist) {
     return `<rect x="${X}" y="${140 - r}" width="${bw / 2 - 10}" height="${r}" fill="#1b6b5a"><title>Revenue ${money(x[1])}</title></rect><rect x="${X + bw / 2 - 8}" y="${140 - e}" width="${bw / 2 - 10}" height="${e}" fill="#b9c7d3"><title>Expenses ${money(x[2])}</title></rect><text x="${X + bw / 2 - 12}" y="158" font-size="12" text-anchor="middle" fill="#5d6673">${String(x[0]).slice(0, 4)}</text>`; }).join("");
   return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Revenue and expenses by year">${bars}</svg><p class="note"><span style="color:#1b6b5a">■</span> Revenue <span style="color:#b9c7d3">■</span> Expenses, by tax period, as filed.</p>`;
 }
+const calm = (t, max = 600, own = "") => {   // the IRS text is often ALL CAPS: show it in sentence case, trimmed at a sentence end
+  t = String(t || "").replace(/\s+/g, " ").trim();
+  const letters = t.replace(/[^A-Za-z]/g, ""), up = letters.replace(/[^A-Z]/g, "").length;
+  if (letters.length > 10 && up / letters.length > 0.6) t = t.toLowerCase().replace(/(^|[.!?]\s+)([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(i)\b/g, "I").replace(/\b(usa|us|u\.s\.|fy\d\d|ceo|hiv|aids|covid-19|covid)\b/gi, (m) => m.toUpperCase());
+  const keep = new Set(String(own).toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 3 && !SMALL.has(w)));
+  if (keep.size) t = t.replace(/\b([a-z]{4,})\b/g, (m) => (keep.has(m) ? m[0].toUpperCase() + m.slice(1) : m));
+  if (t.length > max) { const cut = t.slice(0, max), end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("! ")); t = (end > max * 0.5 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, "") + "…"); }
+  return t;
+};
 const yesno = (v) => (v == null ? "Not reported" : v ? "Yes" : "No");
 
 async function charityPage(env, ein) {
@@ -130,7 +139,7 @@ ${r.net_assets != null ? `<tr><td>Months of spending covered by net assets</td><
   }
   let hist = []; try { hist = JSON.parse(r.history || "[]"); } catch {}
   let progs = []; try { progs = JSON.parse(r.programs || "[]"); } catch {}
-  const what = r.mission || progs.length ? `<h2>What ${esc(name)} does</h2><div class="card">${r.mission ? `<p>In its own words on its tax return: “${esc(r.mission)}”</p>` : ""}${progs.length ? `<table><tr><th>Largest programs reported</th><th class="num">Spending</th></tr>${progs.map((g) => `<tr><td>${esc(g.desc)}</td><td class="num">${money(g.exp)}</td></tr>`).join("")}</table>` : ""}</div>` : "";
+  const what = r.mission || progs.length ? `<h2>What ${esc(name)} does</h2><div class="card">${r.mission ? `<p>In its own words on its tax return: “${esc(calm(r.mission, 600, r.name))}”</p>` : ""}${progs.length ? `<table><tr><th>Largest programs reported</th><th class="num">Spending</th></tr>${progs.map((g) => `<tr><td>${esc(calm(g.desc, 320, r.name))}</td><td class="num">${money(g.exp)}</td></tr>`).join("")}</table>` : ""}</div>` : "";
   const gov = r.form === "990" ? `<h2>Board and policies</h2><div class="card"><table>
 <tr><td>Voting board members</td><td>${r.voting_members ?? "Not reported"}${r.independent_members != null ? ` (${r.independent_members} independent)` : ""}</td></tr>
 <tr><td>Financial statements audited by an independent accountant</td><td>${yesno(r.audited)}</td></tr>

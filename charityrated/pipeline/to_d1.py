@@ -22,12 +22,13 @@ for t in TABLES:
 open(f"{outdir}/0_schema.sql", "w").write("\n".join(head) + "\n")
 for t in TABLES:
     cols = [r[1] for r in c.execute(f"PRAGMA table_info({t})")]
-    batch = []
+    batch, blen = [], 0   # D1 caps one SQL statement at 100 KB: keep each INSERT under ~90 KB
     for row in c.execute(f"SELECT * FROM {t}"):
-        batch.append("(" + ",".join(q(v) for v in row) + ")"); n += 1
-        if len(batch) == 200:
-            s = f"INSERT INTO new_{t} ({','.join(cols)}) VALUES " + ",".join(batch) + ";"; lines.append(s); size += len(s); batch = []
+        v = "(" + ",".join(q(x) for x in row) + ")"; n += 1
+        if batch and blen + len(v) > 90_000:
+            s = f"INSERT INTO new_{t} ({','.join(cols)}) VALUES " + ",".join(batch) + ";"; lines.append(s); size += len(s); batch, blen = [], 0
             if size > 40_000_000: flush()
+        batch.append(v); blen += len(v) + 1
     if batch: lines.append(f"INSERT INTO new_{t} ({','.join(cols)}) VALUES " + ",".join(batch) + ";")
 flush()
 swap = []
