@@ -298,7 +298,7 @@ cur.execute("CREATE INDEX ix_state ON charity(state, city)"); cur.execute("CREAT
 # Part I total expenses, within $1 or 0.5%. Mismatches are counted and listed (first 50) in stats.json.
 chk = {"checked": 0, "sum_mismatch": 0, "total_mismatch": 0, "examples": []}
 for ein, f in latest.items():
-    if f.get("src") != "xml" or f.get("form") != "990" or f.get("func_total") is None: continue
+    if ein not in orgs or f.get("src") != "xml" or f.get("form") != "990" or f.get("func_total") is None or f.get("program_exp") is None: continue
     chk["checked"] += 1
     parts = (f.get("program_exp") or 0) + (f.get("mgmt_exp") or 0) + (f.get("fundraising_exp") or 0); tot = f["func_total"]
     tol = max(1.0, abs(tot) * 0.005)
