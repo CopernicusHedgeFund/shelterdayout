@@ -1,0 +1,14 @@
+name: charityrated indexnow
+# Re-send an IndexNow notice by hand: old = released count before, new = after (0 and 5000 for the launch batch).
+on:
+  workflow_dispatch:
+    inputs:
+      old: { default: "0" }
+      new: { default: "5000" }
+permissions: { contents: read }
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 charityrated/tools/indexnow.py ${{ github.event.inputs.old }} ${{ github.event.inputs.new }}

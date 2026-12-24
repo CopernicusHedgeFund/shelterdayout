@@ -39,24 +39,5 @@ jobs:
           gh run watch "$RID" -R ${{ github.repository }} --exit-status
       - if: steps.bump.outputs.new != steps.bump.outputs.old
         name: Tell IndexNow about the newly released pages
-        run: |
-          python3 - <<'PY'
-          import json, re, time, urllib.request
-          old, new = int("${{ steps.bump.outputs.old }}"), int("${{ steps.bump.outputs.new }}")
-          key = re.search(r'INDEXNOW_KEY = "([0-9a-f]+)"', open("charityrated/worker/src/index.js").read()).group(1)
-          get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"user-agent": "CharityRatedBot/1.0"}), timeout=60).read().decode()
-          time.sleep(30)   # let the new version reach every Cloudflare location
-          idx = get("https://charityrated.com/sitemap.xml")
-          urls = []
-          for sm in re.findall(r"<loc>([^<]+)</loc>", idx):
-              locs = re.findall(r"<loc>([^<]+)</loc>", get(sm))
-              if "sitemap-hubs" in sm: urls += locs if old == 0 else []
-              else:
-                  i = int(re.search(r"charities-(\d+)", sm).group(1)); start = (i - 1) * 40000
-                  urls += [u for k, u in enumerate(locs, start + 1) if old < k <= new]
-          print(len(urls), "urls to submit")
-          for i in range(0, len(urls), 9000):
-              body = json.dumps({"host": "charityrated.com", "key": key, "keyLocation": f"https://charityrated.com/{key}.txt", "urlList": urls[i:i + 9000]}).encode()
-              r = urllib.request.urlopen(urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"content-type": "application/json; charset=utf-8"}), timeout=60)
-              print("IndexNow", r.status, len(urls[i:i + 9000]))
-          PY
+        continue-on-error: true
+        run: sleep 30 && python3 charityrated/tools/indexnow.py ${{ steps.bump.outputs.old }} ${{ steps.bump.outputs.new }}
