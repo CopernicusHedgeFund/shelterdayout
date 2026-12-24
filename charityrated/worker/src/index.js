@@ -1,3 +1,4 @@
+import { GUIDES } from "./guides.js";
 // charityrated.com — a Charity Good program. Cloudflare Worker that renders every page from the D1 database and caches it.
 // Until env.LAUNCHED === "yes" every response carries X-Robots-Tag: noindex (nothing is offered to Google before launch).
 // After launch a profile is indexable only if its row is in the current release (release_rank <= env.RELEASED), so pages are
@@ -63,7 +64,7 @@ table{border-collapse:collapse;width:100%;background:#fff}td,th{padding:8px 10px
 .bar{height:10px;background:#edf0f3;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--brand)}
 .hero{display:flex;gap:26px;align-items:center;flex-wrap:wrap}.flag{border-left:4px solid #b3412e;padding:8px 12px;background:#fff5f3;margin:8px 0}
 .note{font-size:13px;color:var(--muted)}footer{margin-top:50px;padding:26px 0;border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
-.lst a{display:block;padding:7px 0;border-bottom:1px solid var(--line);text-decoration:none}.cols{columns:3 210px}.cols a{display:block;padding:3px 0}
+.guide table{margin:12px 0}.guide h2{margin-top:26px}.lst a{display:block;padding:7px 0;border-bottom:1px solid var(--line);text-decoration:none}.cols{columns:3 210px}.cols a{display:block;padding:3px 0}
 @media(max-width:640px){nav,.sbox{display:none}h1{font-size:25px}}`;
 
 function ring(score, band) {
@@ -80,7 +81,7 @@ function page(env, { title, desc, path, body, index = true, jsonld = [] }) {
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canon}"><meta name="robots" content="${robots}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:type" content="website">
 <style>${CSS}</style>${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("")}</head><body>
-<header><div class="wrap top"><a class="logo" href="/">Charity<b>Rated</b></a><nav><a href="/best-charities-to-donate-to/">Best charities</a><a href="/charities-near-me/">Near me</a><a href="/states/">States</a><a href="/causes/">Causes</a><a href="/how-we-rate/">How we rate</a><a href="/about/">About</a></nav>
+<header><div class="wrap top"><a class="logo" href="/">Charity<b>Rated</b></a><nav><a href="/best-charities-to-donate-to/">Best charities</a><a href="/charities-near-me/">Near me</a><a href="/states/">States</a><a href="/causes/">Causes</a><a href="/guides/">Guides</a><a href="/how-we-rate/">How we rate</a></nav>
 <form class="sbox" action="/search/"><input name="q" placeholder="Search 1.5M+ charities" aria-label="Search charities"></form></div></header>
 <main class="wrap">${body}</main>
 <footer><div class="wrap">CharityRated is a free program of <a href="https://charitygood.org">Charity Good</a>, a 501(c)(3) public charity. Ratings are computed from public IRS filings; we never accept payment for a rating.
@@ -281,6 +282,23 @@ function lookupPage(env) {
   return page(env, { title: "Nonprofit Lookup: Search Any Charity by Name or EIN", desc: "Free nonprofit lookup. Search any U.S. charity by name or EIN to see if it is legit, its IRS status, rating and finances.", path: "/nonprofit-lookup/", body });
 }
 
+
+function guidePage(env, slugv) {
+  const g = GUIDES[slugv]; if (!g) return null;
+  const related = Object.values(GUIDES).filter((x) => x.slug !== g.slug).slice(0, 6).map((x) => `<a href="/guides/${x.slug}/">${esc(x.h1)}</a>`).join("");
+  const body = `<p class="note"><a href="/">Home</a> › <a href="/guides/">Guides</a></p><h1>${esc(g.h1)}</h1><p class="note">Updated ${esc(g.updated)} · By CharityRated, a program of Charity Good</p>
+<div class="card guide">${g.body_html}</div>
+<h2>Sources</h2><div class="card"><ul>${g.sources.map((x) => `<li><a href="${esc(x.url)}" rel="nofollow">${esc(x.title)}</a></li>`).join("")}</ul><p class="note">This guide explains general rules and is not tax or legal advice.</p></div>
+${related ? `<h2>More guides</h2><div class="card lst">${related}</div>` : ""}`;
+  const faq = g.faq && g.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: g.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : [];
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: g.h1, dateModified: g.updated, author: { "@type": "Organization", name: "Charity Good", url: "https://charitygood.org" }, publisher: { "@type": "Organization", name: "CharityRated" } };
+  return page(env, { title: g.title, desc: g.desc, path: `/guides/${g.slug}/`, body, jsonld: [art, ...faq, crumbs([["Home", "/"], ["Guides", "/guides/"], [g.h1, `/guides/${g.slug}/`]])] });
+}
+function guidesIndex(env) {
+  const body = `<h1>Giving guides</h1><p class="sub">Plain-English guides to giving wisely, from official IRS and FTC sources.</p><div class="card lst">${Object.values(GUIDES).map((g) => `<a href="/guides/${g.slug}/">${esc(g.h1)} <span class="note">${esc(g.desc)}</span></a>`).join("")}</div>`;
+  return page(env, { title: "Giving Guides: How to Give to Charity Wisely | CharityRated", desc: "Guides to checking charities, tax-deductible donations, avoiding charity scams and giving wisely, from official sources.", path: "/guides/", body });
+}
+
 async function home(env) {
   const s = await env.DB.prepare("SELECT SUM(n) n, SUM(rated) rated FROM state_counts").first();
   const states = Object.entries(STATES).map(([k, v]) => `<a href="/state/${slug(v)}/">${v}</a>`).join("");
@@ -303,7 +321,7 @@ async function sitemap(env, path) {
   }
   let urls = [];
   if (path === "/sitemap-hubs.xml") {
-    urls = ["/", "/best-charities-to-donate-to/", "/charities-near-me/", "/nonprofit-lookup/", "/how-we-rate/", "/data-sources/", "/about/", "/states/", "/causes/", ...Object.values(STATES).map((v) => `/state/${slug(v)}/`), ...Object.values(NTEE).map((v) => `/cause/${v[1]}/`)];
+    urls = ["/", "/guides/", ...Object.keys(GUIDES).map((k) => `/guides/${k}/`), "/best-charities-to-donate-to/", "/charities-near-me/", "/nonprofit-lookup/", "/how-we-rate/", "/data-sources/", "/about/", "/states/", "/causes/", ...Object.values(STATES).map((v) => `/state/${slug(v)}/`), ...Object.values(NTEE).map((v) => `/cause/${v[1]}/`)];
     const cities = env.HUBS2 === "yes" ? await env.DB.prepare("SELECT state, city FROM city_counts WHERE n>=5 AND rated>=3").all() : { results: [] };
     urls.push(...cities.results.filter((c) => STATES[c.state]).map((c) => `/state/${slug(STATES[c.state])}/${slug(c.city)}/`));
   } else {
@@ -316,7 +334,7 @@ async function sitemap(env, path) {
 }
 
 async function route(req, env) {
-  const url = new URL(req.url); let p = url.pathname;
+  const url = new URL(req.url); let p = url.pathname; let m;
   const html = (s, status = 200) => s == null ? null : new Response(s, { status, headers: { "content-type": "text/html; charset=utf-8" } });
   if (p === "/robots.txt") return new Response(env.LAUNCHED === "yes" ? `User-agent: *\nAllow: /\nDisallow: /search/\nSitemap: https://${SITE}/sitemap.xml\n` : "User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain" } });
   if (p.startsWith("/sitemap")) { const x = await sitemap(env, p); return x ? new Response(x, { headers: { "content-type": "application/xml" } }) : null; }
@@ -326,10 +344,11 @@ async function route(req, env) {
   if (p === "/best-charities-to-donate-to/") return html(await bestPage(env));
   if (p === "/charities-near-me/") return html(await nearMe(env, req));
   if (p === "/nonprofit-lookup/") return html(lookupPage(env));
+  if (p === "/guides/") return html(guidesIndex(env));
+  if ((m = p.match(/^\/guides\/([a-z0-9-]+)\/$/))) return html(guidePage(env, m[1]));
   if (STATIC[p]) { const [t, d, b] = STATIC[p]; return html(page(env, { title: t, desc: d, path: p, body: b })); }
   if (p === "/states/") return html(page(env, { title: "Charities by State | CharityRated", desc: "Browse charity ratings in every U.S. state.", path: p, body: `<h1>Charities by state</h1><div class="card cols">${Object.values(STATES).map((v) => `<a href="/state/${slug(v)}/">${v}</a>`).join("")}</div>` }));
   if (p === "/causes/") return html(page(env, { title: "Charities by Cause | CharityRated", desc: "Browse charity ratings by cause.", path: p, body: `<h1>Charities by cause</h1><div class="card cols">${Object.values(NTEE).map((v) => `<a href="/cause/${v[1]}/">${v[0]}</a>`).join("")}</div>` }));
-  let m;
   if ((m = p.match(/^\/charity\/(?:[a-z0-9-]*-)?(\d{9})\/$/))) {
     const r = await env.DB.prepare("SELECT ein,name FROM charity WHERE ein=?").bind(m[1]).first();
     if (r && charityPath(r) + "/" !== p) return Response.redirect(`${url.origin}${charityPath(r)}/`, 301);

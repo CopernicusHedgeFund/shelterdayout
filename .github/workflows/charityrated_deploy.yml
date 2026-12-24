@@ -47,4 +47,4 @@ jobs:
           for f in /tmp/d1/0_schema.sql /tmp/d1/part*.sql /tmp/d1/zz_swap.sql; do echo "$f"; npx wrangler d1 execute charityrated --remote --yes --file="$f" > /dev/null || exit 1; done
       - if: steps.ok.outputs.go == '1'
         working-directory: charityrated/worker
-        run: npx wrangler deploy
+        run: python3 build_guides.py && npx wrangler deploy
