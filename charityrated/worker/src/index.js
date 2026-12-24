@@ -5,7 +5,7 @@ import { GUIDES } from "./guides.js";
 // released in small batches (Ward: never add a bunch of pages at once).
 
 const SITE = "charityrated.com";
-const CACHE_VER = "4";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "5";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -112,7 +112,7 @@ d.querySelectorAll('input[name=q]').forEach(function(inp){inp.setAttribute('auto
 function place(){var r=inp.getBoundingClientRect();box.style.left=(r.left+scrollX)+'px';box.style.top=(r.bottom+scrollY+4)+'px';box.style.width=Math.max(280,r.width)+'px'}
 inp.addEventListener('input',function(){clearTimeout(tm);var q=inp.value.trim();if(q.length<3){box.style.display='none';return}tm=setTimeout(function(){fetch('/api/suggest/?q='+encodeURIComponent(q)).then(function(r){return r.json()}).then(function(j){if(inp.value.trim()!==q)return;k=-1;box.innerHTML=j.map(function(x){return '<a href="'+x.p+'"><span>'+x.n.replace(/</g,'&lt;')+'<br><small>'+x.c+'</small></span><small>'+x.r+'</small></a>'}).join('');place();box.style.display=j.length?'block':'none'})},160)});
 inp.addEventListener('keydown',function(e){var l=box.querySelectorAll('a');if(!l.length||box.style.display==='none')return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();k=(k+(e.key==='ArrowDown'?1:-1)+l.length)%l.length;l.forEach(function(x,i){x.classList.toggle('k',i===k)})}if(e.key==='Enter'&&k>=0){e.preventDefault();location.href=l[k].href}if(e.key==='Escape')box.style.display='none'});
-inp.addEventListener('blur',function(){setTimeout(function(){box.style.display='none'},200)})})})();`;
+box.addEventListener('mousedown',function(e){e.preventDefault()});box.addEventListener('click',function(e){var l=e.target.closest('a');if(l){e.preventDefault();location.href=l.href}});inp.addEventListener('blur',function(){setTimeout(function(){box.style.display='none'},250)})})})();`;
 
 const CAUSE_ICON = { A: "🎭", B: "🎓", C: "🌳", D: "🐾", E: "🏥", F: "🧠", G: "🎗️", H: "🔬", I: "⚖️", J: "💼", K: "🍎", L: "🏠", M: "🚒", N: "⚽", O: "🧒", P: "🤝", Q: "🌍", R: "✊", S: "🏘️", T: "🎁", U: "🧪", V: "📊", W: "🏛️", X: "🕊️", Y: "👥", Z: "📁" };
 const causeTiles = () => `<div class="tiles">${Object.entries(NTEE).map(([k, v]) => `<a class="tile" href="/cause/${v[1]}/"><span class="e" aria-hidden="true">${CAUSE_ICON[k]}</span>${esc(v[0])}</a>`).join("")}</div>`;
