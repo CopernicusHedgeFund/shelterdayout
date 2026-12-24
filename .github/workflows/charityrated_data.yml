@@ -10,7 +10,7 @@ on:
     - cron: "23 9 3 * *"
   push:
     branches: [main]
-    paths: ["charityrated/pipeline/**", ".github/workflows/charityrated_data.yml"]
+    paths: ["charityrated/pipeline/**", "!charityrated/pipeline/web_lane.py", ".github/workflows/charityrated_data.yml"]
 permissions:
   contents: write
 concurrency: { group: charityrated-data, cancel-in-progress: false }
