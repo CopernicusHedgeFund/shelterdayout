@@ -400,7 +400,7 @@ export default {
   async fetch(req, env, ctx) {
     if (req.method !== "GET" && req.method !== "HEAD") return new Response("Method not allowed", { status: 405 });
     const u0 = new URL(req.url);
-    if (u0.hostname !== SITE) { u0.hostname = SITE; u0.protocol = "https:"; u0.port = ""; return Response.redirect(u0.toString(), 301); }   // one canonical address
+    if (u0.hostname !== SITE || u0.protocol === "http:") { u0.hostname = SITE; u0.protocol = "https:"; u0.port = ""; return Response.redirect(u0.toString(), 301); }   // one canonical address
     const cache = caches.default, key = new Request(new URL(req.url).toString(), { method: "GET" });
     let res = await cache.match(key);
     if (!res) {
