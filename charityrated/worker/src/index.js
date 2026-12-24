@@ -1,11 +1,12 @@
 import { GUIDES } from "./guides.js";
+import { makeEngage } from "./engage.js";
 // charityrated.com — a Charity Good program. Cloudflare Worker that renders every page from the D1 database and caches it.
 // Until env.LAUNCHED === "yes" every response carries X-Robots-Tag: noindex (nothing is offered to Google before launch).
 // After launch a profile is indexable only if its row is in the current release (release_rank <= env.RELEASED), so pages are
 // released in small batches (Ward: never add a bunch of pages at once).
 
 const SITE = "charityrated.com";
-const CACHE_VER = "5";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "6";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -189,6 +190,7 @@ async function charityPage(env, ein) {
   const name = titleCase(r.name), stN = STATES[r.state] || r.state, cause = NTEE[(r.ntee || "Z")[0]] || NTEE.Z;
   const released = r.indexable === 1 && (r.release_rank ?? 1e12) <= Number(env.RELEASED || 0);
   const yr = taxYear(r.tax_pd);
+  const cl = await eng().claimBlock(env, ein);
   const flags = (r.flags || "").split(",").filter((f) => FLAG_TEXT[f]);
   const peers = await env.DB.prepare("SELECT ein,name,city,state,score,band FROM charity WHERE state=? AND substr(ntee,1,1)=? AND ein<>? AND depth<>'Verified' ORDER BY revenue DESC LIMIT 8").bind(r.state, (r.ntee || "Z")[0], ein).all();
   const near = await env.DB.prepare("SELECT ein,name,city,state,score,band FROM charity WHERE state=? AND city=? AND ein<>? ORDER BY (depth='Verified'), revenue DESC LIMIT 8").bind(r.state, r.city, ein).all();
@@ -240,7 +242,7 @@ ${r.peer_prog_share != null && r.expenses > 0 && r.program_exp != null ? `<tr><t
   const org = { "@context": "https://schema.org", "@type": "NGO", name, taxID: fmtEin(r.ein), address: { "@type": "PostalAddress", addressLocality: titleCase(r.city), addressRegion: r.state, addressCountry: "US" }, ...(r.website ? { url: /^https?:/.test(r.website) ? r.website : "https://" + r.website } : {}), nonprofitStatus: "Nonprofit501c3", ...(() => { try { const so = Object.values(JSON.parse(r.social || "{}")); return so.length ? { sameAs: so } : {}; } catch { return {}; } })() };
   const body = `<p class="note"><a href="/">Home</a> › <a href="/state/${slug(stN)}/">${esc(stN)}</a> › <a href="/state/${slug(stN)}/${slug(r.city)}/">${esc(titleCase(r.city))}</a></p>
 <div class="hero">${ring(r.score, r.band)}<div><h1>${esc(name)} <span style="font-weight:400;color:#5d6673;font-size:.7em">charity rating</span></h1><div class="sub">${esc(titleCase(r.city))}, ${esc(stN)} · EIN ${fmtEin(r.ein)} · ${esc(cause[0])}</div>
-<p><span class="pill" style="background:${bandColor[r.band] || "#888"}">${esc(r.band)}</span> <span class="note">Data depth: ${esc(r.depth)}${yr ? ` · latest filing: tax year ${yr}` : ""}</span></p>
+<p><span class="pill" style="background:${bandColor[r.band] || "#888"}">${esc(r.band)}</span> ${cl ? `<span class="pill" style="background:#2f6db3">✓ Claimed</span> ` : ""}<span class="note">Data depth: ${esc(r.depth)}${yr ? ` · latest filing: tax year ${yr}` : ""}</span></p>
 <div class="acts" data-e="${r.ein}" data-nm="${esc(name)}" data-sc="${r.score != null ? r.score.toFixed(0) + "/100" : ""}" data-bd="${esc(r.band)}"><button data-a="save" type="button">♡ Save</button><button data-a="cmp" type="button">⇄ Compare</button><button data-a="share" type="button">↗ Share</button></div></div></div>
 ${r.donate_url && r.web_ok ? `<p><a href="${esc(r.donate_url)}" rel="nofollow noopener" target="_blank" class="donate">❤ Donate on ${esc(name)}'s own website</a> <span class="note">You give directly to the charity. CharityRated takes nothing.</span></p>` : ""}
 <div class="card"><p><strong>Rating summary.</strong> ${esc(verdict)}</p><p><strong>Is it legit?</strong> ${esc(legit)}</p></div>
@@ -248,6 +250,7 @@ ${flags.length ? `<h2>Things to know</h2>${flags.map((f) => `<div class="flag">$
 ${r.score != null ? `<h2>How the score breaks down</h2><div class="card"><table><tr><th>Pillar</th><th></th><th class="num">Score</th><th>Weight</th></tr>
 ${pill("Financial health", r.p_fin, "30%")}${pill("Efficiency vs similar charities", r.p_eff, "30%")}${pill("Accountability", r.p_acct, "25%")}${pill("Transparency", r.p_transp, "15%")}
 </table><p class="note">Legitimacy check: ${r.p_legit >= 70 ? "passed" : "not passed (score capped below 50)"}. Pillars without data are left out and the rest re-weighted. <a href="/how-we-rate/">How we rate</a>.</p></div>` : ""}
+${cl ? `<h2>From the charity</h2><div class="card" style="border-left:4px solid #2f6db3">${cl.about ? `<p>${esc(cl.about)}</p>` : ""}${cl.impact ? `<ul>${cl.impact.split("\n").map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<p>${cl.donate ? `<a class="donate" href="${esc(cl.donate)}" rel="nofollow noopener" target="_blank">❤ Donate</a> ` : ""}${cl.volunteer ? `<a href="${esc(cl.volunteer)}" rel="nofollow noopener" target="_blank">Volunteer</a>` : ""}</p><p class="note">Written by ${esc(name)} after confirming a work email at its own website. CharityRated does not verify these statements, and they do not affect the score.</p></div>` : ""}
 ${what}${money_html}${trend}${gov}
 <h2>Details</h2><div class="card"><table>
 <tr><td>Legal name</td><td>${esc(r.name)}</td></tr><tr><td>EIN</td><td>${fmtEin(r.ein)}</td></tr>
@@ -262,7 +265,8 @@ ${(() => { let so = {}; try { so = JSON.parse(r.social || "{}"); } catch {} cons
 </table></div>
 ${peers.results.length ? `<h2>Similar charities in ${esc(stN)}</h2><div class="card lst">${list(peers)}</div>` : ""}
 ${near.results.length ? `<h2>Other charities in ${esc(titleCase(r.city))}</h2><div class="card lst">${list(near)}</div>` : ""}
-<p class="note">Is something wrong on this page? <a href="/corrections/?ein=${r.ein}">Request a correction</a>. Are you this charity? <a href="/for-charities/">Get your free badge and claim your profile</a>.</p>`;
+<div class="card" style="background:var(--brand2)"><form method="post" action="/api/follow/" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><b style="flex:1 1 100%">🔔 Get an email when ${esc(name)}${/s$/i.test(name) ? "’" : "’s"} rating changes</b><input type="hidden" name="ein" value="${r.ein}"><input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off"><input name="email" type="email" required placeholder="Your email" aria-label="Your email" style="padding:10px;border:1px solid #ccd;border-radius:8px;flex:1 1 220px;max-width:340px"><button class="donate" style="border:0;cursor:pointer;font:inherit;font-weight:700">Follow</button><span class="note" style="flex:1 1 100%">Free. We email only when the rating changes, and every email has a one-click unsubscribe.</span></form></div>
+<p class="note">Is something wrong on this page? <a href="/corrections/?ein=${r.ein}">Request a correction</a>. ${cl ? "✓ This profile has been claimed by the charity." : `Are you this charity? <a href="/claim/?ein=${r.ein}" rel="nofollow">Claim this profile</a> for free, or <a href="/for-charities/">get your rating badge</a>.`}</p>`;
   const short = name.length > 34 ? name.slice(0, 33).replace(/\s+\S*$/, "") + "…" : name;
   const t = r.depth === "Verified" ? `Is ${short} Legit? Charity Rating & IRS Status` : `${short} Charity Rating: ${r.score?.toFixed(0)}/100 | CharityRated`;
   const dsc = r.depth === "Verified" ? `Is ${name} legit? ${legit} City: ${titleCase(r.city)}, ${r.state}. Free charity rating from IRS records.` : `${name} charity rating: ${r.score?.toFixed(0)}/100 (${r.band}). Is it legit, where the money goes and how it compares with similar charities, from its IRS Form ${r.form === "990" ? "990" : "990-EZ"}.`;
@@ -337,7 +341,7 @@ const STATIC = {
 <h2>What it never does</h2><ul><li>It never copies page text, photos or logos.</li><li>It never collects people's names, email addresses or phone numbers.</li><li>It never logs in, fills in forms or makes donations.</li></ul>
 <h2>Opting out</h2><p>Add this to your robots.txt and CharityRatedBot will skip your site at its next check:</p><pre style="background:#f4f6f8;padding:12px;border-radius:6px">User-agent: CharityRatedBot
 Disallow: /</pre><p>Questions: <b>hello@charityrated.com</b>.</p>`],
-  "/privacy/": ["Privacy | CharityRated", "CharityRated privacy policy.", `<h1>Privacy</h1><p>We do not use advertising cookies or sell any data. We count page views without cookies to understand traffic. If you email us, we use your address only to reply.</p><p>Charity profiles contain organization records from the IRS. For very small charities we show city and state only, not a street address.</p>`],
+  "/privacy/": ["Privacy | CharityRated", "CharityRated privacy policy.", `<h1>Privacy</h1><p>We do not use advertising cookies or sell any data. We count page views without cookies to understand traffic. If you email us, we use your address only to reply. If you sign up for rating alerts or claim a profile, we keep your email address only for that, never share or sell it, and every alert has a one-click unsubscribe.</p><p>Charity profiles contain organization records from the IRS. For very small charities we show city and state only, not a street address.</p>`],
   "/terms/": ["Terms of use | CharityRated", "CharityRated terms of use.", `<h1>Terms of use</h1><p>CharityRated is provided for information. Scores are opinions computed by a published formula from public filings and are not financial, legal or tax advice. Check a charity's own documents before making a large gift.</p><p>You may link to and quote CharityRated pages with attribution. Automated copying, scraping or bulk downloading of the site is not permitted; the underlying IRS data is available free from the IRS.</p>`],
 };
 
@@ -415,7 +419,7 @@ function forCharities(env) {
 <div class="card"><h2 style="margin-top:0">Show your rating on your website</h2><p>Charities rated Strong or Exceptional, and small charities that are IRS Verified, can show a free CharityRated badge. Copy this code and replace the EIN with yours (nine digits, no dash):</p>
 <pre style="white-space:pre-wrap;background:#f4f6f8;padding:12px;border-radius:6px;font-size:13px">&lt;a href="https://${SITE}/charity/YOUR-EIN/"&gt;&lt;img src="https://${SITE}/badge/YOUR-EIN.svg" alt="CharityRated rating" width="190" height="56"&gt;&lt;/a&gt;</pre>
 <p class="note">The badge always shows your current rating and updates automatically each month. It is free, and we never charge for a rating or for a better one.</p></div>
-<div class="card"><h2 style="margin-top:0">Claim your profile</h2><p>Claiming will let you add your logo, a donate link and your own impact numbers. Claiming opens soon. Until then, email <b>hello@${SITE}</b> from an address at your charity's own domain.</p>
+<div class="card"><h2 style="margin-top:0">Claim your profile</h2><p>Claim your free profile to add a description, your own impact numbers, and your donate and volunteer pages. Open your charity's page and tap <b>Claim this profile</b>. We confirm you with an email to an address at your charity's own website. Claiming never changes your score.</p><p><a class="donate" href="/claim/">Claim your profile</a></p>
 <h2>Something wrong on your profile?</h2><p>Our figures come straight from your IRS filings. See <a href="/corrections/">corrections</a>.</p></div>`;
   return page(env, { title: "For Charities: Free Rating Badge and Profile | CharityRated", desc: "Free rating badge and profile for every U.S. charity. Show your CharityRated score on your website, updated monthly.", path: "/for-charities/", body });
 }
@@ -509,10 +513,12 @@ async function sitemap(env, path) {
   return `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${base}${u}</loc></url>`).join("")}</urlset>`;
 }
 
+let E; const eng = () => (E = E || makeEngage({ page, esc, titleCase, charityPath, SITE }));
+
 async function route(req, env) {
   const url = new URL(req.url); let p = url.pathname; let m;
   const html = (s, status = 200) => s == null ? null : new Response(s, { status, headers: { "content-type": "text/html; charset=utf-8" } });
-  if (p === "/robots.txt") return new Response(env.LAUNCHED === "yes" ? `User-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /api/\nDisallow: /compare/\nDisallow: /my-list/\nSitemap: https://${SITE}/sitemap.xml\n` : "User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain" } });
+  if (p === "/robots.txt") return new Response(env.LAUNCHED === "yes" ? `User-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /api/\nDisallow: /compare/\nDisallow: /my-list/\nDisallow: /claim/\nDisallow: /follow/\nSitemap: https://${SITE}/sitemap.xml\n` : "User-agent: *\nDisallow: /\n", { headers: { "content-type": "text/plain" } });
   if ((m = p.match(/^\/badge\/(\d{9})\.svg$/))) { const b = await badge(env, m[1]); return b ? new Response(b, { headers: { "content-type": "image/svg+xml", "cache-control": "public, max-age=86400", "access-control-allow-origin": "*" } }) : new Response("", { status: 404 }); }
   if (p.startsWith("/sitemap")) { const x = await sitemap(env, p); return x ? new Response(x, { headers: { "content-type": "application/xml" } }) : null; }
   if (p !== "/" && !p.endsWith("/") && !p.includes(".")) return Response.redirect(`${url.origin}${p}/${url.search}`, 301);
@@ -522,6 +528,12 @@ async function route(req, env) {
   if (p === "/charities-near-me/") return html(await nearMe(env, req));
   if (p === "/api/suggest/") return new Response(JSON.stringify(await suggest(env, url.searchParams.get("q"))), { headers: { "content-type": "application/json", "x-robots-tag": "noindex" } });
   if (p === "/compare/") return html(await comparePage(env, url.searchParams.get("e")));
+  if (p === "/claim/") return req.method === "POST" ? eng().claimStart(req, env) : eng().claimForm(env, String(url.searchParams.get("ein") || "").replace(/\D/g, ""));
+  if (p === "/claim/edit/") return eng().claimEdit(env, url.searchParams.get("t"));
+  if (p === "/claim/save/" && req.method === "POST") return eng().claimSave(req, env);
+  if (p === "/api/follow/" && req.method === "POST") return eng().follow(req, env);
+  if (p === "/follow/confirm/") return eng().followToken(env, url.searchParams.get("t"), "confirm");
+  if (p === "/follow/stop/") return eng().followToken(env, url.searchParams.get("t"), "stop");
   if (p === "/charities-with-perfect-scores/") return html(await perfectPage(env));
   if (p === "/my-list/") return html(page(env, { title: "My list | CharityRated", desc: "Charities you saved.", path: p, index: false, body: `<h1>♥ My list</h1><p class="sub">Charities you saved on this device.</p><div id="mylist"></div>` }));
   if (p === "/nonprofit-lookup/") return html(lookupPage(env));
@@ -543,10 +555,14 @@ async function route(req, env) {
 }
 
 export default {
+  async email(message, env) { await eng().incoming(message, env); },
+  async scheduled(ev, env, ctx) { ctx.waitUntil(eng().sendAlerts(env).then((n) => console.log("alerts checked", n))); },
   async fetch(req, env, ctx) {
-    if (req.method !== "GET" && req.method !== "HEAD") return new Response("Method not allowed", { status: 405 });
     const u0 = new URL(req.url);
+    const live = /^\/(claim|follow|api\/follow)\//.test(u0.pathname);
+    if (req.method !== "GET" && req.method !== "HEAD" && !(req.method === "POST" && live)) return new Response("Method not allowed", { status: 405 });
     if (u0.hostname !== SITE || u0.protocol === "http:") { u0.hostname = SITE; u0.protocol = "https:"; u0.port = ""; return Response.redirect(u0.toString(), 301); }   // one canonical address
+    if (live) { let r0; try { r0 = await route(req, env); } catch (e) { console.log("ERR", req.url, e && e.stack); r0 = new Response("Temporary error", { status: 503 }); } r0 = new Response(r0.body, r0); r0.headers.set("cache-control", "no-store"); r0.headers.set("x-robots-tag", "noindex, nofollow"); return r0; }
     const cache = caches.default, ku = new URL(req.url); ku.searchParams.set("__v", CACHE_VER); const key = new Request(ku.toString(), { method: "GET" });
     let res = await cache.match(key);
     if (!res) {

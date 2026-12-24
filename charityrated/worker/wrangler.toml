@@ -16,3 +16,9 @@ HUBS2 = "no"       # city and cause-by-state pages: "yes" in phase 3 (months 3-1
 binding = "DB"
 database_name = "charityrated"
 database_id = "TO-BE-CREATED"
+
+[[send_email]]
+name = "EMAIL"
+
+[triggers]
+crons = ["17 15 * * *"]
