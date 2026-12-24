@@ -14,7 +14,7 @@ for p in sorted(glob.glob("guides/*.json")):
     if len(g["title"]) > 62: probs.append(f"title {len(g['title'])} chars")
     if words < 800: probs.append(f"only {words} words")
     if not g.get("sources"): probs.append("no sources")
-    if any(not re.match(r"https://([a-z0-9-]+\.)*(irs|ftc|usa|fema|ready|consumerfinance|congress)\.gov/|https://[a-z0-9.-]+\.gov/", s["url"]) for s in g["sources"]): probs.append("non-.gov source")
+    if any(not re.match(r"https://([a-z0-9-]+\.)*(irs|ftc|usa|fema|ready|consumerfinance|congress)\.gov/|https://[a-z0-9.-]+\.gov/|https://(www\.)?ag\.state\.[a-z]{2}\.us/", s["url"]) for s in g["sources"]): probs.append("non-.gov source")
     if probs: bad.append((slug, probs)); continue
     g["words"] = words; out[slug] = g
 open("src/guides.js", "w").write("export const GUIDES = " + json.dumps(out, ensure_ascii=False) + ";\n")
