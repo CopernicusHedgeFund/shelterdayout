@@ -73,7 +73,7 @@ ${button ? `<p style="margin:18px 0"><a href="${esc(button[1])}" style="display:
     await ensure(env);
     const r = await env.DB.prepare("SELECT f.*, c.name, c.score, c.band FROM follows f LEFT JOIN charity c ON c.ein=f.ein WHERE f.token=?").bind(String(t || "")).first();
     if (!r) return notice(env, mode === "stop" ? "You're unsubscribed" : "Link not found", mode === "stop" ? "<p>This address won't get any more alerts.</p>" : "<p>This link is no longer valid.</p>");
-    const name = titleCase(r.name || ""), path = r.name ? charityPath({ name: r.name, ein: r.ein }) + "/" : "/";
+    const name = titleCase(r.name || ""), path = r.name ? charityPath({ name: r.name, ein: r.ein }) : "/";
     if (mode === "stop") { await env.DB.prepare("DELETE FROM follows WHERE token=?").bind(t).run(); return notice(env, "You're unsubscribed", `<p>No more alerts for <a href="${path}">${esc(name)}</a>.</p>`); }
     await env.DB.prepare("UPDATE follows SET confirmed=1, last_score=?, last_band=? WHERE token=?").bind(r.score, r.band, t).run();
     return notice(env, "Alerts are on 🔔", `<p>We'll email you when <a href="${path}">${esc(name)}</a>'s rating changes. Right now it is <b>${r.score != null ? Number(r.score).toFixed(0) + "/100 " : ""}${esc(r.band)}</b>.</p><p class="note">Every alert has a one-click unsubscribe link.</p>`);
@@ -84,7 +84,7 @@ ${button ? `<p style="margin:18px 0"><a href="${esc(button[1])}" style="display:
     await ensure(env);
     const rs = await env.DB.prepare("SELECT f.id,f.email,f.token,f.last_score,f.last_band,c.ein,c.name,c.score,c.band FROM follows f JOIN charity c ON c.ein=f.ein WHERE f.confirmed=1 AND (IFNULL(c.band,'')<>IFNULL(f.last_band,'') OR ABS(IFNULL(c.score,0)-IFNULL(f.last_score,0))>=3) LIMIT 300").all();
     for (const r of rs.results) {
-      const name = titleCase(r.name), url = `${base}${charityPath(r)}/`, stop = `${base}/follow/stop/?t=${r.token}`;
+      const name = titleCase(r.name), url = `${base}${charityPath(r)}`, stop = `${base}/follow/stop/?t=${r.token}`;
       const was = `${r.last_score != null ? Number(r.last_score).toFixed(0) + "/100 " : ""}${r.last_band || ""}`.trim(), is = `${r.score != null ? Number(r.score).toFixed(0) + "/100 " : ""}${r.band || ""}`.trim();
       const ok = await send(env, "alert", r.email, `${poss(name)} rating changed: now ${is}`,
         mailHtml(`${poss(name)} rating changed`, [`<b>${esc(name)}</b> was <b>${esc(was || "not rated")}</b> and is now <b>${esc(is)}</b> on CharityRated, after new IRS data arrived.`, "See what changed on its profile."], ["See the rating", url], `<a href="${stop}" style="color:#5d6673">Unsubscribe from alerts for ${esc(name)}</a><br>`),
@@ -158,9 +158,9 @@ ${button ? `<p style="margin:18px 0"><a href="${esc(button[1])}" style="display:
     const about = clean(f.get("about"), 800), impact = clean(f.get("impact"), 600).split(/\r?\n/).map((x) => x.trim()).filter(Boolean).slice(0, 5).join("\n");
     await env.DB.prepare("INSERT INTO claims(ein,email,status,about,impact,donate,volunteer,verified,updated) VALUES(?,?, 'live',?,?,?,?,?,?) ON CONFLICT(ein) DO UPDATE SET email=excluded.email, about=excluded.about, impact=excluded.impact, donate=excluded.donate, volunteer=excluded.volunteer, updated=excluded.updated")
       .bind(r.ein, r.email, about, impact, donate, volunteer, now(), now()).run();
-    try { const k = new URL(`${base}${charityPath(r)}/`); await caches.default.delete(new Request(k.toString())); } catch {}
-    await send(env, "claim-saved", r.email, `${poss(titleCase(r.name))} CharityRated profile was updated`, mailHtml("Your profile was updated", [`Thanks! The changes to <b>${esc(titleCase(r.name))}</b>'s profile are saved.`], ["View the profile", `${base}${charityPath(r)}/`]), `Your changes to ${titleCase(r.name)}'s CharityRated profile are saved: ${base}${charityPath(r)}/`);
-    return claimEdit(env, t, `<div class="card" style="border-color:#1b7f4b;background:#eef8f2"><b>✓ Saved.</b> <a href="${charityPath(r)}/">View your profile</a>.</div>`);
+    try { const k = new URL(`${base}${charityPath(r)}`); await caches.default.delete(new Request(k.toString())); } catch {}
+    await send(env, "claim-saved", r.email, `${poss(titleCase(r.name))} CharityRated profile was updated`, mailHtml("Your profile was updated", [`Thanks! The changes to <b>${esc(titleCase(r.name))}</b>'s profile are saved.`], ["View the profile", `${base}${charityPath(r)}`]), `Your changes to ${titleCase(r.name)}'s CharityRated profile are saved: ${base}${charityPath(r)}`);
+    return claimEdit(env, t, `<div class="card" style="border-color:#1b7f4b;background:#eef8f2"><b>✓ Saved.</b> <a href="${charityPath(r)}">View your profile</a>.</div>`);
   }
 
   async function claimBlock(env, ein) {
