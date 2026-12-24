@@ -321,6 +321,16 @@ cur.executemany(INS, rows); rows = []; con.commit()
 # Release order for batch indexing: Full filers largest first, then Basic filers largest first (research check, Dec 23 2026).
 cur.execute("""UPDATE charity SET release_rank = (SELECT rk FROM (SELECT ein e, ROW_NUMBER() OVER (ORDER BY (depth='Full') DESC, revenue DESC) rk
   FROM charity WHERE indexable=1) WHERE e=charity.ein) WHERE indexable=1""")
+IDX_SQL = [
+    "CREATE INDEX IF NOT EXISTS ix_state_rev ON charity(state, revenue)",
+    "CREATE INDEX IF NOT EXISTS ix_state_city_rev ON charity(state, city, revenue)",
+    "CREATE INDEX IF NOT EXISTS ix_cause_rev ON charity(substr(ntee,1,1), revenue)",
+    "CREATE INDEX IF NOT EXISTS ix_state_cause_rev ON charity(state, substr(ntee,1,1), revenue)",
+    "CREATE INDEX IF NOT EXISTS ix_state_cause_score ON charity(state, substr(ntee,1,1), score, revenue)",
+    "CREATE INDEX IF NOT EXISTS ix_state_band ON charity(state, band)",
+    "CREATE INDEX IF NOT EXISTS ix_band ON charity(band)",
+    "CREATE INDEX IF NOT EXISTS ix_rev ON charity(revenue)",
+]
 cur.executescript("""
 CREATE TABLE city_counts AS SELECT state, city, COUNT(*) n, SUM(score IS NOT NULL) rated FROM charity GROUP BY state, city;
 CREATE TABLE state_counts AS SELECT state, COUNT(*) n, SUM(score IS NOT NULL) rated FROM charity GROUP BY state;
@@ -330,6 +340,9 @@ CREATE INDEX ix_release ON charity(release_rank);
 CREATE INDEX ix_name ON charity(name);
 """); con.commit()
 cur.execute("CREATE INDEX ix_state ON charity(state, city)"); cur.execute("CREATE INDEX ix_ntee ON charity(ntee)"); con.commit()
+# Fast page queries on D1 (Dec 24 2026 audit: pages that scanned the whole table timed out under parallel crawling).
+for ix in IDX_SQL: cur.execute(ix)
+con.commit()
 
 # Accuracy check (every build): Part IX columns must add up to the Part IX total, and the Part IX total must match the
 # Part I total expenses, within $1 or 0.5%. Mismatches are counted and listed (first 50) in stats.json.

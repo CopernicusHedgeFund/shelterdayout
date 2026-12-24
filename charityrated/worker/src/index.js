@@ -218,7 +218,7 @@ async function charityPage(env, ein) {
   const cl = await eng().claimBlock(env, ein);
   const flags = (r.flags || "").split(",").filter((f) => FLAG_TEXT[f]);
   const peers = await env.DB.prepare("SELECT ein,name,city,state,score,band FROM charity WHERE state=? AND substr(ntee,1,1)=? AND ein<>? AND depth<>'Verified' ORDER BY revenue DESC LIMIT 8").bind(r.state, (r.ntee || "Z")[0], ein).all();
-  const near = await env.DB.prepare("SELECT ein,name,city,state,score,band FROM charity WHERE state=? AND city=? AND ein<>? ORDER BY (depth='Verified'), revenue DESC LIMIT 8").bind(r.state, r.city, ein).all();
+  const near = await env.DB.prepare("SELECT ein,name,city,state,score,band FROM charity WHERE state=? AND city=? AND ein<>? ORDER BY revenue DESC LIMIT 8").bind(r.state, r.city, ein).all();
   const verdict = r.depth === "Verified"
     ? (r.band === "Verified" ? `${name} is a registered 501(c)(3) charity in good standing with the IRS. It is a small organization that files the short 990-N postcard, so there are no financial figures to rate.` : `We could not verify ${name}'s standing with the IRS. See the notes below.`)
     : `${name} scores ${r.score} out of 100 (${r.band}) on CharityRated, based on its ${r.form === "990" ? "Form 990" : "Form 990-EZ"} for tax year ${yr} filed with the IRS.`;
@@ -306,7 +306,7 @@ async function statePage(env, st, citySlug) {
   if (citySlug) {
     const cities = await env.DB.prepare("SELECT city, n FROM city_counts WHERE state=?").bind(st).all();
     const c = cities.results.find((x) => slug(x.city) === citySlug); if (!c) return null;
-    const rs = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE state=? AND city=? ORDER BY (depth='Verified'), revenue DESC LIMIT 300").bind(st, c.city).all();
+    const rs = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE state=? AND city=? ORDER BY revenue DESC LIMIT 300").bind(st, c.city).all();
     const rated = rs.results.filter((x) => x.score != null).length;
     const body = `<p class="note"><a href="/">Home</a> › <a href="/state/${slug(stN)}/">${esc(stN)}</a></p><h1>Charities in ${esc(titleCase(c.city))}, ${esc(st)}</h1>
 <p class="sub">${c.n.toLocaleString("en-US")} IRS-registered 501(c)(3) charities are based in ${esc(titleCase(c.city))}. ${rated.toLocaleString("en-US")} of those shown file full financial returns and carry a CharityRated score.</p>${rowList(rs.results)}`;
@@ -315,7 +315,7 @@ async function statePage(env, st, citySlug) {
   const tot = await env.DB.prepare("SELECT n, rated FROM state_counts WHERE state=?").bind(st).first();
   const top = await env.DB.prepare("SELECT ein,name,city,state,revenue,score,band FROM charity WHERE state=? AND depth='Full' ORDER BY revenue DESC LIMIT 50").bind(st).all();
   const cities = await env.DB.prepare("SELECT city, n FROM city_counts WHERE state=? AND n>=5 ORDER BY n DESC LIMIT 120").bind(st).all();
-  const sb = await env.DB.prepare("SELECT band, COUNT(*) n FROM charity WHERE state=? AND score IS NOT NULL GROUP BY band").bind(st).all();
+  const sb = await env.DB.prepare("SELECT band, COUNT(*) n FROM charity WHERE state=? AND band IN ('Exceptional','Strong','Fair','Concerns') GROUP BY band").bind(st).all();
   const ncity = (await env.DB.prepare("SELECT COUNT(*) n FROM city_counts WHERE state=?").bind(st).first())?.n || 0;
   const sexc = (sb.results.find((b) => b.band === "Exceptional") || {}).n || 0;
   const body = `<p class="note"><a href="/">Home</a> › <a href="/states/">States</a></p><h1>Best charities in ${esc(stN)}</h1>
@@ -472,7 +472,7 @@ function forCharities(env) {
 
 async function home(env) {
   const s = await env.DB.prepare("SELECT SUM(n) n, SUM(rated) rated FROM state_counts").first();
-  const bands = await env.DB.prepare("SELECT band, COUNT(*) n FROM charity WHERE score IS NOT NULL GROUP BY band").all();
+  const bands = await env.DB.prepare("SELECT band, COUNT(*) n FROM charity WHERE band IN ('Exceptional','Strong','Fair','Concerns') GROUP BY band").all();
   const exc = (bands.results.find((b) => b.band === "Exceptional") || {}).n || 0;
   const states = Object.entries(STATES).map(([k, v]) => `<a href="/state/${slug(v)}/">${v}</a>`).join("");
   const N = s?.n || 0, R = s?.rated || 0;
@@ -583,14 +583,24 @@ function sourceOf(req) {
   return "other site";
 }
 const pageKind = (p) => p === "/" ? "home" : p.startsWith("/charity/") ? "charity" : p.startsWith("/state/") ? "state" : p.startsWith("/cause/") ? "cause" : p.startsWith("/guides/") ? "guide" : p.startsWith("/api/") ? "api" : /^\/(best-charities|charities-with|charities-near|nonprofit-lookup)/.test(p) ? "hub" : /sitemap|robots|llms/.test(p) ? "crawl-file" : "other";
-let hitsReady = false;
-async function countHit(env, req, status) {
+let hitsReady = false, hitBuf = new Map(), lastFlush = Date.now();
+async function flushHits(env) {
+  const rows = [...hitBuf.entries()]; hitBuf = new Map(); lastFlush = Date.now();
+  if (!rows.length) return;
   try {
     if (!hitsReady) { await env.DB.prepare("CREATE TABLE IF NOT EXISTS hits(day TEXT, kind TEXT, visitor TEXT, source TEXT, status INTEGER, n INTEGER DEFAULT 0, PRIMARY KEY(day, kind, visitor, source, status))").run(); hitsReady = true; }
+    await env.DB.batch(rows.map(([k, n]) => { const [day, kind, v, src, st] = k.split("|"); return env.DB.prepare("INSERT INTO hits(day,kind,visitor,source,status,n) VALUES(?,?,?,?,?,?) ON CONFLICT(day,kind,visitor,source,status) DO UPDATE SET n=n+excluded.n").bind(day, kind, v, src, Number(st), n); }));
+  } catch (e) { console.log("hits flush failed", e && e.message); }
+}
+function countHit(env, req, status) {
+  try {
     const u = new URL(req.url), v = visitorKind(req), src = v === "human" ? sourceOf(req) : "-";
-    await env.DB.prepare("INSERT INTO hits(day,kind,visitor,source,status,n) VALUES(?,?,?,?,?,1) ON CONFLICT(day,kind,visitor,source,status) DO UPDATE SET n=n+1")
-      .bind(new Date().toISOString().slice(0, 10), pageKind(u.pathname), v, src, status).run();
-  } catch (e) { /* counting must never break a page */ }
+    const k = [new Date().toISOString().slice(0, 10), pageKind(u.pathname), v, src, status].join("|");
+    hitBuf.set(k, (hitBuf.get(k) || 0) + 1);
+    let n = 0; for (const x of hitBuf.values()) n += x;
+    if (n >= 40 || Date.now() - lastFlush > 30000) return flushHits(env);
+  } catch {}
+  return Promise.resolve();
 }
 
 let E; const eng = () => (E = E || makeEngage({ page, esc, titleCase, charityPath, SITE }));

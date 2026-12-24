@@ -22,3 +22,6 @@ name = "EMAIL"
 
 [triggers]
 crons = ["17 15 * * *"]
+
+[observability]
+enabled = true

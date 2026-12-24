@@ -45,6 +45,16 @@ jobs:
           python3 charityrated/pipeline/to_d1.py /tmp/db/charities.db /tmp/d1
           cd charityrated/worker
           for f in /tmp/d1/0_schema.sql /tmp/d1/part*.sql /tmp/d1/zz_swap.sql; do echo "$f"; npx wrangler d1 execute charityrated --remote --yes --file="$f" > /dev/null || exit 1; done
+      - if: steps.ok.outputs.go == '1' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[load-d1]') || contains(github.event.head_commit.message, '[idx]'))
+        name: Make sure the fast-query indexes exist in D1
+        working-directory: charityrated/worker
+        run: |
+          python3 - > /tmp/idx.txt <<'PY'
+          import re
+          src = open("../pipeline/build.py").read()
+          print("\n".join(re.findall(r'"(CREATE INDEX IF NOT EXISTS [^"]+)"', src)))
+          PY
+          while IFS= read -r q; do echo "$q"; npx wrangler d1 execute charityrated --remote --yes --command="$q;" > /dev/null || exit 1; done < /tmp/idx.txt
       - if: steps.ok.outputs.go == '1' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[load-d1]') || contains(github.event.head_commit.message, '[fts]'))
         name: Build the whole-word search index (FTS5) in D1
         working-directory: charityrated/worker
