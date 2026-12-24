@@ -6,6 +6,7 @@ import { makeEngage } from "./engage.js";
 // released in small batches (Ward: never add a bunch of pages at once).
 
 const SITE = "charityrated.com";
+export const INDEXNOW_KEY = "980c09a22558c9e72f6465a8a603e9b0";
 const CACHE_VER = "11";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
@@ -616,6 +617,7 @@ async function route(req, env) {
       + ai.map((u) => `User-agent: ${u}\n${block}\n`).join("") + `User-agent: *\n${block}\nSitemap: https://${SITE}/sitemap.xml\n`;
     return new Response(txt, { headers: { "content-type": "text/plain" } });
   }
+  if (p === "/980c09a22558c9e72f6465a8a603e9b0.txt") return new Response("980c09a22558c9e72f6465a8a603e9b0", { headers: { "content-type": "text/plain" } });   // IndexNow key (Bing, Yandex, Seznam, Naver)
   if (p === "/llms.txt") return new Response(LLMS, { headers: { "content-type": "text/plain; charset=utf-8" } });
   if ((m = p.match(/^\/badge\/(\d{9})\.svg$/))) { const b = await badge(env, m[1]); return b ? new Response(b, { headers: { "content-type": "image/svg+xml", "cache-control": "public, max-age=86400", "access-control-allow-origin": "*" } }) : new Response("", { status: 404 }); }
   if (p.startsWith("/sitemap")) { const x = await sitemap(env, p); return x ? new Response(x, { headers: { "content-type": "application/xml" } }) : null; }

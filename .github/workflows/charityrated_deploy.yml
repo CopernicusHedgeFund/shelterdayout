@@ -4,6 +4,8 @@ name: charityrated deploy
 # CLOUDFLARE_ACCOUNT_ID; without them it stops quietly.
 on:
   workflow_dispatch:
+    inputs:
+      load_d1: { description: "reload the whole database into D1 (yes/no)", default: "no" }
   workflow_run:
     workflows: ["charityrated data"]
     types: [completed]
@@ -37,7 +39,7 @@ jobs:
           if [ -z "$ID" ]; then npx wrangler d1 create charityrated; ID=$(npx wrangler d1 list --json | python3 -c "import json,sys;print(next(d['uuid'] for d in json.load(sys.stdin) if d['name']=='charityrated'))"); fi
           sed -i "s/TO-BE-CREATED/$ID/" wrangler.toml
           echo "D1 database $ID"
-      - if: steps.ok.outputs.go == '1' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[load-d1]'))
+      - if: steps.ok.outputs.go == '1' && (github.event_name == 'workflow_run' || github.event.inputs.load_d1 == 'yes' || contains(github.event.head_commit.message, '[load-d1]'))
         name: Load newest database into D1
         run: |
           RUN=$(gh run list -R ${{ github.repository }} -w "charityrated data" -s success -L 1 --json databaseId -q '.[0].databaseId')
@@ -45,7 +47,7 @@ jobs:
           python3 charityrated/pipeline/to_d1.py /tmp/db/charities.db /tmp/d1
           cd charityrated/worker
           for f in /tmp/d1/0_schema.sql /tmp/d1/part*.sql /tmp/d1/zz_swap.sql; do echo "$f"; npx wrangler d1 execute charityrated --remote --yes --file="$f" > /dev/null || exit 1; done
-      - if: steps.ok.outputs.go == '1' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[load-d1]') || contains(github.event.head_commit.message, '[idx]'))
+      - if: steps.ok.outputs.go == '1' && (github.event_name == 'workflow_run' || github.event.inputs.load_d1 == 'yes' || contains(github.event.head_commit.message, '[load-d1]') || contains(github.event.head_commit.message, '[idx]'))
         name: Make sure the fast-query indexes exist in D1
         working-directory: charityrated/worker
         run: |
@@ -63,7 +65,7 @@ jobs:
             [ $ok = 1 ] || exit 1
             sleep 15   # D1 limits work per 10-second window; space the index builds out
           done < /tmp/idx.txt
-      - if: steps.ok.outputs.go == '1' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[load-d1]') || contains(github.event.head_commit.message, '[fts]'))
+      - if: steps.ok.outputs.go == '1' && (github.event_name == 'workflow_run' || github.event.inputs.load_d1 == 'yes' || contains(github.event.head_commit.message, '[load-d1]') || contains(github.event.head_commit.message, '[fts]'))
         name: Build the whole-word search index (FTS5) in D1
         working-directory: charityrated/worker
         run: |

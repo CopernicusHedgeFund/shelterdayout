@@ -1,22 +1,62 @@
 name: charityrated release
 # Weekly batch release for charityrated.com (Ward: never add a bunch of pages at once). Does nothing until launched=true.
+# Grows "released" (5,000 at launch, then +20% a week), deploys the Worker with the new number, then tells IndexNow
+# (Bing, Yandex, Seznam, Naver) about exactly the newly released pages. Google finds them through the sitemap.
 on:
   workflow_dispatch:
   schedule:
     - cron: "47 15 * * 2"
 permissions:
   contents: write
+  actions: write
+concurrency: { group: charityrated-release, cancel-in-progress: false }
 jobs:
   grow:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - run: |
+      - id: bump
+        run: |
           python3 - <<'PY'
-          import json; p = "charityrated/release.json"; r = json.load(open(p))
-          if not r["launched"] or r["paused"]: print("not launched or paused; no change"); raise SystemExit
-          r["released"] = 5000 if r["released"] < 5000 else int(r["released"] * 1.2)
-          json.dump(r, open(p, "w"), indent=1); print("released ->", r["released"])
+          import json, os; p = "charityrated/release.json"; r = json.load(open(p))
+          old = int(r.get("released", 0))
+          if not r["launched"] or r["paused"]: print("not launched or paused; no change"); new = old
+          else: new = 5000 if old < 5000 else int(old * 1.2)
+          r["released"] = new; json.dump(r, open(p, "w"), indent=1)
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"old={old}\nnew={new}\n"); print("released", old, "->", new)
           PY
+      - if: steps.bump.outputs.new != steps.bump.outputs.old
+        run: |
           git config user.name "shelterdayout-bot" && git config user.email "bot@users.noreply.github.com"
-          git add charityrated/release.json && git commit -qm "charityrated: weekly release step" && git push || echo "nothing to commit"
+          git add charityrated/release.json && git commit -qm "charityrated: release step ${{ steps.bump.outputs.old }} -> ${{ steps.bump.outputs.new }}" && git push
+          # a push made with this job's token does not start other workflows, so start the deploy directly and wait for it
+          gh api -X POST repos/${{ github.repository }}/actions/workflows/charityrated_deploy.yml/dispatches -f ref=main -f 'inputs[load_d1]=no'
+          sleep 20
+          RID=$(gh run list -R ${{ github.repository }} -w charityrated_deploy.yml -e workflow_dispatch -L 1 --json databaseId -q '.[0].databaseId')
+          gh run watch "$RID" -R ${{ github.repository }} --exit-status
+      - if: steps.bump.outputs.new != steps.bump.outputs.old
+        name: Tell IndexNow about the newly released pages
+        run: |
+          python3 - <<'PY'
+          import json, re, time, urllib.request
+          old, new = int("${{ steps.bump.outputs.old }}"), int("${{ steps.bump.outputs.new }}")
+          key = re.search(r'INDEXNOW_KEY = "([0-9a-f]+)"', open("charityrated/worker/src/index.js").read()).group(1)
+          get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"user-agent": "CharityRatedBot/1.0"}), timeout=60).read().decode()
+          time.sleep(30)   # let the new version reach every Cloudflare location
+          idx = get("https://charityrated.com/sitemap.xml")
+          urls = []
+          for sm in re.findall(r"<loc>([^<]+)</loc>", idx):
+              locs = re.findall(r"<loc>([^<]+)</loc>", get(sm))
+              if "sitemap-hubs" in sm: urls += locs if old == 0 else []
+              else:
+                  i = int(re.search(r"charities-(\d+)", sm).group(1)); start = (i - 1) * 40000
+                  urls += [u for k, u in enumerate(locs, start + 1) if old < k <= new]
+          print(len(urls), "urls to submit")
+          for i in range(0, len(urls), 9000):
+              body = json.dumps({"host": "charityrated.com", "key": key, "keyLocation": f"https://charityrated.com/{key}.txt", "urlList": urls[i:i + 9000]}).encode()
+              r = urllib.request.urlopen(urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"content-type": "application/json; charset=utf-8"}), timeout=60)
+              print("IndexNow", r.status, len(urls[i:i + 9000]))
+          PY
