@@ -67,7 +67,7 @@ YEAR = date.today().year
 page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(TITLE)}</title><meta name="description" content="{esc(DESC)}"><link rel="canonical" href="https://furark.com/">
 <meta property="og:title" content="{esc(TITLE)}"><meta property="og:description" content="{esc(DESC)}"><meta property="og:url" content="https://furark.com/"><meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,{LOGO.replace('"', "'").replace('#', '%23')}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": "Organization", "name": "FurArk", "url": "https://furark.com/",
   "description": DESC, "parentOrganization": {"@type": "Organization", "name": "AltMountain LLC"},
   "subOrganization": [{"@type": "WebSite", "name": n, "url": u} for n, u, *_ in SITES if u]})}</script>
@@ -128,6 +128,18 @@ if OUT.exists(): shutil.rmtree(OUT)
 OUT.mkdir()
 (OUT / "index.html").write_text(page)
 (OUT / "404.html").write_text(page.replace("<title>", "<title>Page not found | ", 1))
+# Browser-tab icons (Dec 25, 2026: the inline icon had no xmlns, so Chrome showed a globe)
+_ICON = LOGO.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ', 1).replace(' width="44" height="44" aria-hidden="true"', '')
+(OUT / "favicon.svg").write_text(_ICON)
+try:
+    import cairosvg, io
+    from PIL import Image
+    _bg = _ICON.replace('</svg>', '').replace('viewBox="0 0 64 64">', 'viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#ffffff"/>', 1) + '</svg>'
+    cairosvg.svg2png(bytestring=_bg.encode(), write_to=str(OUT / "apple-touch-icon.png"), output_width=180, output_height=180)
+    _png = cairosvg.svg2png(bytestring=_ICON.encode(), output_width=256, output_height=256)
+    Image.open(io.BytesIO(_png)).save(OUT / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
+except Exception as _e:
+    print("icon png/ico skipped:", _e)
 (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\n\nSitemap: https://furark.com/sitemap.xml\n")
 (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                  f'<url><loc>https://furark.com/</loc><lastmod>{date.today().isoformat()}</lastmod></url></urlset>\n')
