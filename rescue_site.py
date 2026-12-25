@@ -43,6 +43,11 @@ sys.argv = [sys.argv[0], "check"]          # rescues.load() ignores the ShelterA
 import rescues as R
 import seo                          # noqa: E402
 from build import STATES, slugify            # noqa: E402
+# FurArk(TM): umbrella brand of AltMountain LLC's pet sites (Dec 25, 2026). TM only, never (R). Link to furark.com only once it
+# serves a real page: create data/furark_live (empty file) to switch the links on.
+_FURARK_LIVE = __import__("pathlib").Path(__file__).resolve().parent.joinpath("data", "furark_live").exists()
+FURARK_TAG = ('<a class="furark" href="https://furark.com/" rel="noopener" ' if _FURARK_LIVE else '<span class="furark" ') + 'style="font-size:.72rem;font-weight:600;opacity:.8;text-decoration:none;white-space:nowrap;margin-top:2px">a FurArk&trade; site' + ('</a>' if _FURARK_LIVE else '</span>')
+FURARK_FOOT = '<a href="https://furark.com/" rel="noopener">FurArk&trade;</a>' if _FURARK_LIVE else 'FurArk&trade;'
 sys.argv = sys.argv_backup
 REGS = json.loads((DATA / "registries.json").read_text())
 ROWS = []
@@ -273,7 +278,7 @@ def page(title, desc, body, path, head=""):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{SITE}{path}"><meta property="og:site_name" content="{esc(BRAND)}">{SHARE_TAGS}
 <meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="robots" content="max-image-preview:large"><meta name="theme-color" content="#0f766e">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css">{head}{crumb}</head><body>
-<header class="top"><div class="wrap"><div style="display:flex;flex-direction:column;line-height:1.15"><a class="logo" href="/">{LOGO}<span>{esc(BRAND)}</span></a><a class="furark" href="https://furark.com" rel="noopener" style="font-size:.72rem;font-weight:600;opacity:.8;text-decoration:none;white-space:nowrap;margin-top:2px">a FurArk&trade; site</a></div>
+<header class="top"><div class="wrap"><div style="display:flex;flex-direction:column;line-height:1.15"><a class="logo" href="/">{LOGO}<span>{esc(BRAND)}</span></a>{FURARK_TAG}</div>
 <nav class="main"><a href="/#find">Find a rescue</a><a href="/dog-rescues/">Dog rescues</a><a href="/cat-rescues/">Cat rescues</a><a href="/breeds/">Breeds</a><a href="/foster/">Foster</a><a href="/adoption-events/">Events</a><a href="/guides/">Guides</a><a href="/shop/">Shop</a><a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Pet insurance</a></nav></div></header>
 <main><div class="wrap">{body}{art("paws", 300, cls="pawline")}</div></main>
 <footer><div class="wrap"><div class="cols4">
@@ -281,7 +286,7 @@ def page(title, desc, body, path, head=""):
 <div><b>By state</b><ul>{states_nav}</ul></div>
 <div><b>Find</b><ul><li><a href="/dog-rescues/">Dog rescues</a></li><li><a href="/cat-rescues/">Cat rescues</a></li><li><a href="/breeds/">Rescues by breed</a></li><li><a href="/foster/">Foster a dog or cat</a></li><li><a href="/foster/foster-to-adopt/">Foster-to-adopt</a></li><li><a href="/adoption-events/">Adoption events</a></li><li><a href="/community-cats/">Community cats and TNR</a></li><li><a href="/puppy-rescues/">Puppy rescues</a></li><li><a href="/kitten-rescues/">Kitten rescues</a></li><li><a href="/volunteer/">Volunteer</a></li><li><a href="/surrender-a-pet/">Surrender or rehome a pet</a></li><li><a href="/guides/">Adoption guides</a></li></ul></div>
 <div><b>About</b><ul><li><a href="/about/">About and how we check</a></li><li><a href="/contact/">Contact and corrections</a></li><li><a href="/shop/">Shop</a></li><li><a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Pet insurance guide</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
-</div><p>{esc(BRAND)} is part of <a href="https://furark.com" rel="noopener">FurArk&trade;</a>, a network of pet sites operated by AltMountain LLC. &copy; {date.today().year} AltMountain LLC. All rights reserved.</p>
+</div><p>{esc(BRAND)} is part of {FURARK_FOOT}, a network of pet sites operated by AltMountain LLC. &copy; {date.today().year} AltMountain LLC. All rights reserved.</p>
 <p class="small">{esc(BRAND)} is not a rescue and does not handle adoptions. Listings come from government records and each rescue's own website; fees and requirements change, so confirm with the rescue. No scraping or copying of this directory. Quoting or citing a page, as a person or an AI assistant? Please credit {esc(BRAND)} and link to the page you used. Distances are approximate and use <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> city data (CC BY 4.0).</p></div></footer>
 {TRACK}</body></html>"""
 

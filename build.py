@@ -23,6 +23,11 @@ from pathlib import Path
 from urllib.parse import urlparse, quote
 import sys
 import seo
+# FurArk(TM): umbrella brand of AltMountain LLC's pet sites (Dec 25, 2026). TM only, never (R). Link to furark.com only once it
+# serves a real page: create data/furark_live (empty file) to switch the links on.
+_FURARK_LIVE = __import__("pathlib").Path(__file__).resolve().parent.joinpath("data", "furark_live").exists()
+FURARK_TAG = ('<a class="furark" href="https://furark.com/" rel="noopener" ' if _FURARK_LIVE else '<span class="furark" ') + 'style="font-size:.72rem;font-weight:600;opacity:.8;text-decoration:none;white-space:nowrap;margin-top:2px">a FurArk&trade; site' + ('</a>' if _FURARK_LIVE else '</span>')
+FURARK_FOOT = '<a href="https://furark.com/" rel="noopener">FurArk&trade;</a>' if _FURARK_LIVE else 'FurArk&trade;'
 
 ROOT = Path(__file__).parent
 DIST = ROOT / "dist"
@@ -309,7 +314,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 </head>
 <body>
 <header class="site"><div class="wrap">
-<div style="display:flex;flex-direction:column;line-height:1.15"><a class="logo" href="/">{LOGO}<span>Shelter<b>DayOut</b></span></a><a class="furark" href="https://furark.com" rel="noopener" style="font-size:.72rem;font-weight:600;opacity:.8;text-decoration:none;white-space:nowrap;margin-top:2px">a FurArk&trade; site</a></div>
+<div style="display:flex;flex-direction:column;line-height:1.15"><a class="logo" href="/">{LOGO}<span>Shelter<b>DayOut</b></span></a>{FURARK_TAG}</div>
 <nav class="main"><a href="/#find">Find an outing</a><a href="/events/">Adoption events</a><a href="/cats/">Cats</a><a href="/guides/">Guides</a><a href="/find-a-vet/">Find a vet</a><a href="/shop/">Shop</a><a href="https://petinsurancedatabase.com/" rel="noopener" target="_blank">Pet insurance</a><a href="/for-shelters/">For shelters</a><a href="https://shelteradoption.com/" rel="noopener">Adopt</a></nav>
 </div></header>
 <main><div class="wrap">
@@ -324,7 +329,7 @@ def page(title, desc, body, path, extra_head="", canonical=True):
 <p>{BRAND} is a free directory. We don't run outings or handle bookings; each shelter sets its own rules. Listings are checked monthly, but details change, so confirm with the shelter before you go.</p>
 <p>Ready to adopt? <a href="https://shelteradoption.com/" rel="noopener">ShelterAdoption</a>, our sister site, lists every shelter near you plus upcoming adoption events.</p>
 <p class="fine">Some shelter locations: &copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, available under the Open Database License. Distances use <a href="https://www.geonames.org/" rel="noopener">GeoNames</a> city data (CC BY 4.0).</p>
-<p>{BRAND} is part of <a href="https://furark.com" rel="noopener">FurArk&trade;</a>, a network of pet sites operated by AltMountain LLC. &copy; {date.today().year} AltMountain LLC. All rights reserved. Scraping or copying this site's content is not allowed; see <a href="/terms/#no-scraping">Terms</a>.</p>
+<p>{BRAND} is part of {FURARK_FOOT}, a network of pet sites operated by AltMountain LLC. &copy; {date.today().year} AltMountain LLC. All rights reserved. Scraping or copying this site's content is not allowed; see <a href="/terms/#no-scraping">Terms</a>.</p>
 </div></footer>
 <script>(function(){{try{{var d={{p:location.pathname,r:document.referrer,w:innerWidth}},s=function(e){{d.e=e;var b=JSON.stringify(d);if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{{type:'application/json'}}));else fetch('/api/hit.php',{{method:'POST',body:b,keepalive:true}});}};s(0);document.addEventListener('click',function(v){{var a=v.target&&v.target.closest?v.target.closest('a[href]'):null;if(!a)return;var h=a.href||'';if(/^(mailto|tel):/i.test(h)||(a.host&&a.host!==location.host&&!/shelter(dayout|adoption)\\.com$/i.test(a.host))){{var b=JSON.stringify({{p:location.pathname,o:h.slice(0,300),w:innerWidth}});if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{{type:'application/json'}}));else fetch('/api/hit.php',{{method:'POST',body:b,keepalive:true}});}}}},true);var once=function(){{s(1);['scroll','click','touchstart','keydown','mousemove'].forEach(function(t){{removeEventListener(t,once,true)}})}};['scroll','click','touchstart','keydown','mousemove'].forEach(function(t){{addEventListener(t,once,{{capture:true,passive:true}})}})}}catch(e){{}}}})();</script>
 </body>
