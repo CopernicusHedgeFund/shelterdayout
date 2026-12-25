@@ -797,5 +797,45 @@
   ],
   "suspects": [],
   "notes": "No copies found. 16 quoted sentences, 3 titles and 3 brand names searched. Judged from result titles and URLs: shelters' and rescues' own sites (green-hill.org, seminolecountyfl.gov, aliverescuememphis), government pages, news, and large directories (adoptapet, petfinder, bestfriends, chewy, guidestar, nokillnetwork) plus unrelated pages (climbing gyms, lifeguard classes, badge plugins, scam-warning articles). sniffspot.com dog-rescue directory appeared for the Greenhill title and PetRescueNearMe brand search; cleared in earlier runs, nothing new, not fetched. A keyword-spam page on nccrd.iitm.ac.in ('golden retriever rescue available dogs') appeared for the Neuse River sentence; generic SEO spam on an unrelated host, no sign of our text or names in the title, not fetched. No page fetched, no tracer run. Brand searches found no site using our names. No email sent."
+ },
+ {
+  "date": "2026-12-25",
+  "sentences_checked": [
+   "Adults 18+; free; Tue & Thu pick-up 9 am-1 pm, return by 3 pm; dogs at shelter 3+ weeks; sign up via online form with volunteer application, photo ID and signed agreement; no dog parks/off-leash areas. (SDO listings/washington-county-humane-society-slinger)",
+   "No-kill shelter and adoption center for cats and dogs at 9 Swallow Road, South Paris (open Fri-Sun 12-4; dogs by appointment). (SDO listings/responsible-pet-care-of-oxford-hills-south-paris)",
+   "Day Trippin' lets people who can't foster or volunteer regularly take a shelter dog out for a few hours; staff match the dog to the handler and provide leash, collar, water bottle and bowl. (SDO listings/brown-county-humane-society-brown-county-animal-shelter-georgetown)",
+   "Slumber PAWties sleepovers (minimum 2 nights, fully vaccinated adult animals) are booked through the sign-up form on the Slumber PAWties page; new fosters need a state-required home inspection. (SDO listings/humane-society-of-northeast-georgia-gainesville)",
+   "Monthly hour-long yoga class, usually Saturday mornings, with adoptable kittens or puppies roaming the room; open to the community, register early (space limited), bring your own mat. (SDO listings/southeast-missouri-pets-humane-society-of-southeast-missouri-cape-girardeau)",
+   "Prospective adopters can take home pets marked with the Staycation logo as a short foster before committing, with HALO matchmakers providing supplies and check-ins; call (602) 971-9222 to start. (SDO listings/halo-animal-rescue-glendale)",
+   "Search engines and other crawlers that identify themselves truthfully and follow the site's robots.txt file may index its public pages so people can find them. (SA terms)",
+   "It takes in stray and surrendered animals, and most animal control shelters also adopt pets out, often for lower fees than private shelters. (SA animal-control-near-me)",
+   "Many shelters offer two-kitten discounts, since kittens adopted in pairs keep each other company and learn good manners from each other. (SA kitten-adoption)",
+   "City and county shelters, humane societies and rescue groups with adoption centers all have dogs of every age and size, and many know each dog's personality well from staff and volunteer notes. (SA rescue-dogs-near-me)",
+   "If they're settling, add short training sessions (sit, name, come), a little alone time so they learn you come back, and a few new places. (SA first-week-with-a-rescue-dog)",
+   "Community members can host an adoptable dog or cat at home on a week-by-week basis to give it a few days' break from shelter life; call the shelter (989-356-4794) to arrange. (SDO listings/huron-humane-society-alpena)",
+   "Alongside rescue it offers affordable training classes, veterinary financial aid and pet help for unhoused neighbors through its HOPE program. (PRN rescue/kitsap-animal-rescue-and-education-kare-silverdale-wa)",
+   "Its adoptable list has mixed-breed dogs and also pairs of birds, and one bonded cockatiel pair is listed at a fee that includes their cage and accessories. (PRN rescue/blue-animal-rescue-inc-philadelphia-pa)",
+   "If you run a rescue listed here, send the correction from an address at your rescue's own domain and include your page's web address. (PRN contact)",
+   "Listings come from government records and each rescue's own website; fees and requirements change, so confirm with the rescue. (PRN rescue/briscoe-animal-resource-center-of-uvalde-uvalde-tx)"
+  ],
+  "titles_checked": [
+   "Huron Humane Society (Alpena, MI): Dog Day Out Program (SDO)",
+   "Kitten Adoption Near Me: Shelters With Kittens in Every State (SA)",
+   "Kitsap Animal Rescue & Education (KARE) (Silverdale, WA) (PRN)"
+  ],
+  "brands_checked": [
+   "ShelterDayOut",
+   "ShelterAdoption",
+   "PetRescueNearMe"
+  ],
+  "suspects": [
+   {
+    "url": "https://support-maine.pages.dev/resources/responsible-pet-care-oxford-hills/",
+    "evidence": "Appeared (title 'Animal Welfare') among results for the quoted Responsible Pet Care of Oxford Hills sentence, alongside the shelter's own listings on petfinder/adoptapet/bestfriends/guidestar. Fetch returned 302 to supportmaine.com (same path); that host never appeared in search results, so it was not opened. Content unverified; single listing at most, no sign of our names.",
+    "tracer_ids": [],
+    "status": "unverified, recheck in a later run"
+   }
+  ],
+  "notes": "No confirmed copies. 16 quoted sentences (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. Results were shelters' own sites, government pages, news, and large directories (adoptapet, petfinder, bestfriends, chewy, guidestar, nokillnetwork, petcurious, michiganvolunteers) plus unrelated pages (Google crawler docs, AKC training, duotrope). One new host, support-maine.pages.dev (redirects to supportmaine.com), surfaced for the Oxford Hills sentence; looks like a Maine resource directory, could not be read this run. No tracer run. Brand searches found no site using our names. No email sent."
  }
 ]
