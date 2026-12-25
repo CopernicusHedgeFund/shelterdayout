@@ -1,5 +1,6 @@
 import { GUIDES } from "./guides.js";
 import { makeEngage } from "./engage.js";
+import { outreachSend } from "./outreach.js";
 // charityrated.com — Cloudflare Worker that renders every page from the D1 database and caches it.
 // Until env.LAUNCHED === "yes" every response carries X-Robots-Tag: noindex (nothing is offered to Google before launch).
 // After launch a profile is indexable only if its row is in the current release (release_rank <= env.RELEASED), so pages are
@@ -717,6 +718,7 @@ async function route(req, env) {
   if (p === "/best-charities-to-donate-to/") return html(await bestPage(env));
   if (p === "/charities-near-me/") return html(await nearMe(env, req));
   if (p === "/api/cities/") { const { rows } = await findCities(env, url.searchParams.get("q"), url.searchParams.get("state"), 10); return new Response(JSON.stringify(rows.map((r) => `${titleCase(r.city)}, ${r.state}`)), { headers: { "content-type": "application/json", "x-robots-tag": "noindex" } }); }
+  if (p === "/api/outreach-send/") return outreachSend(env, req);
   if (p === "/api/suggest/") return new Response(JSON.stringify(await suggest(env, url.searchParams.get("q"))), { headers: { "content-type": "application/json", "x-robots-tag": "noindex" } });
   if (p === "/compare/") return html(await comparePage(env, url.searchParams.get("e")));
   if (p === "/claim/") return req.method === "POST" ? eng().claimStart(req, env) : eng().claimForm(env, String(url.searchParams.get("ein") || "").replace(/\D/g, ""));
@@ -750,7 +752,7 @@ export default {
   async scheduled(ev, env, ctx) { ctx.waitUntil(eng().sendAlerts(env).then((n) => console.log("alerts checked", n))); },
   async fetch(req, env, ctx) {
     const u0 = new URL(req.url);
-    const live = /^\/(claim|follow|api\/follow)\//.test(u0.pathname);
+    const live = /^\/(claim|follow|api\/follow|api\/outreach-send)\//.test(u0.pathname);
     if (req.method !== "GET" && req.method !== "HEAD" && !(req.method === "POST" && live)) return new Response("Method not allowed", { status: 405 });
     if (u0.hostname !== SITE || u0.protocol === "http:") { u0.hostname = SITE; u0.protocol = "https:"; u0.port = ""; return Response.redirect(u0.toString(), 301); }   // one canonical address
     if (live) { let r0; try { r0 = await route(req, env); } catch (e) { console.log("ERR", req.url, e && e.stack); r0 = new Response("Temporary error", { status: 503 }); } r0 = new Response(r0.body, r0); r0.headers.set("cache-control", "no-store"); r0.headers.set("x-robots-tag", "noindex, nofollow"); return r0; }
