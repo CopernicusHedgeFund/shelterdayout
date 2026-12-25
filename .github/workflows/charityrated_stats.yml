@@ -1,0 +1,25 @@
+name: charityrated stats
+# Traffic counts from D1 (people vs bots, by source and page type) plus a Search Console snapshot. Read-only.
+on: { workflow_dispatch: {} }
+permissions: { contents: read, id-token: write }
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - working-directory: charityrated/worker
+        env: { CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}", CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}" }
+        run: |
+          npm i -g wrangler@4 >/dev/null 2>&1
+          sed -i "s/TO-BE-CREATED/377dd9f3-d3c0-48c3-ab3e-ade7df4f40f4/" wrangler.toml
+          for q in "SELECT day, visitor, source, kind, status, n FROM hits ORDER BY day, n DESC" \
+                   "SELECT (SELECT COUNT(*) FROM follows) follows, (SELECT COUNT(*) FROM follows WHERE confirmed=1) confirmed, (SELECT COUNT(*) FROM claims) claims, (SELECT COUNT(*) FROM mail_in) mail_in, (SELECT COUNT(*) FROM mail_out) mail_out"; do
+            echo "QUERY: $q"; wrangler d1 execute charityrated --remote --yes --json --command="$q" | python3 -c "import json,sys; print('ROWS', json.dumps(json.load(sys.stdin)[0]['results']))"
+          done
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/851892333075/locations/global/workloadIdentityPools/github/providers/github
+          service_account: gsc-reader@altmountain-gsc.iam.gserviceaccount.com
+      - run: pip install -q google-auth requests && python3 charityrated/tools/gsc_status.py
