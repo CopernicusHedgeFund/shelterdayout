@@ -607,6 +607,7 @@ async function sitemap(env, path) {
 // ---- traffic counts (no cookies, no personal data): one row per day x page type x visitor type x source ----
 const AI_BOTS = /(GPTBot|OAI-SearchBot|ChatGPT-User|ClaudeBot|Claude-SearchBot|Claude-User|PerplexityBot|Perplexity-User|Google-Extended|Applebot|Bytespider|CCBot|Amazonbot|meta-externalagent)/i;
 const SEARCH_BOTS = /(Googlebot|bingbot|DuckDuckBot|YandexBot|Baiduspider|Slurp)/i;
+const DATACENTER = /(amazon|aws|google cloud|google llc|microsoft|azure|digitalocean|ovh|hetzner|linode|akamai|alibaba|tencent|oracle|vultr|choopa|leaseweb|contabo|m247|datacamp|hostinger|scaleway|ionos|cloudflare|fastly|zenlayer|cogent|psychz|colocrossing|hostroyale|servers\.com|g-core|huawei cloud)/i;
 const OTHER_BOTS = /(bot|crawl|spider|slurp|preview|fetch|curl|wget|python|httpclient|headless|monitor|scan|okhttp|java\/|go-http|axios|node-fetch|lighthouse|pingdom|uptime)/i;
 function visitorKind(req) {
   const ua = req.headers.get("user-agent") || "";
@@ -614,6 +615,11 @@ function visitorKind(req) {
   const a = ua.match(AI_BOTS); if (a) return "ai:" + a[1].toLowerCase();
   const b = ua.match(SEARCH_BOTS); if (b) return "search:" + b[1].toLowerCase();
   if (OTHER_BOTS.test(ua)) return "bot:other";
+  // a real browser sends these; most scripts that claim to be a browser don't
+  const h = req.headers, browserish = h.get("accept-language") && (h.get("sec-fetch-mode") || h.get("sec-ch-ua"));
+  const org = String((req.cf && req.cf.asOrganization) || "");
+  if (DATACENTER.test(org)) return "bot:datacenter";
+  if (!browserish) return "bot:disguised";
   return "human";
 }
 function sourceOf(req) {
@@ -646,6 +652,18 @@ function countHit(env, req, status) {
     if (n >= 40 || Date.now() - lastFlush > 30000) return flushHits(env);
   } catch {}
   return Promise.resolve();
+}
+
+// D1 can briefly refuse work when many uncached pages are crawled at once ("overloaded"): wait and try again, twice
+async function routeRetry(req, env) {
+  for (let i = 0; ; i++) {
+    try { return await route(req, env); }
+    catch (e) {
+      const m = String((e && e.message) || e);
+      if (i >= 2 || !/overloaded|D1_ERROR|Network connection lost|timed out|reset|internal error/i.test(m)) throw e;
+      await new Promise((r) => setTimeout(r, 250 + i * 500 + Math.random() * 250));
+    }
+  }
 }
 
 let E; const eng = () => (E = E || makeEngage({ page, esc, titleCase, charityPath, SITE }));
@@ -711,7 +729,7 @@ export default {
     const cache = caches.default, ku = new URL(req.url); ku.searchParams.set("__v", CACHE_VER); const key = new Request(ku.toString(), { method: "GET" });
     let res = await cache.match(key);
     if (!res) {
-      try { res = await route(req, env); } catch (e) { console.log("ERR", req.url, e && e.stack); res = new Response("Temporary error", { status: 503, headers: { "retry-after": "60" } }); }
+      try { res = await routeRetry(req, env); } catch (e) { console.log("ERR", req.url, e && e.stack); res = new Response("Temporary error", { status: 503, headers: { "retry-after": "60" } }); }
       if (!res) res = new Response(page(env, { title: "Page not found | CharityRated", desc: "", path: new URL(req.url).pathname, body: `<h1>Page not found</h1><p><a href="/search/">Search charities</a></p>`, index: false }), { status: 404, headers: { "content-type": "text/html; charset=utf-8" } });
       res = new Response(res.body, res);
       if (res.status === 200) res.headers.set("cache-control", "public, max-age=3600, s-maxage=86400");
