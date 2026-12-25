@@ -1,6 +1,6 @@
 import { GUIDES } from "./guides.js";
 import { makeEngage } from "./engage.js";
-import { outreachSend } from "./outreach.js";
+import { outreachSend, outreachReplies } from "./outreach.js";
 // charityrated.com — Cloudflare Worker that renders every page from the D1 database and caches it.
 // Until env.LAUNCHED === "yes" every response carries X-Robots-Tag: noindex (nothing is offered to Google before launch).
 // After launch a profile is indexable only if its row is in the current release (release_rank <= env.RELEASED), so pages are
@@ -749,7 +749,7 @@ async function route(req, env) {
 
 export default {
   async email(message, env) { await eng().incoming(message, env); },
-  async scheduled(ev, env, ctx) { ctx.waitUntil(eng().sendAlerts(env).then((n) => console.log("alerts checked", n))); },
+  async scheduled(ev, env, ctx) { ctx.waitUntil(eng().sendAlerts(env).then((n) => console.log("alerts checked", n))); ctx.waitUntil(outreachReplies(env).then((n) => console.log("foundation replies sent on", n))); },
   async fetch(req, env, ctx) {
     const u0 = new URL(req.url);
     const live = /^\/(claim|follow|api\/follow|api\/outreach-send)\//.test(u0.pathname);

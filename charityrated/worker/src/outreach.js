@@ -55,3 +55,22 @@ export async function outreachSend(env, req) {
   }
   return new Response(JSON.stringify(out), { headers: { "content-type": "application/json", "x-robots-tag": "noindex" } });
 }
+
+// Daily check (runs with the site's morning cron): if a foundation replied to hello@charityrated.com, email Ward the reply.
+const WATCH = /@([a-z0-9-]+\.)*(gatesfoundation\.org|macfound\.org|mott\.org|kresge\.org|hluce\.org|hearstfdn\.org|rwjf\.org)\b/i;
+const NOTIFY = "mckinley@copernicushedgefund.com";
+export async function outreachReplies(env) {
+  await env.DB.prepare("CREATE TABLE IF NOT EXISTS kv(k TEXT PRIMARY KEY, v TEXT)").run();
+  const last = Number((await env.DB.prepare("SELECT v FROM kv WHERE k='outreach_seen'").first())?.v || 0);
+  let rows = [];
+  try { rows = (await env.DB.prepare("SELECT id, received, mail_from, subject, body FROM mail_in WHERE id > ? ORDER BY id").bind(last).all()).results || []; } catch { return 0; }
+  let n = 0, max = last;
+  for (const r of rows) {
+    max = Math.max(max, r.id);
+    if (!WATCH.test(r.mail_from || "") && !/under \$100 a year/i.test(r.subject || "")) continue;
+    const text = `A foundation replied to the CharityRated outreach email.\n\nFrom: ${r.mail_from}\nReceived: ${r.received}\nSubject: ${r.subject}\n\n${String(r.body || "").slice(0, 20000)}\n\nReply to them from hello@charityrated.com, or ask Claude to draft the answer.`;
+    try { await env.EMAIL.send({ to: NOTIFY, from: { email: "hello@charityrated.com", name: "CharityRated" }, subject: `Foundation reply: ${r.subject || r.mail_from}`.slice(0, 200), text }); n++; } catch (e) { console.log("NOTIFY ERR", String(e && e.message || e)); return n; }
+  }
+  if (max > last) await env.DB.prepare("INSERT INTO kv(k,v) VALUES('outreach_seen',?) ON CONFLICT(k) DO UPDATE SET v=excluded.v").bind(String(max)).run();
+  return n;
+}
