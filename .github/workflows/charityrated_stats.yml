@@ -1,6 +1,9 @@
 name: charityrated stats
 # Traffic counts from D1 (people vs bots, by source and page type) plus a Search Console snapshot. Read-only.
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      sql: { description: "extra read-only query (optional)", default: "" }
 permissions: { contents: read, id-token: write }
 jobs:
   stats:
@@ -18,6 +21,7 @@ jobs:
                    "SELECT (SELECT COUNT(*) FROM follows) follows, (SELECT COUNT(*) FROM follows WHERE confirmed=1) confirmed, (SELECT COUNT(*) FROM claims) claims, (SELECT COUNT(*) FROM mail_in) mail_in, (SELECT COUNT(*) FROM mail_out) mail_out"; do
             echo "QUERY: $q"; wrangler d1 execute charityrated --remote --yes --json --command="$q" | python3 -c "import json,sys; print('ROWS', json.dumps(json.load(sys.stdin)[0]['results']))"
           done
+          if [ -n "${{ github.event.inputs.sql }}" ]; then echo "QUERY: extra"; wrangler d1 execute charityrated --remote --yes --json --command="${{ github.event.inputs.sql }}" | python3 -c "import json,sys; print('EXTRA', json.dumps(json.load(sys.stdin)[0]['results']))"; fi
       - uses: google-github-actions/auth@v2
         with:
           workload_identity_provider: projects/851892333075/locations/global/workloadIdentityPools/github/providers/github
