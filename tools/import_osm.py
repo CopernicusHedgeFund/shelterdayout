@@ -22,6 +22,7 @@ def tidy_email(e):
     return e if re.match(r"^[^@\s]+@[^@\s]+\.[a-z]{2,}$", e) else ""
 # Organizations that asked to be taken off the sites (data/sweep/removed.json) are never re-added.
 REMOVED = {(r.get("osm") or "") for r in json.loads((SWEEP / "removed.json").read_text())} if (SWEEP / "removed.json").exists() else set()
+REMOVED.discard("")
 existing = {}
 for r in L:
     existing.setdefault(r["state"], []).append((norm(r["org"]), r["city"].lower(), r))
