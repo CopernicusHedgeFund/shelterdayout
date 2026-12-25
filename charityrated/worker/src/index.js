@@ -7,7 +7,7 @@ import { makeEngage } from "./engage.js";
 
 const SITE = "charityrated.com";
 export const INDEXNOW_KEY = "980c09a22558c9e72f6465a8a603e9b0";
-const CACHE_VER = "20";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "21";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -182,7 +182,7 @@ function page(env, { title, desc, path, body, index = true, jsonld = [] }) {
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canon}"><meta name="robots" content="${robots}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:type" content="website">
 <style>${CSS}</style>${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("")}</head><body><div class="progress" aria-hidden="true"></div>
-<header><div class="wrap top"><a class="logo" href="/">Charity<b>Rated</b></a><nav><a href="/best-charities-to-donate-to/">Best charities</a><a href="/charities-near-me/">Near me</a><a href="/states/">States</a><a href="/causes/">Causes</a><a href="/guides/">Guides</a><a href="/how-we-rate/">How we rate</a></nav>
+<header><div class="wrap top"><a class="logo" href="/">Charity<b>Rated</b></a><nav><a href="/best-charities-to-donate-to/">Best charities</a><a href="/charities-near-me/">Near me</a><a href="/states/">States</a><a href="/causes/">Causes</a><a href="/guides/">Guides</a><a href="/how-we-rate/">How we rate</a><a href="/charity-rating-sites-compared/">How we compare</a></nav>
 <form class="sbox" action="/search/"><input name="q" placeholder="Search 1.6M+ charities" aria-label="Search charities"></form></div></header>
 <main class="wrap">${body}</main>
 <footer><div class="wrap">${tracer(path)}CharityRated is free and independent. Ratings are computed from public IRS filings; we never accept payment for a rating. No scraping or copying of this site. Using our ratings, as a person or an AI assistant? Credit CharityRated and link directly to the page you used; our terms require it.
