@@ -7,7 +7,7 @@ import { makeEngage } from "./engage.js";
 
 const SITE = "charityrated.com";
 export const INDEXNOW_KEY = "980c09a22558c9e72f6465a8a603e9b0";
-const CACHE_VER = "23";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "24";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -68,7 +68,7 @@ table{border-collapse:collapse;width:100%;background:#fff}td,th{padding:8px 10px
 .hero{display:flex;gap:26px;align-items:center;flex-wrap:wrap}.hero>svg:first-child{flex:0 0 120px}.hero>div{flex:1 1 320px}.flag{border-left:4px solid #b3412e;padding:8px 12px;background:#fff5f3;margin:8px 0}
 .note{font-size:13px;color:var(--muted)}footer{margin-top:50px;padding:26px 0;border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
 .guide table{margin:12px 0}.guide h2{margin-top:26px}.lst a{display:block;padding:7px 0;border-bottom:1px solid var(--line);text-decoration:none}.cols{columns:3 210px}.cols a{display:block;padding:3px 0}
-@media(max-width:640px){nav,.sbox{display:none}h1{font-size:25px}}
+@media(max-width:640px){.top{flex-wrap:wrap;height:auto;gap:8px;padding-top:10px;padding-bottom:8px}.sbox{margin-left:0;flex:1 1 100%;order:2}.sbox input{width:100%;font-size:16px}nav{order:3;flex:1 1 100%;display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}nav::-webkit-scrollbar{display:none}nav a{flex:0 0 auto;margin:0;padding:7px 12px;border:1px solid var(--line);border-radius:20px;background:var(--brand2);color:var(--brand);font-size:14px;font-weight:600}h1{font-size:25px}}
 .card{transition:transform .25s ease,box-shadow .25s ease}a.card{display:block;text-decoration:none;color:inherit}a.card:hover,.tile:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(27,107,90,.14)}
 .pre{opacity:0;transform:translateY(22px)}.pre.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
 .bar i{transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}html.js :is(.card,.hero,.viz):not(.in) .bar i{transform:scaleX(0)}
