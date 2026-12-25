@@ -136,7 +136,7 @@ function sdo_rescue_clicks(): int {
     foreach (glob(sdo_private() . '/clicks/rescue/*.log') ?: [] as $f) {
         foreach (file($f, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [] as $line) {
             $x = explode("\t", $line); $o = strtolower($x[4] ?? '');
-            if (preg_match('#paylinks\.godaddy\.com|charitygood\.org|\.gov(/|$)|shelterdayout\.com|shelteradoption\.com|chewy\.com|geonames\.org|petinsurancedatabase\.com#', $o)) continue;
+            if (preg_match('#paylinks\.godaddy\.com|charitygood\.org|\.gov(/|$)|shelterdayout\.com|shelteradoption\.com|chewy\.com|geonames\.org|petinsurancedatabase\.com|furark\.com#', $o)) continue;
             $n++;
         }
     }
@@ -198,7 +198,7 @@ function sdo_impact_summary(): array {
         $d = basename($file, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
         foreach (file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [] as $line) {
             $x = explode("\t", $line); $o = strtolower($x[4] ?? '');
-            if (preg_match('#paylinks\.godaddy\.com|charitygood\.org|\.gov(/|$)|shelterdayout\.com|shelteradoption\.com|chewy\.com|geonames\.org|petinsurancedatabase\.com#', $o)) continue;
+            if (preg_match('#paylinks\.godaddy\.com|charitygood\.org|\.gov(/|$)|shelterdayout\.com|shelteradoption\.com|chewy\.com|geonames\.org|petinsurancedatabase\.com|furark\.com#', $o)) continue;
             $days[$d]['clicks_from_rescue'] = ($days[$d]['clicks_from_rescue'] ?? 0) + 1;
         }
     }
