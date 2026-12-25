@@ -8,7 +8,7 @@ import { outreachSend, outreachReplies } from "./outreach.js";
 
 const SITE = "charityrated.com";
 export const INDEXNOW_KEY = "980c09a22558c9e72f6465a8a603e9b0";
-const CACHE_VER = "25";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "26";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -392,7 +392,7 @@ const STATIC = {
   "/about/": ["About CharityRated", "CharityRated is a free, independent charity rating site built on public IRS filings.", `<h1>About CharityRated</h1><p>CharityRated helps donors check any U.S. charity before they give: whether it is legitimate, how healthy its finances are and where its money goes. It covers every IRS-registered 501(c)(3), not just the largest.</p>
 <p>CharityRated is owned and operated by AltMountain LLC, a Colorado company, and was founded by Philip "Ward" McKinley III. It is independent: ratings are free to use, every charity is rated by the same published formula, and we never accept payment for a rating or for a better one.</p>
 <p>Curious how we differ from other charity raters? See <a href="/charity-rating-sites-compared/">how charity rating sites compare</a>.</p>
-<h2>Conflict of interest</h2><p>Our founder also co-founded Charity Good, a small 501(c)(3) charity. Charity Good appears in our database like any other charity and is rated by the same formula, with no adjustment.</p>`],
+<h2>Conflict of interest</h2><p>Our founder also co-founded <a href="https://charitygood.org">Charity Good</a> (charitygood.org), a small 501(c)(3) charity. Charity Good appears in our database like any other charity and is rated by the same formula, with no adjustment.</p>`],
   "/corrections/": ["Request a correction | CharityRated", "How to report an error on a CharityRated charity profile, with the EIN, the figure and a link to the filing. We reply within 10 business days.", `<h1>Request a correction</h1><p>Our figures come straight from IRS filings. If a figure is wrong because the IRS data is wrong or out of date, or if we made an error, email <b>hello@charityrated.com</b> with the charity's EIN, the figure, and a link to the filing that shows the correct number. We review every request and reply within 10 business days.</p><p>We cannot remove a registered charity's public IRS record, but we will always fix a mistake.</p>`],
   "/bot/": ["CharityRatedBot | CharityRated", "About CharityRatedBot, the polite website checker CharityRated uses, and how to opt out.", `<h1>CharityRatedBot</h1><p>CharityRatedBot is the program CharityRated uses to check each charity's own website, about once every three months. It identifies itself as <code>CharityRatedBot/1.0 (+https://charityrated.com/bot/; hello@charityrated.com)</code>.</p>
 <h2>What it does</h2><ul><li>It reads the site's robots.txt first and skips the site if robots.txt disallows CharityRatedBot or all bots.</li><li>It loads only the home page, one request at a time per site, at most once a quarter.</li><li>It records only organization facts: whether the site loads, whether it uses https, and links on the page to the charity's donate page, privacy policy, financials or annual report, and official social media pages.</li></ul>
