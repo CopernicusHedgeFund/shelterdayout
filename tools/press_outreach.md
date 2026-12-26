@@ -12,6 +12,25 @@ programs and make sure they link back to us, reference us"). Your job each run (
 pitches for 12 areas and queue them. Work through all 12 even if it takes a while; save and push after every 4 areas so nothing is lost. The website server sends them from hello@shelterdayout.com on weekdays (max 15 a day) and
 replies come back to the hello@ inbox.
 
+## What works (first pickup, Dec 25 2026; Ward: "this is great, we need to keep doing new releases to local events")
+North Forty News (Fort Collins, CO) ran our Dec 16 pitch "Story idea: Fort Collins shelter seeks dog walkers in early January" as
+"Fort Collins Shelter Dogs Need Walking Partners in the New Year" (Dec 25). It credited ShelterDayOut.com, linked our Fort Collins
+city page and https://shelteradoption.com/events, and sent 107 real visitors in its first two days. Why it worked, so copy it:
+- ONE program and ONE date a reader can act on (a volunteer sign-up window, an adoption event, a day-out day), in the subject line.
+- A "why now" that was true: the next window opened right after New Year's Day.
+- Short, factual, ready to print, with our page as the place to sign up.
+So: every run, lead as many pitches as possible with a dated, local, actionable item from step 1 (an adoption event in the next 21
+days, a program's sign-up window or orientation date, a seasonal day-out like holiday sleepovers). Only use dates that the
+shelter's own page states. Generic "these shelters have programs" pitches come last.
+
+## Coverage check (every run, before step 1)
+Read the newest traffic snapshot: `gh api "repos/CopernicusHedgeFund/shelterdayout/contents/data/traffic_live.json?ref=traffic-data" -H "Accept: application/vnd.github.raw"`
+and look at each site's people_sources.other_sites. Any news outlet's domain there that is not yet in data/outreach/press_wins.json
+is a new pickup: find the article with WebSearch ("site:<domain> ShelterDayOut" or "site:<domain> shelter dogs"), and append
+{"date_found","outlet","domain","city","state","title","url","visitors_first_seen"} to data/outreach/press_wins.json.
+An outlet that covered us (listed in press_wins.json) may get a NEW pitch after 60 days instead of 180, only with a new dated
+item for its area, and the pitch should thank them in one line for the earlier story.
+
 ## Keep it from being too much (Ward, Dec 3, 2026: "i dont want it to be too much")
 - No outlet gets more than one pitch in 180 days, and no area is pitched more than once in 180 days.
 - An area that was pitched before (any date in data/outreach/press_log.json) is pitched again only when there is something new
