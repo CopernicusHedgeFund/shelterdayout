@@ -398,5 +398,22 @@
   "state": "down",
   "emailed": false,
   "note": "ShelterAdoption Dec 20 32 at 71.22 (1 click), Dec 21 29 at 70.59, Dec 22 35 at 62.74; incomplete Dec 23 49 at 67.94, Dec 24 32 at 67.5. No sign of recovery. The 21-day email went out Dec 22; not repeated. ShelterDayOut clicks 22, 15, 24 on Dec 20 to 22, average 20.33 a day, above the 15 line; impressions 563, 639, 720 (incomplete Dec 23 718 with 9 clicks, Dec 24 473 with 14 clicks), drop rule not met (40 percent line 159.31). No Google email due today. Mail health: newest completed inbox run (02:36 UTC Dec 25) shows pipe_errors 0, failed_kept 0, pipe_errors_all_time 24 (unchanged); 10 received and 2 queued in the last 24 hours. Mail is healthy, no mail alert."
+ },
+ {
+  "date": "2026-12-25",
+  "window": "2026-12-21..2026-12-23",
+  "adopt": {
+   "impr_3d": 37.67,
+   "pos_3d": 67.01,
+   "clicks_3d": 0
+  },
+  "dayout": {
+   "impr_3d": 692.33,
+   "pos_3d": 11.82,
+   "clicks_3d": 48
+  },
+  "state": "down",
+  "emailed": false,
+  "note": "ShelterAdoption Dec 21 29 at 70.59, Dec 22 35 at 62.74, Dec 23 49 at 67.94; incomplete Dec 24 49 at 65.84, Dec 25 27 at 73.7 (1 click). No sign of recovery. The 21-day email went out Dec 22; not repeated. ShelterDayOut clicks 15, 24, 9 on Dec 21 to 23, average 16 a day, just above the 15 line; impressions 639, 720, 718 (incomplete Dec 24 689 with 21 clicks, Dec 25 276 with 15 clicks), drop rule not met (40 percent line 182.11). No Google email due today. Mail health: newest completed inbox run (02:36 UTC Dec 26) shows pipe_errors 0, failed_kept 0, pipe_errors_all_time 24 (unchanged); 13 received and 4 queued in the last 24 hours. Mail is healthy, no mail alert."
  }
 ]
