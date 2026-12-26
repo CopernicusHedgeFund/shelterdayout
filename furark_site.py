@@ -27,6 +27,13 @@ m = re.search(r"([\d,]+) dog and cat rescue groups", (ROOT / "dist_rescue" / "ll
 if m: rescues = int(m.group(1).replace(",", ""))
 nstates = len(STATES)
 
+TRACK = ("<script>(function(){try{var d={p:location.pathname,r:document.referrer,w:innerWidth},post=function(o){var b=JSON.stringify(o);"
+         "if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{type:'application/json'}));else fetch('/api/hit.php',{method:'POST',body:b,keepalive:true})},"
+         "s=function(e){d.e=e;post(d)};s(0);document.addEventListener('click',function(v){var a=v.target&&v.target.closest?v.target.closest('a[href]'):null;if(!a)return;var h=a.href||'';"
+         "if(/^(mailto|tel):/i.test(h)||(a.host&&a.host!==location.host))post({p:location.pathname,o:h.slice(0,300),w:innerWidth})},true);"
+         "var ev=['scroll','click','touchstart','keydown','mousemove'],once=function(){s(1);ev.forEach(function(t){removeEventListener(t,once,true)})};"
+         "ev.forEach(function(t){addEventListener(t,once,{capture:true,passive:true})})}catch(e){}})();</script>")
+
 SITES = [
     ("ShelterDayOut", "https://shelterdayout.com/", "Take a shelter dog out for the day", "#ff7a59",
      f"{fmt(programs)} shelters with day-out, sleepover and hiking-buddy programs.", "states/{s}/"),
@@ -122,7 +129,7 @@ footer{{border-top:1px solid #eee;padding:22px 0 30px;color:var(--muted);font-si
 <p>&copy; {YEAR} AltMountain LLC. FurArk&trade; is a trademark of AltMountain LLC.</p>
 </div></footer>
 <script>(function(){{var s=document.getElementById('st'),g=document.getElementById('go').querySelectorAll('a');s.addEventListener('change',function(){{for(var i=0;i<g.length;i++){{if(s.value){{g[i].href=g[i].getAttribute('data-base')+s.value+'/';g[i].style.display='inline-block';}}else{{g[i].style.display='none';}}}}}});}})();</script>
-</body></html>"""
+{TRACK}</body></html>"""
 
 if OUT.exists(): shutil.rmtree(OUT)
 OUT.mkdir()
@@ -140,6 +147,15 @@ try:
     Image.open(io.BytesIO(_png)).save(OUT / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
 except Exception as _e:
     print("icon png/ico skipped:", _e)
+# Visit counter files (Dec 26, 2026): furark.com counts under site key "furark" in the shared private folder.
+_src = ROOT / "src" / "api"; (OUT / "api").mkdir(exist_ok=True)
+_lib = (_src / "_lib.php").read_text(); _a = _lib.index("function sdo_site(): string {"); _b = _lib.index("}", _a) + 1
+(OUT / "api" / "_lib.php").write_text(_lib[:_a] + "function sdo_site(): string {\n    return 'furark';   // this copy serves furark.com only\n}" + _lib[_b:])
+_hit = (_src / "hit.php").read_text()
+_own = "if (in_array($ref, ['shelterdayout.com', 'shelteradoption.com'], true) && $ref === strtolower(preg_replace('/^www\\./', '', (string)($_SERVER['HTTP_HOST'] ?? '')))) $ref = '';"
+assert _own in _hit, "hit.php changed"
+(OUT / "api" / "hit.php").write_text(_hit.replace(_own, "if ($ref === strtolower(preg_replace('/^www\\./', '', (string)($_SERVER['HTTP_HOST'] ?? '')))) $ref = '';"))
+(OUT / "api" / ".htaccess").write_text("<FilesMatch \"^_\">\n  Require all denied\n</FilesMatch>\n")
 (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\n\nSitemap: https://furark.com/sitemap.xml\n")
 (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                  f'<url><loc>https://furark.com/</loc><lastmod>{date.today().isoformat()}</lastmod></url></urlset>\n')
