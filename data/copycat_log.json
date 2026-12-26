@@ -837,5 +837,45 @@
    }
   ],
   "notes": "No confirmed copies. 16 quoted sentences (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. Results were shelters' own sites, government pages, news, and large directories (adoptapet, petfinder, bestfriends, chewy, guidestar, nokillnetwork, petcurious, michiganvolunteers) plus unrelated pages (Google crawler docs, AKC training, duotrope). One new host, support-maine.pages.dev (redirects to supportmaine.com), surfaced for the Oxford Hills sentence; looks like a Maine resource directory, could not be read this run. No tracer run. Brand searches found no site using our names. No email sent."
+ },
+ {
+  "date": "2026-12-26",
+  "sentences_checked": [
+   "Registered volunteers join off-site group walks; approved fosters can take a dog on an afternoon Doggy Day Out field trip or home for a 2-3 night sleepover. (SDO acadiana-animal-aid-carencro)",
+   "Doggie Entourage: take an approved dog out for a couple of hours during adoption hours (Mon-Sat 11am-6pm) ... (SDO spca-serving-erie-county-west-seneca)",
+   "Members of the public fill out the shelter's Doggy Day Trip/Slumber Party application through the Foster Coordinator ... (SDO queen-anne-s-county-animal-services-queenstown)",
+   "Fill out the Borrowed Buddy application on ShelterLuv, then call 321-567-3615 ... (SDO spca-of-brevard-titusville)",
+   "Offers bottle-feeder, short-term transport (2-4 weeks) and 2-week foster-to-adopt fostering; no day-out program. (SDO lafayette-animal-shelter-and-care-center-lafayette)",
+   "Non-profit licensed shelter at 27796 John R Rd, Madison Heights; open Mon-Fri 11-5 (Wed to 6:30), Sat 12-3. (SDO animal-welfare-society-of-southeastern-michigan-madison-heights)",
+   "A shelter pet adoption checklist: what to bring to the shelter, what to have at home, and questions to ask before you adopt. (SA /guides/)",
+   "Adoption fees are set by each shelter and vary with the animal's age and type, the shelter, and the time of year. (SA /adoption-fees/)",
+   "Every shelter cat is a rescue cat: a stray, a cat whose owner could not keep it, or a kitten born outdoors. (SA /rescue-cats-near-me/)",
+   "Call the shelter if you're worried about growling, snapping, not eating for more than a day or two, or anything else. (SA /first-week-with-a-rescue-dog/)",
+   "If you travel often, rent with restrictions or aren't sure about a long-term pet, fostering or day outs are a great way to help and learn. (SA /fostering-vs-adopting/)",
+   "ShelterAdoption isn't affiliated with this shelter and doesn't handle adoptions. Hours, fees and requirements are set by the shelter and can change, so confirm before you visit. (SA shelter pages)",
+   "Most dogs come from families that gave them up, bad living situations or strays, and are treated and rehabilitated in foster homes. (PRN boxer-luv-rescue-phoenix-az)",
+   "... most foster-based rescues adopt to homes within a few hours' drive, and each rescue's page says which area it serves. (PRN /new-jersey/jersey-city/)",
+   "It pulls hounds from Tulsa-area shelters, strays, rural areas and owner surrenders, covers all vet care and supplies for fosters ... (PRN helpless-hounds-dog-rescue-tulsa-ok)",
+   "Dogs come from shelter partners in the South, and matches are made by temperament rather than first come, first served. (PRN jezzie-s-place-rescue-canaan-nh)"
+  ],
+  "titles_checked": [
+   "Shelter Dog Day-Out Programs in the U.S.: December 2026 Report (SDO)",
+   "Your First Week With a Rescue Dog: A Day-by-Day Guide (SA)",
+   "Animal Rescues in Nebraska: 26 Dog & Cat Rescue Groups (PRN)"
+  ],
+  "brands_checked": [
+   "ShelterDayOut",
+   "ShelterAdoption",
+   "PetRescueNearMe"
+  ],
+  "suspects": [
+   {
+    "url": "https://findanimalrescue.pages.dev/states/nebraska/",
+    "evidence": "Surfaced for the PRN Nebraska title search. Read in full: 'Find Animal Rescue' (canonical findanimalrescue.com, built with Hugo). Lists 23 Nebraska rescues by name and city only, no descriptions, own intro text, no mention of our brands. Name overlap is expected from public data (IRS/petfinder); no copied passages. Reader returns converted text, so invisible marks could not be checked; tracer not run (no copied text to test).",
+    "tracer_ids": [],
+    "status": "not a copy; watch if it adds descriptions"
+   }
+  ],
+  "notes": "No confirmed copies. 16 quoted sentences (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. Results were shelters' own sites, government pages, news, and large directories/publishers (adoptapet, petfinder, bestfriends, chewy, maddiesfund, aspca, humaneworld, sniffspot, findpet, idealist, nokillnetwork). Brand searches found no site using our names. support-maine.pages.dev from the previous run did not surface again. No email sent."
  }
 ]
