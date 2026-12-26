@@ -663,8 +663,16 @@ function visitorKind(req) {
   const org = String((req.cf && req.cf.asOrganization) || "");
   if (DATACENTER.test(org)) return "bot:datacenter";
   if (!browserish) return "bot:disguised";
+  // a person doesn't open 40+ pages in 10 minutes; a scraper with browser headers does (IP kept in memory only, never stored)
+  const ip = h.get("cf-connecting-ip") || "", now = Date.now();
+  if (ip) {
+    let r = FAST.get(ip); if (!r || now - r.t > 600000) { r = { t: now, n: 0 }; FAST.set(ip, r); }
+    if (++r.n > 40) return "bot:fast";
+    if (FAST.size > 20000) FAST.clear();
+  }
   return "human";
 }
+const FAST = new Map();
 function sourceOf(req) {
   let h = ""; try { h = new URL(req.headers.get("referer") || "").hostname.replace(/^www\./, ""); } catch {}
   if (!h) return "direct";
