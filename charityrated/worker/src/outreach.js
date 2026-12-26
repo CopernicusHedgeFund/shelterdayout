@@ -68,6 +68,7 @@ export async function outreachReplies(env) {
   for (const r of rows) {
     max = Math.max(max, r.id);
     if (!WATCH.test(r.mail_from || "") && !/under \$100 a year/i.test(r.subject || "")) continue;
+    if (/^(automatic reply|auto(matic)?[- ]?reply|out of (the )?office)/i.test(r.subject || "") || /postmaster@|mailer-daemon@/i.test(r.mail_from || "")) continue;
     const text = `A foundation replied to the CharityRated outreach email.\n\nFrom: ${r.mail_from}\nReceived: ${r.received}\nSubject: ${r.subject}\n\n${String(r.body || "").slice(0, 20000)}\n\nReply to them from hello@charityrated.com, or ask Claude to draft the answer.`;
     try { await env.EMAIL.send({ to: NOTIFY, from: { email: "hello@charityrated.com", name: "CharityRated" }, subject: `Foundation reply: ${r.subject || r.mail_from}`.slice(0, 200), text }); n++; } catch (e) { console.log("NOTIFY ERR", String(e && e.message || e)); return n; }
   }
