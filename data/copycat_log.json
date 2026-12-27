@@ -877,5 +877,51 @@
    }
   ],
   "notes": "No confirmed copies. 16 quoted sentences (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. Results were shelters' own sites, government pages, news, and large directories/publishers (adoptapet, petfinder, bestfriends, chewy, maddiesfund, aspca, humaneworld, sniffspot, findpet, idealist, nokillnetwork). Brand searches found no site using our names. support-maine.pages.dev from the previous run did not surface again. No email sent."
+ },
+ {
+  "date": "2026-12-27",
+  "sentences_checked": [
+   "Sleepover Program (providenceac.org/sleepover-program/): for interested adopters, adult dogs, 1-3 days Tue-Sun; ask at the Adoption Center. (SDO providence-animal-center-media)",
+   "Hour-long sessions booked online at palnv.org/reservations ($10/hr Wed-Thu, $12/hr Fri-Sun; walk-ins if space); children 8+ only. (SDO rescued-treasures-cat-cafe-by-palnv-las-vegas)",
+   "No day-out program found on its foster, engage or home pages (foster includes short-term stress-relief breaks of days to weeks for trained foster volunteers). (SDO humane-society-for-southwest-washington-vancouver)",
+   "Book a lounge visit online: $20 per person for a 55-minute hour with a soft drink; guests 12+, one adult per 2 minors; cat yoga also offered. (SDO the-catcade-chicago)",
+   "Monthly hour-long yoga class, usually Saturday mornings, with adoptable kittens or puppies roaming the room; open to the community, register early (space limited), bring your own mat. (SDO southeast-missouri-pets-humane-society-of-southeast-missouri-cape-girardeau)",
+   "Shelters near here with a day-out program you can sign up for now (SDO saunders-county-lost-pets-pet-rescue-wahoo)",
+   "Many trainers talk about the \"3-3-3\" pattern: about 3 days to decompress, 3 weeks to learn the routine and 3 months to feel at home. (SA how-to-adopt-a-dog)",
+   "Humane societies and SPCAs are usually independent local nonprofits, despite the shared names: the Humane Society of the United States and the ASPCA don't run local shelters. (SA humane-society-near-me)",
+   "Every shelter cat is a rescue cat: a stray, a cat whose owner could not keep it, or a kitten born outdoors. (SA rescue-cats-near-me)",
+   "Shelter fees for puppies are often higher than for adult dogs, but they include spay or neuter, vaccines and a microchip, which cost far more separately. (SA puppy-adoption)",
+   "It takes in stray and surrendered animals, and most animal control shelters also adopt pets out, often for lower fees than private shelters. (SA animal-control-near-me)",
+   "Shelters usually adopt out kittens at about 8 weeks old and 2 pounds, once they're old enough to be spayed or neutered. (SA kitten-adoption)",
+   "The group says it has placed over 100 dogs in homes across the United States and southern Canada, and it adopts to the continental US and Southern Ontario. (PRN all-hounds-on-deck-rescue-monroe-la)",
+   "For about 12 years it has fed and trapped-neutered-returned feral colonies, and it brings friendly cats and kittens off the street to socialize and place for adoption. (PRN florida/margate)",
+   "Kittens live with foster volunteers until they are ready to be adopted, and the group lists its available kittens and young cats with ages and descriptions. (PRN kitten-tales-rescue-merced-ca)",
+   "Then look at the rescues nearby and across Maine: most foster-based rescues adopt to homes within a few hours' drive, and each rescue's page says which area it serves. (PRN maine/berwick)"
+  ],
+  "titles_checked": [
+   "Dog Day Out Near Me: Borrow (or 'Rent') a Shelter Dog for the Day, Free (SDO)",
+   "Animal Shelters Near Me: Adopt a Dog or Cat (4,063 Shelters) (SA)",
+   "Pet Rescue Near Me: Find Dog & Cat Rescue Groups (PRN)"
+  ],
+  "brands_checked": [
+   "ShelterDayOut",
+   "ShelterAdoption",
+   "PetRescueNearMe"
+  ],
+  "suspects": [
+   {
+    "url": "https://dog.rescueshelter.com/Virginia",
+    "evidence": "Surfaced for the PRN Maine/Berwick sentence. Read: Rescue Me! / RescueShelter.com long-running dog rescue directory. No matching sentence, no mention of our brands; its own listing text (with character substitution). Not a copy.",
+    "tracer_ids": [],
+    "status": "not a copy"
+   },
+   {
+    "url": "https://darkanswers-com-frontend.pages.dev/find-animal-rescue-organizations-near-me",
+    "evidence": "Surfaced for the PRN title search. Read in full: DarkAnswers.com generic advice article (Feb 2026), no listings, no matching text, no brand mentions. Not a copy.",
+    "tracer_ids": [],
+    "status": "not a copy"
+   }
+  ],
+  "notes": "No confirmed copies. 16 quoted sentences (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. No exact-phrase hits; results were shelters' own sites, government pages, news, and large directories/publishers (aspca, bestfriends, petfinder, adoptapet, chewy, petmd, sniffspot, humaneworld, idealist). Brand searches found no site using our names. findanimalrescue.pages.dev from the previous run did not surface. Tracer not run (no copied text). No email sent."
  }
 ]
