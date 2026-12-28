@@ -923,5 +923,45 @@
    }
   ],
   "notes": "No confirmed copies. 16 quoted sentences (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. No exact-phrase hits; results were shelters' own sites, government pages, news, and large directories/publishers (aspca, bestfriends, petfinder, adoptapet, chewy, petmd, sniffspot, humaneworld, idealist). Brand searches found no site using our names. findanimalrescue.pages.dev from the previous run did not surface. Tracer not run (no copied text). No email sent."
+ },
+ {
+  "date": "2026-12-28",
+  "sentences_checked": [
+   "Donation $15 per group with Hawaii ID, $35 non-residents; enclosed vehicle, one dog per vehicle, no resident pets; safety briefing at pickup. (SDO listings/hawaii-island-humane-society-keaau-shelter-keaau)",
+   "Through the foster program, take a shelter dog out for a few hours (car ride, park walk, pup cup) or home for one night or longer; contact FosterCare@hswcmd.org. 13011 Maugansville Rd, Hagerstown. (SDO listings/humane-society-of-washington-county-hagerstown)",
+   "Small police kennel at 601 Cummins St holds stray dogs up to three days; does not house cats or other animals. (SDO listings/tecumseh-police-department-animal-shelter-tecumseh)",
+   "Kindness on the Go: day-foster an adult shelter dog for an hour up to a full day, no appointment needed after signing up through the foster application; leash, harness and itinerary provided at pickup in Carrollton. (SDO listings/operation-kindness-carrollton)",
+   "Stop in during business hours, pick a dog and fill out quick paperwork; your own pet needs a meet and greet and proof of vaccines. (SDO listings/humane-society-of-whitley-county-columbia-city)",
+   "The Groton Animal Facility is behind the Groton Town Police Station, and adoptable animals are listed on Petfinder. (SDO listings/town-of-groton-animal-control-groton)",
+   "Maryland SPCA runs Couch Crashers short-term foster (1-3 nights, adult dogs 40+ lbs); Dog's Day Out outings for trained Dog Deputy volunteers: Day trip, Sleepover. (SA shelters/maryland-spca-baltimore)",
+   "Metro East Humane Society - Highland runs Dogventures: Take a shelter dog out for a few hours (walks, hikes, dog-friendly outings); Pawjama Parties sleepovers also listed. (SA shelters/metro-east-humane-society-highland-highland)",
+   "Good Shepherd Humane Society runs Pawjama Program and Doggie Field Trip: Sleepovers, weekend fostering, day field trips. (SA shelters/good-shepherd-humane-society-eureka-springs)",
+   "Shelters often waive or cut adoption fees when they're full, around holidays, and during national events like Clear the Shelters. (SA fee-waived-adoption-events)",
+   "We list 4,063 shelters, humane societies and SPCAs across the country, link to each shelter's own adoptable animals, and gather upcoming adoption events. (SA about)",
+   "In the future we may earn a small commission that helps keep ShelterAdoption running, and this note will say so when that happens. (SA shop)",
+   "KittyKind is a nonprofit cat rescue in Manhattan, New York City, that runs an adoption center inside the Petco at Union Square alongside a foster program. (PRN rescue/kittykind-new-york-ny)",
+   "Adoption fees: Puppies under 6 months $400 and up; puppies 6 months to 1 year $350; adults 1 to 7 years $300; seniors or medical 7+ years $250; cats and kittens $125. (PRN rescue/pitties-and-purrs-rescue-inc-dundalk-md)",
+   "Send its application, expect a phone or video call and a reference check, then meet the dog with its foster family or at an adoption event. (PRN dog-rescues/new-mexico)",
+   "The group holds Pennsylvania kennel license 13419 and lists adult dogs, bonded pairs and cats on its available animals page. (PRN rescue/finding-shelter-animal-rescue-norristown-pa)"
+  ],
+  "titles_checked": [
+   "Doggy Day Out Near Me: Shelter Dog Day Out Programs in Every State (SDO)",
+   "How Much Does It Cost to Adopt a Dog or Cat? Shelter Adoption Fees Explained (SA)",
+   "Pet Rescue Near Me: Find Dog & Cat Rescue Groups (PRN)"
+  ],
+  "brands_checked": [
+   "ShelterDayOut",
+   "ShelterAdoption",
+   "PetRescueNearMe"
+  ],
+  "suspects": [
+   {
+    "url": "https://animal-shelters.regionaldirectory.us/",
+    "evidence": "Surfaced for the ShelterAdoption brand search. Read: RegionalDirectory.us state-by-state shelter directory (copyright 2010-2026), landing page only, no listing descriptions, no mention of our brands, FurArk or day-out programs. Long-standing independent directory; not a copy.",
+    "tracer_ids": [],
+    "status": "not a copy"
+   }
+  ],
+  "notes": "No confirmed copies. 16 quoted sentences (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. No exact-phrase hits; results were shelters' own sites, government pages, news, and large directories/publishers (adoptapet, petfinder, aspca, bestfriends, chewy, petmd, catster, idealist, guidestar). darkanswers pages.dev article surfaced again for the PRN title (cleared 2026-12-27). Tracer not run (no copied text). No email sent."
  }
 ]
