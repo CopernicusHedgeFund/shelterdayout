@@ -449,5 +449,22 @@
   "state": "down",
   "emailed": false,
   "note": "ShelterAdoption Dec 23 49 at 67.94, Dec 24 49 at 65.84, Dec 25 59 at 65.66 (1 click); incomplete Dec 26 74 at 64.99, Dec 27 54 at 61.52. No sign of recovery. The 21-day email went out Dec 22; not repeated. ShelterDayOut clicks 9, 21, 23 on Dec 23 to 25, average 17.67 a day, above the 15 line; impressions 718, 689, 580 (incomplete Dec 26 848 with 34 clicks, Dec 27 424 with 14 clicks), drop rule not met (40 percent line 231.71). No Google email due today. Mail health: the newest completed inbox run (02:36 UTC Dec 28) skipped itself because the mail server answered with a web page instead of data four times in a row (logged as 'server busy, skipping this run'), so it printed no counts; the run before it (01:36 UTC Dec 28) shows pipe_errors 0, failed_kept 0, pipe_errors_all_time 24 (unchanged); 5 received and 3 queued in the last 24 hours. No mail alert; tomorrow's run should check that the skip did not repeat."
+ },
+ {
+  "date": "2026-12-28",
+  "window": "2026-12-24..2026-12-26",
+  "adopt": {
+   "impr_3d": 60.67,
+   "pos_3d": 65.44,
+   "clicks_3d": 1
+  },
+  "dayout": {
+   "impr_3d": 705.67,
+   "pos_3d": 15.16,
+   "clicks_3d": 78
+  },
+  "state": "down",
+  "emailed": false,
+  "note": "ShelterAdoption Dec 24 49 at 65.84, Dec 25 59 at 65.66 (1 click), Dec 26 74 at 64.99; incomplete Dec 27 91 at 61.85 (2 clicks), Dec 28 89 at 65.79. Impressions creeping up from a very low base, position unchanged; no recovery. The 21-day email went out Dec 22; not repeated. ShelterDayOut clicks 21, 23, 34 on Dec 24 to 26, average 26 a day, above the 15 line; impressions 689, 580, 848 (incomplete Dec 27 749 with 33 clicks, Dec 28 484 with 18 clicks), drop rule not met (40 percent line 253.83). No Google email due today. Mail health: newest completed inbox run (02:36 UTC Dec 29) shows pipe_errors 0, failed_kept 0, pipe_errors_all_time 24 (unchanged); 20 received and 6 queued in the last 24 hours. Yesterday's 'server busy' skip did not repeat in the last two runs. Mail is healthy, no mail alert."
  }
 ]
