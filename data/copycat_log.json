@@ -963,5 +963,45 @@
    }
   ],
   "notes": "No confirmed copies. 16 quoted sentences (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. No exact-phrase hits; results were shelters' own sites, government pages, news, and large directories/publishers (adoptapet, petfinder, aspca, bestfriends, chewy, petmd, catster, idealist, guidestar). darkanswers pages.dev article surfaced again for the PRN title (cleared 2026-12-27). Tracer not run (no copied text). No email sent."
+ },
+ {
+  "date": "2026-12-29",
+  "sentences_checked": [
+   "Site notes a fire made the Lombard building uninhabitable (Nov 2026); cats moved to other care locations; visits by appointment. (SDO listings/cat-guardians-lombard)",
+   "County shelter at 702 FM 289, Comfort, TX 78013; holds animals for adoption and runs off-site adoption events and PetFest. (SDO listings/kendall-county-animal-shelter-comfort)",
+   "Visitors can book time in the cat lounge with adoptable cats for $15 per adult per hour ($10 per child), and walk-ins are welcome when space allows. (SDO listings/avocato-catf-and-adoption-center-farmington-hills)",
+   "Website offline: its old site (nwkasgoodland.webs.com) no longer exists and no official replacement was found (November 2026). (SDO listings/northwest-kansas-animal-shelter-goodland)",
+   "Cat lounge at 1001 E Fayette St / 223 S Crouse St with adoptable CNY Cat Coalition cats; $8 per half hour, $11.50 per hour or $20 unlimited. (SDO listings/luna-cat-cafe-with-cny-cat-coalition-syracuse)",
+   "Anderson's city animal shelter at 613 Dewey St is operated by the Animal Protection League (APL). (SDO listings/animal-care-and-control-anderson)",
+   "If you travel often, rent with restrictions or aren't sure about a long-term pet, fostering or day outs are a great way to help and learn. (SA fostering-vs-adopting)",
+   "Adoption fees are set by each shelter and vary with the animal's age and type, the shelter, and the time of year. (SA adoption-fees)",
+   "Open your website editor and go to the page where you want the badge (your adoption page, volunteer page or footer are great spots). (SA badge)",
+   "Start your cat in one quiet room with food, water, a litter box and a hiding spot, then open up the house over days or weeks. (SA how-to-adopt-a-cat)",
+   "Search by city or state or browse shelters by county, then call and ask what they need most this month. (SA help-shelter-animals)",
+   "A thick bed, rugs on slippery floors, a ramp or steps for the couch or car, and short, regular walks go a long way. (SA adopting-a-senior-dog)",
+   "Then look at the rescues nearby and across Pennsylvania: most foster-based rescues adopt to homes within a few hours' drive, and each rescue's page says which area it serves. (PRN pennsylvania/wexford)",
+   "It is based in Southern California with helpers across the country and says it has assisted more than 175 Cornish Rex in need. (PRN california/glendale)",
+   "It started by reducing feral and free-roaming cat numbers through trap-neuter-return and now also works with local rescues to find foster homes and forever homes for cats in crisis. (PRN foster/minnesota)",
+   "Ivy's Ark Pet Rescue, Wexford PA (name search; PRN rescue/ivy-s-ark-pet-rescue-wexford-pa)"
+  ],
+  "titles_checked": [
+   "Dog Day Out Near Me: Borrow (or 'Rent') a Shelter Dog for the Day, Free (SDO)",
+   "Pet Adoption Checklist: What to Bring and What to Buy (SA)",
+   "Pet Rescue Near Me: Find Dog & Cat Rescue Groups (PRN)"
+  ],
+  "brands_checked": [
+   "ShelterDayOut",
+   "ShelterAdoption",
+   "PetRescueNearMe"
+  ],
+  "suspects": [
+   {
+    "url": "https://sniffspot.com/dog-rescues/hearne-tx",
+    "evidence": "Sniffspot dog-rescue directory pages (hearne-tx, elko-ga, others) surfaced for the PRN Wexford sentence. Read hearne-tx (served the national list) and elko-ga: our sentence not present, no SDO/SA/PRN names or links; rescue blurbs are the rescues' own wording; 'sponsored by Sniffspot'. Cleared before (2026-12). Pages too long for full text, so no tracer run.",
+    "tracer_ids": [],
+    "status": "not a copy"
+   }
+  ],
+  "notes": "No confirmed copies. 16 sentence checks (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. No exact-phrase hits; results were shelters' own sites, government pages, news, and large directories/publishers (adoptapet, petfinder, chewy, catster, akc, bestfriends, aspca, petcurious, rescueme). dog.rescueshelter.com and darkanswers pages.dev surfaced again (both cleared earlier). No email sent."
  }
 ]
