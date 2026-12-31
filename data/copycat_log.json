@@ -1036,5 +1036,45 @@
   ],
   "suspects": [],
   "notes": "No confirmed copies and no suspects worth fetching. 16 sentence checks (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. No exact-phrase hits; results were shelters' own sites, government pages, news, and large directories/publishers (adoptapet, petfinder, bestfriends, aspca, chewy, catster, petmd, animalleague, guidestar). Previously cleared sites seen again: darkanswers pages.dev, getbuddy, halepetdoor, nokillnetwork, petcurious. New generic hits (trendhunter, iheartdogs) were unrelated articles/app pages, not our text. No email sent."
+ },
+ {
+  "date": "2026-12-31",
+  "sentences_checked": [
+   "Darbster volunteers (under the foster program) sign up online to take a dog from the Chichester ranch on a short outing such as a beach or dog-friendly shop; dogs may not meet other dogs on trips. (SDO listings/darbster-doggy-darbster-foundation-chichester)",
+   "Leitchfield, KY · about 23 miles · On-site dog walking, playtime, cat socializing, reading to animals (SDO listings/breckinridge-county-animal-shelter-hardinsburg)",
+   "No dog parks, leash at all times, no meeting your pets; kids under 18 may join with prior notice. (SDO listings/humane-animal-partners-wilmington-campus-wilmington)",
+   "'Borrow a Dog' outings are for regular trained volunteers only, using a weekly list of eligible dogs; dogs must return 15 min before closing. (SDO listings/city-of-bloomington-animal-care-and-control-animal-shelter-bloomington)",
+   "Dog rescue facility on the grounds of the Natchitoches Parish Detention Center, where selected inmates care for and train the dogs; cats are placed through foster homes. (SDO listings/natchitoches-humane-society-natchitoches)",
+   "Still not on the city site as of Nov 2026 (only on-site Paw Park dog walking and regular fostering), so call or visit to ask how to sign up. (SDO listings/kurth-memorial-animal-services-lufkin)",
+   "Most shelters ask for a photo ID, a short application and a meet-and-greet, and the fee usually covers spay or neuter, vaccines and a microchip. (SA shelters/the-a-r-k-humane-society-ltd-lacon)",
+   "Animal control is a city or county service that takes in strays; humane societies are nonprofits, though some run the local shelter under contract. (SA humane-society-near-me)",
+   "Start your cat in one quiet room with food, water, a litter box and a hiding spot, then open up the house over days or weeks. (SA how-to-adopt-a-cat)",
+   "Check your county or city animal shelter first, in person if you can, plus nearby humane societies. (SA animal-control-near-me)",
+   "In the future we may earn a small commission that helps keep ShelterAdoption running, and this note will say so when that happens. (SA shop)",
+   "86 adoption days, open houses and fee-waived events at animal shelters in January 2027, by state. (SA events/2027-01)",
+   "Animals can be met at the Bainbridge Animal Services Center, 808 Zorn Road; the center is open six days a week. (PRN rescue/bainbridge-decatur-county-humane-society-bainbridge-ga)",
+   "It takes beagles from crowded shelters, private homes, other rescues and research laboratories, and brings dogs to the Pacific Northwest from high-kill shelters and rescue partners elsewhere. (PRN adoption-events/washington)",
+   "Questions about a specific dog are answered only after an adoption application is filled out, and a surrender form is available. (PRN rescue/north-west-great-dane-rescue-deer-park-wa)",
+   "It gives medical care and rehabilitation before adoption, and people interested in an adoptable pet fill out an adoption application from its adoption page. (PRN rescue/team-moose-rescue-inc-cape-coral-fl)"
+  ],
+  "titles_checked": [
+   "Pet Adoption Checklist: What to Bring and What to Buy (SA)",
+   "Dog Day Out Near Me: Borrow (or 'Rent') a Shelter Dog for the Day, Free (SDO)",
+   "About PetRescueNearMe: How We Check Every Rescue (PRN)"
+  ],
+  "brands_checked": [
+   "ShelterDayOut",
+   "ShelterAdoption",
+   "PetRescueNearMe"
+  ],
+  "suspects": [
+   {
+    "url": "https://www.sniffspot.com/dog-rescues/seattle-beagle-rescue-2420",
+    "evidence": "Top result for the PRN Seattle Beagle Rescue sentence. Fetched: text is the rescue's own mission wording (e.g. 'shelters that may be overcrowded', 'laboratories releasing beagles from testing'), not our sentence; no mention of our brands. Cleared.",
+    "tracer_ids": [],
+    "verdict": "cleared"
+   }
+  ],
+  "notes": "No confirmed copies. 16 sentence checks (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. No exact-phrase hits; results were shelters' and rescues' own sites, government pages, news, and large directories/publishers (adoptapet, petfinder, bestfriends, aspca, chewy, catster, dogster). One suspect fetched (sniffspot rescue page) and cleared; tracer check not applicable since no copied text was found. Previously cleared sites seen again: getbuddy, iheartdogs. New generic hit: petbreederdirectory.com (matched only the words 'shelter directory'). No email sent."
  }
 ]
