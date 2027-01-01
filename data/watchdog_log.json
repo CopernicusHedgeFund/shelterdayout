@@ -563,7 +563,7 @@
   "causes_fixed": [],
   "entries_done_by_watchdog": 0,
   "site_ok": true,
-  "notes": "Window 11:58Z-14:33Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly photo refill next 2027-01-16). All 50 commits in the last 3 h are Rescue research lanes, outside watchdog scope (rescue pages intentionally on hold via data/rescues/HOLD). Data: 0 conflict markers, all data JSON loads; listings 1273, 0 duplicates by state+org+program+city; sweep files 0 duplicates by org+program+city; 0 past events (dated before 2026-12-07 ET). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups (HOLD), 562 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1; rebuild changed 0 tracked files. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach (traffic snapshot 14:36:52Z): 200 shelters emailed, 9 press pitches, last by_day entry Fri 2026-12-04; Mon window opened 14:00Z, snapshot predates the 14:37 pull's send, so no weekday missed yet \u2014 next run should see a 2026-12-07 entry. No email."
+  "notes": "Window 11:58Z-14:33Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly photo refill next 2027-01-16). All 50 commits in the last 3 h are Rescue research lanes, outside watchdog scope (rescue pages intentionally on hold via data/rescues/HOLD). Data: 0 conflict markers, all data JSON loads; listings 1273, 0 duplicates by state+org+program+city; sweep files 0 duplicates by org+program+city; 0 past events (dated before 2026-12-07 ET). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups (HOLD), 562 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1; rebuild changed 0 tracked files. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach (traffic snapshot 14:36:52Z): 200 shelters emailed, 9 press pitches, last by_day entry Fri 2026-12-04; Mon window opened 14:00Z, snapshot predates the 14:37 pull's send, so no weekday missed yet — next run should see a 2026-12-07 entry. No email."
  },
  {
   "at": "2026-12-07T16:58Z",
@@ -647,5 +647,19 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 09:50Z-12:25Z: M12 MO/KS 117/136, M13 TN/MS 105/123, M14 AL/LA 133/149, M15 NJ/AZ 136/144, M16 WI/MN 132/138, M17 WA/OR/AK/HI 137/157, M18 OK/AR 134/157, M20 CO/UT/NM 128/148, M21 WV/RI/VT/NH/ME 127/148 all succeeded (25-64 min) with steady commits. M11 KY/NE/SD/ND (flagged stalled at 10:58Z) did finish: SUCCEEDED 12:05Z, 123/147. Still running, not judged: M19 IA/SC (fired 11:35Z, 90/132, committing), M22 ID/MT/WY/NV (12:20Z, 78/120, committing), M23 TX (12:35Z, 21/326, too recent). Data: 0 conflict markers, all JSON loads, 0 duplicates (org+city), 0 past events. Build: 873 programs + 3189 other shelters, 5734 pages; ShelterAdoption 4062 shelters, 427 events, 6883 pages; site check 12617 pages, 0 broken links, 0 duplicate titles, 0 script errors; rebuild identical to committed dist. Live: build passes, deploy via hourly :37 pull; no own-page fetches. Outreach: 519 shelters emailed, 184 press pitches; by_day grew through 2026-12-31 (Jan 1 window opens 14:00Z). No email."
+ },
+ {
+  "at": "2027-01-01T15:15Z",
+  "runs_checked": 5,
+  "failed": [
+   "M24 CA (BLOCKED on a permission prompt since about 13:17Z; 65/290 checked)",
+   "M23 TX (54 min, 146/326: big scope ran out of room, known cause)"
+  ],
+  "causes_fixed": [
+   "watchdog.md: added the BLOCKED-on-permission-prompt cause and how to handle it"
+  ],
+  "entries_done_by_watchdog": 26,
+  "site_ok": true,
+  "notes": "Window 11:49Z-14:24Z: M22 ID/MT/WY/NV 111/120 (49 min), M25 IL 169/177 (51 min), M19 IA/SC 116/132 all fine. M21 was already judged at 12:58Z. Watchdog checked 10 CA program listings (3 Santa Barbara County entries re-pointed to the moved page countyofsb.org/ch-doggy-day-trip, Purrmaid contact page saved, Dancing Cat phone filled; still Paused) and 16 TX program listings (+5 adoption events: Pet Circle Petco Jan 16, Gulf Coast HS Jan 2/8/9/15; Friends of Rescue Animals Canine Cruisers Needs check -> Volunteers only). Skipped, site unreadable: CA Ventura County x2 (request rejected), Elk Grove (robots), Surfcat (empty), Mendocino (https->http redirect); TX Purrfecto events, Cat Haven home, CV PAWS (redirect loop), SAPA (client_error), Wilco DDO page, Humane Society of SE Texas (not in search), plus Garland, Royse City, La Porte, Lubbock, Nacogdoches, League City and Azle city sites not tried. Program listings now: CA 73/78, TX 64/73. Data: 0 conflict markers, all JSON loads, 0 duplicates, 0 past events. Build: 878 programs + 3184 other shelters, 5743 pages; ShelterAdoption 4062 shelters, 473 events, 6883 pages; site check 12626 pages, 0 broken links, 0 duplicate titles, 0 script errors. Live: deploy via hourly :37 pull, build passes; no own-page fetches. Outreach: 519 shelters emailed, 184 press pitches; by_day grew through 2026-12-31. No email."
  }
 ]
