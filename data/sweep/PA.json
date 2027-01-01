@@ -1353,11 +1353,42 @@
   "email_program": "foster@acctphilly.org",
   "email_main": "",
   "source_list": "shelter website",
-  "events": [],
-  "events_url": "https://acctphilly.org/events/list/",
+  "events": [
+   {
+    "date": "2027-01-03",
+    "title": "North Wales PetSmart Same-Day Adoption Event (11am-2pm)",
+    "url": "https://acctphilly.org/event/north-wales-petsmart-same-day-adoption-event-4/",
+    "place": "North Wales PetSmart, Witchwood Dr, North Wales"
+   },
+   {
+    "date": "2027-01-09",
+    "title": "Andorra Petco Same-Day Adoption Event (11am-2pm)",
+    "url": "https://acctphilly.org/event/andorra-petco-same-day-adoption-event-5/",
+    "place": "Andorra Petco, 8500 Henry Ave, Philadelphia"
+   },
+   {
+    "date": "2027-01-16",
+    "title": "King of Prussia PetSmart Same-Day Adoption Event (11am-2pm)",
+    "url": "https://acctphilly.org/event/king-of-prussia-petsmart-same-day-adoption-event-7/",
+    "place": "PetSmart, 131 Town Center Road, King of Prussia"
+   },
+   {
+    "date": "2027-01-24",
+    "title": "Feasterville Petco Same-Day Adoption Event (11am-2pm)",
+    "url": "https://acctphilly.org/event/feasterville-petco-same-day-adoption-event-2/",
+    "place": "Petco, 97 E Street Rd, Feasterville"
+   },
+   {
+    "date": "2027-01-30",
+    "title": "Wynnewood Petco Same-Day Adoption Event (12-3pm)",
+    "url": "https://acctphilly.org/event/wynnewood-petco-same-day-adoption-event/",
+    "place": "Petco, 270 E Lancaster Ave, Wynnewood"
+   }
+  ],
+  "events_url": "https://acctphilly.org/events/",
   "programs_url": "https://acctphilly.org/philly-pupventures/",
   "contact_url": "https://acctphilly.org/about/hours-and-directions/",
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "phone": "(267) 385-3800"
  },
  {
@@ -2252,7 +2283,8 @@
   "email_main": "kittyjunction@aol.com",
   "source_list": "shelter website",
   "contact_url": "https://www.kittyjunction.org/contact-us.html",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2272,7 +2304,8 @@
   "events_url": "https://www.lapsshelter.org/help/fundraisers",
   "programs_url": "https://www.lapsshelter.org/help/",
   "contact_url": "https://www.lapsshelter.org/contact",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2292,7 +2325,8 @@
   "events_url": "https://www.pparfranklin.com/wordpress/category/events/",
   "programs_url": "https://www.pparfranklin.com/volunteer/",
   "contact_url": "https://www.pparfranklin.com/wordpress/contact-us/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2312,7 +2346,8 @@
   "programs_url": "https://kittyco.org/about-the-lounge",
   "events_url": "https://kittyco.org/events",
   "contact_url": "https://kittyco.org/contact-us",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2348,7 +2383,8 @@
   "programs_url": "https://animalcaresanctuary.org/foster-program/",
   "events_url": "https://animalcaresanctuary.org/events/",
   "contact_url": "https://animalcaresanctuary.org/contact/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2368,7 +2404,8 @@
   "events_url": "https://animalcaresanctuary.org/events/",
   "programs_url": "https://animalcaresanctuary.org/foster-program/",
   "contact_url": "https://animalcaresanctuary.org/contact/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2400,6 +2437,12 @@
     "title": "Monthly Open House: Meet the Dogs, Tour & Shop (10am-noon)",
     "url": "https://dvgrr.org/adopt/monthlyopenhouse/",
     "place": "60 Vera Cruz Road, Reinholds, PA"
+   },
+   {
+    "date": "2027-04-10",
+    "title": "Monthly Open House: Meet the Dogs, Tour & Shop (10am-noon)",
+    "url": "https://dvgrr.org/adopt/monthlyopenhouse/",
+    "place": "60 Vera Cruz Road, Reinholds, PA"
    }
   ],
   "city": "Reinholds",
@@ -2407,7 +2450,7 @@
   "url": "https://dvgrr.org/adopt/",
   "events_url": "https://dvgrr.org/adopt/monthlyopenhouse/",
   "contact_url": "https://dvgrr.org/contact-us/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "PA",
@@ -2426,7 +2469,8 @@
   "url": "https://stcatsdogs.org/adoption/",
   "events_url": "https://stcatsdogs.org/blog/",
   "contact_url": "https://stcatsdogs.org/adoption/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2444,7 +2488,8 @@
   "org": "Green Street Rescue (Le Cat Café)",
   "url": "https://www.greenstreetrescue.org/",
   "contact_url": "https://www.greenstreetrescue.org/contact-us/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2463,7 +2508,8 @@
   "url": "https://www.kittycottage.org/",
   "events_url": "https://www.kittycottage.org/event-list",
   "contact_url": "https://www.kittycottage.org/copy-of-contact-hours",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2483,7 +2529,7 @@
   "url": "https://www.becauseyoucare.org/cat-cafe",
   "events_url": "https://www.becauseyoucare.org/events",
   "programs_url": "https://www.becauseyoucare.org/cat-cafe",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "PA",
@@ -2502,7 +2548,8 @@
   "url": "https://sablekennel.weebly.com/volunteer.html",
   "programs_url": "https://sablekennel.weebly.com/volunteer.html",
   "contact_url": "https://sablekennel.weebly.com/contact.html",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2521,7 +2568,8 @@
   "url": "https://www.lewisburgscratchingpost.org/visit-us",
   "events_url": "https://www.lewisburgscratchingpost.org/events",
   "contact_url": "https://www.lewisburgscratchingpost.org/contact-us",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2540,7 +2588,8 @@
   "url": "https://treetopskittycafe.com/",
   "events_url": "https://treetopskittycafe.com/events/",
   "programs_url": "https://treetopskittycafe.com/visit/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "PA",
@@ -2560,6 +2609,7 @@
   "programs_url": "https://kittyqueencatrescue.com/the-cat-lounge/",
   "events_url": "https://kittyqueencatrescue.com/events/",
   "contact_url": "https://kittyqueencatrescue.com/contact/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  }
 ]
