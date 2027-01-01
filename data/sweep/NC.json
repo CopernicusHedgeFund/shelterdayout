@@ -15,19 +15,44 @@
   "phone": "(910) 814-2952",
   "programs_url": "https://harnett.org/animalservices/?btid=4&bid=3071",
   "contact_url": "https://harnett.org/animalservices/online-inquiry.asp",
-  "events": [],
-  "checked_on": "2026-12-01"
+  "events": [
+   {
+    "date": "2027-01-02",
+    "title": "Petco adoption event (usually first Saturday, 9am-1pm)",
+    "url": "https://harnett.org/animalservices/",
+    "place": "Petco, Dunn NC"
+   },
+   {
+    "date": "2027-02-06",
+    "title": "Petco adoption event (usually first Saturday, 9am-1pm)",
+    "url": "https://harnett.org/animalservices/",
+    "place": "Petco, Dunn NC"
+   },
+   {
+    "date": "2027-03-06",
+    "title": "Petco adoption event (usually first Saturday, 9am-1pm)",
+    "url": "https://harnett.org/animalservices/",
+    "place": "Petco, Dunn NC"
+   },
+   {
+    "date": "2027-04-03",
+    "title": "Petco adoption event (usually first Saturday, 9am-1pm)",
+    "url": "https://harnett.org/animalservices/",
+    "place": "Petco, Dunn NC"
+   }
+  ],
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
   "city": "Greensboro",
   "org": "Guilford County Animal Services",
   "program": "Dog's Day Out",
-  "status": "Volunteers only",
+  "status": "Paused",
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://www.guilfordcountync.gov/government/departments-and-agencies/animal-services/foster-pet/dogs-day-out-foster-program",
-  "notes": "Become a shelter volunteer, finish orientation and Dog's Day Out training, then staff pair you with a dog for a few hours or a day. Shelter is at 980 Guilford College Rd.",
+  "notes": "Dog's Day Out onboarding is temporarily paused while the shelter refines training. When open: become a county volunteer, finish orientation and Dog's Day Out training, then take a long-stay dog out for a few hours. Shelter is at 980 Guilford College Rd.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "GCASInfo@guilfordcountync.gov",
@@ -37,7 +62,7 @@
   "programs_url": "https://www.guilfordcountync.gov/government/departments-and-agencies/animal-services/foster-pet/dogs-day-out-foster-program",
   "contact_url": "https://www.guilfordcountync.gov/government/departments-and-agencies/animal-services/contact-animal-services",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -57,7 +82,7 @@
   "programs_url": "https://www.pittcountync.gov/758/Doggy-Day-Out",
   "contact_url": "https://www.pittcountync.gov/Directory.aspx?DID=6",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -96,7 +121,7 @@
   "phone": "(704) 336-7600",
   "programs_url": "https://www.charlottenc.gov/Animal-Care-and-Control/Adoption-Programs/Staycation-Daycation",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -110,11 +135,21 @@
   "notes": "Book online (limited spots); walk-ins Mon-Fri only, Saturdays online only. Pick-ups 10am-3pm; return by 5pm weekdays, 4:30pm Saturdays.",
   "checked": "November 2026",
   "email_program": "volunteer@orangecountync.gov",
-  "email_main": "",
+  "email_main": "ocas@orangecountync.gov",
   "phone": "(919) 942-7387",
   "programs_url": "https://www.orangecountync.gov/3858/Dog-Adventures",
-  "events": [],
-  "checked_on": "2026-12-01"
+  "events": [
+   {
+    "date": "2026-12-21",
+    "end": "2027-01-30",
+    "title": "Winter Wags Dog Adoption Special",
+    "url": "https://orangecountync.gov/3782/Calendar",
+    "place": "Orange County Animal Services, 1601 Eubanks Rd, Chapel Hill"
+   }
+  ],
+  "checked_on": "2027-01-01",
+  "contact_url": "https://www.orangecountync.gov/389/Contact-Us",
+  "events_url": "https://orangecountync.gov/3782/Calendar"
  },
  {
   "state": "NC",
@@ -131,7 +166,7 @@
   "email_main": "",
   "programs_url": "https://www.personcountync.gov/government/departments-a-h/animal-services/dog-day-out",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -150,7 +185,7 @@
   "programs_url": "https://www.burlingtonnc.gov/dogadventuresprogram",
   "contact_url": "https://www.burlingtonnc.gov/2292",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -170,7 +205,7 @@
   "programs_url": "https://forsythhumane.org/dogdayout/",
   "contact_url": "https://forsythhumane.org/contact/",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -189,15 +224,8 @@
   "events_url": "https://paws4ever.org/events/",
   "programs_url": "https://paws4ever.org/get-involved/dog-day-out/",
   "contact_url": "https://paws4ever.org/contact-us/",
-  "events": [
-   {
-    "date": "2026-12-19",
-    "title": "Art and Adoption Event (12-3pm)",
-    "url": "https://paws4ever.org/events/",
-    "place": "Petsense by Tractor Supply, 1048 Mebane Oaks Rd, Mebane, NC"
-   }
-  ],
-  "checked_on": "2026-12-01"
+  "events": [],
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -217,7 +245,7 @@
   "osm": "node/6140738927",
   "contact_url": "https://apscaswell.org/contact-us/",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -238,7 +266,7 @@
   "programs_url": "https://www.co.davidson.nc.us/162/Volunteer",
   "contact_url": "https://www.co.davidson.nc.us/FormCenter/Contact-Us-4/Contact-Us-Form-43",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -259,7 +287,7 @@
   "events_url": "https://catawbahumane.org/events/",
   "programs_url": "https://catawbahumane.org/get-involved/foster/",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -281,7 +309,7 @@
   "programs_url": "https://www.haywoodcountync.gov/864/Volunteer",
   "contact_url": "https://www.haywoodcountync.gov/Directory.aspx?did=7",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -301,7 +329,7 @@
   "osm": "node/7978217321",
   "contact_url": "https://www.beaufortcountync.gov/directory.aspx?did=12",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -320,7 +348,7 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/9670127549",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -342,7 +370,7 @@
   "programs_url": "https://valleyriverhumanesociety.org/volunteer/",
   "contact_url": "https://valleyriverhumanesociety.org/contact/",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -362,7 +390,7 @@
   "osm": "node/9905272954",
   "programs_url": "https://www.cabarruslaw.us/Division-Listing/Animal-Services/Work-and-Volunteer-at-the-Shelter",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -381,7 +409,8 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/10064381311",
   "contact_url": "https://leecountync.gov/departments/public_health/animal_services/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "NC",
@@ -400,7 +429,7 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/10719266149",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -420,7 +449,7 @@
   "osm": "node/10719266162",
   "programs_url": "https://www.sampsoncountync.gov/Government/Departments-A-Z/Animal-Shelter/Donate-Volunteer",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -440,7 +469,7 @@
   "osm": "node/11181502441",
   "programs_url": "https://www.bwar.org/outward-hounds/",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -458,17 +487,10 @@
   "phone": "(828) 863-4444",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/11391511452",
-  "events": [
-   {
-    "date": "2026-12-13",
-    "title": "Furever Brunch Club: meet adoptable pups (11am-2pm)",
-    "url": "https://www.foothillshumanesociety.org/event-details/furever-brunch-club-2026-12-13-11-00",
-    "place": "Stubborn Mule Restaurant & Brewery, 501 N Howard Ave, Landrum, SC"
-   }
-  ],
+  "events": [],
   "events_url": "https://www.foothillshumanesociety.org/event-list",
   "programs_url": "https://www.foothillshumanesociety.org/foster",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -490,7 +512,7 @@
   "programs_url": "https://piedmontanimalrescue.com/volunteer/",
   "contact_url": "https://piedmontanimalrescue.com/contact/",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -528,7 +550,7 @@
   "events_url": "https://spcawake.org/events/",
   "programs_url": "https://spcawake.org/get-involved/foster-care-network/",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -548,7 +570,7 @@
   "osm": "way/596250821",
   "programs_url": "https://www.unioncountysheriffsoffice.com/services/animal-services/animal-shelter-volunteer-information-and-application",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -568,7 +590,7 @@
   "osm": "way/617892815",
   "programs_url": "https://yanceyhumanesociety.org/volunteer/",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
@@ -587,42 +609,6 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/639854768",
   "events": [
-   {
-    "date": "2026-12-11",
-    "title": "Fun-Sized Fridays: small-dog adoption appointments",
-    "url": "https://savinggracenc.org/calendar/",
-    "place": "Saving Grace, 13400 Old Creedmoor Rd, Wake Forest, NC"
-   },
-   {
-    "date": "2026-12-12",
-    "title": "Fun-Sized Saturdays: small-dog adoption appointments",
-    "url": "https://savinggracenc.org/calendar/",
-    "place": "Saving Grace, 13400 Old Creedmoor Rd, Wake Forest, NC"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Fun-Sized Fridays: small-dog adoption appointments",
-    "url": "https://savinggracenc.org/calendar/",
-    "place": "Saving Grace, 13400 Old Creedmoor Rd, Wake Forest, NC"
-   },
-   {
-    "date": "2026-12-19",
-    "title": "Fun-Sized Saturdays: small-dog adoption appointments",
-    "url": "https://savinggracenc.org/calendar/",
-    "place": "Saving Grace, 13400 Old Creedmoor Rd, Wake Forest, NC"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "Fun-Sized Fridays: small-dog adoption appointments",
-    "url": "https://savinggracenc.org/calendar/",
-    "place": "Saving Grace, 13400 Old Creedmoor Rd, Wake Forest, NC"
-   },
-   {
-    "date": "2026-12-26",
-    "title": "Fun-Sized Saturdays: small-dog adoption appointments",
-    "url": "https://savinggracenc.org/calendar/",
-    "place": "Saving Grace, 13400 Old Creedmoor Rd, Wake Forest, NC"
-   },
    {
     "date": "2027-01-01",
     "title": "Fun-Sized Fridays: small-dog adoption appointments",
@@ -669,7 +655,7 @@
   "events_url": "https://savinggracenc.org/calendar/",
   "programs_url": "https://savinggracenc.org/sleepover/",
   "contact_url": "https://savinggracenc.org/contact-us/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NC",
