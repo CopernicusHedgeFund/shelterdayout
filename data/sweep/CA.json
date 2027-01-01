@@ -192,7 +192,7 @@
   "offers": "Day trips, weekend sleepovers",
   "url": "https://www.kerncountyanimalservices.org/how-to-help/streets-of-bakersfield",
   "notes": "Adults 18+ with a current foster application pick up a dog 10am-noon on Streets of Bakersfield days (dates posted on the shelter Facebook page); day dogs return by 3:30pm, sleepover dogs by 4pm the following Monday.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "dogfoster@kerncounty.com",
   "email_main": "",
   "source_list": "shelter website",
@@ -200,7 +200,7 @@
   "phone": "(661) 868-7100",
   "events_url": "https://www.kerncountyanimalservices.org/adopt-a-pet/upcoming-adoption-events/",
   "programs_url": "https://www.kerncountyanimalservices.org/how-to-help/foster/",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -1196,7 +1196,7 @@
   "offers": "Day trip, Hike or walk",
   "url": "https://hsotc.org/news/introducing-dog-day-out/",
   "notes": "Volunteers take a shelter dog out for an hour, an afternoon or a day (hike, park, coffee run, home). Sign up by calling 209-984-5489 or visiting the shelter Tue-Sat 9:30-3.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "adoption@hsotc.org",
   "source_list": "shelter website",
@@ -1205,7 +1205,7 @@
   "events_url": "https://hsotc.org/events/",
   "programs_url": "https://hsotc.org/news/introducing-dog-day-out/",
   "contact_url": "https://hsotc.org/contact-us/",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -1486,7 +1486,7 @@
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://www.laanimalservices.com/adventure-buddy-day",
-  "notes": "LA Animal Services and Best Friends ran an Adventure Buddy Day (last held Aug 23, 2025) letting the public take eligible dogs out for the day; pick up 9-11am, first come first served, or pre-register by emailing the foster form to ani.foster@lacity.org. No upcoming date was announced on the LAAS site as of November 2026.",
+  "notes": "LA Animal Services and Best Friends hold Adventure Buddy Day, a one-day event letting the public take eligible dogs out for the day (most recent: Saturday, Sept 19, 2026, 8am-4pm at several LAAS shelters; walk-ups register as a foster via ani.foster@lacity.org). No 2027 date announced yet as of January 2027.",
   "checked": "January 2027",
   "email_program": "ani.foster@lacity.org",
   "email_main": "",
@@ -1954,7 +1954,7 @@
   "offers": "Day outings with shelter dogs",
   "url": "https://www.oakdalegov.com/animal-services",
   "notes": "The city's animal services page offers an Oakdale Animal Shelter Doggie Day Out Application; submit it to take a shelter dog out.",
-  "checked": "December 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
@@ -1962,7 +1962,7 @@
   "events": [],
   "programs_url": "https://www.oakdalegov.com/animal-services",
   "contact_url": "https://www.oakdalegov.com/animal-services",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -2065,16 +2065,24 @@
   "offers": "Day trip",
   "url": "https://www.hsvc.org/dog-day-out/",
   "notes": "Book an appointment online; pick up at the Ojai campus for a few hours or a full day. An adult 18+ must hold the leash; stay in Ventura County, keep 20 ft from other dogs, no dog parks or dog beaches. Backpack, leash and adopt-me vest provided.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "animals@hsvc.org",
   "source_list": "shelter website",
-  "events": [],
+  "events": [
+   {
+    "date": "2027-01-05",
+    "end": "2027-04-27",
+    "title": "Tail Waggin' Tuesdays: all dogs $25 adoption every Tuesday",
+    "url": "https://www.hsvc.org/events-calendar/tail-waggin-tuesdays/",
+    "place": "402 Bryant St, Ojai"
+   }
+  ],
   "phone": "(805) 646-6505",
   "events_url": "https://www.hsvc.org/events-calendar/",
   "programs_url": "https://www.hsvc.org/dog-day-out/",
   "contact_url": "https://www.hsvc.org/contact-us/",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -2104,7 +2112,7 @@
   "offers": "Holiday sleepover",
   "url": "https://www.arcinlandempire.org/pawsgiving",
   "notes": "Thanksgiving-week sleepover for adults 18+: apply on the online form, and selected households get an email to book a required meet-and-greet, then pick up a (usually medium to XL) dog Nov 23-25 and return it Nov 29, 10am-5pm, with the option to keep fostering or adopt.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
@@ -2113,7 +2121,7 @@
   "events_url": "https://www.arcinlandempire.org/news/categories/events",
   "programs_url": "https://www.arcinlandempire.org/pawsgiving",
   "contact_url": "https://www.arcinlandempire.org/contact",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -2237,16 +2245,23 @@
   "offers": "Day trip",
   "url": "https://psanimalshelter.org/support/foster/",
   "notes": "Take an adoptable, behavior-team-approved dog out for a hike, park visit or a few hours at home; harness, leash and Adopt Me gear provided and a short report is requested. Pick one or two dogs from the website and book a pickup appointment in advance with the Foster Department.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "foster@psanimalshelter.org",
   "email_main": "info@psanimalshelter.org",
   "source_list": "shelter website",
-  "events": [],
+  "events": [
+   {
+    "date": "2027-01-16",
+    "title": "PetSmart Adoption Event, 11am-2pm",
+    "url": "https://psanimalshelter.org/events/petsmart-adoption-events/",
+    "place": "PetSmart Palm Springs, 5601 Ramon Rd E"
+   }
+  ],
   "phone": "(760) 416-5718",
   "events_url": "https://psanimalshelter.org/events/",
   "programs_url": "https://psanimalshelter.org/support/foster/",
   "contact_url": "https://psanimalshelter.org/about/contact-us/",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -2954,7 +2969,7 @@
   "offers": "Lounge visit",
   "url": "https://catcafesd.com",
   "notes": "Café at 302 Island Ave with adoptable cats from the nonprofit The Rescue House. Book a visit through the reservation link on the website.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
@@ -2963,7 +2978,7 @@
   "programs_url": "https://www.catcafesd.com/visit",
   "contact_url": "https://www.catcafesd.com/visit",
   "events_url": "https://www.catcafesd.com/events",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -2975,7 +2990,7 @@
   "offers": "Lounge visit",
   "url": "https://thecatlounge.org/visit-us",
   "notes": "Nonprofit rescue in La Jolla. $25 walk-in, 12-6pm except Mondays and Wednesdays; includes the kitten nursery.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
@@ -2984,7 +2999,7 @@
   "programs_url": "https://thecatlounge.org/visit-us",
   "contact_url": "https://thecatlounge.org/contact-us",
   "events_url": "https://thecatlounge.org/events",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3462,16 +3477,113 @@
   "offers": "Day trips",
   "url": "https://carldogs.org/how-to-help/volunteer/",
   "notes": "Volunteers 18+ may take CARL dogs offsite, with approval, to show them to the public and see how they do outside the kennel.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "info@carldogs.org",
   "source_list": "shelter website",
   "phone": "(805) 644-7387",
-  "events": [],
+  "events": [
+   {
+    "date": "2027-01-02",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Sailor & Friends, 2070 E Main St, Ventura"
+   },
+   {
+    "date": "2027-01-03",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Skunkmasters, 233 E Channel Islands Blvd, Port Hueneme"
+   },
+   {
+    "date": "2027-01-09",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "PetSmart, 2530 Las Posas Rd, Camarillo"
+   },
+   {
+    "date": "2027-01-16",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Pet Food Express, 1330 N Moorpark Rd, Thousand Oaks"
+   },
+   {
+    "date": "2027-02-06",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Sailor & Friends, 2070 E Main St, Ventura"
+   },
+   {
+    "date": "2027-02-07",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Skunkmasters, 233 E Channel Islands Blvd, Port Hueneme"
+   },
+   {
+    "date": "2027-02-13",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "PetSmart, 2530 Las Posas Rd, Camarillo"
+   },
+   {
+    "date": "2027-02-20",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Pet Food Express, 1330 N Moorpark Rd, Thousand Oaks"
+   },
+   {
+    "date": "2027-03-06",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Sailor & Friends, 2070 E Main St, Ventura"
+   },
+   {
+    "date": "2027-03-07",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Skunkmasters, 233 E Channel Islands Blvd, Port Hueneme"
+   },
+   {
+    "date": "2027-03-13",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "PetSmart, 2530 Las Posas Rd, Camarillo"
+   },
+   {
+    "date": "2027-03-20",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Pet Food Express, 1330 N Moorpark Rd, Thousand Oaks"
+   },
+   {
+    "date": "2027-04-03",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Sailor & Friends, 2070 E Main St, Ventura"
+   },
+   {
+    "date": "2027-04-04",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Skunkmasters, 233 E Channel Islands Blvd, Port Hueneme"
+   },
+   {
+    "date": "2027-04-10",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "PetSmart, 2530 Las Posas Rd, Camarillo"
+   },
+   {
+    "date": "2027-04-17",
+    "title": "CARL mobile adoption (weather permitting)",
+    "url": "https://carldogs.org/adopt/mobile-adoptions/",
+    "place": "Pet Food Express, 1330 N Moorpark Rd, Thousand Oaks"
+   }
+  ],
   "events_url": "https://carldogs.org/adopt/mobile-adoptions/",
   "programs_url": "https://carldogs.org/how-to-help/volunteer/",
   "contact_url": "https://carldogs.org/contact/contact-carl/",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3524,7 +3636,7 @@
   "offers": "Day trips, weekend foster",
   "url": "https://sonomacounty.gov/health-and-human-services/health-services/divisions/public-health/animal-services/dog-day-out",
   "notes": "Open to visitors and local residents. Appointments on Fridays and Saturdays, bookable online up to two weeks ahead; slots fill quickly. Participants are usually paired with a medium to large dog.",
-  "checked": "December 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "theanimalshelter@sonomacounty.gov",
   "source_list": "shelter website",
@@ -3532,7 +3644,7 @@
   "events": [],
   "programs_url": "https://sonomacounty.gov/health-and-human-services/health-services/divisions/public-health/animal-services/foster-a-shelter-animal",
   "contact_url": "https://sonomacounty.gov/health-and-human-services/health-services/divisions/public-health/animal-services/contact-us",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3723,7 +3835,7 @@
   "offers": "Day trip",
   "url": "https://stocktonca.gov/services/animal_services/volunteer.php",
   "notes": "Sign up, attend a brief orientation, then choose a shelter dog to take out for the day for a walk, a car ride or quality time (ages 16+ with written parent or guardian approval).",
-  "checked": "December 2026",
+  "checked": "January 2027",
   "email_program": "SASVolunteers@stocktonca.gov",
   "email_main": "AnimalServices@stocktonca.gov",
   "source_list": "shelter website",
@@ -3732,7 +3844,7 @@
   "events_url": "https://www.stocktonca.gov/services/animal_services/index.php",
   "programs_url": "https://www.stocktonca.gov/services/animal_services/volunteer.php",
   "contact_url": "https://www.stocktonca.gov/services/animal_services/index.php",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3838,15 +3950,16 @@
   "animals": "Dogs",
   "offers": "Day trip, overnight by arrangement",
   "url": "https://ci.turlock.ca.us/animalservices",
-  "notes": "The city's Animal Services pages (checked November 2026) no longer describe a Doggy Day Out program; call the shelter to ask if it still runs.",
-  "checked": "December 2026",
+  "notes": "The city's Animal Services pages (checked January 2027) no longer describe a Doggy Day Out program; call the shelter to ask if it still runs.",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "animalservices@turlock.ca.us",
   "source_list": "shelter website",
   "phone": "(209) 656-3140",
   "events": [],
   "contact_url": "https://ci.turlock.ca.us/animalservices/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "programs_url": "https://www.turlock.ca.us/animalservices/shelteranimals/"
  },
  {
   "state": "CA",
@@ -3857,8 +3970,8 @@
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://animalcare.oc.gov/dogsdayout",
-  "notes": "Must be 18+ with a driver's license, a signed waiver and an enclosed, air-conditioned vehicle; dogs must be back by noon. New slots open Thursday-Sunday at 8, 9 and 10am via the online calendar. Outings must stay in Orange County; no dog parks or contact with other dogs.",
-  "checked": "November 2026",
+  "notes": "Must be 18+ with a driver's license, a signed waiver and an enclosed, air-conditioned vehicle; dogs must be back by noon. New slots open Wednesday-Sunday at 8, 9 and 10am via the online calendar. Outings must stay in Orange County; no dog parks or contact with other dogs.",
+  "checked": "January 2027",
   "email_program": "OCACDogDayOut@occr.ocgov.com",
   "email_main": "occrocpetinfo@occr.oc.gov",
   "source_list": "shelter website",
@@ -3866,7 +3979,7 @@
   "events_url": "https://animalcare.oc.gov/events",
   "programs_url": "https://animalcare.oc.gov/dogsdayout",
   "contact_url": "https://animalcare.oc.gov/about-oc-animal-care/contact-us",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3977,16 +4090,16 @@
   "offers": "Running buddy",
   "url": "https://www.hsnb.org/ruff-runners/",
   "notes": "Volunteers (apply through the volunteer application) take shelter dogs on scheduled runs around Vallejo and Benicia and to 5K race days.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "volunteer@hsnb.org",
-  "email_main": "",
+  "email_main": "adoptions@hsnb.org",
   "source_list": "shelter website",
   "events": [],
   "phone": "(707) 645-7905",
   "events_url": "https://www.hsnb.org/upcoming-events/",
   "programs_url": "https://www.hsnb.org/ruff-runners/",
   "contact_url": "https://www.hsnb.org/volunteer/",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3997,17 +4110,17 @@
   "animals": "Dogs",
   "offers": "Day trip",
   "url": "https://www.laanimalservices.com/adventure-buddy-day",
-  "notes": "Adventure Buddy Day (with Best Friends) is a one-day event: drop by between 9 and 11 a.m. to take an eligible dog out for the day, first come, first served. The last date on the page was August 23, 2025; no 2026 date is listed yet.",
-  "checked": "December 2026",
+  "notes": "LA Animal Services and Best Friends hold Adventure Buddy Day, a one-day event letting the public take eligible dogs out for the day (most recent: Saturday, Sept 19, 2026, 8am-4pm at several LAAS shelters; walk-ups register as a foster via ani.foster@lacity.org). No 2027 date announced yet as of January 2027.",
+  "checked": "January 2027",
   "email_program": "ani.foster@lacity.org",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(888) 452-7381",
   "events": [],
   "events_url": "https://www.laanimalservices.com/events",
-  "programs_url": "https://www.laanimalservices.com/adventure-buddy-day",
+  "programs_url": "https://www.laanimalservices.com/adventure-buddy-day-2026",
   "contact_url": "https://www.laanimalservices.com/give-us-feedback",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -4365,7 +4478,7 @@
   "offers": "Short outings",
   "url": "https://www.cafanimals.org/programs",
   "notes": "Adult visitors to the Community Adoption Center (3954 Jacobs Ave) may take puppies on walks nearby or to the beach or forest; bring photo ID and call ahead since puppies are not always on site.",
-  "checked": "December 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "cafmail88@gmail.com",
   "source_list": "shelter website",
@@ -4373,7 +4486,7 @@
   "events": [],
   "events_url": "https://www.cafanimals.org/events",
   "programs_url": "https://www.cafanimals.org/volunteering",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -4543,13 +4656,13 @@
   "offers": "Weekly group hikes, off-site training outings",
   "url": "https://www.amadorcounty.gov/departments/animal-control/become-a-volunteer",
   "notes": "Shelter volunteers take dogs on a county hike once a week (weather permitting) and bring two dogs to drop-in training sessions in downtown Jackson on Tuesdays and Wednesdays; apply on the volunteer page.",
-  "checked": "December 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "Animalcontrol@amadorcounty.gov",
   "source_list": "shelter website",
   "phone": "(209) 223-6378",
   "events": [],
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "programs_url": "https://www.amadorcounty.gov/departments/animal-control/become-a-volunteer"
  },
  {
@@ -4933,7 +5046,7 @@
   "offers": "Day trip",
   "url": "https://tchhsa.org/tulare-county-animal-services-adventure-paws-program",
   "notes": "Adventure Paws: adults 18+ take a shelter dog out for the day (friends and family can come). Check-out Tue-Sat 9-10am, return by 2pm the same day; sign up in person at 14131 Avenue 256, Visalia, or call (559) 636-4050.",
-  "checked": "December 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "tcanimalservices@tularecounty.ca.gov",
   "source_list": "shelter website",
@@ -4941,7 +5054,7 @@
   "events": [],
   "programs_url": "https://tchhsa.org/tulare-county-animal-services-adventure-paws-program",
   "contact_url": "https://tchhsa.org/eng/community/animal-control-ordinances/contact-and-location",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -5013,7 +5126,7 @@
   "offers": "Day trip, Sleepover",
   "url": "https://www.maderacounty.com/government/animal-services/how-to-help/foster",
   "notes": "Foster page lists Doggie Day Out, Doggie Sleep Over and short-term fostering but gives no rules; contact HelpingHands email. Shelter at 205 Tozer St.",
-  "checked": "December 2026",
+  "checked": "January 2027",
   "email_program": "HelpingHands@Maderacounty.com",
   "email_main": "AnimalControl@Maderacounty.com",
   "source_list": "shelter website",
@@ -5021,7 +5134,7 @@
   "events": [],
   "programs_url": "https://www.maderacounty.com/government/animal-services/how-to-help/foster",
   "contact_url": "https://www.maderacounty.com/government/animal-services/contact-us",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -5877,7 +5990,7 @@
   "offers": "Visit",
   "url": "https://thecatlounge.org/visit-us",
   "notes": "Nonprofit cat lounge at 1006 Torrey Pines Rd where visitors hang out with adoptable cats rescued from local shelters.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "phone": "(858) 886-7083",
   "email_program": "",
   "email_main": "",
@@ -5885,7 +5998,7 @@
   "events": [],
   "events_url": "https://thecatlounge.org/events",
   "contact_url": "https://thecatlounge.org/contact-us",
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
