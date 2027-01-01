@@ -25,12 +25,12 @@
   "city": "Alameda",
   "org": "Alameda Animal Shelter (Friends of the Alameda Animal Shelter)",
   "program": "Spa Days / Long Weekend foster",
-  "status": "Volunteers only",
+  "status": "Open to public",
   "animals": "Dogs",
   "offers": "Day outings, weekend sleepovers",
   "url": "https://www.alamedaanimalshelter.org/volunteer/foster/",
-  "notes": "Registered FAAS fosters (watch the orientation video and complete the Foster Registration Form) can take a shelter dog out for a spa day or home for a long weekend.",
-  "checked": "December 2026",
+  "notes": "Anyone can register as a FAAS foster (watch the orientation video and complete the Foster Registration Form) and take a shelter dog out for a spa day or home for a long weekend; dogs are always available. FAAS's public dog walking is on pause as of 8/26/26.",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "info@alamedaanimalshelter.org",
   "source_list": "shelter website",
@@ -38,7 +38,7 @@
   "events": [],
   "events_url": "https://www.alamedaanimalshelter.org/about/events.html",
   "programs_url": "https://www.alamedaanimalshelter.org/volunteer/foster/",
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "contact_url": "https://www.alamedaca.gov/Departments/Animal-Services"
  },
  {
@@ -172,7 +172,7 @@
   "offers": "Day trip",
   "url": "https://www.placer.ca.gov/fosterpets",
   "notes": "Ages 18+. No online booking: fill out a short application at the front counter during kennel hours (Mon-Sat 10am-4:30pm). Trips must stay within Placer County and dogs return by 4:30pm.",
-  "checked": "December 2026",
+  "checked": "January 2027",
   "email_program": "doggydayout@placer.ca.gov",
   "email_main": "",
   "source_list": "shelter website",
@@ -180,7 +180,7 @@
   "phone": "(530) 886-5540",
   "programs_url": "https://www.placer.ca.gov/9333/Doggy-Day-Out-program-for-day-trips",
   "contact_url": "https://www.placer.ca.gov/1909/Animal-Services",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -331,14 +331,15 @@
   "offers": "",
   "url": "https://rcdas.org/adopt",
   "notes": "",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(760) 921-7857",
   "events": [],
   "contact_url": "https://rcdas.org/shelters",
-  "checked_on": "2026-11-28"
+  "checked_on": "2027-01-01",
+  "events_url": "https://www.rcdas.org/"
  },
  {
   "state": "CA",
@@ -449,7 +450,7 @@
   "offers": "Day trip",
   "url": "https://www.sandiegocounty.gov/content/sdc/das/adopt/Foster.html",
   "notes": "County site says Dog Day Out runs only from the Bonita shelter, which closed October 14, 2026, so it is not offered at the North (Carlsbad) shelter and its current status needs confirming.",
-  "checked": "December 2026",
+  "checked": "January 2027",
   "email_program": "DAS_Placement@sdcounty.ca.gov",
   "email_main": "",
   "source_list": "shelter website",
@@ -457,7 +458,7 @@
   "phone": "(619) 767-2675",
   "programs_url": "https://www.sandiegocounty.gov/content/sdc/das/adopt/Foster.html",
   "contact_url": "https://www.sandiegocounty.gov/content/sdc/das/shelter-locations.html",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -1229,12 +1230,16 @@
   "offers": "Day trip",
   "url": "https://rcdas.org/dog-day-out",
   "notes": "Weekly online appointments; pick up at kiosk 11:30am-1pm, return 4-5:30pm. Backpack with martingale collar, leash, Adopt Me vest, seatbelt tether and bowl provided; fill out a report card. Shelter at 6851 Van Buren Blvd.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(951) 358-7387",
-  "contact_url": "https://rcdas.org/shelters"
+  "contact_url": "https://rcdas.org/shelters",
+  "programs_url": "https://rcdas.org/dog-day-out",
+  "events_url": "https://www.rcdas.org/",
+  "events": [],
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -1667,14 +1672,15 @@
   "animals": "Dogs",
   "offers": "Day trip, sleepover",
   "url": "https://www.hssv.org/volunteer/doggy-day-out/",
-  "notes": "Volunteer outings on weekdays (return by 4pm) and sleepovers six nights a week, bookable up to a month ahead. HSSV says the program is temporarily on pause as of Summer 2026.",
-  "checked": "November 2026",
+  "notes": "Volunteer outings on weekdays (return by 4pm) and sleepovers six nights a week. HSSV's page still says the program is temporarily on pause (checked January 2027).",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(408) 262-2133 ext. 150",
   "programs_url": "https://www.hssv.org/programs/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "CA",
@@ -1727,15 +1733,16 @@
   "offers": "Day trips",
   "url": "https://www.stanislausanimalservices.com/pdf/doggieday.pdf",
   "notes": "The shelter's site lists a Doggy Day Out Program: a member of the public takes a shelter dog out for the day and returns it by 4:00 p.m.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "events": [],
-  "phone": "(209) 558-7369",
+  "phone": "(209) 558-7387",
   "programs_url": "https://www.stanislausanimalservices.com/emergency.shtm",
   "contact_url": "https://www.stanislausanimalservices.com/pdf/contactus.pdf",
-  "checked_on": "2026-11-28"
+  "checked_on": "2027-01-01",
+  "events_url": "https://www.stanislausanimalservices.com/"
  },
  {
   "state": "CA",
@@ -1993,14 +2000,15 @@
   "offers": "Day trip",
   "url": "https://www.oaklandanimalservices.org/how-to-help/volunteer/how-to-volunteer/",
   "notes": "Regular dog volunteers can take shelter dogs on day outings after at least 6 months (50 hours) of volunteering.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "volunteerprogram@oaklandca.gov",
   "email_main": "",
   "source_list": "shelter website",
   "events": [],
   "programs_url": "https://www.oaklandanimalservices.org/how-to-help/volunteer/how-to-volunteer/",
-  "checked_on": "2026-11-28",
-  "phone": "(510) 535-5602"
+  "checked_on": "2027-01-01",
+  "phone": "(510) 535-5602",
+  "events_url": "https://www.oaklandanimalservices.org/events/list/"
  },
  {
   "state": "CA",
@@ -2638,7 +2646,7 @@
   "offers": "Cat visits",
   "url": "https://whis-purr.org/whis-purr-cats-kittens",
   "notes": "Whis-Purr is closed to walk-ins but welcomes visitors by appointment, every day, to meet adoptable and sanctuary cats or just to visit; book by email, phone or the web form.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "visit@whis-purr.org",
   "email_main": "info@whis-purr.org",
   "source_list": "shelter website",
@@ -2646,7 +2654,7 @@
   "events": [],
   "programs_url": "https://whis-purr.org/whis-purr-cats-kittens",
   "contact_url": "https://whis-purr.org/contact-us",
-  "checked_on": "2026-11-28"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -2984,15 +2992,15 @@
   "offers": "Cat lounge visits",
   "url": "https://kitteasf.org/book-now/",
   "notes": "Book a timed cat lounge session online (55 minutes $30 or 30 minutes $18 per person; same-day walk-ins if space) at 1266 Valencia St.; ages 9+, socks required. The cafe counter has closed since the move, but the lounge with resident and adoptable cats is still bookable.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "support@kitteasf.org",
   "source_list": "shelter website",
   "phone": "(415) 325-5510",
   "events": [],
-  "programs_url": "https://kitteasf.org/book-now/",
+  "programs_url": "https://kitteasf.org/book-now",
   "contact_url": "https://kitteasf.org/contact-us",
-  "checked_on": "2026-11-28"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3114,10 +3122,16 @@
   "offers": "Day trip",
   "url": "https://rcdas.org/dog-day-out",
   "notes": "Weekly online appointments; pick up at kiosk 11:30am-1pm, return 3:30-5pm. Supplies backpack provided; fill out a report card. Campus at 581 S. Grand Ave.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "programs_url": "https://rcdas.org/dog-day-out",
+  "events_url": "https://www.rcdas.org/",
+  "phone": "(951) 358-7387",
+  "contact_url": "https://rcdas.org/shelters",
+  "events": [],
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3223,20 +3237,20 @@
   "city": "San Martin",
   "org": "Santa Clara County Animal Shelter",
   "program": "Dog field trips & sleepovers",
-  "status": "Open to public",
+  "status": "Needs check",
   "animals": "Dogs",
   "offers": "Day trip, sleepover",
   "url": "https://animals.santaclaracounty.gov/node/571",
-  "notes": "Come to the shelter, pick a dog and take it on an outing (hike, beach, downtown) or home overnight. Check the county page for current sign-up requirements.",
-  "checked": "November 2026",
+  "notes": "The county's foster and volunteer pages no longer describe dog field trips or sleepovers (January 2027); they list kitten fostering and on-site dog and cat socializer roles (18+, orientation). Call to ask whether outings still run.",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "events": [],
   "phone": "(408) 686-3900",
-  "programs_url": "https://animals.santaclaracounty.gov/services",
+  "programs_url": "https://animals.santaclaracounty.gov/support-us/volunteer",
   "contact_url": "https://animals.santaclaracounty.gov/home",
-  "checked_on": "2026-11-28"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3325,7 +3339,7 @@
   "offers": "Day trips, sleepovers",
   "url": "https://www.scanimalshelter.org/becoming-a-volunteer/",
   "notes": "Trained dog volunteers (in-person orientation at 1001 Rodriguez St. and a 6-month commitment) can take shelter dogs on community outings and relaxing sleepovers, besides walks, play and cuddle-room time.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
@@ -3333,7 +3347,7 @@
   "programs_url": "https://www.scanimalshelter.org/becoming-a-volunteer/",
   "contact_url": "https://www.scanimalshelter.org/contact-us/",
   "phone": "(831) 454-7200",
-  "checked_on": "2026-11-28"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3345,7 +3359,7 @@
   "offers": "Sleepover",
   "url": "https://spcasc.org/who-we-are/faqs/",
   "notes": "Approved fosters (foster application, handbook and volunteer orientation) can come to the shelter between 5 and 6pm any day to pick an overnight guest, returned by 11am the next day.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "info@spcasc.org",
   "source_list": "shelter website",
@@ -3354,7 +3368,7 @@
   "events_url": "https://spcasc.org/events/month/",
   "programs_url": "https://spcasc.org/who-we-are/faqs/",
   "contact_url": "https://spcasc.org/who-we-are/locations-and-contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3603,13 +3617,15 @@
   "offers": "Day trips",
   "url": "https://www.petslifeline.org/doggydayout",
   "notes": "Ages 18+ (or with an adult) book online with 24 hours' notice; pick up at 10:30am, return by 3pm, with a backpack of supplies.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "info@petslifeline.org",
-  "email_main": "",
+  "email_main": "info@petslifeline.org",
   "source_list": "shelter website",
   "phone": "(707) 996-4577",
-  "programs_url": "https://www.petslifeline.org/volunteer",
-  "checked_on": "2026-11-28"
+  "programs_url": "https://www.petslifeline.org/doggydayout",
+  "checked_on": "2027-01-01",
+  "events_url": "https://www.petslifeline.org/event-list",
+  "events": []
  },
  {
   "state": "CA",
@@ -3739,12 +3755,16 @@
   "offers": "Day trip",
   "url": "https://rcdas.org/dog-day-out",
   "notes": "No appointment needed for Dog Day Out: stop by during open hours (Mon-Sat 10am-4pm, Wed to 7pm) and staff will help. A community FIDO volunteer group also takes dogs out for the day (contact pam.solek@gmail.com, per NBC Palm Springs).",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(760) 343-3644",
-  "contact_url": "https://rcdas.org/shelters"
+  "contact_url": "https://rcdas.org/shelters",
+  "programs_url": "https://rcdas.org/dog-day-out",
+  "events_url": "https://www.rcdas.org/",
+  "events": [],
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -3756,14 +3776,15 @@
   "offers": "Day trip",
   "url": "https://www.tracypd.com/Operations/Bureau-of-Support-Services/Animal-Services",
   "notes": "Run by Friends of the Tracy Animal Shelter (FOTTAS): take a shelter dog hiking, swimming or home for the day. Apply with the FOTTAS volunteer application and wait for an approval email with scheduling instructions. Shelter at 2375 Paradise Rd.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "AnimalServices@TracyPD.com",
   "source_list": "shelter website",
   "phone": "(209) 831-6364",
   "programs_url": "https://www.tracypd.com/Operations/Bureau-of-Support-Services/Animal-Services",
   "contact_url": "https://www.tracypd.com/Contact",
-  "checked_on": "2026-11-28"
+  "checked_on": "2027-01-01",
+  "events": []
  },
  {
   "state": "CA",
@@ -3994,7 +4015,7 @@
   "offers": "",
   "url": "https://joybound.org/",
   "notes": "",
-  "checked": "December 2026",
+  "checked": "January 2027",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
@@ -4014,10 +4035,22 @@
     "place": "Ashley Furniture"
    },
    {
+    "date": "2027-01-03",
+    "title": "Mobile adoptions at Ashley Furniture",
+    "url": "https://joybound.org/event/mobile-adoptions-at-the-joybound-thrift-store/",
+    "place": "Ashley Furniture"
+   },
+   {
     "date": "2027-01-09",
     "title": "Mobile Adoptions at Rooted Coffee Co. Pleasant Hill (10am-1pm)",
     "url": "https://joybound.org/event/mobile-adoptions-at-rooted-coffee-co-pleasant-hill-2/",
     "place": "Rooted Coffee Co., Pleasant Hill"
+   },
+   {
+    "date": "2027-01-09",
+    "title": "Mobile adoptions at Rooted Coffee",
+    "url": "https://joybound.org/event/mobile-adoptions-at-the-joybound-thrift-store/",
+    "place": "Rooted Coffee, Pleasant Hill"
    },
    {
     "date": "2027-01-10",
@@ -4026,9 +4059,27 @@
     "place": "Gold Society Piercing"
    },
    {
+    "date": "2027-01-10",
+    "title": "Mobile adoptions at Gold Society Piercing",
+    "url": "https://joybound.org/event/mobile-adoptions-at-the-joybound-thrift-store/",
+    "place": "Gold Society Piercing"
+   },
+   {
+    "date": "2027-01-16",
+    "title": "Mobile adoptions at PetSmart Walnut Creek",
+    "url": "https://joybound.org/event/mobile-adoptions-at-the-joybound-thrift-store/",
+    "place": "PetSmart, Walnut Creek"
+   },
+   {
     "date": "2027-01-17",
     "title": "Mobile Adoptions at Canyon Club Brewery Danville (12-3pm)",
     "url": "https://joybound.org/event/mobile-adoptions-at-canyon-club-brewery-danville/",
+    "place": "Canyon Club Brewery, Danville"
+   },
+   {
+    "date": "2027-01-17",
+    "title": "Mobile adoptions at Canyon Club Brewery",
+    "url": "https://joybound.org/event/mobile-adoptions-at-the-joybound-thrift-store/",
     "place": "Canyon Club Brewery, Danville"
    },
    {
@@ -4036,6 +4087,12 @@
     "title": "Unleash the LOVE: Festival & Adopt-a-thon (10am-3pm)",
     "url": "https://joybound.org/event/unleash-the-love-2027/",
     "place": "Joybound People & Pets"
+   },
+   {
+    "date": "2027-02-06",
+    "title": "Unleash the LOVE",
+    "url": "https://joybound.org/event/mobile-adoptions-at-the-joybound-thrift-store/",
+    "place": "Joybound"
    },
    {
     "date": "2027-02-13",
@@ -4050,7 +4107,7 @@
     "place": "Road Runner Sports"
    }
   ],
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "events_url": "https://joybound.org/adopt/adoption-events/",
   "programs_url": "https://joybound.org/get-involved/foster/"
  },
@@ -4179,16 +4236,18 @@
   "animals": "Cats",
   "offers": "Cat lounge visits",
   "notes": "Cat lounge and adoption center at 3000 Geary Blvd.; book a 30- or 60-minute visit online or walk in at non-peak times.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "phone": "",
   "email_program": "",
   "email_main": "info@whiskerwoodhaven.com",
   "source_list": "shelter website",
   "events": [],
-  "checked_on": "2026-11-28",
+  "checked_on": "2027-01-01",
   "city": "San Francisco",
   "org": "Whiskerwood Haven",
-  "url": "https://www.whiskerwoodhaven.com/"
+  "url": "https://www.whiskerwoodhaven.com/",
+  "programs_url": "https://www.whiskerwoodhaven.com/bookonline",
+  "contact_url": "https://www.whiskerwoodhaven.com/faq"
  },
  {
   "state": "CA",
@@ -4197,13 +4256,13 @@
   "animals": "Dogs and cats",
   "offers": "Dog hikes and swims (by appointment)",
   "notes": "330-acre sanctuary east of Willits housing adoptable dogs and cats; all visits are by appointment, and visitors can hike with the dogs and take them to the pond or creeks (spring through fall).",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "phone": "(707) 459-4900",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
   "events": [],
-  "checked_on": "2026-11-28",
+  "checked_on": "2027-01-01",
   "city": "Willits",
   "org": "Milo Foundation - Milo Sanctuary",
   "url": "https://www.milofoundation.org/our-sanctuary/",
@@ -4597,17 +4656,18 @@
   "status": "Volunteers only",
   "animals": "Dogs",
   "offers": "Off-site walks",
-  "url": "https://placerspca.org/volunteer/",
+  "url": "https://placerspca.org/volunteer-home/volunteer/",
   "notes": "Trained dog volunteers progress through levels up to Level 4 Neighborhood Walks, taking shelter dogs on walks off the shelter grounds; join via the volunteer interest form and a $25 orientation, 4 hours a month for 6 months.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "email_program": "volunteer@placerspca.org",
   "email_main": "guestservices@placerspca.org",
   "source_list": "shelter website",
   "phone": "(916) 782-7722",
   "events": [],
-  "programs_url": "https://placerspca.org/volunteer/",
+  "programs_url": "https://placerspca.org/volunteer-home/volunteer/",
   "contact_url": "https://placerspca.org/contact/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2027-01-01",
+  "events_url": "https://placerspca.org/annual-events/"
  },
  {
   "state": "CA",
@@ -5419,16 +5479,24 @@
   "offers": "Drop-in cat lounge where visitors can meet a handful of adoptable cats (about 9 months and older), Mon-Sat 10am-4pm",
   "url": "https://joybound.org/adopt/thrift-store/",
   "notes": "Satellite location of Joybound People & Pets (Walnut Creek, already listed) at 1950 Market Street, Suite I, Concord, CA 94520. Closed Sundays and Nov 26-27.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "phone": "(925) 685-0908",
   "email_program": "",
   "email_main": "",
   "source_list": "shelter website",
-  "events": [],
+  "events": [
+   {
+    "date": "2027-01-02",
+    "end": "2027-01-03",
+    "title": "No Fee, All Love Adoption Promotion",
+    "url": "https://joybound.org/event/mobile-adoptions-at-the-joybound-thrift-store/",
+    "place": "Joybound adoption locations"
+   }
+  ],
   "events_url": "https://joybound.org/get-involved/attend-an-event/",
   "programs_url": "https://joybound.org/get-involved/foster/",
   "contact_url": "https://joybound.org/learn/about-us/contact-us/",
-  "checked_on": "2026-11-28"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
@@ -5663,15 +5731,15 @@
   "offers": "Day trips",
   "url": "https://www.arerescue.org/doggie-day-out",
   "notes": "Take a shelter dog out from the Hemet adoption center (101 E. Florida Ave.) for a day; the dog must be back before 6pm the same day.",
-  "checked": "November 2026",
+  "checked": "January 2027",
   "phone": "(951) 708-1280",
   "email_program": "",
   "email_main": "info@arerescue.org",
   "source_list": "shelter website",
   "events": [],
   "programs_url": "https://www.arerescue.org/foster",
-  "contact_url": "https://www.arerescue.org/contact",
-  "checked_on": "2026-11-28"
+  "contact_url": "https://www.arerescue.org/locations",
+  "checked_on": "2027-01-01"
  },
  {
   "state": "CA",
