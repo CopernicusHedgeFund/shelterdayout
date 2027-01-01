@@ -18,7 +18,7 @@
   "events": [],
   "events_url": "https://www.barcs.org/adoption-events",
   "programs_url": "https://www.barcs.org/dogs-day-out-program",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "MD",
@@ -37,7 +37,7 @@
   "phone": "(410) 235-8826",
   "events_url": "https://mdspca.org/events/",
   "programs_url": "https://mdspca.org/foster/",
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "events": []
  },
  {
@@ -54,12 +54,25 @@
   "email_program": "foster@aacounty.org",
   "email_main": "",
   "source_list": "Maryland Department of Agriculture licensed animal control facilities (opendata.maryland.gov)",
-  "events": [],
+  "events": [
+   {
+    "date": "2027-01-10",
+    "title": "Animal Services Open Sunday (adoptions)",
+    "url": "https://www.aacounty.org/animal-services/about-us/event-calendar/animal-services-open-sunday-january-10",
+    "place": "Adoptions open; 411 Maxwell Frye Rd, Millersville, 10am-3pm"
+   },
+   {
+    "date": "2027-02-07",
+    "title": "Animal Services Open Sunday",
+    "url": "https://www.aacounty.org/animal-services/about-us/event-calendar/animal-services-open-sunday-february-7",
+    "place": "411 Maxwell Frye Rd, Millersville, 10am-3pm"
+   }
+  ],
   "phone": "(410) 222-8900",
   "events_url": "https://www.aacounty.org/animal-services/about-us/event-calendar",
   "programs_url": "https://www.aacounty.org/animal-services/paws-around-town",
   "contact_url": "https://www.aacounty.org/animal-services/about-us/contact-animal-services",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "MD",
@@ -101,7 +114,7 @@
   "events_url": "https://bmorehumane.org/events/category/adoption-events/list/",
   "programs_url": "https://bmorehumane.org/volunteer/foster/",
   "contact_url": "https://bmorehumane.org/about/contact/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "MD",
@@ -122,7 +135,7 @@
   "programs_url": "https://www.talbothumane.org/dog-day-out/",
   "contact_url": "https://www.talbothumane.org/contact-us/",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "MD",
@@ -142,7 +155,7 @@
   "events_url": "https://www.carolinehumane.org/upcoming-events",
   "programs_url": "https://www.carolinehumane.org/foster",
   "contact_url": "https://www.carolinehumane.org/contact",
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "events": []
  },
  {
@@ -150,13 +163,13 @@
   "city": "Westminster",
   "org": "Humane Society of Carroll County",
   "program": "Doggy Day Out",
-  "status": "Paused",
+  "status": "Volunteers only",
   "animals": "Dogs",
   "offers": "Day trip, Sleepover",
   "url": "https://humanesocietycarrollcounty.org/doggy-day-out/",
-  "notes": "Volunteer outings of a few hours or overnight, booked by request form (at least 2 business days ahead); short-notice line (410) 848-4810 ext. 814. Site says the program is being revamped.",
+  "notes": "Volunteers take a shelter dog on an outing of a few hours (register through the volunteer sign-up system); questions to volunteerhscc@gmail.com or (410) 848-4810.",
   "checked": "November 2026",
-  "email_program": "",
+  "email_program": "volunteerhscc@gmail.com",
   "email_main": "",
   "source_list": "Maryland Department of Agriculture licensed animal control facilities (opendata.maryland.gov)",
   "phone": "(410) 848-4810",
@@ -164,7 +177,7 @@
   "events_url": "https://humanesocietycarrollcounty.org/event-calendar/",
   "programs_url": "https://humanesocietycarrollcounty.org/doggy-day-out/",
   "contact_url": "https://humanesocietycarrollcounty.org/contact/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "MD",
@@ -185,7 +198,7 @@
   "events_url": "https://www.harfordshelter.org/news-events",
   "programs_url": "https://www.harfordshelter.org/news-events/2025/04/weekend_getaway",
   "contact_url": "https://www.harfordshelter.org/contact",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "MD",
@@ -205,7 +218,7 @@
   "events_url": "https://www.hswcmd.org/events",
   "programs_url": "https://www.hswcmd.org/foster",
   "contact_url": "https://www.hswcmd.org/contact-us",
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "events": []
  },
  {
@@ -413,7 +426,7 @@
   "events_url": "https://wicomicohumane.org/calendar/",
   "programs_url": "https://wicomicohumane.org/foster/",
   "contact_url": "https://wicomicohumane.org/contact-us/",
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "events": []
  },
  {
@@ -461,11 +474,11 @@
   "city": "Baldwin",
   "org": "Baltimore County Animal Services",
   "program": "Sleepover Squad",
-  "status": "Open to public",
+  "status": "Needs check",
   "animals": "Dogs and cats",
   "offers": "Sleepover",
   "url": "https://baltimorecountymd.gov/departments/animal-services/foster",
-  "notes": "Sleepover Squad: short-term foster where you take a shelter dog home for a night or two via the foster application; supplies provided. Phone shown as 410-887-PAWS (7297). Holiday-season 'Home for the Holidays' fee-waived adoptions announced without concrete dates.",
+  "notes": "Sleepover Squad (take a shelter dog home for a night or two through the foster application) was on the foster page in 2026 but is no longer described there as of Jan 2027; contact the Foster Coordinator, 13800 Manor Rd, Baldwin, to confirm.",
   "checked": "November 2026",
   "email_program": "bcasfoster@baltimorecountymd.gov",
   "email_main": "animalservices@baltimorecountymd.gov",
@@ -473,7 +486,7 @@
   "phone": "(410) 887-7297",
   "programs_url": "https://www.baltimorecountymd.gov/departments/animal-services/foster",
   "contact_url": "https://www.baltimorecountymd.gov/departments/animal-services",
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "events": []
  },
  {
@@ -491,9 +504,9 @@
   "email_main": "info@baywateranimalrescue.org",
   "source_list": "Maryland Department of Agriculture licensed animal control facilities (opendata.maryland.gov)",
   "phone": "(410) 228-3090",
-  "events_url": "https://www.baywateranimalrescue.org/barevents.html",
+  "events_url": "https://www.baywateranimalrescue.org/events.html",
   "programs_url": "https://www.baywateranimalrescue.org/programs--initiatives.html",
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "events": []
  },
  {
@@ -513,7 +526,7 @@
   "phone": "(410) 827-7178",
   "programs_url": "https://www.qac.org/1435/Foster",
   "contact_url": "https://www.qac.org/1434/Volunteer",
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "events": []
  },
  {
@@ -533,8 +546,9 @@
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "node/6481830244",
   "programs_url": "https://alleganyanimalshelter.org/hounds-around-town/",
-  "checked_on": "2026-12-01",
-  "events": []
+  "checked_on": "2027-01-01",
+  "events": [],
+  "contact_url": "https://alleganyanimalshelter.org/contact-information/"
  },
  {
   "state": "MD",
@@ -573,7 +587,7 @@
   "source_list": "county government page",
   "phone": "(240) 773-5900",
   "programs_url": "https://www.montgomerycountymd.gov/animal-services-adoption-center/get-involved-animal-services/fostering",
-  "checked_on": "2026-12-01",
+  "checked_on": "2027-01-01",
   "events": []
  },
  {
