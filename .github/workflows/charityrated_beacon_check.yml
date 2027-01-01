@@ -1,0 +1,11 @@
+name: charityrated beacon check
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check live page view counter
+        run: |
+          curl -s "https://charityrated.com/about/?t=$RANDOM" -A "Mozilla/5.0" | grep -o 'sendBeacon("/api/v/"' | head -1 || true
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST "https://charityrated.com/api/v/" -H 'content-type: text/plain' --data '{"p":"/about/","r":""}')
+          echo "BEACON_STATUS $code"
