@@ -1639,7 +1639,7 @@
   "phone": "(904) 964-9200",
   "events": [],
   "contact_url": "https://www.bradfordsheriff.org/contact/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -1658,7 +1658,7 @@
   "phone": "(850) 973-6495",
   "events": [],
   "contact_url": "https://madisonflsheriff.org/contact-us/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -1678,7 +1678,7 @@
   "events": [],
   "events_url": "https://suwanneevalleyhumanesociety.us/events-1/",
   "contact_url": "https://suwanneevalleyhumanesociety.us/contact/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -1697,7 +1697,7 @@
   "phone": "(386) 855-1323",
   "events": [],
   "contact_url": "https://hamiltonsheriff.com/contact-us/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -1715,7 +1715,7 @@
   "source_list": "shelter website",
   "phone": "(352) 498-1224",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -1734,7 +1734,7 @@
   "phone": "(352) 463-4084",
   "events": [],
   "programs_url": "https://gilchrist.fl.us/animal-services-2/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -1800,7 +1800,7 @@
   "phone": "(904) 375-9122",
   "events": [],
   "events_url": "https://www.safeanimalshelter.com/events",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -1857,7 +1857,7 @@
   "phone": "(352) 589-7400",
   "events": [],
   "contact_url": "https://www.humanelake.com/contact",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -1879,12 +1879,24 @@
     "title": "Dog Day at Petco (adoptable dogs)",
     "url": "https://theanimalleague.org/events/dog-day-at-petco/?occurrence=2027-01-02",
     "place": "Petco Clermont, 2565 E SR 50, Clermont"
+   },
+   {
+    "date": "2027-01-09",
+    "title": "Petco National Adoption Event - Dog Day (11am-2pm)",
+    "url": "https://theanimalleague.org/events-calendar/",
+    "place": "Petco Clermont, 2565 E SR 50, Clermont"
+   },
+   {
+    "date": "2027-01-23",
+    "title": "Caturday at Petco (adoptable cats, 11am-1pm)",
+    "url": "https://theanimalleague.org/events-calendar/",
+    "place": "Petco Clermont, 2565 E SR 50, Clermont"
    }
   ],
   "events_url": "https://theanimalleague.org/events-calendar/",
   "programs_url": "https://theanimalleague.org/volunteer-opportunities/foster/",
   "contact_url": "https://theanimalleague.org/mission-history/contact/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -1895,7 +1907,7 @@
   "animals": "Dogs and cats",
   "offers": "",
   "url": "https://www.petrescuebyjudy.com/",
-  "notes": "Address on own site: 401 S Laurel Ave, Sanford. Site does not clearly state public adoption hours at the facility; confirm it operates as a walk-in shelter.",
+  "notes": "Address on own site: 401 S Laurel Ave, Sanford. Its Dog 4 a Day outing program page says the program is temporarily paused due to construction at the shelter (check back summer 2027).",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "info@petrescuebyjudy.com",
@@ -1903,7 +1915,8 @@
   "phone": "(407) 302-4497",
   "events": [],
   "events_url": "https://www.petrescuebyjudy.com/info/events?EventID=143486",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01",
+  "programs_url": "https://www.petrescuebyjudy.com/info/display?PageID=21706"
  },
  {
   "state": "FL",
@@ -1920,10 +1933,32 @@
   "email_main": "",
   "source_list": "shelter website",
   "phone": "(407) 760-2052",
-  "events": [],
-  "events_url": "https://www.candyscats.org/info/events",
+  "events": [
+   {
+    "date": "2027-01-06",
+    "end": "2027-03-26",
+    "title": "Adoption Days at the Apopka Cottage (Wed-Fri 1-4pm weekly)",
+    "url": "https://www.candyscats.org/events/calendar",
+    "place": "Candy's Cats Adoption Cottage, 307 W Main St, Apopka"
+   },
+   {
+    "date": "2027-01-09",
+    "end": "2027-03-27",
+    "title": "Saturday Adoption Days at PetSmart Winter Garden (11am-3pm)",
+    "url": "https://www.candyscats.org/events/calendar",
+    "place": "PetSmart, Winter Garden"
+   },
+   {
+    "date": "2027-01-09",
+    "end": "2027-03-20",
+    "title": "Adoption Day at Pet Supplies Plus Altamonte Springs (every other Saturday, 11am-2pm)",
+    "url": "https://www.candyscats.org/events/calendar",
+    "place": "Pet Supplies Plus, Altamonte Springs"
+   }
+  ],
+  "events_url": "https://www.candyscats.org/events/calendar",
   "contact_url": "https://www.candyscats.org/about/contact",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -1992,7 +2027,7 @@
   "source_list": "shelter website",
   "phone": "(352) 796-5062",
   "events": [],
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -2033,7 +2068,7 @@
   "programs_url": "https://spcatampabay.org/foster/",
   "contact_url": "https://spcatampabay.org/contact/",
   "events_url": "https://spcatampabay.org/events/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -2072,7 +2107,7 @@
   "phone": "(813) 929-1212",
   "events": [],
   "contact_url": "https://www.pascocountyfl.gov/services/animal_services/index.php",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -2092,7 +2127,7 @@
   "events": [],
   "programs_url": "https://spcasuncoast.com/services/pet-fostering/",
   "contact_url": "https://spcasuncoast.com/contact/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
@@ -2111,7 +2146,7 @@
   "phone": "(352) 796-2711",
   "events": [],
   "events_url": "https://humanerescue.org/events/",
-  "checked_on": "2026-12-01"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "FL",
