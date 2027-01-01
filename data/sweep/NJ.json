@@ -385,7 +385,7 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "https://www.patersonnj.gov/department/division.php?structureid=126",
+  "url": "https://www.patersonnj.gov/243/Animal-Control",
   "notes": "",
   "checked": "November 2026",
   "email_program": "",
@@ -393,7 +393,10 @@
   "phone": "(973) 881-3640",
   "source_list": "OpenStreetMap contributors (ODbL)",
   "osm": "way/962513571",
-  "url_social": "https://www.petfinder.com/shelters/nj238.html"
+  "url_social": "https://www.petfinder.com/shelters/nj238.html",
+  "contact_url": "https://www.patersonnj.gov/243/Animal-Control",
+  "events": [],
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NJ",
@@ -457,7 +460,7 @@
   "osm": "way/1015167899",
   "events_url": "https://ehrdogs.org/event-calendar/",
   "programs_url": "https://ehrdogs.org/dog-foster/",
-  "contact_url": "https://www.ehrdogs.org/contact",
+  "contact_url": "https://www.ehrdogs.org/info/contact",
   "events": [
    {
     "date": "2026-12-02",
@@ -465,9 +468,16 @@
     "title": "Weekly dog adoption events (Wed 4-7pm, Sat 11am-3pm; closed Dec 5 and Dec 26)",
     "url": "https://ehrdogs.org/dog-adoption-center/",
     "place": "Roxbury Mall Event Center, 275 Route 10 East, Succasunna"
+   },
+   {
+    "date": "2027-01-03",
+    "end": "2027-03-28",
+    "title": "Weekly cat adoption events (Sundays noon-3pm)",
+    "url": "https://www.ehrdogs.org/info/contact",
+    "place": "Roxbury Mall Event Center, Succasunna, NJ"
    }
   ],
-  "checked_on": "2026-12-02"
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NJ",
@@ -1652,13 +1662,16 @@
   "status": "No program yet",
   "animals": "Dogs and cats",
   "offers": "",
-  "url": "",
-  "phone": "",
+  "url": "https://www.jeffersontownship.net/493/Animal-Control",
+  "phone": "(973) 663-3241",
   "notes": "Township page not found; listed in NJ Department of Health licensed shelters and pounds.",
   "checked": "November 2026",
   "email_program": "",
   "email_main": "",
-  "source_list": "shelter website"
+  "source_list": "shelter website",
+  "contact_url": "https://www.jeffersontownship.net/493/Animal-Control",
+  "events": [],
+  "checked_on": "2027-01-01"
  },
  {
   "state": "NJ",
