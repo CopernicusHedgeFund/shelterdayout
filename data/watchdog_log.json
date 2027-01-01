@@ -563,7 +563,7 @@
   "causes_fixed": [],
   "entries_done_by_watchdog": 0,
   "site_ok": true,
-  "notes": "Window 11:58Z-14:33Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly photo refill next 2027-01-16). All 50 commits in the last 3 h are Rescue research lanes, outside watchdog scope (rescue pages intentionally on hold via data/rescues/HOLD). Data: 0 conflict markers, all data JSON loads; listings 1273, 0 duplicates by state+org+program+city; sweep files 0 duplicates by org+program+city; 0 past events (dated before 2026-12-07 ET). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups (HOLD), 562 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1; rebuild changed 0 tracked files. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach (traffic snapshot 14:36:52Z): 200 shelters emailed, 9 press pitches, last by_day entry Fri 2026-12-04; Mon window opened 14:00Z, snapshot predates the 14:37 pull's send, so no weekday missed yet \u2014 next run should see a 2026-12-07 entry. No email."
+  "notes": "Window 11:58Z-14:33Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks run on the 1st; quarterly photo refill next 2027-01-16). All 50 commits in the last 3 h are Rescue research lanes, outside watchdog scope (rescue pages intentionally on hold via data/rescues/HOLD). Data: 0 conflict markers, all data JSON loads; listings 1273, 0 duplicates by state+org+program+city; sweep files 0 duplicates by org+program+city; 0 past events (dated before 2026-12-07 ET). Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups (HOLD), 562 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1; rebuild changed 0 tracked files. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach (traffic snapshot 14:36:52Z): 200 shelters emailed, 9 press pitches, last by_day entry Fri 2026-12-04; Mon window opened 14:00Z, snapshot predates the 14:37 pull's send, so no weekday missed yet — next run should see a 2026-12-07 entry. No email."
  },
  {
   "at": "2026-12-07T16:58Z",
@@ -618,5 +618,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 13:48Z-16:23Z (25 min to 3 h ago): no ShelterDayOut monthly check, quarterly sweep or vet sweep fired (monthly checks next 2027-01-01). All 50 commits in the last 3 h are Rescue research lanes and rescue-site work, outside watchdog scope. Data: 0 conflict markers (only hits are a binary font and watchdog.md text), all data JSON loads; sweep files 0 duplicates (org+city); 68 events with start before 2026-12-08 ET, all still running, 0 ended events to remove. Build: 854 programs + 3212 other shelters, 5714 pages; ShelterAdoption 4066 shelters, 0 rescue groups (HOLD), 555 events, 6887 pages; site check 12601 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1; build left no diff. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach (snapshot 16:36:55Z): 255 shelters emailed, 30 press pitches sent; by_day 2026-12-08 {shelters 15, press 6}, growing. No email."
+ },
+ {
+  "at": "2027-01-01T08:58Z",
+  "runs_checked": 6,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "notes": "Window 05:48Z-08:23Z: monthly checks M01 FL (07:05-07:40Z, 136/146 checked today), M02 MI (07:20-08:21Z, 152/184), M03 NY (07:35-08:16Z, 158/172), M04 OH (07:50-08:22Z, 164/177), M05 GA (08:05-08:45Z, 135/149) all succeeded with steady commits; M06 VA (fired 08:20Z) still running and committing (57/139 so far), not judged. M07 NC/DE/DC fired 08:35Z, too recent. No quarterly sweeps due (next 2027-02-06). Data: 0 conflict markers, all data JSON loads, 0 duplicates (org+city). Removed 257 past events (ended before 2027-01-01 ET) in 33 states; skipped VA, NC, DE, DC while their checks run. Build: 855 programs + 3207 other shelters, 5712 pages; ShelterAdoption 4062 shelters, 259 events, 6883 pages; site check 12595 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach (snapshot 08:39:25Z): 519 shelters emailed, 184 press pitches sent; by_day 2026-12-31 {shelters 35, press 14, rescues 28}, growing on weekdays. No email."
  }
 ]
