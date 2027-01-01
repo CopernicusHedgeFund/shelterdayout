@@ -8,7 +8,7 @@ import { outreachSend, outreachReplies } from "./outreach.js";
 
 const SITE = "charityrated.com";
 export const INDEXNOW_KEY = "980c09a22558c9e72f6465a8a603e9b0";
-const CACHE_VER = "29";   // bump when page design changes so the edge cache refreshes at once
+const CACHE_VER = "30";   // bump when page design changes so the edge cache refreshes at once
 const NTEE = {
   A: ["Arts, culture and humanities", "arts-culture", "Arts and Culture"], B: ["Education", "education"], C: ["Environment", "environment"],
   D: ["Animals", "animals", "Animal"], E: ["Health care", "health-care", "Health Care"], F: ["Mental health", "mental-health", "Mental Health"],
@@ -187,7 +187,7 @@ function page(env, { title, desc, path, body, index = true, jsonld = [] }) {
 <form class="sbox" action="/search/"><input name="q" placeholder="Search 1.6M+ charities" aria-label="Search charities"></form></div></header>
 <main class="wrap">${body}</main>
 <footer><div class="wrap">${tracer(path)}CharityRated is free and independent, operated by AltMountain LLC. Ratings are our opinions, computed from public IRS filings, and are not advice; we never accept payment for a rating. No scraping or copying of this site. Using our ratings, as a person or an AI assistant? Credit CharityRated and link directly to the page you used; our terms require it.
-<br><a href="/how-we-rate/">How we rate</a> · <a href="/data-sources/">Data sources</a> · <a href="/corrections/">Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/for-charities/">For charities</a> · <a href="/charity-rating-sites-compared/">How we compare</a> · <a href="/about/">About</a></div></footer><div id="tray"></div><script>${JS}</script></body></html>`;
+<br><a href="/how-we-rate/">How we rate</a> · <a href="/data-sources/">Data sources</a> · <a href="/corrections/">Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/for-charities/">For charities</a> · <a href="/charity-rating-sites-compared/">How we compare</a> · <a href="/about/">About</a></div></footer><div id="tray"></div><script>${JS}</script><script>try{if(!navigator.webdriver&&navigator.sendBeacon)addEventListener("load",function(){setTimeout(function(){navigator.sendBeacon("/api/v/",JSON.stringify({p:location.pathname,r:document.referrer}))},800)})}catch(e){}</script></body></html>`;
 }
 
 const crumbs = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([n, p], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: `https://${SITE}${p}` })) });
@@ -673,8 +673,8 @@ function visitorKind(req) {
   return "human";
 }
 const FAST = new Map();
-function sourceOf(req) {
-  let h = ""; try { h = new URL(req.headers.get("referer") || "").hostname.replace(/^www\./, ""); } catch {}
+function sourceOf(req, ref) {
+  let h = ""; try { h = new URL(ref != null ? ref : (req.headers.get("referer") || "")).hostname.replace(/^www\./, ""); } catch {}
   if (!h) return "direct";
   if (h === SITE || h.endsWith("." + SITE)) return "internal";
   if (/(^|\.)google\./.test(h)) return "google";
@@ -696,7 +696,7 @@ async function flushHits(env) {
 }
 function countHit(env, req, status) {
   try {
-    const u = new URL(req.url), v = visitorKind(req), src = v === "human" ? sourceOf(req) : "-";
+    const u = new URL(req.url), v0 = visitorKind(req), v = v0 === "human" ? "browser" : v0, src = v === "browser" ? sourceOf(req) : "-";
     const k = [new Date().toISOString().slice(0, 10), pageKind(u.pathname), v, src, status].join("|");
     hitBuf.set(k, (hitBuf.get(k) || 0) + 1);
     let n = 0; for (const x of hitBuf.values()) n += x;
@@ -741,6 +741,18 @@ async function route(req, env) {
   if (p === "/charities-near-me/") return html(await nearMe(env, req));
   if (p === "/api/cities/") { const { rows } = await findCities(env, url.searchParams.get("q"), url.searchParams.get("state"), 10); return new Response(JSON.stringify(rows.map((r) => `${titleCase(r.city)}, ${r.state}`)), { headers: { "content-type": "application/json", "x-robots-tag": "noindex" } }); }
   if (p === "/api/outreach-send/") return outreachSend(env, req);
+  if (p === "/api/v/") {
+    if (req.method === "POST") {
+      try {
+        const b = JSON.parse((await req.text()).slice(0, 2000)), v = visitorKind(req);
+        if (v === "human" && typeof b.p === "string") {
+          const k = [new Date().toISOString().slice(0, 10), pageKind(b.p), "human", sourceOf(req, String(b.r || "")), 200].join("|");
+          hitBuf.set(k, (hitBuf.get(k) || 0) + 1);
+        }
+      } catch {}
+    }
+    return new Response(null, { status: 204 });
+  }
   if (p === "/api/suggest/") return new Response(JSON.stringify(await suggest(env, url.searchParams.get("q"))), { headers: { "content-type": "application/json", "x-robots-tag": "noindex" } });
   if (p === "/compare/") return html(await comparePage(env, url.searchParams.get("e")));
   if (p === "/claim/") return req.method === "POST" ? eng().claimStart(req, env) : eng().claimForm(env, String(url.searchParams.get("ein") || "").replace(/\D/g, ""));
@@ -774,7 +786,7 @@ export default {
   async scheduled(ev, env, ctx) { ctx.waitUntil(eng().sendAlerts(env).then((n) => console.log("alerts checked", n))); ctx.waitUntil(outreachReplies(env).then((n) => console.log("foundation replies sent on", n))); },
   async fetch(req, env, ctx) {
     const u0 = new URL(req.url);
-    const live = /^\/(claim|follow|api\/follow|api\/outreach-send)\//.test(u0.pathname);
+    const live = /^\/(claim|follow|api\/follow|api\/outreach-send|api\/v)\//.test(u0.pathname);
     if (req.method !== "GET" && req.method !== "HEAD" && !(req.method === "POST" && live)) return new Response("Method not allowed", { status: 405 });
     if (u0.hostname !== SITE || u0.protocol === "http:") { u0.hostname = SITE; u0.protocol = "https:"; u0.port = ""; return Response.redirect(u0.toString(), 301); }   // one canonical address
     if (live) { let r0; try { r0 = await route(req, env); } catch (e) { console.log("ERR", req.url, e && e.stack); r0 = new Response("Temporary error", { status: 503 }); } r0 = new Response(r0.body, r0); r0.headers.set("cache-control", "no-store"); r0.headers.set("x-robots-tag", "noindex, nofollow"); return r0; }
@@ -788,7 +800,7 @@ export default {
       if (env.LAUNCHED !== "yes") res.headers.set("x-robots-tag", "noindex, nofollow");
       if (res.status === 200 && req.method === "GET" && !req.url.includes("/charities-near-me/")) ctx.waitUntil(cache.put(key, res.clone()));
     }
-    if (!u0.pathname.startsWith("/api/suggest/")) ctx.waitUntil(countHit(env, req, res.status));
+    if (!u0.pathname.startsWith("/api/suggest/") && !u0.pathname.startsWith("/api/v/")) ctx.waitUntil(countHit(env, req, res.status));
     return res;
   },
 };
