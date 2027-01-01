@@ -1076,5 +1076,45 @@
    }
   ],
   "notes": "No confirmed copies. 16 sentence checks (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. No exact-phrase hits; results were shelters' and rescues' own sites, government pages, news, and large directories/publishers (adoptapet, petfinder, bestfriends, aspca, chewy, catster, dogster). One suspect fetched (sniffspot rescue page) and cleared; tracer check not applicable since no copied text was found. Previously cleared sites seen again: getbuddy, iheartdogs. New generic hit: petbreederdirectory.com (matched only the words 'shelter directory'). No email sent."
+ },
+ {
+  "date": "2027-01-01",
+  "sentences_checked": [
+   "The League's site describes foster and sleepover stays that give shelter dogs a break in a quiet home; who can join is not stated, so contact the shelter. (SDO listings/riverhead-town-animal-shelter-north-fork-animal-welfare-league-aquebogue)",
+   "No online booking: fill out a short application at the front counter during kennel hours (Mon-Sat 10am-4:30pm). (SDO listings/placer-county-animal-services-center-auburn)",
+   "Previously let visitors take an available dog out on an adventure from the SoHo center; the current NYC page does not mention it, so confirm before going. (SDO listings/best-friends-pet-adoption-center-nyc-soho-new-york)",
+   "Register in advance (VolunteerHub sign-up), then pick from a pre-selected list of dogs on arrival; pick-up 8:00-9:00am, day trips only. (SDO listings/humane-society-of-tampa-bay-tampa)",
+   "Approved fosters can take long-stay dogs for as little as a single night; foster application required. (SDO listings/harbor-humane-society-west-olive)",
+   "Nonprofit coffee shop at 1041 N Cedar St, Lansing, with a cat room of up to 30 adoptable cats; book a visit online (12 guests max), walk-ins as space allows. (SDO listings/constellation-cat-cafe-lansing)",
+   "Humane societies and SPCAs are usually independent local nonprofits, despite the shared names: the Humane Society of the United States and the ASPCA don't run local shelters. (SA humane-society-near-me)",
+   "Shelters often waive or cut adoption fees when they're full, around holidays, and during national events like Clear the Shelters. (SA fee-waived-adoption-events)",
+   "Buy anywhere you like, or ask your local shelter: many sell supplies or keep a wish list, and that money goes straight to the animals. (SA shop)",
+   "Most shelters ask for a photo ID, a short application and a meet-and-greet, and the fee usually covers spay or neuter, vaccines and a microchip. (SA shelters/effingham-county-humane-society-effingham)",
+   "10 animal shelters and humane societies in Morris County, NJ: Budd Lake, Denville, East Hanover, Kinnelon, Lake Hopatcong, Madison. (SA counties/morris-county-nj)",
+   "We list 1 animal shelter, humane societies and animal control offices in Rio Arriba County, in Dulce. (SA counties/rio-arriba-county-nm)",
+   "Surrendered dogs go to experienced Texas foster homes for intensive care, including puppies, fluffy and blue Frenchies and special-needs dogs. (PRN rescue/rescue-french-bulldogs-houston-tx)",
+   "It works with other shelters and rescues to take in healthy and special-needs cats, does not do same-day adoptions, and also places spayed, vaccinated feral cats in barn homes on farms and stables. (PRN rescue/montgomery-county-spca-inc-potomac-md)",
+   "It does not run a kennel: every dog waits in a foster home, which lets volunteers learn how it behaves indoors before it is matched. (PRN foster/massachusetts)",
+   "The group says it is the only state-approved cat shelter in the county, since the county animal shelter handles only dogs. (PRN rescue/rappcats-washington-va)"
+  ],
+  "titles_checked": [
+   "How Shelter Dog Day Trips Work | ShelterDayOut (SDO)",
+   "Fostering vs. Adopting a Shelter Pet: Which Is Right for You? (SA)",
+   "Foster a Dog or Cat in Massachusetts: 33 Rescues (PRN)"
+  ],
+  "brands_checked": [
+   "ShelterDayOut",
+   "ShelterAdoption",
+   "PetRescueNearMe"
+  ],
+  "suspects": [
+   {
+    "url": "https://climbtheladder.com/are-humane-societies-non-profit-national-vs-local-groups/",
+    "evidence": "Result for the SA humane-society-near-me sentence. Fetched: our sentence is not on the page; it only covers the same topic in its own words ('a local shelter using \"Humane Society,\" \"SPCA,\" or both is almost always a private, stand-alone non-profit'). No shelter listings, no mention of our brands. Cleared.",
+    "tracer_ids": [],
+    "verdict": "cleared"
+   }
+  ],
+  "notes": "No confirmed copies. 16 sentence checks (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. No exact-phrase hits; results were shelters' and rescues' own sites, government pages, news, form hosts (jotform) and large directories/publishers (adoptapet, petfinder, bestfriends, aspca, chewy, dogster, cats.com). One suspect fetched (climbtheladder.com topic article) and cleared; tracer check not applicable since no copied text was found. Previously seen generic sites again: getbuddy, iheartdogs, sniffspot. No email sent."
  }
 ]
