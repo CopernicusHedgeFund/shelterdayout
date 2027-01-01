@@ -627,5 +627,16 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 05:48Z-08:23Z: monthly checks M01 FL (07:05-07:40Z, 136/146 checked today), M02 MI (07:20-08:21Z, 152/184), M03 NY (07:35-08:16Z, 158/172), M04 OH (07:50-08:22Z, 164/177), M05 GA (08:05-08:45Z, 135/149) all succeeded with steady commits; M06 VA (fired 08:20Z) still running and committing (57/139 so far), not judged. M07 NC/DE/DC fired 08:35Z, too recent. No quarterly sweeps due (next 2027-02-06). Data: 0 conflict markers, all data JSON loads, 0 duplicates (org+city). Removed 257 past events (ended before 2027-01-01 ET) in 33 states; skipped VA, NC, DE, DC while their checks run. Build: 855 programs + 3207 other shelters, 5712 pages; ShelterAdoption 4062 shelters, 259 events, 6883 pages; site check 12595 pages, 0 broken links, 0 duplicate titles, 0 script errors, 0 bad JSON-LD, 0 missing h1. Live: build passes, deploy current via hourly :37 pull; no own-page fetches. Outreach (snapshot 08:39:25Z): 519 shelters emailed, 184 press pitches sent; by_day 2026-12-31 {shelters 35, press 14, rescues 28}, growing on weekdays. No email."
+ },
+ {
+  "at": "2027-01-01T10:54Z",
+  "runs_checked": 10,
+  "failed": [
+   "M11 KY NE SD ND (fired 09:35Z, still PENDING after 80+ min, last commit 10:05Z, 58/147 checked today)"
+  ],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 1,
+  "site_ok": true,
+  "notes": "Window 07:49Z-10:24Z: M04 OH 164/177, M05 GA 135/149 (both judged ok by the 08:58Z run), M06 VA 122/139 (08:20-09:14Z), M07 NC/DE/DC 131/143 (08:35-09:24Z), M08 PA 114/125 (08:50-09:26Z), M09 IN/MD 141/152 (09:05-10:04Z), M10 CT/MA 172/183 (09:20-10:04Z), M12 MO/KS 117/136 (09:50-10:28Z), M13 TN/MS 105/123 (10:05-10:30Z) all succeeded with steady commits. M14 AL/LA (fired 10:20Z, 98/149, committing) and M15 NJ/AZ (10:35Z) still running, not judged. M11 KY/NE/SD/ND looks stalled: 2 commits (17 + 38 checked), nothing since 10:05Z; cause not visible from here (no known-cause pattern in the commits), no file fix made. Watchdog did its only remaining program listing (SD Heartland Humane Society, Yankton: Doggie Day Out still listed, free, phone (605) 664-4244 and info@ email unchanged, no 2027 events); the other 89 leftovers are all 'No program yet', 22 with no website, left first in line for next month. Data: 0 conflict markers, all JSON loads, 0 duplicates, 0 past events. Build: 861 programs + 3201 other shelters, 5720 pages; ShelterAdoption 4062 shelters, 319 events, 6883 pages; site check 12603 pages, 0 broken links, 0 duplicate titles, 0 script errors. Live: build passes, deploy via hourly :37 pull; no own-page fetches. Outreach (snapshot 10:39Z): 519 shelters emailed, 184 press pitches; by_day grew through 2026-12-31 (Jan 1 window not open yet). No email."
  }
 ]
