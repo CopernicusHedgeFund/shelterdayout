@@ -670,5 +670,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "notes": "Window 13:49Z-16:24Z: no ShelterDayOut sweep, monthly or quarterly run fired (M25 IL fired 13:05Z and M24 CA 12:50Z, both judged at 15:15Z; M24 CA is still PENDING/BLOCKED, its program listings were done by the 15:15Z watchdog). Data: 0 conflict markers, all JSON loads, 0 duplicates in listings.json (1272 rows), 0 past events outside data/rescues. Build: 878 programs + 3184 other shelters, 5743 pages; ShelterAdoption 4062 shelters, 473 events, 6883 pages; site check 12626 pages, 0 broken links, 0 duplicate titles, 0 bad JSON-LD, 0 script errors. Live: newest main commit 15:10Z (over 1 hour old, past the :37 pull) and build passes; no own-page fetches. Outreach: 529 shelters emailed (519 at 15:15Z), 186 press pitches (184); by_day has 2027-01-01. No email."
+ },
+ {
+  "at": "2027-01-02 08:54Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "note": "No ShelterDayOut monthly check or quarterly sweep fired 05:50-08:25Z (monthly checks ran Jan 1; quarterly sweeps run Feb/May/Aug/Nov). M24 CA (fired 2027-01-01 12:50Z) still shows BLOCKED; its program listings were done by the 15:15Z watchdog. Data: 0 conflict markers, all JSON loads, 0 duplicates in listings.json (1272 rows). Removed 2 past single-day events dated 2027-01-01 (MO Humane Society of Southwest Missouri $1 Cat Day; NC Saving Grace Fun-Sized Fridays); other event start dates before today have end dates today or later. Build: 878 programs + 3184 other shelters, 5743 pages; ShelterAdoption 4062 shelters, 471 events, 6883 pages; site check 12626 pages, 0 broken links, 0 duplicate titles, 0 bad JSON-LD, 0 script errors. Live: newest main commit 02:49Z (over 1 hour old, past the :37 pull) and build passes; no own-page fetches. Outreach: 559 shelters emailed (529 at 16:55Z Jan 1), 186 press pitches; by_day has 2027-01-01. No email."
  }
 ]
