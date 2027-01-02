@@ -35,7 +35,7 @@ def llms(dist: Path, brand: str, site: str, summary: str, formats: list[tuple[st
 
 def sdo(dist: Path, n_shelters: str) -> None:
     S, B = "https://shelterdayout.com", "ShelterDayOut"
-    robots(dist, S, B, ["/forms/", "/api/"], "/llms.txt")
+    robots(dist, S, B, ["/forms/", "/api/"], "/terms/")
     llms(dist, B, S, f"A free directory of {n_shelters} US animal shelters and the programs that let people take a shelter dog out for the day, "
          "for a hike or for a sleepover (doggy day out, field trips, foster-for-a-day). Every listing comes from the shelter's own website and is re-checked monthly. "
          "Operated by AltMountain LLC, part of the FurArk network of pet sites.",
@@ -49,7 +49,7 @@ def sdo(dist: Path, n_shelters: str) -> None:
 
 def sa(dist: Path, n_shelters: str) -> None:
     S, B = "https://shelteradoption.com", "ShelterAdoption"
-    robots(dist, S, B, ["/api/"], "/llms.txt")
+    robots(dist, S, B, ["/api/"], "/terms/")
     llms(dist, B, S, f"A free directory of {n_shelters} US animal shelters, humane societies and SPCAs for adopting a dog, puppy, cat or kitten, "
          "with adoption events and fee-waived events. Every listing comes from the shelter's own website and is re-checked monthly. "
          "Operated by AltMountain LLC, part of the FurArk network of pet sites.",
