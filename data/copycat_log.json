@@ -1116,5 +1116,45 @@
    }
   ],
   "notes": "No confirmed copies. 16 sentence checks (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. No exact-phrase hits; results were shelters' and rescues' own sites, government pages, news, form hosts (jotform) and large directories/publishers (adoptapet, petfinder, bestfriends, aspca, chewy, dogster, cats.com). One suspect fetched (climbtheladder.com topic article) and cleared; tracer check not applicable since no copied text was found. Previously seen generic sites again: getbuddy, iheartdogs, sniffspot. No email sent."
+ },
+ {
+  "date": "2027-01-02",
+  "sentences_checked": [
+   "(SDO listing/saving-grace-humane-society-saving-grace-pet-adoption-center-winchester) Adults 18+ complete the volunteer application and waiver, then take a shelter dog out for a few hours (walks, hikes, a pup cup or home) on leash and return a report card.",
+   "(SDO listing/alaska-beagle-ranch-wasilla) Hound rescue with dogs living at the ranch; apply in advance, pick an available dog, and pick it up and drop it off at the ranch for a day or a weekend.",
+   "(SDO listing/morgan-county-humane-society-martinsville) Adults 18+ sign up with the form and take a shelter dog out 10am-3:30pm for walks, parks or a day at home; the programs page currently marks it not available, so check first.",
+   "(SDO listing/project-hope-humane-society-metropolis) The shelter's old website address now redirects to an unrelated site, so this listing links to the Illinois Comptroller's shelter page.",
+   "(SDO listing/midlands-humane-society-council-bluffs) Fill out the pairing questionnaire, then pick up a dog from 12 PM and return it by 5 PM; an adult 18+ must stay with the dog, and outings run at least one hour off campus.",
+   "(SDO listing/washoe-county-regional-animal-services-reno) County animal services shelter at 2825 Longley Lane, Suite A; it does not adopt directly, and most unclaimed animals are adopted through Nevada Humane Society next door.",
+   "(SA adoption-fees) Adoption fees are set by each shelter and vary with the animal's age and type, the shelter, and the time of year.",
+   "(SA help-shelter-animals) Shelters need people for an afternoon, a weekend or a few weeks, and every bit of help gets an animal closer to a home.",
+   "(SA humane-society-near-me) Animal control is a city or county service that takes in strays; humane societies are nonprofits, though some run the local shelter under contract.",
+   "(SA guides) Step-by-step help with adopting a dog or cat from a shelter: what to ask, what it costs, and the first week home.",
+   "(SA adopt-a-shelter-pet) Every shelter page here links to that shelter's own list of adoptable pets, which is the most up-to-date place to look.",
+   "(SA kitten-adoption) Shelters usually adopt out kittens at about 8 weeks old and 2 pounds, once they're old enough to be spayed or neutered.",
+   "(PRN rescue/just-giants-rescue-naperville-il) Each group listed here is a charity recognized by the IRS under section 501(c)(3), which anyone can confirm with the IRS Tax Exempt Organization Search.",
+   "(PRN rescue/golden-gate-labrador-retriever-rescue-novato-ca) A nonprofit dog rescue in Novato, California, serving San Francisco, San Mateo, Santa Clara, Alameda, Contra Costa, Solano, Marin, Napa and Sonoma counties.",
+   "(PRN cities/redondo-beach) It was founded by a woman who had rescued cats at her own expense for more than thirty years until a cluster of twenty cats left in her care led to the formal rescue.",
+   "(PRN rescue/ninja-s-woof-haus-bellingham-wa) Dogs are evaluated and rehabilitated in foster homes, which build manners and help the group understand each dog's needs before matching."
+  ],
+  "titles_checked": [
+   "Dog Day Out Near Me: Borrow (or 'Rent') a Shelter Dog for the Day, Free (SDO)",
+   "Pet adoption guides | ShelterAdoption (SA)",
+   "Pet Rescue Near Me: Find Dog & Cat Rescue Groups (PRN)"
+  ],
+  "brands_checked": [
+   "ShelterDayOut",
+   "ShelterAdoption",
+   "PetRescueNearMe"
+  ],
+  "suspects": [
+   {
+    "url": "https://darkanswers-com-frontend.pages.dev/find-animal-rescue-organizations-near-me",
+    "evidence": "Result for the PRN home-page title search. Fetched: generic 'near me' explainer (canonical darkanswers.com), dated 2026-02-20; names no rescues or cities, only Petfinder/Adoptapet; none of our brands or sentences appear. Cleared; tracer check not applicable since no copied text was found.",
+    "tracer_ids": [],
+    "verdict": "cleared"
+   }
+  ],
+  "notes": "No confirmed copies. 16 sentence checks (6 SDO, 6 SA, 4 PRN), 3 titles and 3 brand names searched. No exact-phrase hits; results were shelters' own sites, government pages (cabq, sa.gov, washoecounty, illinoiscomptroller, irs.gov), form hosts (jotform, tally, google forms), news, and large directories/publishers (adoptapet, petfinder, bestfriends, aspca, chewy). One suspect fetched (darkanswers content-farm article) and cleared. Previously seen generic sites again: getbuddy, iheartdogs. No email sent."
  }
 ]
