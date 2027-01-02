@@ -688,5 +688,14 @@
   "entries_done_by_watchdog": 0,
   "site_ok": true,
   "note": "No ShelterDayOut monthly check or quarterly sweep fired 07:49-10:49Z (monthly checks M01-M25 ran Jan 1; quarterly sweeps fire on the 6th of Feb/May/Aug/Nov). M24 CA (fired 2027-01-01 12:50Z) still shows BLOCKED; its program listings were done by the 15:15Z Jan 1 watchdog. Data: 0 conflict markers, all JSON loads, 0 duplicates in listings.json (1272 rows) or data/sweep, 0 past events (471 events). Build: 878 programs + 3184 other shelters, 5743 pages; ShelterAdoption 4062 shelters, 471 events, 6883 pages; site check 12626 pages, 0 broken links, 0 duplicate titles, 0 bad JSON-LD, 0 script errors; build output unchanged from main. Live: newest main commit 10:22Z (copycat watch) is under 1 hour old but the build passes; no own-page fetches. Outreach: 559 shelters emailed, 186 press pitches, by_day through 2027-01-01 (Jan 2 is a Saturday). No email."
+ },
+ {
+  "at": "2027-01-02T12:58Z",
+  "runs_checked": 0,
+  "failed": [],
+  "causes_fixed": [],
+  "entries_done_by_watchdog": 0,
+  "site_ok": true,
+  "note": "No ShelterDayOut monthly check or quarterly sweep fired 09:49-12:24Z (monthly checks M01-M25 ran Jan 1; quarterly sweeps fire on the 6th of Feb/May/Aug/Nov). M24 CA (fired 2027-01-01 12:50Z) still shows BLOCKED; its program listings were done by the 15:15Z Jan 1 watchdog. Data: 0 conflict markers, all JSON loads, 0 duplicates in listings.json (1272 rows), 0 past events (471 events). Build: 878 programs + 3184 other shelters, 5743 pages; ShelterAdoption 4062 shelters, 471 events, 6883 pages; site check 12626 pages, 0 broken links, 0 duplicate titles, 0 bad JSON-LD, 0 script errors; build output unchanged from main. Live: newest main commit 10:51Z (over 1 hour old, past the :37 pull) and build passes; no own-page fetches. Outreach: 559 shelters emailed, 186 press pitches, by_day through 2027-01-01 (Jan 2 is a Saturday). No email."
  }
 ]
