@@ -1,0 +1,23 @@
+name: crawler check
+# Manual check (Jan 2, 2027): for each FurArk site, who serves DNS (Cloudflare or GoDaddy), which server answers,
+# and whether AI crawlers get a normal 200 (not a block or challenge). Read-only.
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for d in shelterdayout.com shelteradoption.com petrescuenearme.com petinsurancedatabase.com petinsuranceforcats.com lowcostvetnearme.com furark.com; do
+            echo "== $d NS: $(dig +short NS $d | tr '\n' ' ')"
+            for ua in "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.2; +https://openai.com/gptbot" \
+                      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)" \
+                      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)"; do
+              r=$(curl -s -o /dev/null -w "%{http_code} %{time_total}s" -A "$ua" "https://$d/")
+              echo "   $(echo "$ua" | grep -o '[A-Za-z]*Bot/[0-9.]*'): $r"
+            done
+            echo "   server: $(curl -sI "https://$d/" | grep -i '^server:' | tr -d '\r')  cf-ray: $(curl -sI "https://$d/" | grep -ci '^cf-ray')"
+            echo "   robots first line: $(curl -s "https://$d/robots.txt" | head -1)"
+            echo "   llms.txt: $(curl -s -o /dev/null -w '%{http_code}' "https://$d/llms.txt")"
+          done
