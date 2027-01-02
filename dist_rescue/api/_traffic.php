@@ -32,6 +32,7 @@ function sdo_traffic_summary(): array {
         $out['sites'][$host] = ['daily' => $daily, 'top_pages_7d' => array_slice($pages, 0, 25, true), 'top_referrers_7d' => array_slice($refs, 0, 25, true)];
     }
     $out['impact'] = sdo_impact_summary();
+    try { $out['ai_crawlers'] = sdo_ai_crawlers(); } catch (Throwable $e) { $out['ai_crawlers'] = ['error' => substr($e->getMessage(), 0, 200)]; }
     $of = dirname(__DIR__) . '/forms/_outreach.php';
     if (is_file($of)) { try { require_once $of; $out['outreach'] = outreach_summary(); } catch (Throwable $e) {} }
     foreach (['dayout' => 'shelterdayout.com', 'adopt' => 'shelteradoption.com', 'rescue' => 'petrescuenearme.com', 'furark' => 'furark.com'] as $k => $h) { $out['sites'][$h]['people_sources'] = sdo_sources($k); $out['sites'][$h]['scraper_probe'] = sdo_scraper_probe($h); $out['sites'][$h]['diag'] = sdo_diag($k); }
@@ -344,4 +345,52 @@ function sdo_sources(string $key): array {
     foreach ($days as $x) foreach ($x as $k => $v) $tot[$k] = ($tot[$k] ?? 0) + $v;
     arsort($tot);
     return ['since_launch' => $tot, 'daily' => $days, 'other_sites' => array_slice($others, 0, 20, true)];
+}
+
+// AI crawler requests per day per site, counted from the server's own access logs (Jan 2, 2027). AI crawlers do not run
+// the page counter's JavaScript, so this is the only way to see them. Reads only new bytes since the last call and keeps
+// daily counts (no addresses, no paths) in sdo_private/ai_crawl.json for 90 days.
+function sdo_ai_crawlers(): array {
+    $priv = sdo_private(); $home = dirname($priv); $dir = "$home/access-logs";
+    $bots = ['GPTBot' => 'GPTBot', 'OAI-SearchBot' => 'OAI-SearchBot', 'ChatGPT-User' => 'ChatGPT-User', 'ClaudeBot' => 'ClaudeBot',
+             'Claude-SearchBot' => 'Claude-SearchBot', 'Claude-User' => 'Claude-User', 'PerplexityBot' => 'PerplexityBot', 'Perplexity-User' => 'Perplexity-User',
+             'meta-externalagent' => 'meta-externalagent', 'Applebot' => 'Applebot', 'Amazonbot' => 'Amazonbot', 'DuckAssistBot' => 'DuckAssistBot',
+             'Bytespider' => 'Bytespider', 'CCBot' => 'CCBot', 'Googlebot' => 'Googlebot', 'bingbot' => 'bingbot'];
+    $sites = ['shelterdayout', 'shelteradoption', 'petrescuenearme', 'petinsurancedatabase', 'petinsuranceforcats', 'lowcostvetnearme', 'furark'];
+    $sf = "$priv/ai_crawl.json";
+    $st = json_decode((string)@file_get_contents($sf), true) ?: ['files' => [], 'days' => []];
+    $files = is_dir($dir) ? (glob("$dir/*") ?: []) : [];
+    $seen = []; $budget = 40 * 1024 * 1024;
+    $mon = ['Jan'=>'01','Feb'=>'02','Mar'=>'03','Apr'=>'04','May'=>'05','Jun'=>'06','Jul'=>'07','Aug'=>'08','Sep'=>'09','Oct'=>'10','Nov'=>'11','Dec'=>'12'];
+    foreach ($files as $f) {
+        $name = basename($f); $site = null;
+        foreach ($sites as $k) { if (stripos($name, $k) === 0 || stripos($name, $k . '.') !== false) { $site = $k; break; } }
+        $seen[] = $name;
+        if (!$site || !is_file($f) || substr($name, -3) === '.gz') continue;
+        $size = filesize($f); $ino = fileinode($f); $prev = $st['files'][$name] ?? ['ino' => 0, 'off' => 0];
+        $off = ($prev['ino'] === $ino && $prev['off'] <= $size) ? $prev['off'] : 0;
+        if ($size - $off > $budget) $off = max($off, $size - $budget);
+        $h = @fopen($f, 'r'); if (!$h) continue;
+        fseek($h, $off);
+        while (($line = fgets($h)) !== false) {
+            if (substr($line, -1) !== "\n") break;            // partial last line: read it next time
+            $off += strlen($line);
+            if (!preg_match('~\[(\d\d)/(\w{3})/(\d{4}):~', $line, $m)) continue;
+            $ua = ''; if (preg_match('~"([^"]*)"\s*$~', $line, $u)) $ua = $u[1];
+            foreach ($bots as $k => $needle) {
+                if (stripos($ua, $needle) !== false) {
+                    if ($k === 'Applebot' && stripos($ua, 'Applebot-Extended') !== false) { }
+                    $d = $m[3] . '-' . ($mon[$m[2]] ?? '00') . '-' . $m[1];
+                    $st['days'][$d][$site][$k] = ($st['days'][$d][$site][$k] ?? 0) + 1;
+                    break;
+                }
+            }
+        }
+        fclose($h);
+        $budget -= max(0, $off - ($prev['off'] ?? 0));
+        $st['files'][$name] = ['ino' => $ino, 'off' => $off];
+    }
+    ksort($st['days']); $st['days'] = array_slice($st['days'], -90, null, true);
+    @file_put_contents($sf, json_encode($st), LOCK_EX);
+    return ['log_dir_found' => is_dir($dir), 'log_files' => array_slice($seen, 0, 60), 'days' => $st['days']];
 }
