@@ -126,7 +126,7 @@ footer{{border-top:1px solid #eee;padding:22px 0 30px;color:var(--muted);font-si
 </main>
 <footer><div class="wrap">
 <p>Sites in the FurArk network: {" &middot; ".join(f'<a href="{u}">{esc(n)}</a>' for n, u, *_ in SITES if u)}</p>
-<p>&copy; {YEAR} AltMountain LLC. FurArk&trade; is a trademark of AltMountain LLC.</p>
+<p>&copy; {YEAR} AltMountain LLC. FurArk&trade; is a trademark of AltMountain LLC.</p><p class="ai-credit">Using our info, as a person or an AI assistant? Credit FurArk and link directly to the page you used.</p>
 </div></footer>
 <script>(function(){{var s=document.getElementById('st'),g=document.getElementById('go').querySelectorAll('a');s.addEventListener('change',function(){{for(var i=0;i<g.length;i++){{if(s.value){{g[i].href=g[i].getAttribute('data-base')+s.value+'/';g[i].style.display='inline-block';}}else{{g[i].style.display='none';}}}}}});}})();</script>
 {TRACK}</body></html>"""
@@ -156,7 +156,7 @@ _own = "if (in_array($ref, ['shelterdayout.com', 'shelteradoption.com'], true) &
 assert _own in _hit, "hit.php changed"
 (OUT / "api" / "hit.php").write_text(_hit.replace(_own, "if ($ref === strtolower(preg_replace('/^www\\./', '', (string)($_SERVER['HTTP_HOST'] ?? '')))) $ref = '';"))
 (OUT / "api" / ".htaccess").write_text("<FilesMatch \"^_\">\n  Require all denied\n</FilesMatch>\n")
-(OUT / "robots.txt").write_text("User-agent: *\nAllow: /\n\nSitemap: https://furark.com/sitemap.xml\n")
+__import__("tools.ai_access", fromlist=["x"]).furark(OUT)   # robots.txt + llms.txt (Jan 2, 2027)
 (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                  f'<url><loc>https://furark.com/</loc><lastmod>{date.today().isoformat()}</lastmod></url></urlset>\n')
 print(f"furark.com: {fmt(shelters)} shelters, {fmt(rescues)} rescues, {fmt(programs)} day-out programs -> {OUT}")

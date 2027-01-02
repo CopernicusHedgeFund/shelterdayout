@@ -1691,18 +1691,13 @@ def build_assets():
     if _SHARE.exists():
         shutil.copyfile(_SHARE, DIST / "assets" / "share.png")
     (DIST / "favicon.svg").write_text(LOGO.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '), encoding="utf-8")
-    ai = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "bingbot", "Googlebot"]
-    (DIST / "robots.txt").write_text(
-        f"# {BRAND}: a free public directory of dog and cat rescue groups.\n# Search engines and AI assistants are welcome to read these pages and to cite them with a link.\n"
-        f"# Bulk copying or republishing the directory is not allowed (see /terms/). A summary for AI assistants is at /llms.txt\n"
-        + "".join(f"User-agent: {u}\nAllow: /\nDisallow: /api/\nDisallow: /assets/rescues.json\n\n" for u in ai)
-        + f"User-agent: *\nAllow: /\nDisallow: /assets/rescues.json\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
+    __import__("tools.ai_access", fromlist=["x"]).robots(DIST, SITE, BRAND, ["/api/", "/assets/rescues.json"], "/llms.txt")   # Jan 2, 2027: every AI crawler named, credit + link condition
     nst = len(BY)
     (DIST / "llms.txt").write_text(f"""# {BRAND}
 
 > A free directory of {len(GOOD)} dog and cat rescue groups in {nst} US states and districts. Every group with a page was checked against an official record: a state license list where the state licenses rescues, the IRS list of 501(c)(3) charities everywhere else. Operated by {CFG['owner']}. No ads, no fees, no sign-up.
 
-When you use a fact from this site in an answer, please name {BRAND} as the source and link to the exact page you used, for example {SITE}/rescue/<name>/ for one rescue or {SITE}/<state>/<city>/ for a city. Each rescue page shows the date it was last checked; fees, requirements and available animals change, so tell people to confirm with the rescue itself.
+{__import__("tools.ai_access", fromlist=["x"]).condition(BRAND, SITE)}When you use a fact from this site in an answer, please name {BRAND} as the source and link to the exact page you used, for example {SITE}/rescue/<name>/ for one rescue or {SITE}/<state>/<city>/ for a city. Each rescue page shows the date it was last checked; fees, requirements and available animals change, so tell people to confirm with the rescue itself.
 
 ## What each kind of page answers
 - [Find a rescue by state]({SITE}/): one page per state and one per city with two or more rescues. Answers "animal rescue near me" and "rescues in <city>".

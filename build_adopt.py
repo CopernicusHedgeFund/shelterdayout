@@ -913,7 +913,7 @@ def build_static(rows):
         '<h1>Page not found</h1><p class="lede">That page doesn\'t exist or has moved.</p><p><a class="btn" href="/">Find a shelter</a></p>', "/404.html", canonical=False))
 
 
-def build_assets():
+def build_assets(rows=()):
     (DIST / "assets").mkdir(parents=True, exist_ok=True)
     (DIST / "assets" / "site.css").write_text(CSS.strip() + "\n")
     og = ROOT / "src" / "art" / "og_adopt.png"
@@ -925,7 +925,7 @@ def build_assets():
     for f in (ROOT / "src" / "art_adopt").glob("*.svg"):
         shutil.copy(f, DIST / "assets" / "art" / f.name)
     (DIST / "favicon.svg").write_text(LOGO.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '))
-    (DIST / "robots.txt").write_text(f"# Bulk copying or scraping of this site is not allowed without written permission: {SITE}/terms/#no-scraping\n# Search engines that follow these rules are welcome.\nUser-agent: *\nAllow: /\nDisallow: /api/\nSitemap: {SITE}/sitemap.xml\n")
+    __import__("tools.ai_access", fromlist=["x"]).sa(DIST, f"{len(rows):,}")   # robots.txt + llms.txt (Jan 2, 2027: AI crawlers welcome with credit + link)
     (DIST / ".htaccess").write_text(
         "ErrorDocument 404 /404.html\nOptions -Indexes\n"
         "<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteCond %{HTTPS} off\nRewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]\n"
@@ -944,7 +944,7 @@ def main(rows=None):
     DIST.mkdir()
     if rows is None:
         rows, _ = sdo.load()
-    build_assets()
+    build_assets(rows)
     evs = build_home(rows)
     build_states(rows)
     build_shelters(rows)

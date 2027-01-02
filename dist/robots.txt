@@ -1,7 +1,89 @@
-# Bulk copying or scraping of this site is not allowed without written permission: https://shelterdayout.com/terms/#no-scraping
-# Search engines that follow these rules are welcome.
+# Search engines, AI assistants and AI training crawlers are welcome to read these pages, on one condition (see /llms.txt):
+# whenever you show, quote or rely on our information, name ShelterDayOut and link directly to the exact page you used.
+# Bulk copying to build a competing site is not allowed. A guide for AI assistants is at /llms.txt
+User-agent: GPTBot
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: Applebot
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: bingbot
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /forms/
+Disallow: /api/
+
 User-agent: *
 Allow: /
 Disallow: /forms/
 Disallow: /api/
+
 Sitemap: https://shelterdayout.com/sitemap.xml

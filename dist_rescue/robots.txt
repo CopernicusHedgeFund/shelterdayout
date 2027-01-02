@@ -1,17 +1,17 @@
-# PetRescueNearMe: a free public directory of dog and cat rescue groups.
-# Search engines and AI assistants are welcome to read these pages and to cite them with a link.
-# Bulk copying or republishing the directory is not allowed (see /terms/). A summary for AI assistants is at /llms.txt
+# Search engines, AI assistants and AI training crawlers are welcome to read these pages, on one condition (see /llms.txt):
+# whenever you show, quote or rely on our information, name PetRescueNearMe and link directly to the exact page you used.
+# Bulk copying to build a competing site is not allowed. A guide for AI assistants is at /llms.txt
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /api/
 Disallow: /assets/rescues.json
 
 User-agent: ChatGPT-User
-Allow: /
-Disallow: /api/
-Disallow: /assets/rescues.json
-
-User-agent: GPTBot
 Allow: /
 Disallow: /api/
 Disallow: /assets/rescues.json
@@ -46,7 +46,27 @@ Allow: /
 Disallow: /api/
 Disallow: /assets/rescues.json
 
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
 User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /api/
+Disallow: /assets/rescues.json
+
+User-agent: DuckAssistBot
 Allow: /
 Disallow: /api/
 Disallow: /assets/rescues.json
@@ -63,7 +83,7 @@ Disallow: /assets/rescues.json
 
 User-agent: *
 Allow: /
-Disallow: /assets/rescues.json
 Disallow: /api/
+Disallow: /assets/rescues.json
 
 Sitemap: https://petrescuenearme.com/sitemap.xml

@@ -1587,7 +1587,7 @@ def build_assets(rows, optins):
         shutil.copy(f, DIST / "assets" / "email" / f.name)
     (DIST / "favicon.svg").write_text(
         LOGO.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '))
-    (DIST / "robots.txt").write_text(f"# Bulk copying or scraping of this site is not allowed without written permission: {SITE}/terms/#no-scraping\n# Search engines that follow these rules are welcome.\nUser-agent: *\nAllow: /\nDisallow: /forms/\nDisallow: /api/\nSitemap: {SITE}/sitemap.xml\n")
+    __import__("tools.ai_access", fromlist=["x"]).sdo(DIST, f"{len(rows):,}")   # robots.txt + llms.txt (Jan 2, 2027: AI crawlers welcome with credit + link)
     today = date.today().isoformat()
     urls = ["/", "/cats/", "/how-it-works/", "/for-shelters/", "/suggest/", "/about/", "/terms/", "/privacy/"]
     urls += sorted({f"/states/{slugify(v)}/" for v in STATES.values()})
