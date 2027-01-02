@@ -392,5 +392,9 @@ function sdo_ai_crawlers(): array {
     }
     ksort($st['days']); $st['days'] = array_slice($st['days'], -90, null, true);
     @file_put_contents($sf, json_encode($st), LOCK_EX);
-    return ['log_dir_found' => is_dir($dir), 'log_files' => array_slice($seen, 0, 60), 'days' => $st['days']];
+    $logs = "$home/logs";
+    return ['log_dir_found' => is_dir($dir), 'log_files' => array_slice($seen, 0, 60), 'days' => $st['days'],
+            'diag' => ['home' => basename($home), 'access_logs_is_link' => is_link($dir), 'access_logs_target' => @readlink($dir) ?: '', 'open_basedir' => (string)ini_get('open_basedir'),
+                       'logs_dir' => is_dir($logs), 'logs_files' => array_slice(array_map('basename', glob("$logs/*") ?: []), 0, 40),
+                       'home_entries' => array_slice(array_map('basename', glob("$home/*") ?: []), 0, 40)]];
 }
