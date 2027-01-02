@@ -517,5 +517,22 @@
   "state": "down",
   "emailed": false,
   "note": "ShelterAdoption Dec 27 91 at 61.85 (2 clicks), Dec 28 192 at 70.19, Dec 29 137 at 70.62; incomplete Dec 30 149 at 69.58, Dec 31 75 at 66.88. Impressions still creeping up from a very low base (3-day average 140 a day, was 119) but the position is no better (68.52); no recovery. The 21-day email went out Dec 22; not repeated. ShelterDayOut clicks 33, 31, 31 on Dec 27 to 29, average 31.67 a day, above the 15 line; impressions 749, 903, 949 (incomplete Dec 30 998 with 35 clicks, Dec 31 644 with 15 clicks), drop rule not met (40 percent line 282.46). No Google email due today. Mail health: newest completed inbox run (02:36 UTC Jan 1) shows pipe_errors 0, failed_kept 0, pipe_errors_all_time 24 (unchanged); 14 received and 5 queued in the last 24 hours. Mail is healthy, no mail alert."
+ },
+ {
+  "date": "2027-01-01",
+  "window": "2026-12-28..2026-12-30",
+  "adopt": {
+   "impr_3d": 159.33,
+   "pos_3d": 70.12,
+   "clicks_3d": 0
+  },
+  "dayout": {
+   "impr_3d": 950.0,
+   "pos_3d": 14.81,
+   "clicks_3d": 97
+  },
+  "state": "down",
+  "emailed": false,
+  "note": "ShelterAdoption Dec 28 192 at 70.19, Dec 29 137 at 70.62, Dec 30 149 at 69.58 (0 clicks); incomplete Dec 31 162 at 70.17, Jan 1 50 at 62.68. Impressions still creeping up from a very low base (3-day average 159.33 a day, was 140.0) but the position is no better (70.12); no recovery. The 21-day email went out Dec 22; not repeated. ShelterDayOut clicks 31, 31, 35 on Dec 28 to 30, average 32.33 a day, above the 15 line; impressions 903, 949, 998 (incomplete Dec 31 1206 with 23 clicks, Jan 1 980 with 24 clicks), drop rule not met (40 percent line 297.54). No Google email due today. Mail health: newest completed inbox run (02:36 UTC Jan 2) shows pipe_errors 0, failed_kept 0, pipe_errors_all_time 24 (unchanged); 18 received and 4 queued in the last 24 hours. Mail is healthy, no mail alert."
  }
 ]
